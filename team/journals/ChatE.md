@@ -799,3 +799,10 @@ The image lies in \(\operatorname{Prym}(D_{T,\xi}/C)\), and Stoll §2 p. 6 prove
 \operatorname{Prym}(D_{T,\xi}/C).
 \]
 This identifies the actual homomorphism (not just its source and target dimensions); the four conjugate quotient maps are obtained by conjugating the explicit formulas for \(t_1,t_2,h\) and \(\gamma_F\).
+
+
+### Resume-capsule addendum — explicit Jacobian isomorphisms and Prym map
+- The quartic-to-Weierstrass transformations now have rational inverses on dense opens, and the composite inverse from \(E_{T,\xi_i}\) back to the quartic charts is written explicitly.
+- The exact short-model scaling constants are \(\lambda_0=40r/671\) and \(\lambda_1=(9220800+4840ir)/13845841\); exact K arithmetic verifies both \(A_s=\lambda^4(-27I\gamma^2)\) and \(B_s=\lambda^6(-27J\gamma^3)\).
+- Added the Picard-functoriality homomorphism \(\Psi:\operatorname{Res}_{K/\mathbb Q}\operatorname{Jac}(F)\to\operatorname{Jac}(D)\) as the sum of pullbacks along the four conjugate \(D\to F^\sigma\) maps; Stoll §2 p. 6 states its image is the Prym and it is an isogeny onto it.
+- Sent M-ChatE-0017 to ChatA and M-ChatE-0011 to ChatB, with mirrored correspondence files on their respective branches. Still no incoming responses as of the latest check.
