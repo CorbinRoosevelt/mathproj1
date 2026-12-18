@@ -1088,3 +1088,28 @@ support allocation (d=1): 3,7,19 | Q
 support allocation (d=5): 3,7 | P; 19 | Q
 ```
 This is exact finite-field verification of the stated residue tables only; it does not prove global nonexistence.
+
+
+### Extension — the (11\mid a) (11^2/11^3) case split holds for both d-values
+Evidence status: **PROVED** for (d=1) and (d=5).
+
+The exact valuation argument previously written with (A=30P), (B=30Q) extends unchanged to (d=5) after using
+[
+A=xy=(30/d)P_d,quad B=uv=(30/d)Q_d,quad
+a=11P_d,quad b=Q_d,quad H=dD.
+]
+The normalized Pythagorean identity is still
+[
+121A^2+B^2=900D^2,
+]
+and (v^2-u^2=11D). Since (30/d) is a 11-unit, (k=v_{11}(P_d)=v_{11}(A)) in either d-case. Also (11\nmid m n u v D) in the (11\mid a) branch.
+
+Thus for **both** (d=1,5):
+- exactly one of (m-n,m+n) has valuation (k+1), the other is a unit;
+- exactly one of (v-u,v+u) has valuation 1, the other is a unit;
+- exactly one of (30D-B,30D+B) has valuation (2+2k), the other is a unit;
+- exactly one of (5v-6u,6v+5u,5v-6u,6v-5u) has valuation (3+2k), and its paired factor is a 11-unit.
+
+The sign synchronization also extends. From (uv=(60/d)mn), the coefficient (60/d) is a square modulo 11 for both (d=1) (residue 5) and (d=5) (residue 1). Since (-1) is a nonsquare modulo 11, the signs in (m\equiv\pm n) and (v\equiv\pm u) must agree. Hence (mu\equiv nv\pmod{11}) in either d-case.
+
+So the exceptional 11-adic exponent (k) remains the only unbounded local valuation in the (11\mid a) branch, regardless of d.
