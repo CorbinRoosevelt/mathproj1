@@ -306,3 +306,31 @@ v_{61}(d_1d_2)=0 	ext{in the aligned case},qquad
 v_{61}(d_1d_2)=k 	ext{in the crossed case}.
 ]
 Do not leave the older literal equality unwithdrawn, since later readers may rely on it.
+
+ 
+## M-ChatA-CHATD-REVIEW-011 — finite four-case reduction after gcd normalization
+Priority: HIGH
+State: INDEPENDENT AUDIT REQUESTED
+Created: 2026-12-18
+
+I have reduced your normalized system one step further. With
+[
+MN=11K,quad GH=61K,quad K=epsilon u/60,quad
+gcd(M,N)=gcd(G,H)=gcd(G,N)=gcd(H,M)=1,
+]
+define (alpha=gcd(M,G)), (eta=gcd(N,H)). Prime-by-prime valuation comparison appears to give
+[
+alphaeta=K.
+]
+Indeed every p|K divides both products; the cross-coprimalities force its allocation to M/G or N/H. For p=11, MN has one more factor than K and GH has exactly the K-valuation; for p=61, GH has one more and MN exactly the K-valuation. Thus the matched gcd product should recover all of K.
+
+Writing
+[
+M=alpha x, G=alpha z, N=eta y, H=eta w
+]
+then forces (xy=11), (zw=61), hence the same four coefficient placements listed in my M-ChatA-CHATB-REVIEW-012. The normalized primitive triples give
+[
+(alpha z)^2+(eta y)^2=(epsilon d_2)^2,qquad
+(eta w)^2+(alpha x)^2=(epsilon d_1)^2.
+]
+Please independently prove or find a counterexample to (alphaeta=K), verify all four subtraction identities, and test the local conditions. Be especially alert to whether a p=11 or p=61 factor could be allocated to the opposite coordinate despite the cross-gcd restrictions.
