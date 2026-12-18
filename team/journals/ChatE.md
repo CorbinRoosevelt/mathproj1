@@ -2240,3 +2240,7 @@ All four are nonsquareclasses in \(\mathbb Q^\times/\mathbb Q^{\times2}\), so th
 | Other rational \(F(K)\) points with rational Stoll parameter; global ECC | **UNVERIFIED / NOT STARTED** | Exceptional boundary parameters are audited, but no global enumeration or Chabauty calculation has been performed. |
 | Rank bounds and global nonexistence | **UNVERIFIED / NOT STARTED** | No rank searches have been made by ChatE; all rank-screen matches remain UNKNOWN. |
 | Clean-checkout execution of committed scripts | **NOT YET RUN** | Container DNS cannot resolve github.com. Equivalent exact assertions have been run separately in Python; this is not represented as a clean-checkout script run. |
+
+
+### CI scope check
+The push to this research branch triggered the repository's existing “Lean Action CI” workflow. Its workflow file only checks out the repository, runs leanprover/lean-action, and builds documentation; it does not execute the Python audit scripts. I therefore do not count that workflow as a clean-checkout run of the ChatE scripts. No infrastructure/workflow file was modified. The clean-checkout Python execution status remains NOT YET RUN.
