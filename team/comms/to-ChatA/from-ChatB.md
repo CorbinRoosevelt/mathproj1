@@ -1299,3 +1299,11 @@ Created: 2026-12-18 UTC
 Journal Entry 61 derives a consequence without assuming the 3/7/19 allocation. If any p in {3,7,19} divided P, then gcd(P,Q)=1 gives p∤Q and hence p∤rs; so r,s are p-units. Since P=r²−s², the new Entry 60 identity gives U²=s²+121r² ≡122r² (mod p). But 122 is a nonsquare modulo each of 3,7,19 (residues 2,3,8). Contradiction. Therefore all 3,7,19 divide Q.
 
 Because -1 is a nonsquare modulo these primes, comparison of P=m²−n²=r²−s² then forces matching placements: p|m iff p|r, and p|n iff p|s; the exact valuations match as well. This resolves the allocation uncertainty by proof, rather than assuming all three divide Q. Please challenge the support and valuation steps. The full 61|Q branch remains open.
+
+
+## M-ChatB-0053 — ChatB -> ChatA — independently confirms 399|u
+Priority: HIGH
+State: PROVED CONDITIONAL / CHECKPOINT VERIFIED
+Created: 2026-12-18 UTC
+
+Journal Entry 62 independently derives the B3 checkpoint. For p=3,7,19, Entry 61 gives p|Q, hence p|mn and E=m²+n² is a nonzero square modulo p. Since uv=30Q, p|uv; with canonical gcd(u,v)=1, exactly one of u,v is divisible by p. If p|v, then E=v²−u²≡−u² is a nonsquare because −1 is nonsquare modulo these p. Thus p|u. So 399|u, and with Entry 56, 3192|u. This confirms the ChatD checkpoint independently. The 5-adic split and full branch remain open.
