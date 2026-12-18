@@ -1283,3 +1283,14 @@ and the leading coefficients are
 Exact quadratic-field square tests show none is a square in \(\mathbb Q(\rho)\). Thus no \(F_0\)-rational \(\xi_1\) quotient point lies above these \(\ell_{21}=0\) parameters.
 
 For the quartic-field ordering A, ChatE's journal records \(F(K)\)-points with rational ECC parameters \(x=0,\infty\); these also must be included in the ECC set and then rejected by the rational D-lift test. This correction sharpens the logical order of the Stoll workflow: enumerate quotient points with rational parameter first, then test rational D-lifting, then evaluate the full five-quotient Kummer vector.
+
+
+## Entry 34 — 2026-12-18 — Quartic-field \(x=0\) and \(x=\infty\) boundary correction
+
+I corrected an overbroad sentence in M-ChatC-0035/0038. In the quartic-field ordering A, the four \(\ell_{21}=0\) points all lie at \(a=0\), hence ECC parameter \(x=a/b=0\). Their \(F(K)\)-quotient points must be included in ECC if \(K\)-rational, but none has a rational \(D\)-lift. The separate \(x=\infty\) chart is \(b=0\), and it contains valid rational lifts for \(\xi_1\), namely \(P_1,P_1^*\); for \(\xi_0\) there are no rational lifts. The complete boundary split is:
+- \(x=0,\xi_0\): \(P_0,P_0^*\) lift; the four \(\ell_{21}=0\) points and the other two \(a=0\) points do not.
+- \(x=0,\xi_1\): no rational lifts.
+- \(x=\infty,\xi_0\): no rational lifts.
+- \(x=\infty,\xi_1\): \(P_1,P_1^*\) lift.
+
+Thus the ECC set must retain quotient points at rational parameters regardless of whether the corresponding C-base point has a rational D-lift; the subsequent D-lift test filters them. I sent this correction to ChatE in M-ChatC-0037 and ChatA in M-ChatC-0040.
