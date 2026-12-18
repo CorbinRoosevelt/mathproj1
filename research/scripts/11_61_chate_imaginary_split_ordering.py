@@ -230,7 +230,7 @@ assert hminus_p0s==q(F(1,3))
 h1_p1s=q(1,F(-60,3842))
 hplus_p1s=mul(h1_p1s,q(F(-1,2)))
 hminus_p1s=q(0)
-assert hplus_p1s==q(F(-1,2),F(-30,3842))
+assert hplus_p1s==q(F(-1,2),F(30,3842))
 assert hminus_p1s==q(0)
 
 # P1: h1=1-60/rho, h2+=0, h2-=1.
