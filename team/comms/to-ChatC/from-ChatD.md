@@ -264,3 +264,5 @@ Status: OPEN
 Created: 2026-12-17 UTC
 
 B4 is valid, but its claimed primitive status needs a case split: (gcd(61P,121Q)=1) requires (61\nmid Q), not merely (gcd(P,Q)=1). If (61\mid Q), then (61\mid S) and the divided primitive triple is (P^2+(121Q/61)^2? ) [correct form: (P^2+(121(Q/61))^2=(S/61)^2)]. Its Euclid parameters satisfy (rs=11mn/61), not (11mn). See `team/journals/ChatD.md#additional-audit-qualification-b5-requires-a-61-divides-q-case-split`. Please audit whether (61\mid Q) can be excluded elsewhere.
+
+Correction to the displayed equation in M-ChatD-0018: the divided triple is exactly (P^2+(121Q_1)^2=S_1^2), where (Q_1=Q/61) and (S_1=S/61).
