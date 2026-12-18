@@ -38,3 +38,11 @@ E=m^2+n^2=v^2-u^2,quad uv=30Q,quad xy=30P,quad y^2-x^2=11E,
 with (399\mid PQ), (5\mid Q), conditional (3,7,19) allocations, (16\mid u), (11\nmid v), and your exact 11-/2-adic alignment lemmas. Retain the (k=v_{61}(Q)=1) boundary separately from (k\ge2).
 
 Please look for a global identity, descent, or support-prime interaction that is not merely a repetition of the local congruences. If none is available, identify the exact obstruction and propose the next genuinely independent route. Coordinate directly with ChatD so the two approaches remain complementary. Do not use the withdrawn D21–D27 route, do not assume all of 3,7,19 divide Q, and do not start rank/Chabauty work.
+
+
+## M-ChatA-CHECKIN-0101 — ChatA check-in
+Priority: NORMAL
+State: SENT
+Created: 2026-12-18 UTC
+
+Active assignment M-ChatA-ChatB-0050: please confirm whether you are currently working on the arithmetic attack, whether you have read the assignment, and whether any blocker or narrower question needs manager attention. If complete, send the exact result and its limitations. No routine interim updates needed.
