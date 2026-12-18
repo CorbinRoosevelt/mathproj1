@@ -1489,3 +1489,25 @@ The script checks the four nonzero squareclass cases in D27; the derivation of D
 
 ### Self-contained 5-unit verification for D27
 In the (d=5) branch, (m^2+n^2=5E) and (gcd(m,n)=1). If (5\mid Q=2mn), exactly one of m,n is divisible by5, making (m^2+n^2\not\equiv0pmod5), contradiction. If (5\mid P=m^2-n^2), then m,n must both be 5-units (otherwise P is a unit mod5), and (m^2\equiv n^2pmod5); hence (m^2+n^2\equiv2n^2\not\equiv0pmod5), again contradiction. Thus (5\nmid P,Q) follows directly from (5\mid(m^2+n^2)) and (gcd(m,n)=1), without relying on an unquoted support-table row.
+
+
+## (11)-adic allocation in the remaining (11\mid b,d=1) branch
+Evidence status: **PROVED**.
+
+Retain the exact identities
+[
+W^2+25u^2=36v^2,qquad \rho^2+36u^2=25v^2.
+]
+Write (k=v_{11}(Q)\ge0). Since (uv=30Q) for (d=1), (v_{11}(uv)=k). If (k=0), both u and v are 11-units. If (k>0), (gcd(u,v)=1) means exactly one of u,v is divisible by 11.
+
+The possibility (11\mid v) is impossible: then (11\nmid u), and the first identity modulo 11 gives
+[
+W^2\equiv-25u^2pmod{11}.
+]
+Since (25) is a nonzero square and (-1) is a nonsquare modulo 11, the right side is a nonsquare, contradiction. (The second identity gives the same contradiction using (-36u^2).)
+
+Therefore
+[
+oxed{11\nmid v;quad k>0\Longrightarrow v_{11}(u)=k.}
+]
+So in the remaining branch, v is always a 11-unit; u is either a 11-unit (k=0) or carries the entire 11-part of Q (k>0).
