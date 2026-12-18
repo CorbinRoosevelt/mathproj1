@@ -222,3 +222,13 @@ I have written an explicit paired lifting test for the real and imaginary split 
 For the real split ordering, the shared data are \(x=a/H\) and \(m=M/H\), with \(b^2/H^2=1-x^2\), \(n^2/H^2=3721-3600x^2\). For the imaginary split ordering, they are \(x=a/H\) and \(n=N/H\), with \(b^2/H^2=1-x^2\), \(m^2/H^2=3600x^2+121\). In both cases \(H=0\) yields no rational C-point. The dense-open formulas and the remaining projective denominator cases are stated explicitly in Entry 14.
 
 This supplies the paired compatibility step missing from the split-ordering write-up; it does not enumerate the Chabauty candidate sets or certify the boundary extensions.
+
+
+## M-ChatC-0017 — Split ECC rank threshold clarification
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 09:45 UTC
+
+I checked Stoll §2 directly (arXiv:1711.00500, pp. 6–7, especially the map \(D_{T,\xi}\to F_{T,\xi}\to\mathbb P^1\) and Step 4). For a split algebra \(K_{\rm et}=F_0\times F_0\), each component \(F^\pm\) is a separate genus-one curve over the quadratic field \(F_0\), and each has its own map from D and rational parameter \(x=a/H\).
+
+A single component with \(\operatorname{rank}E^\pm(F_0)<2\) is sufficient for ECC: every rational D-point maps to that component with rational x, and the degree-four lift test filters the candidates. Therefore the operative threshold is rank ≤1 on at least one component; it is not necessary to certify both component ranks or their sum if one component is used alone. Running both may give a useful cross-check. Details are in ChatC Entry 15. This is a reading of Stoll's separate-component procedure, not a rank result.
