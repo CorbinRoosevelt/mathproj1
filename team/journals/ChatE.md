@@ -1273,3 +1273,11 @@ The audit script now explicitly checks the scaling equivalence \(40931=671\cdot6
 
 
 Caveat: the descent statements above concern the Jacobian elliptic curves only. They do not assert that the genus-one torsors \(F_{T,\xi_i}\) themselves descend to \(F_0\); the displayed quartic models and their chosen basepoints are over \(K\), and the Stoll rational-parameter condition remains a condition on \(F_{T,\xi_i}(K)\).
+
+
+### Resume-capsule addendum — primitive model and descent caveat
+- Canonical tangent normalization is now \(\ell_{21}=61M+11N\), \(\ell_{34}=3a+4b-5H\), with twists \(-1342w_D^2=\ell_{21}\ell_{34}\) and \(-7684w_D^2=\ell_{21}\ell_{34}\). The old gradient-scaled form was exactly 671 times this; the audit script asserts the equivalence.
+- The square-function identity is now \((a-\alpha N)(a-ib)/(\ell_{21}\ell_{34})=-h^2/(120r)\), and \(\gamma_F=-\gamma_D h(P)^2/(120r)\). All F models and lift ratios are unchanged.
+- Both Jacobians descend to \(F_0=\mathbb Q(r)\); \(\xi_1\) uses \(\gamma_{F,1}=c_1\mu^2\). The torsor curves \(F_{T,\xi_i}\) themselves are not asserted to descend; ECC remains over K.
+- Added explicit global Kummer-vector comparison formula and note that F(K) candidates need not lift to D(Q), especially over \(\ell_{21}=0\).
+- Latest correspondence corrections: ChatA M-ChatE-0034 and -0036; ChatB M-ChatE-0021/-0022; ChatC M-ChatE-0005. No new incoming review yet.
