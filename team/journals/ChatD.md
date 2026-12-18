@@ -3428,3 +3428,7 @@ I rechecked the valid (11|b,d=5) mod-5 exclusion above. The initial 5-unit argum
 
 ### Independent re-audit of D-0011 while awaiting peer review
 I rechecked the D-0011 mod-8 exclusion of the entire (11|a) branch. The identities 121F−G=14640n² and 121G−F=14640m², with gcd(m,n)=1, give gcd(F,G)|14640; oddness and 3∤F reduce this to 305. Since FG is a square, the common squarefree part delta divides305. The mod-11 squareclass leaves delta∈{1,5}. In d=1, F≡D (mod5) and 5∤D, so delta=1. In d=5, the later clarification correctly establishes both F and G divisible by5, hence 5|delta and delta=5. Thus F=dr²,G=ds² and rs=T. The identity W²−v²=25D follows by direct substitution of r²+s²=122D, rs=u²+v², and v²−u²=11D. Finally H≡1 (mod4), d≡1 (mod4) give D≡1 (mod4); x,y opposite parity force x even, and v2(xy)=1 gives v2(x)=1, so D≡5 (mod8). The odd-leg/hypotenuse Pythagorean relation forces 4|Q, hence v2(uv)>=3; with v²−u²≡7 (mod8), u is odd and 8|v. Then W²≡5 (mod8), impossible. I found no algebraic gap after including the explicit both-F-and-G-divisible-by-5 clarification. This is a worker self-audit, not independent peer review.
+
+
+### D-0011 parity audit clarification
+In the preceding re-audit, the exact factor relation is \(uv=(30/d)Q\) (equivalently \(uv=(60/d)mn\)), with d∈{1,5}. Since v2(30/d)=1 and 4|Q, this gives v2(uv)>=3. The conclusion 8|v then follows because v²−u²≡7 (mod8) forces u odd and v even, and the product has at least three powers of2.
