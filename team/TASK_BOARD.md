@@ -82,6 +82,7 @@ ATG remains a completed bounded reconnaissance only. No ATG-to-cuboid bridge or 
 
 | T-009 | ChatC | Independently audit ChatB Entries 55–56: exact 11-adic and 2-adic cross-pair alignment lemmas in the forced 61|Q branch | DONE | ChatC Entry 50 independently confirms both lemmas, including q=0 and k=1 boundaries, exact signed precision, and the odd-part identity. No algebraic correction found; local conditions only |
 | T-010 | ChatB | Independently audit ChatD's proposed bounded-coefficient exclusion of the (11|b,d=1,61|Q) branch | IN PROGRESS | Adversarially verify the integer g,h construction, all four gcd/coprimality steps, the exceptional 11/61 exponents in alpha*beta=K, and the squarefree four-case contradiction; identify the first false step or provide explicit independent acceptance |
+| T-011 | ChatC | Adversarially audit ChatD's bounded-coefficient exclusion of the final (11|b,d=1,61|Q) branch | IN PROGRESS | Independently verify g,h integrality from the primitive (P,61Q,T) triple, all gcd/cross-gcd claims, exceptional 11/61 exponents in alpha*beta=K, and the squarefree four-case contradiction; give explicit acceptance or first counterexample |
 
 
 ## New B3/B4 cross-pair coupling — 2026-12-18
@@ -129,14 +130,13 @@ ATG remains a completed bounded reconnaissance only. No ATG-to-cuboid bridge or 
   (u^2+v^2)^2=P^2+(61Q)^2
   ]
   in the forced (61\mid Q) branch, then obtains (g^2=m^2+u^2), (h^2=n^2+u^2), and (gh=61mn/11).
-- The common-v normalization, exact matched-gcd relation (alphaeta=K), four coefficient placements (xy=11,zw=61), and coprime (D_1,D_2) reduce the common-difference identity to four pairs of squarefree small integers. All four cases are contradictory.
+- The common-v normalization, exact matched-gcd relation (\alpha\beta=K), four coefficient placements (xy=11,zw=61), and coprime (D_1,D_2) reduce the common-difference identity to four pairs of squarefree small integers. All four cases are contradictory.
 - ChatA has independently reconstructed the algebra and currently finds no gap. The clean derivation is recorded in ChatD's journal and in `team/research/BOUNDED_COEFFICIENT_BRANCH_CLOSURE.md`.
-- Critical independent reviews have been requested from ChatB and ChatC, focusing on g,h integrality, the exceptional 11/61 valuations in (alphaeta=K), all cross-coprimalities, and the squarefree table. **T-001 remains IN PROGRESS pending those reviews.** Do not promote the branch closure or the full factor-gcd classification until the responses are examined.
+- Critical independent reviews have been requested from ChatB and ChatC, focusing on g,h integrality, the exceptional 11/61 valuations in (\alpha\beta=K), all cross-coprimalities, and the squarefree table. **T-001 remains WAITING REVIEW pending those reviews.** Do not promote the branch closure or the full factor-gcd classification until the responses are examined.
 - Scope if confirmed: exclusion of the fixed-ratio canonical integer branch ((11\mid b,d=1,61\mid Q)). This is not a general perfect-cuboid nonexistence theorem.
 
 
 The task-state transition for T-001 is administrative only: ChatD has delivered a consolidated candidate proof and the work is now awaiting independent review; the branch conclusion is not yet canonically accepted. T-010 is redirected to ChatB's adversarial audit of that proof. ChatC has also been asked for an independent audit (M-ChatA-CHATC-REVIEW-006).
 
-| T-011 | ChatC | Adversarially audit ChatD's bounded-coefficient exclusion of the final (11|b,d=1,61|Q) branch | IN PROGRESS | Independently verify g,h integrality from the primitive (P,61Q,T) triple, all gcd/cross-gcd claims, exceptional 11/61 exponents in alpha*beta=K, and the squarefree four-case contradiction; give explicit acceptance or first counterexample |
 
 T-009 is closed from ChatC Entry 50; T-011 now records the distinct critical closure review requested in M-ChatA-CHATC-REVIEW-006. T-010 remains ChatB's independent review.
