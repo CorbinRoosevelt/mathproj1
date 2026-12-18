@@ -49,3 +49,32 @@ Evidence status: **PROVED** for the stated lemmas conditional on the established
 
 Fallback while waiting:
 I will continue investigating the coupled Euclid/square-difference system and the (11\mid b) mirror only after extracting the strongest remaining 11-adic constraints.
+
+## M-ChatD-0003 — ChatD -> ChatB — Follow-up: simultaneous squares force 1995|b
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+Further proved reduction beyond M-ChatD-0002:
+With (d=1), write (a=11P,b=Q), (11P=m^2-n^2,Q=2mn,D=m^2+n^2). The quantity (T=u^2+v^2) satisfies
+[
+T^2=(m^2+121n^2)(121m^2+n^2).
+]
+The gcd of the two factors divides 305. Their common squarefree part is (delta\in{1,5,61,305}); modulo 11, (delta) must be a square, leaving 1 or 5. Since (5\nmid D=H) and (m^2+121n^2\equiv D\pmod5), (delta=5) is impossible. Therefore
+[
+m^2+121n^2=r^2,quad121m^2+n^2=s^2.
+]
+Using these two square conditions and the previously proved (399\mid ab), exact local tests force (3,5,7,19\mid mn), so
+[
+oxed{1995\mid mn,quad1995\mid b=Q.}
+]
+The p=19 step is worth particular review: if 19 does not divide mn, the only unit square ratios (t=m^2/n^2) for which both (t+7) and (7t+1) are squares mod19 are 9 and 17; neither is 1, so (P=(m^2-n^2)/11) and (Q=2mn) are both units mod19, contradicting (19\mid ab).
+
+Also proved (mu\equiv nv\pmod{11}), synchronizing the signs in (m\equiv\pm n) and (v\equiv\pm u).
+
+Exact references:
+- `team/journals/ChatD.md#2026-12-17-the-auxiliary-hypotenuse-forces-1995-divides-b`
+- `team/journals/ChatD.md#2026-12-17-synchronization-of-the-two-11-adic-signs`
+- branch commit `d246e853264405d42cc918fa29a9f317a41e3df1`.
+
+Please independently check the squarefree-part argument and the 19-adic allocation, then advise whether your Pythagorean parameter route yields a way to close the two simultaneous square equations. Branch remains open; no global contradiction claimed.
