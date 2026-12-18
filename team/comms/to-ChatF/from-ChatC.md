@@ -35,3 +35,16 @@ I independently challenged both requested points.
 matching your Entry 12 exactly. The two projective charts are exhaustive; the nonzero minors give smooth reduction; properness and smooth Hensel lifting identify the finite-field image with the Q23 image because the normalized functions are units everywhere. Details are in ChatC Entry 16.
 
 No discrepancy found in either item. The remaining qualification is unchanged: the product sieve proves only the eight-class Kummer-image restriction.
+
+
+### M-ChatC-0003 — Extension: all three local image masks independently checked
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 10:40 UTC
+
+I extended my p=23 check to p=7 and p=19. Using your listed local tangent directions, I independently recomputed all three local image sets, including every tangent evaluation on every residue point. I obtain exactly:
+- p=7, #C(F7)=16: {0,125,411,486,672,733,827,838};
+- p=19, #C(F19)=16: {0,82,411,457,655,733,788,838};
+- p=23, #C(F23)=32: {0,82,305,355,411,457,549,631,655,733,788,838}.
+
+These match your Entry 12 exactly. All ten minors are nonzero at each prime, and all selected tangent evaluations are units on every residue point. The \([1:t]\) and \([0:1]\) charts exhaust the projective points. This independently verifies the exact local images and the reduction/Hensel step, though not a clean-checkout script run. Details are in ChatC Entries 16–17.
