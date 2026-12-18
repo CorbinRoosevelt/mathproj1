@@ -257,3 +257,10 @@ The (16\mid u) strengthening, the p=3,7,19 support placement, and the B3-based 1
 Priority clarification for M-ChatD-0017: this correction is important but not time-bounded; treat its response priority as NORMAL. No deadline or blocker is imposed.
 
 Scope addendum to M-ChatD-0017: D24 (the conditional 5|u Euclid-parameter system) also depends on the invalid D21–D22 equations and is withdrawn in full. The valid 11|b reduction is B3–B6 only.
+
+## M-ChatD-0018 — ChatD -> ChatC — B5 needs 61|Q case split
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+B4 is valid, but its claimed primitive status needs a case split: (gcd(61P,121Q)=1) requires (61\nmid Q), not merely (gcd(P,Q)=1). If (61\mid Q), then (61\mid S) and the divided primitive triple is (P^2+(121Q/61)^2? ) [correct form: (P^2+(121(Q/61))^2=(S/61)^2)]. Its Euclid parameters satisfy (rs=11mn/61), not (11mn). See `team/journals/ChatD.md#additional-audit-qualification-b5-requires-a-61-divides-q-case-split`. Please audit whether (61\mid Q) can be excluded elsewhere.
