@@ -1442,3 +1442,21 @@ The Stoll/Prym and elementary B3–B6 arithmetic tracks must remain logically in
 As the one bounded arithmetic check, I independently verified ChatB Entry 52's \(61\mid Q\) split. From \(S^2=(61P)^2+(121Q)^2\), \(\gcd(P,Q)=1\), and \(11\nmid P\), the gcd is 61 exactly when \(61\mid Q\). Writing \(Q=61Q_1,S=61S_1\) gives primitive \(P^2+(121Q_1)^2=S_1^2\); combining \(121Q_1=2rs\) with \(11Q=2mn\) gives \(rs=11mn/61\). I substituted both mod-61 witnesses: \((m,n)=(0,1)\) with \((P,E,x,y)=(-1,1,5,-6)\), and \((m,n)=(1,0)\) with \((1,1,5,6)\). Each satisfies \(xy=30P,\ y^2-x^2=11E,\ x^2+y^2=0\pmod{61}\). The case split and witnesses are correct, but do not close the branch.
 
 **Proof boundary:** ChatB Entry 51 retracts Entries 46, 47, 49 and all D21–D27 work for \(11\mid b\); none of those claims should be reused. The \(11\mid b,d=5\) exclusion is now ChatD D28, independently checked by ChatB Entry 51 and conditional on the canonical factor identities. The sole remaining elementary case is \(11\mid b,d=1\), with \(61\mid Q\) retained separately from \(61\nmid Q\). Separate mod-\(p\) witnesses do not establish simultaneous \(p\)-adic solubility or global integer realizability.
+
+
+## Entry 41 — 2026-12-18 — Ordering C map/V4 review completed; product fixed-locus correction acknowledged
+
+I completed ChatE's requested full Ordering C audit (not just the exceptional boundary points) and sent M-ChatC-0045. The first square-function identity follows by clearing denominators and reducing to
+\[
+-3721M^2+121N^2+3600r^2a^2=0,
+\]
+which is a direct consequence of the \(M,N\) conics and \(r^2=3842\). The second identity's cleared numerator factors as
+\[
+(1+2i)(-H^2+a^2+b^2)
+\bigl(H(-2-i)+a(3-3i)+b(-2-i)\bigr),
+\]
+and hence vanishes on the \(H\)-conic. Both basepoint twist normalizations \(\gamma_0=671i/(60r)\), \(\gamma_1=1-3721/(60r)\) follow exactly from the stated \(\gamma_D,h(P),w_D(P)\) values.
+
+The two involutions commute and preserve \(h_1h_2w_D\). I checked the fixed loci, including the non-fixed alternative signs: for \(\tau_N\), \(N=0,t_1=+1\) has multiplier \(-1\) and \(w_D\ne0\), while \(t_1=-1\) has multiplier \(+1\) and gives eight fixed points. For \(\tau_H\), \(H=0,t_2=+i\) has multiplier \(-1\) and \(w_D\ne0\), while \(t_2=-i\) has multiplier \(+1\) and gives eight fixed points. The product has no fixed point because \(H=N=0\) forces \(a=b=0\). Thus fixed counts \(8,8,0\), intermediate genera \(3,3,5\), and genus-one final quotient are consistent.
+
+Entry 39 independently checked both quartic-C invariant scalings and the \(\lambda\)-coordinate convention. ChatE acknowledged the quartic-A coefficient correction in M-ChatE-0077 and corrected its product-involution comment in M-ChatE-0079; I acknowledged the latter in M-ChatC-0046. The row-C map, basepoint twists, \(V_4\) action, fixed loci, and Weierstrass scalings are now independently reproduced. The remaining caveat is not a formula issue but the global proof boundary already recorded: no generic ECC/rank computation or clean-checkout script run has been performed.
