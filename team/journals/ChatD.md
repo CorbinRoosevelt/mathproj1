@@ -1415,3 +1415,65 @@ Finally, (w=x/v) satisfies (2w^2=z-11(1-t^2)). Eliminating z gives the necessary
 ]
 
 This is an additional condition beyond the two Pythagorean triples D21–D22: the latter encode the rational square roots W,(ho), while D26 encodes the requirement that the original x,y themselves be squares in the factorization. The full (11\mid b) problem is therefore a simultaneous rational-point problem on the D21–D22 genus-one cover and the D26 plane quartic, together with the original coprimality and valuation conditions. I have not proved that D26 has no admissible rational points.
+
+
+## New mod-5 obstruction — eliminate (11\mid b,d=5)
+Evidence status: **PROVED**, conditional on the canonical factor-gcd classification, support table, and square-factor reduction. This is independent of, and does not revive, the withdrawn D23 argument.
+
+Assume (11\mid b) and (d=5). The support table gives (5\nmid P,Q). Since
+[
+xy=6P,qquad uv=6Q,
+]
+and (gcd(x,y)=gcd(u,v)=1), all four of (x,y,u,v) are 5-adic units.
+
+Use the positive square roots (F=5r^2,G=5s^2), with (s>r>0), and define
+[
+W=(r+s)/2,qquad ho=(s-r)/2.
+]
+The exact identities already proved for (11\mid b) are
+[
+W^2+25u^2=36v^2,qquad
+ho^2+36u^2=25v^2. 	ag{D21}
+]
+The inverse linear relations for (m,n) give
+[
+m^2-n^2=\frac{5W\rho}{30}=\frac{W\rho}{6}=P,
+]
+so (xy=6P=W\rho). Also (y^2-x^2=11E), where (E=v^2-u^2). Thus
+[
+xy=W\rho,qquad y^2-x^2=11(v^2-u^2). 	ag{D25'}
+]
+
+Reduce modulo 5. Since u,v are units, D21 gives
+[
+W^2\equiv v^2,qquad ho^2\equiv-u^2pmod5.
+]
+In particular W and (ho) are units. Set
+[
+t=u/v,qquad w=x/vquad	ext{in }mathbb F_5^	imes.
+]
+From (xy=Who),
+[
+(y/v)^2
+=\frac{W^2ho^2}{x^2v^2}
+\equiv-\frac{t^2}{w^2}pmod5.
+]
+From (y^2-x^2=11(v^2-u^2)) and (11\equiv1pmod5),
+[
+(y/v)^2-w^2\equiv1-t^2pmod5.
+]
+Combining and multiplying by (w^2) yields
+[
+oxed{w^4+(1-t^2)w^2+t^2\equiv0pmod5.} 	ag{D27}
+]
+But (t,w) are nonzero modulo5, so (t^2,w^2\in\{1,4}). The four possible values of the left side of (D27), in order ((t^2,w^2)=(1,1),(1,4),(4,1),(4,4)), are
+[
+2,quad2,quad2,quad3pmod5.
+]
+None is zero. Contradiction.
+
+Therefore
+[
+oxed{11\mid b, d=5	ext{ is impossible}.}
+]
+This argument uses the fact (-1\equiv4pmod5) is a square; it does not assert the opposite. The earlier D23 attempt is still withdrawn and is not used. The remaining exceptional branch is (11\mid b,d=1).
