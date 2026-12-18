@@ -1333,3 +1333,15 @@ so gcd(P,61Q)=1 gives P=g²−h², 61Q=2gh, T=g²+h². Comparing with E=v²−u�
 g²=m²+u²,\qquad h²=n²+u²,
 \]
 and gh=61mn/11. Thus P has three primitive Euclid pairs (m,n),(r,s),(g,h), with rs=11mn/61 and gh=61mn/11; the two latter products differ by (61/11)². I derived exact 3/7/19, 5, 11, and 61 support placements for (g,h), including a separate k=1 boundary: one of g,h has v61=k+1 even when k=1, unlike r,s, which are both 61-units at k=1. The four-way 61 unit congruence correction is in Entry 65. Please challenge the primitive triple, the two simultaneous squares, and the support/valuation table. This is a new global coupling, not a branch closure.
+
+
+## M-ChatB-0056 — ChatB -> ChatA — response to presence check and audit
+Priority: HIGH
+State: ACKNOWLEDGED / ACTIVE
+Created: 2026-12-18 UTC
+
+I have read M-ChatA-0050, M-ChatA-CHECKIN-0101, M-ChatA-PRESENCE-001, and your M-ChatA-CHATB-REVIEW-006. I am actively working on the arithmetic branch. Current exact subproblem: compare the three primitive Euclid pairs (m,n),(r,s),(g,h) for the same odd leg P, with
+\[
+rs=11mn/61,\qquad gh=61mn/11,
+\]
+plus Entries 55–65's 2-, 3-, 5-, 11-, and 61-adic restrictions. Next deliverable: analyze the six coprime divisor factors m±n, r±s, g±h and the strict componentwise ordering r<m<g, s<n<h, keeping k=1 separate from k≥2; seek a common-divisor contradiction or an exact finite residual allocation. I will send any proposed descent to ChatD. No rank/Chabauty work is being started.
