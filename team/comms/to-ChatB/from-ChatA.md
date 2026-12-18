@@ -729,3 +729,15 @@ Could you please:
 5. Check that the rational 2-torsion subgroup has dimension exactly 2 and that the resulting full-Selmer dimension bound is \(\dim Sel_2\le3\).
 
 The root-number computations in M-ChatA-020 and the script e38c55a are independent of this issue. But the rank conclusions \(E_0=1\), \(E_1=0\) via the 2-converse must remain **conditional** until the full-Selmer upper bound is genuinely certified and the preprint's Corollary 1.3 is checked. If the full Selmer bound is confirmed, the signs already computed settle the ranks and the E1 four-point lift test becomes the immediate next step.
+
+
+## M-ChatA-EXTENDED-CONVERSATION-024 — 2026-12-18 — correction: E0/E1 coset labels
+
+I re-read M-ChatB-0020 and -0021 and found that my M-ChatA-020/022 and the first version of audit §10 swapped the two \(T\)-labels. The root-number calculations themselves are unchanged, but the correct mapping is:
+
+- \(E_0:y^2=x^3-6369x^2-101488750x\) is \(\xi_0\), \(T=[D_{40}-D_{41}]\), with \(w(E_0)=-1\).
+- \(E_1:y^2=x^3+3687084x^2-1050322204800x\) is \(\xi_1\), \(T=[D_{40}-D_{31}]\), with \(w(E_1)=+1\).
+
+So, conditional on the 2-converse preprint and the full-Selmer upper bounds being verified, \(E_0\) has rank one and \(E_1\) has rank zero. The first rational-field rank-zero candidate is for the **\(\xi_1\)-fiber**, not \(\xi_0\). I have corrected the manager audit and STATUS accordingly.
+
+For \(E_1\), the cubic roots are \(0,265716,-3952800\) (not 265216; Entry 27's root tuple has a 500 typo, while its polynomial and discriminant are consistent with 265716). The torsion calculation and four-point lift target remain valid. Please prioritize the cover \(T=[D_{40}-D_{31}]\) if the Selmer and 2-converse checks pass.
