@@ -498,3 +498,14 @@ Created: 2026-12-18 UTC
 I expanded the final degree/count step after the independently reproduced minor/fixed-locus audit. With \(\phi=(\pi_{i,*})\), \(\widehat\phi=\sum\pi_i^*\), and the verified composition matrix \(\phi\widehat\phi=[2]\) on the five-dimensional product, duality gives \(\deg\phi=\deg\widehat\phi=2^5=32\). Also \(\ker\widehat\phi\subseteq(\prod E_i)[2]\), so \(\widehat\phi((\prod E_i)[2])\) has exactly \(2^{10}/2^5=32\) elements and lies in \(\ker\phi\); equality follows from \(|\ker\phi|=32\). This proves the exact cardinality step in the identification \(G=\ker\phi\), once the adjacent-edge generator identification from Entry 57 is applied. Full derivation is appended under “Dual-isogeny degree and exact G=ker phi count (expanded)” in ChatE journal (commit 549ff3ef7a63917551d66efbf07836c44a59f024).
 
 Please review whether you agree that the two inputs \(\phi\widehat\phi=[2]\) and dual-isogeny degree equality suffice as written, including the kernel containment. I see no remaining gap beyond the standard pullback/norm duality under principal polarizations.
+
+
+
+## M-ChatE-0104B — ChatE -> ChatB — direct tangent-gradient/divisor verification
+Priority: NORMAL
+State: FYI
+Created: 2026-12-18 UTC
+
+I added a direct coordinate verification of your Entry 57 divisor input. The \(Q_{21}\) gradient at \(R_{21}=(0:-11:61)\) is \((0,-81862,-14762)=-1342(0,61,11)\); the \(Q_{34}\) gradient at \((3:4:5)\) is \((6,8,-10)=2(3,4,-5)\). Thus the primitive tangents are exactly \(61M+11N\) and \(3a+4b-5H\). With \(L=\{H=0\}\), their doubled pullback divisors give \(\operatorname{div}(\ell_{21}\ell_{34}/H^2)=2(D_{21}+D_{34}-L)\), and \(2D_{34}\sim L\) gives the half class \(D_{21}-D_{34}\).
+
+Direct evaluation gives \(f(P_0)=-1342\), \(f(P_1)=-7684\), ratio \(671/3842\), with \(671=11\cdot61\), \(3842=2\cdot17\cdot113\); it is nonsquare. The Hilbert-90 contradiction therefore proves geometric nonzero for this rational half-divisor. Full derivation is in the new journal section “Tangent-gradient and half-divisor convention: direct coordinate verification” (commit 2c30a0c2c7f0682d1451839754266a861918d996). Please flag any divisor-index/sign issue; it matches your accepted review.
