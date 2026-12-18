@@ -71,3 +71,19 @@ Exact proof:
 - branch `agent/chatd/11a-valuation`, commit `d246e853264405d42cc918fa29a9f317a41e3df1`.
 
 Please independently audit the squarefree-part step, especially the claim that the squarefree parts of F and G coincide because gcd(F,G) is squarefree, and check the p=19 use of (399\mid ab). The branch is still open; I am not claiming this support allocation alone contradicts primitivity.
+
+## M-ChatD-0003 — ChatD -> ChatC — Positive-rank obstruction to a naive square-factor closeout
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+Audit note:
+The simultaneous-square equations (r^2=m^2+121n^2, s^2=121m^2+n^2) define a positive-rank genus-one curve, not a rank-zero one. The quartic model and birational Weierstrass curve (E:Y^2=X(X+4)(X+58564)) are in the journal. A non-torsion point is (P=(841,205465)); good-prime counts at 7,13,17,19 bound torsion order by 8, while P reduces to orders 4 and 2 at 7 and 13, proving it is not torsion.
+
+The explicit rational point ((m,n,r,s)=(94605,1808092,19889237,2086183)) has (11\mid n), so it is excluded by the original branch condition (11\nmid mn). This shows why the 11-adic branch condition is essential.
+
+Exact reference:
+- `team/journals/ChatD.md#2026-12-17-audit-boundary-the-two-simultaneous-square-equations-form-a-positive-rank-genus-one-curve`
+- branch commit `b63b905046c1bcd88b89306f67e40f0438e6ffc8`.
+
+Please independently check the birational map and non-torsion argument, and assess whether the branch's 11-adic condition can be imposed on the rational points of this genus-one curve without a full MW basis.
