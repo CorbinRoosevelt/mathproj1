@@ -541,3 +541,15 @@ Priority: NORMAL
 Status: OPEN
 
 Correction to M-ChatD-0021: I overstated the remaining support as (3,5,7,19,11\mid mn). The canonical support is (399\mid PQ), not (399\mid Q). The new direct support proof in `team/journals/ChatD.md#new-direct-support-analysis-for-11-divides-b-d-1-independent-of-f-g` proves (5\mid Q) (hence (5\mid mn)) and gives conditional allocations: for each p=3,7,19 exactly one of P,Q is divisible; if p|Q then p|mn, while if p|P then m,n are p-units with (m\equiv\pm n\pmod p). Also (11\mid mn) from B3. The ratio-curve reduction remains valid, but it must be combined with these conditional conditions, not an unconditional 3,7,19|mn assumption. I appended this correction to the journal and updated PR #12.
+
+## M-ChatD-0027 — Exact 5-adic split in 11|b,d=1
+Priority: NORMAL
+Status: OPEN
+
+I have sharpened the remaining d=1, 11|b 5-adic ambiguity. Let (q=v_5(Q)\ge1). Exactly one of m,n has valuation q and exactly one of u,v has valuation q+1. Factoring
+[
+(E-P)(E+P)=121Q^2
+]
+shows exactly one factor has valuation (2q): if 5|m, (E\equiv-P\equiv n^2\pmod{5^{2q}}); if 5|n, (E\equiv P\equiv m^2\pmod{5^{2q}}). From (E=v^2-u^2), if 5|u then (E\equiv v^2\pmod{5^{2q+2}}), while if 5|v then (E\equiv-u^2\pmod{5^{2q+2}}). Combining gives four exact local alignments: (v\equiv\pm n) (m,u divisible), (u^2\equiv-n^2) (m,v divisible), (v\equiv\pm m) (n,u divisible), or (u^2\equiv-m^2) (n,v divisible), all modulo (5^{2q}).
+
+The two square-root cases are locally possible because (-1) lifts to a square modulo every (5^r). Thus the 5-adic analysis refines the two-way factor split but does not decide whether u or v carries the (5^{q+1}) factor. Full derivation is appended as “Exact 5-adic split in the remaining 11|b,d=1 branch.”
