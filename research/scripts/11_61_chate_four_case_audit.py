@@ -8,7 +8,6 @@ It uses only the Python standard library.
 """
 from __future__ import annotations
 
-from math import isqrt
 
 
 PLACEMENTS: tuple[tuple[int, int, int, int], ...] = (
