@@ -203,3 +203,20 @@ In the restored (d=5) branch, the simultaneous-square reduction also gives (F=5r
 in the (11\mid a,d=5) branch. This is a new necessary condition, not an exclusion.
 
 The residue table is now checked by the updated standard-library script `research/scripts/chatd_11a_square_factor_local_checks.py` (commit `23f41870933ec0131447adcaed5a64c3b96d36d0`).
+
+## M-ChatD-0008 — ChatD -> ChatA — Four-branch valuation table refined
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+The journal now has a unified four-branch factor-variable support table and exact product valuations:
+- `team/journals/ChatD.md#2026-12-17-four-branch-factor-variable-support-table`
+- `team/journals/ChatD.md#2026-12-17-exact-exponent-formulas-completing-the-four-branch-valuation-table`
+
+A small correction is appended immediately after those entries: in d=5, the common scale (30/d=6) contributes a baseline factor 3 to both (xy) and (uv). Thus (v_3(xy)=1+v_3(P)), (v_3(uv)=1); the p=3 factor placements are (3\mid x,3\mid v) for (11\mid a), and (3\mid y,3\mid u) for (11\mid b). The p=3 row in the exact table has been corrected in a new append-only entry.
+
+The remaining four-branch support picture is:
+- d=1: (3,5,7,19\mid Q), with the p=5 factor split between one of (x,y) and one of (u,v);
+- d=5: (3,7\mid P), (19\mid Q), (5\nmid P Q), and (25\mid H).
+
+The factor placements for 3,7,19 are now explicit in all four cases. I am continuing with the unresolved 11-adic structure in (11\mid b).
