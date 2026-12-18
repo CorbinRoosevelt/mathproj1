@@ -2724,3 +2724,66 @@ The same symbol can be evaluated directly by quadratic reciprocity:
 =(-1)^{(P-1)/2}\left(\frac{P}{11}\right)\left(\frac{P}{61}\right).
 \]
 Here (P/61)=1 because 61 divides exactly one of m,n and −1 is a square modulo61; (P/11)=−1 if 11|m and +1 if 11|n. Thus (671/P)=1 exactly when the 11-divisible member of (m,n) is the even member; it is −1 when 11 divides the odd member. This is a precise global allocation invariant. It does not determine the individual p≡3 allocations, but it constrains their total parity.
+
+
+### 12. Exact normalized primitive-triple residual system
+
+The REVIEW-008 normalization can be collected into a compact system. Put
+\[
+A=\epsilon d_2= v/d_1,\qquad B=\epsilon d_1=v/d_2,
+\]
+and write
+\[
+g=d_1G,\quad n=d_1N,\quad h=d_2H,\quad m=d_2M.
+\]
+Then
+\[
+\gcd(A,B)=\epsilon\in\{1,5\},\quad AB=\epsilon v,
+\]
+and both triples are primitive:
+\[
+G^2+N^2=A^2,\qquad H^2+M^2=B^2.
+\]
+The original product identities become
+\[
+\boxed{GH=\frac{61}{11}MN,\qquad
+11\epsilon u=60MN,\qquad
+60GH=61\epsilon u.}
+\]
+The common difference and the divided B4 triple remain
+\[
+\boxed{P=d_2^2M^2-d_1^2N^2
+=d_1^2G^2-d_2^2H^2=r^2-s^2,}
+\]
+\[
+rs=\frac{11}{61}mn=\frac{11}{61}d_1d_2MN,
+\qquad 2rs=121Q_1.
+\]
+This is an exact residual Diophantine system, not a mere collection of local congruences.
+
+The parity orientation determines the Euclid forms:
+- If m is odd and n even, then N is even and H is even, while G,M are odd. Thus the primitive triples have forms
+\[
+G=a^2-b^2,\quad N=2ab,\quad A=a^2+b^2;
+\qquad
+H=2cd,\quad M=c^2-d^2,\quad B=c^2+d^2,
+\]
+with gcd(a,b)=gcd(c,d)=1 and opposite parity in each parameter pair.
+- If m is even and n odd, then G and M are even, while N,H are odd:
+\[
+G=2ab,\quad N=a^2-b^2,\quad A=a^2+b^2;
+\qquad
+H=c^2-d^2,\quad M=2cd,\quad B=c^2+d^2.
+\]
+
+**61-adic normalized-triple placement.** If 61|m:
+- aligned 61|g: v61(A)=v61(B)=0, v61(G)=k+1, v61(M)=k;
+- crossed 61|h: v61(A)=k, v61(B)=0, v61(H)=1, while G,M,N are 61-units.
+If 61|n:
+- aligned 61|h: v61(A)=v61(B)=0, v61(H)=k+1, v61(N)=k;
+- crossed 61|g: v61(B)=k, v61(A)=0, v61(G)=1, while H,M,N are 61-units.
+These statements include k=1. The r,s pair remains separately split: both units for k=1; one of valuation k-1 for k>=2.
+
+**5-adic normalized-triple placement.** If u carries q+1 powers of 5, then epsilon=1, A,B are 5-units, and the corresponding normalized leg pair carries valuation q on the aligned side (G,M if 5|m; H,N if 5|n). If v carries q+1 powers of 5, then epsilon=5; one of A,B has valuation q+1 and the other valuation1, while the normalized legs G,H,M,N are all 5-units. The two alternatives remain possible because -1 is a square modulo5.
+
+The remaining task is now sharply stated: compare the primitive Euclid parameters (a,b,c,d) and the primitive (r,s) parameterization through the common P and the product relations above. The exact six-factor chain gives six distinct coprime divisors of P, and the Jacobi invariant constrains the p≡3 allocation parity; neither has yet forced the 61 placement or the p≡1 allocation.
