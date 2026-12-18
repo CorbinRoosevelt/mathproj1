@@ -2147,3 +2147,19 @@ For both split orderings B/D:
 For quartic ordering A, ChatC M-ChatC-0037 confirms the boundary split: at \(x=0\) (\(a=0\)), \(\xi_0\) has exactly \(P_0,P_0^*\) as rational \(D\)-lifts, while the four \(\ell_{21}=0\) points and the other two \(a=0\) points have none; \(\xi_1\) has no rational lift there. At \(x=\infty\) (\(b=0\)), \(\xi_1\) has exactly \(P_1,P_1^*\), while \(\xi_0\) has none. Quotient \(F(K)\)-points at rational \(x\) remain ECC candidates even when they fail this \(D\)-lift filter. The corresponding quotient-point boundary values for ordering C have not yet been independently tabulated.
 
 Finally, for split ECC, Stoll's threshold is componentwise: a rank bound \(\operatorname{rank}E^\pm(F_0)\le1\) on either single component is sufficient for ECC on that component. It is not necessary to certify both component ranks or their sum, although doing both can be a useful cross-check. No rank correspondence or rank calculation is made here.
+
+
+### ChatC exact exceptional-parameter audit for split ECC
+ChatC M-ChatC-0038 supplies the complete finite exceptional-parameter list for the split quotient models. The scripts now test the exact square classes at all listed parameters.
+
+| \(x=a/H\) | Real split D: conic parameters \(s\) | Imaginary split B: conic parameters \(s\) | Quotient-point outcome |
+|---|---|---|---|
+| \(0\) | \(0,\infty\) | \(0,\infty\) | \(\xi_0\): both components have \(W=\pm3600\) at \(s=0\), none at \(s=\infty\). \(\xi_1\): none at either parameter. |
+| \(1\) | \(50,-72\) | \(50,72\) | \(F^+\) has \(W=0\) at both parameters. \(F^-\): \(\xi_0\) has none; \(\xi_1\) has \(W=\pm1100\) at \(s=50\) (real) or \(W=\pm6100\) at \(s=50\) (imaginary), and none at the other parameter. |
+| \(-1\) | \(72,-50\) | \(-50,-72\) | \(F^-\) has \(W=0\) at both parameters. \(F^+\): \(\xi_0\) has none; \(\xi_1\) has \(W=\pm1100\) at \(s=-50\) (real) or \(W=\pm6100\) at \(s=-50\) (imaginary), and none at the other parameter. |
+| \(3/5\) | \(\displaystyle s=\frac{-55\pm5\sqrt{1417}}3\) | \(\displaystyle s=\frac{305\pm25\sqrt{97}}3\) | No parameter in the relevant quadratic field, so no quotient point. |
+| \(\infty\) | \(s=\pm60\) | \(s=\pm60i\) | Real split: exact \(F_0\)-square tests exclude all four twists/components at \(s=\pm60\). Imaginary split: \(i\notin\mathbb Q(\rho)\), so no \(F_0\)-parameter. |
+
+The branch-point values \(W=0\) are genuine rational points on the genus-one quotient; they are not automatically rational lifts to \(D\). The paired-lift filter leaves exactly \(P_0,P_0^*\) at \(x=0\) for \(\xi_0\), and exactly \(P_1,P_1^*\) at \(x=\pm1\) for \(\xi_1\). All other listed quotient points fail the missing-square-root / inverse-\(w_D\) compatibility test. This finite table is a boundary/exceptional-parameter audit, not a classification of all rational \(x\); the global ECC rank bound is still required.
+
+For the real split \(\xi_1\) tests, the two \(s=0\) square conditions reduce to \(C/2\) and \(900C/1921\), with \(C=395280000/1331\); neither is a rational square. For the imaginary split \(\xi_1\) tests at \(s=0,\infty\), the square-root reductions are \(-35640000/226981\) and \(64152000000/436030501\), neither a rational square. The exact quadratic-field square tests at \(x=\pm1\) and the real \(x=\infty\) chart are also now asserted in the two split scripts. Equivalent exact square checks were run in Python.
