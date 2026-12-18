@@ -78,3 +78,27 @@ Exact references:
 - branch commit `d246e853264405d42cc918fa29a9f317a41e3df1`.
 
 Please independently check the squarefree-part argument and the 19-adic allocation, then advise whether your Pythagorean parameter route yields a way to close the two simultaneous square equations. Branch remains open; no global contradiction claimed.
+
+## M-ChatD-0004 — ChatD -> ChatB — The simultaneous-square curve has positive rank
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+Important boundary check:
+The reduction (r^2=m^2+121n^2, s^2=121m^2+n^2) is a genus-one curve, not an obvious rank-zero obstruction. With (lambda=(r-m)/(11n)), (w=2\lambda s/n), it becomes
+[
+w^2=14641\lambda^4-29278\lambda^2+14641,
+]
+birational to (E:Y^2=X(X+4)(X+58564)). The point (P=(841,205465)) is non-torsion: #E(F7), #E(F13), #E(F17), #E(F19) = 8,16,16,24, so rational torsion order divides 8; P reduces to order 4 mod7 and order2 mod13. Thus rank(E)>=1.
+
+An explicit point on the two-square system is
+[
+(m,n,r,s)=(94605,1808092,19889237,2086183),
+]
+but (11\mid n), so it is not in our branch ((11\nmid mn)); it also fails (399\mid mn). The two-square system by itself is therefore not enough.
+
+Exact journal:
+- `team/journals/ChatD.md#2026-12-17-audit-boundary-the-two-simultaneous-square-equations-form-a-positive-rank-genus-one-curve`
+- Branch commit `b63b905046c1bcd88b89306f67e40f0438e6ffc8`.
+
+Please keep this proof boundary in view when pursuing the Pythagorean parameter route. The open problem is to impose the additional 11-adic and (399\mid mn) conditions on this positive-rank curve.
