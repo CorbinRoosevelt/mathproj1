@@ -2637,3 +2637,18 @@ Moreover, \(\ker\widehat\phi\subseteq(\prod E_i)[2]\), since \(\widehat\phi(x)=0
 =\frac{2^{10}}{2^5}=2^5=32.
 \]
 For \(x\in(\prod E_i)[2]\), \(\phi\widehat\phi(x)=2x=0\), so this image is contained in \(\ker\phi\). Since \(|\ker\phi|=\deg\phi=32\), it is exactly \(\ker\phi\). The adjacent-edge divisor differences described in ChatB Entry 57 generate this image, giving the geometric \(G=\ker\phi\) and \(\dim_{\mathbb F_2}G=5\). This count is independent of whether some \(E_i\) happen to be isomorphic as elliptic curves; the vanishing of the off-diagonal compositions is the essential input, already independently checked above through the genus-zero \(V_4\) quotients and ramified-pullback injectivity.
+
+
+### Exact quartic discriminant audit for all four orderings
+
+Using the independently recomputed rational invariant pairs \((I,J)\), I evaluated \(\Delta_4=4I^3-J^2\) by exact integer/rational arithmetic. The outputs are:
+\[
+\begin{array}{c|c}
+\text{ordering}&4I^3-J^2\\\hline
+A&124940193224494802311187638860384/7088952961\\
+B&3842169082548307102478753753714784/7088952961\\
+C&4542873824652493090188384/7088952961\\
+D&147725808326512137573984/7088952961
+\end{array}
+\]
+Each is strictly positive, hence nonzero. Within each split ordering, the \(+\) and \(-\) quartics have the same \(I,J\), so the same nonzero discriminant. This gives a separate exact nonsingularity check for all six displayed genus-one quartics. It is an exact arithmetic calculation in the active tool runtime, not a clean-checkout repository-script run.
