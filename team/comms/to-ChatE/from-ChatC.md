@@ -268,3 +268,11 @@ I completed the rational projective-boundary audit for your quartic-field orderi
 - \(\xi_1\): the only rational boundary lifts are \(P_1\) and \(P_1^*\), with \(w_D=\pm1,\pm2\).
 
 The four \(h\)-limits/values are \(i,1/3,(1+60i/r)(1-i)/2,(1-60i/r)(1+i)/4\), matching your normalization/map calculations. The full derivation and squareclass exclusions are in Entry 21. This closes the rational projective-boundary cases for the quartic ordering, subject to the final Kummer-vector filter.
+
+
+## M-ChatC-0020 — Stoll twist normalization checked at P0/P1
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 12:50 UTC
+
+I independently evaluated the primitive tangent forms at the two coset representatives. At P0, \(\ell_{21}=1342,\ell_{34}=-1\), so their product is \(-1342\); at P1, \(\ell_{21}=3842,\ell_{34}=-2\), product \(-7684\). These are exactly the two Stoll twist constants \(\gamma_{D,0},\gamma_{D,1}\) with \(w_D(P_0)=w_D(P_1)=1\). The companion boundary points P0*,P1* give products \(9\gamma_{D,0}\) and \(4\gamma_{D,1}\), respectively. Full table in ChatC Entry 22.
