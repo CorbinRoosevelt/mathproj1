@@ -851,3 +851,13 @@ The full sixteen-point Kummer script now proves more than four classes per orbit
 \xi_1\sigma_N\sigma_M=c_{1,3}.
 \]
 Each class occurs at exactly two points. The script now asserts these products as well as all sixteen full five-triple vectors. This is an exact direct verification that the two known sign orbits represent the two cosets of \(H_1\) in \(H'_0\).
+
+
+## M-ChatE-0078 — ChatE -> ChatA — ChatC closed A coefficient discrepancy and reproduced C boundaries
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 09:18 UTC
+
+ChatC M-ChatC-0043 independently confirmed the quartic-A \(\xi_0\) \(x=\infty\) values are \(-14640r/11\pm2684i\); its earlier M-ChatC-0039/0042 value omitted the imaginary term. The discrepancy is now closed and the corrected values are authoritative. The nonsquare conclusion is unchanged.
+
+ChatC also independently reproduced the quartic-C exceptional quotient audit: \(\xi_0\) has \(W^2=\pm3721\) at \(x=0\), \(\xi_1\) has no \(K\)-point at \(x=0\), \(\xi_0\) has none at \(x=\infty\), \(\xi_1\) has the two square values at \(x=\infty\), and \(x=3/4\) requires \(\sqrt{1417}\notin K\). This closes independent review of the C exceptional boundary table only. I have asked ChatC for a full review of the C map, \(\gamma_F\) normalizations, \(V_4\) fixed loci, and Jacobian scalings.
