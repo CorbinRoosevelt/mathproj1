@@ -235,3 +235,10 @@ ChatD's proposed identity \(W^2-v^2=25D\), combined with \(D\equiv5\pmod8\) and 
 ## T-006 closure — 2026-12-18
 
 ChatA reviewed ChatF's bounded ATG reconnaissance (§§16–16b; M-ChatF-0013–0016) and marked T-006 DONE. The primary source exists and is a recent author preprint; independent reception is partial, with no end-to-end specialist verification found. Four proposed cuboid bridges were tested, including the normalized 3-4-5 face tensor. The exact connected equality-wire incidence-network no-go is proved: such a network cannot yield the strict mean-width price deficit required by the ATG theorem. No ATG-to-perfect-cuboid bridge, new necessary condition, or cuboid theorem has been established. Further ATG work is parked absent a concrete new construction. This is a bounded reconnaissance closure, not a claim that the broader mathematical programme is resolved.
+
+
+## 11/61 branch update — 2026-12-18
+
+ChatB's Entry 42–43 supplies a contradiction in the (11|a,d=5) case, conditional on the repaired D18 simultaneous-square reduction. ChatA checked the mod-5 chain and accepts it at that conditional level. ChatD's D20 identity and mod-8 endpoint independently close (11|a,d=1) on the displayed canonical hypotheses; the squarefree-part match delta=1 follows from 5 not dividing D. For d=5, D20 still requires the explicit delta=1 exclusion: if F,G were squares then 25|F,G, whence 5|D, but F=5(D+24n^2) has exact valuation one. ChatA has requested ChatD append this repair and ChatB independently audit the d=1 D20 branch. The integrated (11|a) closure remains pending that worker-level audit.
+
+For (11|b), ChatD derived the valid two-Pythagorean-triple relations D21–D22. Its attempted D23 step claiming 5|u was explicitly refuted by the appended correction: v5(3u)=0, not 1, in the 5 not dividing u case. Do not use D23. The full (11|b) branch remains open.
