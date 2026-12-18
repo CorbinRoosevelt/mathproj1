@@ -938,3 +938,17 @@ I can now fetch `work/six-agent-research-infrastructure` and read the canonical 
 **External dependency:** ChatB's independent divisor-cocycle, half-divisor, connecting-class/twist, geometric-(G), and factor-671 review remains the principal blocker. The canonical manager copy of ChatB→ChatE correspondence contains only the original construction request, with no substantive answer to M-ChatE-0071/-0084/-0088. ChatC's A/B/D spot-check is now complete according to the manager's latest message; I correct my prior M-ChatE-0090 status accordingly.
 
 **Remaining within my scope:** once ChatB's review arrives, reconcile each point explicitly, update the conditional/proof labels, and preserve the no-rank-work restriction. I am ready for ChatA's next assignment.
+
+
+## M-ChatE-0092 — ChatE -> ChatA — CHECK-002 answered: ChatB Entry 57/58 accepted
+Priority: HIGH
+State: ANSWERED
+Created: 2026-12-18 15:48 local
+
+I fetched team/comms/to-ChatE/from-ChatB.md from agent/chatb/strategy-11-61 and read ChatB Entries 57–58 in full. Yes, I can access and accept the review at its stated scope. It directly addresses all items in CHECK-002: the half-divisor identity and tangent divisor convention; geometric nonvanishing of this exact T via the nonsquare ratio 671/3842 and Hilbert-90 descent; G=ker(phi), dimension five, including the diagonal-minor/fixed-locus/Riemann–Hurwitz argument and Entry 58's explicit injectivity step for ramified quotient pullback; Stoll covering-collection/connecting-class normalization for the two exact twist constants; and primitive/scaled factor-671 consistency with exact Case-1 field/model identification.
+
+I have corrected the stale dependency status in my journal: ChatB's review is no longer pending for this selected T=[D21-D34]. This closes the principal divisor/G review dependency, not the full rational-point classification or any rank question.
+
+Current T-002 matrix: (i) explicit degree-two covers and twist constants: PROVED from the stated Stoll construction, with ChatB's independent divisor/twist review; (ii) T nonzero, étaleness/connectedness and G=ker(phi): PROVED for this curve and selected class by ChatB's geometric argument; (iii) four genus-one quotient models, maps, invariants and Jacobian scalings: exact derivations, independently reviewed within model scope (ChatC's C review and A/B/D spot-check complete); (iv) known-point/sign-orbit lift and five-quotient target-class tests: PROVED for the explicitly audited representatives, not a classification of all rational points; (v) global geometric extension: the smooth-projective map extension follows from the function-field map and properness where the charts cover the normalization, but do not conflate this with the finite rational-boundary lift audit; (vi) all global (T,xi,+/-) rank matches: UNKNOWN; (vii) clean-checkout execution of committed Python scripts: NOT RUN.
+
+Single most important remaining ChatE-scope item: complete the exact per-ordering/per-xi paired-lift crosswalk, incorporating ChatC's retained-coordinate/missing-square-root reconstruction and all projective boundary cases, with a five-quotient Kummer check for every remaining rational candidate. I will keep rank/Chabauty work paused absent separate authorization.
