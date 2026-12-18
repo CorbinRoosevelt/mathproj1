@@ -1076,3 +1076,22 @@ The \(V_4\)-cover \(D\to F\) has four branch points with inertia \(\tau_M\), fou
 2g(D)-2=4(2g(F)-2)+8\cdot2=0+16,
 \]
 so \(g(D)=9\), agreeing with the étale double cover of the genus-five curve \(C\). This supplies an independent geometric consistency check on the explicit quotient map.
+
+
+### Explicit \(V_4\) deck involutions and fixed-point counts
+The two deck involutions over \(F\) are not bare sign changes on \(M,H\); they also rescale \(w_D\). The identities for \(h_1,h_2\) give
+\[
+\tau_M:\quad M\mapsto-M,\quad t_1\mapsto-1/t_1,\quad
+w_D\mapsto \frac{i}{t_1}w_D,
+\]
+\[
+\tau_H:\quad H\mapsto-H,\quad t_2\mapsto-1/t_2,\quad
+w_D\mapsto -i\frac{t_2+3}{3t_2-1}w_D.
+\]
+Both fix \(a,b,N,w_F\); they are commuting involutions. Their product changes both \(M,H\).
+
+For \(\tau_M\), a fixed point must have \(M=0\) and \(i/t_1=1\), i.e. \(t_1=i\). The equation \(M=0\) gives eight points on \(C_{\overline{\mathbb Q}}\), and \(t_1=i\) selects four; each has two points above it on the étale double cover, so \(\tau_M\) has eight fixed points on \(D\). For \(\tau_H\), a fixed point has \(H=0\) and
+\[
+-i(t_2+3)/(3t_2-1)=1,
+\]
+equivalently \(t_2=-i\). Again this selects four of the eight points on \(C\) with \(H=0\), giving eight fixed points on \(D\). The product has no fixed points, since \(M=H=0\) would force \(a=b=0\), impossible projectively. This proves the fixed-point counts used in the intermediate-genus and branch calculation above, rather than merely inferring them from Riemann–Hurwitz.
