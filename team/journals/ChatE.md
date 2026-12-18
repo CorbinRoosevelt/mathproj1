@@ -193,3 +193,9 @@ h=\frac{t_1+i}{t_1}\frac{t_2-i}{3t_2-1}.
 Require \(w_D=(h(P)/h)w_F\in\mathbb Q\), where \(h(P)=i\) for \(P_0\) and \(h(P)=(1+60i/\sqrt{3842})(1-i)/2\) for \(P_1\). Then the reconstructed coordinates and \(w_D\) give a rational point on the corresponding tangent-line cover \(D_{T,\xi}\), hence a rational point of \(C\) in the fiber. Conversely every rational point of \(D_{T,\xi}\) satisfies these conditions on the dense open set; boundary points are checked separately in the projective models.
 
 This is an explicit lifting test, not a completed enumeration. The Stoll procedure also requires a certified finite-index subgroup/rank upper bound for \(E_{T,\xi}(K)\) with rank at most three before elliptic Chabauty; no such bound is claimed yet.
+
+
+### Fiber-membership qualification
+A rational point on the twisted cover \(D_{T,\xi}(\mathbb Q)\) certainly gives a rational point on \(C\), but I should not assume that every such point maps to the chosen Kummer class \(\xi\). The defining property needed from Stoll is the forward inclusion: every \(C(\mathbb Q)\)-point with class \(\xi\) lifts to \(D_{T,\xi}(\mathbb Q)\). In the reverse direction, after constructing a rational point on \(D_{T,\xi}\), evaluate the five quotient Kummer maps from the shared Kummer-map note and verify its product Kummer image equals \(\xi\). Only then is it certified as a point in the desired fiber. This is a separate check from merely obtaining a rational point on \(C\).
+
+The explicit dense-open lifting test in Candidate-T-0001 is therefore supplemented by this final Kummer-class check. All boundary cases (\(a=0\), \(b=0\), \(61M-11N=0\), \(H+b=0\), \(3a-H-b=0\), and points at infinity in the quartic parameter) must be handled in projective coordinates, not discarded by denominator exclusions.
