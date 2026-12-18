@@ -4,34 +4,62 @@
 def squares(p):
     return {x * x % p for x in range(p)}
 
+def is_square(a, p):
+    return a % p in squares(p)
+
 # If P,Q are both 5-units, their square sum cannot be E^2 with E a 5-unit.
 sq5 = squares(5)
 unit_squares5 = sq5 - {0}
 sums5 = {(x + y) % 5 for x in unit_squares5 for y in unit_squares5}
 assert not (sums5 & unit_squares5), (sums5, unit_squares5)
-# The P-side case P=0 forces Q = +/-2 * n^2, both nonsquares mod 5.
+# If 5|P, the Euclid formulas force Q = +/-2*n^2, a nonsquare.
 assert {2, (-2) % 5} == {2, 3}
 assert not ({2, 3} & unit_squares5)
 
-# Conditional p=3,7,19 table.
-# For p|Q: E is a square; for p|P: E has squareclass 2.
+# For p|Q, E has squareclass 1; for p|P, E has squareclass 2.
+# Determine the forced factor placements from E=v^2-u^2 and
+# 11E=y^2-x^2, using the product valuations of uv and xy.
 expected = {
-    3: {"Q": (True, False, "u", "y"), "P": (False, True, "v", "x")},
-    7: {"Q": (True, True, "u", "unit"), "P": (True, True, "unit", "x")},
-    19: {"Q": (True, True, "u", "unit"), "P": (False, False, "unit", "y")},
+    3: {"Q": ("u", "y"), "P": ("v", "x")},
+    7: {"Q": ("u", "unit"), "P": ("unit", "x")},
+    19: {"Q": ("u", "unit"), "P": ("unit", "y")},
 }
 for p, cases in expected.items():
-    sq = squares(p)
-    neg_one_square = (-1) % p in sq
-    assert not neg_one_square  # all three primes are 3 mod 4
-    for side, (e_square, eleven_e_square, uv_factor, xy_factor) in cases.items():
-        actual_e_square = (1 if side == "Q" else 2) in sq
-        actual_eleven_e_square = (11 * (1 if side == "Q" else 2)) % p in sq
-        assert actual_e_square == e_square, (p, side, actual_e_square)
-        assert actual_eleven_e_square == eleven_e_square, (p, side, actual_eleven_e_square)
-        assert uv_factor in ("u", "v", "unit")
-        assert xy_factor in ("x", "y", "unit")
+    assert not is_square(-1, p)  # p = 3 mod 4
+    for side, (expected_uv, expected_xy) in cases.items():
+        e_class = 1 if side == "Q" else 2
+        d_class = (11 * e_class) % p
+        e_square = is_square(e_class, p)
+        d_square = is_square(d_class, p)
 
-print("5-adic support: 5|Q, 5∤P forced by the mod-5 square-class checks")
+        # If p|Q then p|uv; if p=3|P, 3|uv from the factor 30.
+        uv_divisible = side == "Q" or p == 3
+        if not uv_divisible:
+            uv_factor = "unit"
+        elif e_square and not is_square(-e_class, p):
+            uv_factor = "u"  # u divisible: E = v^2
+        elif not e_square and is_square(-e_class, p):
+            uv_factor = "v"  # v divisible: E = -u^2
+        else:
+            raise AssertionError(("ambiguous/impossible uv allocation", p, side))
+
+        # If p|P then p|xy; if p=3|Q, 3|xy from the factor 30.
+        xy_divisible = side == "P" or p == 3
+        if not xy_divisible:
+            xy_factor = "unit"
+        elif d_square and not is_square(-d_class, p):
+            xy_factor = "x"  # x divisible: 11E = y^2
+        elif not d_square and is_square(-d_class, p):
+            xy_factor = "y"  # y divisible: 11E = -x^2
+        else:
+            raise AssertionError(("ambiguous/impossible xy allocation", p, side))
+
+        assert (uv_factor, xy_factor) == (expected_uv, expected_xy), (
+            p, side, uv_factor, xy_factor
+        )
+
+print("unit-square sums mod 5:", sorted(sums5))
+print("nonzero squares mod 5:", sorted(unit_squares5))
 for p, cases in expected.items():
     print(f"p={p}: Q-side -> {cases['Q']}; P-side -> {cases['P']}")
+print("all support residue assertions pass")
