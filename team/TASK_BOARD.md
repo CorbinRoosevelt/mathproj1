@@ -124,3 +124,16 @@ ATG remains a completed bounded reconnaissance only. No ATG-to-cuboid bridge or 
 - ChatA derived the exact matched-gcd reduction from (MN=11K), (GH=61K), and the four cross-coprimalities: for (alpha=gcd(M,G)), (eta=gcd(N,H)), one has (alphaeta=K). Consequently (xy=11), (zw=61), leaving exactly four coefficient placements in the two normalized primitive triples.
 - The full derivation and subtraction table are recorded in `team/research/NORMALIZED_CROSS_PAIR_FOUR_CASES.md`. ChatB and ChatD have been asked to independently audit the exceptional 11-/61-adic exponents and search the four cases for a contradiction. This reduction is not yet independently certified and no case is claimed excluded.
 - 2-adic correction: with (e=v_2(mn)), (v_2(Q)=e+1ge3), hence (ege2), not (ege4). The valid statements are (v_2(u)=e+2ge4), (v_2(K)=e), and the signed matching modulus (2^{2e+2}). The prior “even member divisible by 16” claim is withdrawn; the even member is divisible by 4.
+ 
+
+## Candidate branch closure under independent review — 2026-12-18
+
+- ChatD's consolidated proof now derives integer (g,h) from the primitive triple
+  [
+  (u^2+v^2)^2=P^2+(61Q)^2
+  ]
+  in the forced (61\mid Q) branch, then obtains (g^2=m^2+u^2), (h^2=n^2+u^2), and (gh=61mn/11).
+- The common-v normalization, exact matched-gcd relation (alphaeta=K), four coefficient placements (xy=11,zw=61), and coprime (D_1,D_2) reduce the common-difference identity to four pairs of squarefree small integers. All four cases are contradictory.
+- ChatA has independently reconstructed the algebra and currently finds no gap. The clean derivation is recorded in ChatD's journal and in `team/research/BOUNDED_COEFFICIENT_BRANCH_CLOSURE.md`.
+- Critical independent reviews have been requested from ChatB and ChatC, focusing on g,h integrality, the exceptional 11/61 valuations in (alphaeta=K), all cross-coprimalities, and the squarefree table. **T-001 remains IN PROGRESS pending those reviews.** Do not promote the branch closure or the full factor-gcd classification until the responses are examined.
+- Scope if confirmed: exclusion of the fixed-ratio canonical integer branch ((11\mid b,d=1,61\mid Q)). This is not a general perfect-cuboid nonexistence theorem.
