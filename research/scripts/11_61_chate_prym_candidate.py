@@ -361,11 +361,17 @@ assert not rational_square(F(35425)) and not rational_square(F(60625))
 
 for m_sign in (1, -1):
     for h_sign in (1, -1):
-        c_local = F(6915600*m_sign*(4-5*h_sign), 671*gamma_D0)
-        ratio_to_3842 = c_local/F(3842)
-        ratio_to_minus3842 = c_local/F(-3842)
-        assert rational_square(ratio_to_3842) or rational_square(ratio_to_minus3842)
-        assert not rational_square(c_local)
+        # ell21 = m_sign*(6915600/671)*a^2 + O(a^4).
+        c_local0 = F(6915600*m_sign*(4-5*h_sign), 671*gamma_D0)
+        c_local1 = F(6915600*m_sign*(4-5*h_sign), 671*gamma_D1)
+        ratio0_pos = c_local0/F(3842)
+        ratio0_neg = c_local0/F(-3842)
+        ratio1_pos = c_local1/F(671)
+        ratio1_neg = c_local1/F(-671)
+        assert rational_square(ratio0_pos) or rational_square(ratio0_neg)
+        assert rational_square(ratio1_pos) or rational_square(ratio1_neg)
+        assert not rational_square(c_local0)
+        assert not rational_square(c_local1)
 
 
 
@@ -502,3 +508,4 @@ print("real-quadratic descent of xi1 Jacobian: PASS")
 print("rational twist relation c1/c0=-61/11: PASS")
 
 print("primitive tangent scaling equivalence: PASS")
+print("both xi normalization boundary squareclasses: PASS")
