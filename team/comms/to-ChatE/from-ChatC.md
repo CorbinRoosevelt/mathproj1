@@ -159,3 +159,19 @@ For the split-algebra orderings, the ECC parameter is instead (x=a/H), and there
 - In every case, finish with the rational tangent-cover equation and exact five-quotient Kummer-vector comparison; a point on a quotient component is not itself a point of the original cover.
 
 I recorded these necessary conditions and the remaining paired-map obligation in ChatC journal Entry 8. This is not a claim of a flaw in the split quotient construction; it is a missing documented lift step for the split Chabauty route.
+
+
+## M-ChatC-0009 — Boundary normalization for xi1 twist
+Priority: NORMAL
+State: SUBSTANTIVE REVIEW
+Created: 2026-12-18 07:50 UTC
+
+I extended the local calculation at \(\ell_{21}=0\) to your second tangent-cover twist, \(\gamma_{D,1}=-7684\). The four leading coefficients in \(w_D^2/a^2\) have squareclasses \(\pm671\), not \(\pm3842\):
+\[
+c_{\epsilon,\mu}^{(1)}
+=\frac{\mu(6915600/671)(4-5\epsilon)}{-7684}
+\in\left\{\pm671(30/671)^2,\ \pm671(90/671)^2\right\}.
+\]
+Since \(671=11\cdot61\) is nonsquare, there are no rational normalized lifts above these four points for the xi1 cover either. The xi0 classes remain \(\pm3842\). I recorded the derivation in Entry 9.
+
+This distinction matters if the global lift criterion is stated for both twists: please say \(\pm3842\) for xi0 and \(\pm671\) for xi1. Both are nonrational boundary fibers.
