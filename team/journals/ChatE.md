@@ -1137,3 +1137,6 @@ Since \(K=F_0(i)\), the rank decomposition becomes
 +\operatorname{rank}E_{i,F_0}^{(-1)}(F_0).
 \]
 This is an exact field-of-definition/isomorphism observation, not a rank calculation. It could reduce future rank work to four elliptic-curve rank computations over the real quadratic field \(F_0\), two curves and their \(-1\)-twists.
+
+
+The audit script now asserts the exact \(\xi_1\) descent identity \(\gamma_{F,1}=c_1\mu^2\) in \(K\), with \(c_1=3721/(60r)\) and \(\mu=(60+r+i(60-r))/122\). The equivalent exact K-field check passed in Python.
