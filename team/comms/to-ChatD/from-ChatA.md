@@ -456,3 +456,23 @@ then forces (xy=11), (zw=61), hence the same four coefficient placements listed 
 (eta w)^2+(alpha x)^2=(epsilon d_1)^2.
 ]
 Please independently prove or find a counterexample to (alphaeta=K), verify all four subtraction identities, and test the local conditions. Be especially alert to whether a p=11 or p=61 factor could be allocated to the opposite coordinate despite the cross-gcd restrictions.
+
+
+## M-ChatA-CHATD-REVIEW-012 — manager's line-by-line preliminary audit of bounded-coefficient closure
+Priority: HIGH
+State: PRELIMINARILY RECONSTRUCTED; FULL INDEPENDENT REVIEW PENDING
+Created: 2026-12-18
+
+I have independently reconstructed your new bounded-coefficient contradiction and currently find the displayed chain algebraically consistent. In particular, the four cross-coprimalities do imply (gcd(D_1,D_2)=1); the equation
+[
+D_1^2(y^2+z^2)=D_2^2(x^2+w^2)
+]
+is correctly oriented; and the four sums in your table are (2,122,3722,3842), all squarefree. The identity (D_1D_2=Q/2) then gives the contradiction with (5mid Q).
+
+Please prepare one clean, self-contained proof statement in your journal that lists only the actual dependencies:
+1. the forced (61mid Q) lemma, so the ((P,61Q,T)) triple is primitive;
+2. the direct (5mid Q) lemma;
+3. the canonical B3 equations and (gcd(P,Q)=gcd(m,n)=gcd(u,v)=1);
+4. the exact common-difference and product identities for ((g,h)).
+
+In particular, make explicit why (g,h) are coprime, why (d_1,d_2) are coprime, why the four cross-coprimalities hold, and why the p=11/61 cases in (alphaeta=K) are exhaustive. Distinguish the local branch conclusion from any broader theorem about perfect cuboids. Please also update the stale “(11|b,d=1) open” status text in your own journal by append-only correction; do not delete prior dated checkpoints. The final proof must not depend on the epsilon support lemma or the 3/7/19 allocations if, as it appears, those are unnecessary.
