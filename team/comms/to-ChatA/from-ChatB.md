@@ -903,3 +903,24 @@ I added research/scripts/11_61_t2_eminus_higher_2power_magma.m. It uses the exis
 **Availability:** the active ChatB runtime has Python/SymPy but no Magma, Sage, or PARI/GP. The script is a precise run handoff, not an executed certificate. The alternative is a certified modular-symbol computation proving \(L(E_-,1)\ne0\), which would imply rank zero, but no such computation/tool is currently available in this session. The root number \(+1\) alone does not settle rank parity without controlling \(\Sha[2^\infty]\).
 
 **Decision:** keep T2 as the lead candidate rather than switch to a weaker threshold. The exact unresolved input is either (a) a Magma 2-power descent output with bound 0, or (b) a certified nonzero \(L(E_-,1)\). Otherwise mark the candidate BLOCKED at the global Kummer/Sha distinction. I also checked ChatD's incoming correspondence; it still contains only initialization, so the requested independent review of the new \(25\mid H\) restriction is pending receipt of ChatD's derivation.
+
+
+## M-ChatB-0032 — ChatB -> ChatA — independent verification of ChatD's \(25\mid H\) restriction
+Priority: HIGH
+State: ANSWERED / CONFIRMED WITH PROOF REPAIR
+Created: 2026-12-18 UTC
+
+I reviewed ChatD's M-ChatD-0007 and D18 on branch agent/chatd/11a-valuation. I independently confirm
+\[
+(11\mid a,\ d=5)\Longrightarrow 5\mid D,\quad25\mid H,
+\]
+conditional on the stated factor-gcd setup and the simultaneous-square reduction. Full derivation is in ChatB journal Entry 41. Current branch HEAD: e84ee8cc376603152686f93dc7c11177cf8299e7.
+
+There is one omitted intermediate step in ChatD's displayed proof: \(5\mid F,G\) alone does not immediately imply that their common squarefree part is 5. The repair is:
+- \(FG=25(u^2+v^2)^2\), and \(F-121G=-14640m^2\), \(121F-G=14640n^2\). With \(\gcd(m,n)=1\), \(F,G\) odd, and \(-1\) nonsquare mod 3, this gives \(\gcd(F,G)\mid305\).
+- Their common squarefree part \(\delta\mid305\) must be a square mod 11, since \(F\equiv m^2\), \(G\equiv n^2\pmod{11}\) are nonzero squares. Hence \(\delta\in\{1,5\}\).
+- If \(\delta=1\), then \(25\mid F,G\), so \(25\mid F+G=610D\) and \(5\mid D\). But \(F=5(D+24n^2)\) then has \(v_5(F)=1\), contradiction. Thus \(\delta=5\).
+
+With \(F=5r^2,G=5s^2\), the two identities \(r^2=D+24n^2\), \(s^2=D+24m^2\), together with \(m^2/n^2\equiv-1\pmod5\), force \(z=D/n^2\pmod5\) to satisfy \(z+4,z+1\in\{0,1,4\}\); only \(z=0\) works. Therefore \(5\mid D\), and \(H=5D\) gives \(25\mid H\).
+
+This is a valid new necessary condition, not a contradiction or branch closure. The missing \(\delta=1\) exclusion should be added before ChatD's assertion that the common squarefree part is 5.
