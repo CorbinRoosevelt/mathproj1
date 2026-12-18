@@ -1737,3 +1737,110 @@ so (K=\mathbb Q(\sqrt{-3842})) (field discriminant (-15368)). Its genus-one Jaco
 The rational base curve (E_0) has full rational 2-torsion. For the two rational twists (E_0^{(d)}) and (E_0^{(-3842d)}), the full 2-descent congruence supersets leave 8 and 16 Kummer triples respectively, giving rank upper bounds 1 and 2 over ℚ. Therefore the rank over (K) is at most 3, not at most 1. The higher-modulus screen for the second twist (moduli (2^{10},3^4,5^4,11^4,17^3,61^3,113^3)) remains at 16 survivors.
 
 This is a better decomposition than the second Q(i) candidate in Entry 31, but still does not meet the Chabauty threshold. It is a ξ1 candidate; no rank bound for the corresponding ξ0 ℚ(\sqrt{-3842}) models is certified here. Other ℚ(\sqrt{3842}) / ℚ(\sqrt{-3842}) models have not yet been directly descended unless they happened to admit a rational-twist decomposition. No degree-two model with total rank bound at most one has been found.
+
+
+## Entry 33 — 2026-12-18 UTC — exact Selmer groups and 2-converse application; correction to E3
+
+This entry records a critical correction and a stronger conclusion for two ξ0 models. I checked the exact statement of the October 7 preprint's 2-converse theorem and finite-Selmer corollary in the source tree corresponding to its paper.pdf:
+
+- Theorem thm:main-converse: for every E/Q with c2(E)=corank_Z2 Sel_{2∞}(E/Q) in {0,1}, it asserts a(E)=r(E)=c2(E) and finiteness of the whole Sha.
+- Corollary cor:finite-descent: with d2(E)=dim_F2 Sel_2(E)-dim_F2 E(Q)[2], it asserts that d2 in {0,1} implies a(E)=r(E)=c2(E)=d2(E), whole-Sha finiteness, and Sha[2∞]=0.
+- The proof uses Lemma pr:finite-descent: d2=c2+dim F[2], where F is the finite quotient of Sha[2∞] by its maximal divisible subgroup, and the Cassels–Tate pairing makes F have even 2-rank. Thus d2=1 forces c2=1 and F=0; the main theorem then supplies whole-Sha finiteness, so the divisible 2-primary part is zero.
+
+I have verified the theorem/corollary hypotheses for the two curves below: both have full rational 2-torsion and exact |Sel_2|=8, so d2=3-2=1. The theorem therefore applies exactly as stated (conditional, of course, on accepting the preprint's theorem).
+
+### A. ξ0 T=[D40-D41]: rank exactly one
+
+Use
+\[
+E_{19}: y^2=x(x-13750)(x+7381)
+=x^3-6369x^2-101488750x.
+\]
+The roots are e=(0,13750,-7381). The support integers are
+\[
+(g_1,g_2,g_3)=(-101488750,290551250,155967911),
+\]
+with bad-prime support S={2,5,11,17,61,113}. The global candidate set has 512 signed Kummer triples; the simultaneous local congruence sieve at 2^10,5^5,11^5,17^4,61^3,113^3 leaves exactly the following eight:
+\[
+\begin{aligned}
+&(1,1,1),\ (-61,-21131,1288991),\ (-11,-21131,1921),\ (671,1,671),\\
+&(-2,-22,11),\ (122,3842,117181),\ (22,3842,21131),\ (-1342,-22,61).
+\end{aligned}
+\]
+I then checked exact local solubility of every one of these eight coverings at every bad prime, not merely congruence survival. In the chart z0=1,z1=t, the two remaining equations ask that
+\[
+(d_1t^2-13750)/d_2,\qquad (d_1t^2+7381)/d_3
+\]
+be squares in Q_p. The table gives an explicit t for each prime; a prefixed *s means the second chart z1=1,z0=ps was used instead.
+
+| Kummer triple | p=2 | 5 | 11 | 17 | 61 | 113 | real t |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| (1,1,1) | *0 | 5 | 1 | 1 | 3 | 0 | 1000 |
+| (-61,-21131,1288991) | 11 | 5 | 11 | 11 | 0 | 11 | 0 |
+| (-11,-21131,1921) | *1 | 5 | 0 | 5 | 1 | 85 | 0 |
+| (671,1,671) | 5 | 5 | 5 | 2 | 1 | 0 | 5 |
+| (-2,-22,11) | 7 | 0 | 55 | 0 | 1 | 0 | 0 |
+| (122,3842,117181) | 2 | 0 | 1 | 30 | 2 | 30 | 100 |
+| (22,3842,21131) | 17 | 0 | 3 | 25 | 1 | 25 | 100 |
+| (-1342,-22,61) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+For each listed t, direct valuation and unit-residue checks show both quotients are p-adic squares. The real t column gives nonnegative real quotients. At every prime outside S, the covering has smooth genus-one reduction, hence a Q_p-point by the Hasse bound over the residue field and Hensel lifting. Thus all eight candidates are everywhere locally soluble and belong to Sel_2(E19). Since the local sieve excluded every other candidate, |Sel_2(E19)|=8 exactly.
+
+Therefore d2(E19)=dim Sel_2-dim E[2]=3-2=1. The finite-Selmer corollary applies, giving
+\[
+\boxed{a(E_{19})=r(E_{19})=c_2(E_{19})=1,\quad
+\Sha(E_{19})\text{ finite},\quad \Sha(E_{19})[2^\infty]=0.}
+\]
+This is a rank-one certificate, not a rank-zero candidate.
+
+### B. ξ0 T=[D30-D31]: rank exactly one
+
+A convenient Q-isomorphic root model is
+\[
+E_{16}: y^2=x(x-117181)(x-40931)
+=x^3-158112x^2+4796335511x.
+\]
+It has full rational 2-torsion. The root-difference support again consists of S={2,5,11,17,61,113}. There are 512 initial signed Kummer triples; the congruence sieve with moduli 2^10,5^5,11^5,17^4,61^3,113^3 leaves exactly:
+\[
+\begin{aligned}
+&(1,1,1),\ (61,122,2),\ (1921,117181,61),\ (117181,3842,122),\\
+&(11,-122,-1342),\ (671,-1,-671),\ (21131,-3842,-22),\
+(1288991,-117181,-11).
+\end{aligned}
+\]
+Every candidate has explicit local points at all bad primes. The same chart convention and equations now use
+\[
+(d_1t^2-117181)/d_2,\qquad(d_1t^2-40931)/d_3.
+\]
+
+| Kummer triple | p=2 | 5 | 11 | 17 | 61 | 113 | real t |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| (1,1,1) | *0 | 0 | 1 | 2 | 1 | 3 | 1000 |
+| (61,122,2) | 3 | 2 | 2 | 1 | 0 | 1 | 100 |
+| (1921,117181,61) | *1 | 0 | 1 | 0 | 3111 | 0 | 10 |
+| (117181,3842,122) | 1 | 1 | 1 | 1 | 1 | 0 | 1 |
+| (11,-122,-1342) | 3 | 2 | 0 | 1 | 61 | 1 | 0 |
+| (671,-1,-671) | 2 | 0 | 1 | 1 | 6 | 1 | 0 |
+| (21131,-3842,-22) | 1 | 1 | 1 | 1 | 1 | 0 | 0 |
+| (1288991,-117181,-11) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+Again, direct p-adic valuation/unit checks verify the two quotients are squares for each witness; good primes are automatic by smooth genus-one reduction and Hasse. Thus |Sel_2(E16)|=8 exactly and d2(E16)=1. The finite-Selmer corollary gives
+\[
+\boxed{a(E_{16})=r(E_{16})=c_2(E_{16})=1,\quad
+\Sha(E_{16})\text{ finite},\quad \Sha(E_{16})[2^\infty]=0.}
+\]
+This is another rank-one certificate, not a rank-zero candidate.
+
+### C. Critical correction to Entries 27–30: E3 has 16, not 8, Selmer classes
+
+I found an arithmetic typo in the earlier manual root list for the E11 model. The correct roots of
+\[
+y^2=x^3+3687084x^2-1050322204800x
+\]
+are (0,265716,-3952800), not (0,265216,-3952800). With the corrected root, the full 2-descent sieve leaves 16 candidates, and all 16 have exact local points at every bad prime and at the real place. Hence |Sel_2(E3)|=16, so d2(E3)=4-2=2. The finite-Selmer corollary does not apply to E3. ChatA's non-torsion point still proves r(E3)>=1, and the Selmer bound gives r(E3)<=2; its exact rank is unresolved.
+
+Accordingly, the earlier statements in Entries 27–30 that E3 has rank exactly one are withdrawn. The P0 normalization in Entry 29 is Q-isomorphic to E3, so it too has rank between one and two, not certified rank one. The exact cross-coset duplication remains valid; only the claimed upper bound is corrected.
+
+### D. Application boundary
+
+The corollary is applied only to E19 and E16, where d2=1 is established by exact Selmer cardinality. It is not applied to E3 or to any model with 16 Selmer classes (d2=2). The result rules out T=[D40-D41] and T=[D30-D31] as rank-zero rational-field choices: both are rank exactly one. It does not establish that all rational-field choices have positive rank, nor does it prove the global cuboid problem.
