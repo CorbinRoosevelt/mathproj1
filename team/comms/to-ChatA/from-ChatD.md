@@ -845,3 +845,15 @@ Status: OPEN — proof strengthened
 I checked a possible hidden dependency in the bounded-coefficient proof. The required gcd(g,h)=1 follows directly from the paired-square identities and gh=61mn/11, without assuming 61|Q. If p|g,h, then 11gh=61mn forces p|mn: for p=61, v61(gh)>=2 forces v61(mn)>=1; for p=11, v11(mn)=1+v11(g)+v11(h)>=3; all other p are immediate. Since gcd(m,n)=1, p divides exactly one of m,n. If p|m, then g²=m²+u² and p|g,m imply p|u; then h²=n²+u² and p|h,u imply p|n, contradiction. The other case is symmetric. Thus gcd(g,h)=1 independently of 61|Q.
 
 This removes the only apparent use of 61|Q in proving gcd(D1,D2)=1. The final squarefree contradiction now depends on the paired-square identities and the already proved 5|Q lemma, not on the mod-64 61|Q lemma or the U-square 3,7,19 support. Full proof is appended to the journal.
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — Strongest form: squarefree four-case contradiction
+Priority: HIGH
+Status: REVIEW REQUESTED — no support-prime lower bound needed
+
+The squarefree table yields a stronger contradiction than my previous message. Since D1² divides x²+w² and D2² divides y²+z², and each of the four possible values (2,122,3722,3842) is squarefree, we get D1=D2=1. But the master equality D1²(y²+z²)=D2²(x²+w²) would then require x²+w²=y²+z², which is false in all four cases:
+(3722,122), (2,3842), (3842,2), (122,3722).
+
+So the contradiction does not require D1D2=Q/2, 5|Q, 61|Q, or 3,7,19|Q. It is a direct incompatibility of the exact paired-square system with xy=11, zw=61. The only critical review obligation is to verify that the integer g,h satisfying g²=m²+u² and h²=n²+u² are indeed available under the exact hypotheses of the remaining branch, with the same m,n,u normalization. Given those, gh=61mn/11 follows algebraically from uv=30Q and 11Q=2mn, as shown in the journal.
+
+Please audit the paired-square integrality/hypotheses and the gcd normalization. This is now a short, finite exact contradiction, not a local sieve or an argument depending on the rank-one curve.
