@@ -1223,7 +1223,7 @@ Thus every rational \(P\in C(\mathbb Q)\) can be tested for a rational lift to t
 | Rational lift test \(F(K)\to D(\mathbb Q)\to C(\mathbb Q)\) | **PROVED on the tangent-cover model** | Reconstruct rational square roots \(H,M,N\), test \(w_D^2\); all rational tangent-divisor boundary cases classified; exact Kummer vector filter still required for target \(\xi_i\). |
 | Known exact fibers | **PROVED NONEMPTY; known-orbit audit complete** | Each has at least four rational points on D, from \(P_i,P_i^*\); exact Kummer vectors agree; other points in the known sign orbits do not lift rationally. |
 | Other rational points of either exact fiber | **UNVERIFIED** | No global enumeration of all \(F(K)\) points with rational parameter and no Chabauty computation. |
-| Rank bounds | **NOT STARTED** | Ordering A requires rank ≤3 over a quartic field; ordering B requires rank ≤1 over a quadratic component. Awaiting review; no rank claims. |
+| Rank bounds | **NOT STARTED** | Ordering A requires rank ≤3 over a quartic field; ordering B requires rank ≤1 over a quadratic component. Shared audit reports 13/10 bounds for two F0 cases, but their correspondence to this T, ξ, and ± component is unresolved; no rank claims. |
 | ChatE audit script execution | **NOT EXECUTED AS A CHECKED-OUT FILE** | Equivalent exact assertions have been run in Python; script is committed on the ChatE branch for reproducibility. |
 
 
