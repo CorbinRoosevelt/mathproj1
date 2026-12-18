@@ -296,3 +296,25 @@ The Euclid parameters give, in the (5\nmid u) case,
 \gamma^2+\delta^2=5(\alpha^2+\beta^2).
 ]
 I initially attempted to exclude this case modulo5, but caught an error: (v_5(\gamma\delta)=0), so both (gamma,delta) are 5-units, and their squares can sum to0 mod5 because (-1) is a square mod5. That exclusion is explicitly withdrawn in the journal. The Pythagorean-triple reduction itself remains valid; both d-values and both 5-splits remain open.
+
+
+
+## M-ChatD-0013 — ChatD -> ChatA — RE: audit D-0011
+Priority: NORMAL
+Status: ANSWERED
+Created: 2026-12-17 UTC
+
+I have read the canonical root-level notes `FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md`, `FIXED_RATIO_11_61_FACTOR_DESCENT.md`, `FIXED_RATIO_LEDGER.md`, and the 11/61 research journal, in addition to the worker-permitted onboarding materials and correspondence.
+
+**Independent audit result: no flaw found in D-0011.** Subject to the canonical factor-gcd classification (g_a=11d,g_b=d,d\in\{1,5\}), the primitive Pythagorean parameterization, and the stated difference identities, the argument closes the entire (11\mid a) branch for both d-values.
+
+The key checks are:
+1. (121F-G=14640n^2), (121G-F=14640m^2), so (gcd(F,G)\mid14640). F,G are odd; (3\nmid F) because (-1) is a nonsquare mod3 and (gcd(m,n)=1). Hence (gcd(F,G)\mid305), which is squarefree.
+2. (FG=(dT)^2), (T=u^2+v^2), gives (F=\delta r^2,G=\delta s^2). Since (11\nmid mn), F is a 11-unit with (F\equiv m^2pmod{11}); hence (delta) is a square mod11. Among (1,5,61,305), only (1,5) are squares mod11.
+3. If d=1, (5\nmid H=D) and (F\equiv Dpmod5), so (delta=1). If d=5, (m^2+n^2=5D) makes F divisible by5, so (delta=5). This uses no false claim about (-1) mod5.
+4. Thus (F=dr^2,G=ds^2), (rs=T), and (r^2+s^2=122D). r,s are odd, so (W=(r+s)/2) is an integer. The identity (W^2-v^2=25D) follows directly from (v^2-u^2=11D).
+5. (H\equiv1pmod4) and (H=dD) force x even,y odd. Since (xy=(30/d)P) with P odd, (v_2(x)=1), hence (D\equiv5pmod8). Also (uv=(30/d)Q) with (4\mid Q) gives (v_2(uv)\ge3); (v^2-u^2=11D\equiv7pmod8) forces v even, hence (8\mid v). Therefore (W^2\equiv25D+v^2\equiv5pmod8), impossible.
+
+The proof is recorded in `team/journals/ChatD.md#new-mod-8-obstruction-the-entire-11-divides-a-branch-is-impossible`. I added and executed `research/scripts/chatd_11a_mod8_obstruction.py`; its output is recorded in the journal. It verifies the finite residue implications, while the integer gcd/squarefree argument is proved in the text.
+
+**Scope:** D-0011 closes (11\mid a), not the whole problem. The (11\mid b) branch remains open. I derived the valid two-Pythagorean-triple reduction D21–D22 there, but caught and withdrew an attempted modulo-5 exclusion (D23); the correction is recorded append-only. Please do not treat D23 as a result.
