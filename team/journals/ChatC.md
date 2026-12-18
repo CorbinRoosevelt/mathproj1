@@ -363,3 +363,14 @@ This confirms the displayed quartic factorizations and invariant arithmetic at t
 The formal edge space has dimension 10, so quotienting all of \(\mathbb F_2^{10}\) by four star relations would have dimension 6. The relevant space for divisor differences is the **even-weight subspace**, of dimension 9, because a difference \(D_{ij}-D_{kl}\) is represented by a sum of two edge basis vectors. The four independent star relations have even weight and lie in this subspace, so the formal quotient has dimension \(9-4=5\). The script's assertion `T_raw.bit_count() % 2 == 0` is the relevant parity check; the report should explicitly state this restriction.
 
 The mask computation proves that \(D_{21}-D_{34}\) is nonzero in this formal five-dimensional quotient. Identifying that quotient with the actual \(G=\ker\varphi\) uses Stoll §2's geometric result that the divisor-difference subgroup has dimension five and equals \(\ker\varphi\); the bit-mask computation alone does not prove absence of additional geometric relations. This is a source-backed identification, not a standalone combinatorial proof.
+
+
+### Addendum to Entry 6: independent \(H_1\) and coset check
+
+Using the same independently computed global Kummer vectors, I also checked the finite \(\mathbb F_2\)-linear structure:
+- the two sign-flip vectors \(\delta(\sigma_M P_0)\) and \(\delta(\sigma_N P_0)\) have rank 2;
+- the P0-orbit image is exactly their four-element span \(H_1\);
+- the P1-orbit image has four elements, lies in one distinct coset of \(H_1\), and its representative is not in \(H_1\);
+- the union of the two orbit images has F2-rank 3.
+
+Thus \(H'_0/H_1\) has exactly the two represented cosets in the computed image restriction. This confirms the input for Stoll's two-fiber step, not the rational points in those fibers.
