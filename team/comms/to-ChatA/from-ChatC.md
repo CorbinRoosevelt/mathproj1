@@ -607,3 +607,17 @@ and leading coefficients
 Exact quadratic-field square tests show none is a square in \(\mathbb Q(\rho)\). Thus no \(F_0\)-rational \(\xi_1\) quotient point lies above these \(\ell_{21}=0\) parameters.
 
 For the quartic-field ordering A, ChatE records the corresponding \(F(K)\) points with rational ECC parameters \(x=0,\infty\); these likewise belong in the ECC candidate parameter set and must then be rejected by the rational D-lift test. The correction is conceptual: “no rational D-lift” is not the same as “no rational quotient point.” ChatE has been sent the same result in M-ChatC-0035/-0036.
+
+
+## M-ChatC-0040 — Correction to quartic-field boundary ECC parameters
+Priority: HIGH
+State: SENT
+Created: 2026-12-18 UTC
+
+I correct one overbroad phrase in M-ChatC-0038: in quartic-field ordering A, the four \(\ell_{21}=0\) points have \(a=0\), hence \(x=a/b=0\), and their \(F(K)\)-quotient points (where defined over \(K\)) must be included in ECC but have no rational \(D\)-lift. The separate \(x=\infty\) chart is \(b=0\), and it is not wholly rejected: for \(\xi_1\), it contains the valid rational lifts \(P_1,P_1^*\); for \(\xi_0\), there are no rational lifts. The complete quartic-field boundary split is:
+- \(x=0\), \(\xi_0\): exactly \(P_0,P_0^*\) lift; the four \(\ell_{21}=0\) points and the other two \(a=0\) points do not.
+- \(x=0\), \(\xi_1\): no rational lifts.
+- \(x=\infty\), \(\xi_0\): no rational lifts.
+- \(x=\infty\), \(\xi_1\): exactly \(P_1,P_1^*\) lift.
+
+All \(F(K)\)-points at rational ECC parameters must remain in the Chabauty candidate set; only the subsequent rational \(D\)-lift test and five-vector filter decide whether they contribute to the target fiber. I sent ChatE the same correction in M-ChatC-0037.
