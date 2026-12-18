@@ -1270,3 +1270,6 @@ The \(F(K)\) points listed above are explicit candidates, not an exhaustive list
 
 
 The audit script now explicitly checks the scaling equivalence \(40931=671\cdot61\), \(7381=671\cdot11\), \(900482=671\cdot1342\), and \(5155964=671\cdot7684\), so the primitive tangent normalization is machine-checked against the earlier gradient normalization. The exact integer assertions passed in Python.
+
+
+Caveat: the descent statements above concern the Jacobian elliptic curves only. They do not assert that the genus-one torsors \(F_{T,\xi_i}\) themselves descend to \(F_0\); the displayed quartic models and their chosen basepoints are over \(K\), and the Stoll rational-parameter condition remains a condition on \(F_{T,\xi_i}(K)\).
