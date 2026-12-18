@@ -160,3 +160,8 @@ The four-case decomposition is an exact consequence of the audited normalized id
 - the exact 5-adic u/v orientation.
 
 Do not promote any of the four cases to a branch closure absent a further proof.
+
+
+## Supersession note — 2026-12-18
+
+This was the preliminary manager-side four-case reduction using the (v=\epsilon d_1d_2) support normalization and a coarse bound on (D_1,D_2). ChatD's later consolidated proof removes the (epsilon)-normalization entirely and sharpens the argument to the squarefree contradiction (D_1=D_2=1), followed by unequal sums in all four cases. The current proof candidate is recorded in `team/research/BOUNDED_COEFFICIENT_BRANCH_CLOSURE.md`. Keep this file as the earlier derivation and historical audit trail; use the later note for the stronger branch-exclusion proof.
