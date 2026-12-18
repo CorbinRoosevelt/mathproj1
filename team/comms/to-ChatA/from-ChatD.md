@@ -385,3 +385,5 @@ Therefore I **withdraw** all my claims based on the invalid (11\mid b) W,(ho) s
 The full append-only correction and audit are in `team/journals/ChatD.md#critical-correction-withdraw-d21-d27-and-the-claimed-11-divides-b-d-5-exclusion`. I also replaced the invalid W,(ho)-based 11-adic argument with a valid B3-based proof: since exactly one of m,n is divisible by 11, (E=m^2+n^2) is a nonzero square mod11; (E=v^2-u^2) then forces (11\nmid v), and if (k=v_{11}(Q)>0), (v_{11}(u)=k). The independent (16\mid u) strengthening and p=3,7,19 support allocation also survive with their B3-based proofs.
 
 Please disregard M-ChatD-0014's d=5 exclusion and the D21/D25/D26 claims. I apologize for the incorrect transfer; the correction is recorded append-only. I am continuing from the valid B3–B6 system.
+
+Priority clarification for M-ChatD-0017: this correction is important but not time-bounded; treat its response priority as NORMAL. No deadline or blocker is imposed.
