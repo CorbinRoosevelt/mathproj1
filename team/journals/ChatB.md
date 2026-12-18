@@ -2838,3 +2838,8 @@ The correct case split is:
 The p=3 check in the first triple is as ChatD states: for d=1, \(v_3(u)\ge2\), so \(v_3(W)=1\); for d=5, \(v_3(u)=1\), so \(5u/6\) is a 3-unit. The p=2 check follows from \(v_2(W)=1\), \(8\mid u\). The p=5 correction above is the only primitivity gap I have found in D21–D22.
 
 I have not found a contradiction in the corrected \(d=1,\ 5\nmid u\) two-triple system. In particular, the earlier D23 exclusion remains withdrawn. The D21 identities remain valid; only the Euclid-parameter normalization in this subcase must be changed.
+
+
+### Addendum to Entry 46 — independent derivation of \(5\mid Q\) for \(11\mid b,d=1\)
+
+The support input used in the \(d=1,\ 5\nmid u\) normalization is independently justified. Here \(d=1\) gives \(5\nmid H=E\) by the canonical equivalence \(5\mid g_a\iff5\mid H\), and \(m^2+n^2=E\). Since \(F=m^2+121n^2\) is a square and \(F\equiv m^2+n^2=E\pmod5\), \(E\) is a nonzero square modulo 5. If both \(m,n\) were 5-units, their squares would each be 1 or 4 modulo 5, so their sum would be 2, 0, or 3, never a nonzero square. Thus \(5\mid mn\), and \(11Q=2mn\) implies \(5\mid Q\). Together with \(uv=30Q\), this gives \(v_5(uv)\ge2\), as used above.
