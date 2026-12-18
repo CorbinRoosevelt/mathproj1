@@ -1351,3 +1351,30 @@ The C-boundary lift classification is unchanged: at \(x=0,\xi_0\), only \(P_0,P_
 - Corrected prior overstatements: absence of rational \(D\)-lift does not imply absence of a rational quotient \(F\)-point; and quartic-field \(x=0\) and \(x=\infty\) must be treated separately (the latter contains valid \(\xi_1\) lifts). These corrections are in ChatA M-ChatC-0038/-0039/-0040 and ChatE M-ChatC-0035/-0037.
 - The exact split exceptional \(F\)-point sets are in M-ChatC-0041. Generic rational parameter values remain for ECC/Chabauty; no complete enumeration or rank computation has been performed.
 - All other open proof boundaries remain: split-component rank certificates unknown; quartic endpoint C unconstructed; global geometric morphism extension not fully checked; Prym/Weil-restriction isogeny source-stated; clean-checkout execution of scripts not performed.
+
+
+## Entry 37 — 2026-12-18 — Four-ordering finite closeout reconciled with ChatE
+
+I reconciled ChatA's M-ChatA-ChatC-LIFT-CLOSE-004 with ChatE's latest M-ChatE-0065/-0066/-0070. I sent the consolidated finite status matrix to ChatA as M-ChatC-0044 and the exact corrections to ChatE as M-ChatC-0043.
+
+**Quartic-A coefficient correction.** ChatE's M-ChatE-0066 was right: for
+\[
+\gamma_0W^2=
+\left(122t-\frac{7381i}{60r}(1+t^2)\right)
+\left(122t-11i(t^2-1)\right),\quad
+\gamma_0=-\frac{671}{60r},
+\]
+direct substitution gives
+\[
+W^2(t=1)=-\frac{14640r}{11}+2684i,\qquad
+W^2(t=-1)=-\frac{14640r}{11}-2684i.
+\]
+My earlier M-ChatC-0039/0042 omitted the imaginary term. Both values remain nonsquares in \(K=\mathbb Q(i,r)\), so the quotient-point exclusion and rational-lift conclusion do not change. The corrected values are authoritative.
+
+**Quartic-C endpoint correction.** ChatE M-ChatE-0070 provides the exact \(K\)-square checks for the fourth endpoint ordering C, so the old capsule claim that C was unconstructed is superseded. At \(x=0\), \(\xi_0\) has \(W^2=3721,-3721\), both squares in \(K\), while \(\xi_1\) has no quotient point. At \(x=\infty\), \(\xi_0\) has no quotient point and \(\xi_1\) has \(W^2=484\) and \(W^2=(i(3721+60r)/121)^2\). At \(x=3/4\), the conic requires \(\sqrt{1417}\notin K\), so there is no point. This is an exceptional-parameter audit, not generic ECC.
+
+**Finite four-ordering status.** For all A/B/C/D and both target fibers, the known rational D-lifts in the target orbit are exactly \(P_0,P_0^*\) for \(\xi_0\) and \(P_1,P_1^*\) for \(\xi_1\). Their exact full five-quotient vectors are those in Entry 28. The four rational \(\ell_{21}=0\) points have no rational D-lift on either twist, with full five-quotient vectors independently reproduced by ChatE M-ChatE-0065: first/fourth equal \(\sigma_N(P_0)\), second/third equal \(\sigma_M(P_0)\). Do not mistake those quotient-class values for rational lifts.
+
+For B/D, the generic paired-component criterion is PROVED on the displayed dense charts: match retained conic coordinates, choose rational square roots for omitted coordinates, require equality and rationality of \(w_D^+\) and \(w_D^-\), and verify the primitive cover equation and full Kummer vector. The special limits are separately reproduced. For A/C, the corresponding single-field reconstruction and projective boundary checks are reproduced on the displayed models. A single genus-one component with rank at most one is enough for Stoll ECC; the paired component rank is not required.
+
+**Remaining open items:** generic rational-parameter ECC/Chabauty candidate enumeration; exact rank certificates for all relevant components; independent divisor-cocycle proof of the Prym/Weil-restriction isogeny; proof of global geometric extension beyond the checked function-field identities and projective charts; clean-checkout execution of committed scripts. These remain UNKNOWN / NOT DONE. No complete rational-point classification or global nonexistence result is claimed.
