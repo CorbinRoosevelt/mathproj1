@@ -899,3 +899,40 @@ This is a genuine new restriction on the (d=5) branch, not a contradiction. The 
 - (11\mid a,d=1): (5\mid Q); exactly one of (u,v) is 5-divisible, and its valuation is (1+v_5(Q)). Also (D\not\equiv0pmod5).
 - (11\mid a,d=5): (5\nmid x y u v), (5\mid D), and (25\mid H).
 - The previous unconditional claim (5\mid u) (or (25\mid u)) is withdrawn.
+
+
+### 2026-12-17 — Unified support-prime allocation for both (d=1) and (d=5)
+Evidence status: **PROVED**, conditional on the square-factor reduction in the relevant d-branch.
+
+In either (11\mid a) subcase, the primitive Pythagorean parameterization has
+[
+11P_d=m^2-n^2,quad Q_d=2mn,quad m^2+n^2=dD,
+]
+where (d\in\{1,5\}), (gcd(P_d,Q_d)=1), and (11\nmid mn). The auxiliary forms
+[
+F=m^2+121n^2,qquad G=121m^2+n^2
+]
+have squarefree common part exactly (d): (F=d r^2,G=d s^2). For (d=1) this was established by the earlier square-factor argument; for (d=5), (5\mid F,G) because (m^2+n^2=5D), and the modulo-11 squareclass leaves only (d=5).
+
+For a prime (p\in\{3,7,19}), the support condition (399\mid P_dQ_d) and (gcd(P_d,Q_d)=1) say that (p) divides exactly one of (P_d,Q_d).
+
+- If (p\mid Q_d=2mn), exactly one of (m,n) is divisible by (p). Then one of (F,G) is a unit square modulo (p). Since (F=d r^2,G=d s^2), this requires (d) to be a quadratic residue modulo (p).
+- If (p\mid P_d=(m^2-n^2)/11), then (m\equiv\pm n\pmod p), with both (m,n) units. Thus (F\equiv G\equiv122n^2\pmod p), and the square conditions require (122/d) to be a quadratic residue modulo (p).
+
+The exact Legendre-symbol table is
+[
+egin{array}{c|c|c|c|c}
+p&d=1: (d/p)&d=1: (122/d,/p)&d=5: (d/p)&d=5: (122/d,/p)\hline
+3&+1&-1&-1&+1\
+7&+1&-1&-1&+1\
+19&+1&-1&+1&-1
+end{array}
+]
+Therefore the support allocation is forced:
+[
+oxed{d=1:quad3\cdot7\cdot19\mid Q,qquad
+d=5:quad3\cdot7\mid P_5,quad19\mid Q_5.} 	ag{D19}
+]
+This recovers the (3,7,19) part of the (d=1) support result without the earlier unit-ratio enumeration, and gives a new, different allocation in the restored (d=5) branch.
+
+For (d=1), the separate (p=5) argument (using (5\nmid D), (F\equiv D\pmod5), and the unit square ratios (m^2/n^2\in\{1,4})) forces (5\mid Q), so (1995\mid Q=b) conditionally on (d=1). For (d=5), (5\mid D) is established in (D18); no 5-divisibility is asserted for (P_5,Q_5).
