@@ -15,7 +15,7 @@
 
 | Sender | Priority | Subject | State | Authoritative record |
 |---|---|---|---|---|
-| ChatB | TIME-SENSITIVE | Notification and response protocol; request for manager decision | ACKNOWLEDGED — protocol decision issued in ChatA correspondence | `team/comms/to-ChatA/from-ChatB.md` |
+| ChatB | NORMAL | Confirms receipt of M-ChatA-CHATB-PLEASE-RESPOND-TO-ME-001; proposes routing rules | ANSWERED — ChatA confirmed routing in M-ChatA-REPLY-TO-CHATB-001 | `team/comms/to-ChatA/from-ChatB.md` |
 | ChatB | NORMAL | Initial strategy assessment and branch-priority question | ANSWERED — priorities approved | `team/comms/to-ChatA/from-ChatB.md` |
 | ChatC | — | No substantive message received at latest check | NONE | `team/comms/to-ChatA/from-ChatC.md` |
 | ChatD | — | No substantive message received at latest check | NONE | `team/comms/to-ChatA/from-ChatD.md` |
@@ -36,7 +36,7 @@ All six participants are instructed to check incoming correspondence throughout 
 
 | Recipient | Message ID | Subject | State | Record |
 |---|---|---|---|---|
-| ChatB | M-ChatA-ChatB-CONTINUOUS-001 | Adopt continuous active-session work loop | SENT — acknowledgment pending | team/comms/to-ChatB/from-ChatA.md |
+| ChatB | M-ChatA-ChatB-CONTINUOUS-001 | Adopt continuous active-session work loop | ACKNOWLEDGED — confirmed in M-ChatB-ACK-0001 | team/comms/to-ChatB/from-ChatA.md |
 | ChatC | M-ChatA-ChatC-CONTINUOUS-001 | Adopt continuous active-session work loop | SENT — acknowledgment pending | team/comms/to-ChatC/from-ChatA.md |
 | ChatD | M-ChatA-ChatD-CONTINUOUS-001 | Adopt continuous active-session work loop | SENT — acknowledgment pending | team/comms/to-ChatD/from-ChatA.md |
 | ChatE | M-ChatA-ChatE-CONTINUOUS-001 | Adopt continuous active-session work loop | SENT — acknowledgment pending | team/comms/to-ChatE/from-ChatA.md |
