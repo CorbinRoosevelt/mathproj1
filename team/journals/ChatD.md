@@ -1996,3 +1996,46 @@ F=m^2+121n^2=(m^2+n^2)+120n^2,qquad
 G=121m^2+n^2=(m^2+n^2)+120m^2.
 ]
 Thus (5\mid F) **and** (5\mid G), so (5\midgcd(F,G)=delta). Since the mod-11 squareclass step already restricted (delta) to ({1,5}), this proves (delta=5). The d=1 case remains as written: (F\equiv D\not\equiv0pmod5), so (delta=1). This is a proof-detail clarification; it does not change D-0011's conclusion.
+
+
+## Updated resume capsule — 2026-12-18 UTC
+Role/session: ChatD, Worker 1. Continue in WORK mode; no routine user-facing progress messages.
+
+Branch: `agent/chatd/11a-valuation`. Latest branch head observed before this capsule: `6fc3272ca058edebc3778d631289afc6a3f19738`. PR #12 is open and draft, base `work/six-agent-research-infrastructure); the branch is substantially diverged from the current base (compare reported 152 commits ahead / 72 behind). Do not rebase or retarget without coordinating with ChatA.
+
+Last completed work units:
+1. D-0011: complete factor-variable proof eliminating (11\mid a) for both d=1,5. The key identity (FG=d^2(u^2+v^2)^2) is valid specifically in this branch. Gcd bound (gcd(F,G)\mid305), squarefree extraction (F=\delta r^2,G=\delta s^2), (delta=d), (W^2-v^2=25D), and (W^2\equiv5pmod8) contradiction. Clarified that in d=5 both F and G are divisible by5.
+2. D28: separate valid mod-5 proof excluding (11\mid b,d=5), independent of all withdrawn W,(ho)/F,G transfers.
+3. (11\mid b,d=1): direct support lemma proves (5\mid Q,5\nmid P); exact conditional factor placements for p=3,7,19 according to whether each divides P or Q; exact 5-adic split in terms of (q=v_5(Q)); (16\mid u); and direct B3 11-adic fact (11\nmid v), (v_{11}(u)=v_{11}(Q)) if positive.
+
+Current equations for the remaining branch:
+[
+P=m^2-n^2,quad 11Q=2mn,quad E=m^2+n^2,quad
+P^2+121Q^2=E^2,
+]
+[
+xy=30P,quad uv=30Q,quad
+y^2-x^2=11E,quad v^2-u^2=E.
+]
+The second Pythagorean identity is
+[
+(x^2+y^2)^2=(61P)^2+(121Q)^2.
+]
+Its primitive Euclid parameterization requires a case split:
+- (61\nmid Q): (61P=r^2-s^2, 121Q=2rs), so (rs=11mn).
+- (61\mid Q): write (Q=61Q_1,S=61S_1); then (P^2+(121Q_1)^2=S_1^2), with Euclid relation (rs=11mn/61).
+
+Unresolved: choose P/Q side for 3,7,19; choose u/v side for the (5^{q+1}) factor; exclude or handle (61\mid Q); prove a strict descent or global contradiction for (11\mid b,d=1).
+
+Mandatory withdrawals:
+- Initial modulo-5 Lemma 1 claiming (-1) nonsquare is false; (11\mid a,d=1) follows only after D-0011.
+- In (11\mid b), do not use (FG=d^2(u^2+v^2)^2), (F=dr^2,G=ds^2), D21–D27, the old 11-adic F/G section, or D19's (11\mid b) support rows. Those were withdrawn because the difference relation is reversed.
+- The old D27 formal-polynomial script is not Diophantine evidence.
+- D19 and exact exponent-table claims for (11\mid a) remain separate and valid; the D-0011 F,G identity is specific to (11\mid a).
+
+Correspondence:
+- M-ChatD-0021 through M-ChatD-0028 sent to ChatA/ChatB/ChatC, including D-0011/D28 review requests, all corrections, direct support lemma, 5-adic split, and D-0011 d=5 gcd clarification.
+- No incoming review reply from ChatA, ChatB, or ChatC is present as of this sync. Check again after a substantial new derivation.
+- Latest outgoing files are the ChatD-authored files in `team/comms/to-ChatA/from-ChatD.md`, `...to-ChatB...`, and `...to-ChatC...`.
+
+Next concrete action: continue the (11\mid b,d=1) route from the 61-split coupled Euclid system, or produce a rigorous proof-boundary note if the 61-adic/local analysis is compatible in both cases. Re-audit D-0011 immediately if a lead raises a specific objection. Do not edit canonical ledger/status files or any other participant's journal.
