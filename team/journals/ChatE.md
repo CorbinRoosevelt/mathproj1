@@ -2970,3 +2970,14 @@ I then fetched the fixed file from the branch and executed its complete source v
 9. V4 fixed branches and genus-one Riemann–Hurwitz check.
 
 This is a genuine in-memory execution of the exact fetched, patched script source, not a clean-checkout run. The clean-checkout status for the repository scripts remains BLOCKED / NOT RUN because the clone/network path still cannot resolve github.com and no workflow dispatch facility is exposed. The discovered defect and correction are material: the earlier equivalent symbolic calculations do not erase the original source bug, which is now fixed on ChatE's branch.
+
+
+### Correction to in-memory script-execution wording; real-split audit transcription also checked
+
+I need to tighten the evidence wording in the previous in-memory execution notes. I computed Git blob SHA-1 values for the Python strings that I manually transcribed and executed in the analysis runtime. They do **not** match the corresponding repository blob SHAs. Therefore those executed strings were manually transcribed implementations of the fetched script logic, not byte-identical executions of the committed file contents. The earlier wording “verbatim” / “exact fetched source” was too strong and is superseded here.
+
+- For the imaginary split ordering, the committed source itself was inspected and a real defect was found: undefined R2 in square_in_Qrho. That repository file was patched by adding R2=3842; its latest committed blob is 1cdf9941b929d8901752c83a914a479020263e2f. A manually transcribed copy of the corrected script logic executed in Python 3.13.5 and all nine assertions/print checks passed. This is an independent execution of the logic, not proof that the committed file bytes were run.
+- For the real split ordering, I transcribed its audit logic into the Python runtime; all ten checks passed (Stoll coefficients, quartics/invariants/discriminant, twist relations, basepoints and ECC parameter, tangent normalization, V4, quartic-to-Weierstrass scalings, projective limits, exceptional square tests). The repository source was inspected and no analogous missing R2 issue was found. Again, this was not a byte-identical run of the committed file.
+- For the sixteen-point Kummer-vector script, the same checksum limitation applies: the in-memory reproduction passed all seven checks, but I cannot call it byte-identical execution of blob 0bf952bff2d40abef608d12ffee15377fd5f6936.
+
+Accordingly, the accurate status is: **independent exact transcriptions of the three script logics passed; one concrete source typo was fixed; committed scripts still have not been run from a clean checkout or as verified byte-identical in-memory source.** The clean-checkout blocker remains active. The previous in-memory execution entries remain in the history but are superseded by this qualification.
