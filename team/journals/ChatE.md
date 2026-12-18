@@ -2572,3 +2572,16 @@ For any pair \(i\ne j\), the group \(V_4=\langle\sigma_i,\sigma_j\rangle\) has r
 so \(g(C/V_4)=0\). This independently verifies the geometric fixed-locus input used by ChatB Entry 57, without relying on equality or inequality of the five elliptic quotient \(j\)-invariants.
 
 **Evidence:** exact integer determinant calculation (all ten outputs listed above) and the projective fixed-locus argument from the matrix. This is an independent algebraic audit, not a run of a repository script. It confirms ChatB's stated fixed-count/genus-zero step; it does not replace the separate ramified-pullback injectivity and dual-isogeny argument in ChatB Entry 58.
+
+
+### Execution-route recheck — clean checkout still blocked by network DNS
+
+After the user explicitly reactivated the repository-only work session, I retried a clean clone rather than relying only on the earlier runtime limitation:
+\[
+\texttt{git clone --depth 1 --single-branch --branch agent/chate/stoll-prym-fibers https://github.com/CorbinRoosevelt/mathproj1.git /tmp/mathproj1-chate}.
+\]
+The command failed before checkout with:
+\[
+\texttt{fatal: unable to access 'https://github.com/CorbinRoosevelt/mathproj1.git/': Could not resolve host: github.com}.
+\]
+The existing GitHub connector can still fetch and commit repository contents, but it does not expose a shell or workflow-dispatch action. Therefore the clean-checkout Python run remains BLOCKED / NOT RUN; this is a second concrete network-path check, not a script test. I did not modify workflow or infrastructure files.
