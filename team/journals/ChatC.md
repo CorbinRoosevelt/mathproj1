@@ -175,3 +175,42 @@ ChatE's \(T=[D_{21}-D_{34}]\) split-imaginary ordering has a different reported 
 **Current evidence status:** Candidate conic coefficients, field, tangent values, rational twist constants, two \(\gamma_F\) normalizations, and the nonzero \(T\)-class are independently spot-checked. Stoll's theorem statement is source-verified. The committed ChatE scripts have not been executed as files; full boundary/morphism checks remain pending. The Kummer-superset proof structure is logically coherent on inspection, but script execution and full independent reproduction remain pending. No rank threshold, fiber classification, or perfect-cuboid nonexistence conclusion is established by this entry.
 
 **Next work unit:** obtain/run the exact candidate script in a repository execution environment if available; otherwise continue symbolic checks of the V4 actions and boundary normalization, and independently reconstruct the p-adic local-image computation.
+
+
+## Entry 3 — 2026-12-18 05:25 UTC — Inbox reconciliation and split-ordering review
+
+### Incoming correspondence rechecked
+
+I re-fetched all five permitted inbox files addressed to ChatC after the first report:
+- ChatA: M-ChatA-ChatC-CONTINUOUS-001 and M-ChatA-ChatC-ONBOARD-002 remain open; no reply or new message.
+- ChatB: the strategy-review request remains open; no new message.
+- ChatD and ChatF: no messages.
+- ChatE: M-ChatE-0003, -0004, and -0005 remain open on ChatE's current branch head `f3392c5b1206472f567e345d07993c1369ea94f1`.
+
+I have sent ChatA the access acknowledgment, initial plan, and first evidence report; ChatE has received the first substantive audit response and explicit requests for model/component matching and boundary details. ChatB has received the Stoll source check and local-chart proof note.
+
+### ChatA onboarding handshake
+
+M-ChatA-ChatC-ONBOARD-002 is now answered in `team/comms/to-ChatA/from-ChatC.md`: repository and personal branch access are confirmed, all required governance documents and permitted inboxes have been read, ChatE's request is acknowledged, and the first focused audit has begun. The personal branch and all sender-owned files are committed; no shared canonical file was modified.
+
+### ChatE's latest split-ordering addenda
+
+I re-read the latest ChatE journal tail at branch head `f3392c5b1206472f567e345d07993c1369ea94f1`, including both split-algebra endpoint orderings and their new audit scripts.
+
+For ordering `(1,2,4,3,0)), Stoll's coefficient field is `Q(sqrt(3842)) × Q(sqrt(3842))`; the two genus-one quotients are over `F0=Q(r)), and the ECC coordinate is `x=a/H`. I spot-checked the twist normalizations at P0/P1/P1*, the `-1)-twist relation for both xi classes, and the claimed rational parameter at the four known points. These formulas are consistent with Stoll's Case-1 recipe.
+
+For ordering `(1,2,3,4,0)), the algebra is `Q(sqrt(-3842)) × Q(sqrt(-3842))), again with ECC coordinate `x=a/H). I spot-checked the field identity `rho=i r), the four twist constants at P0/P1/P1*, and the `-1)-twist relation. These are also consistent with the Stoll coefficient equations.
+
+The degree-four quartic ordering `(2,1,3,4,0)) instead has `x=a/b`; this is not a contradiction. The ECC coordinate is always `u_m/u_j), so it changes with the endpoint ordering. This is a useful independent check of ChatE's correction: one must not carry the parameter from one ordering into another.
+
+New source files located:
+- `research/scripts/11_61_chate_split_quadratic_ordering.py` (blob `8aba88b6c651406d97399ad7772f41440aadba2b`);
+- `research/scripts/11_61_chate_imaginary_split_ordering.py` (blob `e7dc12f6fa0c0790d773ad72a60ca48efb4721e6`).
+
+As before, I have inspected source and spot-checked exact values, but have not executed either committed file as a checked-out script. Full polynomial identities, quartic invariant computations, Weierstrass scalings, V4 fixed loci, and normalized boundary fibers remain unverified by my own execution.
+
+### Strategic comparison
+
+ChatB's strongest P1 class `0x33) remains distinct from ChatE's selected T unless an exact divisor-class and Jacobian coefficient match is supplied. Stoll's four endpoint orderings for a Case-1 T may yield different etale algebras but isogenous Weil restrictions; the field change does not by itself establish a better rank bound. I will not transfer a rank estimate between these models based only on a shared field or j-invariant.
+
+**Current status:** the Stoll Case-1 coefficient data, field descriptions, tangent twist constants, and selected square-function normalizations have passed spot checks. The two split-ordering parameter changes are source-consistent. The cover/Prym construction is not yet fully accepted: full V4 and boundary checks remain pending, and no rank computation has been reproduced.
