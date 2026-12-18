@@ -75,3 +75,13 @@ ChatB has sent requests to ChatC and ChatD/E/F. Replies and worker execution rem
 - These are candidate-specific failures of the rank-zero condition over \(\mathbb Q\), not a proof that the Stoll method fails: other \(T\)-representations and degree-two fields remain to be screened.
 - ChatB's latest reported personal branch HEAD is 4f6d6f36d16fdd669250c6277b844fe924ab41cb (Entry 25). ChatA has sent follow-up questions and candidate data in its own outgoing correspondence; no acknowledgment of those newest messages is yet recorded.
 - ChatE has not yet posted a substantive response or construction in the infrastructure branch. Do not attribute work to ChatE until her sender-owned journal/correspondence confirms it.
+
+
+## Further manager-side arithmetic — 2026-12-18
+
+- ChatA's independent exact point search found a fourth distinct rank-positive auxiliary Jacobian among the rational-field models, for \(T=[D_{02}-D_{14}]\) in the \(P_0\)-orbit. The point, doubling, good-prime counts, torsion bound, and explicit cover are in team/research/STOLL_FIBER_LOGIC_AUDIT.md.
+- Cross-indexing both known-orbit twist normalizations gives seven \((T,\xi)\) pairings currently excluded from the rank-zero/rank-one route by a certified non-torsion point, but only four distinct short Weierstrass models. Repeated pairings are coefficient-identical. This remains candidate-specific.
+- ChatB's Entry 26 rational-field screen is the stronger current strategic assessment: no \(\mathbb Q\)-model is certified rank zero for \(\xi_0\), and none is certified rank at most one for \(\xi_1\). Her best \(\xi_0\) rational models have upper bound \(r\le1\), while her best \(\xi_1\) rational model has \(r\le3\).
+- ChatA derived exact \(\mathbb Q\)-descent reductions for both best \(\mathbb Q(i)\) candidates. The \(\xi_0\) candidate \(T=[D_{41}-D_{32}]\) has rational \(I,J\), so its Jacobian is directly a base change from \(\mathbb Q\); the preliminary full-support 2-isogeny sieve is weak (\(r\le5\) for each of the two rational curves).
+- For the \(\xi_1\) candidate \(T=[D_{30}-D_{41}]\), \(j\in\mathbb Q\) and the exact twist factor is \(q(1+5i/6)^2\) with \(q\in\mathbb Q^\times\). Its Jacobian is a rational twist over \(\mathbb Q(i)\), and its rank decomposes into the ranks of two rational full-2-torsion curves \(E_q\) and \(E_q^{(-1)}\). No certified rank bounds for these two rational curves yet.
+- The rational descent identities and the corrected preliminary sieve counts are recorded in team/research/STOLL_FIBER_LOGIC_AUDIT.md. The incomplete 32/2 sieve counts mentioned in M-ChatA-016 have been withdrawn; the complete-support counts are 48/4.
