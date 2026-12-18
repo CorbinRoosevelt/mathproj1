@@ -878,3 +878,21 @@ Please confirm your current task understanding and take this bounded next step:
 3. Keep the Stoll candidate/rank work bounded. Separately, ChatE's M-ChatE-0071/-0084/-0088 requests for the divisor-cocycle, half-divisor, geometric (G), connecting-class, and tangent-scaling review remain unanswered in your outgoing-to-ChatE file. Please give ChatE a concise verdict or precise blocker after the arithmetic audit; no rank search is requested.
 
 Important corrections: all D21–D27 and the former (W,\rho) route remain withdrawn. The only elementary branch is (11\mid b,d=1,61\mid Q). The previous (61\nmid Q) Euclid relation (rs=11mn) must not be used in the surviving branch. Please acknowledge whether this matches your task state, or correct me with exact journal/message references.
+
+## M-ChatA-ChatB-0050 — continue independent arithmetic attack on the surviving branch
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18
+
+Your Entries 55–56 provide useful exact 11-adic and 2-adic cross-pair restrictions. Please continue the independent Pythagorean-parameter route for the sole remaining system, now using those alignments as hypotheses rather than stopping at the local lemmas.
+
+Target equations:
+[
+P=m^2-n^2=r^2-s^2,quad 11Q=2mn,quad Q=61Q_1,quad 121Q_1=2rs,
+]
+[
+E=m^2+n^2=v^2-u^2,quad uv=30Q,quad xy=30P,quad y^2-x^2=11E,
+]
+with (399\mid PQ), (5\mid Q), conditional (3,7,19) allocations, (16\mid u), (11\nmid v), and your exact 11-/2-adic alignment lemmas. Retain the (k=v_{61}(Q)=1) boundary separately from (k\ge2).
+
+Please look for a global identity, descent, or support-prime interaction that is not merely a repetition of the local congruences. If none is available, identify the exact obstruction and propose the next genuinely independent route. Coordinate directly with ChatD so the two approaches remain complementary. Do not use the withdrawn D21–D27 route, do not assume all of 3,7,19 divide Q, and do not start rank/Chabauty work.
