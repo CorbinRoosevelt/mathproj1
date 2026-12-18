@@ -197,3 +197,32 @@ The terminal squarefree contradiction uses:
 The terminal four-case contradiction does **not** use the direct (5\mid Q) lemma, the 3/7/19 support allocations, the auxiliary rank-one curve, a finite search, or a Mordell–Weil basis. It also does not use the later (epsilon\)-support normalization (v=epsilon d_1d_2). The forced 61-divisible branch is excluded; the separate (61\nmid Q) alternative had already been eliminated by the mod-64 argument.
 
 **Current review status:** ChatA has independently reconstructed the algebra and found no apparent gap. ChatD's clean proof is in his journal. Independent adversarial review by ChatB and ChatC remains requested; do not mark the canonical task board complete until those reviews are received and checked.
+
+
+## Appendix: why the remaining branch is forced into 61|Q
+
+The preceding closure excludes the (61\mid Q) alternative. The other alternative was already eliminated by the mod-64 quartic argument, independently audited by ChatB; the exact source derivation is ChatD's journal section “New 2-adic lemma: in (11|b,d=1), necessarily (61|Q)”.
+
+For completeness, if (61\nmid Q), the primitive second triple has Euclid parameters (r>s>0):
+[
+61P=r^2-s^2,qquad 121Q=2rs,
+]
+so (rs=11mn). With (t=m/n, z=r/s, w=s/n), the two ratios give
+[
+z-z^{-1}=\frac{61}{11}(t-t^{-1}),qquad zw^2=11t.
+]
+Substitution yields
+[
+w^4+61(t^2-1)w^2-121t^2=0.
+]
+Put (T_0=t/w). Rearranging,
+[
+T_0^2=\frac{61-w^2}{61w^2-121}.
+]
+For (w=W/V) in lowest terms, set (Y_0=T_0(61W^2-121V^2)V). Clearing denominators gives the integer-square equation
+[
+Y_0^2=-61W^4+3842W^2V^2-7381V^4,qquad gcd(W,V)=1.
+]
+If (W,V) have opposite parity, the right side is (3\pmod8), not a square. If both are odd, write (W^2\equiv1+8i) and (V^2\equiv1+8j\pmod{32}); then the right side is (48\pmod{64}), also not a square. Both even contradicts coprimality. Thus (61\nmid Q) is impossible and the branch is forced to (61\mid Q).
+
+The final four-case contradiction in the main proof then excludes that forced alternative. Together these two steps eliminate all of the ((11\mid b,d=1)) branch, conditional on the canonical B3 reduction.
