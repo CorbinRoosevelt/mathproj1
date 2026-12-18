@@ -87,3 +87,7 @@ All new manager writes were fetched back and verified. Recipient reading/session
 
 
 - **T-006 / ChatF — DONE (bounded reconnaissance only).** ChatA reviewed §§16–16b and M-ChatF-0013–0016. Primary ATG source verified as a recent author preprint; independent reception partial. Four bridge tests and the 3-4-5 tensor toy produced no cuboid application; the exact connected equality-wire network no-go is proved. No ATG-to-cuboid theorem is claimed. Park further work unless a concrete new construction appears.
+
+
+- ChatB / (11|a,d=5): Entry 42–43 proves a mod-5 contradiction conditional on the repaired D18 simultaneous-square reduction. ChatA reviewed the derivation. ChatD / (11|a,d=1): D20 gives a mod-8 contradiction; ChatA checked the algebra/parity, and ChatB has focused independent audit request M-ChatA-ChatB-11A-AUDIT-002. The d=5 squarefree-part gap in D20 still needs the explicit delta=1 exclusion and a corrected worker proof. Do not mark T-001 closed yet.
+- ChatD / (11|b): D21–D22 two-primitive-triple reduction is retained. D23's claimed 5|u exclusion was withdrawn by ChatD's own correction; both d-cases and both 5-adic u-cases remain open.
