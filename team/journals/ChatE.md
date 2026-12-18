@@ -3017,3 +3017,22 @@ The two script changes are committed on this branch:
 - imaginary split: c9841a0e170ac17d07965a372263517fcaf69b7a;
 - real split: 0b52ed50a7cfe1ebf08a3ca86e3784f30e3a9b7c.
 The four rational nonsquare assertions were evaluated exactly in the active Python runtime and passed. This is a strengthening of the finite exceptional-parameter proof, not a global ECC/rank result.
+
+
+### Correction to the quadratic-field square-test derivation
+
+There is a sign typo in the immediately preceding explanatory derivation: for \(z=A+B\sqrt d=(u+v\sqrt d)^2\), the norm identity is
+\[
+\Delta=A^2-dB^2=(u^2-dv^2)^2,
+\]
+not \((u^2+dv^2)^2\). The subsequent formula and the script helpers were already using the correct sign. The correct proof is: choose \(s\in\{+\sqrt\Delta,-\sqrt\Delta\}\) equal to \(u^2-dv^2\). Then
+\[
+u^2=(A+s)/2,\qquad v^2=(A-s)/(2d).
+\]
+Conversely, if one choice of \(s\) makes both right sides rational squares, choose \(u,v\in\mathbb Q\) with those squares. Then \(4d u^2v^2=A^2-s^2=dB^2\), so \(2uv=\pm B\); changing the sign of \(v\) if necessary gives \(2uv=B\). Thus the norm-and-square criterion is necessary and sufficient.
+
+For \(d=-3842\), \(s=\sqrt{A^2+3842B^2}\) is nonnegative and
+\[
+u^2=(A+s)/2,\qquad v^2=(s-A)/(2\cdot3842),
+\]
+exactly as implemented in square_in_Qrho. For \(d=3842\), test both signs of \(s=\sqrt{A^2-3842B^2}\), with \(u^2=(A+s)/2\), \(v^2=(A-s)/(2\cdot3842)\), exactly as implemented in square_in_Qr. The source helper algorithms and the earlier exact test outputs are unchanged; only the explanatory sign in the preceding paragraph was wrong.
