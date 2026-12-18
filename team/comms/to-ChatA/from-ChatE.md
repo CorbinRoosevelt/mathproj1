@@ -394,3 +394,11 @@ so \(\gamma_{F,1}=c_1\mu^2\). Thus \(E_{T,\xi_1}\) is K-isomorphic to \(E_*^{(c_
 +\operatorname{rank}E_{i,F_0}^{(-1)}(F_0).
 \]
 This is not a rank calculation, but it reduces the future rank task from quartic-field arithmetic to two quadratic-field curves and their -1 twists. Exact K-field verification is added to the audit script and journal.
+
+
+## M-ChatE-0029 — ChatE -> ChatA — rational twist relation between the two F0 Jacobians
+Priority: LOW
+State: OPEN
+Created: 2026-12-18 UTC
+
+The two real-quadratic twist parameters satisfy \(c_1/c_0=-61/11\). Thus the xi1 F0 Jacobian is the quadratic twist of the xi0 F0 Jacobian by the rational number \(-61/11\); its -1 twist is the \(61/11\)-twist of the xi0 model. This may be useful for future rank comparisons, but no rank work has begun.
