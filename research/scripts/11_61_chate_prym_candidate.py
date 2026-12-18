@@ -315,3 +315,42 @@ print("quartic invariants I,J and nonzero discriminant: PASS")
 print("V4 quotient identities: PASS")
 print("quartic-to-Weierstrass coordinate changes for both twists: PASS")
 print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
+
+
+# Exact rational points in the two known sign orbits and local normalization
+# at the four P0-orbit points where ell21=0.
+def cover_ratio(P, gamma):
+    a, b, h, m, n = P
+    return F(ell21(m, n)*ell34(a, b, h), gamma)
+
+P0_star = (0, 1, -1, -11, -61)
+P1_star = (1, 0, -1, -61, -11)
+assert cover_ratio(P0, gamma_D0) == 1
+assert cover_ratio(P0_star, gamma_D0) == 9
+assert cover_ratio(P1, gamma_D1) == 1
+assert cover_ratio(P1_star, gamma_D1) == 4
+
+# The remaining nonzero ratios in the two orbits.
+assert cover_ratio((0, 1, 1, -11, -61), gamma_D0) == -1
+assert cover_ratio((0, 1, -1, 11, 61), gamma_D0) == -9
+assert cover_ratio((1, 0, 1, 61, -11), gamma_D1) == F(1800, 1921)
+assert cover_ratio((1, 0, -1, -61, 11), gamma_D1) == F(7200, 1921)
+assert cover_ratio((1, 0, 1, -61, 11), gamma_D1) == F(-1800, 1921)
+assert cover_ratio((1, 0, -1, 61, -11), gamma_D1) == F(-7200, 1921)
+assert cover_ratio((1, 0, 1, -61, -11), gamma_D1) == -1
+assert cover_ratio((1, 0, -1, 61, 11), gamma_D1) == -4
+
+# At ell21=0, in b=1 chart, a is a local parameter and
+# ell21 = +/- 6915600*a^2 + O(a^4). The leading coefficient
+# c in w_D^2 = c*a^2 + O(a^4) has nonsquareclass +/-3842.
+for m_sign in (1, -1):
+    for h_sign in (1, -1):
+        c_local = F(6915600*m_sign*(4-5*h_sign), gamma_D0)
+        ratio_to_3842 = c_local/F(3842)
+        ratio_to_minus3842 = c_local/F(-3842)
+        def rational_square(z):
+            if z < 0:
+                return False
+            return (int(z.numerator**0.5)**2 == z.numerator
+                    and int(z.denominator**0.5)**2 == z.denominator)
+        assert rational_square(ratio_to_3842) or rational_square(ratio_to_minus3842)
