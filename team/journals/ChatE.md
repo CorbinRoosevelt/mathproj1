@@ -636,3 +636,6 @@ is exactly the quadratic twist of \(E_*\) by \(\gamma_{F,i}\) over \(K\). This f
 
 
 Among the two quartic-field endpoint choices that normalize both fixed representatives, the first row is preferable as a starting model for structural reasons: its \(\xi_0\) twist parameter \(-671/(60r)\) is in the real quadratic subfield \(\mathbb Q(r)\), so the Jacobian descends to that subfield and its rank over \(K\) splits into two quadratic-field ranks. In the third row \(\gamma_{F,0}=671i/(60r)\), so that immediate real-quadratic descent is lost. This is not a rank comparison, but it explains why the first row is retained as the canonical test model.
+
+
+**Kummer-evaluation zero/pole safeguard.** The shared Kummer-map script uses one fixed set of rational tangent functions, chosen to be nonzero on the known orbits and on its finite-field sample sets. For a newly reconstructed rational point, if any chosen numerator or denominator tangent value vanishes, do not feed zero into the squareclass routine. Replace that tangent point by another rational point on the same conic (or use a different Kummer basis/chart) and renormalize at \(P_0\); the squareclass map is independent of the rational tangent-point choice. This keeps the final Kummer-class certification valid even at quotient 2-torsion/boundary points.
