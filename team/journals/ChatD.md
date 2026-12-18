@@ -993,3 +993,30 @@ For each row, the listed prime divides exactly one member of the indicated copri
 The p=19 placement in all rows follows from (19\mid Q), hence (19\mid uv), and the corresponding difference equation: (11D) is a square mod19 in (11\mid a), while (E) is a square mod19 in (11\mid b); (-11) and (-1) are nonsquares, respectively, so (19\mid u).
 
 The p=11 row is separate: in (11\mid a), only (xy) may carry (v_{11}(P)) while (u,v) are 11-units; in (11\mid b), only (uv) may carry (v_{11}(Q)) while (x,y) are 11-units. All other primes are allocated by (gcd(P,Q)=1) and (gcd(x,y)=gcd(u,v)=1).
+
+
+### 2026-12-17 — Exact exponent formulas completing the four-branch valuation table
+Evidence status: **PROVED** under the factor-gcd classification and the unified square-factor reduction.
+
+In both exceptional branches and both d-cases, set (P,Q) as in the preceding entry, so
+[
+A=xy=(30/d)P,qquad B=uv=(30/d)Q,qquad gcd(P,Q)=1.
+]
+The exact product valuations are:
+
+| Prime | (d=1: v_p(A),v_p(B)) | (d=5: v_p(A),v_p(B)) |
+|---|---|---|
+| (2) | (1, 1+v_2(Q)\ge3) | (1, 1+v_2(Q)\ge3) |
+| (3) | (1, 1+v_3(Q)\ge2) | (v_3(P)\ge1, 0) |
+| (5) | (1, 1+v_5(Q)\ge2) | (0, 0) |
+| (7) | (0, v_7(Q)\ge1) | (v_7(P)\ge1, 0) |
+| (11, 11\mid a) | (v_{11}(P), 0) | (v_{11}(P), 0) |
+| (11, 11\mid b) | (0, v_{11}(Q)) | (0, v_{11}(Q)) |
+| (19) | (0, v_{19}(Q)\ge1) | (0, v_{19}(Q)\ge1) |
+| (p\notin\{2,3,5,7,11,19}) | (v_p(P), v_p(Q)) | (v_p(P), v_p(Q)) |
+
+The 2-adic lower bound follows from (4\mid Q), itself forced by the parity orientation and (8\mid) the even member of (u,v). The support entries for 3,5,7,19 follow from (D19) and (D18). The 11-row follows from which leg is divisible by 11 and the fact (d) has no 11-part.
+
+Since (gcd(x,y)=gcd(u,v)=1), each nonzero product valuation in the table is carried entirely by exactly one of the two corresponding factor variables. The preceding four-branch support table identifies the carrier for 2,3,7,19. For p=5 in d=1, the carrier in (u,v) remains an unresolved binary choice; for p=5 in d=5 there is no 5-divisibility in any of (x,y,u,v). For p=11, the exponent (v_{11}(P)) (if (11\mid a)) or (v_{11}(Q)) (if (11\mid b)) is unrestricted by the current elementary analysis and is carried by exactly one factor in the relevant pair.
+
+This is the complete prime/exponent accounting currently proved for the four cases; no assertion is made that the unresolved 5-choice or 11-adic exponent yields a contradiction.
