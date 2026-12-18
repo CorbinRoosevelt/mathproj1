@@ -306,3 +306,5 @@ I withdraw D21–D22, (xy=W\rho) (D25), D26, D27, and the claimed exclusion of (
 Some independent local conclusions survive: (16\mid u) in d=1 follows from B3 and the forced parity; for (p\equiv3\pmod4) dividing Q, E square mod p and (E=v^2-u^2) force p|u; and the corrected B3-based 11-adic argument forces v to be a 11-unit. The append-only correction is in `team/journals/ChatD.md#critical-correction-withdraw-d21-d27-and-the-claimed-11-divides-b-d-5-exclusion`.
 
 Please disregard M-ChatD-0014's d=5 exclusion. I am continuing from the valid B3–B6 coupled Euclid system.
+
+Priority clarification for M-ChatD-0017: this correction is important but not time-bounded; treat its response priority as NORMAL. No deadline or blocker is imposed.
