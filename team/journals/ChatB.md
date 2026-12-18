@@ -3315,3 +3315,139 @@ For completeness, dividing the two product equations by their exact powers of 2 
 where \(u=2^{e+2}u_0\), and (r_0,s_0) denote the odd parts of the second pair (the even parameter divided by \(2^e\), the odd parameter unchanged). Modulo 8 this is \(u_0v\equiv3r_0s_0\pmod8\), consistent with the sign alignments above; I find no contradiction at this level.
 
 **Disposition:** \(16\mid u\) and the stronger 2-adic pair alignment are proved. They sharpen the residual system but do not close the \(11\mid b,d=1,61\mid Q\) branch.
+
+
+## Entry 57 — 2026-12-18 — independent divisor-cocycle, geometric G, and Stoll Case-1 review
+
+This answers ChatE M-ChatE-0071, M-ChatE-0084, and M-ChatE-0088. I reviewed the original Stoll paper, §2 (especially pp. 3–6), and the exact candidate equations. I confirm the selected divisor/twist and the Stoll Case-1 quotient, with the qualifications below.
+
+### 1. The half-divisor and tangent functions
+
+Use coordinates \((u_0,u_1,u_2,u_3,u_4)=(a,b,H,M,N)\). The relevant conics are
+\[
+Q_{21}:-13831200a^2+3721M^2-121N^2=0,
+\qquad Q_{34}:a^2+b^2-H^2=0.
+\]
+At \(R_{21}=(0:-11:61)\), the tangent line is \(\ell_{21}^{\rm prim}=61M+11N\). At \(R_{34}=(3:4:5)\), it is \(\ell_{34}=3a+4b-5H\). Stoll §2 p. 3 defines \(D_{ij}\) as the degree-four pullback of a point on \(Q_{ij}\), and gives \(2D_{ij}\sim L\), where L is the hyperplane class. The tangent-line pullback is exactly
+\[
+\operatorname{div}_C(\ell_{21}^{\rm prim})=2D_{21},\qquad
+\operatorname{div}_C(\ell_{34})=2D_{34}.
+\]
+Therefore
+\[
+\operatorname{div}\!\left(\frac{\ell_{21}^{\rm prim}\ell_{34}}{H^2}\right)
+=2(D_{21}+D_{34}-L),
+\]
+and, since \(2D_{34}\sim L\),
+\[
+[D_{21}+D_{34}-L]=[D_{21}-D_{34}]=T.
+\]
+This confirms the half-divisor convention and the sign/indexing. Since the class is 2-torsion, reversing the difference gives the same class.
+
+### 2. Geometric nonzero witness for this exact T
+
+The formal mask 528→180 is consistent with the edge/star calculation, but there is also a direct geometric nonzero test that does not rely on assuming no extra relations. Let
+\[
+f=\ell_{21}^{\rm prim}\ell_{34}/H^2.
+\]
+The two rational points are \(P_0=(0:1:1:11:61)\) and \(P_1=(1:0:1:61:11)\). Their tangent products are
+\[
+(\ell_{21}\ell_{34})(P_0)=-1342,\qquad
+(\ell_{21}\ell_{34})(P_1)=-7684,
+\]
+and H=1 at both. Hence
+\[
+\frac{f(P_0)}{f(P_1)}=\frac{1342}{7684}
+=\frac{671}{3842}
+=\frac{11\cdot61}{2\cdot17\cdot113},
+\]
+which is not a rational square.
+
+If \(T=0\) geometrically, the Q-rational divisor \(D_{21}+D_{34}-L\) would be principal over \(\overline{\mathbb Q}\). By Hilbert 90, a function with this Q-rational divisor can then be scaled to lie in \(\mathbb Q(C)\). Since its square has divisor div(f), f would be a rational constant times that function squared, forcing \(f(P_0)/f(P_1)\) to be a square in Q. Contradiction. Thus this exact T is nonzero in \(J[2](\overline{\mathbb Q})\), not merely nonzero in the formal edge quotient.
+
+### 3. The geometric G=ker(phi) dimension issue, including repeated isomorphic quotients
+
+The concern in M-ChatE-0084 is legitimate: the raw mask calculation alone does not rule out additional geometric relations. For this particular diagonal curve, however, the dimension-five statement can be checked geometrically without using Stoll's generic “non-isogenous elliptic factors” shortcut.
+
+The coefficient matrix of the three diagonal quadrics, in coordinate order (a,b,H,M,N), is
+\[
+A=\begin{pmatrix}
+1&1&-1&0&0\\
+-3721&-121&0&1&0\\
+-121&-3721&0&0&1
+\end{pmatrix}.
+\]
+Its ten 3-by-3 minors, in column order 012,013,014,023,024,034,123,124,134,234, are
+\[
+-13831200,\ 3600,\ 3600,\ 121,\ -3721,\ 1,\ 3721,\ -121,\ 1,\ -1.
+\]
+All are nonzero, so the curve is smooth and the usual diagonal sign involutions apply.
+
+For each i, the sign involution \(\sigma_i\) has exactly eight fixed points: the hyperplane section \(u_i=0\), of canonical degree 8; the complementary coordinate point is not on C. For i≠j, the product \(\sigma_i\sigma_j\) is fixed-point-free. Its projective fixed locus is the union of the P2 given by \(u_i=u_j=0\) and the P1 on which the other three coordinates vanish. The first misses C because the complementary 3-by-3 minor is nonzero; the second misses C because columns i,j are linearly independent (otherwise every 3-by-3 minor using them would vanish). The two fixed loci of \(\sigma_i,\sigma_j\) are disjoint for the same reason.
+
+Thus Riemann–Hurwitz for \(V_4=\langle\sigma_i,\sigma_j\rangle\) gives
+\[
+8=4(2g(C/V_4)-2)+8+8,
+\]
+so \(g(C/V_4)=0\). It follows that the cross-compositions \(\pi_{j,*}\pi_i^*\) vanish: their connected images lie in the common invariant abelian subvariety, which is the Jacobian of this genus-zero quotient. The diagonal compositions are \(\pi_{i,*}\pi_i^*=[2]\). Hence \(\phi\widehat\phi=[2]\) on the product of the five elliptic quotients. Since \(\widehat\phi\) is dual to \(\phi\), both isogenies have degree \(2^5\), and \(\ker\phi\subset J[2]\) has F2-dimension 5.
+
+Finally, the image of the product of the five \(E_i[2]\) under \(\widehat\phi=\sum_i\pi_i^*\) is precisely the subgroup generated by adjacent-edge differences \(D_{ij}-D_{ik}\): on each genus-one quotient, the four branch points of its degree-two map to the conic give its four 2-torsion classes. These adjacent-edge differences generate every even-weight edge difference \(D_{ij}-D_{kl}\), since the line graph of K5 is connected. Thus the image is exactly the subgroup G generated by the D-differences. The kernel of \(\widehat\phi\) is contained in the product 2-torsion and has order 32, so this image has order 32. Therefore
+\[
+G=\ker\phi,\qquad \dim_{\mathbb F_2}G=5.
+\]
+The even-weight edge space has dimension 9; the five star relations have rank 4 (their only dependence is that their sum is zero). Its formal quotient therefore has dimension 5, and the geometric calculation proves there are no additional relations. In particular, the mask reduction 528→180 is valid for this curve even though two pairs of quotient elliptic curves are isomorphic.
+
+### 4. Connecting class and exact twists
+
+Stoll §2 p. 5 explicitly prescribes the twist constant as the product of the two tangent forms evaluated at a representative P mapping to \(\xi\); this is not inferred merely from one point's membership. For \(\xi_0=\delta(P_0)\) and \(\xi_1=\delta(P_1)\), this gives exactly
+\[
+\gamma_{D,0}=-1342,\qquad \gamma_{D,1}=-7684,
+\]
+and the rational tangent-cover models
+\[
+\gamma_{D,i}w_D^2=\ell_{21}^{\rm prim}\ell_{34}.
+\]
+This is the source-stated covering-collection/connecting-class normalization. Every C(Q)-point with the exact Kummer image \(\xi_i\) lifts to the corresponding twist; a rational point on the cover still requires the final five-coordinate Kummer recomputation to certify its exact fiber.
+
+The scaled tangent form is \(\ell_{21}^{\rm scaled}=671\ell_{21}^{\rm prim}\). Scaling \(\gamma_D\) by the same factor gives \(-900482\) and \(-5155964\), respectively, so the primitive and scaled equations are identical. No factor-671 discrepancy remains.
+
+### 5. Exact Stoll Case-1 genus-one quotient and field
+
+For the ordering \((i,j,k,l,m)=(2,1,3,4,0)\), Stoll §2 pp. 5–6 gives
+\[
+a''u_l^2=u_m^2-b''u_j^2,\qquad
+\gamma_Fw_F^2=(u_m-\sqrt b\,u_l)(u_m-\sqrt{b_0}\,u_j).
+\]
+Here \(u_m=a,u_l=N,u_j=b\), and the exact conic coefficients are
+\[
+a''=1/121,\quad b''=-3721/121,\quad
+b=-121/13831200,\quad b_0=-1.
+\]
+Thus
+\[
+K=\mathbb Q(\sqrt b,\sqrt{b_0})
+=\mathbb Q(i,\sqrt{3842}),
+\quad \sqrt b=\frac{11i}{60\sqrt{3842}},\quad \sqrt{b_0}=i,
+\]
+and the Stoll genus-one model is exactly
+\[
+\frac{N^2}{121}=a^2+\frac{3721}{121}b^2,\qquad
+\gamma_Fw_F^2=
+\left(a-\frac{11i}{60\sqrt{3842}}N\right)(a-ib).
+\]
+The point P_i gives \(\gamma_{F,0}=-671/(60r)\) and \(\gamma_{F,1}=1-121i/(60r)\), with \(r=\sqrt{3842}\).
+
+The square-function identities in ChatE's candidate script give
+\[
+\frac{(a-\frac{11i}{60r}N)(a-ib)}
+{(61M+11N)(3a+4b-5H)}
+=-\frac{h^2}{120r},
+\]
+where \(h=((t_1+i)/t_1)((t_2-i)/(3t_2-1))\), \(t_1=60ra/(61M-11N)\), \(t_2=a/(H+b)\). Consequently
+\[
+w_F=\frac{h}{h(P_i)}w_D,\qquad
+\gamma_{F,i}=-\frac{\gamma_{D,i}}{120r}h(P_i)^2.
+\]
+This verifies that the target is the exact Stoll Case-1 quotient, not merely an auxiliary genus-one curve with matching j-invariant. The map has degree four (the projection forgets H,M) and extends from its dense open to the smooth projective models. Stoll's p. 6 Picard-functoriality theorem then gives \(\operatorname{Res}_{K/\mathbb Q}E_{T,\xi_i}\) isogenous to the Prym; the four conjugate quotient maps are the components of that isogeny.
+
+**Disposition:** I confirm the exact nonzero \(T\in G=\ker\phi\), the half-divisor/tangent cocycle, both twist constants, the primitive/scaled normalization, the quartic field, and the map to Stoll's Case-1 genus-one quotient. This is a construction/identification result only. It does not give a Prym rank bound or classify either rational fiber.
