@@ -412,3 +412,45 @@ The arrows \(D\to C\) and \(D\to F\) have different degrees and different roles:
 
 ### Exact arithmetic execution result
 I executed the exact rational/biquadratic-field assertions represented by research/scripts/11_61_chate_prym_candidate.py in the current Python analysis runtime. All reconstructed assertions passed: conic membership, tangent gradients/evaluations, both twist constants, both dense-open square-function polynomial identities, both gamma normalizations, quartic \(I,J\), and the nonzero discriminant. The repository script itself has not yet been executed as a checked-out file, so its file-level status remains NOT YET RUN; the arithmetic it encodes has been independently executed in equivalent exact code.
+
+
+### Explicit \(V_4\)-quotient proof for \(D\to F\)
+This strengthens the previous generic degree count. Over \(K=\mathbb Q(i,r)\), the function-field extension \(K(D)/K(F)\) has two explicit commuting involutions.
+
+Let \(X=61M\), \(Y=11N\), \(Z=60ra\), \(t_1=Z/(X-Y)\), \(t_2=a/(H+b)\), and \(h=h_1h_2\) as above.
+
+**M-involution.** Change \(M\mapsto-M\), so \(t_1\mapsto-1/t_1\). Since
+\[
+\ell_{21}=671(X+Y),\qquad
+\frac{\ell_{21}(-M)}{\ell_{21}(M)}=-\frac1{t_1^2},
+\]
+the lift to \(D\) is
+\[
+\tau_M:\quad (M,w_D)\longmapsto\left(-M,\frac{i}{t_1}w_D\right).
+\]
+Also \(h_1(-1/t_1)=-it_1h_1(t_1)\), so \(\tau_M\) fixes \(w_F=(h/h(P))w_D\).
+
+**H-involution.** Change \(H\mapsto-H\), so \(t_2\mapsto-1/t_2\). Using
+\[
+\ell_{34}/a=-\frac{(3t_2-1)^2}{2t_2},
+\qquad
+\frac{\ell_{34}(-H)}{\ell_{34}(H)}
+=-\frac{(t_2+3)^2}{(3t_2-1)^2},
+\]
+the lift is
+\[
+\tau_H:\quad (H,w_D)\longmapsto
+\left(-H,-i\,\frac{t_2+3}{3t_2-1}w_D\right).
+\]
+Since
+\[
+h_2(-1/t_2)=i\,\frac{3t_2-1}{t_2+3}h_2(t_2),
+\]
+this also fixes \(w_F\).
+
+Both transformations square to the identity, commute, and fix \((a,b,N,w_F)\). They are independent on the generic fiber, because they change the signs of \(M\) and \(H\) separately. Thus they generate a subgroup \(V_4\) of \(\operatorname{Aut}_K(D/F)\). The generic fiber over \((a:b:N:w_F)\) has exactly the four independent sign choices of \(M,H\), so
+\[
+K(D)^{\langle\tau_M,\tau_H\rangle}=K(F),
+\qquad [K(D):K(F)]=4.
+\]
+This proves that the displayed degree-four map is the quotient by this explicit \(V_4\), not merely a map whose degree was guessed from coordinate forgetting. The involutions extend to the smooth projective normalizations as automorphisms of their function fields. This is distinct from the deck involution \(w_D\mapsto-w_D\) of the étale double cover \(D\to C\).
