@@ -289,3 +289,47 @@ They follow directly from \( (61M)^2-(11N)^2=(60ra)^2 \) and \(H^2-b^2=a^2\). In
 The remaining \(a=0\) sign choices are covered by the two cases in the table: on \(C\), after setting \(b=1\), \(H=\pm1\), \(M=\pm11\), \(N=\pm61\); \(61M+11N\) and \(61M-11N\) cannot both vanish. The \(H=-b\) subcase is covered by the \(t_2=\infty\) chart. Thus no point of \(C\) is omitted by the generic charts without a local chart available.
 
 For a fully formal statement, the rational map from the smooth projective normalization \(D\) to the smooth projective normalization \(F\) extends uniquely because every rational map from a nonsingular complete curve to a proper curve extends. The table supplies the relevant cancellation checks in the affine charts; the two quartic points at infinity are included by the \(z=1/t\) chart. This does not claim the map \(D\to F\) is étale (it is degree four and is expected to be ramified).
+
+
+### Source-level confirmation of the Stoll twist and Prym isogeny
+**Date:** 2026-12-18 UTC  
+**Status:** SOURCE-STATED plus exact model comparison.
+
+I have now checked Stoll, “Diagonal genus 5 curves, elliptic curves over Q(t), and rational diophantine quintuples,” §2, printed pp. 5–6 (arXiv:1711.00500). The relevant source statements are:
+- pp. 5–6: for \(T=[D_{ij}-D_{kl}]\), the singular model of \(D_{T,\xi}\) is \(\gamma w^2=\ell_{ij}\ell_{kl}\), with \(\gamma=\ell_{ij}(P)\ell_{kl}(P)\) for a rational \(P\) whose image is \(\xi\);
+- p. 6, Case 1: the genus-one curve has
+  \[
+  a''u_l^2=u_m^2-b''u_j^2,\qquad
+  \gamma_F w_F^2=(u_m-\sqrt b\,u_l)(u_m-\sqrt{b'}\,u_j),
+  \]
+  with \(\gamma_F=(\upsilon_m-\sqrt b\,\upsilon_l)(\upsilon_m-\sqrt{b'}\,\upsilon_j)\);
+- p. 6: the curve \(F_{T,\xi}\) has a \(K\)-point from \(P\), and Picard functoriality induces \(\operatorname{Res}_{K/\mathbb Q}E_{T,\xi}\to\operatorname{Jac}(D_{T,\xi})\), an isogeny onto the Prym.
+
+For our indices \((i,j,k,l,m)=(2,1,3,4,0)\), these are exactly the equations already displayed:
+\[
+a_1M^2=a^2-b_1N^2,\quad
+a_2H^2=a^2-b_2b^2,\quad
+a_3N^2=a^2-b_3b^2,
+\]
+with \(a_1=3721/13831200,b_1=-121/13831200\), \(a_2=1,b_2=-1\), \(a_3=1/121,b_3=-3721/121\). Thus Stoll's \(F\)-equation is precisely
+\[
+\frac{N^2}{121}=a^2+\frac{3721}{121}b^2,\qquad
+\gamma_F w_F^2=(a-\tfrac{11i}{60r}N)(a-i b).
+\]
+This also confirms the exact ECC map \(x=u_m/u_j=a/b\in\mathbb P^1\), as opposed to the auxiliary quartic parameter \(t\).
+
+The rational tangent-cover constants are exactly Stoll's prescribed \(\gamma_D=\ell_{21}(P)\ell_{34}(P)\):
+\[
+\gamma_{D,0}=-900482,\qquad \gamma_{D,1}=-5155964.
+\]
+The special algebraic-tangent constants are exactly Stoll's Case-1 formula:
+\[
+\gamma_{F,0}=(0-\alpha\cdot61)(0-i\cdot1)=-\frac{671}{60r},
+\quad
+\gamma_{F,1}=(1-\alpha\cdot11)(1-i\cdot0)=1-\frac{121i}{60r}.
+\]
+The square-function identities above give the explicit comparison \(w_F=(h/h(P))w_D\), so the rational tangent model and Stoll's Case-1 model are not just point-compatible; they are birationally linked by the displayed map. This closes the gamma-normalization comparison. The full divisor/connecting-class identification still uses the source theorem and the nonzero class check described below.
+
+**Étaleness and involution.** On an affine trivialization by a hyperplane section \(q\), the defining square-root function has divisor \(2(D_{21}+D_{34}-L)\). Its associated degree-zero class is \(T=[D_{21}-D_{34}]\), which is nonzero by the exact F_2 enumeration. Hence its square-root extension is a connected étale double cover. The deck involution is \(w_D\mapsto-w_D\). At a zero of either tangent section, the singular affine equation has local form \(w_D^2=s^2u(s)\) with \(u(0)\ne0\); after normalization it has two local branches \(w_D=\pm s\sqrt{u(s)}\), which are exchanged by the involution. Thus the apparent fixed points \(w_D=0\) in the singular model separate into two points on the normalization. Away from those divisors \(w_D\ne0\), so there are no fixed points. Riemann–Hurwitz then gives \(g(D)=2g(C)-1=9\).
+
+**Prym identification status:** the isogeny onto the Prym is now SOURCE-STATED by Stoll's Case-1 theorem, and the selected model is matched to his \(F_{T,\xi}\) by the coefficient and square-function calculations. The induced Picard-functoriality map is therefore the source's map for this explicit model; it is not inferred from dimension alone. The binary-quartic Jacobian calculation supplies the explicit elliptic model \(E_{T,\xi}\) used in the Weil restriction.
