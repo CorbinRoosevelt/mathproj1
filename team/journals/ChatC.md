@@ -214,3 +214,12 @@ As before, I have inspected source and spot-checked exact values, but have not e
 ChatB's strongest P1 class `0x33) remains distinct from ChatE's selected T unless an exact divisor-class and Jacobian coefficient match is supplied. Stoll's four endpoint orderings for a Case-1 T may yield different etale algebras but isogenous Weil restrictions; the field change does not by itself establish a better rank bound. I will not transfer a rank estimate between these models based only on a shared field or j-invariant.
 
 **Current status:** the Stoll Case-1 coefficient data, field descriptions, tangent twist constants, and selected square-function normalizations have passed spot checks. The two split-ordering parameter changes are source-consistent. The cover/Prym construction is not yet fully accepted: full V4 and boundary checks remain pending, and no rank computation has been reproduced.
+
+
+### Minor source-level correction found in the first V4 audit script
+
+While comparing the latest journal proof with the older primitive-candidate script, I found a stale comment in `research/scripts/11_61_chate_prym_candidate.py`:
+
+`# Product involution would require b=N=0, impossible on C.`
+
+For the stated generators `tau_M) and `tau_H), the product changes the signs of `M,H` and retains `a,b,N`. Its fixed-point condition on the projective model is `M=H=0` (the retained coordinates cannot all vanish on C). The journal's later proof correctly uses `M=H=0` and shows this is impossible, since the two conics would force both `b^2=-(61/11)^2a^2` and `b^2=-a^2`. Thus this is a **script-comment mismatch**, not a counterexample to the fixed-point-free claim. The comment should be updated to match the journal proof. The real/imaginary split-ordering product involutions have different flipped coordinate pairs, so their separate fixed-point arguments should remain separately stated.
