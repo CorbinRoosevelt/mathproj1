@@ -3036,3 +3036,28 @@ For \(d=-3842\), \(s=\sqrt{A^2+3842B^2}\) is nonnegative and
 u^2=(A+s)/2,\qquad v^2=(s-A)/(2\cdot3842),
 \]
 exactly as implemented in square_in_Qrho. For \(d=3842\), test both signs of \(s=\sqrt{A^2-3842B^2}\), with \(u^2=(A+s)/2\), \(v^2=(A-s)/(2\cdot3842)\), exactly as implemented in square_in_Qr. The source helper algorithms and the earlier exact test outputs are unchanged; only the explanatory sign in the preceding paragraph was wrong.
+
+
+### Exact retained-conic obstructions at the exceptional \(x=3/4\) and \(x=3/5\) parameters
+
+The exceptional Stoll parameters omitted from generic ECC are excluded directly by their retained conics, with the exact squareclass stated for each ordering:
+\[
+\begin{array}{c|c|c|c}
+\text{ordering}&x&\text{retained-coordinate equation}&\text{required square root}\\\hline
+A&3/4&
+N^2=121(3/4)^2+3721=60625/16&
+N=25\sqrt{97}/4\\
+C&3/4&
+M^2=3721(3/4)^2+121=35425/16&
+M=5\sqrt{1417}/4\\
+B&3/5&
+N^2=3721-3600(3/5)^2=2425&
+N=5\sqrt{97}\\
+D&3/5&
+M^2=3600(3/5)^2+121=1417&
+M=\sqrt{1417}
+\end{array}
+\]
+For A/C, \(\sqrt{97}\notin K=\mathbb Q(i,\sqrt{3842})\) and \(\sqrt{1417}\notin K\): the only rational squareclasses represented by quadratic subfields of \(K\) are \(1,-1,3842,-3842\), and neither 97 nor 1417 is one of these. For B, \(\sqrt{97}\) is real irrational while \(\mathbb Q(\rho)\), \(\rho^2=-3842\), is imaginary quadratic, so it is not in the field. For D, \(\sqrt{1417}\notin\mathbb Q(r)\), \(r^2=3842\), because either \(1417\) or \(1417/3842\) would have to be a rational square; both are nonsquares. Thus none of these exceptional parameters yields an \(F\)-point over the relevant Stoll algebra.
+
+This is a retained-conic obstruction, independent of the quartic \(W\)-square test, and makes explicit which coordinate produces each squareclass.
