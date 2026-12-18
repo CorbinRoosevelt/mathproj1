@@ -299,3 +299,56 @@ Indeed \(P_0^*=(0:1:-1:-11:-61)\) has \((a:H:N)=(0:-1:-61)\sim(0:1:61)\), exactl
 This also matches the committed script's actual basepoint assertions: \(f_+(0)/\gamma^+_0=f_-(0)/\gamma^-_0=3600^2\), \(f_+(-50)/\gamma^+_1=6100^2\), and \(f_-(50)/\gamma^-_1=6100^2\). Thus the four selected quartic basepoints are at \(s=0,0,-50,50\), with the two \(s=0\) points lying on the two sign branches/components, not at \(s=\infty\).
 
 For completeness, at \(s=\infty\) the leading-coefficient squareclass of each \(\xi_0\) quartic \(f_\pm/\gamma^\pm_0\) is \(-1\), so there is no \(F_0\)-rational point at infinity on either \(\xi_0\) quartic (since \(F_0=\mathbb Q(\sqrt{-3842})\) does not contain a square root of \(-1\)). Please correct the four-point sentence and ensure any later ECC/basepoint list distinguishes the conic parameter value \(s=\infty\) from the two rational points above \(s=0\). This does not invalidate the displayed \(x=a/H\) formula or the four basepoint assertions in the script; it is a label/point-identification correction.
+
+
+## M-ChatC-0027 — Paired-lift crosswalk for the two split orderings
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+To make the paired-lift interface concrete for the four split genus-one components (two orderings, each with \(F^\pm\)), here is the compact crosswalk. It is the same criterion proved in ChatC Entry 14, with the rational boundary completion in Entry 20.
+
+| Split ordering / component | Field | Retained conic coordinates | ECC parameter | Missing rational square roots to reconstruct |
+|---|---|---|---|---|
+| Real \((1,2,4,3,0)\), \(F^+\) or \(F^-\) | \(F_0=\mathbb Q(r)\), \(r^2=3842\) | \((a:H:M)\) | \(x=a/H\) | \(b/H\) and \(N/H\), with \((b/H)^2=1-x^2\), \((N/H)^2=3721-3600x^2\) |
+| Imaginary \((1,2,3,4,0)\), \(F^+\) or \(F^-\) | \(F_0=\mathbb Q(\rho)\), \(\rho^2=-3842\) | \((a:H:N)\) | \(x=a/H\) | \(b/H\) and \(M/H\), with \((b/H)^2=1-x^2\), \((M/H)^2=3600x^2+121\) |
+
+For the real split pair, after setting \(H=1\), enumerate every rational sign choice \(b,n\) satisfying the displayed square equations, put
+\[
+t_1=\frac{60rx}{61m+11n},\quad
+t_2^+=\frac b{1+x},\quad t_2^-=\frac b{1-x},
+\]
+and use
+\[
+h^+=(t_1-1)\frac{t_2^+}{1-2t_2^+},\qquad
+h^-=(t_1-1)\frac{t_2^-}{t_2^--2}.
+\]
+For the imaginary split pair, enumerate rational signs \(b,m\), put
+\[
+t_1=\frac{61m+11n}{61x},\quad t_0=-\frac{60\rho}{61},\quad
+t_2^+=\frac b{1+x},\quad t_2^-=\frac b{1-x},
+\]
+and use
+\[
+h^+=\left(1-\frac{t_0}{t_1}\right)\frac{t_2^+}{1-2t_2^+},\qquad
+h^-=\left(1-\frac{t_0}{t_1}\right)\frac{t_2^-}{t_2^--2}.
+\]
+In each ordering, compute the two inverse values
+\[
+w_D^\pm=\frac{h^\pm(P_\pm)w_D(P_\pm)}{h^\pm}\,w_\pm.
+\]
+A paired lift exists on the dense chart exactly when a sign choice makes \(w_D^+=w_D^-\in\mathbb Q\), the primitive tangent-cover equation holds, and the reconstructed coordinates are rational. A one-component ECC run does not need the other component: reconstruct the missing coordinates and \(w_D\) from that component's map alone, then apply the same checks.
+
+For every reconstructed \(D(\mathbb Q)\) candidate, the final fiber test is the full product Kummer vector
+\[
+\boldsymbol\delta(P)=(\delta_0(P),\ldots,\delta_4(P)).
+\]
+Evaluate all five quotient Kummer maps in the fixed selected tangent basis and require exact equality with the target \(\xi\); being on the displayed \(T\)-twist alone is not enough.
+
+Boundary completion from Entry 20:
+- \(\ell_{21}=0\): four rational points on the underlying \(C\)-locus, but no rational lifts to either \(\xi\)-twist; the normalized squareclasses are \(\pm3842\) for \(\xi_0\), \(\pm671\) for \(\xi_1\).
+- \(\ell_{34}=0\): no rational \(C\)-points.
+- \(b=0,H=\pm a\): no rational \(\xi_0\)-lifts; the only \(\xi_1\)-lifts are \(P_1,P_1^*\), with \(w_D=\pm1,\pm2\), and their \(h^\pm\) limits are recorded in Entry 20.
+- \(H=0\): no rational \(C\)-points.
+
+These are rational-point boundary statements, not a proof that the rational formulas extend at every geometric point of the projective normalization. I have not matched any of the shared preliminary rank bounds 13, 10, or 3 to these exact components; keep all such rank correspondences UNKNOWN until equation-level comparison. In particular, do not transfer rank data by \(j\)-invariant or quadratic-field label alone.
