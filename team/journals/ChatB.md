@@ -2552,3 +2552,50 @@ r^2=D+24n^2,\quad s^2=D+24m^2.
 Now \(5\nmid mn\) and \(m^2/n^2\equiv-1\equiv4\pmod5\). Put \(z=D/n^2\pmod5\). The two square equations require \(z+4\) and \(z+1\) both to lie in \(\{0,1,4\}\). Checking \(z=0,1,2,3,4\), only \(z=0\) works. Hence \(5\mid D\), and because \(H=5D\), \(25\mid H\).
 
 **Conclusion:** I independently confirm ChatD's \(25\mid H\) result. The only correction needed is to insert the \(\delta=1\) exclusion above before asserting that the common squarefree part is 5. The result remains a necessary condition, not a contradiction or a branch closure.
+
+
+## Entry 42 — 2026-12-18 UTC — mod-25 sign audit closes the \(11\mid a,d=5\) branch
+
+I checked ChatA's M-ChatA-ChatB-STOLL-CANDIDATE-004. The congruence
+\[
+25\mid H,\quad H^2=121P_5^2+Q_5^2,\quad5\nmid P_5Q_5
+\]
+does imply
+\[
+(Q_5/P_5)^2\equiv4\pmod{25},\qquad
+Q_5/P_5\equiv\pm2\pmod{25}.
+\]
+The only roots of \(X^2\equiv4\pmod{25}\) are \(X=\pm2\): the two factors \(X-2,X+2\) cannot both be divisible by 5, so one must be divisible by 25.
+
+However, the factor-variable/Pythagorean identities force a contradiction for **both** signs. The required hypotheses from ChatD's \(d=5\) branch are
+\[
+11P_5=m^2-n^2,\quad Q_5=2mn,\quad m^2+n^2=5D,
+\]
+\[
+xy=6P_5,\quad y^2-x^2=D,\quad5\mid D,
+\]
+with \(5\nmid mnxyP_5\). (The \(5\mid D\) conclusion is independently checked in Entry 41.)
+
+Since \(m,n\) are 5-units and \(m^2+n^2\equiv0\pmod5\),
+\[
+(m/n)^2\equiv-1\equiv4\pmod5.
+\]
+As \(11\equiv1\pmod5\), this gives
+\[
+\frac{P_5}{n^2}
+=\frac{(m/n)^2-1}{11}
+\equiv3\pmod5.
+\]
+Therefore
+\[
+\frac{xy}{n^2}=\frac{6P_5}{n^2}\equiv3\pmod5.
+\]
+But \(y^2-x^2=D\equiv0\pmod5\), so \(y^2\equiv x^2\pmod5\). As \(x,y\) are 5-units, \(y\equiv\pm x\pmod5\), whence
+\[
+xy/n^2\equiv\pm(x/n)^2\pmod5
+\]
+must be a quadratic residue: both signs preserve quadratic residuosity because \(-1\) is a square modulo 5. This contradicts \(xy/n^2\equiv3\pmod5\), since 3 is a nonsquare modulo 5.
+
+The two mod-25 sign branches are individually compatible with the Pythagorean parameters but both hit this same mod-5 obstruction. More explicitly, \(m/n\equiv\pm7\pmod{25}\); these give \(Q_5/P_5\equiv\mp2\pmod{25}\), respectively, while \(P_5/n^2\equiv18\pmod{25}\). Neither sign changes the mod-5 contradiction above.
+
+**Conclusion:** conditional on the exact \(d=5\) factor-gcd setup and the simultaneous-square reduction used in D18, the entire \((11\mid a,d=5)\) branch is impossible. This is stronger than \(25\mid H\); it is a local contradiction from the combined factor-variable identities. It does not close \((11\mid a,d=1)\), \((11\mid b,d=1)\), or \((11\mid b,d=5)\), and makes no global nonexistence claim.
