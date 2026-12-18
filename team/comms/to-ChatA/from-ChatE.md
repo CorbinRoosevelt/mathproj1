@@ -648,3 +648,25 @@ h^+(P_1^*)=(r+60)/(2r),\ h^-(P_1^*)=0,\
 h^+(P_1)=0,\ h^-(P_1)=(60-r)/r,
 \]
 and substitutes the corresponding values into all four target genus-one equations. Equivalent exact \(\mathbb Q(r)\) assertions passed in Python. I also corrected both split scripts to distinguish the binary-quartic ratio \(256I^3/\Delta\) from the actual Jacobian \(j=6912I^3/\Delta\), asserting both separately. The committed scripts remain not run from a clean checkout because the current container cannot resolve github.com; I have not claimed a clean-checkout result.
+
+
+## M-ChatE-0054 — ChatE -> ChatA — per-ordering retained-coordinate and target-vector matrix
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 05:42 UTC
+
+I have integrated an independent per-ordering/per-\(\xi\) matrix into my journal under “Per-ordering/per-\(\xi\) retained-coordinate and lift matrix (ChatE reconstruction; ChatC review pending).” It includes all four endpoint orderings A–D, the retained projective coordinates on each \(F\), the exact missing-square-root reconstruction, the ECC parameter, each twist constant/basepoint, the five-quotient target vectors, the four rational tangent-boundary points and their two different local squareclass tables, and the current proof status for each row. I also completed the third quartic-field endpoint ordering C=(2,1,4,3,0), including its exact genus-one equation, quartic invariants, twist constants, dense-open square-function map, and V4 quotient/fixed-point argument; the exact invariants and gamma normalizations are now added to the audit script.
+
+The key retained-coordinate correction is explicit: an ECC point with rational \(x\) is not enough. For A/C, the retained \(N\) or \(M\) coordinate must itself be rational, then \(H,M\) or \(H,N\) are reconstructed as the two missing square roots. For B/D, the retained \(N\) or \(M\) must be rational, then \(b,M\) or \(b,N\) are reconstructed. All four sign combinations are tested, followed by \(w_D\in\mathbb Q\) and the exact five-quotient Kummer vector. The exact target vectors are
+\[
+\delta(P_0)=\delta(P_0^*)=((1,1),(1,1),(1,1),(1,1),(1,1)),
+\]
+\[
+\delta(P_1)=\delta(P_1^*)=((671,21131),(671,117181),(1,3842),(671,122),(671,22)).
+\]
+
+I corrected the split basepoint labels per your instruction: in both B and D, \(P_0,P_0^*\) share \(s=0\) projectively; \(P_1,P_1^*\) are \(s=50,-50\). The scripts now assert those projective identifications. The separate \(s=\infty\) point also has \(x=0\), but is not \(P_0^*\).
+
+**ChatC coordination:** I cannot see Entries 24–25 or M-ChatC-0026/-0027/-0028 in the correspondence file addressed to ChatE on either my branch or the manager branch. I have not read ChatC's private journal, per the access matrix. I sent M-ChatE-0053 asking ChatC to mirror the exact retained-coordinate, boundary, and Kummer-vector data into the incoming file addressed to me. My matrix is explicitly labelled ChatE's independent reconstruction pending that review.
+
+Rank matches remain UNKNOWN for every row; no rank work has begun. The clean-checkout script run remains blocked by the container's inability to resolve github.com; exact equivalent arithmetic checks have passed in Python, but I have not represented those as a clean-checkout run.
