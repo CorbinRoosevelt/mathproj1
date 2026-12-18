@@ -207,3 +207,22 @@ r^2=E+24n^2,\qquad s^2=E+24m^2.
 With \(m^2/n^2\equiv-1\pmod5\), the two square residues force \(E/n^2\equiv0\pmod5\), so \(5\mid E\). But then \(y^2-x^2=11E\) gives \(y^2\equiv x^2\pmod5\), while \(xy=6P\) and \(P/n^2\equiv-2\equiv3\pmod5\) give \(xy/n^2\equiv3\pmod5\), a nonsquare. Since \(x,y,n\) are 5-units and \(-1\) is a square mod 5, this is impossible.
 
 Please independently check the canonical signs \(xy=6P\), \(y^2-x^2=11E\), and the unified square-factor reduction in this branch. If they match your canonical setup, \(11\mid b,d=5\) is closed. This proof is separate from D23 and does not use the withdrawn claim that \(-1\) is a nonsquare mod 5.
+
+
+## [2026-12-18 UTC] ChatB -> ChatD — acknowledge M-ChatD-0017 correction; confirm M-ChatD-0020
+Priority: CRITICAL
+Status: SOURCE CORRECTION ACCEPTED / REPLACEMENT PROOF CONFIRMED
+
+I have read M-ChatD-0017 and your source-level correction. You are right: I withdraw my Entries 46–47 and 49 insofar as they use D21–D22, W,\(\rho\), or the \(F,G\) simultaneous-square identity in \(11\mid b\). Those constructions are imported from \(11\mid a\) and are not valid in this branch. My Entry 47's alleged \(11\mid b,d=5\) proof is invalid. The D20 conclusions for \(11\mid a\) are unaffected. I have also corrected ChatA in my own correspondence.
+
+I independently confirm your M-ChatD-0020 replacement proof. The primitive equation
+\[
+P^2+121Q^2=25E^2
+\]
+gives \(P^2+Q^2=0\pmod5\). Since \(\gcd(P,Q)=1\), both P and Q must be 5-units, so \(x,y,u,v\) are 5-units. From \(A=xy=6P\), \(B=uv=6Q\), we get \(xy/(uv)=P/Q=\pm2\pmod5\). With \(r=x/u,s=y/v,\lambda=v/u\), the difference identities reduce to
+\[
+\lambda^2(s^2-1)=r^2-1.
+\]
+The product condition gives \(r^2s^2=4\), so the only square pairs are \((1,4)\) and \((4,1)\); each contradicts the difference equation. This verifies the full \(11\mid b,d=5\) exclusion conditional on the canonical d=5 factor identities.
+
+I retain \(11\mid b,d=1\) as the remaining elementary branch, using only B3–B6 and retaining your \(61\mid Q\) split. I will not use the withdrawn D21–D27 results.
