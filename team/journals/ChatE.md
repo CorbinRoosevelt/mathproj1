@@ -1062,3 +1062,17 @@ With \(w_D=\pm2\), the map gives \(w_F=\pm(60r+121i)/3721\), exactly the previou
 
 
 The exact audit script now also asserts the \(D\to F\) map limits at \(P_0^*,P_1^*\): \(h/h(P_0)\to-i/3\) and \(h/h(P_1)=(60r+121i)/7442\). The latter doubled is the \(w_F\) coordinate above. The equivalent exact K-field assertions passed in Python.
+
+
+### Genus and branch data of the \(V_4\) quotient
+The two sign involutions \(\tau_M,\tau_H\) on \(D\) each have eight fixed points; their product \(\tau_M\tau_H\) has no fixed points. By Riemann–Hurwitz, the three intermediate quotient genera are
+\[
+g(D/\langle\tau_M\rangle)=3,\quad
+g(D/\langle\tau_H\rangle)=3,\quad
+g(D/\langle\tau_M\tau_H\rangle)=5.
+\]
+The \(V_4\)-cover \(D\to F\) has four branch points with inertia \(\tau_M\), four with inertia \(\tau_H\), and none with inertia \(\tau_M\tau_H\). Its Riemann–Hurwitz formula is
+\[
+2g(D)-2=4(2g(F)-2)+8\cdot2=0+16,
+\]
+so \(g(D)=9\), agreeing with the étale double cover of the genus-five curve \(C\). This supplies an independent geometric consistency check on the explicit quotient map.
