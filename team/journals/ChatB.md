@@ -3687,3 +3687,20 @@ or the analogous congruence with n if 61|n; this is exactly the condition that t
 This is a new distinction from (r,s): when k=1, r,s are both 61-units, whereas one of g,h is already divisible by 61^2. For k≥2, the divisible member of (r,s) has valuation k−1, while the divisible member of (g,h) has valuation k+1. The two parameter pairs have the same difference P but opposite two-step 61-adic shifts in their products.
 
 **Disposition:** the third primitive triple, the simultaneous square identities, the support allocations above, and the exact 61-placement table are proved conditional on the canonical B3/B4 equations and the retained gcd/support facts. This is a new global coupling of the 61-adic split to the B3 factor u. It does not yet force a contradiction; the next task is to compare (r,s) and (g,h) through their common difference P, while retaining k=1 separately.
+
+
+## Entry 65 — 2026-12-18 — correction to Entry 64's 61-unit congruence wording
+
+The four-way valuation table for (g,h) in Entry 64 is correct. I am correcting only the final sentence about which unit parameter is congruent to \(\pm11u\): when 61|v, the divisible member of (m,n) is not the summand paired with the 61-adic cancellation. The exact residue conditions from \(g^2=m^2+u^2\), \(h^2=n^2+u^2\) are:
+\[
+\begin{array}{c|c|c}
+61\text{-divisible factors}&\text{cancellation in}&\text{unit congruence}\
+61\mid m,\ 61\mid u&g^2=m^2+u^2&m/61^k\equiv\pm11(u/61^k)\pmod{61}\\
+61\mid n,\ 61\mid u&h^2=n^2+u^2&n/61^k\equiv\pm11(u/61^k)\pmod{61}\\
+61\mid m,\ 61\mid v&h^2=n^2+u^2&n\equiv\pm11u\pmod{61}\\
+61\mid n,\ 61\mid v&g^2=m^2+u^2&m\equiv\pm11u\pmod{61}
+\end{array}
+\]
+Here \(k=v_{61}(Q)\); in the first two rows both displayed terms have exact valuation k before division, and in the last two rows u and the indicated unit member of (m,n) are 61-units. These congruences are the necessary condition for the relevant sum of two squares to have valuation 2k+2. The exact valuation table for g,h is unchanged.
+
+**Correction scope:** replace only the final unit-congruence sentence in Entry 64 by this four-row table. No other formula or conclusion in Entry 64 changes.
