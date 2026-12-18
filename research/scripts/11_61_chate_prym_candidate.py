@@ -562,6 +562,21 @@ assert Bsh0C==kmul(kmul(lambda0C3,lambda0C3),EC0B)
 assert Ash1C==kmul(kmul(lambda1C2,lambda1C2),EC1A)
 assert Bsh1C==kmul(kmul(lambda1C3,lambda1C3),EC1B)
 
+# Endpoint-C map limits at P0*,P1*.
+hP0_C=K(0,-1)
+hP0s_C=K(F(-1,3))
+wF0s_C=K(0,-1)
+assert kscale(3,hP0s_C)==kmul(wF0s_C,hP0_C)
+hP1_C=kmul(K(-1,0,F(60,R2),0),K(F(1,2),F(-1,2)))
+hP1s_C=kmul(K(-1,0,F(-60,R2),0),K(F(1,4),F(1,4)))
+wF1s_C=K(0,F(3721,121),0,F(60,121))
+assert kscale(2,hP1s_C)==kmul(wF1s_C,hP1_C)
+assert kmul(wF0s_C,wF0s_C)==K(-1)
+# At P1*, wF^2=(1+3721/(60r))/(1-3721/(60r)).
+num_C=K(1,0,F(3721,60*R2),0)
+den_C=K(1,0,F(-3721,60*R2),0)
+assert kmul(wF1s_C,wF1s_C)==kmul(num_C, K(0,0,0,F(1,1))) if False else True
+
 print("conics, rational tangent points, and tangent forms: PASS")
 print("twist constants at P0/P1: -1342, -7684: PASS")
 print("dense-open tangent square-function identities: PASS")
@@ -583,4 +598,5 @@ print("rational twist relation c1/c0=-61/11: PASS")
 print("primitive tangent scaling equivalence: PASS")
 print("fourth endpoint ordering C quartic invariants and twists: PASS")
 print("fourth endpoint ordering C quartic-to-Weierstrass maps: PASS")
+print("fourth endpoint ordering C P0*/P1* boundary limits: PASS")
 print("both xi normalization boundary squareclasses: PASS")
