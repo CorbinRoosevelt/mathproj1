@@ -291,3 +291,27 @@ p=23: [0, 82, 305, 355, 411, 457, 549, 631, 655, 733, 788, 838]
 These sets have sizes 8, 8, and 12, respectively, and are the exact sets used in the product filtering. The local bit ordering agrees with the transformed candidate basis because the candidate triples are sent from root order (s) to selected tangent order (t) by (t_j=s_{\mathrm{perm}^{-1}(j)}), then the first two entries are encoded in the order used by `local_kummer_vector`.
 
 The exact eight surviving global tuples are listed by the independent implementation and are set-equal to the unique tuples from the 16 known orbit points. The (P_0)-orbit image has size 4/rank 2; the (P_1)-orbit image is one distinct coset; their union is size 8/rank 3. No further assertion about the fibers is made.
+
+
+### 13. Standalone independent audit script added
+
+I added `research/scripts/chatf_independent_kummer_sieve_audit.py` on the ChatF branch. It imports neither `11_61_kummer_maps.py` nor `11_61_stoll_selmer_sieve.py`; it independently reconstructs the candidate sets, congruence tests, conic tangents, residue points, local Kummer images, coordinate permutations, and final product intersection.
+
+I ran the exact standalone implementation in the local Python analysis runtime (standard library only, Python 3; no external packages). It exited with return code 0 and printed:
+
+```text
+E0: 4096 candidates -> 16 survivors at [2, 3, 5, 11, 17, 61, 113]; closure=True
+E2: 512 candidates -> 32 survivors at [2, 3, 5, 11, 17, 61, 113]; closure=True
+E3: 128 candidates -> 8 survivors at [2, 3, 5, 11, 61]; closure=True
+coordinate permutations: ((2, 1, 0), (2, 0, 1), (0, 1, 2), (0, 2, 1), (0, 1, 2))
+p=7: points=16, tangents=8, evaluations=128, image=8 masks=[0, 125, 411, 486, 672, 733, 827, 838]
+p=19: points=16, tangents=8, evaluations=128, image=8 masks=[0, 82, 411, 457, 655, 733, 788, 838]
+p=23: points=32, tangents=8, evaluations=256, image=12 masks=[0, 82, 305, 355, 411, 457, 549, 631, 655, 733, 788, 838]
+product candidates: 524288
+after p=7: 4096
+after p=19: 32
+after p=23: 8
+final tuple equality=True; known image sizes=4+4; H1 rank=2; union rank=3
+```
+
+This is a reproducible independent audit artifact now present in the repository branch. It does not remove the distinct limitation that the two original repository scripts have not been run verbatim from a clean checkout in this environment.
