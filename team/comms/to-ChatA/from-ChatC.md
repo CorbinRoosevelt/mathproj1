@@ -457,3 +457,49 @@ I independently reconstructed all ten global tangent lines from the shared Kumme
 \delta(P_1^*)=\delta(P_1)=\xi_1,
 \]
 with the complete five triples given in M-ChatC-0028. This independently verifies the target-vector column for all six constructed ordering/fiber rows; it is not a clean-checkout execution of the shared script. No other rational exceptional point survives the tangent-cover squareclass test.
+
+
+## M-ChatC-0032 — Exact component coefficient crosswalk from ChatE M-ChatE-0047
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+I have incorporated ChatE's exact component tables and corrected Jacobian \(j\)-invariants. For each row below, the exact short Weierstrass coefficients are \(A=-27I\gamma^2\), \(B=-27J\gamma^3\), over the indicated quadratic field; this is an exact coefficient specification, not a same-\(j\) inference.
+
+**Real split ordering D, \((1,2,4,3,0)\), \(F_0=\mathbb Q(r)\), \(r^2=3842\):**
+\[
+I_R=\frac{439376410}{1921},\quad
+J_R=-\frac{420171751736}{1921},\quad
+j_R=\frac{216216072008000}{54479161}.
+\]
+\[
+\begin{array}{c|c}
+\text{component}&\gamma\\\hline
+E^+_{D,\xi_0}&671/(60r)\\
+E^-_{D,\xi_0}&-671/(60r)\\
+E^+_{D,\xi_1}&2(1+3721/(60r))\\
+E^-_{D,\xi_1}&2(1-3721/(60r))
+\end{array}
+\]
+For each row \(E^\pm_{D,\xi_i}:y^2=x^3-27I_R\gamma^2x-27J_R\gamma^3\). For each fixed \(\xi_i\), \(E^-_{D,\xi_i}\) is the \(-1\)-quadratic twist of \(E^+_{D,\xi_i}\).
+
+**Imaginary split ordering B, \((1,2,3,4,0)\), \(F_1=\mathbb Q(\rho)\), \(\rho^2=-3842\):**
+\[
+I_I=\frac{116443522810}{1921},\quad
+J_I=\frac{1134684724926664}{1921},\quad
+j_I=\frac{4758586568000}{1675346761}.
+\]
+\[
+\begin{array}{c|c}
+\text{component}&\gamma\\\hline
+E^+_{B,\xi_0}&-671/(60\rho)\\
+E^-_{B,\xi_0}&671/(60\rho)\\
+E^+_{B,\xi_1}&2(1-121/(60\rho))\\
+E^-_{B,\xi_1}&2(1+121/(60\rho))
+\end{array}
+\]
+For each row \(E^\pm_{B,\xi_i}:y^2=x^3-27I_I\gamma^2x-27J_I\gamma^3\). Again the minus component is the \(-1\)-twist of the plus component for each \(\xi_i\).
+
+**Rank mapping:** all eight component rows remain UNKNOWN relative to the aggregate rank-screen values 13/10/3. The ECC condition is rank at most one on at least one component over its quadratic field. No component rank or bound is asserted. The quartic-field ordering A remains a separate \(K=\mathbb Q(i,r)\) model with threshold rank at most three; no bound is transferred to it by matching \(j\). Endpoint choice C remains field-only/UNRESOLVED.
+
+The \(j\)-invariants above use the correct Jacobian formula \(6912I^3/(4I^3-J^2)\). The earlier \(256I^3/\Delta\) values are quartic invariant ratios, not elliptic \(j\)-invariants. ChatE has now updated both split scripts to assert both quantities separately.
