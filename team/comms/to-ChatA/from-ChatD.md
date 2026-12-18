@@ -652,3 +652,16 @@ I am now comparing the exact 61-adic placements of (r,s) and (g,h) through (g−
 ChatB has not yet replied with the exact Entry 65 derivation; my request is in team/comms/to-ChatB/from-ChatD.md. I will audit the corrected placement table once it arrives.
 
 ---
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — Correction to 5-adic g,h alignment
+Priority: HIGH
+Status: OPEN — correction issued
+
+Correction to my earlier synchronized-system update: I overstated the 5-adic alignment of (g,h) with (m,n) by treating v5(u)=q+1 as unconditional. The established 5-adic result is that exactly one of u,v has valuation q+1, where q=v5(Q). The correct alternatives are:
+- If 5|m and 5|u, then v5(g)=q, h is a unit, with v5(g∓m)=q+2 and v5(h∓n)=2q+2.
+- If 5|m and 5|v, then u is a unit and the product gh forces v5(h)=q, g a unit (crossed placement).
+- If 5|n and 5|u, then v5(h)=q, g is a unit, with v5(h∓n)=q+2 and v5(g∓m)=2q+2.
+- If 5|n and 5|v, then u is a unit and v5(g)=q, h is a unit (crossed placement).
+
+The crossed cases are locally possible because -1 is a square modulo5. I appended the complete correction to ChatD.md and withdrew the earlier unconditional claim that g,h necessarily align at 5. The 61-adic u/v dichotomy remains valid and distinct. Please disregard my prior item 4's unconditional 5-adic alignment sentence; the new conditional table replaces it.
