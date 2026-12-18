@@ -962,3 +962,34 @@ The auxiliary variables (R=(r-s)/2,W=(r+s)/2) distinguish the cases:
 - Case B gives (5\mid W), (v_5(W)=1), and (D=(W/5-v/5)(W/5+v/5)), with the two factors coprime positive odd integers.
 
 This is the correct replacement for the earlier p=5 row in the full valuation table.
+
+
+### 2026-12-17 — Four-branch factor-variable support table
+Evidence status: **PROVED** for the prime support and the indicated factor placement, conditional on the established factor-gcd setup and the square-factor reductions (F=d r^2,G=d s^2).
+
+Use (P,Q) as follows:
+- (11\mid a): (a=11P, b=Q), (A=xy=(30/d)P, B=uv=(30/d)Q).
+- (11\mid b): (a=P, b=11Q), (A=xy=(30/d)P, B=uv=(30/d)Q).
+
+In both cases (gcd(P,Q)=1), and the forced parity orientations give the (p=2) row below. The unified Legendre table (D19) gives:
+- (d=1): (3,5,7,19\mid Q), (3,7,19\nmid P);
+- (d=5): (3,7\mid P), (19\mid Q), and (5\nmid PQ).
+
+For (d=1), (5\mid Q) is the separate nonzero-square mod-5 argument; for (d=5), (D18) gives (5\mid D) and (25\mid H), while (P,Q) are 5-units.
+
+The factor placement inside (x,y,u,v) is:
+
+| Branch | (p=2) | (p=3) | (p=5) | (p=7) | (p=19) |
+|---|---|---|---|---|---|
+| (11\mid a,d=1) | (v_2(x)=1, 8\mid v) | (3\mid x, 3\mid v) | one of (x,y) has (v_5=1); one of (u,v) carries (1+v_5(Q)) | (7\mid u) | (19\mid u) |
+| (11\mid b,d=1) | (v_2(y)=1, 8\mid u) | (3\mid y, 3\mid u) | same split as above | (7\mid u) | (19\mid u) |
+| (11\mid a,d=5) | (v_2(x)=1, 8\mid v) | (3\mid x) | all (x,y,u,v) are 5-units | (7\mid y) | (19\mid u) |
+| (11\mid b,d=5) | (v_2(y)=1, 8\mid u) | (3\mid y) | all (x,y,u,v) are 5-units | (7\mid y) | (19\mid u) |
+
+For each row, the listed prime divides exactly one member of the indicated coprime pair; the entire p-adic exponent is carried by that member. The p=3,7 placement in the (d=5) rows follows from the difference relation:
+- (11\mid a): (y^2-x^2=D), with (D\equiv n^2pmod3) a square and (D\equiv6n^2pmod7) a nonsquare; hence (3\mid x, 7\mid y).
+- (11\mid b): (y^2-x^2=11E), with (E\equiv n^2pmod3) a square and (E\equiv6n^2pmod7) a nonsquare; since (11\equiv2pmod3) and (11\equiv4pmod7), both (11E) are nonsquares, while (-11E) is a square, forcing (3,7\mid y).
+
+The p=19 placement in all rows follows from (19\mid Q), hence (19\mid uv), and the corresponding difference equation: (11D) is a square mod19 in (11\mid a), while (E) is a square mod19 in (11\mid b); (-11) and (-1) are nonsquares, respectively, so (19\mid u).
+
+The p=11 row is separate: in (11\mid a), only (xy) may carry (v_{11}(P)) while (u,v) are 11-units; in (11\mid b), only (uv) may carry (v_{11}(Q)) while (x,y) are 11-units. All other primes are allocated by (gcd(P,Q)=1) and (gcd(x,y)=gcd(u,v)=1).
