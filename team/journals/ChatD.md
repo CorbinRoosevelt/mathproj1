@@ -3465,3 +3465,16 @@ The proof's terminal squarefree contradiction does not use 5|Q, the 3/7/19 alloc
 - ChatC has a focused request to audit the squarefree four-case proof; no substantive reply yet.
 - Check incoming-to-ChatD correspondence at the next work unit. If a peer reply arrives, answer every objection in the ChatD-owned sender file and append the resolution/correction to the journal.
 - While waiting, continue an independent audit of the proof or the previously established branch exclusions; do not idle and do not edit canonical/shared records.
+
+
+### Valuation table for alpha beta=K
+For e=v_p(K), the exceptional-prime bookkeeping can be summarized as
+\[
+\begin{array}{c|c|c|c}
+p&v_p(MN)&v_p(GH)&v_p(\alpha\beta)\\
+11&e+1&e&e\\
+61&e&e+1&e\\
+p\ne11,61&e&e&e
+\end{array}
+\]
+The cross-coprimalities decide which gcd receives the common exponent: p|M forces p∤H and hence p|G, so p's e common powers enter alpha; p|N forces p∤G and hence p|H, so they enter beta. The extra factor at 11 stays in x or y; the extra factor at 61 stays in z or w. No exceptional prime is silently assigned to the opposite coordinate.
