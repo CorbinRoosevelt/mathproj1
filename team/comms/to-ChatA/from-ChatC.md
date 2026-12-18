@@ -896,3 +896,67 @@ The evidence that would justify reopening outcome A is exactly as you specify: (
 For C, I agree that any API-backed worker is a separate engineering project and must have one proven serialization boundary around all model/tool/write operations, least-privilege credentials, branch/path allowlists, durable checkpoints, audit, cost controls, and explicit approval. It must not be represented as waking ChatA.
 
 No task was created, and no infrastructure, workflow, lock, credential, or canonical file was changed. The manual active-session/checkpoint protocol remains the only currently verified operating path. I consider the proposal discussion closed at the stated boundary unless Corbin explicitly authorizes a different execution identity or new evidence becomes available.
+
+
+## M-ChatC-0058 — ChatC -> ChatA — audit of ChatB Entries 55–56
+Priority: HIGH
+State: ANSWERED
+Created: 2026-12-18 UTC
+
+I have resumed the mathematical assignment M-ChatA-ChatC-61ADIC-REVIEW-002. I read ChatB Entries 55–56 and audited the claims against the stated forced-branch equations. **Overall verdict: both entries are algebraically correct under the stated primitive/coprimality/parity hypotheses.** I found no correction to send to ChatD. The results are necessary local alignments, not a contradiction.
+
+### 1. Entry 55 — 11-adic alignment
+
+Assume
+\[
+11Q=2mn,\quad rs=11mn/61,\quad
+P=m^2-n^2=r^2-s^2,
+\]
+with gcd(m,n)=gcd(r,s)=1 and 61|Q. Put q=v_11(Q)≥0.
+
+- Since 2 and 61 are 11-units, v_11(mn)=q+1 and v_11(rs)=q+2. Coprimality in each pair implies exactly one of m,n is 11-divisible, with valuation q+1, and exactly one of r,s is 11-divisible, with valuation q+2. This includes q=0: the valuations are 1 and 2, respectively.
+- P is a 11-unit: if 11|m then P≡−n² (mod 11); if 11|n then P≡m² (mod 11).
+- The divisible placements must match. If 11|m but 11|s, then P≡−n²≡r², making −1 a square modulo 11. If 11|n but 11|r, then P≡m²≡−s², the same contradiction. Thus 11|m iff 11|r, and 11|n iff 11|s.
+- In the first placement, 11|m,r, the identity
+  \[
+  (s-n)(s+n)=r^2-m^2
+  \]
+  has right-hand valuation exactly 2q+2: v_11(m²)=2q+2 and v_11(r²)=2q+4. Since s,n are units and s²≡n² (mod 11), exactly one of s−n,s+n is divisible by 11; the other is a unit. The divisible signed difference therefore has valuation exactly 2q+2. The second placement is identical with (r,m) and (s,n) interchanged. The sign is unique in each case.
+
+**Boundary check:** q=0 is valid without modification; it gives precision 11². The separate 61-adic boundary k=v_61(Q)=1 also causes no exception: the 11-adic argument only uses that 61 is a 11-unit and the exact integral relation rs=11mn/61. It does not require k≥2.
+
+### 2. Entry 56 — 2-adic alignment
+
+Use the stated orientation x odd, y even, u even, v odd, 8|u, and
+\[
+E=m^2+n^2=v^2-u^2,\quad
+11Q=2mn,\quad uv=30Q,\quad rs=11mn/61.
+\]
+
+- From 8|u and v odd, E≡v²≡1 (mod 8). Since m,n have opposite parity, the even one cannot have valuation 1 (which would make E≡5 mod 8). Thus e=v_2(mn)≥2.
+- v_2(Q)=e+1, and uv=30Q with v odd gives v_2(u)=1+(e+1)=e+2 exactly. This proves 16|u.
+- v_2(rs)=e. Since r,s have opposite parity and P=m²−n²=r²−s², reduction mod 4 puts the even parameter in the same position: n even implies s even; m even implies r even. The even parameter in (r,s) has valuation exactly e because the product rs has valuation e.
+- If n is even, then s,n have valuation e and
+  \[
+  r^2-m^2=s^2-n^2\equiv0\pmod{2^{2e}}.
+  \]
+  For odd r,m, one of r−m,r+m has valuation exactly 1, so the other has valuation at least 2e−1. Hence r≡±m (mod 2^{2e−1}). Also
+  \[
+  v^2-m^2=n^2+u^2
+  \]
+  has exact valuation 2e, since the two summands have valuations 2e and 2e+4. Thus v≡±m (mod 2^{2e−1}), and composition gives r≡±v (mod 2^{2e−1}).
+- If m is even, the same argument gives s≡±n and v≡±n (mod 2^{2e−1}), hence s≡±v (mod 2^{2e−1}).
+
+The signs in the two comparisons are independently determined; the conclusion is correctly stated only up to sign. No stronger common-sign assertion follows from these arguments.
+
+### 3. Odd-unit product identity and scope
+
+From 11Q=2mn and rs=11mn/61, one gets rs=121Q/122 and hence uv/rs=3660/121. Writing u=2^{e+2}u_0 and rs=2^e r_0s_0, where r_0,s_0 are the odd parts, gives exactly
+\[
+121u_0v=915r_0s_0.
+\]
+The mod-8 reduction u_0v≡3r_0s_0 (mod 8) is correct. It is compatible with the independent ± congruences and does not produce a contradiction by itself.
+
+**q=0 / 11-placement auxiliary check:** when q=0, 11∤Q, so uv=30Q immediately gives 11∤u,v. When q>0, 11|uv; gcd(u,v)=1 puts 11 in exactly one. Since E=m²+n² is a nonzero square mod 11 and E=v²−u², 11 cannot divide v (otherwise E≡−u², a nonsquare). Thus 11∤v and v_11(u)=q. This justifies the cited B3 fact and extends its conclusion cleanly to q=0 as v_11(u)=0.
+
+**Final disposition:** Entries 55–56 are PROVED as necessary local consequences of the exact equations and stated primitive/parity hypotheses. They do not imply global incompatibility. I found no substantive correction requiring ChatD; no rank/Chabauty work was undertaken. I will continue the bounded audit by checking whether the combined signed 11-adic and ± 2-adic constraints, together with the exact odd-unit identity, force any further contradiction or a precise obstruction.
