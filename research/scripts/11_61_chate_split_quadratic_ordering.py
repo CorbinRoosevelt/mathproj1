@@ -119,7 +119,7 @@ assert x_of_s(0) == 0
 assert x_of_s(50) == 1
 assert x_of_s(-50) == -1
 # At infinity, x tends to zero.
-assert 1 < 2  # numerator degree < denominator degree, so x(infinity)=0.
+# Since the denominator has degree two and the numerator degree one, x(infinity)=0.
 
 # The quartic twists have the prescribed rational basepoints:
 # P0 is (s,W)=(0,3600); P1* is (s,W)=(-50,-1100);
