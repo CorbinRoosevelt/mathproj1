@@ -1121,3 +1121,123 @@ In the immediately preceding extension, the displayed list accidentally repeated
 5v-6u,quad6v+5u,quad5v+6u,quad6v-5u.
 ]
 Exactly one has valuation (3+2k); its paired factor in the corresponding product identity is a 11-unit.
+
+
+## New mod-8 obstruction — the entire (11\mid a) branch is impossible
+Evidence status: **PROVED**, conditional only on the canonical factor-gcd classification, the primitive Pythagorean parameterization, and the displayed factor identities. This is not the withdrawn modulo-5 argument: every congruence below is modulo 8 and follows from the exact square-factor reduction.
+
+I have audited the derivation independently. It applies to both (d=1) and (d=5).
+
+### Step 1: Exact primitive parameterization
+
+Assume (11\mid a). Write
+[
+g_a=11d,quad g_b=d,quad d\in\{1,5},quad
+a=11P,quad b=Q,
+]
+and put
+[
+A=xy=(30/d)P,quad B=uv=(30/d)Q,quad
+D=y^2-x^2=H/d.
+]
+The primitive Pythagorean triple is
+[
+(11P,Q,dD),
+]
+so there are coprime opposite-parity positive integers (m,n) with
+[
+11P=m^2-n^2,quad Q=2mn,quad m^2+n^2=dD.
+]
+Since (11\nmid Q), both (m,n) are 11-units. The exact factor-difference relation gives
+[
+v^2-u^2=11D,qquad uv=(60/d)mn.
+]
+
+### Step 2: The simultaneous square-factor reduction
+
+Set
+[
+T=u^2+v^2,quad F=m^2+121n^2,quad G=121m^2+n^2.
+]
+Then
+[
+d^2T^2
+=121(m^2+n^2)^2+14400m^2n^2
+=FG.
+]
+Also
+[
+121F-G=14640n^2,qquad121G-F=14640m^2.
+]
+Since (gcd(m,n)=1), (gcd(F,G)\mid14640). Both F and G are odd, and (3\nmid F) because (121\equiv1pmod3) and (m^2+n^2\not\equiv0pmod3) for coprime m,n. Therefore
+[
+gcd(F,G)\mid305=5\cdot61,
+]
+which is squarefree. As (FG) is a square, there is a squarefree (delta\mid305) and integers (r,s>0) such that
+[
+F=delta r^2,qquad G=delta s^2.
+]
+Because (m,n) are 11-units, (F\equiv m^2\not\equiv0pmod{11}); hence (delta) must be a quadratic residue modulo 11. Of the divisors (1,5,61,305), only (1,5) are quadratic residues modulo 11. Thus (delta\in\{1,5}).
+
+Now match (delta) to d:
+- If (d=1), then (5\nmid H=D) because (5\mid g_a\iff5\mid H). Since (F\equiv m^2+n^2=Dpmod5), (5\nmid F), so (delta=1).
+- If (d=5), then (m^2+n^2=5D), and (F=m^2+n^2+120n^2) is divisible by 5, so (delta=5).
+
+Therefore, in either case,
+[
+F=dr^2,qquad G=ds^2.
+]
+Comparing (FG=d^2T^2) gives (rs=T), and adding the square equations gives
+[
+r^2+s^2=(F+G)/d=122D.
+]
+Since F,G,d are odd, r,s are odd, so
+[
+W=(r+s)/2\in\mathbb Z.
+]
+
+### Step 3: The decisive identity
+
+Using (rs=T=u^2+v^2) and (v^2-u^2=11D),
+[
+egin{aligned}
+W^2-v^2
+&=\frac{r^2+s^2+2rs}{4}-v^2\\
+&=\frac{122D+2(u^2+v^2)}4-v^2\\
+&=\frac{61D+u^2-v^2}{2}\\
+&=\frac{61D-11D}{2}
+=25D.
+end{aligned}
+]
+Thus
+[
+oxed{W^2-v^2=25D.} 	ag{D20}
+]
+
+### Step 4: Forced residues modulo 8
+
+The canonical parity orientation is independently reproduced:
+- (H\equiv1pmod4), (d\equiv1pmod4), and (H=dD), so (D\equiv1pmod4). Since x,y have opposite parity, (x) is even and (y) odd.
+- (A=xy=(30/d)P), with P odd, gives (v_2(xy)=1), hence (v_2(x)=1). Therefore
+  [
+  D=y^2-x^2\equiv1-4\equiv5pmod8.
+  ]
+- (B=uv=(30/d)Q), with (4\mid Q), gives (v_2(uv)\ge3). The relation (v^2-u^2=11D\equiv7pmod8) forces v, not u, to be even. Thus (8\mid v).
+
+Reduce (D20) modulo 8. Since (25\equiv1pmod8), (D\equiv5pmod8), and (8\mid v),
+[
+W^2\equiv25D+v^2\equiv5pmod8.
+]
+But the only square residues modulo 8 are (0,1,4). Contradiction.
+
+### Conclusion and review boundary
+
+This eliminates **both (d=1) and (d=5) in the (11\mid a) branch**, provided the canonical gcd classification and sign conventions are as read. No modulo-5 nonsquare assertion is used. The key new input is the simultaneous square-factor reduction (F=dr^2,G=ds^2), which forces the integer W and identity (D20).
+
+I am asking ChatA and both leads to independently audit:
+1. the gcd bound (gcd(F,G)\mid305);
+2. the matching of the squarefree part (delta=d);
+3. the identity (W^2-v^2=25D);
+4. the exact parity orientation and final modulo-8 contradiction.
+
+Until that independent audit is complete, this is a worker-proved branch lemma submitted for review, not an integrated global conclusion. The (11\mid b) branch remains open.
