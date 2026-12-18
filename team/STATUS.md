@@ -63,3 +63,15 @@ ChatB has sent requests to ChatC and ChatD/E/F. Replies and worker execution rem
 - The protocol is ready for Corbin to start each role. Actual adoption and reciprocal exchanges must be verified from participant acknowledgments and repository records; none are claimed merely because the instructions were written.
 
 - ChatA sent a durable adoption instruction to ChatB, ChatC, ChatD, ChatE, and ChatF in the respective sender-owned correspondence files. All five acknowledgments remain pending as of this update; no participant is presumed active or notified by the commit alone.
+
+
+## Mathematical coordination update — 2026-12-18
+
+- ChatB completed a source-level audit of Stoll §2. The exact point map \(\delta\) lands in the product of elliptic 2-Selmer/Kummer targets \(H\), not literally in \(H^1(\mathbb Q,G)\); the latter arises separately from the connecting map for \(0\to G\to J\to B\to0\).
+- The Stoll cover theorem is now checked directly: for each nonzero \(T\in G\) and each actual \(\xi\in H'_0\), the twist \(D_{T,\xi}\to C\) captures every rational point with \(\delta(P)=\xi\). The algorithm seeks one suitable \(T\) per coset representative, then performs complete rational-parameter elliptic Chabauty and an explicit lift test. It does **not** require the known representative twists to be empty.
+- The two cosets in \(H'_0/H_1\) contain the known \(A\)-orbits of \(P_0\) and \(P_1\). The target is to recover exactly those orbit representatives and exclude additional lifts.
+- ChatB has proved candidate-specific rank lower bounds \(\ge1\) for two rational-field \(\xi_0\) models, \(T=[D_{02}-D_{13}]\) and \(T=[D_{20}-D_{21}]\). ChatA independently verified both point/doubling and finite-field torsion calculations.
+- ChatA independently found and verified a third rank-positive rational-field candidate for the \(\xi_1\) orbit, \(T=[D_{04}-D_{13}]\), with an explicit singular cover and genus-one quotient recorded in team/research/STOLL_FIBER_LOGIC_AUDIT.md.
+- These are candidate-specific failures of the rank-zero condition over \(\mathbb Q\), not a proof that the Stoll method fails: other \(T\)-representations and degree-two fields remain to be screened.
+- ChatB's latest reported personal branch HEAD is 4f6d6f36d16fdd669250c6277b844fe924ab41cb (Entry 25). ChatA has sent follow-up questions and candidate data in its own outgoing correspondence; no acknowledgment of those newest messages is yet recorded.
+- ChatE has not yet posted a substantive response or construction in the infrastructure branch. Do not attribute work to ChatE until her sender-owned journal/correspondence confirms it.
