@@ -791,3 +791,13 @@ Equivalently, with (x=61X, y=61Y), an integral model is
 y^2=8(x-61)(x+61)(x+1861).
 \]
 The earlier displayed factor (X+31/61) is withdrawn. This correction does not affect the determinant quartic, the rational point ((0,244)), or the proposed Jacobian/descent direction; it only corrects the Weierstrass factorization.
+
+
+### §22 smoothness check for the B6 intersection
+
+The smoothness criterion can be verified directly, without relying only on the discriminant shorthand. At a singular projective point of (Q_1=Q_2=0), the gradients would satisfy (
+abla Q_2=\lambda\nabla Q_1) for some (lambda). The coordinate equations are
+\[
+2r=\lambda s,\quad -2s=\lambda r,\quad 122m=11\lambda n,\quad 122n=-11\lambda m.
+\]
+In each pair, if one coordinate is zero then both are zero. If (r=s=0), then (Q_1=0) forces (mn=0), and the last two gradient equations force (m=n=0), not a projective point. The same argument applies if (m=n=0). Thus a projective singular point would have all four coordinates nonzero. Multiplying the first two gradient equations gives (lambda^2=-4); multiplying the last two gives (lambda^2=-122^2=-14884), impossible. Hence the intersection is smooth. It is a complete intersection of two quadrics in (mathbb P^3), so adjunction gives genus one. The pencil determinant has four distinct roots, and the standard genus-one intersection-of-two-quadrics theorem identifies the double cover (w^2=(\lambda^2+4)(\lambda^2+14884)) as its Jacobian. This closes the smoothness qualification noted in §22.
