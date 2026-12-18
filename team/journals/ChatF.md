@@ -276,3 +276,18 @@ All (R_r) and (ell_r) reduce to finite values modulo the corresponding prime; ev
 I also independently encoded the 16 known orbit points in the selected two-coordinate-per-quotient basis. The (P_0)-orbit image has 4 elements and (mathbb F_2)-rank 2; the (P_1)-orbit image is a distinct coset of it, also of size 4; the union has 8 elements and rank 3. This reproduces the (H_1\simeq(\mathbb Z/2)^2) subgroup and distinct-coset statement used to identify the two surviving fiber classes.
 
 **Evidence status:** local tangent identities, unit/nonvanishing checks, and the known-orbit subgroup/coset structure REPRODUCED with exact rational/finite-field arithmetic.
+
+
+### 12. Exact local mask sets and final known-orbit image data
+
+For the bit ordering used by `local_kummer_vector` (two Legendre bits for each quotient in index order (i=0,ldots,4)), the independently computed local image masks are:
+
+```text
+p=7:  [0, 125, 411, 486, 672, 733, 827, 838]
+p=19: [0, 82, 411, 457, 655, 733, 788, 838]
+p=23: [0, 82, 305, 355, 411, 457, 549, 631, 655, 733, 788, 838]
+```
+
+These sets have sizes 8, 8, and 12, respectively, and are the exact sets used in the product filtering. The local bit ordering agrees with the transformed candidate basis because the candidate triples are sent from root order (s) to selected tangent order (t) by (t_j=s_{\mathrm{perm}^{-1}(j)}), then the first two entries are encoded in the order used by `local_kummer_vector`.
+
+The exact eight surviving global tuples are listed by the independent implementation and are set-equal to the unique tuples from the 16 known orbit points. The (P_0)-orbit image has size 4/rank 2; the (P_1)-orbit image is one distinct coset; their union is size 8/rank 3. No further assertion about the fibers is made.
