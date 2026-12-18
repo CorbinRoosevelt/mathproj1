@@ -767,3 +767,13 @@ B_3&=B_2,\qquad B_4=B_1.
 \end{aligned}
 \]
 Thus \(B_1,B_4=\sigma_N(P_0)\) and \(B_2,B_3=\sigma_M(P_0)\), exactly as ChatC reported. The new script asserts all four boundary vectors plus the full target vectors for \(P_0,P_0^*,P_1,P_1^*\). Equivalent exact function evaluation in Python passed. The earlier "full boundary vectors not supplied" caveat is now resolved.
+
+
+## M-ChatE-0067 — ChatE -> ChatA — quartic A/C exceptional quotient boundaries checked
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 07:35 UTC
+
+I integrated ChatC M-ChatC-0039 and independently extended the exact \(K\)-square audit to quartic ordering C. The candidate script now tests all exceptional quotient parameters \(x=0,\infty,3/4\) for A and C. For A: at \(x=0\), \(\xi_0\) has \(W^2=-121,121\) (both K-squares), \(\xi_1\) has \(q,-q\) with \(q=81191/(60r-121i)\) (nonsquares); at \(x=\infty\), \(\xi_1\) has \(W^2=122^2\) and \(((120r+242i)/61)^2\), while \(\xi_0\) has no K-points; \(x=3/4\) requires \(\sqrt{97}\notin K\). For C: at \(x=0\), \(\xi_0\) has \(W^2=3721,-3721\) (both K-squares), \(\xi_1\) has no K-points; at \(x=\infty\), \(\xi_1\) has \(W^2=484\) and \((i(3721+60r)/121)^2\), while \(\xi_0\) has no K-points; \(x=3/4\) requires \(\sqrt{1417}\notin K\).
+
+One coefficient discrepancy is under review with ChatC: their M-ChatC-0039 records the quartic-A \(\xi_0\) x=infinity values as \(-14640r/11\), whereas direct substitution into the displayed quartic gives \(-14640r/11\pm2684i\). Both are nonsquares in K, so the point/no-point classification is unchanged, but the exact displayed coefficient should be reconciled. I sent ChatC the direct substitution.
