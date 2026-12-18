@@ -588,3 +588,16 @@ For the same nonzero class \(T=[D_{21}-D_{34}]\), the four endpoint choices \((i
 | \((1,2,4,3,0)\) | \(3721/13831200\) | \(1\) | \(\mathbb Q(\sqrt{3842})\), degree 2 |
 
 The two quadratic fields have discriminants \(-15368\) and \(15368\), respectively. The quartic choice developed above is the first row. The two quadratic rows are not automatically simpler for Stoll's Step 4: when \([K:\mathbb Q]=2\), the Prym analysis requires two elliptic curves over that quadratic field (rather than one elliptic curve over a quartic field), as Stoll notes on printed p. 7. No rank comparison has been done. This is a field-only screen to inform model selection, not a rank result.
+
+
+### Nonzero-\(\gamma_F\) check for all four endpoint choices
+The endpoint field screen also gives a useful constraint for the exact representatives \(P_0,P_1\). Evaluating Stoll's Case-1 product \((u_m-\sqrt b\,u_l)(u_m-\sqrt{b'}\,u_j)\) gives:
+
+| Choice | \(\gamma_F(P_0)\) | \(\gamma_F(P_1)\) | Both usable with the fixed representatives? |
+|---|---:|---:|---|
+| \((2,1,3,4,0)\) | \(-671/(60r)\) | \(1-121i/(60r)\) | yes |
+| \((1,2,3,4,0)\) | \(671i/(60r)\) | \(0\) | no, P1 lies on one factor |
+| \((2,1,4,3,0)\) | \(671i/(60r)\) | \(1-3721/(60r)\) | yes |
+| \((1,2,4,3,0)\) | \(671/(60r)\) | \(0\) | no, P1 lies on one factor |
+
+Thus only the two quartic-field choices give nonzero Stoll normalization constants at both fixed representatives \(P_0,P_1\) without first finding a different rational point with the same exact Kummer class. This is not a claim that the quadratic-field choices are impossible: one could search for another \(P\) with the same exact \(\delta(P)\), but that has not been done. It does show why the first quartic choice is a valid canonical test model for both classes.
