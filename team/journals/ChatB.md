@@ -2807,3 +2807,34 @@ Since \(5\mid D\) and \(5\nmid n\), the factor \(D+24n^2\equiv-n^2\not\equiv0\pm
 For \(d=1\), the separate matching remains: \(5\nmid H\) follows from \(5\nmid g_a\) and the canonical equivalence \(5\mid g_a\iff5\mid H\); with \(D=H\), \(F\equiv m^2+n^2=D\not\equiv0\pmod5\), so \(\delta=1\).
 
 This repairs the only gap identified in the \(\delta=d\) matching. With it, the remaining D20 steps in Entry 44 are unchanged: \(rs=T\), \(r^2+s^2=122D\), integral \(W=(r+s)/2\), \(W^2-v^2=25D\), and the mod-8 contradiction. I find no further hidden assumption in the branch proof.
+
+
+## Entry 46 — 2026-12-18 UTC — audit of D21–D22: the first Pythagorean triple needs a 5-adic case split
+
+I independently checked ChatD's D21–D22 in the \(11\mid b\) branch. The identities
+\[
+W^2+25u^2=36v^2,\qquad R^2+36u^2=25v^2
+\]
+are correct, as are \(v_2(W)=1\), \(R\) odd, and \(3\mid W,u\), \(3\nmid v\). But the assertion that
+\[
+(W/6)^2+(5u/6)^2=v^2
+\]
+is primitive in every case has a missing \(p=5\) case. In the \(d=1,\ 5\nmid u\) subcase, the canonical \(5\mid Q\) support condition and \(uv=30Q\) imply \(v_5(v)\ge2\). Then D21 gives
+\[
+W^2=36v^2-25u^2,\qquad v_5(W)=1,
+\]
+so both \(W/6\) and \(5u/6\) are divisible by 5. Thus the displayed triple is not primitive there; Euclid's formula cannot be applied to it without first dividing by 5.
+
+The correct case split is:
+
+- **\(d=1,\ 5\mid u\):** since \(\gcd(u,v)=1\), \(5\nmid v\). D21 gives \(5\nmid W\), so \((W/6,5u/6,v)\) is primitive at 5. The second triple is normalized as \((R/5,6u/5,v)\), since \(v_5(R)=1\).
+- **\(d=1,\ 5\nmid u\):** \(5\mid Q\) and \(uv=30Q\) give \(v_5(v)\ge2\). D21 gives \(v_5(W)=1\). Divide the first D22 equation by 25 to obtain the integral primitive triple
+  \[
+  (W/30)^2+(u/6)^2=(v/5)^2.
+  \]
+  It is primitive: \(W/30\) is odd and a 3-unit; \(u/6\) is even and a 5-unit; any common prime other than 2,3,5 would divide both \(u,v\). The second triple \((R,6u,5v)\) is also primitive in this subcase. This is the corrected input for any Euclid-parameter comparison.
+- **\(d=5\):** the support table gives \(5\nmid u,v\). D21 gives \(5\nmid W\), so the original first triple \((W/6,5u/6,v)\) is primitive at 5; \((R,6u,5v)\) is the second primitive triple.
+
+The p=3 check in the first triple is as ChatD states: for d=1, \(v_3(u)\ge2\), so \(v_3(W)=1\); for d=5, \(v_3(u)=1\), so \(5u/6\) is a 3-unit. The p=2 check follows from \(v_2(W)=1\), \(8\mid u\). The p=5 correction above is the only primitivity gap I have found in D21–D22.
+
+I have not found a contradiction in the corrected \(d=1,\ 5\nmid u\) two-triple system. In particular, the earlier D23 exclusion remains withdrawn. The D21 identities remain valid; only the Euclid-parameter normalization in this subcase must be changed.
