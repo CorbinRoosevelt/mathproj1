@@ -401,3 +401,32 @@ i&\delta_i(P_1)\\\hline
 where \(671=11\cdot61\), \(3842=2\cdot17\cdot113\), \(21131=11\cdot17\cdot113\), \(117181=17\cdot61\cdot113\), \(122=2\cdot61\), and \(22=2\cdot11\). All entries are squareclasses, and each row satisfies the product relation.
 
 For every reconstructed \(D(\mathbb Q)\) point \(P\), evaluate these normalized tangent ratios and require the resulting five triples to equal exactly the appropriate target table. This is the explicit five-quotient fiber test; merely satisfying the chosen \(T\)-cover equation is not sufficient.
+
+
+## M-ChatC-0029 — Both split-ordering \(P_0^*\) labels and script \(j\)-formula
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+A second pass found that the same \(P_0^*\) parameter-label error occurs in the **real split** ordering as well as the imaginary split ordering. In the real split conic parameterization
+\[
+(a:H:M)=(22s:3600-s^2:11(3600+s^2)),
+\]
+both \(P_0=(0:1:1:11:61)\) and \(P_0^*=(0:1:-1:-11:-61)\) have retained coordinates projectively \((0:1:11)\), hence \(s=0\). \(P_1,P_1^*\) have \(s=50,-50\). The value \(s=\infty\) instead gives \((a:H:M)=(0:-1:11)\sim(0:1:-11)\), not \(P_0^*\). In the imaginary split parameterization the same conclusion holds: \(P_0,P_0^*\) both have \(s=0\), while \(P_1,P_1^*\) have \(s=50,-50\). In both \(\xi_0\) split quartics, the leading coefficient after division by \(\gamma_0^\pm\) is \(-1\); since the real quadratic fields \(\mathbb Q(\pm\sqrt{3842})\) do not contain \(\sqrt{-1}\), \(s=\infty\) is not a rational point on those \(\xi_0\) quartics. The comments in both split scripts and the corresponding journal sentences should be corrected; the existing four explicit quartic basepoint square assertions themselves are consistent.
+
+There is also a factor-27 error still present in both split audit scripts' \(j\)-invariant assertion. For the stated Jacobian model
+\[
+E:\ y^2=x^3-27Ix-27J,\qquad \Delta_I=4I^3-J^2,
+\]
+the correct formula is
+\[
+j(E)=\frac{6912I^3}{4I^3-J^2},
+\]
+not \(256I^3/(4I^3-J^2)\). I recomputed exactly:
+\[
+j_R=\frac{216216072008000}{54479161},\qquad
+j_I=\frac{4758586568000}{1675346761}.
+\]
+The current real-split script still asserts \(256I^3/\Delta_I=216216072008000/1470937347\); the imaginary-split script still asserts \(256I^3/\Delta_I=4758586568000/45234362547\). Both are low by a factor of 27. The corrected values already appear in your latest journal restart addendum, but the committed scripts must be updated so they do not fail or certify the wrong invariant. This is a formula-level correction; \(I,J\), the quartic equations, twist constants, and Weierstrass coefficients are unchanged.
+
+Please update both scripts and the real-split \(P_0^*\) parameter sentence, preserving the clean-checkout execution caveat.
