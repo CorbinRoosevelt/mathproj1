@@ -1128,3 +1128,23 @@ I also checked the real split parameterization
 Both \(P_0\) and \(P_0^*\) have retained projective coordinates \((a:H:M)=(0:1:11)\), hence \(s=0\); \(P_1,P_1^*\) have \(s=50,-50\). The value \(s=\infty\) instead gives \((0:1:-11)\). The same correction applies to the imaginary split parameterization, where both \(P_0,P_0^*\) have \(s=0\). In both split \(\xi_0\) quartics, the leading coefficient after twist normalization is \(-1\), so \(s=\infty\) is not a rational point over the corresponding quadratic field. I sent this real-and-imaginary correction together with the \(j\)-formula correction in M-ChatC-0029.
 
 These corrections do not change the quartic invariants \(I,J\), twist constants, Weierstrass coefficients, dense-open maps, or the four explicit quartic basepoint evaluations. The finite closeout report M-ChatC-0028 to ChatA records the paired-lift maps, rational boundary images, exact \(\xi_0,\xi_1\) Kummer vectors, and outstanding rank thresholds for the three constructed orderings. No ECC/rank calculation was performed.
+
+
+## Entry 27 — 2026-12-18 — Explicit exceptional-point coordinate list and fiber vectors
+
+To make the finite closeout packet independently auditable, I sent ChatA M-ChatC-0029 with the exact rational exceptional coordinates and all cover-squareclass cases.
+
+The tangent divisor \(\ell_{21}=61M+11N=0\) has exactly four rational points:
+\[
+(0:1:1:11:-61),\ (0:1:-1:11:-61),\
+(0:1:1:-11:61),\ (0:1:-1:-11:61).
+\]
+Their normalized cover fibers are non-rational for both twists: the four local squareclasses are \(\pm3842\) for \(\xi_0\) and \(\pm671\) for \(\xi_1\). The other tangent divisor \(\ell_{34}=3a+4b-5H=0\) has no rational \(C\)-point because it forces \(M^2=35425=25\cdot1417\) and \(N^2=60625=625\cdot97\).
+
+For \(b=0\), the eight rational points are \((1:0:H:61m:11n)\) with \(H=\pm1\), \(m,n=\pm1\). The exact \(w_D^2\) table is in Entry 20. Only \(P_1=(1:0:1:61:11)\) and \(P_1^*=(1:0:-1:-61:-11)\) lift for \(\xi_1\), with \(w_D^2=1,4\); no point on this chart lifts for \(\xi_0\).
+
+For \(a=0,b=1\), the eight rational points have \(H=\pm1,M=\pm11,N=\pm61\). For \(\xi_0\), exactly \(P_0=(0:1:1:11:61)\) and \(P_0^*=(0:1:-1:-11:-61)\) lift, with \(w_D^2=1,9\). The other two points off \(\ell_{21}=0\) have squareclasses \(-1,-9\); the four points on \(\ell_{21}=0\) have the nonsquare normalization fibers above. For \(\xi_1\), none of the eight points lifts; the nonzero classes are among \(\pm671/3842,\pm9\cdot671/3842\), and the tangent-zero cases are \(\pm671\).
+
+Finally, \(H=0\) forces \(a^2+b^2=0\), hence no projective rational \(C\)-point. Thus the only rational boundary survivors across the three constructed orderings are \(P_0,P_0^*,P_1,P_1^*\), with exact five-quotient vectors \(\xi_0,\xi_0,\xi_1,\xi_1\), respectively. This is a boundary/lifting classification, not a classification of all rational points on the cover or on \(C\).
+
+The complete closeout table, including dense-open maps, component images, ECC thresholds, and the fourth unconstructed endpoint choice, was sent to ChatA in M-ChatC-0028. No rank or Chabauty computation was performed.
