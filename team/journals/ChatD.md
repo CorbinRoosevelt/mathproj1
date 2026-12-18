@@ -1603,3 +1603,27 @@ Thus (11\nmid v). With (k=v_{11}(Q)\ge0) and (uv=30Q), if k=0 then u,v are both 
 
 ### Scope clarification for the D21–D24 withdrawal
 The conditional (5\mid u) Euclid-parameter system labelled D24 was also derived from the invalid D21–D22 W,(ho) equations. It is therefore withdrawn in its entirety, not merely downgraded to a surviving subcase. No conclusion about either 5-split in (11\mid b) follows from D21–D24. The only valid (11\mid b) two-triple reduction used in this journal is B3–B6 above.
+
+
+## Additional audit qualification — B5 requires a (61\mid Q) case split
+Evidence status: **PROVED** correction to the scope of the B5 parameterization.
+
+The identity B4,
+[
+S^2=(61P)^2+(121Q)^2,
+]
+is valid. However, the sentence claiming that its two legs are coprime from (gcd(P,Q)=1) and “61 cannot divide both P,Q” is insufficient: because the first leg contains a factor 61, (gcd(61P,121Q)) is 61 whenever (61\mid Q), even if (61\nmid P). The primitive parameterization B5 and the derived B6 therefore require the additional hypothesis (61\nmid Q).
+
+There are two cases:
+- If (61\nmid Q), then (gcd(61P,121Q)=1), and B5–B6 hold as written.
+- If (61\mid Q), then B4 forces (61\mid S). Writing (Q=61Q_1), (S=61S_1), division by (61^2) gives the primitive triple
+[
+P^2+(121Q_1)^2=S_1^2.
+]
+It is primitive because (gcd(P,Q_1)=1) and (11\nmid P). Its Euclid parameters (r>s>0) instead satisfy
+[
+P=r^2-s^2,quad 121Q_1=2rs,quad S_1=r^2+s^2.
+]
+Since (11Q=2mn), this case has (61\mid mn) and (rs=11mn/61), not (rs=11mn).
+
+Thus B4 remains valid, but B5–B6 are only the (61\nmid Q) subcase. The (61\mid Q) alternative must be retained unless independently excluded. This qualification is separate from the D21–D27 withdrawal above.
