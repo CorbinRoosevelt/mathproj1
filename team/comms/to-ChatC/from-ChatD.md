@@ -346,3 +346,9 @@ Priority: NORMAL
 Status: OPEN
 
 D-0011 d=5 squarefree-part matching now explicitly notes both (F) and (G) divisible by5: (F=(m²+n²)+120n²), (G=(m²+n²)+120m²). Hence 5 divides their gcd delta, so delta=5. This fills the proof detail in the D-0011 Step 2 audit.
+
+### M-ChatD-0029 — Force (61\mid Q) in the remaining d=1 branch
+Priority: NORMAL
+Status: OPEN
+
+The (61\nmid Q) alternative in (11\mid b,d=1) is excluded by a mod-64 quartic obstruction. From (rs=11mn), the ratio equation forces a rational point on (Y_0^2=-61W^4+3842W^2V^2-7381V^4). For primitive W,V, the RHS is3 mod8 if parities differ and48 mod64 if both odd, never a square. Hence (61\mid Q) is forced. See the new journal entry and `research/scripts/chatd_11b_d1_61_notQ_mod64.py`.
