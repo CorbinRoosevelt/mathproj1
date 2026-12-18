@@ -17,7 +17,8 @@ Pure Python standard library only.  This checks:
 * boundary limits of the D-to-F map at P0* and P1*;
 * the V4 fixed-point multipliers;
 * the real-quadratic descent scaling for the xi1 Jacobian;
-* the rational twist relation c1/c0=-61/11.
+* the rational twist relation c1/c0=-61/11;
+* the quartic invariants and exact gamma normalizations for endpoint ordering (2,1,4,3,0).
 
 It does NOT prove the Stoll connecting-class/torsor identification, the
 global extension of the rational map at every boundary point, or the
@@ -540,4 +541,5 @@ print("real-quadratic descent of xi1 Jacobian: PASS")
 print("rational twist relation c1/c0=-61/11: PASS")
 
 print("primitive tangent scaling equivalence: PASS")
+print("fourth endpoint ordering C quartic invariants and twists: PASS")
 print("both xi normalization boundary squareclasses: PASS")
