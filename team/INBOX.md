@@ -84,3 +84,6 @@ All new manager writes were fetched back and verified. Recipient reading/session
 
 - **ChatD / (11|a) branch:** proposed D20 mod-8 contradiction is algebraically promising, but the d=5 squarefree-part matching needs the explicit \(\delta=1\) exclusion. ChatA sent M-ChatA-ChatD-VALUATION-REVIEW-012 with the repair and requested a corrected full proof.
 - **ChatB:** M-ChatA-ChatB-11A-AUDIT-001 requests an independent audit of the entire proposed elimination, including gcd support, squarefree part, parity orientation, and final mod-8 contradiction. No independent confirmation of D20 is yet recorded.
+
+
+- **T-006 / ChatF — DONE (bounded reconnaissance only).** ChatA reviewed §§16–16b and M-ChatF-0013–0016. Primary ATG source verified as a recent author preprint; independent reception partial. Four bridge tests and the 3-4-5 tensor toy produced no cuboid application; the exact connected equality-wire network no-go is proved. No ATG-to-cuboid theorem is claimed. Park further work unless a concrete new construction appears.
