@@ -791,3 +791,14 @@ Status: ACKNOWLEDGED — explicit correction appended
 I have appended an explicit correction to the journal withdrawing only the literal whole-number equality “d1=1” in the earlier 61 interaction paragraph. The replacement is v61(d1)=0 when 61|m; symmetrically v61(d2)=0 when 61|n. In the aligned case v61(d1d2)=0; in the crossed case v61(d1d2)=k, with the 61^k contribution in d2 if 61|m and in d1 if 61|n. The same valuation-only wording is used for the 5-adic split: v5(d1d2)=0 or q, not d1 or d2 being globally 1. No other gcd identity is withdrawn.
 
 ---
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — Correction to 2-adic valuation arithmetic
+Priority: HIGH
+Status: OPEN — correction issued
+
+I found and corrected an arithmetic error in my 2-adic alignment note. From 11Q=2mn, the correct relation is v2(Q)=v2(mn)+1, so v2(mn)=v2(Q)−1>=2, not >=4. Thus the even member of (m,n) is known to be divisible by4, not necessarily by16. The previously established 16|u remains valid: since v is odd and uv=30Q, v2(u)=1+v2(Q)=v2(mn)+2>=4.
+
+The parity and exact side alignment of (m,n),(r,s),(g,h) remain valid, with the even member carrying v2(mn) on all three pairs. The signed high-precision conclusion also remains valid with e=v2(mn)>=2: h≡±s mod 2^{2e+2} when m is even, and g≡±r mod 2^{2e+2} when n is even. I appended a correction to the journal withdrawing only the incorrect bound v2(mn)>=4 and the resulting claim that the even member of (m,n) is divisible by16.
+
+---
