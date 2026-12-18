@@ -1511,3 +1511,38 @@ Therefore
 oxed{11\nmid v;quad k>0\Longrightarrow v_{11}(u)=k.}
 ]
 So in the remaining branch, v is always a 11-unit; u is either a 11-unit (k=0) or carries the entire 11-part of Q (k>0).
+
+
+## Complete local support and parity allocation in (11\mid b,d=1)
+Evidence status: **PROVED** from the canonical local support condition and the factor identities.
+
+In the remaining branch (11\mid b,d=1), write
+[
+P=m^2-n^2,quad Q=2mn,quad E=m^2+n^2=v^2-u^2,
+]
+[
+xy=30P,qquad uv=30Q,qquad y^2-x^2=11E.
+]
+The support table gives (3,5,7,19\mid Q) and (P) is a unit at each of these primes. Since (gcd(m,n)=1), at each (p\in\{3,5,7,19}) exactly one of m,n is divisible by p, and therefore (E=m^2+n^2) is a nonzero square modulo p.
+
+For (p=3,7,19), (-1) is a nonsquare. If (p\mid v), then (E=v^2-u^2\equiv-u^2pmod p), a nonsquare because (p\nmid u) would follow from (gcd(u,v)=1). This contradicts the square residue of E. Hence
+[
+3,7,19\mid u,qquad 3,7,19\nmid v,
+]
+with exact valuations (v_p(u)=v_p(Q)+v_p(30)) (so (v_3(u)=1+v_3(Q)), and (v_7(u)=v_7(Q),v_{19}(u)=v_{19}(Q))). For p=5, (-1) is a square, so the argument does not choose which of u,v carries the 5-part; exactly one does, with total valuation (v_5(uv)=1+v_5(Q)\ge2).
+
+At p=3, (v_3(xy)=1), so exactly one of x,y is divisible by3. If (3\mid x), then (y^2-x^2\equiv y^2pmod3), whereas (11E\equiv2E) is a nonsquare. Therefore
+[
+3\mid y,quad3\nmid x,quad v_3(y)=1.
+]
+At p=7,19, both x,y are units because (xy=30P) is a unit there. At p=5, exactly one of x,y is divisible by5, with valuation exactly1, because (v_5(xy)=1). At p=11, x,y are units because (11\nmid P).
+
+There is also a useful 2-adic strengthening. The canonical reduction gives (4\mid b=11Q), hence (v_2(Q)\ge2). Since (uv=30Q), (u) is even, v odd, and (v_2(u)\ge3). Thus
+[
+E=v^2-u^2\equiv1pmod8.
+]
+But (E=m^2+n^2) with m,n of opposite parity, so the even one must be divisible by4 (an even square congruent4 mod8 would give E≡5 mod8). Hence (v_2(Q)=1+v_2(mn)\ge3), and returning to (uv=30Q) yields the sharper
+[
+oxed{16\mid u,qquad v_2(Q)\ge3.}
+]
+This strengthens the earlier (8\mid u) orientation specifically in the d=1 (11\mid b) branch. No contradiction is obtained from these allocations alone.
