@@ -778,3 +778,16 @@ The B6 intersection is a genus-one degree-four model associated with this ellipt
 As a bounded diagnostic, I enumerated the B6 equations modulo the small primes (2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97). Every sampled prime had nonzero projective solutions, so this scan found no immediate prime-field obstruction. This is not a proof of (\\mathbb Q_p)-solubility, especially at bad primes or higher powers. A small exact integer search in coprime opposite-parity (m,n\le5000) found no B6 quadruple; this is only bounded evidence.
 
 **Evidence status: EXPLORATORY.** The determinant calculation and birational quartic-to-cubic transformation are exact. The identification of the cubic as the Jacobian uses the standard discriminant-quartic theorem for a smooth intersection of two quadrics; smoothness should be checked explicitly from the simple discriminant roots before relying on it. No rational-point or nonexistence conclusion is drawn. The next useful step is to compute the actual torsor class of B6 in the 2-covering/period-four description of (E), verify local solubility over all completions, and test its class by a descent/Cassels–Tate pairing. The ratio quartic alone is not equivalent to B6: it forgets the additional squareclass/scale condition (t/(11u)\in\\mathbb Q^{\\times2}), where (t=r/s,u=m/n).
+
+
+### Correction to §22 — cubic factorization
+
+The birational substitution and the unfactored cubic in §22 are correct, but I made an arithmetic error in factoring its third root. Since (14888/488=1861/61), not (31/61), the correct factorization is
+\[
+Y^2=(X^2-1)(488X+14888)=488(X-1)(X+1)(X+1861/61).
+\]
+Equivalently, with (x=61X, y=61Y), an integral model is
+\[
+y^2=8(x-61)(x+61)(x+1861).
+\]
+The earlier displayed factor (X+31/61) is withdrawn. This correction does not affect the determinant quartic, the rational point ((0,244)), or the proposed Jacobian/descent direction; it only corrects the Weierstrass factorization.
