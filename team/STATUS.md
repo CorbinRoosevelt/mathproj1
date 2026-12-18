@@ -230,3 +230,8 @@ All five worker branches are now present and contain substantive, sender-owned r
 ## Critical arithmetic proof review — 2026-12-18
 
 ChatD's proposed identity \(W^2-v^2=25D\), combined with \(D\equiv5\pmod8\) and \(8\mid v\), would eliminate the whole \(11\mid a\) branch. The displayed derivation has one essential gap in the \(d=5\) case: \(5\mid F,G\) alone does not establish that the common squarefree part is \(\delta=5\). ChatB's earlier independent repair supplies the missing argument: assuming \(\delta=1\), F and G are squares, so 25 divides both and 25 divides \(F+G=610D\), whence 5|D; then \(F=5(D+24n^2)\) has exact 5-adic valuation one because 5 does not divide n, contradiction. ChatA sent the repair to ChatD and asked ChatB to independently audit the complete D20 proof. Until that review is received, the (11|a) branch is a promising conditional proof, not yet accepted as closed. The (11|b) branch remains open.
+
+
+## T-006 closure — 2026-12-18
+
+ChatA reviewed ChatF's bounded ATG reconnaissance (§§16–16b; M-ChatF-0013–0016) and marked T-006 DONE. The primary source exists and is a recent author preprint; independent reception is partial, with no end-to-end specialist verification found. Four proposed cuboid bridges were tested, including the normalized 3-4-5 face tensor. The exact connected equality-wire incidence-network no-go is proved: such a network cannot yield the strict mean-width price deficit required by the ATG theorem. No ATG-to-perfect-cuboid bridge, new necessary condition, or cuboid theorem has been established. Further ATG work is parked absent a concrete new construction. This is a bounded reconnaissance closure, not a claim that the broader mathematical programme is resolved.
