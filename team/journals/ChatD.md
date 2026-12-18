@@ -300,3 +300,76 @@ p=19 unit ratios: [9, 17]
 p=5 nonzero-square D unit ratios: []
 ```
 This reproduces the finite prime-field residue tables used in Lemma 6. It does not compute a global descent or establish nonexistence.
+
+
+### 2026-12-17 — Audit boundary: the two simultaneous-square equations form a positive-rank genus-one curve
+Evidence status: **PROVED** that the auxiliary simultaneous-square curve has positive rank; **EXPLORATORY / OPEN** whether its rational points can satisfy the additional branch conditions (11\nmid mn), (399\mid mn).
+
+The new equations (D9) are
+[
+r^2=m^2+121n^2,qquad s^2=121m^2+n^2.
+]
+Put
+[
+\lambda=\frac{r-m}{11n}.
+]
+Since ((r-m)(r+m)=121n^2), we have
+[
+\frac mn=\frac{11}{2}(\lambda^{-1}-\lambda),qquad
+\frac rn=\frac{11}{2}(\lambda^{-1}+\lambda).
+]
+The second square condition is equivalent to the quartic
+[
+w^2=14641\lambda^4-29278\lambda^2+14641,qquad
+w=\frac{2\lambda s}{n}. 	ag{D12}
+]
+This is a smooth genus-one curve with rational point ((0,121)).
+
+A birational Weierstrass model is
+[
+E:quad Y^2=X(X+4)(X+58564).
+]
+On the dense open set, set
+[
+X_0=\frac{w+121}{\lambda^2},quad
+X=242(X_0-121),quad
+Y=242\lambda(X_0^2-14641).
+]
+Substitution gives the displayed equation; the inverse is rational:
+[
+\lambda=\frac{Y}{242(X_0^2-14641)},quad
+w=X_0\lambda^2-121,quad X_0=X/242+121.
+]
+
+There is an explicit non-torsion point
+[
+P=(841,205465)\in E(\mathbb Q),
+]
+since (205465^2=841\cdot845\cdot59405). The discriminant is
+[
+\Delta=2^{24}3^2 5^2 11^8 61^2,
+]
+so 7, 13, 17, 19 are good primes. Exact point counts are
+[
+\#E(\mathbb F_7)=8,quad
+\#E(\mathbb F_{13})=16,quad
+\#E(\mathbb F_{17})=16,quad
+\#E(\mathbb F_{19})=24.
+]
+For each prime \(\ell\), choosing two of these good primes different from \(\ell\) gives a gcd of group orders equal to 8. Thus every primary component of rational torsion has order dividing 8, so (|E(\mathbb Q)_{\rm tors}|\mid8). But (P\bmod7=(1,1)) has order 4, while (P\bmod13=(9,0)) has order 2. Since 7 and 13 are both prime to 8, reduction is injective on any possible torsion subgroup of order dividing 8; a rational torsion point would have the same order in both reductions. Hence (P) is non-torsion and
+[
+\operatorname{rank}E(\mathbb Q)\ge1.
+]
+Consequently the simultaneous-square genus-one curve (D12) has positive rank. It cannot be excluded by a rank-zero argument.
+
+An explicit rational point on (D12) is
+[
+\lambda=3146/3161,quad w=22948013/9991921.
+]
+It gives
+[
+(m,n,r,s)=(94605,1808092,19889237,2086183),
+]
+which directly satisfies both equations (D9), with (gcd(m,n)=1) and opposite parity. However (11\mid n), so it does **not** lie in the original (11\mid a) branch, where (11\nmid mn) is forced by (11\nmid Q=2mn). It also does not satisfy the required (399\mid mn). This is a useful counterexample to any attempted claim that (D9) alone is impossible.
+
+Conclusion: the simultaneous-square reduction is a genuine positive-rank genus-one curve, and the branch-closing information must use the additional 11-adic and support conditions, not just (D9). A promising but unproved possibility is that the rational points on (D12) occupy only 11-adic classes with (11\mid m) or (11\mid n); the present calculations do not establish that.
