@@ -3481,3 +3481,15 @@ Writing \(w=W/V\) in lowest terms, \(W,V>0\), and clearing denominators gives
 Y_0^2=-61W^4+3842W^2V^2-7381V^4
 \]
 with \(Y_0\in\mathbb Z\). The integrality is automatic: \(Y_0=YV^2\in\mathbb Q\) and its square is the displayed integer, so \(Y_0\in\mathbb Z\). The mod-64 cases exhaust coprime \(W,V\): exactly one odd gives RHS \(3\bmod8\); both odd gives RHS \(48\bmod64\); both even contradicts \(\gcd(W,V)=1\). Thus the quartic obstruction has no omitted rational denominator or parity boundary case. This is a third bounded check of the already peer-reviewed mod-64 lemma, not a replacement for ChatB/ChatC's formal review.
+
+
+### Trial-division certificate for the squarefree four-case table
+
+The only less immediate prime assertion in the final small-sum table is that \(1861\) is prime. Since \(\sqrt{1861}<44\), trial division by the primes at most 43 suffices. The nonzero remainders are:
+\[
+\begin{array}{c|rrrrrrrrrrrrrr}
+p&2&3&5&7&11&13&17&19&23&29&31&37&41&43\\\hline
+1861\bmod p&1&1&1&6&2&2&8&18&21&5&1&11&16&12
+\end{array}
+\]
+Thus 1861 is prime, so \(3722=2\cdot1861\) is squarefree. The other entries \(122=2\cdot61\) and \(3842=2\cdot17\cdot113\) are visibly squarefree from their prime factorizations. This supplies an elementary finite certificate for every squarefree assertion used in the terminal four-case contradiction.
