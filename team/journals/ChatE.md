@@ -2268,3 +2268,13 @@ The push to this research branch triggered the repository's existing “Lean Act
 
 
 The exact Kummer audit script was further extended to all sixteen points in the two known sign orbits. It now asserts the four full five-triple classes in each orbit, each occurring at exactly two points: \(\xi_0,\sigma_N(P_0),\sigma_M(P_0)\), and the fourth class for the \(P_0\)-orbit; \(\xi_1\) and the three remaining classes for the \(P_1\)-orbit. This replaces the earlier pair-only class display as the reproducible sign-orbit audit.
+
+
+The full sign-orbit vectors also exhibit the subgroup structure explicitly. The two boundary classes \(\sigma_N(P_0)\) and \(\sigma_M(P_0)\) are independent order-two generators of \(H_1\); their product is the fourth nontrivial class in the \(P_0\)-orbit. Thus the four classes in the \(P_0\)-orbit are exactly the coset \(\xi_0 H_1\), and the four in the \(P_1\)-orbit are exactly \(\xi_1 H_1\). The new script asserts
+\[
+\sigma_N\sigma_M=\text{fourth }P_0\text{-orbit class},\quad
+\xi_1\sigma_N=\text{class 1},\quad
+\xi_1\sigma_M=\text{class 2},\quad
+\xi_1\sigma_N\sigma_M=\text{class 3}.
+\]
+This confirms directly that the two known sign orbits represent the two cosets in \(H'_0/H_1\), with each coset element represented by exactly two points in the corresponding orbit.
