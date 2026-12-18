@@ -162,3 +162,34 @@ It extends to the smooth projective models. Generically it has degree four, with
 **Stoll rational-parameter/lifting boundary.** One must determine \(F_{T,\xi}(K)\) points whose conic parameter \(t\) lies in \(\mathbb P^1(\mathbb Q)\); only then test which candidates lift to \(D_{T,\xi}(\mathbb Q)\), and then which lifts project to \(C(\mathbb Q)\). A \(K\)-point on \(F\), or a point with rational \(t\), does not automatically lift to \(D\) or \(C\). The omitted coordinates \(H,M\) impose additional square conditions. No rank bound, Chabauty computation, or fiber classification has yet been done.
 
 **Next work:** obtain independent review of the nonzero \(T\) and explicit map; derive a fully explicit lift test; then audit both twists separately. No rational-point fiber is declared empty.
+
+
+### Candidate-T-0001 correction — Stoll's rational parameter and explicit lift test
+**Date:** 2026-12-18 01:50 UTC  
+**Evidence status:** RECONSTRUCTED; independent review pending.
+
+The parameter \(t\) used above is a birational parameter for the conic \(Q_{23}\), useful for the quartic and invariant computation. It is not the parameter that should be quoted as Stoll's elliptic-Chabauty rationality condition. Stoll §2, lines 152–157, says that the map \(F_{T,\xi}\to\mathbb P^1\) is given by a quotient of two of the three \(u\)-coordinates involved in \(F\). Here choose
+\[
+x=\frac{u_m}{u_j}=\frac{a}{b}.
+\]
+In the quartic parameter \(t\), this is
+\[
+x=\frac{122t}{11(t^2-1)}.
+\]
+The required ECC set is therefore \(F_{T,\xi}(K)\) with \(x=a/b\in\mathbb P^1(\mathbb Q)\), not necessarily \(t\in\mathbb P^1(\mathbb Q)\). This distinction matters because a rational value of \(x\) can correspond to a quadratic value of \(t\).
+
+An explicit lift test from a candidate \(Q\in F_{T,\xi}(K)\) with \(x=a/b\in\mathbb Q\) is:
+1. Normalize \(b=1\), \(a=x\). Require the conic coordinate \(N\) to be rational (it satisfies \(N^2=121x^2+3721\)).
+2. Require \(H,M\in\mathbb Q\) satisfying
+\[
+H^2=x^2+1,\qquad M^2=3721x^2+121.
+\]
+3. Compute
+\[
+t_1=\frac{60\sqrt{3842}\,x}{61M-11N},\qquad
+t_2=\frac{x}{H+1},\qquad
+h=\frac{t_1+i}{t_1}\frac{t_2-i}{3t_2-1}.
+\]
+Require \(w_D=(h(P)/h)w_F\in\mathbb Q\), where \(h(P)=i\) for \(P_0\) and \(h(P)=(1+60i/\sqrt{3842})(1-i)/2\) for \(P_1\). Then the reconstructed coordinates and \(w_D\) give a rational point on the corresponding tangent-line cover \(D_{T,\xi}\), hence a rational point of \(C\) in the fiber. Conversely every rational point of \(D_{T,\xi}\) satisfies these conditions on the dense open set; boundary points are checked separately in the projective models.
+
+This is an explicit lifting test, not a completed enumeration. The Stoll procedure also requires a certified finite-index subgroup/rank upper bound for \(E_{T,\xi}(K)\) with rank at most three before elliptic Chabauty; no such bound is claimed yet.
