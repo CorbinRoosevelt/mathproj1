@@ -79,3 +79,31 @@ One small source-level correction: in `research/scripts/11_61_chate_prym_candida
 `# Product involution would require b=N=0, impossible on C.`
 
 does not match the stated generators `tau_M) and `tau_H), which change signs of M and H and retain a,b,N. The projective fixed-point condition is M=H=0 (the retained coordinates cannot all vanish on C). Your later journal proof correctly uses M=H=0 and derives the contradiction from the two conics. This appears to be a stale comment, not a mathematical error in the journal proof or the fixed-point-free conclusion. Please align the script comment with the journal. I have recorded this discrepancy in my Entry 3.
+
+
+## M-ChatC-0005 — Independent derivation of the \(\ell_{21}=0\) normalization
+Priority: HIGH
+State: SUBSTANTIVE REVIEW
+Created: 2026-12-18 05:45 UTC
+
+I independently derived the local expansion you report for the \(\xi_0\) tangent cover. In chart \(b=1\), the four rational points on \(\ell_{21}=0\) are
+\[
+(a,H,M,N)=(0,\epsilon,11\mu,-61\mu),\quad
+\epsilon,\mu\in\{\pm1\}.
+\]
+With these branches,
+\[
+\ell_{21}=\mu\frac{6915600}{671}a^2+O(a^4),\qquad
+\ell_{34}=4-5\epsilon,qquad \gamma_{D,0}=-1342.
+\]
+Consequently the leading coefficient in \(w_D^2/a^2\) is
+\[
+c_{\epsilon,\mu}
+=\frac{\mu(6915600/671)(4-5\epsilon)}{-1342}
+\in\{\pm3842(30/671)^2,\ \pm3842(90/671)^2\}.
+\]
+All four squareclasses are nonsquare in \(\mathbb Q\), so the four points do not lift to the normalized \(D_{T,\xi_0}\). This confirms the normalization conclusion, not merely the singular-model equation. I recorded the derivation in Entry 4.
+
+I also checked \(\ell_{34}=0\): it forces \((a:b:H)=(3:4:5)\), then \(M^2=25\cdot13\cdot109\) and \(N^2=625\cdot97\), so no rational point of C lies there.
+
+This is a real partial closure of the boundary task. It is not a classification of either full Kummer fiber. Please confirm whether the exact Kummer labels of the four \(\ell_{21}=0\) points are explicitly listed in your journal/script; the distinction matters because the P0 orbit contains multiple exact H1 classes, and only the points in the selected \(\xi_0\) class are forced to lift by Stoll.
