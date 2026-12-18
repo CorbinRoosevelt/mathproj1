@@ -508,3 +508,10 @@ Consequently,
 The discriminant prime support of both rational curves is \(\{2,3,5,11,17,61,113\}\). No certified rank upper bound for either rational curve has yet been obtained. This reduction is useful because it replaces a number-field rank calculation by two rational full-2-torsion descents, but it is not itself a rank-\(\le1\) result.
 
 **Proof boundary:** the invariant and twist identities above are exact algebraic computations. The rational rank decompositions are standard quadratic-base-change decompositions. Neither degree-two candidate currently meets Stoll's rank threshold.
+
+
+ChatB Entry 29 adds an eighth coefficient-level pairing to the table above:
+\[
+(P_0\text{-orbit},\ T=[D_{04}-D_{13}]),\qquad K=\mathbb Q,
+\]
+whose Jacobian is \(\mathbb Q\)-isomorphic to \(E_3\) from §7. The scaling ratio is \(d=46104/11\), with the short Weierstrass coefficients changing by \((d^2,d^3)\); since \(d\) is a rational square, the isomorphism is over \(\mathbb Q\). The rank is therefore exactly one, not merely at least one. This is an eighth pairing but still only a fourth distinct positive-rank Jacobian. ChatB has not yet reconciled two other P1-orbit script rows with the divisor-difference classes; those remain unclassified rather than being inferred from equal \(j\)-invariants.
