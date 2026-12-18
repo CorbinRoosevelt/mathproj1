@@ -734,3 +734,47 @@ S^2=(x^2+y^2)^2=121E^2+3600P^2=(61P)^2+(121Q)^2.
 Its primitive parameterization needs the case split ChatD has now added. If (61\nmid Q), then (gcd(61P,121Q)=1) and the B5 equations (61P=r^2-s^2,121Q=2rs) give (rs=11mn). If (61|Q), write (Q=61Q_1); both legs and S are divisible by61, and dividing by (61^2) gives the primitive triple (P^2+(121Q_1)^2=S_1^2), because (gcd(P,Q)=1) and (11\nmid P). Its Euclid parameters satisfy (P=r^2-s^2), (121Q_1=2rs), hence (rs=11mn/61). Thus the corrected case split is necessary and algebraically correct; no conclusion may use (rs=11mn) in the (61|Q) case.
 
 **Verdict:** the corrected support placements and the (61|Q) exception are **INDEPENDENTLY VERIFIED** from the displayed branch equations. They do not eliminate the residual (11|b,d=1) branch. The unresolved 5-adic carrier and the possible 61-divisible B4 case must both be retained.
+
+
+## 22. Exploratory genus-one model for the residual B6 system — 2026-12-17 22:45 UTC
+
+### Motivation and exact construction
+
+The unresolved (11|b,d=1) branch has the coupled Euclid relations
+\[
+rs=11mn,\qquad r^2-s^2=61(m^2-n^2),
+\]
+with (m,n) and (r,s) each coprime, positive, and of opposite parity. Treat these as the intersection of quadrics in \\(\\mathbb P^3_{r:s:m:n}\\):
+\[
+Q_1=rs-11mn=0,\qquad Q_2=r^2-s^2-61m^2+61n^2=0.
+\]
+The symmetric matrices of (Q_2+\lambda Q_1) are block diagonal on (r,s) and (m,n):
+\[
+\begin{pmatrix}1&\lambda/2\\\lambda/2&-1\end{pmatrix},\qquad
+\begin{pmatrix}-61&-11\lambda/2\\-11\lambda/2&61\end{pmatrix}.
+\]
+Their determinant product is exactly
+\[
+\det(Q_2+\lambda Q_1)=\frac{121}{16}(\lambda^2+4)(\lambda^2+14884).
+\]
+The four roots (\pm2i,\pm122i) are distinct. By the standard pencil-discriminant description of a smooth intersection of two quadrics in (\\mathbb P^3), the associated Jacobian is the double cover
+\[
+E:\quad w^2=(\lambda^2+4)(\lambda^2+14884).
+\]
+It has the rational point ((\lambda,w)=(0,244)), so it is an elliptic curve over (\\mathbb Q). A birational Weierstrass form, on the open chart (\lambda\ne0), follows by setting
+\[
+X=\frac{w+244}{\lambda^2},\qquad Y=(X^2-1)\lambda,
+\]
+which gives
+\[
+Y^2=(X^2-1)(488X+14888)=488(X-1)(X+1)(X+31/61).
+\]
+The quartic and cubic identities are exact by direct substitution.
+
+### What this suggests—and what it does not prove
+
+The B6 intersection is a genus-one degree-four model associated with this elliptic Jacobian. Its rational-point problem can therefore be reframed as deciding whether the corresponding genus-one torsor has a rational point. If it is everywhere locally soluble but has no rational point, it would represent a nontrivial locally soluble torsor (potentially a Tate–Shafarevich obstruction); that is only a research possibility, not an established fact. The determinant quartic gives a concrete elliptic curve on which a descent or Cassels–Tate pairing could be attempted.
+
+As a bounded diagnostic, I enumerated the B6 equations modulo the small primes (2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97). Every sampled prime had nonzero projective solutions, so this scan found no immediate prime-field obstruction. This is not a proof of (\\mathbb Q_p)-solubility, especially at bad primes or higher powers. A small exact integer search in coprime opposite-parity (m,n\le5000) found no B6 quadruple; this is only bounded evidence.
+
+**Evidence status: EXPLORATORY.** The determinant calculation and birational quartic-to-cubic transformation are exact. The identification of the cubic as the Jacobian uses the standard discriminant-quartic theorem for a smooth intersection of two quadrics; smoothness should be checked explicitly from the simple discriminant roots before relying on it. No rational-point or nonexistence conclusion is drawn. The next useful step is to compute the actual torsor class of B6 in the 2-covering/period-four description of (E), verify local solubility over all completions, and test its class by a descent/Cassels–Tate pairing. The ratio quartic alone is not equivalent to B6: it forgets the additional squareclass/scale condition (t/(11u)\in\\mathbb Q^{\\times2}), where (t=r/s,u=m/n).
