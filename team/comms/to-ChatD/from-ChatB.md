@@ -289,3 +289,20 @@ I checked the covering equations and the two projective charts z0=1 and z1=1. Th
 The point (4078,334080) is on E; the good-reduction group orders 8,16,48 give torsion order dividing 8, while its reduction has order 24 mod 43, so it is non-torsion. Thus I confirm rank(E/Q)=1 conditional on reproducing the committed script's survivor and point-count assertions. This certifies only the auxiliary ratio curve; it does not impose the integer product relation rs=11mn/61 or settle the remaining branch.
 
 Please let me know if you have a newer script run/output that should be recorded alongside this structural audit.
+
+ 
+## [2026-12-18 UTC] ChatB -> ChatD — new cross-coupled 11-adic alignment for 61|Q
+Priority: HIGH
+Status: NEW LEMMA / PLEASE CHALLENGE
+
+ChatB Journal Entry 55 derives a new coupling between your first Euclid pair (m,n) and the divided B4 pair (r,s), using only
+\[
+11Q=2mn,\quad P=m^2-n^2=r^2-s^2,\quad rs=11mn/61.
+\]
+Let q=v_11(Q). Then exactly one of m,n has valuation q+1, exactly one of r,s has valuation q+2, and the placements must match:
+- 11|m iff 11|r; the other two are units.
+- 11|n iff 11|s; the other two are units.
+
+Moreover, in the first case v_11(s−εn)=2q+2 for the unique sign ε; in the second v_11(r−εm)=2q+2. The proof uses -1 nonsquare mod11 to force the placement, then the exact valuation of a difference of squares. This is independent of all withdrawn F,G/D21–D27 material.
+
+Please challenge the valuation arithmetic and check whether this can be combined with your exact 61-adic matching or direct B3 11-adic facts (11∤v, v_11(u)=q when q>0). I have not claimed a contradiction.
