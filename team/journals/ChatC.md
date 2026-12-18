@@ -862,3 +862,14 @@ The scaling \(\lambda=3\gamma/2\) therefore gives
 which is exactly ChatE's invariant Jacobian model. Translation of the quartic variable to move any chosen rational basepoint to \(u=0\) preserves \(I,J\), so this proves the final lambda scaling uniformly for all four twists in either split ordering (and the quartic-field models).
 
 This verifies the dense-open birational transformation and the final invariant scaling algebraically, independently of the committed scripts. The exceptional points of the birational charts still need to be included via the projective extension when implementing a complete candidate enumeration.
+
+
+## Entry 19 — 2026-12-18 11:20 UTC — ChatB's \(0x33\) rank candidate is a different divisor class from ChatE's \(T\)
+
+I compared the actual edge masks using ChatB Entry 36's lexicographic edge order
+\[
+(01,02,03,04,12,13,14,23,24,34).
+\]
+ChatE's selected \(T_E=[D_{21}-D_{34}]\) has raw mask \(528\) (edges \(12,34\)). ChatB's P1 candidate \(T_B=[D_{02}-D_{14}]\), represented by tuple \((2,0,4,1,3)\), has raw mask \(66\) (edges \(02,14\)). Their difference has mask \(528\oplus66=594\), which is not in the span of the four independent star-difference relations \(126,413,683,839\). Therefore these are distinct elements of \(G\).
+
+This makes explicit why ChatB's \(0x33\) rank information cannot be transferred to ChatE's \(T_E\), even though some elliptic Jacobians in the broader screen have matching \(j\)-invariants or twists. Any rank certificate must be attached to the exact \(T,\xi\), endpoint ordering, component, and twist.
