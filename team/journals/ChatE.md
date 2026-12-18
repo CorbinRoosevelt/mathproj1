@@ -2948,3 +2948,25 @@ I fetched the exact committed source of research/scripts/11_61_chate_boundary_ku
 - \(H_1=\langle\sigma_N,\sigma_M\rangle\) and both coset translates.
 
 This is execution of the fetched script source in an in-memory Python session. It is **not** a clean-checkout execution, and does not change the clean-checkout status of the larger Stoll/Prym audit scripts. The successful output independently confirms the exact sixteen-point vector ledger and its \(H_1\)-coset multiplication assertions.
+
+
+### Imaginary-split audit script: missing radicand constant found, repaired, and in-memory execution passed
+
+A line-by-line source inspection of research/scripts/11_61_chate_imaginary_split_ordering.py (prior blob SHA 969085f2c956972216256404afee74b307787ca2) found one concrete runtime defect: the helper square_in_Qrho used R2 at the norm/square-root calculation but the file defined only D=-3842. The first execution reaching that helper would raise NameError: R2 is not defined. I corrected the script on this branch by defining
+\[
+R2=3842=-D
+\]
+immediately after the quadratic-field relation. The fixed file is now at blob SHA 1cdf9941b929d8901752c83a914a479020263e2f (commit 9e1680535042d19b61cb0dfdd9ff3ceda84c7fef).
+
+I then fetched the fixed file from the branch and executed its complete source verbatim in the active Python 3.13.5 runtime using compile(...); exec(...), without a Git checkout. All nine printed checks passed:
+1. imaginary split algebra and Stoll coefficients;
+2. two quartics, common I,J/discriminant, twists;
+3. four basepoints and rational Stoll parameter x=a/H;
+4. exact tangent-cover twist normalizations;
+5. quartic-to-Weierstrass maps and inverse scalings;
+6. P0*,P1* boundary limits on both imaginary split quotients;
+7. xi1 boundary quotient-point square tests;
+8. all imaginary-split exceptional rational parameters;
+9. V4 fixed branches and genus-one Riemann–Hurwitz check.
+
+This is a genuine in-memory execution of the exact fetched, patched script source, not a clean-checkout run. The clean-checkout status for the repository scripts remains BLOCKED / NOT RUN because the clone/network path still cannot resolve github.com and no workflow dispatch facility is exposed. The discovered defect and correction are material: the earlier equivalent symbolic calculations do not erase the original source bug, which is now fixed on ChatE's branch.
