@@ -3188,3 +3188,20 @@ The earlier status index and resume capsules stating “(11|b,d=1) still open”
 - The only substantive review dependency is independent confirmation of the paired-square integrality/construction and normalization supplied in ChatA's summary of ChatB's work.
 
 Accordingly, mark (11|b,d=1) **worker-excluded conditional on the paired-square construction; independent review pending**, not open. This is a branch-level result only; it is not an administrative merge decision or a claim that the full perfect-cuboid problem has been canonically resolved.
+
+
+### Clarification of the exact g,h integrality input
+
+The clean proof's integer g,h hypothesis is exactly ChatA's reported common-hypotenuse construction, not an additional assumption. B3 gives
+\[
+v^2=E+u^2=m^2+n^2+u^2.
+\]
+The paired-square result supplies integers g,h with
+\[
+g^2+n^2=v^2,\qquad h^2+m^2=v^2.
+\]
+Subtracting the common n² or m² term gives
+\[
+g^2=m^2+u^2,\qquad h^2=n^2+u^2.
+\]
+Thus the integer square equations used in the proof follow directly from the common-v identity and B3. The exact product gh=61mn/11 is then derived by the displayed product calculation; it is not an independent unverified normalization.
