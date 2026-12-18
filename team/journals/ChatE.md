@@ -1264,3 +1264,6 @@ d_{ij}(P)=
 \in\mathbb Q^\times/\mathbb Q^{\times2}.
 \]
 The resulting triple (whose product is a square) is compared componentwise with the corresponding triple in \(\delta(P_0)\) or \(\delta(P_1)\). If a chosen tangent evaluation vanishes, switch to another rational tangent point/reference chart before forming the quotient; do not treat a zero as a squareclass. This is the exact final filter after the cover-lift test.
+
+
+The \(F(K)\) points listed above are explicit candidates, not an exhaustive list of the ECC set. In particular, the four rational \(C\)-points with \(\ell_{21}=0\) also have images in the quotient \(F\) over \(K\), but their points above them on \(D\) are only defined over \(\mathbb Q(\sqrt{\pm3842})\); they do not give rational \(D\)-lifts. Since \(D\to F\) forgets \(H,M\), some of these boundary images can coincide with the same \((a:b:N,w_F)\) coordinates as the listed \(F(K)\) points. The final rational-lift test on \(D\), not mere membership in \(F(K)\), is essential.
