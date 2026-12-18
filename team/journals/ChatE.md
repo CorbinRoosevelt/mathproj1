@@ -2987,3 +2987,33 @@ Accordingly, the accurate status is: **independent exact transcriptions of the t
 ### Imaginary-split radicand guard
 
 I added the explicit assertion assert R2 == -D == 3842 immediately below the repaired R2 definition in the imaginary-split audit script. This ensures the norm/square-test parameter cannot silently diverge from the field relation \(\rho^2=D=-3842\). The updated script commit is 852aa22d33458a9744b1b9cd136fcf7295528556. The scalar identity itself was evaluated exactly and passed in the active Python runtime. This guard does not upgrade the script to clean-checkout execution.
+
+
+### Completeness of the quadratic-field square tests and strengthened \(x=3/5\) exclusions
+
+For \(K=\mathbb Q(\sqrt d)\) with \(d\in\{3842,-3842\}\), write \(z=A+B\sqrt d\), \(A,B\in\mathbb Q\). If \(z=(u+v\sqrt d)^2\) with \(u,v\in\mathbb Q\), then
+\[
+N_{K/\mathbb Q}(z)=A^2-dB^2=(u^2-dv^2)^2_{\!/\text{not quite}},
+\]
+and, more precisely,
+\[
+\Delta=A^2-dB^2=(u^2+dv^2)^2\in\mathbb Q_{\ge0}.
+\]
+Thus a necessary condition is that \(\Delta\) be a rational square. For either square root \(s=\pm\sqrt\Delta\), the coefficient equations give
+\[
+u^2=(A+s)/2,\qquad v^2=(A-s)/(2d).
+\]
+Conversely, if for one of \(s=\pm\sqrt\Delta\) both right sides are rational squares, choose rational square roots \(u,v\); because
+\[
+4d\,u^2v^2=A^2-s^2=dB^2,
+\]
+one can choose the sign of \(v\) so that \(2uv=B\) (when \(B=0\), one of \(u,v\) is zero). Hence these norm-and-square checks are necessary and sufficient for \(z\in K^{\times2}\). This justifies the exact helper logic used by both split-ordering scripts. For \(d=-3842\), the helper uses \(\Delta=A^2+3842B^2\), \(v^2=(s-A)/(2\cdot3842)\). For \(d=3842\), it tests both signs \(s\) with \(v^2=(A-s)/(2\cdot3842)\).
+
+I also strengthened the exceptional \(x=3/5\) tests:
+- Imaginary split B requires \(\sqrt{97}\in\mathbb Q(\sqrt{-3842})\). Since \(97\) is not a rational square, \(\sqrt{97}\) is real irrational, while the only real elements of an imaginary quadratic field are rational; this is impossible. The script now explicitly asserts both \(97\notin\mathbb Q^{\times2}\) and the negative sign of \(-97/3842\).
+- Real split D requires \(\sqrt{1417}\in\mathbb Q(\sqrt{3842})\). If \(\sqrt{1417}=u+v\sqrt{3842}\), comparison of the \(\sqrt{3842}\)-coefficient after squaring gives \(2uv=0\). Thus either \(1417=u^2\) or \(1417/3842=v^2\), both impossible. The script now explicitly asserts both nonsquare tests.
+
+The two script changes are committed on this branch:
+- imaginary split: c9841a0e170ac17d07965a372263517fcaf69b7a;
+- real split: 0b52ed50a7cfe1ebf08a3ca86e3784f30e3a9b7c.
+The four rational nonsquare assertions were evaluated exactly in the active Python runtime and passed. This is a strengthening of the finite exceptional-parameter proof, not a global ECC/rank result.
