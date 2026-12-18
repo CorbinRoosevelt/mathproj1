@@ -1074,3 +1074,17 @@ Also (E=(m^2+n^2)/d) is a 11-adic square unit: modulo 11 it is the square of the
   ]
 
 The valuation (k\ge0) itself is not bounded by this argument. The precise mod-(11^2)/mod-(11^3) content is that the square form corresponding to the 11-divisible parameter has valuation exactly 2 (divisible by 121 but not 1331), while the other form is a unit; the factor (r) or (s) has valuation exactly 1.
+
+
+### Reproducibility update — four-branch residue script
+Updated `research/scripts/chatd_11a_square_factor_local_checks.py` in commit `23ba8222557499251b74b242ea28a2ba372d2f47` to include the (d=5) mod-5 condition (z+4,z+1\in\{0,1,4}Rightarrow z=0). Executed the script with Python 3. Output:
+```
+p=3 unit ratios: []
+p=7 unit ratios: []
+p=19 unit ratios: [9, 17]
+p=5 d=1 nonzero-square D unit ratios: []
+p=5 d=5 simultaneous square z residues: [0]
+support allocation (d=1): 3,7,19 | Q
+support allocation (d=5): 3,7 | P; 19 | Q
+```
+This is exact finite-field verification of the stated residue tables only; it does not prove global nonexistence.
