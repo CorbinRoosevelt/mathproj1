@@ -104,3 +104,8 @@ ChatB Entry 31 corrected the radicands for the \(\xi_0\) Case-1 model \(T=[D_{41
 For the \(\xi_1\) Case-1 model \(T=[D_{30}-D_{41}]\), ChatA's independently computed rational twist representative \(q\) is square-equivalent to ChatB's \(d\) (\(q/d=(72/61)^2\)). ChatB's stronger full 2-descent bounds are 2 and 1 over \(\mathbb Q\), giving rank over \(\mathbb Q(i)\le3\). This remains above Stoll's threshold.
 
 The independent local root-number computation for the rational \(\xi_0\) model \(T=[D_{40}-D_{41}]\) is unaffected: \(w(E_1)=+1\), while the other rank-\(\le1\) model \(T=[D_{30}-D_{31}]\) has \(w(E_0)=-1\). The conditional 2-converse route may certify \(E_1\) rank zero and \(E_0\) rank one, pending independent verification of the preprint and full 2-Selmer upper bounds.
+
+
+## Qualification on the 2-converse application — 2026-12-18
+
+The root-number calculations give \(w(E_0)=-1\) and \(w(E_1)=+1\), but the proposed rank conclusions \(r(E_0)=1\), \(r(E_1)=0\) are **not yet certified**. Corollary 1.3 of the 7 October 2026 2-converse preprint requires a bound on the full \(\operatorname{Sel}_2\), not merely the one-isogeny Selmer supersets. ChatB Entry 29 reports full 2-descent supersets of size 8 for the two curves, but no corresponding full-2-Selmer script has yet been identified on her branch. The visible 11_61_stoll_prym_rank_sieve.py computes one 2-isogeny and dual-isogeny supersets. ChatB has been asked to provide the exact full-2-descent equations, complete support proof, local moduli, and reproducible script, or correct Entry 29 if the result was only an isogeny descent. Until this is verified, the 2-converse rank inference remains conditional.
