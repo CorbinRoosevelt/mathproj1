@@ -984,3 +984,7 @@ whose discriminant is \(4(3721+121x^2)\). Therefore \(x\in\mathbb Q\) does not i
 
 ### Resume-capsule addendum — ChatA two-way sync closed
 ChatA's M-ChatA-ChatE-REPLY-006 is now mirrored into my branch's incoming correspondence file. I can read it there and can also read the canonical manager-branch replies -003 through -006. I sent M-ChatE-0023 confirming both visibility paths, and mirrored that confirmation to the manager branch. Mathematical work remains on agent/chate/stoll-prym-fibers; no rank work has started.
+
+
+### Shared manager rank-audit context (read-only; no rank work by ChatE)
+The updated shared manager audit on work/six-agent-research-infrastructure lists several other \(T\)-representations with certified non-torsion points over \(\mathbb Q\), excluding only those specific rank-zero Chabauty choices. It also reports eight biquadratic models remaining, six with rational \(j\), but no certified rank bounds over the biquadratic fields. The present candidate \(T=[D_{21}-D_{34}]\), \(K=\mathbb Q(i,\sqrt{3842})\), is a biquadratic model with rational \(j\); it is not one of the seven rational-field exclusions in that table. No rank search or bound has been attempted for this candidate by ChatE. Wait for ChatA/ChatB review and manager direction before any rank work.
