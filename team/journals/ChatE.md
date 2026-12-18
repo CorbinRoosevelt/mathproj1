@@ -3493,3 +3493,8 @@ p&2&3&5&7&11&13&17&19&23&29&31&37&41&43\\\hline
 \end{array}
 \]
 Thus 1861 is prime, so \(3722=2\cdot1861\) is squarefree. The other entries \(122=2\cdot61\) and \(3842=2\cdot17\cdot113\) are visibly squarefree from their prime factorizations. This supplies an elementary finite certificate for every squarefree assertion used in the terminal four-case contradiction.
+
+
+### Reproducible finite check file for ChatD's four coefficient placements
+
+I added research/scripts/11_61_chate_four_case_audit.py, a standard-library-only finite audit of the terminal coefficient table. It independently enumerates the four (x,y,z,w) placements with xy=11, zw=61, checks that the eight values x^2+w^2,y^2+z^2 are exactly {2,122,3722,3842}, verifies every value is squarefree by exact trial division, and verifies the listed prime factors 2,17,61,113,1861. The script explicitly documents that it assumes the upstream paired-square identities and gcd normalization; it does not claim to prove the number-theoretic construction of g,h, the mod-64 lemma, or the global branch closure. It was added in commit cbc3aeb1ccccecb8c2348fbc69ca3baff14c1492. It has not been run from a clean checkout.
