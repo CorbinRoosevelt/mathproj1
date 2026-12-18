@@ -1244,3 +1244,6 @@ For completeness, the multipliers satisfy
 \left(-i\frac{-1/t_2+3}{-3/t_2-1}\right)=1.
 \]
 The first depends only on \(t_1\), the second only on \(t_2\), so the two involutions commute. This verifies the \(V_4\) group law directly on the function field.
+
+
+The exact audit script now also asserts \(c_1/c_0=-61/11\) in \(K\); the equivalent exact field check passed in Python. All script success-print statements have been moved after every assertion.
