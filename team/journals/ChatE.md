@@ -938,3 +938,13 @@ The exact arithmetic script now also evaluates the tangent-cover ratios at \(P_0
 - The ChatE exact audit script now includes the known-orbit ratios and local normalization assertions; equivalent exact assertions were run in Python and passed. Its success messages occur after all assertions.
 - Precision: the shared global Kummer-map function definitions and tangent data were copied into the Python runtime and evaluated on all eight points of each orbit; the shared script file itself was not run as a checked-out file. The resulting exact Kummer vectors are recorded.
 - Sent Kummer execution precision corrections M-ChatE-0022 (ChatA) and -0014 (ChatB), mirrored to their respective branches.
+
+
+For reference, the short coefficients from the \(\xi_1\) point-based quartic transformation are
+\[
+A_{s,1}=-\frac{15921981526656000+16732615680000ir}{13845841},
+\]
+\[
+B_{s,1}=\frac{771894255689759784960000+1218944453789556736000ir}{51520374361}.
+\]
+These satisfy the \(\lambda_1^4,\lambda_1^6\) identities displayed above. They are the intermediate short model before scaling to the invariant Jacobian equation.
