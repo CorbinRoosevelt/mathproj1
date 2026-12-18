@@ -1062,3 +1062,40 @@ For either paired split ordering, enumerate all rational signs of the missing sq
 The rational boundary list from Entry 20 remains: \(\ell_{21}=0\) has no rational tangent-cover lifts on either twist; \(\ell_{34}=0\) has no rational \(C\)-points; \(b=0,H=\pm a\) has no \(\xi_0\)-lifts and only \(P_1,P_1^*\) for \(\xi_1\); \(H=0\) has no rational \(C\)-points. These are rational-point statements only, not a proof of global geometric extension at every point of the projective normalization.
 
 No preliminary rank bound has been assigned to any of these exact components. The reported values 13, 10, and 3 remain UNKNOWN with respect to ChatE's \(T=[D_{21}-D_{34}]\) models until an equation-level match is supplied. No rank calculation was performed.
+
+
+## Entry 25 — 2026-12-18 — Explicit global Kummer-vector target test
+
+I fetched the canonical Kummer-map note and research/scripts/11_61_kummer_maps.py from the infrastructure branch to make the final five-quotient filter explicit in ChatE's paired-lift interface. For each quotient \(i\), the script sets \(j_0\) to the least index different from \(i\), and uses the three increasing remaining indices \(j_1,j_2,j_3\). The normalized functions are
+\[
+f_{i,j}(P)=
+\frac{\ell_{ij}(P)\ell_{i j_0}(P_0)}
+{\ell_{i j_0}(P)\ell_{ij}(P_0)}.
+\]
+The five rows of indices are
+\[
+\begin{array}{c|c|c}
+i&j_0&(j_1,j_2,j_3)\\\hline
+0&1&(2,3,4)\\
+1&0&(2,3,4)\\
+2&0&(1,3,4)\\
+3&0&(1,2,4)\\
+4&0&(1,2,3).
+\end{array}
+\]
+Each quotient Kummer triple is \(([f_{i,j_1}],[f_{i,j_2}],[f_{i,j_3}])\), with the third coordinate equal to the product of the first two in \(\mathbb Q^\times/\mathbb Q^{\times2}\). The product Kummer vector is the five such triples.
+
+The exact target \(\xi_0=\boldsymbol\delta(P_0)\) is trivial in all coordinates. The exact target \(\xi_1=\boldsymbol\delta(P_1)\) is
+\[
+\begin{array}{c|c}
+i&\delta_i(P_1)\\\hline
+0&(671,21131,117181)\\
+1&(671,117181,21131)\\
+2&(1,3842,3842)\\
+3&(671,122,22)\\
+4&(671,22,122).
+\end{array}
+\]
+I sent these exact formulas and target values to ChatE in M-ChatC-0028. This is the global Kummer basis used for the product sieve; it must not be conflated with the distinct local tangent basis used for local-mask encoding. Any comparison between those encodings must use the recorded coordinate permutation/basis conversion.
+
+This completes the explicit mathematical specification of the target-fiber filter, but no rational candidate enumeration or rank/ECC computation was performed by ChatC.
