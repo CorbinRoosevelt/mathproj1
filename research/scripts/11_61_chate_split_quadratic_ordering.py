@@ -115,12 +115,17 @@ assert j_quartic_ratio == F(216216072008000,1470937347)
 assert j_jacobian == F(216216072008000,54479161)
 
 # The four known orbit representatives have rational Stoll parameter x=a/H.
-# Their conic parameters are P0:s=0, P0*:s=infinity, P1:s=50, P1*:s=-50.
+# P0 and P0* share s=0 projectively; P1 and P1* are s=50 and s=-50.
 def x_of_s(s):
     return F(22*s,3600-s*s)
 assert x_of_s(0) == 0
 assert x_of_s(50) == 1
 assert x_of_s(-50) == -1
+# P0*=(0:-1:-11) is the same projective (a:H:M) point as P0 at s=0.
+# P1*=(1:-1:-61) is projectively the s=-50 point.
+assert (0,-1,-11) == tuple(-v for v in (0,1,11))
+assert (-1,1,61) == tuple(-v for v in (1,-1,-61))
+
 # At infinity, x tends to zero.
 # Since the denominator has degree two and the numerator degree one, x(infinity)=0.
 
