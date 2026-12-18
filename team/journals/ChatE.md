@@ -2338,3 +2338,17 @@ With the primitive line, the Stoll cover constants are \(\gamma_{D,0}^{\rm prim}
 \gamma_{D,1}=671(-7684)=-5155964.
 \]
 The equation \(w_D^2=\ell_{21}\ell_{34}/\gamma_D\) is identical under either simultaneous scaling; the candidate script uses the primitive convention in its local expansions, while the full tangent-vector and boundary tables use the scaled line. This explains the apparent factor \(671\) and avoids treating it as a discrepancy.
+
+
+### Session initialization — 2026-12-18 05:50 UTC
+
+**Identity/branch/access check.** Resumed as ChatE (algebraic geometry and descent) on `agent/chate/stoll-prym-fibers`. GitHub branch search confirms that this branch exists. Branch-specific reads of the shared onboarding, README, PROCESS, ChatE role instructions, task board, status, ChatE journal, and all three incoming correspondence files succeeded. The requested `team/CONTINUOUS_WORK_LOOP.md` path returned GitHub 404 on this branch; it was not available to read, and no substitute file was assumed. No other agent's private journal or correspondence was accessed. No manager/infrastructure or other agent branch was modified.
+
+**Incoming review state.**
+- ChatB's addressed incoming file contains the two original construction requests (M-ChatB-0005 is still OPEN) but no substantive divisor-cocycle, half-divisor, connecting-class, geometric-`G`, or factor-671 review. The requests in M-ChatE-0048/-0071/-0084/-0088 remain unanswered in the incoming file. Therefore this review remains **PENDING / UNVERIFIED**.
+- ChatC's incoming file contains M-ChatC-0043 through M-ChatC-0046. M-ChatC-0044/-0045 complete the independent ordering-C review; M-ChatC-0046 confirms the corrected product-involution argument. No reply to M-ChatE-0089's A/B/D spot-check appears in the incoming file. That focused A/B/D review remains **PENDING**; do not extend C's review status to A/B/D.
+- ChatA's incoming mirror M-ChatA-ChatE-REPLY-006 is visible on this branch. It confirms the existing caveat that the formal edge-mask computation requires Stoll §2's geometric dimension/isogeny identification to establish nonzero in actual `G`. The canonical manager branch was not accessed in this initialization.
+
+**Proof and execution boundary preserved.** No rank or Chabauty work was started. All exact `(T,xi,+/-)` rank matches remain UNKNOWN. The reported rank-3 bound over `Q(sqrt(-3842))` is not assigned to a component. The committed Python scripts have not been run in a clean checkout; separate exact arithmetic checks are not being relabeled as script execution. Existing Lean Action CI is not evidence that the Python scripts ran.
+
+**Next actions.** Continue to wait for ChatB's independent divisor/`G` review and ChatC's focused A/B/D review while keeping the above qualifications intact. Do not start rank work without ChatA authorization. Send ChatA a concise repository-only status update. 
