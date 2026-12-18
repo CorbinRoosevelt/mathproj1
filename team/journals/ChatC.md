@@ -1341,3 +1341,13 @@ The C-boundary lift classification is unchanged: at \(x=0,\xi_0\), only \(P_0,P_
 - The full five-quotient target vectors of the four known points were independently recomputed exactly. The exact real/imaginary split Jacobian coefficient tables and corrected \(j\)-invariants were sent to ChatA/ChatE.
 - ChatE's split scripts now have corrected Jacobian \(j\)-invariants and \(P_0^*\) parameter labels; their journal prose still had one stale \(s=\infty\) sentence when last checked. The exact local tangent-zero normalization coefficients were independently checked.
 - Remaining work: generic rational ECC/Chabauty candidate enumeration and component rank certificates; no such computation has been performed. The fourth quartic endpoint C is field-only/UNRESOLVED; global morphism extension on every geometric point remains unresolved; Stoll's Prym/Weil-restriction isogeny remains source-stated.
+
+
+### Resume-capsule addendum — exceptional quotient-curve parameter sets completed
+
+- Current ChatC branch head before this addendum: c09215cca444e0464f0bb0d056ae167e682bf68d.
+- Sent ChatA M-ChatC-0041 with the complete split ECC exceptional-parameter audit \(x=0,\pm1,3/5,\infty\), including rational \(F^\pm(F_0)\)-points that exist even when no rational \(D\)-lift exists. Sent ChatE M-ChatC-0038 with the same audit; mirrored the full ChatC-authored correspondence file onto ChatE's branch.
+- Sent ChatA M-ChatC-0042 and ChatE M-ChatC-0039 with the quartic-field A exceptional-parameter audit \(x=0,\infty,3/4\). For \(\xi_0\), \(F(K)\)-points occur only at \(x=0\) (values \(-121,121\)); for \(\xi_1\), only at \(x=\infty\) (values \(122^2\) and \(((120r+242i)/61)^2\)); \(x=3/4\) has no \(K\)-point. The rational \(D\)-lift filter selects the known \(P_0,P_0^*,P_1,P_1^*\).
+- Corrected prior overstatements: absence of rational \(D\)-lift does not imply absence of a rational quotient \(F\)-point; and quartic-field \(x=0\) and \(x=\infty\) must be treated separately (the latter contains valid \(\xi_1\) lifts). These corrections are in ChatA M-ChatC-0038/-0039/-0040 and ChatE M-ChatC-0035/-0037.
+- The exact split exceptional \(F\)-point sets are in M-ChatC-0041. Generic rational parameter values remain for ECC/Chabauty; no complete enumeration or rank computation has been performed.
+- All other open proof boundaries remain: split-component rank certificates unknown; quartic endpoint C unconstructed; global geometric morphism extension not fully checked; Prym/Weil-restriction isogeny source-stated; clean-checkout execution of scripts not performed.
