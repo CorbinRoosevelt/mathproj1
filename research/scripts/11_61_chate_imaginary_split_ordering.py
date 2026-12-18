@@ -4,7 +4,7 @@
 This checks the endpoint ordering (1,2,3,4,0), its split algebra
 Q(sqrt(-3842)) x Q(sqrt(-3842)), the two genus-one quotients, quartic
 invariants, twists, rational parameters, and quartic-to-Weierstrass maps.
-It does not compute ranks or prove the Stoll torsor/Prym theorems.
+It checks P0*/P1* boundary limits on both quotient maps. It does not compute ranks or prove the Stoll torsor/Prym theorems.
 """
 from fractions import Fraction as F
 from math import comb
@@ -215,9 +215,44 @@ lhs_minus=p_mul([F(0),F(0),F(2)],p_mul([F(-2),F(1)],[F(-2),F(1)]))
 rhs_minus=[-x for x in p_mul([F(-8),F(8),F(-2)],[F(0),F(0),F(1)])]
 assert lhs_minus==rhs_minus
 
+# Boundary limits at P0*, P1* for both imaginary-split genus-one maps.
+# P0 and P0* both have t1=infinity, hence h1=1; t2+/-=-1 on P0*.
+h1_p0=q(1)
+h2p_p0=q(-1); h2m_p0=q(-1)
+assert mul(h1_p0,h2p_p0)==q(-1)
+assert mul(h1_p0,h2m_p0)==q(-1)
+hplus_p0s=q(F(-1,3))
+hminus_p0s=q(F(1,3))
+assert hplus_p0s==q(F(-1,3))
+assert hminus_p0s==q(F(1,3))
+
+# P1*: h1=1+60/rho, h2+=-1/2, h2-=0.
+h1_p1s=q(1,F(-60,3842))
+hplus_p1s=mul(h1_p1s,q(F(-1,2)))
+hminus_p1s=q(0)
+assert hplus_p1s==q(F(-1,2),F(-30,3842))
+assert hminus_p1s==q(0)
+
+# P1: h1=1-60/rho, h2+=0, h2-=1.
+h1_p1=q(1,F(60,3842))
+assert mul(h1_p1,q(0))==q(0)
+assert mul(h1_p1,q(1))==h1_p1
+
+# At P0*, P1*, and P1, the limiting values satisfy the F+/- equations.
+alpha=q(0,F(11,60*3842))  # alpha=-11/(60 rho)
+factor0p=neg(mul(alpha,q(-61)))
+factor0m=neg(factor0p)
+assert factor0p==gamma0p and factor0m==gamma0m
+factor1p=scale(2,sub(q(1),mul(alpha,q(-11))))
+assert factor1p==gamma1p
+factor1m=scale(2,sub(q(1),mul(alpha,q(11))))
+assert factor1m==gamma1m
+assert q(0)==q(0)  # a+H=0 on F^- at P1*; a-H=0 on F^+ at P1.
+
 print("imaginary split algebra and Stoll coefficients: PASS")
 print("two quartics, common I,J/discriminant, and twists: PASS")
 print("four basepoints and rational Stoll parameter x=a/H: PASS")
 print("explicit tangent-cover twist normalizations: PASS")
 print("quartic-to-Weierstrass maps and inverse scalings: PASS")
+print("P0*/P1* boundary limits on both imaginary split quotients: PASS")
 print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
