@@ -994,3 +994,11 @@ For future number-field computations, the three quadratic subfields of \(K\) hav
 \[
 \operatorname{disc}(K)=(-4)(15368)(-15368)=944701696.
 \]
+
+
+### Exact \(\mathbb F_2\) witness for \(T\in G\setminus\{0\}\)
+I inspected the exact enumeration script itself, research/scripts/5_13_stoll_prym_class_enumeration.py (legacy filename; its docstring correctly identifies it as the 11/61 system). With edge order
+\[
+01,02,03,04,12,13,14,23,24,34,
+\]
+the vector \(e_{12}+e_{34}\) has raw bitmask \(528\). Reducing modulo the four independent star relations \(\operatorname{star}_i+\operatorname{star}_0\) gives bitmask \(180=0b10110100\ne0\). The even subspace has dimension nine and the four relations have rank four, so the quotient has dimension five, exactly \(G\). The script asserts that all 30 represented nonzero classes lie in this quotient; the disjoint-edge class \(\{12,34\}\) is Case 1 and has a unique edge-pair representation (four endpoint orderings). This is the exact finite-field witness that the selected \(T\) is a nonzero element of \(G\).
