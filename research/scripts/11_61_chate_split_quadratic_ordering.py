@@ -3,7 +3,7 @@
 
 This checks the alternative endpoint ordering (1,2,4,3,0), its split
 quadratic étale algebra, the two genus-one quotients, their quartic invariants,
-twist constants, rational parameters, and V4 fixed-branch multipliers.
+twist constants, rational parameters, quartic-to-Weierstrass maps, and V4 fixed-branch multipliers.
 It does not compute ranks or prove the Stoll torsor/Prym theorems.
 """
 from fractions import Fraction as F
