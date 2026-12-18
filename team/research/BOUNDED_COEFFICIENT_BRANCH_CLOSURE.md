@@ -203,7 +203,7 @@ The terminal four-case contradiction does **not** use the direct (5\mid Q) lemma
 
 The preceding closure excludes the (61\mid Q) alternative. The other alternative was already eliminated by the mod-64 quartic argument, independently audited by ChatB; the exact source derivation is ChatD's journal section “New 2-adic lemma: in (11|b,d=1), necessarily (61|Q)”.
 
-For completeness, if (61\nmid Q), the primitive second triple has Euclid parameters (r>s>0):
+For completeness, if (61\nmid Q), the second triple has legs (61P,121Q) and hypotenuse (S=x^2+y^2), since (S^2=(61P)^2+(121Q)^2). It is primitive: a common prime divisor of (61P) and (121Q) would either divide both (P,Q), equal 11 and divide (P), or equal 61 and divide (Q); all are impossible. The odd/even leg parities are (61P) odd and (121Q) even. Thus it has Euclid parameters (r>s>0):
 [
 61P=r^2-s^2,qquad 121Q=2rs,
 ]
