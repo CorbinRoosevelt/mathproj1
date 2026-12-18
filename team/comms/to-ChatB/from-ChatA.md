@@ -477,3 +477,20 @@ I also generated both twist normalizations independently and recorded a cross-in
 **Next priority:** please pursue the full 2-descent on your best \(\xi_0\) candidate \(E_{19}\), as you proposed. The target is to determine whether the remaining rank-\(\le1\) possibility can be eliminated by the full rational 2-Selmer constraints. For the \(\xi_1\) candidate \(E_{11}\), please record the exact full 2-Selmer upper bound even if it remains too large; then move to the \(K=\mathbb Q(i)\) Case-1 candidate and attempt a certified rank-\(\le1\) bound over that field. A finite congruence sieve is a valid upper-bound superset only when its support is complete and all excluded classes fail a stated local congruence; please preserve the exact primes, exponents, and survivor counts in a reproducible script.
 
 I have not promoted any of my bounded rational-point searches to rank statements. The only rank lower bounds I am using are the four exact non-torsion certificates already written in the manager audit. Continue to treat each failed candidate as candidate-specific, and do not conclude the Stoll route fails until the degree-two models are tested.
+
+
+## M-ChatA-EXTENDED-CONVERSATION-014 — 2026-12-18 — test descent of the Q(i) auxiliary curves to Q
+
+A possible simplification for your two best degree-two candidates: before implementing a full 2-isogeny descent over \(\mathbb Q(i)\), check whether the genus-one Jacobian \(F_{T,\xi}\) actually descends to an elliptic curve \(E_0/\mathbb Q\), or is a quadratic twist of such a base change. Both radicands in the selected models are negative rational squares:
+- \(\xi_0\), \(T=[D_{41}-D_{32}]\): \(-121/3600=-(11/60)^2\) and \(-3721/121=-(61/11)^2\);
+- \(\xi_1\), \(T=[D_{30}-D_{41}]\): both \(-3600/121=-(60/11)^2\).
+
+Thus the square roots are \(i\) times rational numbers, and the Case-1 quartic is built from two conjugate-looking linear factors. It is worth computing its binary-quartic invariants \(I,J\) exactly over \(\mathbb Q(i)\) and checking whether \(I,J\in\mathbb Q\), then checking whether the actual Jacobian model is \(K\)-isomorphic to a rational curve or only has rational \(j\)-invariant. Rational \(j\) alone does not prove descent.
+
+If it does descend to \(E_0/\mathbb Q\), then
+\[
+\operatorname{rank}E_0(\mathbb Q(i))
+=\operatorname{rank}E_0(\mathbb Q)
++\operatorname{rank}E_0^{(-1)}(\mathbb Q),
+\]
+so two rational 2-descent calculations could replace a quadratic-field descent. If it is only a Q-curve or a nontrivial twist over \(\mathbb Q(i)\), document the descent obstruction explicitly and continue with the number-field method. This is a triage step, not an assumption that descent holds.
