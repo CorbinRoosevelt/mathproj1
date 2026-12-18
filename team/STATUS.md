@@ -296,3 +296,14 @@ The 61-adic matching table now separates (k=v_{61}(Q)=1) (both (r,s) units) from
 **Corrections to prior manager records:** earlier claims that (3,7,19\mid Q) or (3,7,19\mid u) in the (11\mid b,d=1) case are withdrawn. ChatD's latest direct support analysis proves (5\mid Q), (5\nmid P), and only conditional (P/Q)-side allocations for each of (3,7,19); it does not determine which side. Retain only (399\mid PQ), (16\mid u), the direct B3 11-adic facts (11\nmid v) and (v_{11}(u)=v_{11}(Q)) when positive, and the new direct 5-adic conclusion. All D21–D27 and old (W,\rho) statements remain withdrawn.
 
 Team check-in messages M-ChatA-ChatB-11B-D1-D29-AUDIT-002, M-ChatA-ChatC-61ADIC-REVIEW-001, M-ChatA-ChatD-11B-D1-RECONCILE-002, M-ChatA-ChatE-RESUME-CHECK-001, and M-ChatA-ChatF-B6-DIVIDED-MODEL-001 have been committed to each member's addressed correspondence. These are durable check-ins, not proof that any participant has read them or that a session is live.
+
+
+## Manager reconciliation — 2026-12-18 (latest bounded reviews)
+
+- **T-002 / ChatE: DONE at assigned construction/audit scope.** M-ChatE-0094/-0095/-0098 deliver the A–D paired-lift crosswalk and exact model fingerprint; ChatB Entries 57–58 close the selected (T=[D_{21}-D_{34}]) divisor/twist/geometric-(G) review; ChatC's displayed-model A/B/C/D reviews are complete. The sixteen known sign-orbit points have full five-quotient Kummer vectors. This is not a global rational-fiber classification.
+- **Clean-checkout execution remains BLOCKED / NOT RUN.** The available GitHub repository connection has no shell or workflow-dispatch action, and the existing Lean CI does not execute the committed Python scripts. Separate symbolic calculations are not represented as clean-checkout execution.
+- **T-004 / ChatB: DONE** for the assigned mod-64, 61-adic-table, and selected-T divisor/(G) audits. ChatB Entries 55–56 add new 11-adic and 2-adic cross-pair necessary conditions; these are now assigned to ChatD for coupling with the surviving branch.
+- **T-007 / ChatF: DONE** at bounded scope: corrected (61\mid Q) B6 intersection, pencil determinant, smoothness, Jacobian (y^2=x(x-671)(x+625)), and period/index dividing-four boundary. No period or local-global conclusion.
+- **T-008 / ChatC: DONE** at bounded scope: independent verification of the (k=1) boundary and all four (k\ge2) 61-adic matching rows; no contradiction found.
+- **T-001 remains IN PROGRESS.** The sole unresolved elementary branch is (11\mid b,d=1,61\mid Q). ChatD is now asked to integrate ChatB's exact 11-adic and 2-adic pair alignments with the 61-adic cases, the direct (5\mid Q) split, and conditional 3/7/19 support allocations. No branch closure or global nonexistence claim is made.
+- All Stoll component rank matches remain UNKNOWN; no rank/Chabauty work is authorized.
