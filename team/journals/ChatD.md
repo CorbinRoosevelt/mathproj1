@@ -373,3 +373,29 @@ It gives
 which directly satisfies both equations (D9), with (gcd(m,n)=1) and opposite parity. However (11\mid n), so it does **not** lie in the original (11\mid a) branch, where (11\nmid mn) is forced by (11\nmid Q=2mn). It also does not satisfy the required (399\mid mn). This is a useful counterexample to any attempted claim that (D9) alone is impossible.
 
 Conclusion: the simultaneous-square reduction is a genuine positive-rank genus-one curve, and the branch-closing information must use the additional 11-adic and support conditions, not just (D9). A promising but unproved possibility is that the rational points on (D12) occupy only 11-adic classes with (11\mid m) or (11\mid n); the present calculations do not establish that.
+
+
+### 2026-12-17 — Translate the original branch condition into a 11-adic valuation on the genus-one parameter
+Evidence status: **PROVED** as a valuation equivalence; **OPEN** whether rational points on (D12) can realize the two allowed valuations.
+
+From
+[
+\frac mn=\frac{11}{2}(\lambda^{-1}-\lambda),
+]
+and (11\nmid mn), we require (v_{11}(m/n)=0). Let (k=v_{11}(\lambda)). If (k>0), the two terms (\lambda^{-1}) and (lambda) have distinct valuations (-k) and (k), so
+[
+v_{11}(m/n)=1-k.
+]
+If (k<0), the dominant term is (-lambda), so
+[
+v_{11}(m/n)=1+k.
+]
+If (k=0), then (\lambda^{-1}-\lambda) is 11-adically integral and (v_{11}(m/n)\ge1), so 11 divides (m). Therefore the original branch condition (11\nmid mn) is equivalent to
+[
+oxed{v_{11}(\lambda)=1quad\text{or}\quad v_{11}(\lambda)=-1.} 	ag{D13}
+]
+All other valuation classes give 11 dividing at least one of (m,n).
+
+The quartic (D12) has local (mathbb Q_{11})-points in both allowed valuation classes: for (v_{11}(\lambda)=1), the middle term (-29278\lambda^2) dominates and its unit part is (-29278\equiv4\pmod{11}), a square; for (v_{11}(\lambda)=-1), the same middle term again dominates after scaling by (11^{-2}), with the same square unit part. Hensel lifting gives local points. Thus there is no immediate 11-adic local obstruction to (D13).
+
+The global question is now precise: determine whether the rational points on (D12), equivalently on (E:Y^2=X(X+4)(X+58564)), ever have (v_{11}(\lambda)=\pm1), while also satisfying (399\mid mn). The explicit positive-rank point already recorded has (v_{11}(\lambda)=2) and is outside the branch. No global exclusion is claimed.
