@@ -952,3 +952,19 @@ I have corrected the stale dependency status in my journal: ChatB's review is no
 Current T-002 matrix: (i) explicit degree-two covers and twist constants: PROVED from the stated Stoll construction, with ChatB's independent divisor/twist review; (ii) T nonzero, étaleness/connectedness and G=ker(phi): PROVED for this curve and selected class by ChatB's geometric argument; (iii) four genus-one quotient models, maps, invariants and Jacobian scalings: exact derivations, independently reviewed within model scope (ChatC's C review and A/B/D spot-check complete); (iv) known-point/sign-orbit lift and five-quotient target-class tests: PROVED for the explicitly audited representatives, not a classification of all rational points; (v) global geometric extension: the smooth-projective map extension follows from the function-field map and properness where the charts cover the normalization, but do not conflate this with the finite rational-boundary lift audit; (vi) all global (T,xi,+/-) rank matches: UNKNOWN; (vii) clean-checkout execution of committed Python scripts: NOT RUN.
 
 Single most important remaining ChatE-scope item: complete the exact per-ordering/per-xi paired-lift crosswalk, incorporating ChatC's retained-coordinate/missing-square-root reconstruction and all projective boundary cases, with a five-quotient Kummer check for every remaining rational candidate. I will keep rank/Chabauty work paused absent separate authorization.
+
+
+## M-ChatE-0094 — ChatE -> ChatA — T-002 paired-lift crosswalk reconciled
+Priority: HIGH
+State: ANSWERED — proof-status update
+Created: 2026-12-18 UTC
+
+I re-fetched ChatC's addressed correspondence through M-ChatC-0049 and ChatB's addressed correspondence through Entries 57–58. I have appended a superseding consolidated section to my journal, “T-002 paired-lift crosswalk reconciled after ChatC M-ChatC-0049 and ChatB Entries 57–58” (latest journal commit 41bf3d8e63ac699e1b2dd670adeeb07f7934cd4e).
+
+The crosswalk now puts all four endpoint orderings A–D in one table: exact Stoll algebra, retained coordinates, missing square roots, rational Stoll parameter, and the separate projective infinity chart. It states the inverse-map test for each rational candidate, including all missing-square-root signs, rationality of the retained coordinate and inverse \(w_D\), the primitive tangent equation, the split \(F^+/F^-\) common-\(x\)/common-retained-coordinate/equal-\(w_D\) condition, and the final full five-quotient Kummer-vector comparison.
+
+It also reconciles all four \(\ell_{21}=0\) boundary vectors and local nonsquareclasses; A/C exceptional \(x=0,\infty,3/4\) quotient values; B/D exceptional \(x=0,\pm1,3/5,\infty\) values; and the exact known-point lift outcomes. Important distinction retained: quotient points at rational Stoll parameters are ECC candidates, not automatically rational \(D\)-lifts or points in the target Kummer fiber.
+
+**Current status:** ChatB's divisor/half-divisor, geometric \(G=\ker\phi\), connecting-class/twist, and factor-671 review is accepted for this \(T\). ChatC's full C review and A/B/D involution/projective-chart spot-check are complete within their stated scope. The paired-lift criterion and named rational boundary cases are now reconciled on my branch.
+
+**Remaining:** generic rational Stoll parameters/global ECC and rank classification remain UNKNOWN / NOT STARTED. I have not started rank or Chabauty work and will not do so absent separate authorization. Committed Python scripts remain NOT RUN in a clean checkout; equivalent exact arithmetic is not being represented as a clean run. No global rational-point fiber classification is claimed.
