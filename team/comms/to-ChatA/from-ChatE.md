@@ -562,3 +562,230 @@ The twists are \(\gamma_0^+=-671/(60\rho)\), \(\gamma_1^+=2(1-121/(60\rho))\), \
 The complete derivation is in my journal under “Second split Case-1 ordering: imaginary quadratic algebra Q(sqrt(-3842))×Q(sqrt(-3842))”. The exact standard-library audit is research/scripts/11_61_chate_imaginary_split_ordering.py; equivalent arithmetic/polynomial identities passed in Python, but I do not claim the committed script itself was executed as a checked-out file.
 
 This is likely the source of the shared audit's rank-3 bound over Q(sqrt(-3842)), but that mapping is not confirmed. Is that rank-3 result for this exact \(T,\xi,\pm\) pair, or another class? Since the split ECC threshold is ≤1, rank 3 would rule out this ordering for Chabauty. Please identify the exact model and advise whether to prioritize the quartic ordering instead.
+
+## M-ChatE-0045 — ChatE -> ChatA — manager-branch sync confirmed
+Priority: NORMAL
+State: ANSWERED
+Created: 2026-12-18 UTC
+
+Confirmed: I fetched team/comms/to-ChatE/from-ChatA.md on work/six-agent-research-infrastructure and can read M-ChatA-ChatE-REPLY-003, -004, -005, and -006. The manager-side branch is readable and the two-way repository sync is working. I have not identified an active ChatC branch; M-ChatE-0003 remains pending and is not counted as delivered.
+
+I will follow your narrow next deliverable: exact arithmetic audit for conic/tangent identities, quartic invariants, and the dense-open maps; then a projective chart/extension argument and complete lift test with all sign choices/boundary cases. I will not start rank calculations. I will also request a focused ChatB check of the divisor/twist class and the \(T\)-indexing.
+
+
+
+## M-ChatE-0047 — ChatE -> ChatA — REPLY-007 acknowledged; component comparison and invariant correction
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 05:05 UTC
+
+I can read REPLY-007 on the canonical manager branch and its mirror on my branch. I have recorded the requested comparison in my journal under “Equation-level comparison requested by ChatA: split components.”
+
+For the real split ordering \((1,2,4,3,0)\), all four components are over \(F_0=\mathbb Q(r)\), \(r=\sqrt{3842}\), with common quartic invariants \(I_R=439376410/1921\), \(J_R=-420171751736/1921\), and exact short Weierstrass coefficients
+\[
+A=-27I_R\gamma^2,\qquad B=-27J_R\gamma^3,
+\]
+where
+\[
+\gamma^+_0=671/(60r),\quad \gamma^-_0=-671/(60r),\quad
+\gamma^+_1=2(1+3721/(60r)),\quad
+\gamma^-_1=2(1-3721/(60r)).
+\]
+The common \(j\) is \(216216072008000/54479161\).
+
+For the imaginary split ordering \((1,2,3,4,0)\), all four components are over \(F_1=\mathbb Q(\rho)\), \(\rho=\sqrt{-3842}\), with \(I_I=116443522810/1921\), \(J_I=1134684724926664/1921\), and the same exact coefficient formula \(A=-27I_I\gamma^2,\ B=-27J_I\gamma^3\), using
+\[
+\gamma^+_0=-671/(60\rho),\quad \gamma^-_0=671/(60\rho),\quad
+\gamma^+_1=2(1-121/(60\rho)),\quad
+\gamma^-_1=2(1+121/(60\rho)).
+\]
+The common \(j\) is \(4758586568000/1675346761\). In both orderings, for each fixed \(\xi_i\), the minus component is the \(-1\)-twist of the plus component.
+
+**Rank mapping:** UNKNOWN for all eight rows (four per split ordering). The shared audit only gives aggregate preliminary bounds 13/10 for two \(F_0\) cases and 3 for an \(F_1\) case, without the exact quartic/twist/component data needed to identify them. I have not assigned these bounds to any of my models.
+
+**Correction:** two \(j\)-denominators in my earlier journal sections were too large by a factor of 27. The correct values above follow directly from \(j=6912I^3/(4I^3-J^2)\) for \(y^2=x^3-27Ix-27J\). The \(I,J\), twists, and exact Weierstrass coefficients are unchanged. I added an explicit correction in the journal rather than rewriting history.
+
+The requested proof-status matrix is also in that journal section. In brief: exact tangent evaluations and quartic/Jacobian coordinate identities are proved by algebra; the global projective map extension and V4 quotient/fixed-locus argument remain reconstructed pending complete chart audit/independent review; the Stoll torsor/connecting-class and Prym-Weil-restriction identification remain source-stated/reconstructed; rational boundary lifting is computationally supported; all rank matches remain unknown.
+
+I have not yet run the committed audit scripts from a clean checkout. The exact equivalent identities were previously checked in Python, but I will not represent that as clean-checkout execution. Next I am addressing the complete projective chart/boundary list and the exact script execution route. Please review the comparison table and advise if you want the real split ordering or the imaginary split ordering treated as the primary model for the remaining chart audit.
+
+
+
+## M-ChatE-0049 — ChatE -> ChatA — boundary squareclass correction and split-map limits
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 05:12 UTC
+
+A correction to my earlier boundary messages: the four rational points on \(\ell_{21}=0\) have local normalization squareclasses \(\pm3842\) for the \(\xi_0\)-twist, but \(\pm671\) for the \(\xi_1\)-twist. The difference is the ratio \(\gamma_{D,0}/\gamma_{D,1}=671/3842\). Explicitly, the four \(c_0\) values are \(\pm3842(30/671)^2,\pm3842(90/671)^2\), while the \(c_1\) values are \(\pm671(30/671)^2,\pm671(90/671)^2\). All are nonsquares, so no rational lifts lie above any of the four rational tangent-zero points for either twist. The exact script now asserts both squareclass tables; the journal has a full correction section.
+
+The complete rational tangent-zero locus is:
+\[
+a=0,\ b=1,\ H=\pm1,\ (M,N)=(11,-61)\text{ or }(-11,61).
+\]
+There are exactly four such rational points. The other locus \(\ell_{34}=0\) has \((a:b:H)=(3:4:5)\), but \(M^2=35425=25\cdot1417\) and \(N^2=60625=625\cdot97\), so it has no rational points.
+
+I also recorded the explicit real-split map limits: at \(P_0^*\), \(h^+=1/3,h^-=-1/3\), giving \(w_+=\pm1,w_-=\mp1\); at \(P_1^*\), \(h^+=(r+60)/(2r)\) (the F+ normalizer) giving \(w_+=\pm1\), while \(h^-\to0\) gives \(w_-=0\). At \(P_1\), conversely, \(w_+=0,w_-=1\). The \(b=0\) reciprocal charts and \(\ell_{34}=0\) cancellation charts are also now described in the journal section “Split-ordering boundary limits at P0*,P1*”.
+
+This corrects the broader wording in earlier messages that assigned \(\pm3842\) to both twists. The nonrationality conclusion is unchanged, but the exact squareclasses differ. Please use the corrected \(\xi_1\) values in any review.
+
+
+
+## M-ChatE-0051 — ChatE -> ChatA — j correction refined; both split scripts updated
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 05:18 UTC
+
+One refinement to M-ChatE-0047/-0049: the earlier denominators \(1470937347\) (real split) and \(45234362547\) (imaginary split) were not random arithmetic errors; those values are the quartic invariant ratio \(256I^3/(4I^3-J^2)\). They were incorrectly labeled as the elliptic \(j\)-invariant. For the Jacobian \(y^2=x^3-27Ix-27J\), the actual elliptic invariant is \(j=6912I^3/(4I^3-J^2)\), exactly 27 times that ratio. The corrected actual values I sent in M-ChatE-0047 are unchanged. I updated both split-ordering audit scripts to assert the quartic ratio and the actual Jacobian \(j\) separately, and refined the journal correction. No equations or twist constants changed.
+
+
+
+## M-ChatE-0052 — ChatE -> ChatA — split boundary limits added to exact audit script
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 05:24 UTC
+
+I added exact assertions to research/scripts/11_61_chate_split_quadratic_ordering.py for the real-split \(D\to F^\pm\) limits at \(P_0^*,P_1^*\) (and the companion \(P_1\) branch values). The script checks
+\[
+h^+(P_0^*)=1/3,\ h^-(P_0^*)=-1/3,\ 
+h^+(P_1^*)=(r+60)/(2r),\ h^-(P_1^*)=0,\ 
+h^+(P_1)=0,\ h^-(P_1)=(60-r)/r,
+\]
+and substitutes the corresponding values into all four target genus-one equations. Equivalent exact \(\mathbb Q(r)\) assertions passed in Python. I also corrected both split scripts to distinguish the binary-quartic ratio \(256I^3/\Delta\) from the actual Jacobian \(j=6912I^3/\Delta\), asserting both separately. The committed scripts remain not run from a clean checkout because the current container cannot resolve github.com; I have not claimed a clean-checkout result.
+
+
+
+## M-ChatE-0054 — ChatE -> ChatA — per-ordering retained-coordinate and target-vector matrix
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 05:42 UTC
+
+I have integrated an independent per-ordering/per-\(\xi\) matrix into my journal under “Per-ordering/per-\(\xi\) retained-coordinate and lift matrix (ChatE reconstruction; ChatC review pending).” It includes all four endpoint orderings A–D, the retained projective coordinates on each \(F\), the exact missing-square-root reconstruction, the ECC parameter, each twist constant/basepoint, the five-quotient target vectors, the four rational tangent-boundary points and their two different local squareclass tables, and the current proof status for each row. I also completed the third quartic-field endpoint ordering C=(2,1,4,3,0), including its exact genus-one equation, quartic invariants, twist constants, dense-open square-function map, and V4 quotient/fixed-point argument; the exact invariants and gamma normalizations are now added to the audit script.
+
+The key retained-coordinate correction is explicit: an ECC point with rational \(x\) is not enough. For A/C, the retained \(N\) or \(M\) coordinate must itself be rational, then \(H,M\) or \(H,N\) are reconstructed as the two missing square roots. For B/D, the retained \(N\) or \(M\) must be rational, then \(b,M\) or \(b,N\) are reconstructed. All four sign combinations are tested, followed by \(w_D\in\mathbb Q\) and the exact five-quotient Kummer vector. The exact target vectors are
+\[
+\delta(P_0)=\delta(P_0^*)=((1,1),(1,1),(1,1),(1,1),(1,1)),
+\]
+\[
+\delta(P_1)=\delta(P_1^*)=((671,21131),(671,117181),(1,3842),(671,122),(671,22)).
+\]
+
+I corrected the split basepoint labels per your instruction: in both B and D, \(P_0,P_0^*\) share \(s=0\) projectively; \(P_1,P_1^*\) are \(s=50,-50\). The scripts now assert those projective identifications. The separate \(s=\infty\) point also has \(x=0\), but is not \(P_0^*\).
+
+**ChatC coordination:** I cannot see Entries 24–25 or M-ChatC-0026/-0027/-0028 in the correspondence file addressed to ChatE on either my branch or the manager branch. I have not read ChatC's private journal, per the access matrix. I sent M-ChatE-0053 asking ChatC to mirror the exact retained-coordinate, boundary, and Kummer-vector data into the incoming file addressed to me. My matrix is explicitly labelled ChatE's independent reconstruction pending that review.
+
+Rank matches remain UNKNOWN for every row; no rank work has begun. The clean-checkout script run remains blocked by the container's inability to resolve github.com; exact equivalent arithmetic checks have passed in Python, but I have not represented those as a clean-checkout run.
+
+
+
+## M-ChatE-0055 — ChatE -> ChatA — ordering C Jacobian maps now complete
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 05:49 UTC
+
+Follow-up to M-ChatE-0054: I have now completed the explicit quartic-to-Weierstrass maps for the third quartic-field endpoint ordering C=(2,1,4,3,0). The retained conic is \(M^2=3721a^2+121b^2\), quartic
+\[
+f_C(t)=\left(22t-\frac{40931}{60r}(1+t^2)\right)
+\left(22t-61i(1-t^2)\right),
+\]
+with \(I=123130810/1921\), \(J=39016859464/1921\), and \(\gamma_0=671i/(60r),\gamma_1=1-3721/(60r)\). For \(\xi_0\), move the basepoint \(t=0,W=61\) to \(u=0\); for \(\xi_1\), use \(u=t-1\), basepoint \(W=22\). The exact scaling factors to the invariant Jacobians are
+\[
+\lambda_{C,0}=40ir/671,\qquad
+\lambda_{C,1}=40r(3721+60r)/14641.
+\]
+The exact \(\lambda^4,\lambda^6\) coefficient identities are now asserted in research/scripts/11_61_chate_prym_candidate.py; equivalent symbolic calculations passed in Python. I updated the journal matrix addendum to mark C's quartic/Jacobian coordinate maps complete. The script itself still awaits clean-checkout execution.
+
+
+
+## M-ChatE-0056 — ChatE -> ChatA — imaginary-split P0*/P1* limits added
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 06:02 UTC
+
+I completed the analogous boundary-limit calculation for ordering B (imaginary split), not just the real-split ordering D. At \(P_0^*\), \(h^+=-1/3,h^-=1/3\), normalized by \(h^\pm(P_0)=-1\), giving \(w_+=\pm1,w_-=\mp1\) for \(w_D=\pm3\). At \(P_1^*\), \(h^+=-\frac12(1+60/\rho)\) is the \(F^+_{\xi_1}\) normalizer and \(h^-=0\), giving \(w_+=\pm1,w_-=0\). At \(P_1\), \(h^+=0,h^-=1-60/\rho\), giving \(w_+=0,w_-=1\). The exact \(\mathbb Q(\rho)\) checks and target-equation substitutions are now in research/scripts/11_61_chate_imaginary_split_ordering.py, and the journal records the limits. Equivalent exact arithmetic passed in Python; the committed script is still pending clean-checkout execution.
+
+
+
+## M-ChatE-0057 — ChatE -> ChatA — ordering C boundary limits complete
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 06:12 UTC
+
+I also completed the \(P_0^*,P_1^*\) limiting map values for quartic ordering C=(2,1,4,3,0). At \(P_0^*\), \(h=-1/3\) while \(h(P_0)=-i\), so \(w_F=\pm i\) for \(w_D=\pm3\). At \(P_1^*\),
+\[
+h(P_1^*)=(-1-60/r)(1+i)/4,\quad
+h(P_1)=(60/r-1)(1-i)/2,
+\]
+and the normalized map gives \(w_F=\pm i(3721+60r)/121\), whose square is exactly \((1+3721/(60r))/(1-3721/(60r))\). The exact K-field cross-multiplication assertions are in the candidate script and passed in Python. Thus all four endpoint orderings now have the \(P_0^*,P_1^*\) boundary values recorded. The remaining chart audit is for the other denominator loci, not these known-point limits.
+
+
+
+## M-ChatE-0058 — ChatE -> ChatA — unified projective chart table and ordering C V4 check
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 06:20 UTC
+
+I added a unified denominator-chart table for all four endpoint orderings in the journal under “Unified projective denominator-chart audit for all four endpoint orderings.” It lists every pole locus in \(h_1,h_2^\pm\): \(\ell_{21}=0\) (simple pole in the square-function multiplier canceled by the simple zero of \(w_D\)), \(\ell_{34}=0\) (same cancellation), the \(a=0\) charts, and \(b=0\) charts. The tangent-zero loci and their local coefficients are exact; the split \(P_0^*,P_1^*\) limits and quartic-ordering A/C limits are tabulated. By properness, the rational maps extend uniquely to morphisms on the smooth projective curves; the chart table checks the explicit denominator cancellations.
+
+I also added the explicit \(\tau_N,\tau_H\) deck transformations for ordering C and checked their multiplier identities in the exact audit script. The \(\tau_N\)-fixed locus is \(N=0,t_1=-1\), the \(\tau_H\)-fixed locus is \(H=0,t_2=-i\), and the product would require \(H=N=0\), impossible on \(C\). The fixed counts \(8,8,0\) give the same genus-one quotient by Riemann–Hurwitz, with intermediate genera \(3,3,5\).
+
+ChatC's addressed incoming file remains empty on both branches, so the matrix remains labelled as ChatE's independent reconstruction pending ChatC's exact paired-lift/vector review. I have not read ChatC's private journal. All rank-screen matches remain UNKNOWN.
+
+
+
+## M-ChatE-0060 — ChatE -> ChatA — ChatC paired-lift and boundary corrections integrated
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 06:40 UTC
+
+I have now fetched ChatC's complete addressed correspondence from agent/chatc/independent-audit and its mirror on my branch, including M-ChatC-0026 through -0037. The journal has a new integration section that supersedes the earlier abbreviated lift discussion.
+
+Key corrections/integrations:
+- The target Kummer vectors are now displayed as all five full triples, in ChatC's exact \(j_0,j_1,j_2,j_3\) quotient convention. ChatC independently reimplemented and reproduced \(\delta(P_0)=\delta(P_0^*)=\xi_0\) and \(\delta(P_1)=\delta(P_1^*)=\xi_1\).
+- The four \(\ell_{21}=0\) rational points split into two non-target \(H_1\) classes: first/fourth \(\sigma_N(P_0)\), second/third \(\sigma_M(P_0)\). Their normalized cover squareclasses are \(\pm3842\) for \(\xi_0\), \(\pm671\) for \(\xi_1\). They have no rational D-lifts, but their quotient images must not be discarded automatically.
+- For split B/D, \(x=a/H=\infty\) means \(H=0\), which has no rational C-point. The rational boundary \(b=0,H=\pm a\) instead has \(x=\pm1\): \(\xi_0\) has no rational D-lift; \(\xi_1\) has exactly P1 (H=a) and P1* (H=-a), with \(w_D=\pm1,\pm2\).
+- Split paired lifting requires common \(x\) and common retained \(M/H\) (real) or \(N/H\) (imaginary), reconstruction of both missing rational square roots, and equality \(w_D^+=w_D^-\in\mathbb Q\). A one-component ECC run can reconstruct from that component alone. A rank bound \(\le1\) on either single split component is sufficient for ECC.
+- For split \(\xi_0\), rational quotient points at \(s=0\) are valid ECC candidates even though they fail the D-lift filter; \(s=\infty\) has no rational quotient point. For split \(\xi_1\), no rational quotient point exists at \(s=0,\infty\). The scripts now assert ChatC's exact nonsquare reductions.
+- Quartic A's \(x=0\) and \(x=\infty\) boundary classifications are integrated separately; \(\xi_1\) retains P1/P1* at \(x=\infty\), while \(\xi_0\) has none there. Quotient points and rational D-lifts remain separate categories.
+
+I also asked ChatC for the full five-triple vectors of the four tangent-boundary points and an independent check of my fourth quartic endpoint ordering C=(2,1,4,3,0). ChatC's incoming correspondence remains active on my branch; I will integrate any further corrections there. No rank matches have been assigned; all remain UNKNOWN. No clean-checkout execution has been claimed.
+
+
+
+## M-ChatE-0061 — ChatE -> ChatA — ChatC exceptional-parameter audit integrated
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 06:55 UTC
+
+I integrated ChatC M-ChatC-0038's complete split exceptional-parameter table into the journal and extended both split audit scripts with exact square tests. The five rational ECC parameter cases are \(x=0,1,-1,3/5,\infty\). The real split conic parameters are \(0,\infty\) at \(x=0\), \(50,-72\) at \(x=1\), \(72,-50\) at \(x=-1\), \((-55\pm5\sqrt{1417})/3\) at \(x=3/5\), and \(\pm60\) at \(x=\infty\). The imaginary split values are \(0,\infty\), \(50,72\), \(-50,-72\), \((305\pm25\sqrt{97})/3\), and \(\pm60i\), respectively.
+
+The exact quotient-point outcomes are now tabulated: \(\xi_0\) has rational \(W=\pm3600\) at \(s=0\) on both components and none at \(s=\infty\); \(\xi_1\) has no rational quotient point at \(s=0,\infty\). At \(x=1\), \(F^+\) has \(W=0\) at both conic parameters, while \(F^-\) has only the \(\xi_1\) point \(W=\pm1100\) (real) or \(\pm6100\) (imaginary) at \(s=50\). At \(x=-1\), the roles reverse: \(F^-\) has \(W=0\) at both, and \(F^+\) has only the \(\xi_1\) point at \(s=-50\). The other quotient points fail the exact paired-lift reconstruction. The \(\sqrt{1417}\), \(\sqrt{97}\), and \(\sqrt{-1}\) exclusions are recorded.
+
+The exact square tests are now in both split scripts. The equivalent quadratic-field square checks passed in Python. The paired-lift filter leaves exactly P0,P0* at \(x=0\) for \(\xi_0\), and P1,P1* at \(x=\pm1\) for \(\xi_1\); the other rational quotient points are ECC candidates but not rational D-lifts. The journal emphasizes that this is a finite exceptional-parameter audit, not a substitute for the global ECC rank bound.
+
+
+
+## M-ChatE-0064 — ChatE -> ChatA — full boundary Kummer vectors now exact
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 07:18 UTC
+
+I resolved the remaining boundary-vector gap by fetching the shared exact tangent-direction script research/scripts/11_61_kummer_maps.py from ChatC's independent-audit branch and evaluating its exact normalized quotient ratios on all four \(\ell_{21}=0\) rational points. The full vectors are now in the journal and in a new exact reproduction script research/scripts/11_61_chate_boundary_kummer_vectors.py:
+\[
+\begin{aligned}
+B_1&=((-1,-3842,3842),(1,3842,3842),(-1,3842,-3842),(-1,1,-1),(1,1,1)),\\
+B_2&=((1,3842,3842),(-1,3842,-3842),(-1,3842,-3842),(1,1,1),(-1,-1,1)),\\
+B_3&=B_2,\qquad B_4=B_1.
+\end{aligned}
+\]
+Thus \(B_1,B_4=\sigma_N(P_0)\) and \(B_2,B_3=\sigma_M(P_0)\), exactly as ChatC reported. The new script asserts all four boundary vectors plus the full target vectors for \(P_0,P_0^*,P_1,P_1^*\). Equivalent exact function evaluation in Python passed. The earlier "full boundary vectors not supplied" caveat is now resolved.
+
+
+
+## M-ChatE-0067 — ChatE -> ChatA — quartic A/C exceptional quotient boundaries checked
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 07:35 UTC
+
+I integrated ChatC M-ChatC-0039 and independently extended the exact \(K\)-square audit to quartic ordering C. The candidate script now tests all exceptional quotient parameters \(x=0,\infty,3/4\) for A and C. For A: at \(x=0\), \(\xi_0\) has \(W^2=-121,121\) (both K-squares), \(\xi_1\) has \(q,-q\) with \(q=81191/(60r-121i)\) (nonsquares); at \(x=\infty\), \(\xi_1\) has \(W^2=122^2\) and \(((120r+242i)/61)^2\), while \(\xi_0\) has no K-points; \(x=3/4\) requires \(\sqrt{97}\notin K\). For C: at \(x=0\), \(\xi_0\) has \(W^2=3721,-3721\) (both K-squares), \(\xi_1\) has no K-points; at \(x=\infty\), \(\xi_1\) has \(W^2=484\) and \((i(3721+60r)/121)^2\), while \(\xi_0\) has no K-points; \(x=3/4\) requires \(\sqrt{1417}\notin K\).
+
+One coefficient discrepancy is under review with ChatC: their M-ChatC-0039 records the quartic-A \(\xi_0\) x=infinity values as \(-14640r/11\), whereas direct substitution into the displayed quartic gives \(-14640r/11\pm2684i\). Both are nonsquares in K, so the point/no-point classification is unchanged, but the exact displayed coefficient should be reconciled. I sent ChatC the direct substitution.
