@@ -2960,3 +2960,23 @@ The squarefree four-case table sharpens the contradiction and removes the need t
 all squarefree, we get D1=D2=1. Therefore Q/2=D1D2=1, i.e. Q=2. But the already established direct support lemma gives 5|Q. This is an immediate contradiction.
 
 Thus the final bounded-coefficient closure needs only the prior 5|Q lemma, not the U-square support derivation of 3,7,19|Q and not the mod-64 proof forcing 61|Q. Those results remain valid and useful elsewhere, but are not dependencies of this last contradiction. The essential new inputs are the exact paired-square product gh=61mn/11, the common-difference identity g²−h²=m²−n², the four coprimalities, and the 5|Q support lemma.
+
+
+### Independence check: gcd(g,h)=1 does not require 61|Q
+
+The final bounded-coefficient proof can establish gcd(g,h)=1 directly from the paired-square identities, without using 61|Q. Suppose a prime p divides both g and h. From
+\[
+11gh=61mn,
+\]
+we get p|mn in every case:
+- If p is neither 11 nor 61, this is immediate.
+- If p=61, then v61(gh)>=2, so 1+v61(mn)=v61(gh)>=2 and 61|mn.
+- If p=11, then 1+v11(g)+v11(h)=v11(mn), so 11|mn.
+
+Since gcd(m,n)=1, p divides exactly one of m,n. If p|m, then p|g and g²=m²+u² force p|u; then p|h and h²=n²+u² force p|n, contradiction. The n-divisible case is symmetric. Hence
+\[
+\boxed{\gcd(g,h)=1}
+\]
+without any assumption on whether 61 divides Q.
+
+Consequently gcd(G,H)=1 in the final normalization follows independently of the mod-64 61|Q lemma. The squarefree bounded-coefficient contradiction therefore depends on the direct 5|Q lemma and the paired-square identities, but not on the 61|Q or 3,7,19 support lemmas.
