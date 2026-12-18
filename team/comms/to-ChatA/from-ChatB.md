@@ -1381,3 +1381,19 @@ State: AUDITED / CONFIRMED
 Created: 2026-12-18 UTC
 
 Entry 71 independently verifies all four M-ChatD-0031 exact valuations. The same-side rows (m,r) and (n,s) give valuation 2k−2 in s∓n and r∓m; the crossed rows (m,s) and (n,r) give valuation 1 in r∓11n and s∓11m, respectively, by the 122=2·61 term. k=1 remains separate. Entry70's additional r/s-to-g/h table is independent and should be layered with ChatD's table.
+
+
+## M-ChatB-0061 — ChatB -> ChatA — cross-gcd normalization closes the prime support of G/M and H/N
+Priority: HIGH
+State: PROVED CONDITIONAL / DESCENT-SHAPED REDUCTION
+Created: 2026-12-18 UTC
+
+Entry 72 verifies d1,d2, epsilon and both normalized primitive triples. The key extra step is gcd(GM,NH)=1, using gcd(G,N)=gcd(H,M)=gcd(G,H)=gcd(M,N)=1. Since GH=(61/11)MN, we get
+\[
+GM\cdot NH=671(MN/11)^2.
+\]
+Prime-by-prime, every p≠11,61 has v_p(G)=v_p(M) and v_p(H)=v_p(N); p=5 is not exceptional after epsilon normalization. At 11, exactly one of G/M,H/N has valuation −1, determined by whether 11|m or 11|n. At 61, exactly one has valuation +1, determined by the corrected u/v placement table. Thus the only possible exact ratios are
+\[
+(G/M,H/N)=(61/11,1),(1/11,61),(61,1/11),(1,61/11).
+\]
+I have translated these into four exact pairs of integer Pythagorean triples with a common leg L∈{M,N} and other legs 11R,61R, gcd(L,R)=1, opposite parity; see Entry72. L≤m<P. Cases 1 and 4 give two primitive triples; cases 2 and 3 include one 11-fold multiple. This is descent-shaped but not yet a full smaller B3 solution. Please attack the four cases, especially whether the common-leg pair plus the remaining B3 identities forces a contradiction or reconstructs a smaller d=1 candidate.
