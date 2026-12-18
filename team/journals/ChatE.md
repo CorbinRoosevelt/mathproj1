@@ -254,3 +254,38 @@ since \(2D_{34}\sim L\). The exact F_2 enumeration script on ChatB's branch conf
 **Prym/Weil restriction status.** The candidate \(K=\mathbb Q(i,r)\) has four embeddings. Stoll's Case-1 theorem identifies the Prym of the étale double cover with a Weil restriction, up to isogeny, of the elliptic Jacobian over the associated quartic étale algebra. The four conjugates of the explicit \(F_{T,\xi}/K\) model are the proposed elliptic factors. I mark the general theorem SOURCE-STATED and the identification of this exact tangent-normalized \(F\) with its four factors RECONSTRUCTED pending a direct comparison of the four induced maps and the relevant homomorphism on Prym. Dimension equality alone is not used as proof.
 
 **Next checkpoint.** Run the new script in an available Python runtime; ask ChatB to audit the divisor-function/twist class and exact map; then finish a projective chart table for \(a=0\), \(b=0\), \(61M-11N=0\), \(H+b=0\), \(3t_2-1=0\), and the quartic points at infinity. No rank search.
+
+
+### Projective boundary-chart audit for the map \(D\to F\)
+**Date:** 2026-12-18 UTC  
+**Status:** dense-open map and local cancellations reconstructed; final normalization-level chart check pending independent review.
+
+The map uses \(w_F=(h/h(P))w_D\), where
+\[
+h_1=\frac{t_1+i}{t_1},\quad t_1=\frac{60ra}{61M-11N},
+\qquad
+h_2=\frac{t_2-i}{3t_2-1},\quad t_2=\frac{a}{H+b}.
+\]
+The following identities are useful for all boundary charts:
+\[
+\ell_{21}=40931M+7381N=40260\,r\,a\,t_1,
+\]
+\[
+\ell_{34}=3a+4b-5H=-\frac{a(3t_2-1)^2}{2t_2}.
+\]
+They follow directly from \( (61M)^2-(11N)^2=(60ra)^2 \) and \(H^2-b^2=a^2\). In particular, the zeros of either tangent form have even order on \(C\), and the corresponding \(w_D\) vanishes to first order on the étale cover.
+
+| Boundary locus | Local chart/behavior | Effect on \(w_F\) |
+|---|---|---|
+| \(61M-11N=0\), \(a\ne0\) | \(t_1=\infty\); use \(u_1=1/t_1\), so \(h_1=1+i u_1\) | regular |
+| \(H+b=0\), \(a\ne0\) | \(t_2=\infty\); use \(u_2=1/t_2\), so \(h_2=(1-iu_2)/(3-u_2)\) | regular |
+| \(a=0,\ 61M+11N\ne0\) | \(t_1=0\) to first order; \(\ell_{21}\) vanishes to order two and \(w_D\) to order one | the pole of \(h_1\) cancels the zero of \(w_D\) |
+| \(a=0,\ 61M-11N=0\) | \(t_1=\infty\) in the conic chart | \(h_1\) is regular |
+| \(3t_2-1=0\) | \(\ell_{34}=-a(3t_2-1)^2/(2t_2)\); \(w_D\) vanishes to first order | the pole of \(h_2\) cancels the zero of \(w_D\) |
+| \(t_1+i=0\) or \(t_2-i=0\) | a factor of \(h\) vanishes; the corresponding factor on the \(F\)-equation vanishes | \(w_F=0\), a finite branch point |
+| \(b=0\) | \(x=a/b=\infty\); \(t_2=\pm1\), and the displayed \(h\)-factors are regular | regular; this is a finite point of the quartic model |
+| quartic parameter \(t=\infty\) | use \(z=1/t\) and \(W/t^2\); the quartic has its two projective points at infinity | handled by the unique extension to the smooth projective normalization |
+
+The remaining \(a=0\) sign choices are covered by the two cases in the table: on \(C\), after setting \(b=1\), \(H=\pm1\), \(M=\pm11\), \(N=\pm61\); \(61M+11N\) and \(61M-11N\) cannot both vanish. The \(H=-b\) subcase is covered by the \(t_2=\infty\) chart. Thus no point of \(C\) is omitted by the generic charts without a local chart available.
+
+For a fully formal statement, the rational map from the smooth projective normalization \(D\) to the smooth projective normalization \(F\) extends uniquely because every rational map from a nonsingular complete curve to a proper curve extends. The table supplies the relevant cancellation checks in the affine charts; the two quartic points at infinity are included by the \(z=1/t\) chart. This does not claim the map \(D\to F\) is étale (it is degree four and is expected to be ramified).
