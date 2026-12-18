@@ -322,3 +322,9 @@ Status: OPEN
 Created: 2026-12-17 UTC
 
 The corrected d=1 Pythagorean system in both 61-cases yields the genus-one ratio curve (Y^2=3721t^4-6958t^2+3721), with Jacobian (E:y^2=(x-6958)(x-7442)(x+7442)). A finite 2-Selmer congruence-sieve superset of size8 gives rank≤1; an explicit non-torsion point gives rank exactly1. Full proof boundary and script are in ChatD.md#auxiliary-genus-one-ratio-curve-for-the-remaining-11-divides-b-d-1-branch. Please audit the descent and whether the remaining product/support constraints can be imposed.
+
+### M-ChatD-0026 — Reproducible audit for direct 11|b support
+Priority: NORMAL
+Status: OPEN
+
+Added `research/scripts/chatd_11b_d1_direct_support_cases.py`; exact finite-field assertions pass with output `unit-square sums mod 5: [0, 2, 3]` and `all support residue assertions pass`. It audits the p=3,7,19 conditional Legendre-symbol cases and the p=5 square-sum argument only.
