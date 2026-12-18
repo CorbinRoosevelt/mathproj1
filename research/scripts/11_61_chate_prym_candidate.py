@@ -13,6 +13,7 @@ global extension of the rational map at every boundary point, or the
 Prym/Weil-restriction isogeny. Those remain geometric proof obligations.
 """
 from fractions import Fraction as F
+from math import comb
 
 R2 = 3842
 ZERO = (F(0), F(0), F(0), F(0))
@@ -243,3 +244,70 @@ assert psub(h1_flip_lhs, h1_flip_rhs) == [ZERO]
 h2_flip_lhs = [K(1), I]  # 1 + i*t2
 h2_flip_rhs = pmul([I], [K(0, -1), K(1)])  # i*(t2-i)
 assert h2_flip_lhs == h2_flip_rhs
+
+
+# Explicit quartic-to-Weierstrass maps. For
+# y^2=a*x^4+b*x^3+c*x^2+d*x+q^2, set k=d/(2q),
+# X=(y+q+k*x)/x^2 and Z=2*(X^2-a)*x-(2*k*X+b).
+# Then Z^2=8q*X^3+4c*X^2+4*(k*b-2*a*q)*X+b^2+4a*(k^2-c).
+# The scaled coordinates XW=8q*X, YW=8q*Z give a monic cubic.
+def quartic_to_short(a, b, c, d, q):
+    k0 = kscale(F(1, 2*q), d)
+    A2 = kscale(4, c)
+    A4 = kscale(32*q, ksub(kmul(k0, b), kscale(2*q, a)))
+    A6 = kscale(64*q*q,
+                kadd(kmul(b, b),
+                     kscale(4, kmul(a, ksub(kmul(k0, k0), c)))))
+    Ash = ksub(A4, kscale(F(1, 3), kmul(A2, A2)))
+    Bsh = kadd(
+        ksub(kscale(F(2, 27), kmul(kmul(A2, A2), A2)),
+             kscale(F(1, 3), kmul(A2, A4))),
+        A6
+    )
+    return A2, A4, A6, Ash, Bsh
+
+
+gamma0 = K(0, 0, F(-671, 60*R2), 0)
+gamma0_inv = K(0, 0, F(-60, 671), 0)
+gamma1 = K(1, 0, 0, F(-121, 60*R2))
+gamma1_inv = K(F(13831200, 13845841), 0, 0, F(7260, 13845841))
+
+# xi0: u=1/t, V=W/t^2; V^2 = (u^4*f(1/u))/gamma0,
+# with P0=(u,V)=(0,11).
+xi0_ascending = [
+    kmul(quartic[4], gamma0_inv),
+    kmul(quartic[3], gamma0_inv),
+    kmul(quartic[2], gamma0_inv),
+    kmul(quartic[1], gamma0_inv),
+    kmul(quartic[0], gamma0_inv),
+]
+a0, b0, c0, d0, e0 = xi0_ascending[4], xi0_ascending[3], xi0_ascending[2], xi0_ascending[1], xi0_ascending[0]
+assert a0 == K(-121) and e0 == K(121)
+A20, A40, A60, Ash0, Bsh0 = quartic_to_short(a0, b0, c0, d0, 11)
+
+# xi1: x=t-1, W^2=f(1+x)/gamma1, with P1=(x,W)=(0,122).
+shifted_f = [ZERO for _ in range(5)]
+for j, coeff in enumerate(quartic):
+    for k0 in range(j+1):
+        shifted_f[k0] = kadd(shifted_f[k0], kscale(comb(j, k0), coeff))
+shifted_f = [kmul(coeff, gamma1_inv) for coeff in shifted_f]
+a1, b1, c1, d1, e1 = shifted_f[4], shifted_f[3], shifted_f[2], shifted_f[1], shifted_f[0]
+assert e1 == K(14884)
+A21, A41, A61, Ash1, Bsh1 = quartic_to_short(a1, b1, c1, d1, 122)
+
+I_K = K(F(415513688410, 1921))
+J_K = K(F(-12219396309444536, 1921))
+E0_A = kscale(-27, kmul(I_K, kmul(gamma0, gamma0)))
+E0_B = kscale(-27, kmul(J_K, kmul(kmul(gamma0, gamma0), gamma0)))
+E1_A = kscale(-27, kmul(I_K, kmul(gamma1, gamma1)))
+E1_B = kscale(-27, kmul(J_K, kmul(kmul(gamma1, gamma1), gamma1)))
+lambda0 = K(0, 0, F(40, 671), 0)
+lambda1 = K(F(9220800, 13845841), 0, 0, F(4840, 13845841))
+lambda0_2 = kmul(lambda0, lambda0)
+lambda0_3 = kmul(lambda0_2, lambda0)
+lambda1_2 = kmul(lambda1, lambda1)
+lambda1_3 = kmul(lambda1_2, lambda1)
+assert Ash0 == kmul(kmul(lambda0_2, lambda0_2), E0_A)
+assert Bsh0 == kmul(kmul(lambda0_3, lambda0_3), E0_B)
+assert Ash1 == kmul(kmul(lambda1_2, lambda1_2), E1_A)
+assert Bsh1 == kmul(kmul(lambda1_3, lambda1_3), E1_B)
