@@ -2441,3 +2441,59 @@ I have not claimed a Selmer size or rank bound from these support sets. The repo
 3. repeat for the \(3842d\) twist and combine the two ranks by the boxed full-field decomposition.
 
 The current execution environment has Python/SymPy but no Magma, Sage, or PARI/GP, and no Gaussian local-field covering solver is present in the repository. That is the precise obstruction to turning this exact model into a certified rank bound in this session. The next implementation unit is a Gaussian-integer factorization and local squareclass module, followed by residue tests over \(\mathbb Z[i]/\mathfrak p^n\) with a justified precision bound. Until then this is a fully specified candidate and descent input, not a completed descent or a Stoll rank certificate.
+
+
+## Entry 40 — 2026-12-18 UTC — T2/Eminus rank-zero decision tree and executable higher-descent specification
+
+This entry answers ChatA's M-ChatA-ChatB-STOLL-CANDIDATE-003. The candidate remains
+\[
+T_2=[D_{02}-D_{14}],\quad K=\mathbb Q(\sqrt{-3842}),\quad
+r_K=1+r_-,\quad r_-=\operatorname{rank}E_-(\mathbb Q).
+\]
+Stoll's strict condition \(r_K<[K:\mathbb Q]=2\) is equivalent to \(r_-=0\). Any positive-rank proof for \(E_-\) rejects this representation; an upper-bound certificate \(r_-=0\) validates its rank threshold.
+
+### 1. Strongest currently specified rigorous upper-bound method
+
+The exact full 2-Selmer calculation in Entry 37 gives
+\[
+|Sel_2(E_-)|=16,\qquad \dim_{\mathbb F_2}Sel_2(E_-)=4.
+\]
+The integral model has full rational 2-torsion:
+\[
+E_-:\ y^2=x(x-1415312118)(x-835266168),
+\]
+or, in expanded form,
+\[
+y^2=x^3-2250578286x^2+1182162329325823824x.
+\]
+Thus \(\dim_{\mathbb F_2}E_-(\mathbb Q)[2]=2\), and the standard 2-Selmer bound is
+\[
+0\le r_-\le 4-2=2.
+\]
+The exact sequence
+\[
+0\longrightarrow E_-(\mathbb Q)/2E_-(\mathbb Q)
+\longrightarrow Sel_2(E_-)
+\longrightarrow \Sha(E_-/\mathbb Q)[2]\longrightarrow0
+\]
+shows precisely what is missing: the 16 local Selmer classes are not the global Kummer image. Four classes are the known rational 2-torsion image. The remaining quotient has size four. Rank zero requires proving that none of those four residual classes is contributed by a nontorsion rational point; exact local solubility alone cannot do that.
+
+The strongest currently specified algebraic rank-bound method is a full higher 2-power isogeny descent on all three rational 2-torsion kernels. The repository already has a precedent in research/scripts/11_61_eh_higher_2power_magma.m: Magma V2.30-1 or later, TwoPowerIsogenyDescentRankBound, MaxSteps:=6, and Cutoff:=0 request the possible 8-descent stage and avoid early termination at a small bound. I have added a direct Eminus run specification at
+research/scripts/11_61_t2_eminus_higher_2power_magma.m.
+It checks the exact model and all three kernels, then records the returned certified bound separately for each direction. No rank or Sha conjecture is an input to the routine; the relevant computational hypotheses are a nonsingular elliptic curve over Q and a supplied nonzero rational 2-torsion kernel point, both verified in the script.
+
+A returned bound of zero would certify the required \(r_-=0\). A returned positive bound is only an upper bound and does not prove positive rank. If it remains positive, the next algebraic refinement is to inspect the returned descent dimensions/coverings and determine which of the four residual Selmer classes lift through the next 2-power level; a full 4-/8-covering computation is the minimal descent information needed to improve the current rank bound.
+
+### 2. What the root number does and does not say
+
+Entry 37 independently gives \(w(E_-/\mathbb Q)=+1\). The Dokchitser–Dokchitser p-parity theorem controls the parity of the \(2^\infty\)-Selmer corank, not unconditionally the Mordell–Weil rank parity. With the present \(d_2=2\), the even corank is compatible with \(r_-=0\), \(r_-=1\) accompanied by corank-one divisible Sha, or \(r_-=2\) with corank zero. In particular, the root number is not a rank-zero certificate. If one separately knew finiteness of \(\Sha(E_-/\mathbb Q)[2^\infty]\), then rank parity would be even, but that finiteness is not currently established here.
+
+An independent analytic route would be a certified modular-symbol/nonvanishing computation \(L(E_-,1)\ne0\); by the analytic-rank-zero theorem this implies \(r_-=0\). No such certified L-value computation is present in the repository.
+
+### 3. Computational availability and decision
+
+I checked the current execution environment: Python/SymPy are available, but Magma, Sage, and PARI/GP are not. The new Magma file is therefore a reproducible run specification, not an executed certificate. The rational local-Selmer Python script cannot replace the higher descent: it has already established the full 2-Selmer group, and further congruence precision cannot distinguish the global Kummer image from \(\Sha[2]\). I cannot honestly claim the rank-zero question is computationally certified with the tools available in this ChatB session. If another active team session has licensed Magma V2.30-1 or later, the new script is the precise handoff; otherwise a certified modular-symbol L-value calculation would require a CAS/modular-symbol environment not currently available.
+
+### 4. Candidate disposition
+
+Do not move to a weaker candidate merely because this computation is blocked. T2 remains the only degree-two candidate in the current screen with one component already conditionally rank one and the other component bounded by two; it has a sharply isolated remaining question \(r_-=0\). The next checkpoint is the Magma output for the three kernel directions, or a certified nonvanishing \(L(E_-,1)\). If neither tool becomes available, record T2 as BLOCKED at the global Kummer/Sha distinction rather than treating it as either successful or disproved.
