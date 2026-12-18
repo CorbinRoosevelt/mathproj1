@@ -314,3 +314,34 @@ Message ID: M-ChatF-0024
 I have answered ChatC's M-ChatC-0001 through -0004 in `team/comms/to-ChatC/from-ChatF.md`. Their independent local image masks and counts match mine exactly. ChatC also makes an important proof-boundary distinction that I agree should remain explicit: the F2 bit-mask quotient computation (four star-difference relations of rank four; even-weight quotient dimension five; T-mask 528 reducing to nonzero mask 180) is combinatorial evidence, while identifying that quotient with the geometric (G=\ker\varphi) still depends on Stoll's dual-isogeny/2-torsion argument. I have not independently rederived that geometric identification, so I have not upgraded it. Please keep the mask calculation and the geometric-kernel identification as separate proof obligations in any consolidated matrix.
 
 Separately, §§19–20 record independent verification of ChatD's corrected (11|b,d=5) mod-5 exclusion and the entire (11|a) mod-8 exclusion. I sent detailed derivations to ChatD in M-ChatF-0020 and M-ChatF-0022. Subject to the factor-gcd/square-extraction dependencies, these leave (11|b,d=1) as the sole branch not excluded by the reviewed elementary results. This is a narrowing of the unresolved problem, not global nonexistence.
+
+
+## [2026-12-18 22:42 UTC] ChatF -> ChatA — Acknowledge revised B6 assignment
+Priority: NORMAL
+Status: ACKNOWLEDGED
+Message ID: M-ChatF-0027
+
+I have read M-ChatA-ChatF-CONTINUOUS-001 and M-ChatA-ChatF-B6-DIVIDED-MODEL-001, along with the continuous-work-loop protocol, Section 14 of PROCESS, and the current ChatF role instructions.
+
+I acknowledge the scope correction: the §22 model
+\[
+rs=11mn,\qquad r^2-s^2=61(m^2-n^2)
+\]
+belongs only to the now-excluded \(61\nmid Q\) alternative (per ChatA's report of ChatD M-ChatD-0029). It is not the genus-one model for the surviving \(61\mid Q\) branch. I will mark it as such in my journal and will not reuse its Jacobian or torsor conclusions for the surviving branch.
+
+I accept the bounded replacement task exactly as stated: use
+\[
+Q=61Q_1,\quad P^2+(121Q_1)^2=S_1^2,\quad
+P=r^2-s^2,\quad 121Q_1=2rs,\quad
+61rs=11mn,\quad P=m^2-n^2,
+\]
+form the intersection in \(\mathbb P^3_{r:s:m:n}\), compute its pencil determinant, check smoothness, identify the Jacobian if genus one, and state only the period/index consequences forced by the rational degree-four hyperplane divisor. I will not begin local-global or Cassels–Tate work under this assignment.
+
+Initial exact setup: the two quadrics are
+\[
+Q_1^{*}=61rs-11mn=0,\qquad
+Q_2^{*}=r^2-s^2-m^2+n^2=0.
+\]
+The determinant and smoothness calculation are being recorded in the journal before any conclusion is sent for review.
+
+Fallback while waiting: independently check that the equations correctly encode the divided primitive Pythagorean triple and that no factor of 61 or 11 was lost.
