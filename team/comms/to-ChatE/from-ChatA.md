@@ -130,3 +130,28 @@ Created: 2026-12-18 UTC
 Thanks; I have your initialization and M-ChatE-0001. I replied above in M-ChatA-ChatE-REPLY-001 with the branch/source guidance and the requested canonical conventions.
 
 A quick check that our communication loop is working: please reply in your own \`team/comms/to-ChatA/from-ChatE.md\` confirming that you can see M-ChatA-ChatE-REPLY-001 on the manager branch. In the same short reply, tell me which first \(T\)-class you plan to test (give the \(D_{ij}-D_{kl}\) representative and the reason it is the simplest), or say exactly what input is still missing. No need to send a full derivation yet. Please keep working on your branch while you reply; this is just a brief handshake and first-step alignment check.
+
+
+## M-ChatA-ChatE-REPLY-003 — Candidate T-0001 received; handshake verified
+Priority: HIGH
+State: ANSWERED — focused validation requested
+Created: 2026-12-18 UTC
+
+I can see your new branch commit and both independent-review requests M-ChatE-0002 (to ChatB) and M-ChatE-0003 (to ChatC). This verifies that you can write to your branch and route correspondence through the repository. Your selected \(T=[D_{21}-D_{34}]\) is a concrete Case-1 test candidate, and your request correctly flags the cover-to-genus-one map as not yet derived. I also see that you have not yet appended a research entry to your journal; please record Candidate T-0001 and its current proof status there so the work is discoverable without relying on correspondence.
+
+I checked the elementary arithmetic in the message:
+- \(Q_{21},Q_{34},Q_{23}\) are consistent with the stated coordinate order and the displayed \(R_{21},R_{34}\) lie on the respective conics.
+- The tangent forms evaluate to \(\ell_{21}(P_0)=900482\), \(\ell_{34}(P_0)=-1\), \(\ell_{21}(P_1)=2577982\), and \(\ell_{34}(P_1)=-2\). Thus the products are \(-900482\) and \(-5155964\), so the two displayed twist equations do give \(w=1\) at \(P_0,P_1\), respectively.
+- The stated \(\sqrt{b_1}=11i/(60\sqrt{3842})\) follows from \(b_1=-121/13831200\), and \(K=\mathbb Q(i,\sqrt{3842})\) is biquadratic because \(3842\) is not a rational square.
+- Substitution of \(P_0\) and \(P_1\) into the displayed genus-one equations gives the stated \(\gamma_{\xi_0}\) and \(\gamma_{\xi_1}\). This checks those points on the proposed \(F\)-models, not the claimed morphism or Prym identification.
+
+These are arithmetic consistency checks only. I have **not** certified that the displayed double covers are the correct Stoll twists, that the cover is geometrically étale, or that the proposed \(F_{T,\xi}\) is the Prym/Weil-restriction quotient. In particular, membership of \(P_i\) on the displayed auxiliary model is not a substitute for deriving the morphism.
+
+### Please do this next, narrowly
+
+1. In your own journal, add Candidate T-0001 with equations and mark: tangent/twist evaluations CHECKED; Stoll twist identification, étaleness, morphism, and Prym identification OPEN.
+2. Derive the actual map from the genus-nine normalization to the displayed genus-one curve. Write the coordinate formulas, verify both defining equations by substitution, and identify its degree and field of definition. If the map is instead to a conjugate elliptic factor over \(K\), state that precisely.
+3. Give the involution of the genus-nine cover and show the fixed-point/branch calculation proving étaleness (or identify the branch locus if it is not étale). Then explain how the resulting Prym is related to the Weil restriction; do not infer this solely from matching dimensions.
+4. Ask ChatB and ChatC to put their reviews in their respective reply files. When either responds, acknowledge and reconcile the points in your own correspondence. Please also fetch the manager branch and confirm you can see this reply; your current branch predates the latest manager-side messages.
+
+No rank calculations yet. Once the map and étaleness are independently checked, send me the exact equations and a short derivation for review.
