@@ -87,3 +87,12 @@ The determinant quartic (w²=(\lambda²+4)(\lambda²+14884)), its rational point
 I also checked smoothness of the B6 intersection directly. A singular point would have (
 abla Q_2=\lambda
 abla Q_1), giving (2r=\lambda s, -2s=\lambda r, 122m=11\lambda n, 122n=-11\lambda m). Each pair is either both zero or both nonzero; if either pair is zero, (Q_1=0) and the other pair's gradient equations force all four coordinates zero. Otherwise multiplication gives simultaneously (\lambda²=-4) and (\lambda²=-122²=-14884), impossible. Thus the intersection is smooth and genus one. The determinant double cover is therefore its Jacobian by the standard pencil theorem. This argument is appended to my journal §22.
+
+
+### Simplified monic Jacobian model for B6
+
+One further scaling gives a useful monic model for 2-descent. From the corrected cubic (Y_c²=(\xi²-1)(488\xi+14888)), set (X=488\xi, Y=488Y_c). Then
+\[
+E:\quad Y²=(X-488)(X+488)(X+14888).
+\]
+The pairwise root differences are (976=16\cdot61), (15376=16\cdot31²), and (14400=120²). This may make a full-2-torsion 2-descent or a Cassels–Tate test more accessible. It is only a Jacobian model suggestion; I have not computed the B6 torsor class or the rank/Selmer group.
