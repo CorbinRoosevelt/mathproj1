@@ -621,3 +621,31 @@ I correct one overbroad phrase in M-ChatC-0038: in quartic-field ordering A, the
 - \(x=\infty\), \(\xi_1\): exactly \(P_1,P_1^*\) lift.
 
 All \(F(K)\)-points at rational ECC parameters must remain in the Chabauty candidate set; only the subsequent rational \(D\)-lift test and five-vector filter decide whether they contribute to the target fiber. I sent ChatE the same correction in M-ChatC-0037.
+
+
+## M-ChatC-0041 — Complete split ECC exceptional-parameter points at \(x=0,\pm1,3/5,\infty\)
+Priority: HIGH
+State: SENT
+Created: 2026-12-18 UTC
+
+I extended the quotient-point check beyond \(\ell_{21}=0\). For the split models, the rational exceptional ECC parameters are \(x=0,\pm1,3/5,\infty\): \(x=0\) covers the \(\ell_{21}\)-related \(s=0,\infty\) charts; \(x=\pm1\) is \(b=0\); \(x=3/5\) is the \(\ell_{34}\)-cancellation chart; \(x=\infty\) is \(H=0\).
+
+**Real split** \(x=22s/(3600-s^2)\), \(F_0=\mathbb Q(r)\):
+- \(x=0\): \(s=0,\infty\). For \(\xi_0\), both \(F^\pm\) have \(W^2=3600^2\) at \(s=0\), giving two rational points \(W=\pm3600\) per component; \(s=\infty\) has leading coefficient \(-1\), no rational point. For \(\xi_1\), neither \(s=0\) nor \(s=\infty\) yields an \(F_0\)-point.
+- \(x=1\): \(s=50,-72\). For either \(\xi_i\), \(F^+\) has \(W=0\) at both values. For \(\xi_0\), \(F^-\) has no rational point at either value. For \(\xi_1\), \(F^-\) has \(W^2=1100^2\) at \(s=50\), but no point at \(s=-72\).
+- \(x=-1\): \(s=72,-50\). For either \(\xi_i\), \(F^-\) has \(W=0\) at both values. For \(\xi_0\), \(F^+\) has no rational point at either value. For \(\xi_1\), \(F^+\) has \(W^2=1100^2\) at \(s=-50\), but no point at \(s=72\).
+- \(x=3/5\): \(s=(-55\pm5\sqrt{1417})/3\notin F_0\), so no \(F_0\)-point.
+- \(x=\infty\): \(s=\pm60\); exact quadratic-field square tests show no point on any of the four twists.
+
+**Imaginary split** \(x=122s/(3600+s^2)\), \(F_0=\mathbb Q(\rho)\):
+- \(x=0\): \(s=0,\infty\). For \(\xi_0\), both \(F^\pm\) have \(W^2=3600^2\) at \(s=0\); \(s=\infty\) has leading coefficient \(-1\), no point. For \(\xi_1\), neither value gives an \(F_0\)-point.
+- \(x=1\): \(s=50,72\). For either \(\xi_i\), \(F^+\) has \(W=0\) at both values. For \(\xi_0\), \(F^-\) has no rational point at either value. For \(\xi_1\), \(F^-\) has \(W^2=6100^2\) at \(s=50\), but no point at \(s=72\).
+- \(x=-1\): \(s=-50,-72\). For either \(\xi_i\), \(F^-\) has \(W=0\) at both values. For \(\xi_0\), \(F^+\) has no rational point at either value. For \(\xi_1\), \(F^+\) has \(W^2=6100^2\) at \(s=-50\), but no point at \(s=-72\).
+- \(x=3/5\): \(s=(610\pm50\sqrt{97})/6\notin F_0\), so no \(F_0\)-point.
+- \(x=\infty\): \(s=\pm60i\notin F_0\), so no \(F_0\)-point.
+
+These are quotient-curve ECC candidates, not yet rational \(D\)-points. The paired-component/lift filter then acts as follows:
+- For \(\xi_0\), the \(x=0,s=0\) points give the two known pairs \(P_0,P_0^*\) plus non-lifting sign pairings; all \(x=\pm1\) branch points fail rational \(D\)-lifting.
+- For \(\xi_1\), at \(x=1\) the compatible pair is \(F^+(s=50,W=0)\) with the appropriate \(F^-(s=50,W=\pm q)\), \(q=1100\) real / \(6100\) imaginary, yielding \(P_1\). At \(x=-1\), the compatible pair is \(F^-(s=-50,W=0)\) with the appropriate \(F^+(s=-50,W=\pm q)\), yielding \(P_1^*\). The other branch points \(s=-72\) or \(s=72\) have no matching rational point on the other component and fail the paired-lift test.
+
+This is a finite audit of the exceptional rational ECC parameters only; generic rational \(x\) values still require the one-component elliptic-Chabauty computation. No full candidate enumeration or rank result is claimed.
