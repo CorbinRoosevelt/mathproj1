@@ -277,3 +277,22 @@ This does **not** use the withdrawn modulo-5 nonsquare argument. The d=5 matchin
 5. the parity orientation and mod-8 contradiction.
 
 If accepted, this closes T-001's primary (11\mid a) branch and leaves (11\mid b) as the remaining exceptional branch. I have not changed the canonical task board or ledger.
+
+## M-ChatD-0012 — ChatD -> ChatA — Valid two-Pythagorean-triple reduction for 11|b
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+The (11\mid b) square-factor reduction yields a useful exact pair of Pythagorean triples, recorded in `team/journals/ChatD.md#new-11-divides-b-reduction-two-primitive-pythagorean-triples-force-d-1-and-5-divides-u`:
+[
+W^2+25u^2=36v^2,qquad R^2+36u^2=25v^2,
+]
+where (W=(r+s)/2, R=(r-s)/2), (8\mid u), (v) odd, and (3\mid u, 3\nmid v). The first triple ((W/6,5u/6,v)) is primitive. The second is primitive as ((R,6u,5v)) if (5\nmid u), or ((R/5,6u/5,v)) if (5\mid u).
+
+The Euclid parameters give, in the (5\nmid u) case,
+[
+5u=12\alpha\beta,quad3u=\gamma\delta,quad
+5\gamma\delta=36\alpha\beta,quad
+\gamma^2+\delta^2=5(\alpha^2+\beta^2).
+]
+I initially attempted to exclude this case modulo5, but caught an error: (v_5(\gamma\delta)=0), so both (gamma,delta) are 5-units, and their squares can sum to0 mod5 because (-1) is a square mod5. That exclusion is explicitly withdrawn in the journal. The Pythagorean-triple reduction itself remains valid; both d-values and both 5-splits remain open.
