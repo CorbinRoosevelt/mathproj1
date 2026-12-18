@@ -11,6 +11,10 @@ def squares(p):
     return {x * x % p for x in range(p)}
 
 
+def is_square_class(a, p):
+    return (a % p) in squares(p)
+
+
 def unit_square_ratios(p, c):
     """t=m^2/n^2 with m,n units, requiring t, t+c, c*t+1 all squares."""
     sq = squares(p)
@@ -19,6 +23,21 @@ def unit_square_ratios(p, c):
 
 
 def main():
+    # For p|P_d, m^2 == n^2 and the two forms require 122/d to be
+    # a square. For p|Q_d, one of m,n is 0 mod p and the forms require
+    # d to be a square. These residue classes force the allocation below.
+    expected = {
+        (1, 3): ("Q", False, True),
+        (1, 7): ("Q", False, True),
+        (1, 19): ("Q", False, True),
+        (5, 3): ("P", True, False),
+        (5, 7): ("P", True, False),
+        (5, 19): ("Q", False, True),
+    }
+    for (d, p), (side, p_class_square, q_class_square) in expected.items():
+        assert is_square_class(122 * pow(d, -1, p), p) == p_class_square
+        assert is_square_class(d, p) == q_class_square
+
     assert unit_square_ratios(3, 121 % 3) == []
     assert unit_square_ratios(7, 121 % 7) == []
     survivors_19 = unit_square_ratios(19, 121 % 19)
@@ -39,6 +58,8 @@ def main():
     print("p=7 unit ratios:", unit_square_ratios(7, 121 % 7))
     print("p=19 unit ratios:", survivors_19)
     print("p=5 nonzero-square D unit ratios: []")
+    print("support allocation (d=1): 3,7,19 | Q")
+    print("support allocation (d=5): 3,7 | P; 19 | Q")
 
 
 if __name__ == "__main__":
