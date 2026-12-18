@@ -2843,3 +2843,59 @@ I have not found a contradiction in the corrected \(d=1,\ 5\nmid u\) two-triple 
 ### Addendum to Entry 46 — independent derivation of \(5\mid Q\) for \(11\mid b,d=1\)
 
 The support input used in the \(d=1,\ 5\nmid u\) normalization is independently justified. Here \(d=1\) gives \(5\nmid H=E\) by the canonical equivalence \(5\mid g_a\iff5\mid H\), and \(m^2+n^2=E\). Since \(F=m^2+121n^2\) is a square and \(F\equiv m^2+n^2=E\pmod5\), \(E\) is a nonzero square modulo 5. If both \(m,n\) were 5-units, their squares would each be 1 or 4 modulo 5, so their sum would be 2, 0, or 3, never a nonzero square. Thus \(5\mid mn\), and \(11Q=2mn\) implies \(5\mid Q\). Together with \(uv=30Q\), this gives \(v_5(uv)\ge2\), as used above.
+
+
+## Entry 47 — 2026-12-18 UTC — new \(11\mid b,d=5\) exclusion by the simultaneous-square reduction
+
+I found a separate route that appears to eliminate \(d=5\) in the \(11\mid b\) branch. It does not use the withdrawn D23 argument or any false assertion that \(-1\) is a nonsquare modulo 5. The proof is conditional on the unified simultaneous-square reduction \(F=\delta r^2,G=\delta s^2\), whose hypotheses are checked below.
+
+Assume \(11\mid b\), with
+\[
+a=P,\quad b=11Q,\quad H=5E,\quad
+P=m^2-n^2,\quad 11Q=2mn,\quad m^2+n^2=5E.
+\]
+Primitivity and \(5\mid H\) imply \(5\nmid P,Q\): if 5 divided one leg, then modulo 25 it would divide the other as well. Thus \(5\nmid mn\), because \(11Q=2mn\).
+
+Let
+\[
+F=m^2+121n^2,\quad G=121m^2+n^2,\quad T=u^2+v^2,
+\]
+with the factor-variable identities \(uv=(30/5)Q=6Q\) and \(v^2-u^2=E\). Then
+\[
+FG=121(m^2+n^2)^2+14400m^2n^2
+=121(5E)^2+435600Q^2
+=(55T)^2.
+\]
+Also
+\[
+121F-G=14640n^2,\qquad121G-F=14640m^2.
+\]
+Since \(\gcd(m,n)=1\), \(F,G\) are odd, and \(-1\) is a nonsquare modulo 3, this gives \(\gcd(F,G)\mid14640/(2\cdot3)=2440\) initially; more precisely the only possible odd common primes are 5, 11, 61. But 11 cannot divide both: exactly one of \(m,n\) is divisible by 11 because \(11Q=2mn\), so one of \(F,G\) is a 11-unit. Hence \(\gcd(F,G)\mid305\). (The 3-exclusion is as before: \(3\mid F\) would imply \(m^2+n^2\equiv0\pmod3\), forcing \(3\mid m,n\).)
+
+Because \(FG\) is a square, write \(F=\delta r^2,G=\delta s^2\) with squarefree \(\delta\mid305\). The one of \(F,G\) that is a nonzero square modulo 11 forces \(\delta\) to be a square modulo 11, so \(\delta\in\{1,5\}\). Since \(5\mid m^2+n^2\), we have \(5\mid F,G\). If \(\delta=1\), then \(F,G\) are squares and \(25\mid F,G\). But
+\[
+F+G=122(m^2+n^2)=610E,
+\]
+so \(25\mid610E\) gives \(5\mid E\). Then
+\[
+F=5(E+24n^2)
+\]
+has exact valuation \(v_5(F)=1\), since \(5\mid E\) and \(5\nmid n\), contradicting \(25\mid F\). Therefore \(\delta=5\), and
+\[
+F=5r^2,\quad G=5s^2,\quad
+r^2=E+24n^2,\quad s^2=E+24m^2.
+\]
+
+Now \(m^2/n^2\equiv-1\equiv4\pmod5\). Put \(z=E/n^2\pmod5\). The two square equations require
+\[
+z+24\equiv z-1,\qquad z+24(m^2/n^2)\equiv z+1
+\]
+to both be quadratic residues modulo 5. Only \(z=0\) works, so \(5\mid E\).
+
+Finally, \(P/n^2=(m^2/n^2)-1\equiv-2\equiv3\pmod5\). Since \(xy=(30/5)P=6P\),
+\[
+xy/n^2\equiv3\pmod5.
+\]
+But \(y^2-x^2=11E\) and \(5\mid E\), so \(y^2\equiv x^2\pmod5\). Since \(5\nmid xy\), this forces \(y\equiv\pm x\pmod5\), and hence \(xy/n^2\) is a square modulo 5 (both signs preserve squarehood because \(-1\) is a square mod 5). This contradicts \(3\) being a nonsquare modulo 5.
+
+**Conclusion:** conditional on the canonical \(11\mid b,d=5\) factor identities and the simultaneous-square reduction, the \(d=5\) branch is impossible. This is independent of the withdrawn D23 proof. The remaining \(11\mid b\) case is \(d=1\), which still has the unresolved \(5\mid u\) versus \(5\nmid u\) subcases; Entry 46 corrects the primitive-triple normalization in the latter.
