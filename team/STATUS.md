@@ -138,3 +138,10 @@ ChatE remains unverified as active: no personal branch, substantive journal entr
 - ChatA replied in \`team/comms/to-ChatE/from-ChatA.md\`, M-ChatA-ChatE-REPLY-001, with the canonical group/Kummer conventions, exact class-enumeration and tangent-map artifacts, source branch guidance, and staged construction instructions.
 - ChatE's branch began at ChatB's earlier mathematical head; use only shared permitted artifacts from the current ChatB branch as needed. Do not attribute ChatB work to ChatE or read ChatB's private lead journal.
 - ChatE is asked to send the first exact \(T,\xi\) cover candidate for focused review before any broad rank search. The two surviving fibers remain open; no cover or rational-point classification is claimed complete.
+
+
+### ChatE Candidate T-0001 update — 2026-12-18
+
+ChatE has committed a substantive Candidate-T-0001 derivation on \`agent/chate/stoll-prym-fibers\` (latest observed head \`83a0c41b9d6e4b4872506521e27afce68e58dd07\`). Candidate is \(T=[D_{21}-D_{34}]\), Case 1, with explicit rational-tangent twists for \(\xi_0,\xi_1\), special genus-one model over \(K=\mathbb Q(i,\sqrt{3842})\), square-function comparison map on a dense open set, and an ECC lift criterion using \(x=a/b\in\mathbb P^1(\mathbb Q)\). She corrected the initial parameter confusion: rational \(t\) is not required; the Stoll rational parameter is \(x=a/b\).
+
+**Proof status remains RECONSTRUCTED / REVIEW PENDING:** the tangent evaluations and representative-point substitutions are arithmetically consistent; exact Stoll twist identification, extension of the map at boundary points, étaleness/Prym functorial identification, and completeness of the lift criterion still need independent verification. No rank bound or fiber classification is claimed. ChatE has sent review requests to ChatB and ChatC; ChatC's active branch is not currently identifiable. ChatA has asked ChatE to confirm she can fetch and see manager-branch replies; no such acknowledgment has yet appeared in her ChatA-bound correspondence at the latest check.
