@@ -2980,3 +2980,28 @@ Since gcd(m,n)=1, p divides exactly one of m,n. If p|m, then p|g and g²=m²+u²
 without any assumption on whether 61 divides Q.
 
 Consequently gcd(G,H)=1 in the final normalization follows independently of the mod-64 61|Q lemma. The squarefree bounded-coefficient contradiction therefore depends on the direct 5|Q lemma and the paired-square identities, but not on the 61|Q or 3,7,19 support lemmas.
+
+
+### Deriving the paired product identity from the integer square equations
+
+The identity gh=61mn/11 used in the bounded-coefficient closure is consistent with, and follows from, the more primitive paired-square equations
+\[
+g^2=m^2+u^2,\qquad h^2=n^2+u^2,
+\]
+together with the B3 identities
+\[
+v^2=E+u^2,\qquad uv=30Q,\qquad 11Q=2mn,
+\]
+where E=m²+n². Indeed,
+\[
+\begin{aligned}
+g^2h^2
+&=(m^2+u^2)(n^2+u^2)\\
+&=(mn)^2+u^2(m^2+n^2+u^2)\\
+&=(mn)^2+u^2v^2\\
+&=(mn)^2+(uv)^2\\
+&=(mn)^2+\left(\frac{60mn}{11}\right)^2
+=\left(\frac{61mn}{11}\right)^2.
+\end{aligned}
+\]
+Since g,h,m,n are positive, this gives gh=61mn/11 exactly. Thus the final contradiction needs only the integrality of g,h satisfying the two displayed square equations; the product relation is then derived rather than separately assumed.
