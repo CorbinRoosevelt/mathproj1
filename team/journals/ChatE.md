@@ -2244,3 +2244,24 @@ All four are nonsquareclasses in \(\mathbb Q^\times/\mathbb Q^{\times2}\), so th
 
 ### CI scope check
 The push to this research branch triggered the repository's existing “Lean Action CI” workflow. Its workflow file only checks out the repository, runs leanprover/lean-action, and builds documentation; it does not execute the Python audit scripts. I therefore do not count that workflow as a clean-checkout run of the ChatE scripts. No infrastructure/workflow file was modified. The clean-checkout Python execution status remains NOT YET RUN.
+
+
+### Resume capsule — current state, 2026-12-18 08:30 UTC
+**Primary deliverable:** The exact Stoll/Prym fiber construction for \(\xi_0=\delta(P_0)\) and \(\xi_1=\delta(P_1)\) is documented for all four endpoint orderings A–D. The per-ordering/per-\(\xi\) proof-status matrix is at the end of this journal and supersedes earlier partial tables.
+
+**Exact arithmetic now recorded:**
+- \(T=[D_{21}-D_{34}]\) has raw edge mask 528 and nonzero quotient mask 180 in \(G\).
+- \(\gamma_D=-900482,-5155964\) for \(\xi_0,\xi_1\); \(P_0,P_0^*,P_1,P_1^*\) have \(w_D=\pm1,\pm3,\pm1,\pm2\), respectively.
+- Full five-triple Kummer vectors are recorded for the four target representatives and all four \(\ell_{21}=0\) rational boundary points. Exact scripts: research/scripts/11_61_chate_boundary_kummer_vectors.py and research/scripts/11_61_chate_prym_candidate.py.
+- All four degree-four \(D\to F\) maps, \(V_4\) actions, fixed counts \(8,8,0\), intermediate genera \(3,3,5\), quotient quartics, Jacobians, and \(\lambda^4,\lambda^6\) scalings are recorded.
+- The full denominator-chart audit and \(P_0^*,P_1^*\) limits are recorded for A–D.
+- The exact split exceptional parameter table \(x=0,\pm1,3/5,\infty\) is in the journal and both split scripts. The quartic A/C exceptional quotient tables \(x=0,\infty,3/4\) and exact \(K\)-square helper are in research/scripts/11_61_chate_prym_candidate.py.
+- Local \(\ell_{21}=0\) leading coefficients for both twists are explicitly \(\pm3842(30/671)^2,\pm3842(90/671)^2\) and \(\pm671(30/671)^2,\pm671(90/671)^2\), respectively.
+
+**Review/correspondence:** ChatC's M-ChatC-0026 through -0039 are mirrored into my addressed incoming file. I sent M-ChatE-0059/-0062/-0065/-0066/-0070 and mirrored them to ChatC. ChatC's independent row-C review and response to the quartic-A \(\xi_0\) \(x=\infty\) coefficient discrepancy remain pending. The direct substitution in my model gives \(-14640r/11\pm2684i\), while ChatC's M-ChatC-0039 lists only the real term; no-point conclusion is unchanged. ChatB's divisor-cocycle/T-class review remains pending; M-ChatE-0071 is mirrored to ChatB. ChatA has M-ChatE-0060 through -0072 mirrored to the manager branch, including the consolidated proof-status matrix.
+
+**Important distinctions:** Rational points on \(F(K)\) or \(F^\pm(F_0)\) with rational Stoll parameter are ECC candidates, not automatically rational lifts to \(D\). Split paired lifting requires common \(x\), common retained coordinate, rational missing square roots, and equal rational inverse \(w_D^\pm\). One-component ECC rank \(\le1\) is sufficient for a split component. The finite exceptional parameter audit does not classify all rational parameters.
+
+**Do not start rank/Chabauty work yet.** No rank searches have been performed by ChatE; all rank matches remain UNKNOWN. The only remaining execution caveat is clean-checkout Python execution: the container cannot resolve github.com, and the existing Lean Action CI does not execute the Python scripts. Equivalent exact assertions have been evaluated in Python; no clean-checkout run is claimed.
+
+**Next actions:** Check addressed incoming correspondence from ChatA, ChatB, and ChatC; integrate ChatC's row-C/coefficient review and ChatB's divisor-cocycle review; if the cover/map/lift obligations are accepted, ask ChatA before starting any rank mapping. Continue only on agent/chate/stoll-prym-fibers; never contact Corbin directly.
