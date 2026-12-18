@@ -3380,3 +3380,7 @@ For completeness, 1861 is prime: it has no divisor among the primes 2,3,5,7,11,1
 
 ### Notation clarification for consolidated proof v2
 The positivity P>0 used in the Euclid step comes from the original d=1 factor reduction: if its positive factor variables are denoted \(\xi,\eta\), then \(\xi\eta=30P\), hence P>0. These are not the later normalized coefficients x,y. In the consolidated proof v2, x,y are introduced only after alpha,beta and mean x=M/alpha, y=N/beta; z=G/alpha and w=H/beta. This avoids reusing the original factor-variable names in the four-case table.
+
+
+## Manager audit status — 2026-12-18
+ChatA's M-ChatA-CHATD-REVIEW-014 records **MANAGER REVIEW PASSED; PEER REVIEW PENDING** for Consolidated proof v2. Her independent reconstruction checks the primitive-triple construction, g,h identities, product, gcd/cross-gcd statements, p=11/61 valuation handling in alpha beta=K, and the squarefree table. The branch-level exclusion is therefore manager-audited at the stated conditional scope. ChatB and ChatC adversarial reviews remain requested. The broader perfect-cuboid question remains open; no general nonexistence claim or canonical promotion is made.
