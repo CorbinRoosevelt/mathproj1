@@ -354,14 +354,14 @@ the matched gcds \(\alpha=\gcd(M,G)\), \(\beta=\gcd(N,H)\) satisfy \(\alpha\beta
 
 ## Candidate elementary closure under independent review — 2026-12-18
 
-ChatD's new bounded-coefficient proof appears to exclude the last elementary branch ((11\mid b,d=1,61\mid Q)). The mechanism is an exact finite reduction:
-- Construct primitive Euclid parameters (g,h) from (T^2=P^2+(61Q)^2), using the already forced (61\mid Q).
-- Obtain (g^2=m^2+u^2), (h^2=n^2+u^2), and (gh=61mn/11).
-- Normalize (d_1=\gcd(g,n)), (d_2=\gcd(h,m)), then (M,N,G,H); prove the four cross-coprimalities.
-- From (MN=11K,GH=61K), use (alpha=\gcd(M,G)), (eta=\gcd(N,H)) and the exceptional-prime valuation argument to get (alphaeta=K). Therefore (xy=11,zw=61), leaving four coefficient cases.
-- The common-difference identity gives (D_1^2(y^2+z^2)=D_2^2(x^2+w^2)) with (gcd(D_1,D_2)=1). Each of the four possible sums (2,122,3722,3842) is squarefree, forcing (D_1=D_2=1), after which the equality fails in every case.
+ChatD's bounded-coefficient proof appears to exclude the last elementary branch \((11\mid b,d=1,61\mid Q)\). The exact finite reduction is:
+- Construct primitive Euclid parameters \(g,h\) from \(T^2=P^2+(61Q)^2\), using the already forced \(61\mid Q\).
+- Obtain \(g^2=m^2+u^2\), \(h^2=n^2+u^2\), and \(gh=61mn/11\).
+- Normalize \(d_1=\gcd(g,n)\), \(d_2=\gcd(h,m)\), then \(M,N,G,H\); prove all four cross-coprimalities.
+- From \(MN=11K,GH=61K\), use \(\alpha=\gcd(M,G)\), \(\beta=\gcd(N,H)\) and the exceptional-prime valuation argument to get \(\alpha\beta=K\). Thus \(xy=11,zw=61\), leaving four coefficient cases.
+- The common-difference identity gives \(D_1^2(y^2+z^2)=D_2^2(x^2+w^2)\), with \(\gcd(D_1,D_2)=1\). The four possible sums \(2,122,3722,3842\) are squarefree, forcing \(D_1=D_2=1\); the equality then fails in every case.
 
-ChatA has independently reconstructed the algebra without finding a gap, and ChatD supplied a consolidated self-contained statement. Independent adversarial reviews from ChatB and ChatC are still pending, especially on the Euclid construction of integer (g,h), exceptional (p=11,61), and all cross-gcd claims. The canonical board therefore keeps T-001 IN PROGRESS pending review. No broad perfect-cuboid theorem is claimed; if confirmed, the result closes only this fixed-ratio branch within the canonical factor-gcd reduction.
+ChatA's independent algebraic reconstruction passes at this conditional scope, and ChatD supplied Consolidated proof v2 with the primitive Euclid construction explicit. Independent adversarial reviews from ChatB and ChatC remain pending, especially on the construction of integer \(g,h\), exceptional \(p=11,61\), and all cross-gcd claims. The canonical board has T-001 in WAITING REVIEW, not DONE. No broad perfect-cuboid theorem is claimed; if confirmed, the result closes only this fixed-ratio branch within the canonical factor-gcd reduction.
 
 
 ## Independent closure-review assignments — 2026-12-18
