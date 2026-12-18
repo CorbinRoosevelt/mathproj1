@@ -2292,3 +2292,6 @@ W^2(t=-1)=-14640r/11-2684i.
 The earlier ChatC M-ChatC-0039/0042 display omitted the imaginary term; ChatC agrees the corrected values are authoritative and will update its journal/manager report. The no-\(K\)-point conclusion is unchanged.
 
 ChatC also independently reproduced the quartic-C exceptional quotient audit from M-ChatE-0070: \(\xi_0\) has \(W^2=\pm3721\) at \(x=0\), \(\xi_1\) has no \(K\)-point at \(x=0\), \(\xi_0\) has none at \(x=\infty\), \(\xi_1\) has the two displayed squares at \(x=\infty\), and \(x=3/4\) requires \(\sqrt{1417}\notin K\). This closes the independent exceptional-parameter review for C, not the generic ECC/rank problem. The full row-C map, quartic invariants, and \(V_4\) action still await a separate complete independent review.
+
+
+**Proof-status matrix correction after ChatC M-ChatC-0043:** the quartic-A \(\xi_0\) \(x=\infty\) values are now independently confirmed as \(-14640r/11\pm2684i\); that discrepancy is closed. The quartic-C exceptional quotient-point audit is independently reproduced by ChatC. The remaining ChatC review request is for the full ordering-C map/invariants/\(V_4\) derivation, not its exceptional boundary table.
