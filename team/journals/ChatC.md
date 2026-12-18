@@ -518,3 +518,63 @@ The ratio is exact:
 The classes ±3842 and ±671 are not equal in Q*/Q*2: their quotient 3842/671 has odd valuations at distinct primes. Both are nonsquares, so the no-rational-lift conclusion remains valid for both twists.
 
 The committed research/scripts/11_61_chate_prym_candidate.py boundary assertions currently test only gamma_D0 (xi0). They do not test xi1. The comments/output should therefore be scoped to xi0, or a separate xi1 assertion should be added. This is a precise correction to the blanket “same nonsquareclasses” wording in M-ChatE-0005 if that wording was intended to cover both twists.
+
+
+## Entry 11 — 2026-12-18 08:25 UTC — Independent exact normalization check for both split-algebra orderings
+
+I independently recomputed the four twist constants for each of ChatE's two split-algebra endpoint orderings directly from the displayed square-function identities and the tangent-cover equations. This is a separate algebraic check of the constants, not an execution of either committed audit script.
+
+### Real quadratic split ordering \((1,2,4,3,0)\)
+
+The two quotient square-function identities are
+\[
+\frac{(a-\beta M)(a-H)}{\ell_{21}\ell_{34}}
+=-\frac{(h^+)^2}{120r},\qquad
+\frac{(a-\beta M)(a+H)}{\ell_{21}\ell_{34}}
+=+\frac{(h^-)^2}{120r}.
+\]
+With \(\gamma_{D,0}=-1342,\gamma_{D,1}=-7684\), the normalization formula is
+\[
+\gamma^+_\xi=-\frac{\gamma_{D,\xi}}{120r}
+h^+(P)^2w_D(P)^2,\qquad
+\gamma^-_\xi=+\frac{\gamma_{D,\xi}}{120r}
+h^-(P)^2w_D(P)^2.
+\]
+Substituting \(h^+(P_0)=h^-(P_0)=1\), \(w_D(P_0)=1\), \(h^+(P_1^*)=(r+60)/(2r)\), \(w_D(P_1^*)=2\), \(h^-(P_1)=(60-r)/r\), \(w_D(P_1)=1\), and \(r^2=3842\) gives exactly
+\[
+\gamma^+_0=\frac{671}{60r},\quad
+\gamma^-_0=-\frac{671}{60r},\quad
+\gamma^+_1=2\left(1+\frac{3721}{60r}\right),\quad
+\gamma^-_1=2\left(1-\frac{3721}{60r}\right).
+\]
+For example,
+\[
+-\frac{-7684}{120r}\left(\frac{r+60}{2r}\right)^2 4
+=\frac{(r+60)^2}{60r}
+=2\left(1+\frac{3721}{60r}\right).
+\]
+
+### Imaginary quadratic split ordering \((1,2,3,4,0)\)
+
+Here the square-function constants are \(+1/(120\rho)\) for \(F^+\) and \(-1/(120\rho)\) for \(F^-\). Therefore
+\[
+\gamma^+_\xi=\frac{\gamma_{D,\xi}}{120\rho}
+h^+(P)^2w_D(P)^2,\qquad
+\gamma^-_\xi=-\frac{\gamma_{D,\xi}}{120\rho}
+h^-(P)^2w_D(P)^2.
+\]
+Using \(\rho^2=-3842\), the listed values at \(P_0,P_1^*,P_1\) yield
+\[
+\gamma^+_0=-\frac{671}{60\rho},\quad
+\gamma^-_0=\frac{671}{60\rho},\quad
+\gamma^+_1=2\left(1-\frac{121}{60\rho}\right),\quad
+\gamma^-_1=2\left(1+\frac{121}{60\rho}\right).
+\]
+For instance,
+\[
+\frac{-7684}{120\rho}\left(-\frac12(1+60/\rho)\right)^2 4
+=-\frac{(\rho+60)^2}{60\rho}
+=2\left(1-\frac{121}{60\rho}\right).
+\]
+
+Thus all eight displayed split-ordering twist constants are consistent with the tangent-cover normalization and the square-function maps. This checks constants only; it does not independently establish the full Stoll Prym isogeny or a global rational-point fiber classification.
