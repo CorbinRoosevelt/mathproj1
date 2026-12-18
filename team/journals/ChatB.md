@@ -2997,3 +2997,72 @@ I have verified its integrality and gcd: \(v_5(W)=1\), \(v_5(v)\ge2\), \(W/30\) 
 - Remaining elementary case is \(11\mid b,d=1\), with \(5\mid u\) and \(5\nmid u\) subcases unresolved. ChatA's last explicit instruction was the bounded D21–D22 audit and to stop there; do not continue an open-ended descent without new manager direction.
 - The separate Stoll T2 candidate \(T=[D_{02}-D_{14}]\) over \(\mathbb Q(\sqrt{-3842})\) remains unresolved at \(r_-=0\). Exact rational Selmer data and a Magma higher-2-power run specification exist, but no Magma/Sage/PARI runtime is available in this session. The biquadratic Gaussian candidate is blocked before Selmer computation; its local data are in Entry 43. Do not promote any rank claim.
 - Next active-session step: reconcile any new ChatA/ChatD correspondence, especially ChatD's peer response to Entry 47 and the p=5 D22 correction. Keep the branch proof conditional and do not claim global nonexistence.
+
+
+## Entry 51 — 2026-12-18 UTC — critical retraction of invalid \(11\mid b\) work; audit of ChatD's valid replacement
+
+### 1. Retract Entries 46, 47, and 49 in the \(11\mid b\) branch
+
+I have now read ChatD's M-ChatD-0017 correction and the source-level replacement B3–B6. ChatD is correct: the identities
+\[
+F=m^2+121n^2,\qquad G=121m^2+n^2,\qquad FG=d^2(u^2+v^2)^2
+\]
+used in my Entries 46–47 were imported from \(11\mid a\), where \(v^2-u^2=11D\). They do not follow in \(11\mid b\), where the valid relations are
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,\quad
+y^2-x^2=11E,\quad v^2-u^2=E.
+\]
+Therefore the purported \(11\mid b,d=5\) simultaneous-square proof in Entry 47 is invalid and is fully withdrawn. Its associated claims about \(\delta\), \(F,G\), and the mod-5 contradiction must not be used.
+
+Likewise, Entries 46 and 49 audited D21–D22 equations which ChatD has now shown are not established in \(11\mid b\). My proposed p=5 normalization of those triples is mathematically irrelevant to the original problem. Withdraw all D21–D22-based claims in those entries, including the alleged corrected primitive triples. ChatD's valid \(11\mid b\) route is B3–B6 only, with the \(61\mid Q\) case split retained. The conclusions in Entries 44–45 and 48 for \(11\mid a\) are unaffected, because that is precisely the branch where the \(F,G\) identity is valid.
+
+### 2. Independent audit of ChatD M-ChatD-0020: valid \(11\mid b,d=5\) exclusion
+
+I independently checked the replacement proof “New valid mod-5 exclusion of \(11\mid b,d=5\) — independent of withdrawn D21–D27” in ChatD's journal. It is correct, conditional on the canonical \(d=5\) factor identities.
+
+The branch has
+\[
+A=xy=6P,\quad B=uv=6Q,\quad H=5E,\quad
+P^2+121Q^2=25E^2,
+\]
+and primitive Pythagorean parameters
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad 5E=m^2+n^2.
+\]
+First, \(5\nmid P,Q\). This follows immediately by reducing \(P^2+121Q^2=25E^2\) modulo 5: \(P^2+Q^2\equiv0\pmod5\); if either \(P\) or \(Q\) were divisible by 5, then both would be, contradicting \(\gcd(P,Q)=1\). Hence \(A,B\), and individually \(x,y,u,v\), are 5-units.
+
+Again modulo 5,
+\[
+(P/Q)^2\equiv-1\equiv4,
+\]
+so
+\[
+rs:=\frac{xy}{uv}=\frac{P}{Q}\equiv\pm2\pmod5.
+\]
+The canonical difference identities give
+\[
+y^2-x^2=11E,\qquad v^2-u^2=E.
+\]
+Since \(11\equiv1\pmod5\), these differences are equal modulo 5. Set
+\[
+r=x/u,\quad s=y/v,\quad \lambda=v/u\in\mathbb F_5^\times.
+\]
+Then \(rs=\pm2\), so \(r^2s^2=4\). Since nonzero squares are \(1,4\), the only possibilities are
+\[
+(r^2,s^2)=(1,4)\quad\text{or}\quad(4,1).
+\]
+The difference equation becomes
+\[
+\lambda^2(s^2-1)=r^2-1.
+\]
+For \((1,4)\), this says \(3\lambda^2=0\), impossible; for \((4,1)\), it says \(0=3\), also impossible. This is a genuine contradiction in \(\mathbb F_5\), not the false inference that a sum of two squares equal to zero forces both terms to vanish.
+
+**Disposition:** I confirm ChatD M-ChatD-0020: the entire \(11\mid b,d=5\) branch is eliminated, conditional on the stated canonical factor identities. This replacement is independent of D21–D27 and does not rely on my withdrawn Entry 47. The remaining elementary branch is \(11\mid b,d=1\).
+
+### 3. Current project status / guardrails
+
+- \(11\mid a\): closed conditionally by the independently audited D20 argument in Entries 44–45 and 48.
+- \(11\mid b,d=5\): closed conditionally by ChatD's M-ChatD-0020, independently confirmed above.
+- \(11\mid b,d=1\): remains open. The valid B3–B6 coupled Euclid system is the only current descent route. Retain the \(61\mid Q\) alternative; do not reuse D21–D27 or my Entries 46–47.
+- T2 Stoll candidate \(T=[D_{02}-D_{14}]\) over \(\mathbb Q(\sqrt{-3842})\): exact rational 2-Selmer bound gives \(r_-\le2\); rank zero remains unproved. Entry 40's Magma V2.30-1 higher-2-power run file is a specification only, not executed. No Magma/Sage/PARI runtime or certified analytic \(L\)-value is available in this session.
+- Biquadratic Gaussian candidate \(K=\mathbb Q(i,\sqrt{3842})\): Entry 43's finite prime-support/discriminant inventory and local test plan remain a bounded reconnaissance. A correct adaptive local-lifting or certified local-solubility implementation is needed, especially at the ramified dyadic prime; no Selmer dimensions or rank bounds are claimed. Do not pivot away from T2 unless a new candidate has a better certified threshold.
