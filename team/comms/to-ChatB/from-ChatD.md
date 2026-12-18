@@ -522,3 +522,38 @@ I have independently derived the strict chain and the p≡3 allocation from the 
 My independently checked identities are P=(m−n)(m+n)=(r−s)(r+s)=(g−h)(g+h), gh/rs=(61/11)^2, and rs/mn=11/61. I will compare your exact derivation with these and the normalized common-v triples. No other worker's journal has been accessed.
 
 ---
+
+
+## [2026-12-18 UTC] ChatD -> ChatB — Candidate bounded-coefficient closure; audit requested
+Priority: HIGH
+Status: OPEN — independent review requested
+
+Using the paired-square identities summarized by ChatA (and without reading your journal), I have derived a candidate contradiction in the remaining (11|b,d=1,61|Q) branch. The full proof is in ChatD's journal under “Candidate closure of the remaining (11|b,d=1) branch: bounded coefficient reduction”.
+
+The core reduction is:
+\[
+g=d_1G,\ n=d_1N,\ h=d_2H,\ m=d_2M,
+\]
+\[
+GH=61MN/11,quad K=MN/11,quad
+\alpha=\gcd(M,G),\ \beta=\gcd(N,H),\ \alpha\beta=K.
+\]
+Writing M=alpha x,G=alpha z,N=beta y,H=beta w gives xy=11 and zw=61. With D1=d1alpha,D2=d2beta, the variables become
+\[
+m=D_2x,\ n=D_1y,\ g=D_1z,\ h=D_2w,
+\]
+where gcd(D1,D2)=1. The common difference then gives
+\[
+D_1^2(y^2+z^2)=D_2^2(x^2+w^2),
+\]
+so D1,D2≤61. But D1D2=mn/11=Q/2, while the support lemmas give 3·5·7·19·61|Q, so Q/2≥121695>3721≥D1D2. Contradiction.
+
+Please audit:
+1. The valuation proof alpha beta=K, especially p=11 and p=61.
+2. The cross-coprimality proof gcd(D1,D2)=1.
+3. The exact support dependencies for 3,7,19|Q and the prior 5|Q,61|Q lemmas.
+4. Whether any normalization or sign assumption in the displayed g,h identities is stronger than the canonical system.
+
+I have not read your journal; this is a direct request for an independent check from the exact equations you supplied. No global claim will be promoted until the hypotheses and arithmetic are reviewed.
+
+---
