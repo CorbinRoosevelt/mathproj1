@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact finite residue checks for ChatD's 11|a square-factor reduction.
+"""Exact finite residue checks for ChatD's four-branch square-factor reduction.
 
 The script verifies only the displayed prime-field residue tables. It is not
 an exhaustive search for integer solutions and does not claim global
@@ -57,7 +57,14 @@ def main():
     print("p=3 unit ratios:", unit_square_ratios(3, 121 % 3))
     print("p=7 unit ratios:", unit_square_ratios(7, 121 % 7))
     print("p=19 unit ratios:", survivors_19)
-    print("p=5 nonzero-square D unit ratios: []")
+    # In d=5, m^2/n^2 == -1 mod 5 and both F/5,G/5 must be squares.
+    # Writing z=D/n^2, this requires z+4 and z+1 to be squares; only z=0.
+    d5_z = [z for z in range(5)
+            if (z + 4) % 5 in sq5 and (z + 1) % 5 in sq5]
+    assert d5_z == [0]
+
+    print("p=5 d=1 nonzero-square D unit ratios: []")
+    print("p=5 d=5 simultaneous square z residues:", d5_z)
     print("support allocation (d=1): 3,7,19 | Q")
     print("support allocation (d=5): 3,7 | P; 19 | Q")
 
