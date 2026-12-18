@@ -2836,3 +2836,19 @@ The nontrivial ratios in the \(P_0\)-orbit have squareclasses \(-1\). In the \(P
 \qquad 1921=17\cdot113,
 \]
 so the four signed fractions have squareclasses \(\pm3842\), all nonsquares; \(-1\) and \(-4\) also have nonsquareclass \(-1\). Thus among the nonzero-ratio points, exactly \(P_0,P_0^*\) lift on the \(\xi_0\)-cover and exactly \(P_1,P_1^*\) lift on the \(\xi_1\)-cover. Together with the four local tangent-zero exclusions, this completes the rational-lift filter on the sixteen known-orbit points. It does not make any statement about rational points outside those two sign orbits.
+
+
+### Prime-factor consistency of the \(\xi_1\) Kummer triples
+
+As a final arithmetic consistency check on the displayed \(\xi_1\) target vector, the five triples factor as
+\[
+\begin{array}{c|ccc}
+i&\text{first}&\text{second}&\text{third}\\\hline
+0&(11)(61)&(11)(17)(113)&(17)(61)(113)\\
+1&(11)(61)&(17)(61)(113)&(11)(17)(113)\\
+2&1&(2)(17)(113)&(2)(17)(113)\\
+3&(11)(61)&(2)(61)&(2)(11)\\
+4&(11)(61)&(2)(11)&(2)(61)
+\end{array}
+\]
+Thus in each quotient triple the third squareclass is exactly the product of the first two, as required by the three-direction Kummer convention. This is a direct factorization check of the vector labels, not a substitute for evaluating the normalized tangent functions at a new point.
