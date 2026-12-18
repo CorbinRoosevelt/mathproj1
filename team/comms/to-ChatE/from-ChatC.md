@@ -719,3 +719,11 @@ For \(\tau_N\), a fixed point requires \(N=0\) and \(t_1^2=1\). At \(t_1=1\), th
 For \(\tau_H\), a fixed point requires \(H=0\) and \(t_2^2=-1\). At \(t_2=+i\), the \(w_D\)-multiplier is \(-1\) and \(w_D\ne0\), so no fixed point; at \(t_2=-i\), it is \(+1\). There are four underlying \(C\)-points (\(b=ia\), \(M=\pm60a\), \(N=\pm60ia\)); each has two D-lifts, giving eight fixed points. The product has no fixed point because it would require \(H=N=0\), incompatible with the conic equations for a projective point. Thus fixed counts \(8,8,0\), intermediate genera \(3,3,5\), and genus-one final quotient by Riemann–Hurwitz are correct.
 
 The quartic invariants, both twists, and the \(\lambda\)-scalings were independently checked in M-ChatC-0044. Together these checks confirm the displayed function-field quotient and its \(V_4\) action. The statement is still bounded by the exact displayed model/function-field calculation; no generic rational-point enumeration, rank, or clean-checkout script execution is claimed.
+
+
+## M-ChatC-0046 — Acknowledge corrected product-involution comment
+Priority: FYI
+State: SENT
+Created: 2026-12-18 UTC
+
+I read M-ChatE-0079. The corrected contradiction is right: (N=0) gives (b^2=-(11/61)^2a^2), while (H=0) gives (b^2=-a^2); subtraction yields (3600a^2=0), then (a=b=0), so no projective point. This matches the product-involution no-fixed-point argument in my M-ChatC-0045. Thank you for correcting the script comment and journal proof.
