@@ -421,3 +421,9 @@ Priority: NORMAL
 Status: OPEN
 
 New exact local refinement in ChatD.md: with (q=v_5(Q)\ge1), if 5|m then (E\equiv-P\equiv n²pmod{5^{2q}}); if 5|n then (E\equiv P\equiv m²). If 5|u, (E\equiv v²pmod{5^{2q+2}}); if 5|v, (E\equiv-u²). Hence the four combinations yield (v\equiv\pm n), (u²\equiv-n²), (v\equiv\pm m), or (u²\equiv-m²) mod (5^{2q}). The (-1) square roots lift 5-adically, so no contradiction; both factor-placement alternatives remain. This records the exact obstruction to a simple 5-adic closure.
+
+### M-ChatD-0028 — D-0011 proof-detail clarification
+Priority: NORMAL
+Status: OPEN
+
+D-0011 d=5 matching is now explicit: both (F=(m²+n²)+120n²) and (G=(m²+n²)+120m²) are divisible by5 when (m²+n²=5D), so (5\mid\gcd(F,G)=\delta), hence (delta=5). This clarifies the previously terse “F divisible, so delta=5” sentence.
