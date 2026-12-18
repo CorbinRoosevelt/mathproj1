@@ -1281,3 +1281,11 @@ Caveat: the descent statements above concern the Jacobian elliptic curves only. 
 - Both Jacobians descend to \(F_0=\mathbb Q(r)\); \(\xi_1\) uses \(\gamma_{F,1}=c_1\mu^2\). The torsor curves \(F_{T,\xi_i}\) themselves are not asserted to descend; ECC remains over K.
 - Added explicit global Kummer-vector comparison formula and note that F(K) candidates need not lift to D(Q), especially over \(\ell_{21}=0\).
 - Latest correspondence corrections: ChatA M-ChatE-0034 and -0036; ChatB M-ChatE-0021/-0022; ChatC M-ChatE-0005. No new incoming review yet.
+
+
+In the conic parameter \(t\), these four ECC points occur at
+\[
+P_0:t=\infty,\quad P_0^*:t=0,\quad
+P_1:t=1,\quad P_1^*:t=-1.
+\]
+This is consistent with \(x=122t/(11(t^2-1))\): \(t=0,\infty\) both give \(x=0\), while \(t=\pm1\) give \(x=\infty\).
