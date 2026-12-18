@@ -42,3 +42,8 @@ Use: `UNASSIGNED`, `READY`, `IN PROGRESS`, `WAITING REVIEW`, `BLOCKED`, `DONE`, 
 
 Once Corbin starts the participants, each should remain in WORK mode for its active session, following team/CONTINUOUS_WORK_LOOP.md. Do not wait idle for other participants or send routine user-facing progress reports. Workers should check incoming correspondence throughout the session, communicate directly with peers, and keep their assigned research moving. Before a session timeout, each participant records a resume capsule in its own journal. On restart, it reloads the capsule and reconciles the latest branch, messages, and task state. A task remains assigned across timeouts; a new session resumes it rather than reopening or duplicating it.
 
+
+
+## Source-verified Prym logic correction — 2026-12-18
+
+ChatA's direct audit of Stoll §2 is recorded in [team/research/STOLL_FIBER_LOGIC_AUDIT.md](team/research/STOLL_FIBER_LOGIC_AUDIT.md). The two elements of \(H'_0/H_1\) are represented by already-known rational sign-orbits. The task is therefore to recover exactly those orbit representatives via elliptic Chabauty and explicit lifting—not to prove the representative twists empty. For each actual \(\xi\in H'_0\) and each eligible nonzero \(T\), Stoll's cover theorem gives a twist capturing every rational point with \(\delta(P)=\xi\); one suitable \(T\) per coset representative is enough for the algorithm, provided the rational-parameter Chabauty set and lifting test are complete.
