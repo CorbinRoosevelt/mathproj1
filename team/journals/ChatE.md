@@ -37,3 +37,128 @@ Known rational points are \(P_0=(0:1:1:11:61)\) and \(P_1=(1:0:1:61:11)\), each 
 2. Derive the divisor-class and cover equations independently from the diagonal model and tangent-line Kummer functions.
 3. Request focused independent review from ChatB and ChatC once a concrete candidate is written.
 4. Continue while waiting; no rank scan until maps and lift conditions are checked.
+
+
+### Candidate-T-0001 — explicit Case-1 cover, quotient, and Jacobian (RECONSTRUCTED; review pending)
+**Date:** 2026-12-18 01:40 UTC  
+**Evidence status:** RECONSTRUCTED. Exact identities below have been derived; independent review of the divisor-class indexing and morphism is pending. No rank, rational-point classification, or emptiness statement is claimed.
+
+Set \(u_0=a,u_1=b,u_2=H,u_3=M,u_4=N\), and choose
+\[
+(i,j,k,l,m)=(2,1,3,4,0),\qquad T=[D_{21}-D_{34}].
+\]
+The relevant conics are
+\[
+Q_{21}:\ -13831200a^2+3721M^2-121N^2=0,
+\quad Q_{34}:\ a^2+b^2-H^2=0,
+\quad Q_{23}:\ 121a^2+3721b^2-N^2=0.
+\]
+This is Stoll Case 1 (four distinct indices). Stoll §2 identifies the 15 disjoint-pair classes as nonzero elements of \(G=\ker\varphi\); independent confirmation for this exact indexing is pending.
+
+The required conic normalization is
+\[
+a_1M^2=a^2-b_1N^2,\quad
+a_2H^2=a^2-b_2b^2,\quad
+a_3N^2=a^2-b_3b^2,
+\]
+with
+\[
+a_1=\frac{3721}{13831200},\ b_1=-\frac{121}{13831200},\
+a_2=1,\ b_2=-1,\
+a_3=\frac1{121},\ b_3=-\frac{3721}{121}.
+\]
+Therefore
+\[
+K=\mathbb Q(\sqrt{b_1},\sqrt{b_2})
+=\mathbb Q(i,\sqrt{3842}),\quad [K:\mathbb Q]=4,
+\]
+where \(3842=2\cdot17\cdot113\) is squarefree and
+\(\sqrt{b_1}=\alpha=11i/(60\sqrt{3842})\), \(\sqrt{b_2}=i\).
+
+Choose rational tangent points \(R_{21}=(0:-11:61)\in Q_{21}\) and \(R_{34}=(3:4:5)\in Q_{34}\). Their tangent forms, up to rational scaling, are
+\[
+\ell_{21}=40931M+7381N,\qquad \ell_{34}=3a+4b-5H.
+\]
+They give
+\[
+(\ell_{21}\ell_{34})(P_0)=-900482,\qquad
+(\ell_{21}\ell_{34})(P_1)=-5155964.
+\]
+Thus the twists are
+\[
+D_{T,\xi_0}:\ C,\quad -900482\,w^2=\ell_{21}\ell_{34},
+\qquad
+D_{T,\xi_1}:\ C,\quad -5155964\,w^2=\ell_{21}\ell_{34}.
+\]
+The respective known points \(P_0,P_1\) lift with \(w=1\). Both constants are nonzero.
+
+The tangent-line pullbacks have divisor \(2D_{21}\) and \(2D_{34}\); hence
+\[
+\operatorname{div}_C(\ell_{21}\ell_{34})=2D_{21}+2D_{34},
+\quad
+[D_{21}+D_{34}-L]=[D_{21}-D_{34}]=T
+\]
+using \(2D_{34}\sim L\). For nonzero \(T\), the defining function is not a square, while every valuation is even. Thus the normalization of each displayed double-cover model is a connected unramified degree-two cover of \(C\). Twisting by a nonzero constant preserves étaleness.
+
+Stoll's Case-1 genus-one model is
+\[
+F_{T,\xi}:\quad \frac{N^2}{121}=a^2+\frac{3721}{121}b^2,\qquad
+\gamma_\xi w_F^2=(a-\alpha N)(a-i b),
+\]
+where evaluation at the corresponding point gives
+\[
+\gamma_{\xi_0}=-\frac{671}{60\sqrt{3842}},\qquad
+\gamma_{\xi_1}=1-\frac{121i}{60\sqrt{3842}}.
+\]
+The conic is \(Q_{23}\), parametrized by
+\[
+(a:b:N)=(122t:11(t^2-1):671(t^2+1)).
+\]
+The quartic is
+\[
+\gamma_\xi W^2=f(t)=
+\left(122t-\frac{7381i}{60\sqrt{3842}}(t^2+1)\right)
+\left(122t-11i(t^2-1)\right).
+\]
+Its binary-quartic invariants are
+\[
+I=12AE-3BD+C^2=\frac{415513688410}{1921},\quad
+J=72ACE+9BCD-27AD^2-27B^2E-2C^3
+=-\frac{12219396309444536}{1921}.
+\]
+Also \(4I^3-J^2=124940193224494802311187638860384/7088952961\ne0\). With the convention that \(Y^2=f(t)\) has Jacobian \(y^2=x^3-27Ix-27J\), the Jacobian of \(\gamma_\xi W^2=f(t)\) is \(K\)-isomorphic to
+\[
+E_{T,\xi}:\quad y^2=x^3-27I\gamma_\xi^2x-27J\gamma_\xi^3.
+\]
+Stoll's Picard-functoriality statement identifies \(\operatorname{Res}_{K/\mathbb Q}E_{T,\xi}\), up to isogeny, with the Prym of \(D_{T,\xi}\to C\). Its dimension is four since \([K:\mathbb Q]=4\).
+
+The rational-tangent cover model and the special algebraic-tangent Prym model are not related by naive coordinate forgetting. An explicit square-function comparison is as follows. Put \(r=\sqrt{3842}\), \(X=61M\), \(Y=11N\), \(Z=60ra\), and on a dense open set define
+\[
+t_1=\frac{Z}{X-Y},\quad t_2=\frac{a}{H+b},\quad
+h_1=\frac{t_1+i}{t_1},\quad h_2=\frac{t_2-i}{3t_2-1},\quad h=h_1h_2.
+\]
+The conic identities give
+\[
+\frac{a-\alpha N}{40931M+7381N}
+=-\frac{i}{60r\cdot1342}h_1^2,\qquad
+\frac{a-i b}{3a+4b-5H}=-i h_2^2.
+\]
+Consequently
+\[
+\frac{(a-\alpha N)(a-i b)}{\ell_{21}\ell_{34}}
+=-\frac{h^2}{60r\cdot1342}.
+\]
+For \(P=P_0,P_1\), respectively, direct substitution gives
+\[
+\gamma_\xi=-\frac{\gamma_D}{60r\cdot1342}h(P)^2,
+\]
+where \(\gamma_D=-900482,-5155964\), respectively. The induced rational map on the dense open set is
+\[
+(a,b,H,M,N,w_D)\longmapsto
+(a,b,N,\ w_F=(h/h(P))w_D).
+\]
+It extends to the smooth projective models. Generically it has degree four, with the two omitted square-root coordinates \(H,M\). This map and the Prym identification are submitted for independent review.
+
+**Stoll rational-parameter/lifting boundary.** One must determine \(F_{T,\xi}(K)\) points whose conic parameter \(t\) lies in \(\mathbb P^1(\mathbb Q)\); only then test which candidates lift to \(D_{T,\xi}(\mathbb Q)\), and then which lifts project to \(C(\mathbb Q)\). A \(K\)-point on \(F\), or a point with rational \(t\), does not automatically lift to \(D\) or \(C\). The omitted coordinates \(H,M\) impose additional square conditions. No rank bound, Chabauty computation, or fiber classification has yet been done.
+
+**Next work:** obtain independent review of the nonzero \(T\) and explicit map; derive a fully explicit lift test; then audit both twists separately. No rational-point fiber is declared empty.
