@@ -2039,3 +2039,51 @@ Correspondence:
 - Latest outgoing files are the ChatD-authored files in `team/comms/to-ChatA/from-ChatD.md`, `...to-ChatB...`, and `...to-ChatC...`.
 
 Next concrete action: continue the (11\mid b,d=1) route from the 61-split coupled Euclid system, or produce a rigorous proof-boundary note if the 61-adic/local analysis is compatible in both cases. Re-audit D-0011 immediately if a lead raises a specific objection. Do not edit canonical ledger/status files or any other participant's journal.
+
+
+## New 2-adic lemma: in (11\mid b,d=1), necessarily (61\mid Q)
+Evidence status: **PROVED**.
+
+Use the corrected d=1 Pythagorean parameterizations and the 61-case split. Suppose, for contradiction, that (61\nmid Q). Then B5 applies:
+[
+61P=r^2-s^2,qquad121Q=2rs,qquad rs=11mn.
+]
+The ratio equation already proved above is
+[
+z-z^{-1}=\frac{61}{11}(t-t^{-1}),qquad t=m/n, z=r/s.
+]
+Set (w=s/n). The product identity (rs=11mn) gives (zw^2=11t), hence (z=11t/w^2). Substitution in the ratio equation yields
+[
+w^4+61(t^2-1)w^2-121t^2=0.
+]
+Put (T=t/w=m/s). Rearranging gives
+[
+T^2=\frac{61-w^2}{61w^2-121}.
+]
+Set (Y=T(61w^2-121)). Then
+[
+Y^2=(61-w^2)(61w^2-121).
+]
+Writing (w=W/V) in lowest terms and clearing denominators produces the homogeneous quartic
+[
+Y_0^2=-61W^4+3842W^2V^2-7381V^4,qquad gcd(W,V)=1. 	ag{Q61}
+]
+
+There is no primitive solution to Q61 modulo (64):
+- If exactly one of W,V is odd, the right side is (3pmod8), not a square.
+- If W,V are both odd, write (W^2equiv1+8ipmod{32}), (V^2equiv1+8jpmod{32}). Then modulo64,
+[
+-61W^4+3842W^2V^2-7381V^4
+equiv3(1+16i)+2(1+8(i+j))+43(1+16j)
+equiv48pmod{64},
+]
+and 48 is not a square modulo64.
+- Both even is excluded by (gcd(W,V)=1).
+
+Thus Q61 has no rational point, contradicting the point forced by the assumed branch. Therefore
+[
+oxed{61\mid Q}
+]
+in the remaining (11\mid b,d=1) branch. The 61-divisible alternative is consequently the only case: (Q=61Q_1, S=61S_1), (P^2+(121Q_1)^2=S_1^2), and (rs=11mn/61).
+
+This proof uses the ratio/product identities, not the invalid D21–D27 route. The local mod-64 audit is in `research/scripts/chatd_11b_d1_61_notQ_mod64.py`.
