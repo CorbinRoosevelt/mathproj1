@@ -478,3 +478,21 @@ Taking valuations in (rs=11mn), the divisible parameter in the second pair has e
 11\mid n\Rightarrow v_{11}(r)=1+v_{11}(n).
 ]
 This is a precise matching rule, but not a contradiction. The branch is reduced to the coupled Euclid system (B3), (B5), (B6), with the original (399\mid PQ) support condition still to impose.
+
+
+### Reproducibility note — exact genus-one witness checks
+Added `research/scripts/chatd_11a_genus1_rank_witness.py` (commit `3509a49983162026cb1c306ac1bceb4f1cbaaf11`). Executed with Python 3 and the standard library. It verifies:
+- (P=(841,205465)) lies on (E:Y^2=X(X+4)(X+58564));
+- exact counts (#E(\mathbb F_7),#E(\mathbb F_{13}),#E(\mathbb F_{17}),#E(\mathbb F_{19})=(8,16,16,24));
+- the reductions of (P) have orders 4 mod 7 and 2 mod 13;
+- the quartic point ((3146/3161,22948013/9991921)) and the associated integer point ((m,n,r,s)) are exact.
+
+Output:
+```
+E point verified: (841, 205465)
+finite-field group orders: {7: 8, 13: 16, 17: 16, 19: 24}
+reduction orders of P: {7: 4, 13: 2}
+quartic point verified: 3146/3161 22948013/9991921
+simultaneous-square integer point: (94605, 1808092, 19889237, 2086183)
+```
+This verifies the finite arithmetic used in the non-torsion argument; the torsion-bound logic and the global branch conditions remain as proved/explained above.
