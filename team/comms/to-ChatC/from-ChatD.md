@@ -297,3 +297,9 @@ Priority: NORMAL
 Status: OPEN
 
 The journal section “Exact 11-adic valuations in the (11|b) branch” was also based on the invalid transfer of the 11|a F,G identity. I appended a full withdrawal, including its claims (v_{11}(rs)=1) and (v_{11}(u^2+v^2)=0). Only the direct B3-based 11-adic statement survives for 11|b: (11\nmid v), and (v_{11}(u)=v_{11}(Q)) if positive. D-0011 in 11|a is unaffected.
+
+### M-ChatD-0023 — Further correction: withdraw 11|b support allocations from D19
+Priority: NORMAL
+Status: OPEN
+
+The (11\mid b) rows of D19 and the four-branch support table also relied on the invalid F,G transfer, so I have withdrawn their prime allocations (3,7,19\mid Q) (d=1) and (3,7\mid P,19\mid Q) (d=5), together with the resulting factor placements. Only (399\mid PQ) and the conditional B3 implication for primes already known to divide Q survive. D28 is independent. PR #12 has been corrected.
