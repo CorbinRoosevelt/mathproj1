@@ -385,17 +385,7 @@ assert kmul(h1_star, h2_star) == kmul(ratio1_star, hP1)
 assert kscale(2, ratio1_star) == wF1_star
 
 
-print("conics, rational tangent points, and tangent forms: PASS")
-print("twist constants at P0/P1: -900482, -5155964: PASS")
-print("dense-open tangent square-function identities: PASS")
-print("gamma_F normalizations at P0/P1: PASS")
-print("quartic invariants I,J and nonzero discriminant: PASS")
-print("V4 quotient identities: PASS")
-print("quartic-to-Weierstrass coordinate changes for both twists: PASS")
-print("known-orbit rational lifts and P0 normalization boundary: PASS")
-print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
-print("explicit F(K) points from P0*, P1*: PASS")
-print("D-to-F boundary limit checks at P0*, P1*: PASS")
+
 
 
 # Fixed-point multiplier checks for the V4 involutions.
@@ -411,3 +401,17 @@ t2_minus = K(0, -1)
 t2_plus = K(0, 1)
 assert kmul(K(0, -1), kadd(t2_minus, K(3))) == ksub(kscale(3, t2_minus), K(1))
 assert kmul(K(0, -1), kadd(t2_plus, K(3))) == kscale(-1, ksub(kscale(3, t2_plus), K(1)))
+
+
+print("conics, rational tangent points, and tangent forms: PASS")
+print("twist constants at P0/P1: -900482, -5155964: PASS")
+print("dense-open tangent square-function identities: PASS")
+print("gamma_F normalizations at P0/P1: PASS")
+print("quartic invariants I,J and nonzero discriminant: PASS")
+print("V4 quotient identities: PASS")
+print("quartic-to-Weierstrass coordinate changes for both twists: PASS")
+print("known-orbit rational lifts and P0 normalization boundary: PASS")
+print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
+print("explicit F(K) points from P0*, P1*: PASS")
+print("D-to-F boundary limit checks at P0*, P1*: PASS")
+print("V4 fixed-point multiplier checks: PASS")
