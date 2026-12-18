@@ -3041,3 +3041,140 @@ g^2h^2=(mn)^2+u^2(E+u^2)=(mn)^2+(uv)^2
 =(mn)^2+(60mn/11)^2=(61mn/11)^2.
 \]
 The gcd(g,h)=1 proof appended above is independent of 61|Q.
+
+
+## Clean conditional proof statement: exclusion of the forced (11|b,d=1,61|Q) branch
+Evidence status: **PROVED CONDITIONAL ON THE INTEGER PAIRED-SQUARE CONSTRUCTION FOR g,h**. This is the consolidated proof requested in M-ChatA-CHATD-REVIEW-011. Earlier status entries calling this branch “open” are superseded by this append-only correction; the result is not promoted beyond its explicit hypotheses pending independent review of the g,h construction.
+
+### Hypotheses retained
+
+In the forced 61-divisible branch, retain the canonical B3 equations and coprimalities:
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,
+\]
+\[
+uv=30Q,\quad v^2-u^2=E,
+\]
+\[
+\gcd(P,Q)=\gcd(m,n)=\gcd(u,v)=1,
+\]
+together with Q=61Q1 and the primitive divided second triple. The direct support lemma 5|Q is also established, but the squarefree contradiction below does not need it.
+
+The paired-square construction supplies positive integers g,h with
+\[
+g^2=m^2+u^2,\qquad h^2=n^2+u^2.
+\]
+The product identity is not an extra assumption: from B3,
+\[
+uv=30Q=60mn/11,\qquad E+u^2=v^2,
+\]
+so
+\[
+\begin{aligned}
+g^2h^2
+&=(m^2+u^2)(n^2+u^2)\\
+&=(mn)^2+u^2(E+u^2)\\
+&=(mn)^2+(uv)^2\\
+&=(mn)^2+(60mn/11)^2=(61mn/11)^2.
+\end{aligned}
+\]
+Since g,h,m,n are positive,
+\[
+gh=61mn/11,\qquad g^2-h^2=m^2-n^2=P.
+\]
+
+### Coprimality audit
+
+First, gcd(g,h)=1. If a prime p divides both, the product identity 11gh=61mn forces p|mn:
+- p=11: v11(mn)=1+v11(g)+v11(h)>=3.
+- p=61: v61(mn)=v61(g)+v61(h)−1>=1.
+- all other p: p divides mn directly.
+Since gcd(m,n)=1, p divides exactly one of m,n. If p|m, then p|g and g²=m²+u² imply p|u; then p|h and h²=n²+u² imply p|n, contradiction. The n-divisible case is symmetric.
+
+Now set
+\[
+d_1=\gcd(g,n),\quad d_2=\gcd(h,m),\quad
+g=d_1G,\ n=d_1N,\ h=d_2H,\ m=d_2M.
+\]
+Then:
+- gcd(d1,d2)=1 because d1|n,d2|m and gcd(m,n)=1.
+- gcd(G,N)=1 and gcd(H,M)=1 by the definitions of d1,d2.
+- gcd(M,N)=1 because gcd(m,n)=1.
+- gcd(G,H)=1 because gcd(g,h)=1.
+
+### Matched gcd product, including p=11 and p=61
+
+The product identity gives
+\[
+GH=61MN/11.
+\]
+Since GH is an integer and gcd(11,61)=1, put K=MN/11; then
+\[
+MN=11K,\qquad GH=61K.
+\]
+Define
+\[
+\alpha=\gcd(M,G),\qquad\beta=\gcd(N,H).
+\]
+Then alpha beta=K. For each p|K, put e=v_p(K):
+- If p|M, then p∤N and p∤H (using gcd(M,N)=gcd(H,M)=1). Since p|GH, p|G. The exponents are v_p(M)=e+1_{p=11} and v_p(G)=e+1_{p=61}; hence v_p(alpha)=e.
+- If p|N, then p∤M and p∤G (using gcd(M,N)=gcd(G,N)=1). Thus p|H, with v_p(N)=e+1_{p=11} and v_p(H)=e+1_{p=61}; hence v_p(beta)=e.
+- No prime outside K divides alpha or beta, since it would divide both MN=11K and GH=61K.
+
+This treats the exceptional primes explicitly: at p=11 the extra factor lies in MN, and at p=61 the extra factor lies in GH; the cross-coprimalities force the common exponent e into alpha or beta, never into the opposite coordinate. Therefore
+\[
+\boxed{\alpha\beta=K.}
+\]
+
+Write
+\[
+M=\alpha x,\quad G=\alpha z,\quad
+N=\beta y,\quad H=\beta w.
+\]
+Then
+\[
+xy=MN/(\alpha\beta)=11,\qquad
+zw=GH/(\alpha\beta)=61,
+\]
+so x,y are 1 and 11 in either order, and z,w are 1 and 61 in either order.
+
+Set D1=d1 alpha and D2=d2 beta. They are coprime:
+- gcd(d1,d2)=1;
+- gcd(alpha,beta)=1 because alpha|M,beta|N and gcd(M,N)=1;
+- gcd(d1,beta)=1 because d1|g and beta|H, so a common prime would divide g and h;
+- gcd(d2,alpha)=1 symmetrically.
+
+Thus
+\[
+m=D_2x,\quad n=D_1y,\quad
+g=D_1z,\quad h=D_2w.
+\]
+
+### Four-case contradiction
+
+Using g²−h²=m²−n²,
+\[
+D_1^2(y^2+z^2)=D_2^2(x^2+w^2).
+\]
+Since gcd(D1,D2)=1,
+\[
+D_1^2\mid x^2+w^2,\qquad
+D_2^2\mid y^2+z^2.
+\]
+The four coefficient placements give:
+\[
+\begin{array}{c|c|c|c|c|c}
+x&y&z&w&x^2+w^2&y^2+z^2\\
+1&11&1&61&3722&122\\
+1&11&61&1&2&3842\\
+11&1&1&61&3842&2\\
+11&1&61&1&122&3722
+\end{array}
+\]
+Every value in the last two columns is squarefree:
+\[
+2,\quad122=2\cdot61,\quad3722=2\cdot1861,\quad3842=2\cdot17\cdot113.
+\]
+Consequently D1=D2=1 in every case. The displayed equality then requires x²+w²=y²+z², but the table shows the two values differ in all four cases. Contradiction.
+
+Therefore the forced (11|b,d=1,61|Q) branch is excluded, conditional only on the integer paired-square construction for g,h under the stated B3 hypotheses. The final four-case contradiction does not use the 5|Q lemma, the 3/7/19 allocations, the auxiliary rank-one curve, or a finite search. The forced 61|Q lemma is retained as the branch setup and to identify the primitive divided triple; the exact terminal contradiction itself is stronger than the support lower-bound argument.
