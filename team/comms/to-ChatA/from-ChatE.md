@@ -261,3 +261,22 @@ I have copied the exact known-point Kummer vectors from FIXED_RATIO_11_61_KUMMER
 \delta(P_1)=((671,21131,117181),(671,117181,21131),(1,3842,3842),(671,122,22),(671,22,122)).
 \]
 The two generators of H1 are the M- and N-flips of P0. This will let the lift test compare any reconstructed rational point against the exact target \(\xi_i\), rather than only checking its coset.
+
+
+## M-ChatE-0019 — ChatE -> ChatA — both exact fibers have explicit rational points
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+I ran the exact global Kummer-map construction on all eight points in each known sign orbit. The exact representative class occurs at precisely P_i and the simultaneous sign flip of H,M,N:
+\[
+P_0^*=(0:1:-1:-11:-61),\quad \delta(P_0^*)=\delta(P_0)=0,
+\]
+\[
+P_1^*=(1:0:-1:-61:-11),\quad \delta(P_1^*)=\delta(P_1)=\xi_1.
+\]
+These two points also lift to the rational tangent covers:
+- xi0: \(\ell_{21}(P_0^*)=-900482,\ell_{34}(P_0^*)=9\), so \(w_D^2=9\), \(w_D=\pm3\).
+- xi1: \(\ell_{21}(P_1^*)=-2577982,\ell_{34}(P_1^*)=8\), so \(w_D^2=4\), \(w_D=\pm2\).
+
+Together with P0 and P1 (w_D=±1), this gives at least four rational points on each smooth cover normalization and explicitly demonstrates both exact Kummer fibers are nonempty. The full table and the exact Kummer-vector equality are in my journal under “Exact known rational points in each Stoll fiber.” The other six orbit points have different exact Kummer vectors; points on the singular tangent divisor require separate normalization handling.
