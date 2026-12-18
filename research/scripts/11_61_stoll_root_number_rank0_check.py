@@ -80,14 +80,30 @@ assert c4_1 == 267928880599296
 assert c6_1 == -4323277270013927878656
 assert delta_1 == 314111963726799037767302809284771840000
 
+# Check odd-prime reduction types used below.
+for p in (5, 17, 61, 113):
+    assert valuation(c4_0, p) == 0  # multiplicative for E0.
+assert valuation(delta_0, 11) == 8
+assert valuation(c4_0, 11) == 2 and valuation(c6_0, 11) == 3
+assert 3 * valuation(c4_0, 11) - valuation(delta_0, 11) < 0  # potentially multiplicative.
+
+for p in (5, 11, 17, 113):
+    assert valuation(c4_1, p) == 0  # multiplicative for E1.
+assert valuation(delta_1, 61) == 6
+assert valuation(c4_1, 61) == 2 and valuation(c6_1, 61) == 5  # I_0^*.
+
 # E0 at 2: normalized Rizzo/Halberstadt triple (C_Delta,C6,C4)=(6,10,4).
+assert E0[0] % 2 != 0  # minimal at 2.
 c4p_0 = c4_0 // (2**4)
 c6_7_0 = c6_0 // (2**7)
 assert c4p_0 % 4 == 3
 assert (c4p_0 - 4*c6_7_0) % 16 == 11
 w2_0 = +1  # Appendix A.1 row (6, >=7, 4).
 
-# E1 at 2: normalized triple (C_Delta,C6,C4)=(10,6,4).
+# E1 at 2: scale by 2 once; a2/4 is odd, so the model is minimal.
+assert E1[0] % 4 == 0 and E1[1] % 16 == 0
+assert (E1[0] // 4) % 2 == 1
+# Normalized triple (C_Delta,C6,C4)=(10,6,4).
 c6p_1 = c6_1 // (2**12)
 assert c6p_1 % 4 == 1
 w2_1 = +1  # Appendix A.1 row (10,6,4).
