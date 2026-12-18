@@ -164,3 +164,96 @@ This is the clean reduced target after removing the (d=5) case. No contradiction
 
 #### Scope and next step
 The new proved contribution is: (d=5) is impossible; (d=1) is forced; the remaining variables obey the primitive Euclid parametrization (D7) plus the exact 11-adic valuation condition (D6). The route remains open because the 11-adic approximation of (v/u) to one of the four slopes (6/5,-5/6,-6/5,5/6) is compatible with the currently known parity and coprimality conditions. Next investigate whether (D6) can be combined with (uv=60mn), (m\equiv\pm n\pmod{11}), and the two square-difference equations in (D8) to force an impossible valuation or a smaller curve.
+
+
+### 2026-12-17 — The auxiliary hypotenuse forces (1995\mid b)
+Evidence status: **PROVED**, conditional on the established factor-gcd setup and the local support condition (399\mid ab). The (11\mid a) branch remains open.
+
+Continue with (d=1), (A=30P), (B=30Q), and Euclid parameters
+[
+11P=m^2-n^2,quad Q=2mn,quad D=m^2+n^2,
+]
+where (gcd(m,n)=1), (m,n) have opposite parity, and (11\nmid mn). The branch relations also give
+[
+uv=30Q=60mn,qquad v^2-u^2=11D.
+]
+Set (T=u^2+v^2). Then
+[
+egin{aligned}
+T^2
+&=(v^2-u^2)^2+4u^2v^2\
+&=121D^2+14400m^2n^2\
+&=121(m^2+n^2)^2+14400m^2n^2\
+&=(m^2+121n^2)(121m^2+n^2).
+end{aligned}
+]
+Define
+[
+F=m^2+121n^2,qquad G=121m^2+n^2.
+]
+Thus (FG) is an integer square.
+
+#### Lemma 5: both factors (F,G) are themselves squares
+The gcd satisfies
+[
+121F-G=14640n^2,qquad 121G-F=14640m^2.
+]
+Since (gcd(m,n)=1), it follows that (gcd(F,G)\mid14640=2^4\cdot3\cdot5\cdot61). Both (F,G) are odd, so 2 is absent. Also 3 is absent: modulo 3, (F\equiv m^2+n^2), and if this were 0 then (-1) would be a square modulo 3 unless (3\mid m,n), contrary to coprimality. Therefore
+[
+gcd(F,G)\mid305=5\cdot61.
+]
+In particular the gcd is squarefree. Since (FG) is a square, the squarefree parts of (F) and (G) agree; hence
+[
+F=\delta r^2,quad G=\delta s^2,quad
+\delta=\gcd(F,G)\in\{1,5,61,305}.
+]
+
+Now (11\nmid m,n), so (F\equiv m^2\not\equiv0\pmod{11}). Thus (r) is a 11-adic unit and (delta) must be a quadratic residue modulo 11. The residues of 61 and 305 modulo 11 are 6 and 8, both nonsquares. Hence (\delta\in\{1,5}).
+
+But (d=1) implies (5\nmid g_a), and the source factor-gcd lemma says (5\mid g_a\iff5\mid H). Since (H=D), we have (5\nmid D). As (121\equiv1\pmod5),
+[
+F\equiv m^2+n^2=D\not\equiv0\pmod5.
+]
+Therefore (\delta\ne5), and
+[
+oxed{m^2+121n^2=r^2,qquad121m^2+n^2=s^2.} 	ag{D9}
+]
+Both are primitive Pythagorean hypotenuse equations: (gcd(m,11n)=gcd(11m,n)=1).
+
+#### Lemma 6: the support primes are all forced onto (b=Q)
+First, (3\mid mn). Otherwise (m,n) are units modulo 3 and (F\equiv m^2+n^2\equiv2\pmod3), not a square.
+
+Next, (7\mid mn). If (7\nmid mn), let (t=m^2n^{-2}\pmod7\in\{1,2,4}). Since (121\equiv2\pmod7), the two square conditions in (D9) require both (t+2) and (2t+1) to be squares modulo 7. The exhaustive check is
+[
+egin{array}{c|ccc}
+t&1&2&4\hline
+t+2&3&4&6\
+2t+1&3&5&2
+end{array}
+]
+and no column has both entries square modulo 7. Contradiction.
+
+Finally, (19\mid mn). If (19\nmid mn), put (t=m^2n^{-2}\pmod{19}), a nonzero square. Since (121\equiv7\pmod{19}), the two equations (D9) require (t+7) and (7t+1) to be squares. The complete nonzero-square set is
+[
+{1,4,5,6,7,9,11,16,17},
+]
+and the simultaneous survivors are exactly (t=9,17) (their paired values are respectively ((16,7)) and ((5,6))). In either case (t\ne1), so
+[
+P=(m^2-n^2)/11\not\equiv0\pmod{19}.
+]
+Also (Q=2mn\not\equiv0\pmod{19}). Since (a=11P, b=Q), this contradicts the previously proved (19\mid ab). Thus (19\mid mn).
+
+Finally, (5\mid mn). We know (5\nmid D=m^2+n^2). If (5\nmid mn), then (t=m^2n^{-2}\pmod5\in\{1,4}). Since (F\equiv D\pmod5) must be a nonzero square, (t+1) must be a nonzero square. But for (t=1), (t+1=2) is a nonsquare; for (t=4), (t+1=0), contrary to (5\nmid D). Hence (5\mid mn).
+
+Combining the four distinct primes and (gcd(m,n)=1),
+[
+oxed{1995=3\cdot5\cdot7\cdot19\mid mn.}
+]
+As (Q=2mn) and (b=Q), this proves the sharper allocation
+[
+oxed{1995\mid b=Q.} 	ag{D10}
+]
+Thus in the (11\mid a) branch, all four primes (3,5,7,19) are forced onto the other primitive Pythagorean leg (b), not merely somewhere in (ab).
+
+#### What this does and does not close
+The new square factorization (D9) and support allocation (D10) are proved. They do not yet contradict (gcd(a,b)=1): (a=11P) and (b=Q) can be coprime while (1995\mid Q). Each of (3,5,7,19) divides exactly one of (m,n); at least two divide the same parameter, but this is not yet an infinite descent. Next attempt to combine the two primitive Pythagorean equations (D9) with (m\equiv\pm n\pmod{11}) and the exact linear-form valuation (D6).
