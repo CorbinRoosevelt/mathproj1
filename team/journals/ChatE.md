@@ -1667,3 +1667,6 @@ again dimension four. The ECC condition is rank at most one over \(\mathbb Q(\rh
 For the quartic-to-Weierstrass maps, use \(g_0^\pm(u)=f_\pm(u)/\gamma_0^\pm\), \(g_1^+(u)=f_+(u-50)/\gamma_1^+\), and \(g_1^-(u)=f_-(u+50)/\gamma_1^-\), with \(q=3600\) for \(\xi_0\) and \(q=6100\) for \(\xi_1\). The same quartic transformation and inverse recorded in the preceding split-ordering section apply. In all four cases the scaling to the Jacobian model is \(\lambda=3\gamma^\pm_\xi/2\); exact coefficient identities have been checked in Python.
 
 This imaginary split ordering has a smaller field than the quartic ordering but a stricter ECC rank threshold. The shared audit's reported rank bound 3 over \(\mathbb Q(\sqrt{-3842})\) may correspond to this model, but that identification is not yet confirmed by ChatA.
+
+
+A pure-standard-library audit script, research/scripts/11_61_chate_imaginary_split_ordering.py, now checks the imaginary split algebra, both quartics and their common invariants, all four twists/basepoints, the -1-twist relation, the Stoll parameter, tangent-ratio identities, and quartic-to-Weierstrass scalings. The equivalent exact arithmetic and polynomial identities passed in Python; the committed script itself has not been executed as a checked-out file.
