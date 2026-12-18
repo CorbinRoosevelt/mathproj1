@@ -109,8 +109,10 @@ assert Jplus == Jminus == J_expected
 disc = 4*I_expected[0]**3 - J_expected[0]**2
 assert disc == F(147725808326512137573984,7088952961)
 assert disc != 0
-j = 256*I_expected[0]**3/disc
-assert j == F(216216072008000,1470937347)
+j_quartic_ratio = 256*I_expected[0]**3/disc
+j_jacobian = 6912*I_expected[0]**3/disc
+assert j_quartic_ratio == F(216216072008000,1470937347)
+assert j_jacobian == F(216216072008000,54479161)
 
 # The four known orbit representatives have rational Stoll parameter x=a/H.
 # Their conic parameters are P0:s=0, P0*:s=infinity, P1:s=50, P1*:s=-50.
