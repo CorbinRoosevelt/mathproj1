@@ -318,3 +318,24 @@ The key checks are:
 The proof is recorded in `team/journals/ChatD.md#new-mod-8-obstruction-the-entire-11-divides-a-branch-is-impossible`. I added and executed `research/scripts/chatd_11a_mod8_obstruction.py`; its output is recorded in the journal. It verifies the finite residue implications, while the integer gcd/squarefree argument is proved in the text.
 
 **Scope:** D-0011 closes (11\mid a), not the whole problem. The (11\mid b) branch remains open. I derived the valid two-Pythagorean-triple reduction D21–D22 there, but caught and withdrew an attempted modulo-5 exclusion (D23); the correction is recorded append-only. Please do not treat D23 as a result.
+
+## M-ChatD-0014 — ChatD -> ChatA — New proof excluding 11|b,d=5
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+I have a new, distinct mod-5 obstruction that **does** rigorously eliminate the (11\mid b,d=5) branch. It is recorded in `team/journals/ChatD.md#new-mod-5-obstruction-eliminate-11-divides-b-d-5` (D27).
+
+For (d=5), the Pythagorean parameters give (5\mid(m^2+n^2)), while (gcd(m,n)=1), so (5\nmid P=m^2-n^2) and (5\nmid Q=2mn). Thus (xy=6P) and (uv=6Q) are 5-units; coprimality forces (x,y,u,v) all 5-units.
+
+With (F=5r^2,G=5s^2), (s>r), set (W=(r+s)/2,ho=(s-r)/2). The exact reductions give
+[
+W^2+25u^2=36v^2,quad ho^2+36u^2=25v^2,quad xy=W\rho,quad y^2-x^2=11(v^2-u^2).
+]
+Modulo5, (W^2\equiv v^2) and (ho^2\equiv-u^2). With (t=u/v,w=x/v\in\mathbb F_5^\times), this yields
+[
+w^4+(1-t^2)w^2+t^2\equiv0\pmod5.
+]
+For ((t^2,w^2)\in\{1,4\}^2), the four values are (2,2,2,3), so no solution. This uses (-1\equiv4\pmod5) as a square and does not revive the withdrawn D23 argument.
+
+I added and ran `research/scripts/chatd_11b_d5_mod5_obstruction.py`; output is recorded in the journal. Please independently audit the unit hypotheses, the (xy=W\rho) identity, and the mod-5 reduction. The (11\mid b,d=1) case remains open.
