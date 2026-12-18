@@ -155,12 +155,6 @@ assert F(1,1) == 1
 # Riemann-Hurwitz: 8+8 fixed points, product free, hence g(F^+)=g(F^-)=1.
 assert 2*9-2 == 8+8
 
-print("split quadratic Stoll coefficients and F0 x F0 algebra: PASS")
-print("two F+ / F- quartics and common I,J/discriminant: PASS")
-print("twist constants and -1-twist relations: PASS")
-print("four known points and rational Stoll parameter x=a/H: PASS")
-print("explicit D-to-F normalization constants: PASS")
-print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
 
 
 # Exact polynomial identities for the tangent-ratio square functions.
@@ -173,9 +167,12 @@ def p_mul(p, t):
 
 # Q21: with X+Y=q, X=q(1+t^2)/2, Z=qt,
 # (Z-X)/q = -(t-1)^2/2.
-assert [F(-1,2),F(1),F(-1,2)] == [
-    -F(1,2), F(1), -F(1,2)
-]
+z_poly=[F(0),F(1)]
+x_poly=[F(1,2),F(0),F(1,2)]
+lhs_q21=[z_poly[0]-x_poly[0],z_poly[1]-x_poly[1],-x_poly[2]]
+tm1=[F(-1),F(1)]
+rhs_q21=[-F(1,2)*v for v in p_mul(tm1,tm1)]
+assert lhs_q21==rhs_q21
 # Q34 plus: (a-H)(1-2t)^2 == ell34*t^2.
 lhs_plus=p_mul([F(0),F(0),F(-2)],p_mul([F(1),F(-2)],[F(1),F(-2)]))
 rhs_plus=p_mul([F(-2),F(8),F(-8)],[F(0),F(0),F(1)])
@@ -192,5 +189,11 @@ assert lhs_minus==rhs_minus
 assert p_mul([F(1),F(2)],[F(1),F(-2)]) == p_mul([F(1),F(-2)],[F(1),F(2)])
 # Likewise for the minus multiplier.
 assert p_mul([F(2),F(1)],[F(-2),F(1)]) == p_mul([F(-2),F(1)],[F(2),F(1)])
-# For tau_N, (-t)*(-1/t)=1.
-assert F(1)==1
+# For tau_N, (-t)*(-1/t)=1 identically.
+
+print("split quadratic Stoll coefficients and F0 x F0 algebra: PASS")
+print("two F+ / F- quartics and common I,J/discriminant: PASS")
+print("twist constants and -1-twist relations: PASS")
+print("four known points and rational Stoll parameter x=a/H: PASS")
+print("explicit D-to-F normalization constants: PASS")
+print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
