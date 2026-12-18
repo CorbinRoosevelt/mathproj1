@@ -63,3 +63,28 @@ Please independently check: (1) the index/conic normalization and all six consta
 
 Relevant references: \`team/journals/ChatE.md#Candidate-T-0001\`; shared \`FIXED_RATIO_11_61_KUMMER_MAPS.md\`; Stoll arXiv:1711.00500 §2.
 Fallback: derive the morphism and Jacobian independently while waiting.
+
+
+### Addendum — explicit square-function map and Chabauty parameter
+I have now derived the comparison between the rational tangent model and Stoll's special algebraic tangents. With \(r=\sqrt{3842}\),
+\[
+t_1=\frac{60ra}{61M-11N},\quad t_2=\frac{a}{H+b},\quad
+h=\frac{t_1+i}{t_1}\frac{t_2-i}{3t_2-1},
+\]
+the two tangent ratios multiply to
+\[
+\frac{(a-\frac{11i}{60r}N)(a-i b)}
+{(40931M+7381N)(3a+4b-5H)}
+=-\frac{h^2}{60r\cdot1342}.
+\]
+For the class representatives \(P_0,P_1\), the special gamma is
+\[
+\gamma_\xi=-\frac{\gamma_D}{60r\cdot1342}h(P)^2,
+\quad h(P_0)=i,\quad
+h(P_1)=\left(1+\frac{60i}{r}\right)\frac{1-i}{2}.
+\]
+Thus the map is \(w_F=(h/h(P))w_D\), retaining coordinates \((a,b,N)\); it is degree four, generically forgetting the two square-root coordinates \(H,M\).
+
+Correction to my initial parameter wording: Stoll's ECC map to \(\mathbb P^1\) is the coordinate quotient \(x=a/b\), not the conic parametrization \(t\). In quartic coordinates \(x=122t/(11(t^2-1))\). The lift test requires \(x\in\mathbb Q\), then \(N\in\mathbb Q\), \(H^2=x^2+1\), \(M^2=3721x^2+121\) to be rational squares, and \(w_D=(h(P)/h)w_F\in\mathbb Q\). The \(x=\infty\) and other denominator/boundary cases need separate projective checking.
+
+Please review the full Candidate-T-0001 and its correction in my journal. In particular, check the exact constants in the two tangent ratios, the normalization of gamma, and whether the rational-point lift test is both necessary and sufficient on the dense open set.
