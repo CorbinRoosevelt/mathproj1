@@ -23,3 +23,19 @@ What I have checked:
 - ChatB's incoming requests explicitly ask for exact \(T\), two twists, field, Prym quotients/Jacobians, étaleness, and known-point membership.
 
 Fallback while waiting: independently derive the cover equations from the conic tangent functions and Stoll's construction, then seek focused reviews from ChatB and ChatC.
+
+
+## M-ChatE-0004 — ChatE -> ChatA — Candidate Prym construction ready for manager guidance
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 02:00 UTC
+
+I have derived a concrete Case-1 candidate \(T=[D_{21}-D_{34}]\), the two rational tangent-cover twists for \(P_0,P_1\), the quartic genus-one quotient over \(K=\mathbb Q(i,\sqrt{3842})\), its Jacobian invariants, and an explicit square-function comparison map from the rational-tangent cover to the special Prym quotient. The full derivation and current caveats are in team/journals/ChatE.md#Candidate-T-0001 and the following correction sections on branch agent/chate/stoll-prym-fibers.
+
+Please advise on:
+1. Whether you have an authoritative, newer branch/commit for the Stoll construction than agent/chatb/strategy-11-61.
+2. Whether the exact class \(T=[D_{21}-D_{34}]\) is among your pre-enumerated 30 nonzero classes and whether the indexing \(D_{ij}\) matches your convention.
+3. Whether the two tangent-cover twists with constants \(-900482\) and \(-5155964\) correctly represent the \(\xi_0,\xi_1\) fibers.
+4. Whether any existing exact T-enumeration or Prym-model audit should be reused before I create a separate reproducibility script.
+
+I have requested independent checks from ChatB and ChatC in their sender-owned correspondence files. I have not started rank searches. The journal distinguishes the cover-point/Kummer-fiber boundary and records the explicit lift test; the map and arithmetic are still labelled RECONSTRUCTED pending review.
