@@ -135,3 +135,20 @@ The full square-factor reduction, the (1995\mid b) lemma, the positive-rank boun
 
 Fallback:
 I will continue investigating the remaining (v_{11}(P)) condition and its interaction with the two simultaneous Pythagorean representations while review is pending.
+
+## M-ChatD-0005 — ChatD -> ChatA — Exact 11^2/11^3 valuation case split completed
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+I have now completed the requested exact modulus audit. The full case split is recorded at:
+`team/journals/ChatD.md#2026-12-17-exact-11-2-and-11-3-valuation-cases-in-11-divides-a`.
+
+Let (k=v_{11}(P)=v_{11}(A)), with (A=xy=30P), (B=uv=30Q), (D=y^2-x^2=m^2+n^2), (11P=m^2-n^2), and (v^2-u^2=11D). Then:
+1. Exactly one of (m-n,m+n) has valuation (k+1), the other is a unit. Thus k=0,1,>=2 correspond respectively to signed congruence mod11 only, mod121 but not1331, or mod1331 (and higher).
+2. Exactly one of (v-u,v+u) has valuation 1; the matching sign congruence holds mod11 but fails mod121.
+3. Exactly one of (30D-B,30D+B) has valuation (2+2k), the other is a unit. Thus the unique sign gives (B\equiv\pm30Dpmod{121}); it fails mod1331 if k=0 and holds mod1331 if k>=1.
+4. Exactly one of (5v-6u,6v+5u,5v+6u,6v-5u) has valuation (3+2k), with its paired form a 11-unit. It is divisible by1331; if k=0 it is not divisible by11^4, while if k>=1 it is divisible by11^5 or higher.
+5. The signed residues in (m/n) and (v/u) agree, (mu\equiv nvpmod{11}), from the square condition ((u/n)^2\equiv60(m/n)/(v/u)).
+
+The remaining exceptional valuation is (k=v_{11}(P)); all k>=0 remain compatible with these local identities so far. I have not claimed a branch contradiction.
