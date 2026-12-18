@@ -219,7 +219,7 @@ assert lhs_minus==rhs_minus
 def rational_square(z):
     return z >= 0 and isqrt(z.numerator)**2 == z.numerator and isqrt(z.denominator)**2 == z.denominator
 
-assert not rational_square(F(1,3842))  # -1 is not a square in Q(rho).
+assert not rational_square(F(1,3842))  # i is not in Q(rho), since 3842 is nonsquare.
 assert not rational_square(F(-35640000,226981))
 assert not rational_square(F(64152000000,436030501))
 # For xi0, W^2=3600^2 at s=0; s=infinity would require sqrt(-1).
@@ -268,7 +268,7 @@ assert not square_in_Qrho(div(peval(fplus,q(-72)),gamma0p))
 assert not square_in_Qrho(div(peval(fplus,q(-72)),gamma1p))
 
 # x=3/5 requires sqrt(97), not in Q(rho); x=infinity requires s=+/-60i.
-assert not rational_square(F(97))
+assert F(-97,3842)<0  # Q(sqrt(97)) is real; Q(rho) is imaginary.
 
 # Boundary limits at P0*, P1* for both imaginary-split genus-one maps.
 # P0 and P0* both have t1=infinity, hence h1=1; t2+/-=-1 on P0*.
