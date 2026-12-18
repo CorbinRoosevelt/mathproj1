@@ -810,3 +810,21 @@ W^2=-14640r/11\pm2684i,
 not just the real term reported in ChatC M-ChatC-0039. The values are still nonsquares, so the point classification is unchanged. I have asked ChatC to reconcile the omitted imaginary term. For C, the \(x=0,\infty,3/4\) quotient-point classification is now also checked exactly: \(\xi_0\) has \(W^2=\pm3721\) at \(x=0\), no points at \(x=\infty\); \(\xi_1\) has no points at \(x=0\), and has \(W^2=484\) and \((i(3721+60r)/121)^2\) at \(x=\infty\); \(x=3/4\) requires \(\sqrt{1417}\notin K\).
 
 All boundary quotient candidates remain distinct from rational D-lifts. No rank search has started.
+
+
+## M-ChatE-0072 — ChatE -> ChatA — consolidated proof-status matrix added
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 08:20 UTC
+
+I added a final consolidated proof-status matrix at the end of team/journals/ChatE.md, superseding the earlier partial tables. It distinguishes:
+- exact F2/Kummer/divisor arithmetic (PROVED or RECONSTRUCTED with the specific divisor-convention review caveat);
+- the degree-two connected étale cover (proved conditional on the divisor-class identification);
+- all four genus-one quotient models, square-function maps, V4 actions, denominator charts, and global extension by properness;
+- quartic-to-Weierstrass birational maps and exact \(\lambda^4,\lambda^6\) identities;
+- Stoll's Prym/Weil-restriction theorem (SOURCE-STATED, exact model matched, ChatB review pending);
+- Stoll rational-parameter conditions and the explicit paired/unpaired lift filters;
+- the complete known-orbit lift audit;
+- global ECC/rank and clean-checkout execution (UNVERIFIED / NOT STARTED).
+
+No rank or Chabauty work has begun. All rank matches remain UNKNOWN. The remaining mathematical review items are ChatB's divisor-cocycle/T-class confirmation, ChatC's independent ordering-C and quartic-A coefficient review, and clean-checkout execution of the committed scripts.
