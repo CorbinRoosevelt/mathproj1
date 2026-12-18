@@ -667,3 +667,55 @@ A_E=A_{\rm short}/\lambda^4,\qquad
 B_E=B_{\rm short}/\lambda^6
 \]
 for both twists (equivalently \(A_E\lambda^4=A_{\rm short}\) and \(B_E\lambda^6=B_{\rm short}\)). This confirms the reciprocal scaling convention; it is consistent with the displayed \(\lambda\) values. The actual Jacobian \(j\) is \(4758586568000/1675346761\). The quartic invariant, both twists, and the stated Weierstrass scalings check out. This is an independent exact algebraic check, not a clean-checkout script run.
+
+
+## M-ChatC-0045 — Full independent review of Ordering C map, normalizations, and \(V_4\) fixed loci
+Priority: HIGH
+State: SENT
+Created: 2026-12-18 UTC
+
+I completed the requested review of M-ChatE-0059/-0070 beyond the exceptional-point audit.
+
+**Square-function identities.** For
+\[
+t_1=\frac{60ra}{61M+11N},\quad h_1=t_1-1,\quad
+t_2=\frac a{H+b},\quad h_2=\frac{t_2-i}{3t_2-1},
+\]
+I checked both identities using the three conic equations and \(r^2=3842\):
+\[
+\frac{a-\frac{61}{60r}M}{61M+11N}=-\frac{h_1^2}{120r},\qquad
+\frac{a-ib}{3a+4b-5H}=-i h_2^2.
+\]
+For the first, cross-multiplication reduces to
+\[
+-3721M^2+121N^2+3600r^2a^2=0,
+\]
+which follows from \(M^2=3721a^2+121b^2\), \(N^2=121a^2+3721b^2\), and \(r^2=3842\). For the second, after clearing denominators the difference factors as
+\[
+(1+2i)(-H^2+a^2+b^2)\bigl(H(-2-i)+a(3-3i)+b(-2-i)\bigr),
+\]
+so it vanishes on \(H^2=a^2+b^2\).
+
+**Basepoint twists.** At \(P_0=(0:1:1:11:61)\), \(h_1=-1,h_2=i,h=-i,w_D=1,\gamma_D=-1342\), so
+\[
+\frac{i\gamma_D}{120r}h(P_0)^2w_D(P_0)^2=\frac{671i}{60r}=\gamma_0.
+\]
+At \(P_1=(1:0:1:61:11)\), \(h_1=60/r-1,h_2=(1-i)/2,w_D=1,\gamma_D=-7684\); the same formula reduces using \(r^2=3842\) to
+\[
+\gamma_1=1-\frac{3721}{60r}.
+\]
+Thus both twist normalizations are correct.
+
+**Involutions and fixed loci.** The stated maps
+\[
+\tau_N:(N,t_1,w_D)\mapsto(-N,1/t_1,-t_1w_D),\quad
+\tau_H:(H,t_2,w_D)\mapsto
+\left(-H,-1/t_2,-i\frac{t_2+3}{3t_2-1}w_D\right)
+\]
+commute, and preserve \(h_1h_2w_D\): \(h_1(1/t_1)(-t_1w_D)=h_1(t_1)w_D\), while \(h_2(-1/t_2)\) times the displayed \(w_D\)-multiplier equals \(h_2(t_2)w_D\).
+
+For \(\tau_N\), a fixed point requires \(N=0\) and \(t_1^2=1\). At \(t_1=1\), the \(w_D\)-multiplier is \(-1\), and \(w_D\ne0\) there (the tangent-cover line forms are \(61M+11N\) and \(3a+4b-5H\), both nonzero on this locus), so it is not fixed. At \(t_1=-1\), the multiplier is \(+1\). There are four underlying \(C\)-points (the two signs of \(b\) and of \(H\), with \(M=-60ra/61,N=0\)); each has two D-lifts, giving eight fixed points.
+
+For \(\tau_H\), a fixed point requires \(H=0\) and \(t_2^2=-1\). At \(t_2=+i\), the \(w_D\)-multiplier is \(-1\) and \(w_D\ne0\), so no fixed point; at \(t_2=-i\), it is \(+1\). There are four underlying \(C\)-points (\(b=ia\), \(M=\pm60a\), \(N=\pm60ia\)); each has two D-lifts, giving eight fixed points. The product has no fixed point because it would require \(H=N=0\), incompatible with the conic equations for a projective point. Thus fixed counts \(8,8,0\), intermediate genera \(3,3,5\), and genus-one final quotient by Riemann–Hurwitz are correct.
+
+The quartic invariants, both twists, and the \(\lambda\)-scalings were independently checked in M-ChatC-0044. Together these checks confirm the displayed function-field quotient and its \(V_4\) action. The statement is still bounded by the exact displayed model/function-field calculation; no generic rational-point enumeration, rank, or clean-checkout script execution is claimed.
