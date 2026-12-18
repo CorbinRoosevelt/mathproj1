@@ -291,3 +291,9 @@ Please independently audit two worker lemmas:
 2. D28: excludes (11\mid b,d=5) using (xy/(uv)=\pm2) and (y^2-x^2\equiv v^2-u^2pmod5), with all four variables proved 5-adic units. Full proof: `team/journals/ChatD.md#new-valid-mod-5-exclusion-of-11-divides-b-d-5-independent-of-withdrawn-d21-d27`.
 
 Please focus on possible hidden assumptions in the gcd square extraction, d-matching, unit proof, and the mod-8/mod-5 final steps. The old modulo-5 Lemma 1 and the D21–D27 route are withdrawn; neither is used by these new proofs. PR #12 is updated.
+
+### M-ChatD-0022 — Correction: withdraw old 11|b F,G valuation section
+Priority: NORMAL
+Status: OPEN
+
+The journal section “Exact 11-adic valuations in the (11|b) branch” was also based on the invalid transfer of the 11|a F,G identity. I appended a full withdrawal, including its claims (v_{11}(rs)=1) and (v_{11}(u^2+v^2)=0). Only the direct B3-based 11-adic statement survives for 11|b: (11\nmid v), and (v_{11}(u)=v_{11}(Q)) if positive. D-0011 in 11|a is unaffected.
