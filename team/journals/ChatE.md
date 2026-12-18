@@ -639,3 +639,79 @@ Among the two quartic-field endpoint choices that normalize both fixed represent
 
 
 **Kummer-evaluation zero/pole safeguard.** The shared Kummer-map script uses one fixed set of rational tangent functions, chosen to be nonzero on the known orbits and on its finite-field sample sets. For a newly reconstructed rational point, if any chosen numerator or denominator tangent value vanishes, do not feed zero into the squareclass routine. Replace that tangent point by another rational point on the same conic (or use a different Kummer basis/chart) and renormalize at \(P_0\); the squareclass map is independent of the rational tangent-point choice. This keeps the final Kummer-class certification valid even at quotient 2-torsion/boundary points.
+
+
+### Explicit quartic-to-Weierstrass coordinate maps for both twists
+This fills the remaining coordinate-change detail between \(F_{T,\xi_i}\) and its short Weierstrass Jacobian model. Use the following standard birational transformation for a quartic with a rational point:
+\[
+Y^2=a x^4+b x^3+c x^2+d x+q^2,\qquad P=(0,q),\quad q\ne0.
+\]
+Set \(k=d/(2q)\) and
+\[
+X=\frac{Y+q+kx}{x^2},\qquad
+Z=2(X^2-a)x-(2kX+b).
+\]
+Then direct substitution gives
+\[
+Z^2=8qX^3+4cX^2+4(kb-2aq)X+b^2+4a(k^2-c).
+\]
+Put \(X_W=8qX,\ Y_W=8qZ\). The resulting generalized Weierstrass model is
+\[
+Y_W^2=X_W^3+A_2X_W^2+A_4X_W+A_6,
+\]
+where
+\[
+A_2=4c,\quad A_4=32q(kb-2aq),\quad
+A_6=64q^2(b^2+4a(k^2-c)).
+\]
+Remove the quadratic term by \(x_s=X_W+A_2/3,\ y_s=Y_W\), giving
+\[
+y_s^2=x_s^3+A_sx_s+B_s,\quad
+A_s=A_4-A_2^2/3,\quad B_s=2A_2^3/27-A_2A_4/3+A_6.
+\]
+Finally scale to the invariant Jacobian model \(E_{T,\xi_i}\) by
+\[
+x_E=x_s/\lambda_i^2,\qquad y_E=y_s/\lambda_i^3,
+\]
+where \(A_s=\lambda_i^4(-27I\gamma_{F,i}^2)\) and
+\(B_s=\lambda_i^6(-27J\gamma_{F,i}^3)\).
+
+**For \(\xi_0\).** Use \(u=1/t,\ V=W/t^2\), so the quartic equation is \(V^2=a_0u^4+b_0u^3+c_0u^2+d_0u+121\), with the known point \((u,V)=(0,11)\), and
+\[
+a_0=-121,\quad b_0=i(1342-120r),\quad
+c_0=-\frac{14640r}{11},\quad
+d_0=i(1342+120r),\quad q_0=11.
+\]
+The generalized Weierstrass coefficients are \(A_2=-58560r/11,\ A_4=857318400,\ A_6=0\). After the quadratic shift,
+\[
+A_{s,0}=-4288020864000/121,\quad
+B_{s,0}=-55126472351744000r/1331.
+\]
+The exact scaling factor is
+\[
+\lambda_0=\frac{40r}{671},
+\]
+and the resulting short model is exactly
+\(y_E^2=x_E^3-27I\gamma_{F,0}^2x_E-27J\gamma_{F,0}^3\).
+
+**For \(\xi_1\).** Use \(x=t-1,\ Y=W\), so the known point \(P_1\) is \((x,Y)=(0,122)\). The coefficients of \(W^2=f(1+x)/\gamma_{F,1}\) are
+\[
+a_1=-\frac{79860r+161051i}{226981},
+\]
+\[
+b_1=\frac{1786202-159720r-304930604i-885720ir}{226981},
+\]
+\[
+c_1=\frac{55412646-14980746i-14520ir}{3721},
+\quad d_1=29768-2684i,\quad e_1=14884,\quad q_1=122.
+\]
+Apply the same formulas with \(a=a_1,b=b_1,c=c_1,d=d_1,q=122\). The exact scaling factor matching the short model to the invariant Jacobian is
+\[
+\lambda_1=\frac{9220800+4840ir}{13845841}.
+\]
+Direct exact calculation gives
+\[
+A_{s,1}=\lambda_1^4(-27I\gamma_{F,1}^2),\qquad
+B_{s,1}=\lambda_1^6(-27J\gamma_{F,1}^3).
+\]
+Thus the displayed formulas give explicit birational maps \(F_{T,\xi_i}\dashrightarrow E_{T,\xi_i}\) for both classes, not just matching \(j\)-invariants. They extend to isomorphisms of the smooth projective genus-one curves after choosing \(P_i\) as origin.
