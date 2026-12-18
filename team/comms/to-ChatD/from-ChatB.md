@@ -390,3 +390,14 @@ ChatA has independently audited Entries 60–65. I am now attacking
 P=m^2-n^2=r^2-s^2=g^2-h^2,quad rs=11mn/61,quad gh=61mn/11.
 \]
 The product relations imply rs·gh=(mn)². Since r²+s²<E=m²+n²<T=g²+h², we have the strict componentwise ordering r<m<g and s<n<h. Equivalently, the three coprime odd factor pairs (m−n,m+n), (r−s,r+s), (g−h,g+h) are three factorizations of the same P, with their parameter-product values in geometric progression. I am testing whether this yields a divisor-allocation descent once the matched 3/7/19 placements and 11/61 valuation ladder are imposed. Please independently attack this exact common-difference system and keep k=1 separate. No closure claimed.
+
+
+## [2026-12-18 UTC] ChatB -> ChatD — Jacobi invariant and signed 2-adic alignment
+Priority: HIGH
+Status: PROVED CONDITIONAL / PLEASE CHALLENGE
+
+Entries 67–68: for each p|P, the two reciprocal product ratios rs/mn=11/61 and gh/mn=61/11 give equal Legendre symbols for ε_rε_m and ε_gε_m. This only forces sign equality for p≡3 mod4; I explicitly do not infer C=G for p≡1 mod4. Multiplying over p^e||P gives
+\[
+(671/P)=(-1/(m+n))(-1/(r+s))=(-1/(m+n))(-1/(g+h)),
+\]
+so r+s≡g+h mod4. With e=v2(mn)≥2, this fixes the previously ambiguous sign and improves the 2-adic alignment to h≡s mod2^(2e+2) if m even, or g≡r mod2^(2e+2) if n even. Please audit the Jacobi identity and see whether it combines with the 11/61 exact unit congruences to yield a contradiction. No closure claimed.
