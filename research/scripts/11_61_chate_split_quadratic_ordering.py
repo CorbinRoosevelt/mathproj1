@@ -192,12 +192,6 @@ assert p_mul([F(1),F(2)],[F(1),F(-2)]) == p_mul([F(1),F(-2)],[F(1),F(2)])
 assert p_mul([F(2),F(1)],[F(-2),F(1)]) == p_mul([F(-2),F(1)],[F(2),F(1)])
 # For tau_N, (-t)*(-1/t)=1 identically.
 
-print("split quadratic Stoll coefficients and F0 x F0 algebra: PASS")
-print("two F+ / F- quartics and common I,J/discriminant: PASS")
-print("twist constants and -1-twist relations: PASS")
-print("four known points and rational Stoll parameter x=a/H: PASS")
-print("explicit D-to-F normalization constants: PASS")
-print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
 
 
 def shift_poly(p, shift):
@@ -243,3 +237,10 @@ check_weierstrass_map(fplus,0,gamma0p,3600)
 check_weierstrass_map(fminus,0,gamma0m,3600)
 check_weierstrass_map(fplus,-50,gamma1p,1100)
 check_weierstrass_map(fminus,50,gamma1m,1100)
+
+print("split quadratic Stoll coefficients and F0 x F0 algebra: PASS")
+print("two F+ / F- quartics and common I,J/discriminant: PASS")
+print("twist constants and -1-twist relations: PASS")
+print("four known points and rational Stoll parameter x=a/H: PASS")
+print("explicit D-to-F normalization constants: PASS")
+print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
