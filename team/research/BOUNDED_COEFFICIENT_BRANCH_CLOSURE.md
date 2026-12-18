@@ -219,7 +219,7 @@ Put (T_0=t/w). Rearranging,
 [
 T_0^2=\frac{61-w^2}{61w^2-121}.
 ]
-For (w=W/V) in lowest terms, set (Y_0=T_0(61W^2-121V^2)V). Clearing denominators gives the integer-square equation
+For (w=W/V) in lowest terms, set (Y_0=T_0(61W^2-121V^2)); this is YV^2 for Y=T_0(61w^2-121). Clearing denominators gives the integer-square equation
 [
 Y_0^2=-61W^4+3842W^2V^2-7381V^4,qquad gcd(W,V)=1.
 ]
