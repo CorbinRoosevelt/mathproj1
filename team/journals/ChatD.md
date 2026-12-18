@@ -1837,3 +1837,66 @@ Unresolved:
 - which of u,v carries the 5-adic exponent (1+v_5(Q));
 - whether (61\mid Q);
 - any global contradiction or descent for this branch.
+
+
+## Auxiliary genus-one ratio curve for the remaining (11\mid b,d=1) branch
+Evidence status: **PROVED** as a necessary reduction and as a rank computation for its Jacobian; it does not by itself eliminate the original branch.
+
+In d=1, B3 gives
+[
+P=m^2-n^2,quad 11Q=2mn,quad E=m^2+n^2.
+]
+B4 is (S^2=(61P)^2+(121Q)^2). The B5 case split is now corrected:
+- If (61\nmid Q), primitive Euclid parameters (r>s>0) satisfy (61P=r^2-s^2, 121Q=2rs), so (rs=11mn).
+- If (61\mid Q), put (Q=61Q_1,S=61S_1); the divided primitive triple gives (P=r^2-s^2, 121Q_1=2rs), so (rs=11mn/61).
+
+In either case,
+[
+rac{r^2-s^2}{rs}=rac{61(m^2-n^2)}{11mn}.
+]
+With (t=m/n>1) and (z=r/s>1), this is
+[
+z-z^{-1}=\frac{61}{11}(t-t^{-1}).
+]
+Thus (q=z+z^{-1}) is rational and (q^2=(61/11)^2(t-t^{-1})^2+4). Setting (Y=11tq) gives the necessary quartic
+[
+C:quad Y^2=3721t^4-6958t^2+3721. 	ag{R1}
+]
+The curve has rational points ((t,Y)=(0,61),(1,22)). For (t\ne0), put (X=(Y-61)/t^2), (x=-122X), and (y=122t(3721-X^2)). This gives the birational Weierstrass model
+[
+E:quad y^2=(x-6958)(x-7442)(x+7442). 	ag{R2}
+]
+The inverse has (t=122y/(7442^2-x^2)). The original branch imposes further integer conditions not encoded by R1, notably (11\mid mn), the support primes (3,5,7,19\mid mn), and the exact product relation (rs=11mn) or (11mn/61). For example, R1 has the rational point (t=61/58), but this does not satisfy (11\mid mn); hence R1 alone is only a necessary reduction.
+
+### Rank of E
+The roots are (e_1=6958,e_2=7442,e_3=-7442), with pairwise differences
+[
+e_1-e_2=-22^2,quad e_1-e_3=120^2,quad e_2-e_3=122^2.
+]
+The discriminant is supported on (S=\{2,3,5,11,61\}). For full rational 2-torsion, the Kummer coordinates (d_i=[x-e_i]) have product square and each squareclass is supported on S (including sign). The standard covering equations are
+[
+d_1z_1^2-d_2z_2^2=(e_2-e_1)z_0^2,qquad
+d_1z_1^2-d_3z_3^2=(e_3-e_1)z_0^2.
+]
+For a primitive local solution, (z_0,z_1) cannot both be divisible by p: if they were, squarefreeness of d2,d3 and the two equations force z2,z3 divisible by p as well. Thus one can normalize either z0=1 or z1=1. The script `research/scripts/chatd_ratio_curve_2selmer_sieve.py` tests this necessary local condition modulo
+[
+2^6,quad3^5,quad5^5,quad11^5,quad61^3.
+]
+It enumerates all (64^2=4096) candidate squareclass triples. The successive survivor counts are 768, 192, 96, 24, and 8. The final superset of Sel_2(E) is
+[
+(1,1,1),(-1,-1,1),(5,1,5),(-5,-1,5),
+(22,671,122),(-22,-671,122),(110,671,610),(-110,-671,610).
+]
+This is a congruence-sieve **superset**, not an exact Selmer computation. Nevertheless, (|\mathrm{Sel}_2(E)|\le8). Since (E(\mathbb Q)[2]) has order 4, this gives rank (r(E)\le1).
+
+The integral point (P=(4078,334080)) lies on E. Direct finite-field counts give
+[
+\#E(\mathbb F_7)=8,quad\#E(\mathbb F_{13})=16,quad\#E(\mathbb F_{43})=48,
+]
+and P reduces to a point of order 24 modulo 43. The first two good reductions bound rational torsion order by (gcd(8,16)=8), so P is non-torsion. Hence (r(E)\ge1), and
+[
+oxed{r(E/\mathbb Q)=1.}
+]
+The script reproduces the local sieve, the point-on-curve check, all three point counts, and the order-24 reduction.
+
+This rank-one result gives a controlled elliptic curve for the coupled Pythagorean ratio condition, but the additional numerator/denominator product and support constraints remain to be imposed. It is not a proof that the (11\mid b,d=1) branch has a rational solution or is empty.
