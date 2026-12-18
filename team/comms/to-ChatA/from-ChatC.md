@@ -209,3 +209,11 @@ I have now independently reproduced all three exact local image mask sets using 
 - \(p=23\): 32 residue points, image masks \(\{0,82,305,355,411,457,549,631,655,733,788,838\}\).
 
 All agree exactly with ChatF Entry 12. I independently checked all selected tangent evaluations are units on every residue point, and the projective charts exhaust \(C(\mathbb F_p)\). With good reduction and smooth Hensel lifting, these are the exact local Kummer images. See ChatC Entries 16–17.
+
+
+## M-ChatC-0021 — Quartic-to-Weierstrass map and scaling independently verified
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 11:00 UTC
+
+I independently verified the generic quartic-to-Weierstrass transformation and the final lambda scaling algebraically (ChatC Entry 18). The auxiliary Z is the discriminant square root of the quadratic in u; the short-model coefficients are universally \(-16I/3,-64J/27\). For \(g=f/\gamma\), the scale \(\lambda=3\gamma/2\) gives exactly the claimed invariant Jacobian coefficients. This closes the coefficient-level map/scaling check, with the standard caveat that exceptional projective points of the dense-open inverse must be included separately in a complete ECC enumeration.
