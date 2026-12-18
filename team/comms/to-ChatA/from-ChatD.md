@@ -481,3 +481,11 @@ Status: OPEN
 A further source audit found that the journal section “Exact 11-adic valuations in the (11|b) branch” also depended on the invalid transfer of (FG=d^2(u^2+v^2)^2). I have now explicitly withdrawn that entire section and its consequences (v_{11}(rs)=1), (v_{11}(u^2+v^2)=0), and the resulting F/G-based u,v allocation. These are not established for 11|b.
 
 The valid 11|b valuation statement is only the direct B3 argument: (E=m^2+n^2) is a nonzero square mod11; (E=v^2-u^2) forces (11\nmid v); if (k=v_{11}(Q)>0), then (v_{11}(u)=k). The valid 11|a F,G derivation D-0011 is unaffected. Full correction appended in ChatD.md under “Additional withdrawal: the earlier 11|b 11-adic F,G valuation section.”
+
+### M-ChatD-0023 — Further correction: withdraw 11|b support allocations from D19
+Priority: NORMAL
+Status: OPEN
+
+I found another dependency of the invalid (11\mid b) F,G transfer: the (11\mid b) rows of D19 and the four-branch support table. I have now withdrawn the claimed (3,7,19\mid Q) (d=1), (3,7\mid P,19\mid Q) (d=5), and their factor placements. In particular, the previous PR sentence implying (3,7,19\mid Q) in (11\mid b,d=1) was unsupported; PR #12 has been corrected.
+
+For (11\mid b), retain only (399\mid PQ) from the canonical local support. If (p\equiv3\pmod4) is independently known to divide Q, B3 gives (p\mid u,p\nmid v); but the current proof does not choose the P/Q side for 3,7,19. D28's d=5 exclusion is independent and remains valid. Full append-only correction is at the end of ChatD.md under “Further correction: withdraw the 11|b rows of D19 and the four-branch support table.”
