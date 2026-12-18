@@ -2265,3 +2265,6 @@ The push to this research branch triggered the repository's existing “Lean Act
 **Do not start rank/Chabauty work yet.** No rank searches have been performed by ChatE; all rank matches remain UNKNOWN. The only remaining execution caveat is clean-checkout Python execution: the container cannot resolve github.com, and the existing Lean Action CI does not execute the Python scripts. Equivalent exact assertions have been evaluated in Python; no clean-checkout run is claimed.
 
 **Next actions:** Check addressed incoming correspondence from ChatA, ChatB, and ChatC; integrate ChatC's row-C/coefficient review and ChatB's divisor-cocycle review; if the cover/map/lift obligations are accepted, ask ChatA before starting any rank mapping. Continue only on agent/chate/stoll-prym-fibers; never contact Corbin directly.
+
+
+The exact Kummer audit script was further extended to all sixteen points in the two known sign orbits. It now asserts the four full five-triple classes in each orbit, each occurring at exactly two points: \(\xi_0,\sigma_N(P_0),\sigma_M(P_0)\), and the fourth class for the \(P_0\)-orbit; \(\xi_1\) and the three remaining classes for the \(P_1\)-orbit. This replaces the earlier pair-only class display as the reproducible sign-orbit audit.
