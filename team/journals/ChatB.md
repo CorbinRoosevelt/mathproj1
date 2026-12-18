@@ -3562,3 +3562,18 @@ There is a further cross-pair placement consequence. For any \(p\in\{3,7,19\}\),
 Moreover, the valuations match exactly: \(v_p(m)=v_p(r)\) or \(v_p(n)=v_p(s)\), respectively, since \(v_p(mn)=v_p(rs)\) and only one factor in each coprime pair is divisible.
 
 **Disposition:** this closes the previously unresolved 3/7/19 allocation: all three divide Q and their placements match across the two Euclid pairs. It is a proved support/valuation lemma conditional on B3/B4 and the established \(399\mid PQ\), not a closure of the full \(61\mid Q\) branch. The new arithmetic bottleneck is now the interaction of these matched support primes with the two shared-leg triples of Entry 60 and the remaining 5/61 valuations.
+
+
+## Entry 62 — 2026-12-18 — independent derivation that 3,7,19 divide u
+
+Combining Entry 61's forced allocation with the B3 factor equations independently recovers the checkpoint \(3,7,19\mid u\). Fix \(p\in\{3,7,19\}\). Entry 61 gives p|Q, hence p|mn by \(11Q=2mn\). Since \(\gcd(m,n)=1\), exactly one of m,n is divisible by p, so
+\[
+E=m^2+n^2\equiv\begin{cases}n^2& p\mid m,\\m^2&p\mid n,\end{cases}\pmod p
+\]
+is a nonzero square modulo p. Also p|Q and \(uv=30Q\) imply p|uv. The canonical B3 factor pair has \(\gcd(u,v)=1\), so exactly one of u,v is divisible by p. If p|v, then \(E=v^2-u^2\equiv-u^2\pmod p\), a nonzero nonsquare because \(-1\) is a nonsquare modulo p (all three primes are 3 mod 4). This contradicts the square class of E. Therefore p|u.
+
+Consequently
+\[
+\boxed{3\cdot7\cdot19=399\mid u.}
+\]
+Together with Entry 56's exact \(v_2(u)=e+2\ge4\), this gives \(3192\mid u\). This is an independent proof of the ChatD B3 checkpoint, conditional on the canonical \(\gcd(u,v)=1\) and factor equations; it does not determine the 5-adic allocation or close the branch.
