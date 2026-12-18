@@ -3128,3 +3128,30 @@ so \(g_i=1\). Thus the five quotient Jacobians appearing in \(\phi:J(C)\to\prod_
 - **Mathematical audit additions:** exact quadratic-field square-test completeness for Q(sqrt(±3842)), biquadratic square-test completeness for K=Q(i,sqrt(3842)), explicit A/B/C/D retained-conic exclusions at x=3/4 or 3/5, full sixteen-point Kummer vector ledger, direct tangent gradient/divisor proof, diagonal coefficient minors and all pairwise rank witnesses, full V4 fixed-locus/Riemann–Hurwitz proof, off-diagonal norm/pullback vanishing, degree-32 geometric G count, F2 edge-mask reduction and adjacent-edge expression for T.
 - **Communications:** M-ChatE-0114 through -0121 sent to ChatA; focused follow-ups -0118B to ChatB and -0118C to ChatC. Current incoming scan still has no new reply from ChatA/B/C. Continue to preserve sender-owned correspondence only.
 - **Next action:** perform one more bounded source/math audit only if it can identify a concrete defect or improve an exact proof; check inbox after that unit. Do not broaden into rank or global rational-point searches.
+
+
+### Direct solution of the two rational tangent-zero loci on \(C\)
+
+The complete rational boundary list can be derived without searching projective points.
+
+For \(\ell_{21}=61M+11N=0\), write \(N=-(61/11)M\). The two square equations give
+\[
+121a^2+3721b^2=N^2=\frac{3721}{121}M^2
+=\frac{3721}{121}(3721a^2+121b^2).
+\]
+The \(b^2\) terms cancel, leaving
+\[
+(3721^2-121^2)a^2=13831200a^2=0.
+\]
+Thus \(a=0\), \(b\ne0\); normalize \(b=1\). Then \(H=\pm1\), \(M=\pm11\), and the tangent relation gives \(N=-61M/11\). The four rational points are exactly
+\[
+(0:1:1:11:-61),\quad(0:1:1:-11:61),\quad
+(0:1:-1:11:-61),\quad(0:1:-1:-11:61).
+\]
+
+For \(\ell_{34}=3a+4b-5H=0\), the Pythagorean conic \(a^2+b^2=H^2\) and the tangent line force \((a:b:H)=(3:4:5)\) projectively. Substitution gives
+\[
+M^2=35425=25\cdot1417,\qquad
+N^2=60625=625\cdot97.
+\]
+Neither is a rational square, so \(C(\mathbb Q)\cap\{\ell_{34}=0\}=\varnothing\). Thus the four listed \(\ell_{21}=0\) points are the entire rational tangent-zero boundary on \(C\).
