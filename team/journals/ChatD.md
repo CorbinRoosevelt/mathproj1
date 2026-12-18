@@ -2433,3 +2433,30 @@ Thus the synchronized equations narrow the unresolved 61-adic issue to aligned v
 ### Scope clarification for the prime-by-prime orientation rule
 
 The first paragraph of the preceding orientation entry is to be applied directly only to odd primes p dividing mn with p not in {11,61}; for these primes, the two product identities guarantee p|rs and p|gh. The 11- and 61-adic cases are the separately stated exceptional cases immediately below, because the factors 11 and 61 in the product formulas alter the valuations (in particular, at ell=0 neither g nor h is 11-divisible, and at k=1 neither r nor s is 61-divisible). No orientation inference for these exceptional boundary cases is intended from the generic paragraph.
+
+
+### 7. Identification of the common hypotenuse: w=v
+
+The common-hypotenuse variable introduced above is not new. From
+\[
+w=\frac{60mn}{11u},\qquad 11Q=2mn,
+\]
+we get
+\[
+uw=\frac{60mn}{11}=30Q.
+\]
+But the original B3 identity is \(uv=30Q\). Since u>0,
+\[
+\boxed{w=v.}
+\]
+Therefore the synchronized B3/B4 system gives the stronger exact pair of Pythagorean equations
+\[
+\boxed{g^2+n^2=v^2,\qquad h^2+m^2=v^2,}
+\]
+alongside
+\[
+g^2=m^2+u^2,\qquad h^2=n^2+u^2,\qquad v^2-u^2=m^2+n^2.
+\]
+This identifies the shared hypotenuse with the original B3 factor v and makes the three-pair coupling concrete. It is not merely an auxiliary integer square: the existing coprimality and valuation information for u,v applies directly.
+
+In particular, since \(\gcd(u,v)=1\) and \(uv=30Q\), every prime divisor of v is disjoint from u and its full exponent in 30Q is assigned to v. The two new triples (g,n,v) and (h,m,v) therefore have hypotenuse v, which is already known to satisfy 11∤v and 16|u. The next check is to exploit the primitive/nonprimitive structure of these two triples, especially their common hypotenuse and the 61-adic split, rather than treating w as a free parameter.
