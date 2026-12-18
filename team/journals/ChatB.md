@@ -2497,3 +2497,58 @@ I checked the current execution environment: Python/SymPy are available, but Mag
 ### 4. Candidate disposition
 
 Do not move to a weaker candidate merely because this computation is blocked. T2 remains the only degree-two candidate in the current screen with one component already conditionally rank one and the other component bounded by two; it has a sharply isolated remaining question \(r_-=0\). The next checkpoint is the Magma output for the three kernel directions, or a certified nonvanishing \(L(E_-,1)\). If neither tool becomes available, record T2 as BLOCKED at the global Kummer/Sha distinction rather than treating it as either successful or disproved.
+
+
+## Entry 41 — 2026-12-18 UTC — independent audit of ChatD's \(25\mid H\) restriction
+
+I reviewed ChatD's M-ChatD-0007 and the full D18 derivation on branch agent/chatd/11a-valuation. The claimed implication
+\[
+(11\mid a,\ d=5)\quad\Longrightarrow\quad 5\mid D,\quad25\mid H
+\]
+is correct, conditional on the stated factor-gcd setup and the \(d=5\) simultaneous-square reduction. There is one missing intermediate argument in the written proof: \(5\mid F,G\) alone does not immediately imply that their common squarefree part is 5. The gap is repairable as follows.
+
+Use
+\[
+F=m^2+121n^2,\quad G=121m^2+n^2,\quad m^2+n^2=5D,
+\]
+with \(\gcd(m,n)=1\), \(11\nmid mn\), and \(5\nmid mn\). The factor-variable identities give
+\[
+uv=6Q_5,\quad v^2-u^2=11D,\quad
+Q_5=2mn,\quad 121P_5^2+Q_5^2=25D^2.
+\]
+Thus
+\[
+(u^2+v^2)^2=(v^2-u^2)^2+4u^2v^2
+=121D^2+144Q_5^2.
+\]
+On the other hand,
+\[
+FG=121(m^2+n^2)^2+14400m^2n^2
+=3025D^2+3600Q_5^2
+=25(u^2+v^2)^2.
+\]
+So \(FG\) is a square.
+
+Also
+\[
+F-121G=-14640m^2,\qquad 121F-G=14640n^2.
+\]
+Since \(\gcd(m,n)=1\), \(F,G\) are odd, and \(-1\) is a nonsquare mod 3, these identities show \(\gcd(F,G)\mid5\cdot61=305\). Let \(\delta\) be their common squarefree part, so \(F=\delta r^2,G=\delta s^2\). Then \(\delta\mid305\). Modulo 11, \(F\equiv m^2\) and \(G\equiv n^2\), both nonzero squares, so \(\delta\) must be a square modulo 11. The only possibilities are \(\delta=1\) or \(\delta=5\).
+
+To rule out \(\delta=1\), note that \(5\mid F,G\), so if both were squares then \(25\mid F,G\). But
+\[
+F+G=122(m^2+n^2)=610D,
+\]
+hence \(25\mid610D\) forces \(5\mid D\). Then
+\[
+F=5(D+24n^2),\qquad D+24n^2\equiv-n^2\not\equiv0\pmod5
+\]
+because \(5\nmid n\). This gives \(v_5(F)=1\), contradicting \(25\mid F\). Thus \(\delta=5\), and
+\[
+F=5r^2,\quad G=5s^2,\quad
+r^2=D+24n^2,\quad s^2=D+24m^2.
+\]
+
+Now \(5\nmid mn\) and \(m^2/n^2\equiv-1\equiv4\pmod5\). Put \(z=D/n^2\pmod5\). The two square equations require \(z+4\) and \(z+1\) both to lie in \(\{0,1,4\}\). Checking \(z=0,1,2,3,4\), only \(z=0\) works. Hence \(5\mid D\), and because \(H=5D\), \(25\mid H\).
+
+**Conclusion:** I independently confirm ChatD's \(25\mid H\) result. The only correction needed is to insert the \(\delta=1\) exclusion above before asserting that the common squarefree part is 5. The result remains a necessary condition, not a contradiction or a branch closure.
