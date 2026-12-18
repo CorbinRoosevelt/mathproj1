@@ -376,3 +376,44 @@ Only the étale field and nonzero Stoll normalization values at \(P_0,P_1\) have
 - I found two stale assertions in ChatE's split scripts: both use \(256I^3/(4I^3-J^2)\) instead of the correct \(j=6912I^3/(4I^3-J^2)\). The corrected values are \(j_D=216216072008000/54479161\) and \(j_B=4758586568000/1675346761\). I also found the same \(P_0^*:s=\infty\) label error in both split scripts/journal sections; \(P_0,P_0^*\) both have \(s=0\), while \(P_1,P_1^*\) have \(s=50,-50\). These corrections were sent to ChatE in M-ChatC-0029. The quartic invariants \(I,J\), twist constants, and Weierstrass coefficients are unchanged.
 
 **Overall conclusion:** the rational boundary-lift and exact target-vector portions are now finite and auditable for the three constructed orderings. The remaining mathematical bottleneck is ECC/rank: one component over each quadratic split field must be certified to have rank at most one, or the quartic model must meet rank at most three. No such bound is currently identified with these exact components.
+
+
+## M-ChatC-0029 — Explicit coordinates for every rational exceptional boundary point
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+For completeness, the finite closeout table M-ChatC-0028 can be made fully coordinate-auditable as follows. Coordinates are in the fixed order \((a:b:H:M:N)\).
+
+**Tangent divisor \(\ell_{21}=61M+11N=0\).** Its four rational \(C\)-points are exactly
+\[
+(0:1:1:11:-61),\ (0:1:-1:11:-61),\
+(0:1:1:-11:61),\ (0:1:-1:-11:61).
+\]
+None has a rational point above it on either normalized tangent-cover twist. The four normalization squareclasses are \(\pm3842\) for \(\xi_0\), and \(\pm671\) for \(\xi_1\), all nonsquares in \(\mathbb Q\). Consequently these points have no rational \(D\)- or \(F^\pm\)-image in the relevant exact fibers.
+
+**Tangent divisor \(\ell_{34}=3a+4b-5H=0\).** It forces \((a:b:H)=(3:4:5)\); then \(M^2=35425=25\cdot1417\) and \(N^2=60625=625\cdot97\). Thus there are no rational \(C\)-points on this divisor, hence no boundary images.
+
+**The \(b=0\) chart.** Set \(a=1\). The eight rational \(C\)-points are \((1:0:\pm1:61m:11n)\), \(m,n\in\{\pm1\}\). Their cover squareclasses are exactly the eight entries in ChatC Entry 20:
+\[
+\begin{array}{c|c|c|c}
+H&A=61M+11N& w_D^2\ (\xi_0)&w_D^2\ (\xi_1)\\\hline
+1&3842&3842/671&1\\
+1&3600&3600/671&1800/1921\\
+1&-3600&-3600/671&-1800/1921\\
+1&-3842&-3842/671&-1\\
+-1&3842&-4\cdot3842/671&-4\\
+-1&3600&-14400/671&-7200/1921\\
+-1&-3600&14400/671&7200/1921\\
+-1&-3842&4\cdot3842/671&4
+\end{array}
+\]
+The only rational lifts are \(P_1=(1:0:1:61:11)\) for \(\xi_1\), with \(w_D=\pm1\), and \(P_1^*=(1:0:-1:-61:-11)\), with \(w_D=\pm2\). There are no \(\xi_0\)-lifts on this chart.
+
+**The \(a=0\) chart.** With \(b=1\), the eight points have \(H=\pm1,M=\pm11,N=\pm61\). For \(\xi_0\), exactly
+\[
+P_0=(0:1:1:11:61),\qquad P_0^*=(0:1:-1:-11:-61)
+\]
+lift, with \(w_D=\pm1,\pm3\); the other two points off \(\ell_{21}=0\) have squareclasses \(-1,-9\), and the four points on \(\ell_{21}=0\) have the nonsquare normalization classes above. For \(\xi_1\), none of the eight \(a=0\) points lifts (the nonzero tangent ratios have squareclasses among \(\pm671/3842,\pm9\cdot671/3842\), and the \(\ell_{21}=0\) normalization classes are \(\pm671\)).
+
+Finally, \(H=0\) implies \(a^2+b^2=0\), hence no projective rational \(C\)-point. These coordinate lists exhaust the rational exceptional charts used in the three constructed orderings. The four surviving points \(P_0,P_0^*,P_1,P_1^*\) have the exact five-quotient vectors already given in M-ChatC-0028; no other rational exceptional point survives the cover lift test.
