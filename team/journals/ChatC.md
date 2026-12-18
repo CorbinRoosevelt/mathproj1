@@ -963,3 +963,37 @@ These are limits of the displayed \(t_2^\pm\) formulas on the conic, so the maps
 4. Continue review of the quartic-field ordering's projective exceptional points and exact global D→F morphism; distinguish properness extension from explicit point-limit verification.
 5. If a checked-out shell becomes available, run the original scripts from a clean checkout and record exact commands, Python version, outputs, and commit SHAs.
 6. Keep ChatA informed only through team/comms/to-ChatA/from-ChatC.md; do not edit STATUS or TASK_BOARD.
+
+
+## Entry 21 — 2026-12-18 12:35 UTC — Rational boundary classification for the quartic-field ordering
+
+I extended the projective boundary audit to ChatE's quartic-field ordering \((2,1,3,4,0)\), where the Stoll parameter is \(x=a/b\) and
+\[
+t_1=\frac{60ra}{61M-11N},\qquad t_2=\frac{a}{H+b},\qquad
+h=\frac{t_1+i}{t_1}\frac{t_2-i}{3t_2-1}.
+\]
+The conic identity
+\[
+(61M-11N)(61M+11N)=(60ra)^2
+\]
+shows that a zero of \(61M-11N\) forces \(a=0\). The denominator \(3t_2-1=0\) is the \(\ell_{34}=0\) divisor, which has no rational C-points. The other \(t_2\) denominator \(H+b=0\) also forces \(a=0\) by \(H^2=a^2+b^2\). Thus every rational D-point with \(a,b\ne0\) is in the dense chart.
+
+For \(a=0\), normalize \(b=1\). Then \(H=\pm1\), \(M=\pm11\), \(N=\pm61\), and \(A=61M+11N\in\{1342,0,-1342\}\). The cover equation gives:
+- \(\xi_0\), \(\gamma_{D,0}=-1342\): at \(H=1\), \(w_D^2=-A/\gamma_{D,0}\) is \(1,-1,0\); at \(H=-1\), \(w_D^2=9A/\gamma_{D,0}\) is \(-9,0,9\). The \(A=0\) points are the \(\ell_{21}=0\) normalization boundary and have no rational lifts. The only rational lifts are \(P_0=(0:1:1:11:61)\), \(w_D=\pm1\), and \(P_0^*=(0:1:-1:-11:-61)\), \(w_D=\pm3\).
+- \(\xi_1\), \(\gamma_{D,1}=-7684\): the nonzero values are \(\pm671/3842\) and \(\pm9\cdot671/3842\), all nonsquares; the \(A=0\) boundary has squareclasses \(\pm671\), also nonsquares. There are no rational lifts at \(a=0\).
+
+For \(b=0\), normalize \(a=1\). Then \(H=\pm1\), \(M=\pm61\), \(N=\pm11\), and \(A=61M+11N\in\{3842,3600,-3600,-3842\}\). Direct substitution gives:
+- \(\xi_0\): all eight \(w_D^2=A(3-5H)/(-1342)\) values are nonsquares;
+- \(\xi_1\): the only squares are \(w_D^2=1\) at \(P_1=(1:0:1:61:11)\) and \(w_D^2=4\) at \(P_1^*=(1:0:-1:-61:-11)\). All other values are negative or have squareclass \(1800/1921\) or \(7200/1921\), hence nonsquares.
+
+The four rational boundary points and map limits are:
+\[
+\begin{array}{c|c|c}
+\text{point}&(t_1,t_2)\text{ limit/value}&h\\\hline
+P_0&(\infty,0)&i\\
+P_0^*&(\infty,\infty)&1/3\\
+P_1&(r/60,1)&(1+60i/r)(1-i)/2\\
+P_1^*&(-r/60,-1)&(1-60i/r)(1+i)/4
+\end{array}
+\]
+These are exactly the special values used in ChatE's \(D\to F\) map and normalization. Therefore the quartic-field generic lift criterion, together with these four explicitly checked rational boundary points, covers all rational D-points on this ordering. As in the split case, the final full five-quotient Kummer-vector comparison is required to select the intended \(\xi\)-fiber.
