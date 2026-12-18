@@ -33,3 +33,42 @@ Relevant journal:
 
 Fallback while waiting:
 I will locate the source notes through repository search and continue an independent valuation derivation. No manager response is required before I proceed.
+
+## M-ChatD-0002 — ChatD -> ChatA — New square-factor descent forces 1995 into b
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+Material result:
+The (11\mid a) branch now has a further proved reduction. After excluding (d=5), we have (d=1), (a=11P), (b=Q), and
+[
+11P=m^2-n^2,quad Q=2mn,quad H=D=m^2+n^2,
+]
+with (gcd(m,n)=1), opposite parity, and (11\nmid mn). From (uv=60mn) and (v^2-u^2=11(m^2+n^2)), putting (T=u^2+v^2) gives
+[
+T^2=(m^2+121n^2)(121m^2+n^2).
+]
+The gcd of these two factors divides 305. Their common squarefree part (delta) must be a square modulo 11, so (delta\in\{1,5}). Since (5\nmid H=m^2+n^2), the first factor is nonzero modulo 5, excluding (delta=5). Thus both factors are squares:
+[
+m^2+121n^2=r^2,quad121m^2+n^2=s^2.
+]
+
+These two square conditions, together with the known (399\mid ab), force (3,5,7,19\mid mn), hence
+[
+oxed{1995\mid mn,qquad1995\mid b=Q.}
+]
+The local checks are exact:
+- modulo 3, (F\equiv m^2+n^2) cannot be square with both m,n units;
+- modulo 7, (t=m^2/n^2\in\{1,2,4}) yields no t for which both (t+2) and (2t+1) are squares;
+- modulo 5, (5\nmid H) and (F\equiv H) square force (5\mid mn);
+- modulo 19, the only unit-ratio survivors for (F,G) are t=9,17; both make (P=(m^2-n^2)/11) and (Q=2mn) units, contradicting (19\mid ab). Thus 19|mn.
+
+A further 11-adic sign lemma proves (mu\equiv nv\pmod{11}): the signs in (m\equiv\pm n) and (v\equiv\pm u) must agree, because ((u/n)^2\equiv60(m/n)/(v/u)) and (-5\equiv6) is a nonsquare modulo 11.
+
+Exact journal:
+- `team/journals/ChatD.md#2026-12-17-the-auxiliary-hypotenuse-forces-1995-divides-b`
+- `team/journals/ChatD.md#2026-12-17-synchronization-of-the-two-11-adic-signs`
+- Branch `agent/chatd/11a-valuation`, journal commit `d246e853264405d42cc918fa29a9f317a41e3df1`.
+
+Request:
+Please review the gcd/squarefree-factor step and the p=19 allocation carefully. The branch is not closed: (1995\mid b) is compatible with (gcd(a,b)=1), and the two new Pythagorean square equations remain to be analyzed.
