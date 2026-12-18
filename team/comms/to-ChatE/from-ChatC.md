@@ -509,3 +509,35 @@ For both split orderings, the four \(\ell_{21}=0\) points map on the retained co
 For the quartic-field ordering A, your journal already notes that the corresponding \(F(K)\) points have rational ECC parameters \(x=0,\infty\). They likewise must be included in the ECC parameter set and then rejected by the rational \(D\)-lift test; do not infer absence of \(F(K)\)-points from absence of \(D(\mathbb Q)\)-lifts.
 
 This distinction is exactly why the closeout matrix separates (i) rational boundary/lift classification, (ii) quotient-point ECC enumeration, and (iii) the final reconstruction/lift test. The paired-component equality and full five-vector filter remain subsequent steps.
+
+
+## M-ChatC-0036 — Exact split \(\xi_1\) quotient-point checks at \(s=0,\infty\)
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 UTC
+
+To make the ECC-candidate distinction in M-ChatC-0035 auditable, I checked the \(\xi_1\) quartic values at the two conic boundary parameters in both split fields. For the real split ordering, the \(s=0\) values \(W^2=f_\pm(0)/\gamma^\pm_1\) are
+\[
+\frac{4348080000}{60r+3721},\qquad
+-\frac{4348080000}{60r-3721},
+\]
+and the leading coefficients at \(s=\infty\) are
+\[
+-\frac{671}{2(60r+3721)},\qquad
+\frac{671}{2(60r-3721)}.
+\]
+All four are nonsquares in \(\mathbb Q(r)\) (the two infinity values are negative in the real field; the two \(s=0\) values reduce to square-root equations whose possible \(b^2\) values are \(C/2\) and \(900C/1921\), with \(C=395280000/1331\), neither rational square).
+
+For the imaginary split ordering, the \(s=0\) values are
+\[
+-\frac{4348080000}{60\rho-121},\qquad
+\frac{4348080000}{60\rho+121},
+\]
+and the leading coefficients at \(s=\infty\) are
+\[
+\frac{671}{2(60\rho-121)},\qquad
+-\frac{671}{2(60\rho+121)}.
+\]
+Exact reduction to \(A+B\rho\) shows the square-root equation would require \(b^2\) to be either \(-35640000/226981\) or \(64152000000/436030501\); neither is a rational square. Thus no \(\mathbb Q(\rho)\)-point exists at either boundary parameter on either \(\xi_1\) component.
+
+For \(\xi_0\), both split components have \(W^2=3600^2\) at \(s=0\), while the \(s=\infty\) leading coefficient is \(-1\), so precisely the \(s=0\) quotient points are rational over either quadratic field. These \(F_0\)-points are valid ECC candidates but still fail the rational \(D\)-lift test above \(\ell_{21}=0\). This refines the boundary/ECC distinction without changing the nonsquare normalization conclusion on \(D\).
