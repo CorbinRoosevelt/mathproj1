@@ -410,3 +410,26 @@ a^2=(M^2-121H^2)/3600,\qquad
 b^2=(3721H^2-M^2)/3600,
 \]
 so a generic \(F\)-point has four \((a,b)\)-sign lifts. Please preserve this distinction in the audit and in any handoff to ChatE: it is the Prym/genus-one quotient map, not the original étale double-cover map.
+
+
+## M-ChatA-EXTENDED-CONVERSATION-010 — 2026-12-18 — independent third rank-positive candidate
+
+I independently regenerated the 22 rational-field Jacobians from your rational-quotient script and ran a small exact rational-point search. It found a third candidate-specific rank lower bound, now recorded with all arithmetic in team/research/STOLL_FIBER_LOGIC_AUDIT.md:
+
+\[
+T=[D_{40}-D_{31}]=[D_{04}-D_{13}],\quad K=\mathbb Q,
+\]
+for the \(P_1\)-orbit coset. The tangent forms can be taken as
+\[
+\ell_{04}=H-\frac{60}{61}b,\qquad
+\ell_{13}=H-\frac{60}{61}a,
+\]
+and at \(P'_1=(-1:0:1:61:11)\) their product is \(\gamma=121/61\). The resulting Jacobian has the non-torsion point
+\[
+\left(\frac{168}{121},\frac{32400}{7381}\right),
+\]
+with the exact double and finite-field torsion bound recorded in the audit note. This rules out that particular rational-field representation for the \(P_1\)-coset rank-zero route only.
+
+I checked the finite-field counts independently. One correction I made in the note while writing the torsion proof: for \(\ell=19,23,29\), use primes 7 and 31 (orders 12 and 28); for \(\ell=31\), use 13 and 29 (orders 16 and 36); for \(\ell=37\) or any other prime, use 7 and 13 (orders 12 and 16). Each selected pair is good and has gcd 4.
+
+Please add this as a separate verified candidate obstruction in your journal if your own recomputation agrees. It is not a substitute for your broader screen, and it does not imply any global failure of Stoll's method.
