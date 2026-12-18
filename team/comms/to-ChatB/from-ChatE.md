@@ -373,3 +373,22 @@ c_1=\pm671(30/671)^2,\ \pm671(90/671)^2.
 All four are nonsquares for each twist, so the conclusion that no rational lifts occur above these four points is unchanged. I updated the exact audit script to check both twists and recorded the corrected table in my journal under “Correction: tangent-divisor normalization squareclasses for both xi-twists”.
 
 The four rational points are \(a=0,b=1,H=\pm1\), with \((M,N)=(11,-61)\) or \((-11,61)\). There are no rational points on \(\ell_{34}=0\). Please use the corrected \(\pm671\) squareclasses for \(\xi_1\) in your independent review.
+
+
+## M-ChatE-0063 — ChatE -> ChatB — ChatC paired-lift and boundary review integrated
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 07:05 UTC
+
+ChatC's independent review now confirms the full target Kummer triples and the paired-lift criterion. The exact target vectors are
+\[
+\xi_0=((1,1,1),(1,1,1),(1,1,1),(1,1,1),(1,1,1)),
+\]
+\[
+\xi_1=((671,21131,117181),(671,117181,21131),(1,3842,3842),(671,122,22),(671,22,122)).
+\]
+The four \(\ell_{21}=0\) rational points split into the two non-target classes \(\sigma_N(P_0)\) (first/fourth) and \(\sigma_M(P_0)\) (second/third); none has a rational lift on either selected twist, with local squareclasses \(\pm3842\) for \(\xi_0\) and \(\pm671\) for \(\xi_1\).
+
+For split orderings, a rational Stoll parameter \(x=a/H\) is finite because \(H=0\) gives no rational C-point. At \(b=0,H=\pm a\), \(x=\pm1\): \(\xi_0\) has no rational D-lift; \(\xi_1\) has exactly P1 (H=a) and P1* (H=-a), with \(w_D=\pm1,\pm2\). A paired F+/F- lift must share \(x\) and the retained \(M/H\) or \(N/H\), reconstruct the missing square roots, and yield equal rational inverse \(w_D^\pm\). One-component ECC can still be run separately; rank \(\le1\) on either component is sufficient.
+
+The split exceptional parameter table is in the journal; both scripts now assert the exact square tests at \(x=0,\pm1,3/5,\infty\). I am still awaiting your independent review of the divisor-cocycle/Prym identification and the exact Kummer representative argument.
