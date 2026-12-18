@@ -3172,3 +3172,64 @@ It returns SQUARE for the eight known quotient values:
 - C, \(\xi_1,x=\infty\): \(W^2=484\) and \(W^2=(i(3721+60r)/121)^2\).
 
 The values above were evaluated by an independently transcribed exact helper in the active Python runtime, not by running the committed script. The result agrees with the journal's A/C exceptional table: the rational quotient points are exactly those listed, and their separate D-lift/Kummer filters remain necessary.
+
+
+### Explicit rational nonsquare certificates for the A/C exceptional \(K\)-values
+
+The preceding K-square test can be made transparent for the four nonsquare families by reducing the obstruction to rational-square factorizations in \(F=\mathbb Q(r)\), \(r^2=3842\).
+
+For A at \(x=0,\xi_1\), put
+\[
+q_A=\frac{81191(121i+60r)}{3721^2}.
+\]
+Writing \(q_A=A+iB\) gives
+\[
+A=\frac{79860}{226981}r,\qquad B=\frac{161051}{226981}.
+\]
+The norm \(A^2+B^2=(1331/61)^2\) is a square in \(F\). The two candidate elements whose squareness in \(F\) is necessary are
+\[
+U_\pm=\frac{1331}{122}\pm\frac{39930}{226981}r.
+\]
+For \(U_+\), the norm square root is \(161051/453962\); the two rational-square candidates in the \(F\)-square test are
+\[
+\frac{2556851}{453962},\qquad \frac{598950}{436030501}.
+\]
+For the opposite norm sign they are
+\[
+\frac{1197900}{226981},\qquad \frac{1331}{907924}.
+\]
+None is a rational square: the respective numerator/denominator factorizations include odd exponents in
+\[
+\begin{aligned}
+2556851&=11^3\cdot17\cdot113,&453962&=2\cdot61^3,\\
+598950&=2\cdot3^2\cdot5^2\cdot11^3,&436030501&=17\cdot61^3\cdot113,\\
+1197900&=2^2\cdot3^2\cdot5^2\cdot11^3,&226981&=61^3,\\
+1331&=11^3,&907924&=2^2\cdot61^3.
+\end{aligned}
+\]
+So \(U_+\) and its conjugate are nonsquares in \(F\), proving \(q_A\) nonsquare in \(K\).
+
+For C at \(x=0,\xi_1\), take
+\[
+q_C=-\frac{i(844596301+13618860r)}{1331}.
+\]
+Its real part is zero, and \(B=-\,(844596301+13618860r)/1331\in F\) is the imaginary coefficient. The two possible square tests in \(F\) reduce to \(X\) or \(-X\), where
+\[
+X=\frac{844596301}{2662}+\frac{6809430}{1331}r.
+\]
+The norm square root of \(X\) is \(226981/22\); the rational-square candidates for the two signs are
+\[
+\frac{436030501}{2662},\quad\frac{102141450}{2556851},
+\qquad
+\frac{204282900}{1331},\quad\frac{226981}{5324}.
+\]
+All are nonsquares, with
+\[
+\begin{aligned}
+436030501&=17\cdot61^3\cdot113,&2662&=2\cdot11^3,\\
+102141450&=2\cdot3^2\cdot5^2\cdot61^3,&2556851&=11^3\cdot17\cdot113,\\
+204282900&=2^2\cdot3^2\cdot5^2\cdot61^3,&1331&=11^3,\\
+226981&=61^3,&5324&=2^2\cdot11^3.
+\end{aligned}
+\]
+Also \(-X\) is negative in both real embeddings of \(F\), hence cannot be a square. Thus both choices fail and \(q_C\notin K^{\times2}\). Replacing \(q_A,q_C\) by their negatives does not change square status because \(-1=i^2\) is already a square in \(K\); conjugating \(i\) changes only the sign of the imaginary coefficient and also preserves square status. This certifies the paired values \(-q_A,-q_C\) and the conjugate \(x=\infty,\xi_0\) expressions as well.
