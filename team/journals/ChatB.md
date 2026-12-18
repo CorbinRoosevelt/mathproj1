@@ -2084,3 +2084,49 @@ These are only preliminary upper bounds from a subset of the models; they are no
 ### 5. Current T-004 status
 
 The theorem quantifiers and the 90-model count are independently checked. The current rational-field screen has no rank-zero certificate for the four representations of \(T=[D_{40}-D_{31}]\); the best upper bound is 2. The quadratic-field rational-twist screen has not yet produced a bound below the degree threshold. The remaining high-value work is genuine 2-/4-descent over the non-rational quadratic and biquadratic fields, or a stronger 2-power descent on the best rational model (fourth ordering above). I will not treat a finite search or a loose 2-isogeny bound as a rank certificate.
+
+
+## Entry 36 — 2026-12-18 UTC — exact G-class reconciliation for the two flagged P1 rational-quotient rows
+
+I reconciled the two flagged P1 rows in the 22-model rational-quotient script directly against the F2 kernel/divisor-difference enumeration, rather than using equal \(j\)-invariants.
+
+Use the edge order
+\[
+(01,02,03,04,12,13,14,23,24,34)
+\]
+for \(\mathbb F_2^{10}\). The four relations are
+\[
+R_v=\operatorname{star}(v)+\operatorname{star}(0),\qquad v=1,2,3,4,
+\]
+where \(\operatorname{star}(v)\) is the sum of the four edges incident to \(v\). Row-reducing by these four relations gives the 5-dimensional quotient used by the repository's exact class-enumeration script. For a Case-I tuple \((i,j,k,l,m)\), the divisor-difference class is represented by \(e_{ij}+e_{kl}\) modulo the relation space.
+
+### Flagged row 2 (zero-based script index 2)
+
+- Tuple: \((2,0,1,4,3)\), base point \(P=(-1,0,1,61,-11)\), in the P1 orbit.
+- The divisor difference is
+\[
+T_2=[D_{20}-D_{14}]=[D_{02}-D_{14}].
+\]
+- Its canonical reduced 10-bit representative is \(0x33\), i.e. the edge support \(\{01,02,12,13\}\).
+- The exact edge-pair enumeration has the unique representation \(((0,2),(1,4))\), so this is a Case-I class with four endpoint orderings.
+
+### Flagged row 10 (zero-based script index 10)
+
+- Tuple: \((4,0,1,3,2)\), base point \(P=(-1,0,1,-61,11)\), also in the P1 orbit.
+- The divisor difference is
+\[
+T_{10}=[D_{40}-D_{13}]=[D_{04}-D_{13}].
+\]
+- Its canonical reduced 10-bit representative is \(0x27\), i.e. the edge support \(\{01,02,03,13\}\).
+- The exact edge-pair enumeration has the unique representation \(((0,4),(1,3))\), again a Case-I class with four endpoint orderings.
+
+The two classes are **distinct**: \(0x33\ne0x27\), and their XOR \(0x14\) is nonzero in the quotient. Thus the two P1 rows are not duplicates or alternate representatives of the same \(T\). Row 10 is the same \(T\)-class as the previously identified \(T=[D_{40}-D_{31}]\); row 2 is the distinct \(T=[D_{02}-D_{14}]\).
+
+For completeness, the four Case-I orderings of \(T_2\) are:
+\[
+(0,2,1,4,3),\ (0,2,4,1,3),\
+(2,0,1,4,3),\ (2,0,4,1,3).
+\]
+Their fields are respectively \(\mathbb Q,\mathbb Q(\sqrt{-3842}),\mathbb Q,\mathbb Q(\sqrt{-3842})\). This gives a concrete quadratic-field alternative for the \(T_2\) class, but I have not yet obtained a certified rank-\(\le1\) bound for it. The four orderings of \(T_{10}\) are all over \(\mathbb Q\), with current rational rank upper bounds 2, 7, 7, and the exact positive-rank model in Entry 34 (ordering-dependent bounds as recorded in Entry 35).
+
+This reconciles the two previously flagged P1 rows at the level of the actual \(\mathbb F_2\)-kernel and divisor differences. It does not certify either Stoll rank threshold.
