@@ -1254,3 +1254,13 @@ With the stated edge order, the four independent star relations \(\operatorname{
 126,\quad 413,\quad 683,\quad 839.
 \]
 A row-echelon basis has pivot masks \(126\) (pivot 6), \(413\) (pivot 8), \(683\) (pivot 9), and \(15\) (pivot 3). Reducing \(528\) against this basis gives \(180\). This supplies a fully reproducible bit-level witness for the nonzero class.
+
+
+For an arbitrary reconstructed rational point \(P\), the exact Kummer comparison can be made using the shared tangent functions. For each quotient \(E_i\), fix the same reference index \(j_0\) used in the shared script and form, for the other three indices \(j\),
+\[
+d_{ij}(P)=
+\frac{\ell_{ij}(P)\,\ell_{ij_0}(P_0)}
+{\ell_{ij_0}(P)\,\ell_{ij}(P_0)}
+\in\mathbb Q^\times/\mathbb Q^{\times2}.
+\]
+The resulting triple (whose product is a square) is compared componentwise with the corresponding triple in \(\delta(P_0)\) or \(\delta(P_1)\). If a chosen tangent evaluation vanishes, switch to another rational tangent point/reference chart before forming the quotient; do not treat a zero as a squareclass. This is the exact final filter after the cover-lift test.
