@@ -2258,3 +2258,116 @@ An arithmetic error in the preceding assignment note has been corrected. From th
 \]
 not 1. Therefore gh=(3721/121)rs if both formulas share the same normalization. The earlier tentative claim gh=rs is withdrawn. ChatA and ChatB were both sent this correction. The exact parameter definitions and integrality conditions remain to be confirmed before deriving further consequences.
 
+
+
+## Synchronized-pair consequences from ChatA's audited B4/B3 identities
+Evidence status: **PROVED CONDITIONAL ON THE DISPLAYED INTEGER IDENTITIES AND CANONICAL COPRIMALITY**. This entry derives consequences from ChatA's summary of ChatB Entries 60–65; it does not claim to have independently checked ChatB's full derivation. Exact definitions/hypotheses have been requested from ChatB.
+
+Retain
+\[
+P=m^2-n^2=r^2-s^2,\quad 11Q=2mn,\quad Q=61Q_1,\quad 121Q_1=2rs,
+\]
+with \(\gcd(m,n)=\gcd(r,s)=1\), and \(\gcd(P,Q)=1\). ChatA reports integers \(U,V,g,h\) satisfying
+\[
+U^2=s^2+121r^2,\quad V^2=r^2+121s^2,\quad UV=11E,
+\]
+\[
+g^2=m^2+u^2,\quad h^2=n^2+u^2,\quad gh=61mn/11,
+\]
+where \(E=m^2+n^2\).
+
+### 1. Re-derive the p=3,7,19 side allocation from U
+
+For \(p\in\{3,7,19\}\), canonical support gives \(p\mid PQ\). Suppose \(p\mid P\). Since \(\gcd(P,Q)=1\), we have \(p\nmid Q\), and hence \(p\nmid rs\) by \(121Q_1=2rs\) and \(Q=61Q_1\). In particular \(r,s\) are units modulo p. The equality \(P=r^2-s^2\) gives \(r^2\equiv s^2\pmod p\), so
+\[
+U^2=s^2+121r^2\equiv122s^2\pmod p.
+\]
+But
+\[
+122\equiv2\pmod3,\quad122\equiv3\pmod7,\quad122\equiv8\pmod{19},
+\]
+and each residue is a quadratic nonresidue (all three primes are 3 mod 4 and 122 is a nonsquare in each). This contradicts U being an integer. Therefore \(p\nmid P\), and the support condition forces
+\[
+\boxed{3\cdot7\cdot19\mid Q.}
+\]
+
+Now \(p\mid Q\) implies \(p\mid mn\) and \(p\mid rs\). Coprimality makes exactly one of m,n and exactly one of r,s divisible by p. If p|m but p|s, then
+\[
+P\equiv-n^2\equiv r^2\pmod p,
+\]
+which would make -1 a square modulo p. Impossible. Thus p|m implies p|r. The symmetric argument gives p|n implies p|s. Since exactly one member of each pair is divisible,
+\[
+\boxed{p\mid m\iff p\mid r,\qquad p\mid n\iff p\mid s}
+\]
+for p=3,7,19. This recovers the side allocation in ChatA's summary without importing any withdrawn D19 assumption: the new ingredient is the existence of the square U with the stated identity.
+
+### 2. The (g,h) pair forces a second common hypotenuse
+
+Assume the displayed g,h identities are integral and \(u,m,n>0\). Multiplying the two square equations gives
+\[
+g^2h^2=(m^2+u^2)(n^2+u^2)
+=(mn)^2+u^2(E+u^2).
+\]
+Using \(gh=61mn/11\),
+\[
+u^2(E+u^2)=\left(\frac{60mn}{11}\right)^2.
+\]
+Consequently
+\[
+w:=\frac{60mn}{11u}\in\mathbb Q,\qquad w^2=E+u^2\in\mathbb Z.
+\]
+A rational number whose square is an integer is an integer, so \(w\in\mathbb Z_{>0}\), and
+\[
+\boxed{11uw=60mn,\qquad w^2=m^2+n^2+u^2.}
+\]
+Combining this with the individual equations yields two simultaneous Pythagorean triples:
+\[
+\boxed{g^2+n^2=w^2,\qquad h^2+m^2=w^2.}
+\]
+Also, subtracting the g,h squares gives
+\[
+\boxed{g^2-h^2=P=m^2-n^2=r^2-s^2.}
+\]
+This is a genuine coupling of the (m,n), (r,s), and (g,h) pairs, rather than a list of independent local congruences.
+
+### 3. Coprimality and 61-adic consequences for g,h
+
+First, \(\gcd(P,gh)=1\): every prime divisor of \(gh=61mn/11\) divides 61mn, while \(P=m^2-n^2\) is coprime to mn and 61 (the latter because 61|mn and gcd(m,n)=1). If a prime divided both g and h, it would divide both P=g^2-h^2 and gh, impossible. Thus
+\[
+\boxed{\gcd(g,h)=1.}
+\]
+
+Put \(k=v_{61}(Q)=v_{61}(mn)\ge1\). The product identity gives
+\[
+v_{61}(gh)=k+1.
+\]
+Since g,h are coprime, exactly one of g,h has 61-adic valuation k+1 and the other is a 61-unit. This differs by two powers of 61 from the (r,s) pair: \(v_{61}(rs)=k-1\), with both r,s units when k=1 and exactly one carrying valuation k-1 when k>=2.
+
+The placement in (g,h) is not yet synchronized with the placement in (r,s). The common difference P gives the first-order residue alternatives:
+- If 61|m, then P≡-n² (mod61). If 61|g, then h≡±n (mod61); if 61|h, then g≡±11n (mod61).
+- If 61|n, then P≡m² (mod61). If 61|g, then h≡±11m (mod61); if 61|h, then g≡±m (mod61).
+
+For k>=1, the same equations sharpen two of these placements. If 61|m and 61|g, then
+\[
+u^2=g^2-m^2=h^2-n^2.
+\]
+Here v61(g)=k+1 and v61(m)=k, so v61(u)=k. Since h,n are units and h≡±n (mod61), exactly one of h-n,h+n is divisible by 61; their product is u², giving
+\[
+v_{61}(h-\epsilon n)=2k
+\]
+for the unique sign \(\epsilon\) making the difference divisible by 61. Likewise, if 61|n and 61|h, then v61(u)=k and
+\[
+v_{61}(g-\epsilon m)=2k.
+\]
+In the cross-placements (61|m,61|h) or (61|n,61|g), the same equations instead show u is a 61-unit. These are exact alternatives, not yet an exclusion.
+
+### 4. Outstanding coupling
+
+The current proved system now contains:
+- the (r,s) exact 61-adic table, including its separate k=1 case and k>=2 precision 2k-2 / 1;
+- the (g,h) product valuation k+1 and the matching precision 2k in its two aligned placements;
+- the common-difference identities \(g^2-h^2=r^2-s^2=m^2-n^2\);
+- the new common-hypotenuse identities \(g^2+n^2=h^2+m^2=w^2\);
+- the p=3,7,19 side allocation \(p|m\iff p|r\), \(p|n\iff p|s\), and 3·7·19|Q.
+
+The next exact question is whether the shared difference and common-hypotenuse relations force the 61-divisible member of (g,h) to align with the 61-divisible member of (r,s), or whether a cross-placement survives. The 5-adic split and the direct 11-adic facts must be imposed in that comparison. No global branch exclusion is claimed here.
