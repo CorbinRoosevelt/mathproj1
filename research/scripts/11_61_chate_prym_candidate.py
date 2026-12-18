@@ -522,6 +522,46 @@ gamma1_C=kscale(-7684,kmul(c_map,kmul(hP1_C,hP1_C)))
 assert gamma0_C==K(0,0,0,F(671,60*R2))
 assert gamma1_C==K(1,0,F(-3721,60*R2),0)
 
+# Row C quartic-to-Weierstrass maps: basepoints t=0 (P0), t=1 (P1).
+kC=K(0,0,F(40931,60*R2),0)
+fC=pmul([kneg(kC),K(22),kneg(kC)],
+        [K(0,-61),K(22),K(0,61)])
+gamma0C=K(0,0,0,F(671,60*R2))
+gamma1C=K(1,0,F(-3721,60*R2),0)
+gamma0C_inv=K(0,0,0,F(-60,671))
+gamma1C_inv=K(F(-13831200,14641),0,F(-223260,14641),0)
+
+# xi0: t=0, W=61.
+fC0=[kmul(coeff,gamma0C_inv) for coeff in fC]
+a0C,b0C,c0C,d0C,e0C=fC0[4],fC0[3],fC0[2],fC0[1],fC0[0]
+assert e0C==K(3721)
+A20C,A40C,A60C,Ash0C,Bsh0C=quartic_to_short(a0C,b0C,c0C,d0C,61)
+
+# xi1: u=t-1, P1 at u=0, W=22.
+shiftC=[ZERO for _ in range(5)]
+for deg,coeff in enumerate(fC):
+    for j0 in range(deg+1):
+        shiftC[j0]=kadd(shiftC[j0],kscale(comb(deg,j0),coeff))
+fC1=[kmul(coeff,gamma1C_inv) for coeff in shiftC]
+a1C,b1C,c1C,d1C,e1C=fC1[4],fC1[3],fC1[2],fC1[1],fC1[0]
+assert e1C==K(484)
+A21C,A41C,A61C,Ash1C,Bsh1C=quartic_to_short(a1C,b1C,c1C,d1C,22)
+
+IC=K(F(123130810,1921))
+JC=K(F(39016859464,1921))
+EC0A=kscale(-27,kmul(IC,kmul(gamma0C,gamma0C)))
+EC0B=kscale(-27,kmul(JC,kmul(kmul(gamma0C,gamma0C),gamma0C)))
+EC1A=kscale(-27,kmul(IC,kmul(gamma1C,gamma1C)))
+EC1B=kscale(-27,kmul(JC,kmul(kmul(gamma1C,gamma1C),gamma1C)))
+lambda0C=K(0,0,0,F(40,671))
+lambda1C=K(F(9220800,14641),0,F(148840,14641),0)
+lambda0C2=kmul(lambda0C,lambda0C); lambda0C3=kmul(lambda0C2,lambda0C)
+lambda1C2=kmul(lambda1C,lambda1C); lambda1C3=kmul(lambda1C2,lambda1C)
+assert Ash0C==kmul(kmul(lambda0C2,lambda0C2),EC0A)
+assert Bsh0C==kmul(kmul(lambda0C3,lambda0C3),EC0B)
+assert Ash1C==kmul(kmul(lambda1C2,lambda1C2),EC1A)
+assert Bsh1C==kmul(kmul(lambda1C3,lambda1C3),EC1B)
+
 print("conics, rational tangent points, and tangent forms: PASS")
 print("twist constants at P0/P1: -1342, -7684: PASS")
 print("dense-open tangent square-function identities: PASS")
@@ -542,4 +582,5 @@ print("rational twist relation c1/c0=-61/11: PASS")
 
 print("primitive tangent scaling equivalence: PASS")
 print("fourth endpoint ordering C quartic invariants and twists: PASS")
+print("fourth endpoint ordering C quartic-to-Weierstrass maps: PASS")
 print("both xi normalization boundary squareclasses: PASS")
