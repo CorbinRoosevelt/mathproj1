@@ -2130,3 +2130,128 @@ For completeness, the four Case-I orderings of \(T_2\) are:
 Their fields are respectively \(\mathbb Q,\mathbb Q(\sqrt{-3842}),\mathbb Q,\mathbb Q(\sqrt{-3842})\). This gives a concrete quadratic-field alternative for the \(T_2\) class, but I have not yet obtained a certified rank-\(\le1\) bound for it. The four orderings of \(T_{10}\) are all over \(\mathbb Q\), with current rational rank upper bounds 2, 7, 7, and the exact positive-rank model in Entry 34 (ordering-dependent bounds as recorded in Entry 35).
 
 This reconciles the two previously flagged P1 rows at the level of the actual \(\mathbb F_2\)-kernel and divisor differences. It does not certify either Stoll rank threshold.
+
+
+## Entry 37 — 2026-12-18 UTC — T2 quadratic representation and exact Selmer decomposition
+
+The P1 class \(T_2=[D_{02}-D_{14}]\) has a Case-I representation \((2,0,4,1,3)\) over
+\[
+K=\mathbb Q(\sqrt{-3842}),\qquad [K:\mathbb Q]=2.
+\]
+Its binary-quartic invariant has rational \(j=359194138576/188375625\) and descends over \(K\) to the rational twist \(E_0^{(d)}\), with
+\[
+d=\frac{763293}{2821}.
+\]
+The quadratic rank decomposition is therefore
+\[
+\operatorname{rank}E_{T_2,\xi_1}(K)
+=\operatorname{rank}E_+( \mathbb Q)+\operatorname{rank}E_-(\mathbb Q),
+\]
+where \(E_+=E_0^{(d)}\) and \(E_-=E_0^{(-3842d)}\).
+
+### 1. The first rational twist \(E_+\)
+
+The short model is
+\[
+E_+:\ y^2=x^3-\frac{283417407}{121}x-\frac{51123838554}{121}.
+\]
+An integral full-2 model is \(y^2=x(x+368379)(x+217404)\), with roots
+\[
+(0,-368379,-217404),\quad D=11,
+\]
+and root-difference support
+\[
+\begin{aligned}
+g_1&=80087068116=2^2 3^6 11^2 61^3,\\
+g_2&=55616019525=3^4 5^2 11^2 61^3,\\
+g_3&=-32822568900=-2^2 3^6 5^2 11^2 61^2.
+\end{aligned}
+\]
+The support set is \(\{2,3,5,11,61\}\). Starting from 1024 signed Kummer triples, the full-2 covering sieve at \(2^{10},3^5,5^5,11^4,61^3\) leaves exactly
+\[
+\begin{aligned}
+&(1,1,1),\ (1,5,5),\ (61,11,671),\ (61,55,3355),\\
+&(-11,61,-671),\ (-11,305,-3355),\\
+&(-671,671,-1),\ (-671,3355,-5).
+\end{aligned}
+\]
+All eight have exact \(p\)-adic square witnesses at every bad prime and a real point. The local witness t-values, in prime order \(2,3,5,11,61\), are:
+\[
+\begin{array}{c|ccccc}
+(1,1,1)&*0&1&0&1&1\\
+(1,5,5)&5&0&1&1&1\\
+(61,11,671)&0&0&0&0&0\\
+(61,55,3355)&2&1&4&0&0\\
+(-11,61,-671)&15&1&0&4&183\\
+(-11,305,-3355)&*1&0&3&4&183\\
+(-671,671,-1)&18&0&0&7&18\\
+(-671,3355,-5)&4&1&2&7&18
+\end{array}
+\]
+An asterisk denotes the second projective chart. Thus \(|Sel_2(E_+)|=8\), \(d_2=3-2=1\). Conditional on the preprint's finite-Selmer corollary, \(E_+\) has rank exactly 1.
+
+### 2. The second rational twist \(E_-\)
+
+The short model is
+\[
+E_-:\ y^2=x^3-\frac{4183514141700348}{121}x
++\frac{2899315893560514067152}{121}.
+\]
+An integral full-2 model has roots
+\[
+(0,1415312118,835266168),\quad D=11,
+\]
+with
+\[
+\begin{aligned}
+g_1&=1182162329325823824
+=2^4 3^6 11^2 17^2 61^3 113^2,\\
+g_2&=820946062031822100
+=2^2 3^4 5^2 11^2 17^2 61^3 113^2,\\
+g_3&=-484492757920419600
+=-2^4 3^6 5^2 11^2 17^2 61^2 113^2.
+\end{aligned}
+\]
+The support is \(\{2,3,5,11,17,61,113\}\). From 32768 signed Kummer triples, the full-2 covering sieve at \(2^8,3^4,5^4,11^3,17^2,61^2,113^2\) leaves exactly 16:
+\[
+\begin{aligned}
+&(1,1,1),\ (61,-42262,-2577982),\
+(1921,-1288991,-671),\ (117181,122,3842),\\
+&(11,234362,2577982),\ (671,-671,-1),\
+(21131,-22,-3842),\ (1288991,1921,671),\\
+&(2,-1342,-671),\ (122,117181,3842),\
+(3842,3842,1),\ (234362,-11,-2577982),\\
+&(22,-21131,-3842),\ (1342,2,671),\
+(42262,61,2577982),\ (2577982,-2577982,-1).
+\end{aligned}
+\]
+All 16 have exact \(p\)-adic square witnesses at every bad prime and a real point. The local witness t-values, in prime order \(2,3,5,11,17,61,113\), are:
+\[
+\begin{array}{c|rrrrrrr}
+(1,1,1)&*0&1&2&1&1&1&1\\
+(61,-42262,-2577982)&0&0&0&0&0&0&0\\
+(1921,-1288991,-671)&*0&1&2&0&30&1525&53\\
+(117181,122,3842)&0&0&0&1&5&28&123\\
+(11,234362,2577982)&4&9&0&9&0&5429&0\\
+(671,-671,-1)&1&3&2&2&1&15&1\\
+(21131,-22,-3842)&4&9&0&4&7&1&67\\
+(1288991,1921,671)&1&3&2&14&11&0&127\\
+(2,-1342,-671)&2&9&28&0&1&2806&1\\
+(122,117181,3842)&3&3&62&1&0&29&0\\
+(3842,3842,1)&2&9&23&1&5&1&52\\
+(234362,-11,-2577982)&3&3&33&0&19&0&29\\
+(22,-21131,-3842)&3&1&13&1&0&1&0\\
+(1342,2,671)&10&0&27&9&1&0&1\\
+(42262,61,2577982)&3&1&17&7&4&183&43\\
+(2577982,-2577982,-1)&10&0&18&4&18&18&18
+\end{array}
+\]
+Again, an asterisk denotes the second projective chart. Thus \(|Sel_2(E_-)|=16\), \(d_2=4-2=2\), and the 2-Selmer bound gives rank at most 2. The finite-Selmer corollary does not apply. I have not found a non-torsion point on \(E_-\) in the current bounded search, but this is not a rank-zero proof.
+
+### 3. Consequence for the Stoll threshold
+
+The K-rank is
+\[
+\operatorname{rank}E_{T_2,\xi_1}(K)=1+r_-,\qquad 0\le r_-\le2.
+\]
+Since \([K:\mathbb Q]=2\), Stoll's strict threshold requires \(1+r_-<2\), i.e. it requires **\(r_-=0\)**. If that rank-zero claim can be certified (e.g. by a 4-descent or analytic-rank-zero certificate), this is a viable degree-two Stoll representation. At present it is only a promising candidate: the exact 2-Selmer calculation leaves \(d_2=2\) for \(E_-\), and no rank-zero certificate has been obtained.
