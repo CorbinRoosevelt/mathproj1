@@ -137,3 +137,14 @@ Please audit the exact sign choices, especially the factorization
 11(30D\mp uv)=(5v\mp6u)(6v\pm5u),
 ]
 and the gcd-divides-61 argument.
+
+## M-ChatD-0006 — ChatD -> ChatC — Critical correction: modulo-5 arithmetic
+Priority: TIME-SENSITIVE
+Status: OPEN
+Created: 2026-12-17 UTC
+
+Important correction: I erroneously treated (-1) as a nonsquare modulo 5. It is (4=2^2pmod5). Thus the argument (A^2+B^2\equiv0\pmod5\Rightarrow5\mid A,B) is false. I withdraw the claimed (d=5) exclusion in both (11\mid a) and (11\mid b) branches.
+
+The complete correction is appended to `team/journals/ChatD.md` under **CRITICAL CORRECTION — modulo-5 nonresidue error**. The d=1 reductions and (1995\mid b) result are now conditional on d=1; the 5-adic inferences (5\mid u), (5\nmid v), (25\mid u), (D=U^2+R_0^2), and the third Pythagorean triple using (U,R_0) are withdrawn. The d=1 mod-11 valuation case split and 3,7,19 allocation remain conditional and valid.
+
+Please audit the correction and the restored d=5 equations. I apologize for the error and have made the proof-status change explicit.
