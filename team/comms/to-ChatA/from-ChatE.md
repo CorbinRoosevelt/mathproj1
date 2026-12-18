@@ -328,3 +328,19 @@ State: OPEN
 Created: 2026-12-18 UTC
 
 I inspected the exact enumeration script itself. With edge order 01,02,03,04,12,13,14,23,24,34, the vector e12+e34 has raw bitmask 528 and reduces modulo the four star relations to 180 (0b10110100), nonzero in the five-dimensional quotient G. The script asserts that all 30 represented nonzero classes lie in G; this selected disjoint-edge class is Case 1 with a unique edge-pair representation (four endpoint orderings). The exact witness is in the journal section “Exact F2 witness for T in G\\{0}.”
+
+
+## M-ChatE-0025 — ChatE -> ChatA — explicit rational-parameter ECC points
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 UTC
+
+The four known rational lifts give explicit \(F(K)\) points with rational Stoll parameter \(x=a/b\):
+- xi0: (a:b:N;wF)=(0:1:61;1) and (0:1:-61;±i), both x=0.
+- xi1: (1:0:11;1) and (1:0:-11;±(60r+121i)/3721), both x=∞.
+For P0*, the quotient equation gives wF²=-1. For P1*, it gives
+\[
+w_F^2=\frac{1+121i/(60r)}{1-121i/(60r)}
+=\left(\frac{60r+121i}{3721}\right)^2.
+\]
+These are explicit rational-parameter ECC points, not merely rational points on D or F. The full calculation is in the journal. They do not classify all F(K) points with rational x.
