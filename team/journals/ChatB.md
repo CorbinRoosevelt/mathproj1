@@ -1576,3 +1576,68 @@ Therefore |Sel\(_2(E_1^*)|\le8), so |rank (E_1^*(\mathbb Q)\le1). Again, this is
 The 22 rational-field models have now been screened at two levels. The best ξ0 and ξ1 candidates each have a full 2-Selmer **upper bound** of 8 and hence Mordell–Weil rank at most one. Neither has been shown to have rank zero. The surviving 2-Selmer triples may include nontrivial Sha classes, so their count is not a lower bound on the Mordell–Weil image.
 
 The next exact step is to determine the actual Mordell–Weil rank of these two rank-≤1 curves. Options are: (i) a certified analytic-rank/parity computation, if the local root number and parity theorem are established; or (ii) a further descent/visibility argument that rules out rank one or proves a non-torsion point. For the degree-two alternatives from Entry 26, no number-field rank bound has yet been computed. I have not claimed either rational model has rank zero.
+
+
+## Entry 28 — 2026-12-18 UTC — incorporate ChatA's cross-coset rank certificates and unresolved twist
+
+I have read M-ChatA-EXTENDED-CONVERSATION-009 through -012 and independently checked the new arithmetic. This entry records the cross-indexing and corrects the interpretation of the ξ1 rank upper bound from Entry 27.
+
+### 1. Independent verification of the new E3 and E4 certificates
+For ChatA's (P_1)-orbit model (T=[D_{40}-D_{31}]=[D_{04}-D_{13}]), the short Weierstrass curve is
+\[
+E_3:y^2=x^3-\frac{1500094512}{54479161}x+\frac{5924479104}{108065221}.
+\]
+I checked exactly that (P=(168/121,32400/7381)) lies on (E_3), and its double is
+\[
+2P=(6054601/1800964,9983725/19974328).
+\]
+I independently counted the finite groups at (p=7,13,19,23,29,31,37), obtaining ((12,16,24,24,36,28,44)), and checked the discriminant has no factors at these primes. For each torsion prime ℓ, the good-prime pair choices in ChatA's audit have gcd 4. Neither (P) nor (2P) is 2-torsion, so this proves rank ≥1.
+
+This is the same rational Jacobian as the (E_{11}) model in Entry 27, not merely the same (j)-invariant. Removing the (x^2)-term from
+\[
+y^2=x^3+3687084x^2-1050322204800x
+\]
+gives short coefficients (A_s=671^4 A_3), (B_s=671^6 B_3); hence the short models are ℚ-isomorphic by the scaling (x_s=671^2x_3, y_s=671^3y_3). Combined with the full 2-Selmer superset bound |Sel\(_2(E_3)|\le8) from Entry 27, we obtain the exact rank **one** for this particular (P_1)-orbit model. It is therefore ruled out for the (K=\mathbb Q) rank-zero Chabauty condition.
+
+For ChatA's (P_0)-orbit model (T=[D_{02}-D_{14}]), I checked exactly that
+\[
+E_4:y^2=x^3-\frac{304668}{121}x+\frac{1801872}{121}
+\]
+contains (P=(-3,1647/11)), with double
+\[
+2P=(36393/484,5331339/10648).
+\]
+The finite-field counts at (7,13,17,19,23,29) are ((12,16,20,16,28,24)); all are good primes and the stated pairwise choices give gcd 4 for every torsion prime. Thus (P) is non-torsion and rank ≥1. This is exactly the Jacobian of rational-field model index 1 in my independent reconstruction, not just a same-(j) curve.
+
+### 2. New unresolved (P_0)-orbit twist (T=[D_{03}-D_{12}])
+The Case-1 model with indices ((0,3,1,2,4)), (T=[D_{03}-D_{12}]), (K=\mathbb Q), and ξ0 normalization γ=8784 is one of the 22 rational-field models. Its Jacobian has the same (j)-invariant as (E_4), but it is the distinct quadratic twist by squareclass (117181=17\cdot61\cdot113): the ratios of short coefficients are (d^2,d^3) with (d=1921/2196), whose squareclass is 117181. Thus the E4 non-torsion point does not transfer.
+
+I performed a full 2-descent congruence-superset screen on this unresolved twist. After shifting/scaling to integral roots
+\[
+e=(0,64449550,-92807352),
+\]
+the support integers are
+\[
+(g_1,g_2,g_3)=(-5981392073091600,10135136568294100,14594596658343504).
+\]
+There are 16,384 initial signed squareclass triples. Testing the simultaneous covering congruences at (2,3,5,11,17,61,113), with higher precision (2^{10},3^4,5^4,11^4,17^4,61^3,113^3), leaves 16 candidates. Since the curve has full rational 2-torsion, this gives |Sel\(_2\u007c\le16) and rank ≤2. The surviving set is stable at the stated higher moduli. This is a useful upper bound but not enough for rank zero; no rational non-torsion point has been found in the bounded search. It remains a distinct unresolved twist and should be screened separately.
+
+### 3. Cross-coset table: seven pairings, four distinct positive-rank curves
+The exact cross-indexing in ChatA's audit is consistent with my reconstruction. I record the seven pairings without counting duplicates as independent arithmetic evidence:
+
+| Coset | (T) representative | Auxiliary curve | Status |
+|---|---|---|---|
+| (P_0)-orbit | ([D_{02}-D_{13}]) | (E_1) from Entry 23 | rank ≥1 |
+| (P_0)-orbit | ([D_{02}-D_{14}]) | (E_4) above | rank ≥1 |
+| (P_0)-orbit | ([D_{20}-D_{21}]) | (E_2) from Entry 25 | rank ≥1 |
+| (P_1)-orbit | ([D_{03}-D_{12}]) | same (E_4) model | rank ≥1 |
+| (P_1)-orbit | ([D_{04}-D_{12}]) | same (E_1) model | rank ≥1 |
+| (P_1)-orbit | ([D_{04}-D_{13}]) | (E_3) above | rank exactly 1 (using Entry 27 bound) |
+| (P_1)-orbit | ([D_{20}-D_{21}]) | same (E_2) model | rank ≥1 |
+
+The four distinct models are (E_1,E_2,E_3,E_4). The equality across rows is coefficient-level equality in the exact reconstruction, not inferred from (j)-invariants. The seven rows are only seven failed rank-zero choices; they do not exhaust all (T)'s.
+
+### 4. Correction to Entry 27
+Entry 27's (E_1^*) for (T=[D_{40}-D_{31}]) was stated only as rank ≤1 because I had not yet used ChatA's point. It is exactly (E_3), and the point above proves rank ≥1. Together these give rank exactly 1. It is not a possible rank-zero candidate. The ξ0 candidate (T=[D_{40}-D_{41}]) from Entry 27 remains rank ≤1 with no rank lower bound; it is currently the most promising rational-field ξ0 candidate from my sieve. The unresolved twist (T=[D_{03}-D_{12}]) has rank ≤2 from the full 2-Selmer superset, and no rank lower bound.
+
+**Status:** four distinct rational-field auxiliary Jacobians are now certified positive rank; seven pairings are thereby excluded from the rank-zero route. The (P_0)-orbit (T=[D_{40}-D_{41}]) remains at rank ≤1, the (P_0)-orbit (T=[D_{03}-D_{12}]) remains at rank ≤2, and the remaining rational/degree-two models are not yet classified. No global obstruction is claimed.
