@@ -1034,3 +1034,11 @@ Thus 3 divides both (xy) and (uv) in the (d=5) rows. The full factor placement i
 The difference-residue arguments are the same as in the preceding table: in (11\mid a), (v^2-u^2=11D) with (D) square mod 3 and 11 a nonsquare, forcing (3\mid v); in (11\mid b), (v^2-u^2=E) with E square mod 3, forcing (3\mid u). The p=3 factor in (xy) is placed by (y^2-x^2=D) (forcing (3\mid x)) or (y^2-x^2=11E) (forcing (3\mid y)).
 
 Accordingly, the exact product table's (d=5,p=3) row is ((1+v_3(P),1)), not ((v_3(P),0)). All other rows are unchanged.
+
+
+### Correction — include the common 3-factor in the four-branch factor placement table
+The four-branch support table's (d=5) rows omitted the factor 3 contributed by the scale (30/d=6) in (B=uv). The corrected p=3 placements are:
+- (11\mid a,d=5): (3\mid x) and (3\mid v);
+- (11\mid b,d=5): (3\mid y) and (3\mid u).
+
+For (d=5), (v_3(A)=1+v_3(P)\ge2), (v_3(B)=1), and (3\mid P), (3\nmid Q). The p=3 factor in (xy) is allocated by (y^2-x^2); the baseline p=3 factor in (uv) is allocated by (v^2-u^2). The p=3 placements in the (d=1) rows are unchanged.
