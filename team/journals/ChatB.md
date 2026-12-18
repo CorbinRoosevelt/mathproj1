@@ -1724,3 +1724,16 @@ For indices ((2,0,1,3,4)), the rational (j)-invariant is (12247559771044/3294225
 
 ### E. Conclusion
 No degree-two model examined here has a certified rank bound at most one. The ξ0 Q(i) candidate has rank upper bound 8; the best ξ1 Q(i) candidate has rank upper bound 3. The remaining Q(i) models and the Q(\sqrt{3842}) / Q(\sqrt{-3842}) models have not yet been screened. The rank decompositions and local congruence supersets are exact calculations, but the resulting upper bounds are too weak to meet Stoll's Chabauty threshold.
+
+
+## Entry 32 — 2026-12-18 UTC — additional (\mathbb Q(\sqrt{-3842})) rank decomposition
+
+I also screened the lowest-discriminant non-Gaussian quadratic field for ξ1. The Case-1 model with indices ((2,0,4,1,3)), (T=[D_{20}-D_{41}]), has radicands
+\[
+b=-13831200/121=-3842(60/11)^2,\qquad b'=3600=60^2,
+\]
+so (K=\mathbb Q(\sqrt{-3842})) (field discriminant (-15368)). Its genus-one Jacobian has rational (j=359194138576/188375625) and is the base change of a rational quadratic twist (E_0^{(d)}) with (d=763293/2821).
+
+The rational base curve (E_0) has full rational 2-torsion. For the two rational twists (E_0^{(d)}) and (E_0^{(-3842d)}), the full 2-descent congruence supersets leave 8 and 16 Kummer triples respectively, giving rank upper bounds 1 and 2 over ℚ. Therefore the rank over (K) is at most 3, not at most 1. The higher-modulus screen for the second twist (moduli (2^{10},3^4,5^4,11^4,17^3,61^3,113^3)) remains at 16 survivors.
+
+This is a better decomposition than the second Q(i) candidate in Entry 31, but still does not meet the Chabauty threshold. It is a ξ1 candidate; no rank bound for the corresponding ξ0 ℚ(\sqrt{-3842}) models is certified here. Other ℚ(\sqrt{3842}) / ℚ(\sqrt{-3842}) models have not yet been directly descended unless they happened to admit a rational-twist decomposition. No degree-two model with total rank bound at most one has been found.
