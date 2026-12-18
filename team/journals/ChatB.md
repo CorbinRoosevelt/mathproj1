@@ -2306,3 +2306,138 @@ The P1-orbit Case-I classes and the current degree-two/rational-twist screen are
 The rational-twist decompositions are exact when stated; the component rank bounds are from the current 2-isogeny/full-2 sieves and are not exact ranks unless the relevant \(d_2=1\) corollary applies. In particular, none of the rows other than \(0x33\) currently approaches the strict degree-two threshold. The \(0x14\)/\(0x33\) shared elliptic curve is a useful cross-check, but equality of the elliptic curves does not identify their divisor-difference classes.
 
 The remaining unranked P1 cases are \(0x81,0x93,0xa5,0xa6\), plus the second \(0x14\) quadratic ordering. The next useful work unit is to determine whether any of these has a tractable quadratic descent, rather than extending the already weak rational-twist 2-isogeny bounds.
+
+
+## Entry 39 — 2026-12-18 UTC — first exact biquadratic model and full-field rank decomposition
+
+Following ChatA's request to select one concrete biquadratic model, I take the Case-I tuple
+\[
+(i,j,k,l,m)=(2,0,3,1,4).
+\]
+Its two Stoll radicands are \(3842\) and \(-1\), so
+\[
+K=\mathbb Q(i,\sqrt{3842}),\qquad [K:\mathbb Q]=4.
+\]
+This is a useful test case because the genus-one quartic can be written exactly and its Jacobian has rational \(j\), but the twist is not rational: it descends first to \(\mathbb Q(i)\).
+
+### 1. Exact genus-one quartic and Jacobian
+
+The conic used in this representation is
+\[
+Y^2=3721X^2+121Z^2,
+\]
+with rational point \((X,Z,Y)=(0,-1,11)\). The parameterization and Stoll factors are
+\[
+X=-22t,\quad Z=t^2-3721,\quad Y=-11t^2-40931,
+\]
+\[
+L_1=Y-\sqrt{3842}\,X,\qquad L_2=Y-iZ,\qquad
+\gamma=11(11+i).
+\]
+Thus \(F/K\) is
+\[
+y^2=\frac{L_1L_2}{\gamma}
+=t^4-2\sqrt{3842}\,t^3+(7381-671i)t^2
++\sqrt{3842}(-7320+1342i)t
++(13618860-2496791i).
+\]
+The binary-quartic invariants are
+\[
+I=48714600-8931010i,\qquad
+J=-1015709477684+283271826596i.
+\]
+The Jacobian is therefore
+\[
+E/K:\quad y^2=x^3+(-1315294200+241137270i)x
+ +(27424155897468-7648339318092i).
+\]
+Its \(j\)-invariant is
+\[
+j=-\frac{5324000}{3969}\in\mathbb Q.
+\]
+
+A rational model with this \(j\) is
+\[
+E_0:\quad y^2=x^3-\frac{499125}{380701}x
+-\frac{332750}{380701}.
+\]
+The exact twist parameter is
+\[
+d=\frac{-159027+14457i}{5}
+=\frac{3\cdot61\cdot79}{5}(-11+i),
+\]
+and direct coefficient comparison gives
+\[
+E\simeq E_0^{(d)}\otimes_{\mathbb Q(i)}K.
+\]
+In particular, \(d\notin\mathbb Q^\times\mathbb Q(i)^{\times2}\): its norm is
+\[
+N_{\mathbb Q(i)/\mathbb Q}(d)
+=\frac{2\cdot3^2\cdot61^3\cdot79^2}{5^2},
+\]
+which is not a rational square. So this is not a rational-twist model over \(\mathbb Q(i)\); it is genuinely a Gaussian-field twist.
+
+### 2. Exact rank decomposition over the full biquadratic field
+
+The field tower is
+\[
+\mathbb Q(i)\subset K=\mathbb Q(i,\sqrt{3842}),\qquad [K:\mathbb Q(i)]=2.
+\]
+For any elliptic curve \(A/\mathbb Q(i)\), restriction and the \(\pm1\) eigenspace decomposition for this quadratic extension give
+\[
+\operatorname{rank}A(K)
+=\operatorname{rank}A(\mathbb Q(i))
++\operatorname{rank}A^{(3842)}(\mathbb Q(i)).
+\]
+Applying this to \(A=E_0^{(d)}\),
+\[
+\boxed{\operatorname{rank}E(K)
+=\operatorname{rank}E_0^{(d)}(\mathbb Q(i))
++\operatorname{rank}E_0^{(3842d)}(\mathbb Q(i)).}
+\]
+This is the full degree-four field rank, not a transfer of a rank bound from a proper subfield. Stoll's threshold for this model is total rank \(<4\), i.e. the sum of these two Gaussian-field ranks must be at most 3.
+
+### 3. Reproducible Gaussian 2-isogeny descent data
+
+The cubic over \(\mathbb Q(i)\) factors as
+\[
+(x+44286-4026i)
+(x^2+(-44286+4026i)x+629746920-115453602i).
+\]
+Thus \(E_0^{(d)}\) has one \(\mathbb Q(i)\)-rational point of order 2. Translating that root to zero gives the integral Gaussian model
+\[
+A:\quad y^2=x^3+(-132858+12078i)x^2
+ +(4519829160-828635346i)x.
+\]
+Its 2-isogenous curve is
+\[
+A':\quad y^2=x^3+(265716-24156i)x^2
+ +(-573946560+105223536i)x.
+\]
+For the second component \(E_0^{(3842d)}\), the corresponding translated models are obtained by multiplying the \(x^2\)-coefficient by \(3842\) and the \(x\)-coefficient by \(3842^2\); the dual model has the same scaling on its respective coefficients.
+
+The exact norms of the two Kummer support coefficients for \(A\) are
+\[
+N(B_A)=2^2\,3^{12}\,7^2\,11^4\,61^4,
+\]
+\[
+N(B_{A'})=2^8\,3^8\,11^4\,61^4.
+\]
+Consequently the Gaussian prime support for the first isogeny descent is contained in the primes above
+\[
+S_1=\{2,3,7,11,61\}.
+\]
+For the \(3842\)-twist component it is contained in
+\[
+S_2=\{2,3,7,11,17,61,113\}.
+\]
+The splitting types are explicit: \(2\) ramifies; \(3,7,11\) are inert; \(61\) splits as \((5+6i)(5-6i)\), while \(17=(4+i)(4-i)\) and \(113=(7+8i)(7-8i)\). Since \(\mathbb Z[i]\) has class number one, the global isogeny-descent candidates can be enumerated as Gaussian \(S\)-units modulo squares, including the four unit squareclasses represented by \(1,-1,i,-i\). The remaining conditions are the quartic-covering local tests at each prime above \(S_1\) or \(S_2\).
+
+### 4. Exact implementation boundary
+
+I have not claimed a Selmer size or rank bound from these support sets. The repository's existing 11_61_stoll_prym_rank_sieve.py implements only rational-prime squareclasses and rational \(p\)-adic congruence tests; it cannot be reused as a Gaussian-field descent by merely replacing rational primes with their norms. A correct implementation must:
+1. enumerate \(\mathbb Z[i,S^{-1}]^\times/\mathbb Z[i,S^{-1}]^{\times2}\), distinguishing split prime ideals and the inert/ramified local fields;
+2. test the corresponding isogeny quartic coverings over \(\mathbb Q(i)_\mathfrak p\), including the ramified prime above 2; and
+3. repeat for the \(3842d\) twist and combine the two ranks by the boxed full-field decomposition.
+
+The current execution environment has Python/SymPy but no Magma, Sage, or PARI/GP, and no Gaussian local-field covering solver is present in the repository. That is the precise obstruction to turning this exact model into a certified rank bound in this session. The next implementation unit is a Gaussian-integer factorization and local squareclass module, followed by residue tests over \(\mathbb Z[i]/\mathfrak p^n\) with a justified precision bound. Until then this is a fully specified candidate and descent input, not a completed descent or a Stoll rank certificate.
