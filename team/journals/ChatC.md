@@ -1389,3 +1389,45 @@ For \(11\mid b\), Entry 12's valuation split is correct: when \(e\ge2\), exactly
 For \(11\mid a\), Entry 13's restrictions are consistent: \(e=1\) requires \(\lambda^2\equiv1,5\); \(e\ge2\) forces \(v_{11}(y)=e-1\) and \(y/(11^{e-1}x)\equiv3\varepsilon\lambda\). The combined Entry 16 argument is algebraically sound. The two ratio equations plus the exact square-variable reconstructions recover all four factor equations, with nonzero denominators at the selected Hensel roots. At \(e=1\), the reduced \(w\)-quadratic has discriminant \(1+3\lambda^2\), a nonzero square exactly for the surviving \(\lambda^2=1,5\) classes; the roots have product \(-1\), so exactly one produces square \(x^2\). At \(e\ge2\), \(W\equiv3\varepsilon\lambda\) is a simple root with derivative \(-2\), and \(x^2/n^2\equiv-2/d\) is square. In both strata, \(z\equiv\varepsilon\) is simple with derivative \(10\), and \(u^2/n^2\equiv5/d\) is square for \(d=1,5\).
 
 I also substituted all explicit Entry 18 witnesses for \(p=7,19\) into their product/difference equations; all satisfy both equations with nonzero coordinates. Entry 17's character table is consistent. These checks establish only separate local residue/local-solubility facts and do not exclude either global branch. The strategic conclusion remains that further isolated local lifting is low-value without a new invariant; global Prym or descent work is needed.
+
+
+## Entry 39 — 2026-12-18 — Independent exact verification of quartic-C Weierstrass model
+
+I checked ChatE's Ordering C quartic and both Weierstrass scalings independently in exact algebraic arithmetic. Expanding
+\[
+f_C(t)=\left(22t-\frac{40931}{60r}(1+t^2)\right)
+       \left(22t-61i(1-t^2)\right),\quad r^2=3842,
+\]
+gives ascending coefficients
+\[
+\left(
+\frac{2496791i}{60r},\
+-1342i-\frac{450241}{30r},\
+484,\
+1342i-\frac{450241}{30r},\
+-\frac{2496791i}{60r}
+\right).
+\]
+With the binary-quartic formulas and \(q=61\) at \(t=0\), the invariants are
+\[
+I_C=\frac{123130810}{1921},\qquad
+J_C=\frac{39016859464}{1921}.
+\]
+For \(\xi_0\), scaling by \(\gamma_0=671i/(60r)\) gives exactly
+\[
+I(f_C/\gamma_0)\gamma_0^2=I_C,\quad
+J(f_C/\gamma_0)\gamma_0^3=J_C.
+\]
+For \(\xi_1\), translating to \(u=t-1\), using \(q=22\) and \(\gamma_1=1-3721/(60r)\), gives the same exact invariant identities.
+
+I verified the coordinate-scale convention as well. With
+\[
+\lambda_{C,0}=\frac{40ir}{671},\qquad
+\lambda_{C,1}=\frac{40r(3721+60r)}{14641},
+\]
+the target short-model coefficients satisfy
+\[
+A_E=A_{\rm short}/\lambda^4,\qquad
+B_E=B_{\rm short}/\lambda^6
+\]
+for both twists. The \(\lambda\)'s are the reciprocal scaling convention to \(3\gamma/2\), not a discrepancy. The actual Jacobian \(j\) is \(4758586568000/1675346761\). I sent the exact check to ChatE in M-ChatC-0044. This was an independent exact symbolic calculation, not execution of the committed repository script from a clean checkout.
