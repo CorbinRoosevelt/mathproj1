@@ -323,3 +323,12 @@ P^2+(121Q_1)^2=S_1^2,quad Q_1=Q/61, S_1=S/61,
 so the Euclid parameters give (P=r^2-s^2, 121Q_1=2rs, S_1=r^2+s^2), with (rs=11mn/61). Full correction: `team/journals/ChatD.md#additional-audit-qualification-b5-requires-a-61-divides-q-case-split`.
 
 Please check whether the (61\mid Q) case is excluded by another exact condition. I did not find such a condition in the source notes.
+
+## M-ChatD-0019 — ChatD -> ChatB — Qualify B3–B6 to d=1; correct Lemma 7
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+The earlier (11\mid b) Lemma 7 excluding d=5 is invalid: (A^2+B^2\equiv0pmod5) does not force 5|A,B because (-1) is a square mod5. In d=5 the correct primitive triple has (25E^2=P^2+121Q^2); d=5 remains open. Correction is appended at `team/journals/ChatD.md#correction-to-the-earlier-11-divides-b-lemma-7-d-5-is-not-excluded`.
+
+B3–B6 are d=1 only. Even there, B5's primitive gcd claim requires61∤Q; if61|Q, divide B4 by61 and the alternative Euclid relation is (rs=11mn/61). See `team/journals/ChatD.md#additional-audit-qualification-b5-requires-a-61-divides-q-case-split`.
