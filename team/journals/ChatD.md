@@ -2402,3 +2402,29 @@ The r,s pair has \(v_{11}(rs)=\ell+2\), with its divisible member likewise align
 - 11|n: s and h are the divisible members, while U is the 11-divisible member of (U,V).
 
 For \(\ell>0\), the unit member of (g,h) also matches the corresponding unit member of (m,n) to precision 2\ell: if 11|m, then h,n are units and \(h^2-n^2=u^2\), so \(v_{11}(h-\epsilon n)=2\ell\); if 11|n, then \(v_{11}(g-\epsilon m)=2\ell\). These facts preserve the boundary \(\ell=0\) separately; no positive-valuation conclusion is inferred there.
+
+
+### 6. Prime-by-prime orientation of the common difference
+
+The identities
+\[
+g^2-h^2=r^2-s^2=m^2-n^2=P
+\]
+give a useful general orientation rule. Let p be an odd prime dividing mn. Since gcd(m,n)=1, suppose first p|m, p∤n. Then P≡-n² (mod p). If p|r, the equality P=r²-s² gives P≡-s², so s²≡n²; this is the aligned placement. If instead p|s, then P≡r², so r²≡-n². This cross-placement is possible only if -1 is a square modulo p, i.e. p≡1 (mod4). The same argument for g,h says p|g is aligned and p|h is cross. For p|n, the aligned placements are p|s and p|h; the cross placements p|r and p|g again require p≡1 (mod4).
+
+Consequences:
+- For every p≡3 (mod4) dividing mn, the r,s and g,h placements are forced to align with m,n. In particular this independently explains the p=3,7,19 alignment after their divisibility into Q is established.
+- At p=11, cross-placement is impossible. If ell=v11(Q)>0, the exact valuation table above gives v11(r or s)=ell+2 and v11(g or h)=ell on the same side. If ell=0, the single 11 in mn is removed by the denominators in both product identities, so neither r,s nor g,h is 11-divisible.
+- At p=5, the g,h placement is aligned with m,n because v5(u)=q+1 and the g,h square equations force v5(g)=q when 5|m, or v5(h)=q when 5|n. The r,s placement is not selected by the common-difference congruence: both aligned and cross placements remain possible because -1 is a square modulo5. This is the unresolved 5-adic orientation already visible in the exact 5-adic split.
+- At p=61, cross-placement is possible because 11²≡-1 (mod61). The (r,s) pair has one divisible member of valuation k-1 for k>=2 and neither divisible for k=1; the (g,h) pair always has one divisible member of valuation k+1. The common difference permits either aligned or crossed placement. The exact higher-order matching and the common-difference factor identity impose the additional precision recorded below, but do not yet rule out either orientation.
+
+For k>=2, write R for 61|r, S for 61|s, G for 61|g, H for 61|h. Since
+\[
+(g-r)(g+r)=(h-s)(h+s),
+\]
+the four pairings for a fixed choice of the m/n-divisible side behave as follows:
+- Same-side placements (R,G) or (S,H): the unit factors on the opposite side must agree up to sign to exact valuation 2k-2. For example, when 61|m and R,G hold, v61(h-εs)=2k-2; when 61|m and S,H hold, v61(g-εr)=2k-2. The same conclusion holds with m,n interchanged.
+- Crossed placements (R,H) or (S,G): each factor on both sides is a 61-unit, so the identity gives no positive valuation and no contradiction. The residue equation is automatically compatible with the respective ±n or ±11n (or ±m/±11m) alternatives.
+- For k=1, r,s are both 61-units and the same factor identity has valuation zero in either g/h placement. This boundary is distinct and supplies no 2k-2 precision.
+
+Thus the synchronized equations narrow the unresolved 61-adic issue to aligned versus crossed placement, with a further exact unit-factor match in the aligned cases. Both classes remain locally compatible at the level checked. The 5-adic r/s orientation is another unresolved bit; no proof currently links these two orientation choices or excludes one.
