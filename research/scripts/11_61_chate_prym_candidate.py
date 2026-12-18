@@ -484,3 +484,7 @@ print("V4 fixed-point multiplier checks: PASS")
 print("real-quadratic descent of xi1 Jacobian: PASS")
 print("no rational ell34=0 boundary points: PASS")
 print("nonzero F2 class T in G: PASS")
+
+
+# The two F0 twists differ by the rational factor -61/11.
+assert kscale(F(-61, 11), gamma_F0) == c1_real
