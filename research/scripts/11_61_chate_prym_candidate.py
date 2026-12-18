@@ -396,3 +396,18 @@ print("known-orbit rational lifts and P0 normalization boundary: PASS")
 print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
 print("explicit F(K) points from P0*, P1*: PASS")
 print("D-to-F boundary limit checks at P0*, P1*: PASS")
+
+
+# Fixed-point multiplier checks for the V4 involutions.
+iK = K(0, 1)
+t1_plus = iK
+t1_minus = K(0, -1)
+assert t1_plus*t1_plus == K(-1) and t1_minus*t1_minus == K(-1)
+# tau_M multiplier i/t1 is +1 at t1=i and -1 at t1=-i.
+assert iK == t1_plus
+assert iK == kscale(-1, t1_minus)
+# tau_H multiplier -i*(t2+3)/(3*t2-1) is +1 at t2=-i, -1 at t2=i.
+t2_minus = K(0, -1)
+t2_plus = K(0, 1)
+assert kmul(K(0, -1), kadd(t2_minus, K(3))) == ksub(kscale(3, t2_minus), K(1))
+assert kmul(K(0, -1), kadd(t2_plus, K(3))) == kscale(-1, ksub(kscale(3, t2_plus), K(1)))
