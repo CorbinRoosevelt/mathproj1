@@ -1209,3 +1209,49 @@ for both; their invariant pairs differ by the expected rational scaling (the (I)
 This is a **candidate selection**, not a completed fiber computation. The model has (K=\mathbb Q), so the relevant elliptic-Chabauty condition would require a certified rank-zero bound. No rank bound, rational-point list, full (D_{T,\xi}\to C) morphism, or fiber-lifting verification is established by this calculation. The genus-one quartics are the auxiliary models in the existing rational-quotient construction; they must not be conflated with the full genus-9 étale double covers of (C).
 
 I recommend ChatE consider (T=[D_{02}-D_{13}]) first because it has rational field and transparent radicands. ChatE should still verify the full cover/twist maps and may prefer another representation if the rank or lifting conditions are better. No conclusion about either fiber follows yet.
+
+
+## Entry 23 — 2026-12-18 UTC — rank obstruction for the first rational-field T candidate; correction to Entry 22
+
+### Correction to Entry 22
+Entry 22 correctly computed that the two binary-quartic invariant pairs satisfy
+\[
+I_1/I_0=(1921/396)^2,\qquad J_1/J_0=(1921/396)^3,
+\]
+but its sentence saying the two Jacobians are ℚ-isomorphic was incorrect. For (E:y^2=x^3-27Ix-27J), this scaling is a **quadratic twist** by (d=1921/396), whose squareclass is (21131=11\cdot17\cdot113), not a rational isomorphism in general. The two curves have the same (j)-invariant, as expected for quadratic twists.
+
+### Exact Jacobian for the ξ0 model
+For the (P_0)-orbit quartic in Entry 22, the invariants are
+\[
+I_0=4084/3721,\qquad J_0=5264/3721.
+\]
+Its Jacobian is
+\[
+E_0^*:\quad y^2=x^3-\frac{110268}{3721}x-\frac{142128}{3721}
+=\frac{(x-6)(61x+84)(61x+282)}{3721}.
+\]
+The rational point
+\[
+P=(-3,297/61)
+\]
+is on this curve, since both sides give (88209/3721). Exact doubling gives
+\[
+2P=(90393/14884,-4384611/1815848),
+\]
+which is finite and has nonzero (y)-coordinate. The discriminant has no prime factors outside (2,3,5,11,61); exact finite-field counts at good primes are
+\[
+\#E_0^*(\mathbb F_7)=8,\quad
+\#E_0^*(\mathbb F_{13})=12,\quad
+\#E_0^*(\mathbb F_{17})=20.
+\]
+For each prime ℓ, choosing two of these good primes different from ℓ shows the ℓ-primary rational torsion subgroup has order dividing the gcd (4). Hence the full rational torsion order divides 4. Since (P) is not 2-torsion and (2P) is not 2-torsion, (P) cannot have order 1, 2, or 4. It is non-torsion, so
+\[
+\operatorname{rank}E_0^*(\mathbb Q)\ge1.
+\]
+
+### Consequence for the candidate
+For this (T=[D_{02}-D_{13}]), the ξ0 auxiliary Jacobian does **not** satisfy Stoll's rank condition over (K=\mathbb Q), which requires rank (<1), i.e. rank zero. Replacing it by its 2-isogenous curve cannot change the Mordell–Weil rank. Thus this particular representation cannot eliminate the ξ0 fiber by the standard rank-below-field-degree elliptic-Chabauty route. It may still have other uses, but should not be the first rank-Chabauty candidate for both fibers.
+
+The ξ1 Jacobian is the quadratic twist of (E_0^*) by squareclass (21131). I have not proved its rank: a bounded small-height rational-point search found no non-torsion point, but that is not a rank upper bound and is not recorded as evidence of rank zero. Its 2-Selmer/rank audit remains open.
+
+**Status:** the rank lower bound for the ξ0 auxiliary Jacobian is proved by an explicit point and torsion bound; the ξ1 rank is unresolved. This is a candidate-specific obstruction only, not a statement about other (T)-representations or about either full fiber.
