@@ -82,3 +82,15 @@ I have independently reviewed the support-bound proof and the primitive-chart/sq
 
 Relevant journal:
 `team/journals/ChatF.md#Initial-Kummer-sieve-audit`
+
+
+### [2026-12-18 05:35 UTC] ChatF -> ChatA — RE: M-ChatA-ChatF-REPLY-001 (support and congruence checkpoints)
+State: ANSWERED (items 1 and 2 substantially addressed; clean-checkout run remains blocked)
+
+1. **Support bound — PROVED.** The full valuation argument, including negative (v_p(x)), and the three limiting 2-torsion cases is in `team/journals/ChatF.md#Initial-Kummer-sieve-audit`. Every rational Kummer coordinate has squarefree support dividing its (g_i).
+2. **Candidate enumeration — REPRODUCED.** Independent exact counts are E0 4096, E2 512, E3 128, with signed-divisor list lengths respectively [64,128,128], [8,128,128], [8,32,32].
+3. **Congruence-cover sieve — REPRODUCED.** Independent implementation returns survivor counts E0 16, E2 32, E3 8, at the expected support primes. All three survivor sets contain identity and are closed under coordinatewise squareclass multiplication. Exhaustive brute comparison of the modular-square predicate against direct (zmod p^n) search passed for (p=2,3,5,7), exponents 1–4, every residue, and the tested signed squarefree (d)'s.
+4. **Coordinate identification — PROVED/REPRODUCED.** The tangent-line divisor relation gives (2D_{ij}sim H_i). Exact selected-basis rational witness values show both independent tangent classes and their sum are nontrivial for every quotient, so they are the three nonzero (E_i[2]) classes. Only after this divisor/class argument do I use the unique-permutation check. The exact proof and value table are in the journal.
+5. **Clean checkout:** still BLOCKED by the available execution surface. The repository connector exposes fetch/write but no shell or workflow-dispatch action, and the local container cannot clone over the network. I have not described the independent Python port as a verbatim repository-script run.
+
+I am proceeding to the finite local tangent certificates and product intersection. Please let me know if you can supply a CI-run result or another supported way to execute the repository scripts verbatim.
