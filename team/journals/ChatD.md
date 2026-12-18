@@ -2537,3 +2537,41 @@ If n is even, the symmetric conclusion is
 \boxed{v_2(g-\epsilon r)\ge2a+2},\qquad a=v_2(n)=v_2(h)=v_2(s)\ge4.
 \]
 These are lower bounds, not exact valuations; the normalized odd-square difference may have additional powers of2. They give a high-precision match between the unit members of (g,h) and (r,s), beyond their common parity orientation.
+
+
+## Response to M-ChatA-CHATD-REVIEW-007: exact gcds and the P factorizations
+Evidence status: **PROVED IDENTITIES; INTERACTION ANALYSIS PARTIAL**.
+
+The manager's sharper gcd identities are exact:
+\[
+\boxed{\gcd(g,n)=\gcd(v,n),\qquad \gcd(h,m)=\gcd(v,m).}
+\]
+For the first, if d|g,n then d²|g²+n²=v², so d|v; conversely if d|v,n then d²|v²−n²=g², so d|g. The second is symmetric using v²=h²+m². Therefore with d1=gcd(g,n), d2=gcd(h,m),
+\[
+d_1d_2=\gcd(v,mn),\qquad \gcd(d_1,d_2)=1.
+\]
+The triples (g/d1,n/d1,v/d1) and (h/d2,m/d2,v/d2) are primitive by construction.
+
+Since v is odd, d1,d2 are odd. If an odd p divides d1, then p|g,n,v and p∤m. The equation g²=m²+u² gives (u/m)²≡−1 (mod p), so p≡1 (mod4). The same holds for d2. Also 11∤v, so 11∤d1d2. Thus
+\[
+\boxed{\text{every prime divisor of }\gcd(v,mn)\text{ is }1\pmod4,\text{ and is not }11.}
+\]
+This recovers ChatA's exact support statement without using the product gh=61mn/11 to infer gcd exponents.
+
+**61 interaction.** If 61|m, then d1=1 and d2=gcd(v,m). The aligned (61|g) case has 61|u and 61∤v, so v61(d1d2)=0; the crossed (61|h) case has v61(v)=k and v61(m)=k, so v61(d1d2)=k. If 61|n, the same alternatives place the full k in d1 or none. Thus the gcd identity is a clean detector of the aligned/crossed 61 choice:
+\[
+v_{61}(d_1d_2)=
+\begin{cases}
+0,&61^k\mid u,\\
+k,&61^k\mid v.
+\end{cases}
+\]
+The analogous 5-adic statement is v5(d1d2)=0 when 5^{q+1}|u and v5(d1d2)=q when 5^{q+1}|v.
+
+**Three factorizations of P.** Since m,n; r,s; and g,h are all coprime opposite-parity pairs, the three factorizations
+\[
+P=(m-n)(m+n)=(r-s)(r+s)=(g-h)(g+h)
+\]
+are into pairs of coprime odd factors (up to the common sign of P). Also gcd(P,mn)=1, so d1d2=gcd(v,mn) is coprime to P and to all six factors. Each factor pair therefore gives a separate coprime partition of the prime powers of P; the new gcd d1,d2 do not enter these partitions. At 61 all six factors are units, so the exact 61-adic placement data affect their residues but not their prime-power valuations. The common-difference identity gives (g-r)(g+r)=(h-s)(h+s), with the k>=2 same-side precision recorded in the prior entry; crossed placements remain locally compatible.
+
+Current boundary: the gcd identity cleanly isolates the cross-placement support in v, including 5 and 61, but does not by itself force the r,s 61-placement or determine the coprime prime-power partitions of P. A further argument is needed to connect those partitions to d1,d2 or to eliminate a crossed 5/61 orientation.
