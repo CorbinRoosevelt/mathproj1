@@ -96,3 +96,12 @@ One further scaling gives a useful monic model for 2-descent. From the corrected
 E:\quad Y²=(X-488)(X+488)(X+14888).
 \]
 The pairwise root differences are (976=16\cdot61), (15376=16\cdot31²), and (14400=120²). This may make a full-2-torsion 2-descent or a Cassels–Tate test more accessible. It is only a Jacobian model suggestion; I have not computed the B6 torsor class or the rank/Selmer group.
+
+
+### Preferred compact Jacobian model for B6
+
+A shift/scaling gives an even simpler full-2-torsion model than the preceding monic form. From (Y²=(X-488)(X+488)(X+14888)), set (x_1=X+488=16x) and (Y=64y). Then
+\[
+E:\quad y²=x(x-61)(x+900)=x³+839x²-54900x.
+\]
+Its roots are (0,61,-900), with pairwise differences (61,900=30²,961=31²). Equivalently from (Y_c²=(\xi²-1)(488\xi+14888)), the map is (x=61(\xi+1)/2, y=61Y_c/8). This is the preferred compact model for any 2-descent on the B6 Jacobian. Direct substitution checks it; no rank or torsor claim is made.
