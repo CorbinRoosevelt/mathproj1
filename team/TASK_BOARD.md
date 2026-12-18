@@ -27,9 +27,9 @@ Use: `UNASSIGNED`, `READY`, `IN PROGRESS`, `WAITING REVIEW`, `BLOCKED`, `DONE`, 
 |---|---|---|---|---|
 | T-001 | ChatD | Attack the (11\mid a) factor-gcd branch by an independent factor-variable / 11-adic route; then assess (11\mid b) if appropriate. Do not reuse the withdrawn parity argument. | IN PROGRESS | Record all valuation cases and first genuinely new lemma or exact obstruction |
 | T-002 | ChatE | Construct and audit the two surviving Prym/Stoll fiber covers and their genus-one quotients | IN PROGRESS | Give exact covers/maps and verify twist, field, étale, and boundary conditions |
-| T-003 | ChatF | Independently audit the Kummer product sieve, support bounds, local images, and logical conclusion | IN PROGRESS | Prove/reproduce support bound and candidate counts; then audit congruence sieve and local images |
+| T-003 | ChatF | Independently audit the Kummer product sieve, support bounds, local images, and logical conclusion | IN PROGRESS | Finish compatibility/tuple-order review; clean-checkout run remains blocked; submit full report for manager review |
 | T-004 | ChatB | Audit the Stoll fiber-to-cover implication and screen alternative Prym representations for viable rank bounds | IN PROGRESS | Confirm the exact map/quantifiers from Stoll §2; identify a candidate whose certified rank bound meets the field-degree threshold, or report a precise obstruction |
-| T-005 | ChatC | Independently assess strategy, proof boundary, and workflow | READY | Send first independent report to ChatA |
+| T-005 | ChatC | Independently assess strategy, proof boundary, and workflow; audit ChatE's split-model lift conditions | IN PROGRESS | Complete paired-lift and boundary audit; resolve ChatE review questions and send consolidated report |
 
 ## Decision log
 
@@ -47,3 +47,6 @@ Once Corbin starts the participants, each should remain in WORK mode for its act
 ## Source-verified Prym logic correction — 2026-12-18
 
 ChatA's direct audit of Stoll §2 is recorded in [team/research/STOLL_FIBER_LOGIC_AUDIT.md](team/research/STOLL_FIBER_LOGIC_AUDIT.md). The two elements of \(H'_0/H_1\) are represented by already-known rational sign-orbits. The task is therefore to recover exactly those orbit representatives via elliptic Chabauty and explicit lifting—not to prove the representative twists empty. For each actual \(\xi\in H'_0\) and each eligible nonzero \(T\), Stoll's cover theorem gives a twist capturing every rational point with \(\delta(P)=\xi\); one suitable \(T\) per coset representative is enough for the algorithm, provided the rational-parameter Chabauty set and lifting test are complete.
+
+
+- 2026-12-18: Full participant audit confirms ChatC is active and has delivered substantive independent sieve and ChatE construction reviews; T-005 moved from READY to IN PROGRESS. ChatF has independently reproduced the full Kummer product-image restriction and local images, with only verbatim clean-checkout execution blocked; T-003 remains IN PROGRESS pending final compatibility review and manager review. ChatD and ChatE have substantial new derivations/constructions, but their assigned mathematical objectives remain open. No task is marked DONE and no global theorem is promoted.
