@@ -426,20 +426,7 @@ assert kmul(c1_real, mu2_xi1) == gamma_F1
 
 
 
-print("conics, rational tangent points, and tangent forms: PASS")
-print("twist constants at P0/P1: -900482, -5155964: PASS")
-print("dense-open tangent square-function identities: PASS")
-print("gamma_F normalizations at P0/P1: PASS")
-print("quartic invariants I,J and nonzero discriminant: PASS")
-print("V4 quotient identities: PASS")
-print("quartic-to-Weierstrass coordinate changes for both twists: PASS")
-print("known-orbit rational lifts and P0 normalization boundary: PASS")
-print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
-print("explicit F(K) points from P0*, P1*: PASS")
-print("D-to-F boundary limit checks at P0*, P1*: PASS")
-print("V4 fixed-point multiplier checks: PASS")
-print("real-quadratic descent of xi1 Jacobian: PASS")
-print("no rational ell34=0 boundary points: PASS")
+
 
 
 # Exact F2 witness for T=[D12-D34] in the five-dimensional G quotient.
@@ -477,3 +464,20 @@ T_reduced = reduce_relations(T_raw)
 assert len(relation_basis) == 4
 assert T_raw == 528 and T_reduced == 180 and T_reduced != 0
 assert T_raw.bit_count() % 2 == 0
+
+
+print("conics, rational tangent points, and tangent forms: PASS")
+print("twist constants at P0/P1: -900482, -5155964: PASS")
+print("dense-open tangent square-function identities: PASS")
+print("gamma_F normalizations at P0/P1: PASS")
+print("quartic invariants I,J and nonzero discriminant: PASS")
+print("V4 quotient identities: PASS")
+print("quartic-to-Weierstrass coordinate changes for both twists: PASS")
+print("known-orbit rational lifts and P0 normalization boundary: PASS")
+print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
+print("explicit F(K) points from P0*, P1*: PASS")
+print("D-to-F boundary limit checks at P0*, P1*: PASS")
+print("V4 fixed-point multiplier checks: PASS")
+print("real-quadratic descent of xi1 Jacobian: PASS")
+print("no rational ell34=0 boundary points: PASS")
+print("nonzero F2 class T in G: PASS")
