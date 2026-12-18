@@ -15,7 +15,7 @@ global extension of the rational map at every boundary point, or the
 Prym/Weil-restriction isogeny. Those remain geometric proof obligations.
 """
 from fractions import Fraction as F
-from math import comb
+from math import comb, isqrt
 
 R2 = 3842
 ZERO = (F(0), F(0), F(0), F(0))
@@ -343,14 +343,14 @@ assert cover_ratio((1, 0, -1, 61, 11), gamma_D1) == -4
 # At ell21=0, in b=1 chart, a is a local parameter and
 # ell21 = +/- 6915600*a^2 + O(a^4). The leading coefficient
 # c in w_D^2 = c*a^2 + O(a^4) has nonsquareclass +/-3842.
+def rational_square(z):
+    if z < 0:
+        return False
+    return isqrt(z.numerator)**2 == z.numerator and isqrt(z.denominator)**2 == z.denominator
+
 for m_sign in (1, -1):
     for h_sign in (1, -1):
         c_local = F(6915600*m_sign*(4-5*h_sign), gamma_D0)
         ratio_to_3842 = c_local/F(3842)
         ratio_to_minus3842 = c_local/F(-3842)
-        def rational_square(z):
-            if z < 0:
-                return False
-            return (int(z.numerator**0.5)**2 == z.numerator
-                    and int(z.denominator**0.5)**2 == z.denominator)
         assert rational_square(ratio_to_3842) or rational_square(ratio_to_minus3842)
