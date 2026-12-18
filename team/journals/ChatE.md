@@ -1977,3 +1977,12 @@ where the \(H\)-sign is independent. The \(\ell_{21}=0\) local normalization squ
 | D / \(\xi_1\) | \(\gamma^+_1=2(1+3721/(60r)),\ \gamma^-_1=2(1-3721/(60r))\) | \(P_1^*\) on \(F^+\), \(P_1\) on \(F^-\) | same as D/\(\xi_0\) |
 
 All rank-screen matches remain **UNKNOWN**. The manager audit's aggregate bounds \(13,10\) over two \(\mathbb Q(r)\) cases and \(3\) over a \(\mathbb Q(\rho)\) case have not been matched by exact quartic coefficients, twists, and component signs to any row. No rank calculations have been made by ChatE. ChatC's exact retained-coordinate/boundary reconstruction has been requested through the addressed correspondence file; the matrix above is ChatE's independent reconstruction until that review arrives.
+
+
+### Update to ordering C: quartic-to-Weierstrass maps completed
+The generic quartic transformation already used for ordering A applies to ordering C. For \(\xi_0\), use \(t\) with basepoint \(t=0,W=61\), so \(q=61\) and \(g_0(t)=f_C(t)/\gamma_0\). For \(\xi_1\), use \(u=t-1\) with basepoint \(u=0,W=22\), so \(q=22\) and \(g_1(u)=f_C(u+1)/\gamma_1\). The exact scalings from the resulting short models to \(E_{C,\xi}\) are
+\[
+\lambda_{C,0}=\frac{40ir}{671},\qquad
+\lambda_{C,1}=\frac{40r(3721+60r)}{14641}.
+\]
+I added the full coefficient transformations and assertions for all four \(\lambda^4,\lambda^6\) identities to research/scripts/11_61_chate_prym_candidate.py. The equivalent exact symbolic calculations give zero for all four coefficient differences. Ordering C's quartic/Jacobian coordinate-change status is now PROVED by explicit birational maps, subject to clean-checkout script execution and independent review.
