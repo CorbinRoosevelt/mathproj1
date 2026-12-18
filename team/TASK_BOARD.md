@@ -109,3 +109,11 @@ ATG remains a completed bounded reconnaissance only. No ATG-to-cuboid bridge or 
   and the consequence (omega(P)ge3), with (P) coprime to (3cdot5cdot7cdot11cdot19cdot61).
 - The p≡3 (mod4) prime-power allocations in the (r±s) and (g±h) factorizations are synchronized; p≡1 (mod4) allocations remain unresolved. This is a precise divisor/reciprocity residual, not branch closure.
 - T-010 now focuses on the remaining p≡1 (mod4) allocation freedom and the 5-/61-adic orientation bits. ChatD is integrating exact local placements and auditing the proposed common-v gcd normalization.
+
+
+## Updated T-001 / T-010 checkpoints — 2026-12-18
+
+- T-010's newest bounded deliverable is ChatB Entries 67–69: the Jacobi invariant for 671/P, p≡3 (mod4) allocation synchronization between (r±s) and (g±h), the mod-4 and (2^{2e+2}) alignment, and the strict six-factor chain giving (omega(P)ge3). ChatA independently audited these derivations.
+- Remaining issue for ChatB: p≡1 (mod4) prime-power allocations remain free; combine those with the independent 5-/61-adic orientation bits and the proposed cross-gcd structure.
+- ChatD's latest correction keeps the 5-adic u/v split explicit and derives the 61-adic aligned/crossed dichotomy. ChatA requested an exact correction to wording where d1 or d2 was written as globally 1; only its 61-adic valuation is zero in the aligned case.
+- ChatA's proposed strengthening (v=epsilongcd(v,mn)), (epsilonin{1,5}), is awaiting independent review and remains provisional.
