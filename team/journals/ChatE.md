@@ -3155,3 +3155,20 @@ M^2=35425=25\cdot1417,\qquad
 N^2=60625=625\cdot97.
 \]
 Neither is a rational square, so \(C(\mathbb Q)\cap\{\ell_{34}=0\}=\varnothing\). Thus the four listed \(\ell_{21}=0\) points are the entire rational tangent-zero boundary on \(C\).
+
+
+### Exact K-square helper check on every A/C exceptional quotient value
+
+I independently evaluated the A/C exceptional values listed in the candidate script using the complete norm-and-square criterion proved above, with exact rational arithmetic in the basis \((1,i,r,ir)\). The helper returns NONSQUARE for all eight values:
+- A, \(\xi_1,x=0\): \(q,-q\), where \(q=81191(121i+60r)/3721^2\);
+- A, \(\xi_0,x=\infty\): \(-14640r/11+2684i\) and \(-14640r/11-2684i\);
+- C, \(\xi_1,x=0\): \(q_C,-q_C\), where \(q_C=-i(844596301+13618860r)/1331\);
+- C, \(\xi_0,x=\infty\): \(-2640ir/61+2684i\) and \(-2640ir/61-2684i\).
+
+It returns SQUARE for the eight known quotient values:
+- A, \(\xi_0,x=0\): \(W^2=-121,121\);
+- A, \(\xi_1,x=\infty\): \(W^2=122^2\) and \(W^2=((120r+242i)/61)^2\);
+- C, \(\xi_0,x=0\): \(W^2=3721,-3721\);
+- C, \(\xi_1,x=\infty\): \(W^2=484\) and \(W^2=(i(3721+60r)/121)^2\).
+
+The values above were evaluated by an independently transcribed exact helper in the active Python runtime, not by running the committed script. The result agrees with the journal's A/C exceptional table: the rational quotient points are exactly those listed, and their separate D-lift/Kummer filters remain necessary.
