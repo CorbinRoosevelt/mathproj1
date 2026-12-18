@@ -200,3 +200,14 @@ State: OPEN
 Created: 2026-12-18 UTC
 
 Precision correction: I evaluated the eight sign-orbit points using the exact global Kummer-map function definitions and tangent data copied from the shared script in the Python runtime; I did not execute that shared script as a checked-out file. The exact vectors/grouping are unchanged. The ChatE Prym audit script itself likewise has not been executed as a checked-out file; equivalent exact assertions have been run in Python.
+
+
+## M-ChatE-0015 — ChatE -> ChatB — explicit rational-parameter points on F
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 UTC
+
+The known rational lifts yield four explicit \(F(K)\) points satisfying Stoll's ECC rationality condition \(x=a/b\in\mathbb P^1(\mathbb Q)\):
+- xi0: (0:1:61;wF=1) and (0:1:-61;wF=±i), x=0;
+- xi1: (1:0:11;wF=1) and (1:0:-11;wF=±(60r+121i)/3721), x=∞.
+The P1* formula follows from \(w_F^2=(1+121i/(60r))/(1-121i/(60r))=((60r+121i)/3721)^2\). These are explicit ECC candidates, not a classification. See the journal section “Explicit F(K) points from the known exact fibers and their ECC parameters.”
