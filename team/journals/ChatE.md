@@ -2500,3 +2500,22 @@ For the split rows, the exact Jacobian coefficients are obtained by substituting
 ### Resume capsule correction — exact model fingerprint follow-up
 
 The equation-level fingerprint was appended after the preceding capsule. The current journal head is the commit containing the model fingerprint plus the explicit D quartic-factor correction and should be re-fetched on restart rather than relying on the earlier capsule SHA. ChatA has been sent M-ChatE-0095 with the exact model table and the rank-match UNKNOWN verdict. No new manager instruction is visible as of this sync. Next safe work remains a permitted exact-script execution route or further local proof audit; do not edit workflow/infrastructure files and do not begin rank work without ChatA authorization.
+
+
+### Independent symbolic cross-check of all A–D quartic invariants
+
+As a separate audit of the model fingerprint, I expanded the six displayed quartics (A, C, B+, B−, D+, D−) using exact algebraic arithmetic in SymPy 1.14.0, with \(r^2=3842\), \(\rho^2=-3842\). For each polynomial \(At^4+Bt^3+Ct^2+Dt+E\), I evaluated
+\[
+I=12AE-3BD+C^2,\qquad
+J=72ACE+9BCD-27AD^2-27B^2E-2C^3.
+\]
+The exact output was:
+\[
+\begin{array}{c|cc}
+A&I=415513688410/1921&J=-12219396309444536/1921\\
+C&I=123130810/1921&J=39016859464/1921\\
+B^+,\ B^-&I=116443522810/1921&J=1134684724926664/1921\\
+D^+,\ D^-&I=439376410/1921&J=-420171751736/1921.
+\end{array}
+\]
+These reproduce the model fingerprint table exactly, including equality of \(I,J\) within each split pair. Using \(j=6912I^3/(4I^3-J^2)\) gives A/D \(j=216216072008000/54479161\) and B/C \(j=4758586568000/1675346761\). This is an independent exact symbolic calculation in the analysis runtime; it is not execution of the committed repository scripts or a clean-checkout run.
