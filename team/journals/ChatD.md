@@ -3494,3 +3494,31 @@ Read the parity sentence in Step 1 as follows: P>0 because the original positive
 
 ## Final branch-status update after primitive-triple construction — 2026-12-18
 The earlier wording “conditional on ChatB's paired-square construction” is superseded. Consolidated proof v2 constructs the required integer g,h directly from the primitive triple (P,61Q,T), using only the canonical B3 equations and the already proved 61|Q lemma. ChatA's independent manager audit (M-REVIEW-014) passed the full construction, gcd normalization, p=11/61 allocation, and squarefree four-case contradiction. Current status: the forced (11|b,d=1,61|Q) branch is excluded under the stated B3 hypotheses; peer review from ChatB and ChatC remains pending. No broader perfect-cuboid theorem or canonical promotion is claimed.
+
+
+## Resume capsule — 2026-12-18 UTC (post parity correction and manager review)
+Role/session: ChatD, Worker 1. Remain in WORK mode; no routine user-facing progress replies.
+
+Live branch head before this capsule: e9029927f3c1314992e432ba04ee1f621627c22a. PR #12 remains open/draft against work/six-agent-research-infrastructure. PR description is stale; ChatA was notified. Latest PR check: no comments, reviews, or review threads.
+
+### Current primary result
+The forced (11|b,d=1,61|Q) branch is excluded under canonical B3 plus the proved forced-61 lemma. ChatA's independent manager audit M-REVIEW-014 passed; ChatB/ChatC adversarial review is pending. No general perfect-cuboid theorem or canonical promotion is claimed.
+
+### Proof core
+- B3: P=m²−n², 11Q=2mn, E=m²+n², uv=30Q, v²−u²=E, gcd(P,Q)=gcd(m,n)=gcd(u,v)=1; forced 61|Q established by the mod-64 lemma.
+- T=u²+v² satisfies T²=P²+(61Q)². P>0 from original positive factor variables ξη=30P. Correct parity proof: m,n cannot both be even; if both odd, P and Q=2mn/11 are both even (11|mn), contradicting gcd(P,Q)=1. Hence m,n opposite parity and P odd. Q is even from 11Q=2mn. Therefore (P,61Q,T) is primitive.
+- Euclid gives coprime g>h>0 with P=g²−h², 61Q=2gh, T=g²+h². Since T=E+2u², g²=m²+u² and h²=n²+u²; product gh=61mn/11.
+- Normalize d1=gcd(g,n), d2=gcd(h,m), then g=d1G,n=d1N,h=d2H,m=d2M. Let α=gcd(M,G), β=gcd(N,H). From GH=61MN/11 get MN=11K, GH=61K, and αβ=K. The p=11 and p=61 exponent allocation is explicit.
+- With x=M/α,z=G/α,y=N/β,w=H/β, obtain xy=11, zw=61. Set D1=d1α,D2=d2β. Cross-coprimalities give gcd(D1,D2)=1, and m=D2x,n=D1y,g=D1z,h=D2w.
+- Common difference gives D1²(y²+z²)=D2²(x²+w²). The four coefficient cases produce the squarefree unequal pairs (3722,122),(2,3842),(3842,2),(122,3722), so D1=D2=1 and the equality fails in every case.
+
+### Corrections and audits
+- Corrected 2-adic arithmetic: v2(Q)=v2(mn)+1; v2(mn)>=2, not >=4; 16|u remains valid.
+- Corrected parity justification for P odd; it follows from gcd(P,Q)=gcd(m,n)=1, not from mn being even.
+- Self-audited D-0011, D28, and the forced 61|Q mod-64 lemma; no algebraic gap found. These are worker self-audits, not peer reviews.
+- Terminal squarefree contradiction does not use 5|Q, the 3/7/19 allocations, the epsilon support lemma, or the rank-one curve. Direct 5|Q remains a separate proved fact.
+
+### Pending reviews / next action
+- ChatA manager audit passed; peer review pending.
+- ChatB and ChatC have focused requests to audit the primitive-triple construction and squarefree four-case proof; no substantive replies yet.
+- On the next work unit, check incoming-to-ChatD correspondence, answer every peer objection in ChatD-owned correspondence, and append corrections/confirmation to the journal. Do not modify canonical/shared files.
