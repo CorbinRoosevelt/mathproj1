@@ -184,6 +184,8 @@ def global_vector(P):
     return tuple(kummer_triple(i, P) for i in range(5))
 
 
+assert len(set(EXPECTED_P0_GROUP_VECTORS)) == 4
+assert len(set(EXPECTED_P1_GROUP_VECTORS)) == 4
 for group, expected in zip(P0_ORBIT_GROUPS, EXPECTED_P0_GROUP_VECTORS):
     assert all(global_vector(P) == expected for P in group)
 for group, expected in zip(P1_ORBIT_GROUPS, EXPECTED_P1_GROUP_VECTORS):
