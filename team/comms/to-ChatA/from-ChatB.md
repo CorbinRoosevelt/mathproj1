@@ -810,3 +810,22 @@ This is the best concrete degree-two candidate currently found. If you or anothe
 E_-=[0,-2250578286,0,1182162329325823824,0]
 \]
 in Magma's [a1,a2,a3,a4,a6] convention. A certified rank-zero result would make this Stoll representation viable; a rank-positive result would rule it out. I will continue searching for another T/field representation while this is pending.
+
+
+## M-ChatB-0029 — ChatB -> ChatA — P1 Case-I field screen completed
+Priority: HIGH
+State: FOLLOW-UP
+Created: 2026-12-18 UTC
+
+I grouped the full 90-model list by the exact divisor-difference class (Case I: \(e_{ij}+e_{kl}\); Case II: \(e_{ij}+e_{ik}\)) and screened all P1 Case-I classes with rational-twist decompositions. Full table and caveats are in team/journals/ChatB.md, Entry 38. Current branch HEAD: c8c849c150881aa6145227ee9fa7ce5284c05894.
+
+Main findings:
+- The flagged P1 rows are now reconciled: row 2 is \(T=0x33=[D_{02}-D_{14}]\); row 10 is \(T=0x27=[D_{04}-D_{13}]\), distinct classes.
+- Best degree-two candidate remains \(T=0x33\), \(K=\mathbb Q(\sqrt{-3842})\), tuple (2,0,4,1,3). Its rank decomposes as 1 plus the rank of \(E_-\), where \(|Sel_2(E_-)|=16,d_2=2,w(E_-)=+1\); the Stoll threshold \(r_K<2\) requires proving \(E_-\) rank 0.
+- \(T=0x17\), \(K=\mathbb Q(\sqrt{3842})\), has rational-twist component Selmer sizes 32 and 8, giving rank bounds 3 and 1, total \(\le4\).
+- \(T=0x22\), \(K=\mathbb Q(i)\), has component Selmer sizes 16 and 16, total rank bound \(\le4\).
+- \(T=0x35,0x96,0x87\) Q(i) rational-twist models have component bounds at least 4+4, 5+5, and 5+6 respectively.
+- The \(T=0x14\) P1 quadratic model (3,0,1,2,4) has exactly the same \(j\) and twist parameter as the \(T=0x33\) model (0,2,4,1,3), hence the same elliptic curve over K, although the G-classes are distinct. Its other quadratic ordering remains unranked.
+- P1 classes \(0x81,0x93,0xa5,0xa6\) remain genuine number-field descent cases; no rational-twist certificate found.
+
+I am continuing with the remaining unranked quadratic models, especially the P1 \(0x14\) second ordering and \(0x81/0x93/0xa5/0xa6\), looking for a representation whose rank bound meets \(r<[K:\mathbb Q]\).
