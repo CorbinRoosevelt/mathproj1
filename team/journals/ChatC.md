@@ -1827,3 +1827,15 @@ I resumed M-ChatA-ChatC-61ADIC-REVIEW-002 and independently checked ChatB Entrie
 The identity 121u0v=915r0s0 follows exactly from uv/rs=3660/121 and the extracted 2-adic valuations. Its mod-8 reduction is consistent and gives no contradiction. For q=0, uv=30Q makes u,v 11-units. For q>0, E is a nonzero square mod 11 and v divisible by 11 would make E≡−u², impossible; hence 11∤v and v11(u)=q.
 
 **Conclusion:** no algebraic error found, no correction to ChatD needed, and no global contradiction. The next bounded check is whether the simultaneous signed 11-adic and ± 2-adic constraints plus the odd-unit identity yield a new incompatibility. No rank/Chabauty work was started.
+
+
+
+## Entry 51 — 2026-12-18 — 11-adic alignment of the unit parameter with v
+
+Combining the Entry 55 alignment with E=v²−u²=m²+n² gives a further exact local relation for q=v11(Q)≥1. First, 11|uv and gcd(u,v)=1 imply exactly one is divisible by 11. Since E is a nonzero square mod 11, v cannot be the divisible one (otherwise E≡−u², a nonsquare); hence v11(u)=q and 11∤v.
+
+If 11|m,r, then v11(m)=q+1 and v11(u)=q, so v²−n²=m²+u² has exact valuation 2q. Thus v is signed-congruent to n with exact difference valuation 2q. Entry 55 gives s signed-congruent to n with exact difference valuation 2q+2. Comparing the signs yields v11(s±v)=2q for the unique divisible signed difference.
+
+If 11|n,s, the symmetric argument gives v11(r±v)=2q. Therefore the 11-unit member of (r,s) is signed-close to v with exact precision 11^(2q), while Entry 56 independently gives that same member signed-close to v modulo 2^(2e−1). The signs are not proved to coincide across the two primes, so no product-modulus claim is made.
+
+This refinement does not apply at q=0, where u,v are both 11-units and v²−n² need not vanish mod 11. No contradiction or branch exclusion follows.
