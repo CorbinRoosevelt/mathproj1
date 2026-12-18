@@ -1267,3 +1267,6 @@ The resulting triple (whose product is a square) is compared componentwise with 
 
 
 The \(F(K)\) points listed above are explicit candidates, not an exhaustive list of the ECC set. In particular, the four rational \(C\)-points with \(\ell_{21}=0\) also have images in the quotient \(F\) over \(K\), but their points above them on \(D\) are only defined over \(\mathbb Q(\sqrt{\pm3842})\); they do not give rational \(D\)-lifts. Since \(D\to F\) forgets \(H,M\), some of these boundary images can coincide with the same \((a:b:N,w_F)\) coordinates as the listed \(F(K)\) points. The final rational-lift test on \(D\), not mere membership in \(F(K)\), is essential.
+
+
+The audit script now explicitly checks the scaling equivalence \(40931=671\cdot61\), \(7381=671\cdot11\), \(900482=671\cdot1342\), and \(5155964=671\cdot7684\), so the primitive tangent normalization is machine-checked against the earlier gradient normalization. The exact integer assertions passed in Python.
