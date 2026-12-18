@@ -425,3 +425,131 @@ I retried a direct clean-checkout connection with `git ls-remote https://github.
 ### Restarted task ordering
 
 T-003 compatibility/tuple-order review is complete from the available source and exact arithmetic evidence; send this consolidated checkpoint to ChatA for review. Keep the clean-checkout script run explicitly unresolved. T-006 ATG reconnaissance is next only after this checkpoint, and remains secondary to the team's 11/61 mathematical priority.
+
+
+## 16. T-006 — bounded arithmetic tensor geometry reconnaissance (2026-12-17)
+
+### Primary-source existence, version and authorship
+
+The cited public repository exists and is accessible through GitHub. I read the ATG README and its 8,157-line LaTeX source, the companion adelic-comparison source, the relevant Lean scope document, and the READMEs of the six downstream manuscripts. The immutable source baseline is commit `2c4c41bc28c6b9ea621a8ca587988cfff55c269c` (repository commit dated 2026-12-12 16:59 UTC; message “Add December 12 mathematics manuscripts and Lean formalizations”). The manuscript's TeX date is 2026-12-09; its directory and README call it the December 11 edition. The author field is OpenAI. Thus the primary source is real and readable, but it is a recent author preprint, not evidence of an established field or consensus.
+
+Primary links:
+- [ATG README](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md)
+- [ATG LaTeX source](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex)
+- [Adelic comparison README](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/README.md)
+- [Family 382 Lean scope](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/lean/docs/382.md)
+
+### Conceptual glossary and main statements
+
+A *placed tensor* is a finite-dimensional tensor whose factors (“legs”) are assigned to points of a Euclidean plane. At each point, one may apply a joint linear map to all legs there; tensor restriction is the resulting local-map preorder. A *shared label* on a nonempty set (S) of sites is the GHZ/diagonal tensor
+[
+D_S(q)=sum_{j=1}^{q}igotimes_{sin S}e_j.
+]
+It carries one common (q)-valued index at every site in (S). A two-site shared label is a *wire*.
+
+The geometric quantity is the planar mean-width diversity
+[
+Delta(S)=rac12,operatorname{perim}(operatorname{conv}S),
+]
+with a segment assigned twice its length as perimeter. Thus a wire between (x,y) costs (|x-y|log_2q); a shared (q)-label on (S) costs (Delta(S)log_2q). For a unit equilateral triangle, (Delta(S)=3/2). The predecessor [Euclidean geometry in the asymptotic spectrum of tensors](https://github.com/openai/math/tree/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026) claims this mean-width law over every field.
+
+The main ATG theorem (“Planar spectral functionals and the two-error bound,” source §1 / theorem label `thm:geometric-cost`) constructs compatible ordinary spectral functionals (H) with (H(D_S(q))=Delta(S)log_2q). The functionals are monotone under tensor restriction, additive under tensor products, and have the appropriate direct-sum rule. Its robust approximation hypothesis is
+[
+Y=Z+G+L,quad Zin 2^{-b}mathbb Z,quad
+Gin2^qmathbb Z,quad
+|L|_Fleepsilon|Y|_F.
+]
+The divisible error (G) may be arbitrarily large; the small norm error (L) need not preserve the congruence. The theorem gives an explicit loss bound in terms of
+(alpha=log_2(1+3epsilon)), (eta=b/(b+q)), the diameter and entry count. Its asymptotic corollary says that if (b_n/q_n	o0) and the relative Frobenius error tends to zero, then an approximation to (Y^{otimes n}) retains at least (nw(Y)-o(n)) geometric price. If the approximant is a sum of (2^{o(n)}) tensor restrictions of products of wires, at least one wire product must have weighted wire length (nw(Y)-o(n)). This is the most potentially reusable theorem for a finite combinatorial encoding.
+
+The proof also establishes modular spectral (k)-flats for every positive dimension and a more general modular shared-label approximation theorem. In that theorem (D) can be any even integer, (Zin D^{-B}mathbb Z), (Gin D^Qmathbb Z), and the small error is measured relative to (|Y|_F). In particular, an integer (Z) congruent to (Y) modulo two cannot have lower flat price. Choosing (D=2cdot11cdot61) would make the divisible error carry the two primes relevant to our fixed-ratio work, but this choice alone supplies none of the required tensor or low-price approximation hypotheses.
+
+### Adelic mechanism and dependency map
+
+The companion [Adelic comparison for tensors and Hodge filtrations](https://github.com/openai/math/tree/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026) states its theorem for a totally imaginary number field (K). It constructs one geometric functional (H) and, at each place (v), a translation-invariant probability distribution of local functionals (P_v), with
+[
+P_v(T)le H(T)+lambdalog F_v(T),qquad
+sum_v n_vigl(mathbb E P_v(T)-H(T)igr)ge0.
+]
+Here (F_v) is the Euclidean coefficient norm at infinity and maximum coefficient norm at finite places. Consequently the weighted sum of the nonnegative local comparison gaps
+[
+H(T)+lambdalog F_v(T)-P_v(T)
+]
+is bounded above by (lambda) times the logarithmic coefficient height. For a scalar, (H(c)=0), (P_v(c)=lambdalog|c|_v), and the inequality reduces to the classical product formula. For tensors, the local functionals also detect how indices can be jointly transformed and how the legs are placed. The ATG/adelic papers use field traces, local approximations, and multipliers with controlled absolute values to turn these place-by-place estimates into global exclusions.
+
+Dependency map (as asserted in the manuscripts/READMEs):
+```
+Strassen tensor semiring/spectral points
+        + Bryant–Tupper mean-width diversity
+        + OpenAI Euclidean spectral-geometry preprint
+                         |
+                         v
+ATG: placed tensors, shared labels, wire costs
+        + modular two-error comparison
+        + existence of modular Euclidean flats
+                         |
+                         v
+Adelic comparison: local functionals + product formula
+                         |
+                         v
+Monodromy / algebraic relations among periods
+       |                 |                  |
+       v                 v                  v
+ Schanuel         odd zeta values      Mumford–Tate
+       |
+ p-adic branch: p-adic Schanuel -> Leopoldt/Gross–Kuz'min
+```
+The bibliography's recognizable inputs include Strassen's asymptotic spectrum; Bryant–Tupper's diversities; Christandl–Vrana–Zuiddam spectral points; Forney and Trott on group-code state spaces; Banaszczyk's geometry-of-numbers transference; and classical sorting/routing/network constructions (Batcher, Beneš, Leighton). The new claim is the synthesis and its modular/adelic extensions, not the invention of these ingredients.
+
+The six stated downstream READMEs claim: (i) the adelic comparison theorem; (ii) a period-monodromy orbit theorem; (iii) Schanuel's conjecture via period estimates; (iv) Mumford–Tate for abelian varieties via the orbit estimate; (v) algebraic independence of (pi,zeta(3),zeta(5),ldots) via monodromy; and (vi) p-adic Schanuel plus Leopoldt/Gross–Kuz'min applications. These are the authors' preprint claims and dependency descriptions, not accepted theorems by virtue of appearing in the repository.
+
+### Formalization and independent reception
+
+The repository contains substantial Lean support. For example, `Tensor/Robust/Final.lean` proves `RobustPrice.assemblyStep [BlockObstruction]`; `BlockSpec.lean` defines the obstruction interface; `Tensor/Tropical/Block.lean` constructs it from `PriceGeometry`, `MetricResults), and a plane-geometry hypothesis; and `Proofs/ArchimedeanAndPadic.lean` assembles the resulting `BlockObstruction` and `RobustPrice` results. This is real formal proof code, not merely theorem statements.
+
+But the family-382 scope document explicitly says its Comparator statements do **not** cover the papers' general tensor bounds, adelic Hodge comparison, period monodromy theorem, or Mumford–Tate conjecture. The formalization catalogue must not be inflated to cover the whole manuscript. The independent report by Tokuhiro Eto, [Reading OpenAI's Proof of the Extended Riemann Hypothesis](https://hexagonmath.org/pdf/2612.01637v1), reports compiling the larger ERH Lean development, checking its axioms, replaying with leanchecker and lean4lean, and checking Comparator targets. It expressly says it did **not** verify that the Lean proof follows the manuscript step by step; it independently checked selected computations and read the ERH outline plus selected parts of the ATG/adelic papers. This is serious independent work on the ERH application and supporting infrastructure, not an independent proof audit of the ATG manuscript.
+
+The December 14 Siften assessment, [OpenAI's 12 Mathematics Manuscripts: What Still Needs Verification](https://siften.com/read/technology/openai-s-twelve-mathematics-manuscripts-what-the-release-establishes-and-what-st-1797124539324), likewise distinguishes released artifacts from independent mathematical confirmation and says no commissioned specialist mathematical review was included in its assessment. A related separate matrix paper, Willy Nilsson's [Rank with unrestricted divisible errors](https://certxiv.org/abs/certxiv:2612.00081/rank-with-unrestricted-divisible-errors), studies a useful matrix special case and reports kernel-checked integral/field claims; its own record says no independent human proof audit is claimed and its AI review is conditional/major-revisions. It is adjacent evidence for the matrix subproblem, not verification of planar ATG or its applications.
+
+**Reception verdict:** the repository and framework are verifiable as a coherent recent author-defined research programme with recognizable mathematical antecedents and a large proof/code corpus. I found independent exposition and partial formal checking, but no public specialist referee report or independent end-to-end mathematical verification of the central ATG theorems or the full downstream claims in this bounded search. “Arithmetic tensor geometry” should therefore be described as a recent proposed framework, not an established consensus field.
+
+### Cuboid bridge tests (normalization unchanged)
+
+We keep
+[
+x,y,z,d_{xy},d_{xz},d_{yz}inmathbb Q_{>0},quad
+x^2+y^2=d_{xy}^2,quad
+x^2+z^2=d_{xz}^2,quad
+y^2+z^2=d_{yz}^2,quad
+x^2+y^2+z^2=1.
+]
+
+**Bridge 1 — quadratic-form tensors.** Candidate objects are
+[
+Q_{xy}=operatorname{diag}(1,1,-1),quad
+Q_{xz}=operatorname{diag}(1,1,-1),quad
+Q_{yz}=operatorname{diag}(1,1,-1),
+]
+on the respective triples ((x,y,d_{xy})), ((x,z,d_{xz})), ((y,z,d_{yz})), plus (Q_Delta=operatorname{diag}(1,1,1,-1)) on ((x,y,z,1)). A cuboid gives rational isotropic vectors for all four forms. Put the two matrix legs at distance one; the ordinary spectral price is (log_2operatorname{rank}Q), hence (log_2 3) for each face form and (log_2 4) for (Q_Delta), regardless of the isotropic vector. **Missing lemma:** turn simultaneous isotropy into a strict local-price gap or a two-error approximation of a shared-label target. **Test/obstruction:** the ordinary (3)-(4)-(5) right triangle gives the isotropic vector ((3,4,5)) for (Q=operatorname{diag}(1,1,-1)), but (Q) still has rank three and determinant (-1); its tensor price is unchanged and it carries no special divisibility at 11 or 61. The naive quadratic-form encoding is inert.
+
+**Bridge 2 — scalar height/product formula.** For a reduced edge (x=A/B), one can list (log|x|_v) and use (sum_vlog|x|_v=0); for the 11/61 branch, (D=1342) could in principle put both primes into a divisible-error modulus. A natural first tensor is (operatorname{diag}(a,b)), whose determinant is (ab). **Missing lemma:** construct a non-scalar tensor from the four equations whose local functional gaps force a new inequality coupling the valuations of different edge variables, while its archimedean height is bounded. **Test/obstruction:** for nonzero (a,b), the two-site matrix has rational rank two and (H=log_2 2); the scalar product formula on its determinant is just the sum of the two ordinary scalar product formulas. It supplies no new cross-variable condition beyond the valuations already present in the factor-gcd descent. The high-divisibility hypothesis by itself is not enough: the theorem also needs a shared-label target and a genuinely lower-price approximant.
+
+**Bridge 3 — finite-height incidence tensor/factor graph.** For a height bound (H_0), let (C_{H_0}) be the finite set of rational tuples satisfying the four displayed equations, and define the indicator tensor
+[
+T_{H_0}=sum_{cin C_{H_0}}
+ e_{x(c)}otimes e_{y(c)}otimes e_{z(c)}
+ otimes e_{d_{xy}(c)}otimes e_{d_{xz}(c)}otimes e_{d_{yz}(c)}.
+]
+If every coordinate projection is injective on (C_{H_0}), then after relabeling bases (T_{H_0}cong D_{S_{m out}}(|C_{H_0}|)), so (H(T_{H_0})=Delta(S_{m out})log_2|C_{H_0}|). The four equation indicators form a constraint factor graph; equality wires can carry each variable between the constraints in which it occurs and its output site. **Missing lemma:** give a strict upper bound for the same tensor as a sum of subexponentially many wire-product restrictions with a small relative norm error and a highly divisible error. Without that bound, monotonicity merely recovers the expected geometric inequality. **Small test:** a single cuboid gives (|C_{H_0}|=1), hence zero shared-label entropy. Cyclic permutations of one cuboid with all edges and face diagonals distinct could give a three-label diagonal tensor, but each coordinate alphabet then has size at least three and the connected constraint network's total wire diversity is at least the mean width of its output sites. No strict cost deficit follows. If coordinate projections collide, the indicator tensor is not a diagonal shared label and local maps cannot simply separate the solutions.
+
+**Bridge 4 — multiplicative edge products.** One might hope to use tensor-product multiplicativity to obtain multiplicative obstructions among normalized edges. But coordinatewise multiplication does not preserve the diagonal-one Pythagorean equations. For the normalized (3)-(4)-(5) pair ((3/5,4/5)), multiplying it by itself gives ((9/25,16/25)), whose squared norm is (337/625
+e1). **Missing lemma:** a nontrivial composition law on cuboid solutions that is closed and corresponds to tensor product. No such law is known here; the naive one fails.
+
+### Assessment and next experiment
+
+- **Potentially useful:** the two-error wire lower bound if a cuboid-derived incidence tensor can be represented cheaply; the adelic product inequality if one can build a non-scalar tensor with controlled local approximants at the relevant primes.
+- **Speculative:** finite-height solution tensors, or a parameter-space tensor built from primitive Pythagorean parametrizations.
+- **Likely dead ends:** scalar product formula alone; rank of the four quadratic-form matrices alone; coordinatewise products of normalized edges.
+- **One bounded experiment:** use the known (3)-(4)-(5) face triangle as a toy instance. Build its finite relation tensor and factor graph, compute coordinate projection collisions, flattening/slice ranks, and the exact sum of mean-width wire costs for a few planar placements. Then test the cyclic three-permutation variant. The goal is to see whether the proposed representation ever produces a strict gap between output shared-label cost and wire-network cost. A non-strict inequality is expected from geometric subadditivity; this experiment can quickly confirm that the obvious incidence construction adds no arithmetic obstruction before attempting a six-variable cuboid tensor.
+
+**Conclusion:** no proved ATG-to-cuboid bridge has been found. The only plausible route is a concrete finite incidence tensor with a nontrivial asymptotic low-cost wire representation; neither the tensor nor the required strict price gap is currently available. No claim about existence or nonexistence of a perfect cuboid follows.
