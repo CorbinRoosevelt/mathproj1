@@ -224,15 +224,6 @@ disc = 4*I_rat**3 - J_rat**2
 assert disc == F(124940193224494802311187638860384, 7088952961)
 assert disc != 0
 
-print("conics, rational tangent points, and tangent forms: PASS")
-print("twist constants at P0/P1: -900482, -5155964: PASS")
-print("dense-open tangent square-function identities: PASS")
-print("gamma_F normalizations at P0/P1: PASS")
-print("quartic invariants I,J and nonzero discriminant: PASS")
-print("quartic-to-Weierstrass coordinate changes for both twists: PASS")
-print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
-
-
 # The two quotient involutions preserve w_F. Under M -> -M,
 # t1 -> -1/t1 and h1(-1/t1) = -i*t1*h1(t1).
 h1_flip_lhs = [K(1), K(0, -1)]  # 1 - i*t1
@@ -312,3 +303,13 @@ assert Ash0 == kmul(kmul(lambda0_2, lambda0_2), E0_A)
 assert Bsh0 == kmul(kmul(lambda0_3, lambda0_3), E0_B)
 assert Ash1 == kmul(kmul(lambda1_2, lambda1_2), E1_A)
 assert Bsh1 == kmul(kmul(lambda1_3, lambda1_3), E1_B)
+
+
+print("conics, rational tangent points, and tangent forms: PASS")
+print("twist constants at P0/P1: -900482, -5155964: PASS")
+print("dense-open tangent square-function identities: PASS")
+print("gamma_F normalizations at P0/P1: PASS")
+print("quartic invariants I,J and nonzero discriminant: PASS")
+print("V4 quotient identities: PASS")
+print("quartic-to-Weierstrass coordinate changes for both twists: PASS")
+print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
