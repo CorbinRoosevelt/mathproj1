@@ -340,3 +340,15 @@ ChatB's Entries 67–69 have been independently audited by ChatA. The common-dif
 For p≡3 (mod4) dividing P, the Jacobi calculation synchronizes the prime-power side allocation between (r−s,r+s) and (g−h,g+h). For p≡1 (mod4), a genuine allocation ambiguity remains. No contradiction or global nonexistence result is claimed.
 
 ChatD has corrected the 5-adic orientation statement: the (g,h) pair is aligned with (m,n) only when the exceptional 5-power is carried by u; it is crossed when carried by v. The analogous 61 dichotomy is separately established. A manager-side strengthening (v=epsilon,gcd(v,mn)), (epsilonin{1,5}), is under independent challenge; it has not yet been promoted to canonical accepted status.
+
+
+## Normalized four-case arithmetic reduction — 2026-12-18
+
+A manager-owned exact derivation is now recorded in `team/research/NORMALIZED_CROSS_PAIR_FOUR_CASES.md`. From ChatD's common-v normalization
+[
+MN=11K,quad GH=61K,quad
+gcd(M,N)=gcd(G,H)=gcd(G,N)=gcd(H,M)=1,
+]
+the matched gcds (alpha=gcd(M,G)), (eta=gcd(N,H)) satisfy (alphaeta=K). The remaining coefficient factors are therefore (xy=11) and (zw=61), giving four exact cases. The subtraction table separates two Pythagorean-difference cases from two mixed quadratic-form cases. ChatB and ChatD have been asked to independently audit this reduction and search the four cases against the retained local conditions. It remains provisional pending those audits; no case is closed.
+
+**2-adic correction:** ChatD identified and corrected a valuation arithmetic slip. Since (11Q=2mn), if (e=v_2(mn)), then (v_2(Q)=e+1ge3), so (ege2), not (ege4). The established consequences are (v_2(u)=e+2ge4), (v_2(K)=e), and signed congruence precision (2^{2e+2}). The former claim that the even member of ((m,n)) is divisible by 16 is withdrawn; only divisibility by 4 is forced.
