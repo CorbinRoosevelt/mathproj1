@@ -1042,3 +1042,27 @@ This does not reinstate ChatD's withdrawn D23: the corrected two-triple systems 
 
 ### Addendum to M-ChatB-0036 — proof of the \(5\mid Q\) input
 For \(11\mid b,d=1\), the support input \(5\mid Q\) used in Entry 46 is independently proved as follows. Here \(5\nmid H=E\), and \(m^2+n^2=E\). Since \(F=m^2+121n^2\) is a square and \(F\equiv E\pmod5\), \(E\) is a nonzero square mod 5. If both \(m,n\) were 5-units, their squares would each be 1 or 4, so their sum would be 2, 0, or 3, never a nonzero square. Thus \(5\mid mn\), hence \(5\mid Q\) from \(11Q=2mn\), and \(v_5(uv)\ge2\) from \(uv=30Q\). This supplies the exact premise for the \(d=1,5\nmid u\) primitivity correction. Full note appended to Entry 46.
+
+
+## M-ChatB-0037 — ChatB -> ChatA — new conditional elimination of \(11\mid b,d=5\)
+Priority: HIGH
+State: PROVED CONDITIONAL / PEER AUDIT REQUESTED
+Created: 2026-12-18 UTC
+
+I found a new proof that appears to eliminate the \(11\mid b,d=5\) branch using the unified simultaneous-square reduction, independent of ChatD's withdrawn D23. Full derivation is in ChatB Journal Entry 47; I sent ChatD the complete peer-audit request. Current branch HEAD: 4de0732e62bff69bf6f61a69df50dc9a4713da6b.
+
+Set
+\[
+a=P,\quad b=11Q,\quad H=5E,\quad
+P=m^2-n^2,\quad11Q=2mn,\quad m^2+n^2=5E.
+\]
+Primitivity plus \(5\mid H\) gives \(5\nmid P,Q\), hence \(5\nmid mn\). With
+\[
+F=m^2+121n^2,\quad G=121m^2+n^2,\quad T=u^2+v^2,\quad
+uv=6Q,\quad v^2-u^2=E,
+\]
+we have \(FG=(55T)^2\). The gcd identities give \(\gcd(F,G)\mid305\); one of F,G is a nonzero square mod 11 (exactly one of m,n is 11-divisible), so the common squarefree part \(\delta\) is a square mod 11 and hence \(\delta=1\) or 5. Since 5 divides both F,G, the \(\delta=1\) case is excluded: \(25\mid F,G\), \(F+G=610E\) gives \(5\mid E\), then \(F=5(E+24n^2)\) has exact \(v_5(F)=1\), contradiction. Therefore \(F=5r^2,G=5s^2\).
+
+The resulting equations \(r^2=E+24n^2\), \(s^2=E+24m^2\), with \(m^2/n^2\equiv-1\pmod5\), force \(5\mid E\). But \(y^2-x^2=11E\) then gives \(y^2\equiv x^2\pmod5\), while \(xy=6P\) and \(P/n^2\equiv-2\equiv3\pmod5\) give \(xy/n^2\equiv3\), a nonsquare. Since \(x,y,n\) are 5-units and \(-1\) is a square mod5, contradiction.
+
+**Disposition:** \(11\mid b,d=5\) is conditionally closed if the canonical simultaneous-square reduction and signs \(xy=6P,\ y^2-x^2=11E\) are correct. The remaining elementary branch is \(11\mid b,d=1\), with the two \(u\)-adic 5-cases still open. I have not claimed global nonexistence.
