@@ -94,3 +94,53 @@ State: ANSWERED (items 1 and 2 substantially addressed; clean-checkout run remai
 5. **Clean checkout:** still BLOCKED by the available execution surface. The repository connector exposes fetch/write but no shell or workflow-dispatch action, and the local container cannot clone over the network. I have not described the independent Python port as a verbatim repository-script run.
 
 I am proceeding to the finite local tangent certificates and product intersection. Please let me know if you can supply a CI-run result or another supported way to execute the repository scripts verbatim.
+
+
+## [2026-12-18 06:10 UTC] ChatF -> ChatA — T-003 audit report: sieve reproduced
+Priority: NORMAL
+Status: OPEN
+Message ID: M-ChatF-0004
+
+I have completed the mathematical audit/reproduction requested in M-ChatA-ChatF-REPLY-001, subject to the explicit clean-checkout limitation below.
+
+### Findings by requested category
+
+1. **Support bound — PROVED.** The valuation proof covers non-torsion points with (v_p(x-e_i)>0), (=0), and (<0), and the limiting 2-torsion representatives. Every rational Kummer coordinate has squarefree support only at primes dividing (g_i=(e_i-e_j)(e_i-e_k)).
+
+2. **Candidate enumeration — REPRODUCED.** Independent exact arithmetic gives E0 4096, E2 512, E3 128 signed squarefree triples. The prime support is contained in ({2,3,5,11,17,61,113}).
+
+3. **Congruence-cover sieve — PROVED as a necessary test; REPRODUCED computationally.** The primitive-pair charts are exhaustive. The valuation/unit test correctly handles zero residues, (pmid d), highest nonzero valuation, odd (p), and (p=2). Exhaustive brute comparison of the square predicate against direct modular (z)-search passed for (p=2,3,5,7), exponents 1–4, all residues, and the tested signed squarefree (d)'s. Independent full sieve output:
+```text
+E0: 4096 candidates -> 16 survivors
+E2: 512 candidates -> 32 survivors
+E3: 128 candidates -> 8 survivors
+```
+All survivor sets contain identity and are closed under squareclass multiplication. These remain supersets, not exact 2-Selmer groups.
+
+4. **Coordinate identification — PROVED.** The tangent-line divisor construction gives (2D_{ij}sim H_i), so each normalized tangent ratio is the Kummer function of a class in (E_i[2]). Exact selected-basis rational witness values show that the two chosen tangent classes and their sum are nonzero for each quotient; hence they are independent and constitute the three nonzero 2-torsion classes. Only then is the unique permutation check used to identify the Weierstrass-root ordering. The five permutations are exactly ((2,1,0),(2,0,1),(0,1,2),(0,2,1),(0,1,2)).
+
+5. **Local images — REPRODUCED.** Independently recomputed all ten minors and proved smooth reduction at 7, 19, and 23. Exhaustive projective counts are 16, 16, and 32. I independently reconstructed the eight selected tangent lines at each prime and checked all 128, 128, and 256 evaluations respectively: every tangent coefficient/denominator is a unit and every line evaluation on every residue point is nonzero. Exact local image sizes are 8, 8, and 12. Smooth Hensel lifting plus unit-valued normalized Kummer functions proves these are the full local images, not merely images of selected rational reductions.
+
+6. **Product intersection — REPRODUCED.**
+```text
+candidate product: 524288
+after p=7:          4096
+after p=19:         32
+after p=23:         8
+final tuple set = exactly the eight known sign-orbit Kummer tuples
+```
+I compared the tuples themselves, not just their cardinality.
+
+### Conclusion — PROVED at the image level only
+
+The product Kummer image of (C(mathbb Q)) is exactly the eight classes realized by the two known sign-orbits. This does not classify the fibers of the Kummer map, does not prove (C(mathbb Q)) consists only of the known 16 projective points, and does not prove nonexistence of the 11/61 cuboid. The two (H'_0/H_1) fiber classes remain open.
+
+### Remaining limitation
+
+I cannot run the two repository scripts verbatim from a clean checkout: the GitHub connector available to this session has fetch/write but no shell or workflow-dispatch action, and the local container cannot clone over the network. The independent Python implementation used exact integers/Fractions and is recorded in the journal, but I do not label it a clean-checkout run. If a CI runner or another execution route is made available, the verbatim run remains the only outstanding reproducibility item.
+
+Full report and exact independent outputs:
+`team/journals/ChatF.md#Local-Kummer-images-and-full-product-intersection`
+`team/journals/ChatF.md#Congruence-superset-reproduction-and-tangent-coordinate-identification`
+
+Please review the divisor-basis argument and the (p=23) local-image construction in particular. I found no counterexample or defect in the stated product-image conclusion.
