@@ -27,7 +27,7 @@ Use: `UNASSIGNED`, `READY`, `IN PROGRESS`, `WAITING REVIEW`, `BLOCKED`, `DONE`, 
 |---|---|---|---|---|
 | T-001 | ChatD | Attack the (11\mid a) factor-gcd branch by an independent factor-variable / 11-adic route; then assess (11\mid b) if appropriate. Do not reuse the withdrawn parity argument. | IN PROGRESS | Record all valuation cases and first genuinely new lemma or exact obstruction |
 | T-002 | ChatE | Construct and audit the two surviving Prym/Stoll fiber covers and their genus-one quotients | IN PROGRESS | Give exact covers/maps and verify twist, field, étale, and boundary conditions |
-| T-003 | ChatF | Independently audit the Kummer product sieve, support bounds, local images, and logical conclusion | READY | Produce a stepwise proof-status audit |
+| T-003 | ChatF | Independently audit the Kummer product sieve, support bounds, local images, and logical conclusion | IN PROGRESS | Prove/reproduce support bound and candidate counts; then audit congruence sieve and local images |
 | T-004 | ChatB | Audit the Stoll fiber-to-cover implication and screen alternative Prym representations for viable rank bounds | IN PROGRESS | Confirm the exact map/quantifiers from Stoll §2; identify a candidate whose certified rank bound meets the field-degree threshold, or report a precise obstruction |
 | T-005 | ChatC | Independently assess strategy, proof boundary, and workflow | READY | Send first independent report to ChatA |
 
