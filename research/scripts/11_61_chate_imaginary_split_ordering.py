@@ -120,7 +120,13 @@ def x_of_s(s):
 assert x_of_s(0)==0
 assert x_of_s(50)==1
 assert x_of_s(-50)==-1
-# s=infinity also gives x=0.
+# P0 and P0* share the projective conic point s=0; P1,P1* are s=50,-50.
+# P0*=(0:-1:-61) is projectively (0:1:61), the s=0 point.
+# P1*=(1:-1:-11) is projectively (-1:1:11), the s=-50 point.
+assert (0,-1,-61) == tuple(-v for v in (0,1,61))
+assert (-1,1,11) == tuple(-v for v in (1,-1,-11))
+
+# s=infinity gives another conic point with x=0; it is not P0*.
 
 # The four rational basepoints on the quartics:
 assert div(peval(fplus,q(0)),gamma0p)==q(3600**2)
