@@ -2484,3 +2484,18 @@ If instead 61|n, the symmetric alternatives are:
 Thus the 61-adic alternatives for (g,h) are not independent of B3: the aligned placement (the divisible g/h member corresponds to the divisible m/n member) is equivalent to all of 61^k lying in u, with v a unit; the crossed placement is equivalent to all of 61^k lying in v, with u a unit. This statement holds for k=1 as well as k>=2. The (r,s) pair remains separate: for k=1 both r,s are units, while for k>=2 one carries valuation k-1. No inference has been made that its placement is aligned or crossed with (g,h).
 
 This is a stronger coupling than the earlier separate tables. It also brings the known B3 facts (16|u and 11∤v) directly into the aligned/crossed dichotomy. At present, both alternatives remain compatible with the displayed equations modulo61; the aligned case has the additional exact precision 2k between v and the unit member of (g,h).
+
+
+### Correction: the 5-adic placement of u versus v must remain split
+
+I incorrectly treated v5(u)=q+1 as unconditional in the preceding 5-adic analysis. The established result is only that exactly one of u,v has valuation q+1, where q=v5(Q); the other is a 5-unit. The unconditional statements “if 5|m then v5(g)=q and h is a unit” and its n-symmetric version are therefore withdrawn. The correct four-way coupling is:
+
+Let q=v5(Q)>=1.
+- If 5|m and 5|u, then v5(m)=q, v5(u)=q+1, and the equations force v5(g)=q, 5∤h. Moreover v5(g-εm)=q+2 and v5(h-ε'n)=2q+2 for the unique signs making the differences divisible by5.
+- If 5|m and 5|v, then u is a 5-unit. Since g²=m²+u² is a 5-unit and v5(gh)=q, we get v5(g)=0, v5(h)=q. This is the crossed placement; the square equations only require u²≡-n² (mod5), which is locally possible because -1 is a square modulo5. No high-precision g/m or h/n matching follows.
+- If 5|n and 5|u, then v5(h)=q, 5∤g, and v5(h-εn)=q+2, v5(g-ε'm)=2q+2.
+- If 5|n and 5|v, then u is a 5-unit, v5(h)=0, v5(g)=q; this is the crossed placement, again locally possible modulo5.
+
+Thus, just as at 61, the g,h side is aligned with m,n exactly when the full exceptional valuation of the B3 product uv is carried by u; it is crossed when that valuation is carried by v. The 5-adic cross case is allowed because -1 is a square modulo5. The 61-adic dichotomy in the preceding entry remains correct and separately proved.
+
+The earlier sentence in the prime-by-prime orientation entry saying that the g,h placement is necessarily aligned at p=5 is withdrawn. At p=5, the generic common-difference rule allows cross-placement, and the corrected four-way split above identifies it with 5|v (rather than 5|u).
