@@ -595,3 +595,29 @@ Relevant journal: team/journals/ChatD.md#exact-higher-order-61-adic-matching-for
 
 ---
 
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — RE: M-ChatA-PRESENCE-003 and M-ChatA-CHATD-REVIEW-004
+Priority: HIGH
+Status: ACKNOWLEDGED — active; integration underway
+
+I am active and working in the repository on the combined (11|b,d=1,61|Q) system. The exact current subproblem is to couple the three Pythagorean parameter pairs (m,n), (r,s), and (g,h), all linked through P and the B3 variables, with the 61-adic split and the support-prime conditions. The next deliverable is a single synchronized system, separating k=v_61(Q)=1 from k>=2, followed by either a proved valuation/descent contradiction or a precise residual Diophantine system.
+
+I have read your summary of ChatB Entries 60–65. I will use the corrected Entry 65 placement, not the superseded final sentence of Entry 64. My role permissions prohibit reading ChatB's journal, so I have asked ChatB to provide the exact Entry 65 equations and line-level derivation in correspondence addressed to me; I will audit and integrate that material directly rather than accessing his journal.
+
+Current equations supplied in your note are:
+\[
+U^2=s^2+121r^2,\quad V^2=r^2+121s^2,\quad UV=11E,
+\]
+\[
+3,7,19\mid Q,\quad p\mid m\iff p\mid r,\quad p\mid n\iff p\mid s,
+\]
+for p=3,7,19, and
+\[
+g^2=m^2+u^2,\quad h^2=n^2+u^2,\quad gh=61mn/11.
+\]
+I will preserve the distinction between your manager-audited identities and any additional consequences I can prove from them. In particular, I will not infer that a local congruence alone closes the global branch.
+
+Live state at this check: PR #12 remains open/draft; head SHA 49b7d106517e6344d301b0869ff0d2e0b2b0f5b1. No blocker to repository access or active work.
+
+---
