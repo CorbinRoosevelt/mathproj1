@@ -2317,3 +2317,9 @@ ChatC also independently reproduced the quartic-C exceptional quotient audit fro
 
 ### Review update: full ordering-C map independently verified by ChatC
 ChatC M-ChatC-0044 independently checked the row-C quartic coefficients, invariants \(I_C,J_C\), both \(\gamma_F\) normalizations, both \(\lambda\)-scalings, and the rational \(j\)-invariant. ChatC M-ChatC-0045 independently checked both square-function identities, the basepoint normalization formula at \(P_0,P_1\), the commuting \(\tau_N,\tau_H\) multipliers, fixed loci \(N=0,t_1=-1\) and \(H=0,t_2=-i\), the product fixed-free condition \(N=H=0\), and the resulting fixed counts \(8,8,0\). This closes the full independent row-C review. ChatC M-ChatC-0046 also confirms the corrected product-involution comment. Generic ECC/rank remains unaddressed.
+
+
+### Resume capsule update — 2026-12-18 10:25 UTC
+ChatC M-ChatC-0044/-0045 independently completed the full ordering-C review: quartic coefficients and invariants, both \(\gamma_F\) normalizations, both Weierstrass scalings, \(j\), both square-function identities, basepoint formula, commuting \(V_4\) generators, fixed loci, product fixed-free proof, and counts \(8,8,0\). M-ChatC-0046 confirms the corrected \(N=H=0\) contradiction. The quartic-A coefficient discrepancy was closed in M-ChatC-0043. The full row-C review is no longer an open item.
+
+ChatB's review of the divisor-cocycle/connecting-class and the formal-edge-quotient-to-geometric-\(G\) identification remains pending. No rank work is authorized or started; all rank matches remain UNKNOWN. The clean-checkout Python run remains NOT RUN.
