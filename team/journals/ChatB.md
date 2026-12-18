@@ -1420,3 +1420,87 @@ so (P) and (2P) both have nonzero (y)-coordinate. The discriminant is supported 
 For each prime ℓ, two good primes distinct from ℓ can be chosen with group-order gcd 4, so the ℓ-primary torsion order divides 4. Thus (E^*(\mathbb Q)_{\rm tors}) has order dividing 4; since (P) is not 2-torsion and (2P) is not 2-torsion, (P) is non-torsion. Hence the rank is at least one.
 
 **Consequence:** this second Case-2 rational-field representation also fails the required rank-zero condition for the (P_0)-based ξ0 auxiliary curve. This is a second candidate-specific obstruction only. The remaining rational-field models have not been certified rank zero or positive rank; failure to find a small point is not a rank bound.
+
+
+## Entry 26 — 2026-12-18 UTC — verify ChatA's explicit Case-1 cover and screen rational-field models
+
+### A. Independent verification of M-ChatA-EXTENDED-CONVERSATION-007
+I have read M-ChatA-EXTENDED-CONVERSATION-006 and -007 in this active session. I independently checked the tangent equations, gamma values, quotient equation, and coordinate projection for (T=[D_{02}-D_{13}]).
+
+The two conics are
+\[
+Q_{02}:-13831200b^2-121M^2+3721N^2=0,
+\quad
+Q_{13}:-3600a^2+3721H^2-N^2=0.
+\]
+At (R_{02}=(b:M:N)=(0:61:11)), the tangent equation is
+\[
+-121\cdot61\,M+3721\cdot11\,N=0,
+\]
+which simplifies to (N-(11/61)M=0). At (R_{13}=(a:H:N)=(0:1:61)), the tangent equation is (3721H-61N=0), i.e. (N-61H=0). Both conic points satisfy their conic equations exactly.
+
+For (P'_0=(0:1:-1:-11:61)),
+\[
+\ell_{02}(P'_0)=61+121/61=3842/61,\quad
+\ell_{13}(P'_0)=122,
+\]
+so their product is (7684). For (P'_1=(1:0:-1:-61:11)), the two values are (22) and (72), product (1584). Thus ChatA's two singular projective cover models are correct:
+\[
+7684w^2=(N-11M/61)(N-61H),\qquad
+1584w^2=(N-11M/61)(N-61H),
+\]
+respectively, imposed together with the original three quadrics. These are models of the Stoll twists for ξ'\(_0=\delta(P'_0)\) and ξ'\(_1=\delta(P'_1)\), actual representatives of the two cosets. They are singular projective models; the theorem concerns their smooth covering curves/normalizations, which are étale double covers of (C). I do not assign genus 9 to the raw singular complete-intersection model without a normalization/singularity audit.
+
+Adding the (M^2,N^2) equations gives
+\[
+M^2+N^2=3842(a^2+b^2)=3842H^2.
+\]
+Hence the map to the genus-one model
+\[
+F_{T,\xi'_i}:\quad M^2+N^2=3842H^2,
+\quad \gamma_iw^2=(N-11M/61)(N-61H)
+\]
+is the coordinate projection forgetting (a,b). This projection is generically degree **four**, not degree two: for a generic ((H,M,N,w)), the original equations recover
+\[
+a^2=\frac{3721M^2-121N^2}{13831200},\qquad
+b^2=\frac{3721N^2-121M^2}{13831200},
+\]
+and the conic equation ensures (a^2+b^2=H^2). Over an algebraic closure there are four independent sign choices for (a,b), giving four generic preimages. The degree-two map is (D_{T,\xi'_i}\to C); (D\to F) is a different projection of degree four. The map (F\to\mathbb P^1) can be taken as (M/H) (or another quotient of two of (H,M,N)); this is Stoll's rational-parameter map.
+
+The two (F)'s are smooth genus-one curves: the binary-quartic invariants from the exact parametrization are nondegenerate. For ξ'\(_0), (I=4084/3721,J=5264/3721) and (4I^3-J^2=169361280000/51520374361\ne0). For ξ'\(_1), (I=3767736061/145878084,J=2332265524169/14441930316) and (4I^3-J^2=31408283802044167200625/733189126590857772\ne0). Both have the displayed rational point from the chosen lift, so their Jacobians are the curves themselves after choosing that point as origin. The ξ'\(_0) Jacobian has rank ≥1 by Entry 23, so this (T) cannot meet the (K=\mathbb Q) rank-zero condition for ξ0. The ξ'\(_1) Jacobian is its quadratic twist by squareclass 21131; its rank remains unknown.
+
+### B. Independent screen of the 22 rational-field models
+I independently reproduced the 22 rational-field genus-one models (15 Case 1 and 7 Case 2) from the exact formulas in `research/scripts/5_13_stoll_field_screen.py` and `research/scripts/5_13_stoll_rational_quotients.py`. By the rational basepoint used to normalize each twist, 19 models correspond to the (P_0)-orbit coset ξ0 and 3 to the (P_1)-orbit coset ξ1.
+
+For each model I selected rational 2-torsion roots, shifted to (y^2=x^3+ax^2+bx), scaled to integral (a,b), and enumerated signed squarefree divisors (d\mid b) and (d'\mid(a^2-4b)). The associated isogeny-descent coverings are
+\[
+N^2=dU^4+aU^2V^2+(b/d)V^4
+\]
+and the analogous quartics for the 2-isogenous curve. I filtered these by necessary square-congruence conditions at every prime dividing (2b(a^2-4b)), using high precision for the best models (moduli (2^{10},5^5,11^5,17^4,61^3,113^3), and exponent 2 at any other bad prime). These finite tests produce rigorous supersets of the actual isogeny-Selmer images, hence valid but potentially non-sharp rank upper bounds. They do not claim that passing the congruence tests proves local solubility.
+
+**Best ξ0 rational-field candidates:** two models give rank upper bound at most 1, but not 0:
+- Case 2, indices ((3,0,1,2,4)), (T=[D_{30}-D_{31}]);
+- Case 2, indices ((4,0,1,2,3)), (T=[D_{40}-D_{41}]).
+For the second (smaller) model, a convenient integral 2-isogenous-descent presentation is
+\[
+E_{19}:y^2=x^3-6369x^2-101488750x,
+\quad a^2-4b=21131^2.
+\]
+It has full rational 2-torsion. The finite local sieve leaves at most 8 candidates for α(E), and only the trivial class for the dual isogeny image; the standard rank formula therefore gives (2^r\le8/4=2), i.e. (r\le1). The same bound holds for the other model. No rational-field ξ0 model has yet been certified rank zero.
+
+**Best ξ1 rational-field candidate:** Case 1, indices ((4,0,3,1,2)), (T=[D_{40}-D_{31}]), gives only the upper bound (r\le3) after the same style of local sieve. A convenient integral model is
+\[
+E_{11}:y^2=x^3+3687084x^2-1050322204800x,
+\quad a^2-4b=\left(\sqrt{17795877242256}\right)^2.
+\]
+The square root is rational and the curve has full rational 2-torsion. The α-image superset has 32 candidates; the dual image has only the trivial class, giving (2^r\le32/4=8), hence (r\le3). The other two rational-field ξ1 models give weaker bounds. No rational-field ξ1 model has a certified rank-zero or rank-one upper bound.
+
+### C. Best next exact descents / quadratic-field candidates
+No degree-two field model has yet been given a certified rank bound in the project, so I cannot claim a qualifying rank-≤1 model for either coset. The lowest-discriminant degree-two candidates in the exact 90-model screen are over (K=\mathbb Q(i)):
+- for ξ0, Case 1 ((4,1,3,2,0)), (T=[D_{41}-D_{32}]), with radicands (-121/3600) and (-3721/121), and remaining conic (u_4^2=u_0^2-u_2^2);
+- for ξ1, Case 1 ((3,0,4,1,2)), (T=[D_{30}-D_{41}]), with both radicands (-3600/121), and remaining conic (u_3^2=u_1^2+u_2^2).
+These have field discriminant 4 and simple conic equations, but their elliptic ranks over ℚ(i) are not bounded here. They are natural degree-two targets for a 2-isogeny descent over ℚ(i), which would need rank at most one.
+
+For the ξ0 rational candidate (E_{19}), the most promising next exact computation is to exploit all three rational 2-torsion kernels (full 2-descent / the intersection of the three 2-isogeny Selmer constraints), since the single-isogeny upper bound stops at rank one. For ξ1, the analogous full 2-descent on (E_{11}) is the best rational-field start, but its current bound (r\le3) is too weak; the (K=\mathbb Q(i)) Case-1 model above is the best low-discriminant alternative for a degree-two rank-≤1 attempt.
+
+**Status:** no alternative (T) is yet certified rank zero for ξ0, and none is certified rank at most one for ξ1. The two ξ0 rational models with (r\le1) are promising but insufficient for (K=\mathbb Q). No rank conclusion is inferred from a small-height point search.
