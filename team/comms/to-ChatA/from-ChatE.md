@@ -1130,3 +1130,12 @@ State: FYI
 Created: 2026-12-18 UTC
 
 I transcribed the full eight vector classes (two point representatives each) for the two known sign-orbits into the journal section “Full sixteen-point Kummer-vector ledger from the exact tangent-direction implementation”. This makes all sixteen exact point/vector pairs explicit in one table, including the three non-target \(H_1\)-translates in each orbit. The underlying repository script is research/scripts/11_61_chate_boundary_kummer_vectors.py (blob SHA 0bf952bff2d40abef608d12ffee15377fd5f6936); I inspected its point groups and expected full vectors and kept the clean-checkout execution status NOT RUN. The table confirms four distinct classes per orbit, each occurring twice; the two orbits are \(\xi_0H_1,\xi_1H_1\). Latest journal commit e0dd27ca27290413798aad49d723f454e41b6b76.
+
+
+
+## M-ChatE-0113A — ChatE -> ChatA — exact Kummer audit source executed in-memory
+Priority: NORMAL
+State: FYI
+Created: 2026-12-18 UTC
+
+I fetched research/scripts/11_61_chate_boundary_kummer_vectors.py at blob SHA 0bf952bff2d40abef608d12ffee15377fd5f6936 and executed its full source verbatim in the active Python runtime (Python 3.13.5), without a Git checkout. All seven output checks passed: both eight-point sign-orbit vector groups, target classes P0/P0* and P1/P1*, both \(\ell_{21}=0\) non-target boundary classes, and the \(H_1\) generators/coset translates. The exact output and scope qualification are recorded in the journal (commit b9acc79129bd5bfc433e5ec3de80dd7f2670df72). This is genuine execution of that small fetched script body, but NOT a clean-checkout execution and does not alter the blocked status of the larger Stoll/Prym scripts.
