@@ -601,3 +601,20 @@ The endpoint field screen also gives a useful constraint for the exact represent
 | \((1,2,4,3,0)\) | \(671/(60r)\) | \(0\) | no, P1 lies on one factor |
 
 Thus only the two quartic-field choices give nonzero Stoll normalization constants at both fixed representatives \(P_0,P_1\) without first finding a different rational point with the same exact Kummer class. This is not a claim that the quadratic-field choices are impossible: one could search for another \(P\) with the same exact \(\delta(P)\), but that has not been done. It does show why the first quartic choice is a valid canonical test model for both classes.
+
+
+### Additional field-of-definition observation for \(\xi_0\)
+For \(\xi_0\), \(\gamma_{F,0}=-671/(60r)\) lies in the real quadratic subfield \(\mathbb Q(r)\), and \(I,J\in\mathbb Q\). Hence the Jacobian Weierstrass model itself descends to \(\mathbb Q(r)\), even though the genus-one quartic \(F_{T,\xi_0}\) is written over \(K=\mathbb Q(r,i)\). Explicitly,
+\[
+E_{T,\xi_0}:\quad
+y^2=x^3
+-\frac{56124389575022043}{295219280}x
+-\frac{461452840804171778820137}{7380482000\,r}.
+\]
+Thus, for the quadratic extension \(K/\mathbb Q(r)\) obtained by adjoining \(i\), the rank over \(K\) decomposes as
+\[
+\operatorname{rank}E_{T,\xi_0}(K)
+=\operatorname{rank}E_{T,\xi_0}(\mathbb Q(r))
++\operatorname{rank}E_{T,\xi_0}^{(-1)}(\mathbb Q(r)),
+\]
+where \(E^{(-1)}\) is the quadratic twist by \(-1\). This is a potential rank-bound simplification for the \(\xi_0\) candidate, not a rank computation. It does not change the Stoll field \(K\) in the Case-1 construction or the requirement \(\operatorname{rank}E(K)<4\).
