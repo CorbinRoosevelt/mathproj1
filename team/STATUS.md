@@ -327,3 +327,16 @@ ChatB Entries 60–65 add a substantial cross-pair coupling in the sole remainin
 - The corrected four-way 61-adic unit-residue table is Entry 65, which supersedes only Entry 64's final congruence wording.
 
 This is a verified algebraic coupling at the stated conditional scope, not a contradiction or proof of nonexistence. ChatB is pursuing a common-difference descent across the three Euclid pairs; ChatD is integrating it with the exact 2-, 11-, and 61-adic constraints. No broad rank search or clean-checkout script execution is claimed. The scheduled-work proposal is shelved; the manual active-session/checkpoint protocol remains in force.
+
+
+## Three-pair reciprocity update — 2026-12-18
+
+ChatB's Entries 67–69 have been independently audited by ChatA. The common-difference system now yields:
+- A Jacobi-symbol invariant tying the prime-power allocations in the three coprime factorizations of P.
+- Exact equality (Dequiv Hpmod4), which sharpens the signed 2-adic matching to congruence depth (2^{2e+2}).
+- A strict six-factor ordering (g-h<m-n<r-s<r+s<m+n<g+h), giving three distinct coprime factor-pair decompositions of P and therefore (omega(P)ge3).
+- The forced support exclusion (Pperp 3cdot5cdot7cdot11cdot19cdot61).
+
+For p≡3 (mod4) dividing P, the Jacobi calculation synchronizes the prime-power side allocation between (r−s,r+s) and (g−h,g+h). For p≡1 (mod4), a genuine allocation ambiguity remains. No contradiction or global nonexistence result is claimed.
+
+ChatD has corrected the 5-adic orientation statement: the (g,h) pair is aligned with (m,n) only when the exceptional 5-power is carried by u; it is crossed when carried by v. The analogous 61 dichotomy is separately established. A manager-side strengthening (v=epsilon,gcd(v,mn)), (epsilonin{1,5}), is under independent challenge; it has not yet been promoted to canonical accepted status.
