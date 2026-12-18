@@ -257,3 +257,35 @@ Thus in the (11\mid a) branch, all four primes (3,5,7,19) are forced onto the ot
 
 #### What this does and does not close
 The new square factorization (D9) and support allocation (D10) are proved. They do not yet contradict (gcd(a,b)=1): (a=11P) and (b=Q) can be coprime while (1995\mid Q). Each of (3,5,7,19) divides exactly one of (m,n); at least two divide the same parameter, but this is not yet an infinite descent. Next attempt to combine the two primitive Pythagorean equations (D9) with (m\equiv\pm n\pmod{11}) and the exact linear-form valuation (D6).
+
+
+### 2026-12-17 — Synchronization of the two 11-adic signs
+Evidence status: **PROVED**, conditional on (D7)–(D8).
+
+All of (m,n,u,v) are 11-adic units. The identities
+[
+m^2\equiv n^2\pmod{11},qquad v^2\equiv u^2\pmod{11}
+]
+give signs (\epsilon,\eta\in\{\pm1\}) with
+[
+m/n\equiv\epsilon,qquad v/u\equiv\eta\pmod{11}.
+]
+Using (uv=60mn), divide by (n^2) and by (v/u):
+[
+left(\frac un\right)^2
+=60\frac{m/n}{v/u}
+\equiv5\frac{\epsilon}{\eta}\pmod{11}.
+]
+The left side is a nonzero square. Since (5) is a square modulo 11 but (-5\equiv6) is a nonsquare, (epsilon/eta=1). Therefore
+[
+oxed{m u\equiv n v\pmod{11}.} 	ag{D11}
+]
+The signs in (m\equiv\pm n) and (v\equiv\pm u) must agree. The opposite-sign pairing is locally impossible.
+
+A further consistency consequence uses (T=rs=u^2+v^2) from (D9). Since (v\equiv\epsilon u) and (uv=60mn), we get (u^2\equiv5n^2\pmod{11}), hence
+[
+T\equiv2u^2\equiv- n^2\pmod{11}.
+]
+As (r\equiv\pm m) and (s\equiv\pm n\pmod{11}), the product of those two square-root signs must be (-\epsilon). This is a consistency relation only; it does not yet exclude the branch.
+
+The exact valuation (D6) remains compatible with either synchronized sign. The next useful question is whether the sign synchronization and the high-precision linear-form condition can be combined with Euclid parametrizations of the two primitive triples in (D9).
