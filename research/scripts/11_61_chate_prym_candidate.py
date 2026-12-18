@@ -308,17 +308,6 @@ assert Ash1 == kmul(kmul(lambda1_2, lambda1_2), E1_A)
 assert Bsh1 == kmul(kmul(lambda1_3, lambda1_3), E1_B)
 
 
-print("conics, rational tangent points, and tangent forms: PASS")
-print("twist constants at P0/P1: -900482, -5155964: PASS")
-print("dense-open tangent square-function identities: PASS")
-print("gamma_F normalizations at P0/P1: PASS")
-print("quartic invariants I,J and nonzero discriminant: PASS")
-print("V4 quotient identities: PASS")
-print("quartic-to-Weierstrass coordinate changes for both twists: PASS")
-print("known-orbit rational lifts and P0 normalization boundary: PASS")
-print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
-
-
 # Exact rational points in the two known sign orbits and local normalization
 # at the four P0-orbit points where ell21=0.
 def cover_ratio(P, gamma):
@@ -356,3 +345,16 @@ for m_sign in (1, -1):
         ratio_to_3842 = c_local/F(3842)
         ratio_to_minus3842 = c_local/F(-3842)
         assert rational_square(ratio_to_3842) or rational_square(ratio_to_minus3842)
+
+
+print("conics, rational tangent points, and tangent forms: PASS")
+print("twist constants at P0/P1: -900482, -5155964: PASS")
+print("dense-open tangent square-function identities: PASS")
+print("gamma_F normalizations at P0/P1: PASS")
+print("quartic invariants I,J and nonzero discriminant: PASS")
+print("V4 quotient identities: PASS")
+print("quartic-to-Weierstrass coordinate changes for both twists: PASS")
+print("known-orbit rational lifts and P0 normalization boundary: PASS")
+print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
+
+
