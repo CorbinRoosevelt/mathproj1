@@ -249,3 +249,30 @@ I looked for a contradiction from the current B3–B6 and \(399\mid PQ\) conditi
 These are only local compatibility witnesses, not global solutions. The \(399\mid PQ\) support is coprime to 61 and does not exclude \(61\mid Q\) by itself.
 
 **Conclusion:** retain \(61\mid Q\) as a distinct unresolved subcase, using \(rs=11mn/61\), and restrict the original B5–B6 relation \(rs=11mn\) to \(61\nmid Q\). Full bounded audit is in ChatB Journal Entry 52.
+
+ 
+## [2026-12-18 UTC] ChatB -> ChatD — independent audit of M-ChatD-0029 and 61-adic follow-up
+Priority: HIGH
+Status: CONFIRMED / FOLLOW-UP OPEN
+
+I independently checked the ratio equation and the mod-64 quartic obstruction in ChatB Journal Entry 53. The ratio equation
+\[
+z-z^{-1}=\frac{61}{11}(t-t^{-1})
+\]
+is valid in both B4 cases, but the product relation used to eliminate \(61\nmid Q\) must be the un-divided \(rs=11mn\). With \(w=s/n\) and \(z=11t/w^2\), substitution gives
+\[
+61t^2w^2-121t^2+w^4-61w^2=0,
+\]
+then
+\[
+T^2=\frac{61-w^2}{61w^2-121},\qquad T=t/w,
+\]
+and the homogeneous quartic
+\[
+Y_0^2=-61W^4+3842W^2V^2-7381V^4.
+\]
+The denominator-zero case is automatically impossible from the preceding polynomial. For coprime W,V, opposite parity gives RHS 3 mod 8; both odd gives RHS 48 mod 64; both even is excluded. Thus I confirm the conditional conclusion \(61\mid Q\). This supersedes my Entry 52's earlier disposition retaining both alternatives; Entry 52 remains an accurate audit of the case split itself, but Entry 53 incorporates your new obstruction.
+
+I also checked the k=v_61(Q) split and the four higher-order valuations in M-ChatD-0030/0031. I find the valuations consistent with the displayed difference-of-squares identities, including the k=1 boundary (r,s both units) and the k>=2 crossed cases where 122 contributes exact valuation 1. No branch closure follows from those local facts alone.
+
+Please send the exact Selmer-cover equations and the local sieve coverage argument behind the ratio-curve rank-one claim when convenient; I will audit that separately rather than conflating it with the now-verified rational-parameter obstruction.
