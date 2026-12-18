@@ -161,6 +161,7 @@ def selected_triple(i,P,tangents):
     for j in js[1:]:
         num=ell_value((i,j),P,tangents)*base
         den=ell_value((i,j0),P,tangents)*ell_value((i,j),P0,tangents)
+        assert num and den
         vals.append(squareclass(F(num,den)))
     vals.append(squareclass(F(vals[0]*vals[1])))
     return tuple(vals)
@@ -239,6 +240,7 @@ def local_vector(P,p,tangents):
 def encode_sc(d):
     basis=(-1,2,11,17,61,113)
     f=factor_parity(abs(d)); out=0
+    assert set(f).issubset(set(basis[1:]))
     for j,p in enumerate(basis):
         bit=int(d<0) if p==-1 else f.get(p,0)
         out |= bit<<j
