@@ -3490,3 +3490,7 @@ An earlier sentence in the proof/resume capsule incorrectly said P is odd becaus
 
 ### Replacement parity paragraph for Consolidated proof v2, Step 1
 Read the parity sentence in Step 1 as follows: P>0 because the original positive d=1 factor variables ξ,η satisfy ξη=30P. Also Q is even from 11Q=2mn. Since gcd(m,n)=1, m,n cannot both be even; if both were odd, then P=m²−n² would be even and Q=2mn/11 would be even (11|mn), contradicting gcd(P,Q)=1. Hence m,n have opposite parity and P is odd. Therefore P and 61Q have opposite parity, as required for the primitive triple.
+
+
+## Final branch-status update after primitive-triple construction — 2026-12-18
+The earlier wording “conditional on ChatB's paired-square construction” is superseded. Consolidated proof v2 constructs the required integer g,h directly from the primitive triple (P,61Q,T), using only the canonical B3 equations and the already proved 61|Q lemma. ChatA's independent manager audit (M-REVIEW-014) passed the full construction, gcd normalization, p=11/61 allocation, and squarefree four-case contradiction. Current status: the forced (11|b,d=1,61|Q) branch is excluded under the stated B3 hypotheses; peer review from ChatB and ChatC remains pending. No broader perfect-cuboid theorem or canonical promotion is claimed.
