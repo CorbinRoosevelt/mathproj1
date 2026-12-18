@@ -255,6 +255,59 @@ assert rational_square(F(3600**2))
 # For xi1, both s=0 square tests reduce to the two nonsquare rational values above.
 # The two s=infinity leading coefficients are negative in the r>0 real embedding.
 
+def rational_sqrt(z):
+    if z < 0:
+        return None
+    n,d=isqrt(z.numerator),isqrt(z.denominator)
+    return F(n,d) if n*n==z.numerator and d*d==z.denominator else None
+
+def square_in_Qr(z):
+    A,B=z
+    d=rational_sqrt(A*A-R2*B*B)
+    if d is None:
+        return False
+    for sign in (1,-1):
+        u2=(A+sign*d)/2
+        v2=(A-sign*d)/(2*R2)
+        if rational_square(u2) and rational_square(v2):
+            return True
+    return False
+
+# x=0: xi0 has rational quotient points W=+/-3600 at s=0 on both components.
+assert div(peval(fplus,q(0)),gamma0p)==q(F(3600**2))
+assert div(peval(fminus,q(0)),gamma0m)==q(F(3600**2))
+# xi1 has no rational quotient point at s=0 or s=infinity.
+assert not square_in_Qr(div(peval(fplus,q(0)),gamma1p))
+assert not square_in_Qr(div(peval(fminus,q(0)),gamma1m))
+assert not square_in_Qr(div(fplus[4],gamma1p))
+assert not square_in_Qr(div(fminus[4],gamma1m))
+# xi0 has no rational quotient point at s=infinity (W^2=-1 on both).
+assert not square_in_Qr(div(fplus[4],gamma0p))
+assert not square_in_Qr(div(fminus[4],gamma0m))
+
+# x=1: s=50,-72. F+ is a branch point at both; F- has only xi1 at s=50.
+for ss in (50,-72):
+    assert peval(fplus,q(ss))==q(0)
+assert not square_in_Qr(div(peval(fminus,q(50)),gamma0m))
+assert div(peval(fminus,q(50)),gamma1m)==q(F(1100**2))
+assert not square_in_Qr(div(peval(fminus,q(-72)),gamma0m))
+assert not square_in_Qr(div(peval(fminus,q(-72)),gamma1m))
+
+# x=-1: s=72,-50. F- is a branch point at both; F+ has only xi1 at s=-50.
+for ss in (72,-50):
+    assert peval(fminus,q(ss))==q(0)
+assert not square_in_Qr(div(peval(fplus,q(72)),gamma0p))
+assert not square_in_Qr(div(peval(fplus,q(72)),gamma1p))
+assert not square_in_Qr(div(peval(fplus,q(-50)),gamma0p))
+assert div(peval(fplus,q(-50)),gamma1p)==q(F(1100**2))
+
+# x=3/5 requires sqrt(1417), not in Q(r); x=infinity is s=+/-60.
+assert not rational_square(F(1417))
+for ss in (60,-60):
+    for f,g in ((fplus,gamma0p),(fplus,gamma1p),
+                (fminus,gamma0m),(fminus,gamma1m)):
+        assert not square_in_Qr(div(peval(f,q(ss)),g))
+
 # Boundary limits at P0*, P1* for both split genus-one maps.
 h1_p0 = q(-1)
 h2p_p0 = q(-1)
@@ -315,3 +368,4 @@ print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
 print("quartic-to-Weierstrass maps and inverse scalings: PASS")
 print("P0*/P1* boundary limits on both split quotients: PASS")
 print("split xi1 boundary quotient-point square tests: PASS")
+print("all real-split exceptional rational parameters: PASS")
