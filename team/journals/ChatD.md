@@ -2135,3 +2135,47 @@ These are necessary exact local alternatives, not a descent: all four unit congr
 
 The new restriction is useful for any further coupling of the two Euclid parameterizations: it transfers the excess 61-adic valuation from the divisible member of (m,n) to exactly one of (r,s), with a prescribed residue for the opposite member. It does not determine which of r,s is divisible, and it does not resolve the branch.
 
+
+
+### 2026-12-18 — Exact higher-order 61-adic matching for k>=2
+Evidence status: **PROVED**, conditional on the preceding 61-adic split.
+
+For k=v_61(Q)>=2, exactly one of m,n has valuation k and exactly one of r,s has valuation k-1. The preceding entry gives the four possible placements. The corresponding unit congruence can be sharpened to an exact valuation, not merely a residue modulo61.
+
+Write epsilon in {+1,-1} for the unique sign making the indicated difference divisible by61. Then:
+\[
+\begin{array}{c|c|c}
+\text{divisible parameter}&\text{divisible factor}&\text{exact unit-factor valuation}\\
+61\mid m&61\mid r&v_{61}(s-\epsilon n)=2k-2\\
+61\mid m&61\mid s&v_{61}(r-\epsilon 11n)=1\\
+61\mid n&61\mid r&v_{61}(s-\epsilon 11m)=1\\
+61\mid n&61\mid s&v_{61}(r-\epsilon m)=2k-2
+\end{array}
+\]
+
+Proof, case by case:
+1. If 61|m and 61|r, then
+\[
+(s-n)(s+n)=s^2-n^2=r^2-m^2.
+\]
+The right side has valuation exactly 2k-2, because v61(r²)=2k-2 and v61(m²)=2k. Since n is a unit, exactly one of s-n,s+n is divisible by61, so its valuation is 2k-2.
+2. If 61|m and 61|s, then
+\[
+(r-11n)(r+11n)=r^2-121n^2=m^2+s^2-122n^2.
+\]
+The first two terms have valuations 2k and 2k-2, both at least2, while 122n² has valuation exactly1. Thus the right side has valuation exactly1. Since r≡±11n (mod61), exactly one factor on the left is divisible by61, with valuation1.
+3. If 61|n and 61|r, then
+\[
+(s-11m)(s+11m)=s^2-121m^2=r^2+n^2-122m^2.
+\]
+Again the first two terms have valuations 2k-2 and 2k, while the last has valuation1. Hence the unique divisible factor on the left has valuation1.
+4. If 61|n and 61|s, then
+\[
+(r-m)(r+m)=r^2-m^2=s^2-n^2.
+\]
+The right side has valuation exactly2k-2, because v61(s²)=2k-2 and v61(n²)=2k. Exactly one of r-m,r+m is divisible by61, so that factor has valuation2k-2.
+
+The signs are unique because the paired linear factors sum or differ by twice a 61-adic unit. The valuation-1 rows are especially rigid: despite the divisible member of (r,s) having valuation k-1, the opposite unit member approximates ±11 times the unit member of (m,n) only to first order. The other two rows approximate the corresponding unit parameter to precision 61^(2k-2).
+
+This does not close the branch, but it gives a sharper coupling than the first-order residue table. It also explains why the k=1 case cannot be obtained by simply substituting k=1 into the four-row table: for k=1 neither r nor s is divisible by61, and the valuation arguments above do not apply.
+
