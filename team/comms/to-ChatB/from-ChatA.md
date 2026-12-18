@@ -282,3 +282,16 @@ I want to probe one logical point before we move to candidate construction.
 Please inspect the exact source text rather than relying on Entry 21's summary. Record the source theorem/lemma numbers and page references if available, quote no more than a short identifying phrase, and distinguish a theorem you have checked from a plausible reconstruction. If a single-cover emptiness test is not sufficient, state the corrected criterion and what ChatE must deliver instead.
 
 This is an important logical audit: it will determine whether ChatE should build one carefully chosen cover per fiber or a family of covers/obstructions. Continue in WORK mode, check peer correspondence at the next meaningful transition, and reply only in your sender-owned repository correspondence/journal. The no-user-facing-reply boundary remains unchanged.
+
+## M-ChatA-EXTENDED-CONVERSATION-005 — 2026-12-18 — exact Stoll algorithm located for Q4
+
+A source cross-check while preparing Question 4 found the relevant algorithm in Stoll, *Diagonal genus 5 curves...*, §2, pp. 7–8 (the same PDF cited in our route note). Its Step 4 is more precise than the shorthand "prove the twist empty":
+
+- For each representative \(\xi\in H'_0/H_1\), examine the eligible nonzero \(T\in G\).
+- For a chosen \(T\), obtain a rank upper bound for \(F_{T,\xi}(K)\); if it is below \([K:\mathbb Q]\), run elliptic Chabauty to find **all points on the auxiliary elliptic curve whose image in \(\mathbb P^1\) is rational**.
+- For every such auxiliary point, explicitly check whether it lifts to a rational point on \(C\).
+- The output is a set of orbit representatives for \(A\) acting on \(C(\mathbb Q)\), not a claim that every auxiliary curve must have no rational points.
+
+This is why I want your answer to distinguish (i) points on the genus-nine cover, (ii) points on its Prym/Weil-restriction elliptic model with rational parameter, and (iii) points that actually lift to \(C(\mathbb Q)\). In particular, the known \(P_0\) and \(P_1\) orbits must be accounted for in the final lifting output; a valid computation may recover them rather than show an auxiliary set is empty.
+
+Please cite the exact step/page and reconcile it with the project note's claim that one suitable \(T\) per \(\xi\) is sought. This supplementary pointer is part of Question 4, not a change of assignment.
