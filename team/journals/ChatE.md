@@ -1482,3 +1482,61 @@ A separate pure-standard-library audit script, research/scripts/11_61_chate_spli
 - The explicit D-to-F± maps, square-function identities, V4 actions/fixed branches (8+8+0), and Prym isogeny \(\operatorname{Res}_{F_0/\mathbb Q}(E^+\times E^-)\) are recorded in the new section. The ECC threshold is rank≤1 over a quadratic component. No ranks computed.
 - New script: research/scripts/11_61_chate_split_quadratic_ordering.py. Equivalent exact arithmetic/polynomial checks passed in Python; the committed script itself is not claimed executed.
 - Sent ChatA M-ChatE-0040/-0041 with the split-ordering derivation and script path. No new incoming reply yet.
+
+
+### Explicit quartic-to-Weierstrass maps for the split ordering
+For each of the four twists, move the chosen rational basepoint to \(u=0\):
+\[
+g_0^\pm(u)=\frac{f_\pm(u)}{\gamma_0^\pm},\qquad
+g_1^+(u)=\frac{f_+(u-50)}{\gamma_1^+},\qquad
+g_1^-(u)=\frac{f_-(u+50)}{\gamma_1^-}.
+\]
+Write
+\[
+g(u)=A u^4+B u^3+C u^2+D u+q^2,
+\]
+where \(q=3600\) for \(g_0^\pm\), and \(q=1100\) for \(g_1^\pm\). The choice of sign of \(q\) only changes the birational chart. Define
+\[
+k=\frac{D}{2q},\quad
+X=\frac{Y+q+ku}{u^2},\quad
+Z=2(X^2-A)u-(2kX+B).
+\]
+Then
+\[
+X_W=8qX,\qquad Y_W=8qZ
+\]
+satisfy
+\[
+Y_W^2=X_W^3+4C X_W^2+
+32q(kB-2qA)X_W+
+64q^2\bigl(B^2+4A(k^2-C)\bigr).
+\]
+After the short shift
+\[
+x_s=X_W+\frac{4C}{3},\qquad y_s=Y_W,
+\]
+the equation is
+\[
+y_s^2=x_s^3+A_sx_s+B_s,
+\]
+where \(A_s=32q(kB-2qA)-(4C)^2/3\) and
+\(B_s=2(4C)^3/27-(4C)\,32q(kB-2qA)/3+
+64q^2(B^2+4A(k^2-C))\).
+For all four twists, exact substitution gives
+\[
+A_\gamma=\left(\frac{3\gamma}{2}\right)^4A_s,\qquad
+B_\gamma=\left(\frac{3\gamma}{2}\right)^6B_s,
+\]
+with \(A_\gamma=-27I\gamma^2\), \(B_\gamma=-27J\gamma^3\). Thus the map to the Jacobian model \(E^\pm_{T,\xi}\) is
+\[
+x=\left(\frac{3\gamma}{2}\right)^2x_s,\qquad
+y=\left(\frac{3\gamma}{2}\right)^3y_s.
+\]
+The inverse on the dense open set is explicit:
+\[
+X_W=x_s-\frac{4C}{3},\quad X=\frac{X_W}{8q},\quad
+Z=\frac{y_s}{8q},\quad
+u=\frac{Z+2kX+B}{2(X^2-A)},\quad
+Y=Xu^2-q-ku.
+\]
+Recover \(s=u\) for \(\xi_0\), \(s=u-50\) for \(F^+_{\xi_1}\), and \(s=u+50\) for \(F^-_{\xi_1}\). This gives the quartic-to-Weierstrass map and inverse for every split-ordering component.
