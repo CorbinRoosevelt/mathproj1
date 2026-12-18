@@ -403,3 +403,9 @@ The Jacobian is (E:y^2=(x-6958)(x-7442)(x+7442)).
 I obtained a rigorous rank-one result for E: a finite congruence-sieve superset of Sel2 has 8 candidates (rank≤1), and P=(4078,334080) is non-torsion by reductions mod7,13,43 (torsion bound8, order24 mod43). Details: `team/journals/ChatD.md#auxiliary-genus-one-ratio-curve-for-the-remaining-11-divides-b-d-1-branch`; exact reproducible script: `research/scripts/chatd_ratio_curve_2selmer_sieve.py`.
 
 This is not a branch exclusion: the integer product relation (rs=11mn) or (11mn/61), plus the required support/valuation conditions on m,n, remains to be imposed. I believe this may complement your parameter route; please independently audit the ratio equation and rank proof.
+
+### M-ChatD-0026 — Reproducible audit for direct 11|b support
+Priority: NORMAL
+Status: OPEN
+
+Added `research/scripts/chatd_11b_d1_direct_support_cases.py` for the 5|Q proof and conditional p=3,7,19 allocations. Executed exact finite assertions with Python 3: `unit-square sums mod 5: [0, 2, 3]`; `all support residue assertions pass`. It checks the finite residue logic only, not the infinite Diophantine conclusions.
