@@ -859,3 +859,27 @@ The exact global Kummer script groups each eight-point orbit into four exact cla
 - Other class: \((1:0:1:-61:-11)\), \((1:0:-1:61:11)\); squareclasses \(-1,-4\) (nonsquares).
 
 This confirms the exact class groupings by direct Kummer evaluation and gives a separate squareclass cross-check of the two nonempty target fibers. The zero evaluations on the \(P_0\)-orbit's tangent divisor are deliberately not treated as square or nonsquare; they require the smooth normalization's local fiber computation.
+
+
+For reproducibility, the two-coordinate-per-quotient Kummer vectors \((d_{i,1},d_{i,2})_{i=0}^4\) for the four classes are:
+\[
+\begin{array}{c|l}
+P_0\text{-orbit class }0&
+((1,1),(1,1),(1,1),(1,1),(1,1))\\
+P_0\text{-orbit class }1&
+((-1,-3842),(1,3842),(-1,3842),(-1,1),(1,1))\\
+P_0\text{-orbit class }2&
+((1,3842),(-1,3842),(-1,3842),(1,1),(-1,-1))\\
+P_0\text{-orbit class }3&
+((-1,-1),(-1,1),(1,1),(-1,1),(-1,-1))\\[3pt]
+P_1\text{-orbit class }0&
+((671,21131),(671,117181),(1,3842),(671,122),(671,22))\\
+P_1\text{-orbit class }1&
+((-671,-22),(671,122),(-1,1),(-671,122),(671,22))\\
+P_1\text{-orbit class }2&
+((671,22),(-671,122),(-1,1),(671,122),(-671,-22))\\
+P_1\text{-orbit class }3&
+((-671,-21131),(-671,117181),(1,3842),(-671,122),(-671,-22)).
+\end{array}
+\]
+The third squareclass in each quotient is the product of the displayed pair. Each row occurs at exactly the two points listed in the preceding orbit grouping.
