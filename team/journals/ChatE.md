@@ -1021,3 +1021,6 @@ w_F^2=\frac{1+121i/(60r)}{1-121i/(60r)}
 =\left(\frac{60r+121i}{3721}\right)^2,
 \]
 using \((60r)^2+121^2=61^4\). These are explicit rational-parameter ECC points, not merely rational points on the cover. They still do not classify all \(F(K)\) points with \(x\in\mathbb P^1(\mathbb Q)\).
+
+
+The exact audit script has now been extended to check the \(F(K)\) square equations for \(P_0^*,P_1^*\) as well: it verifies \(w_F^2=-1\) for \(P_0^*\) and \(w_F^2=((60r+121i)/3721)^2\) for \(P_1^*\). The equivalent exact field assertions passed in Python.
