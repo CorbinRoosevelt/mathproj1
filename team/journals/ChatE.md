@@ -1197,3 +1197,9 @@ The preceding boundary classification upgrades the dense-open square test to a c
 - If \(\ell_{34}(P)=0\), there is no rational point \(P\in C(\mathbb Q)\).
 
 Thus every rational \(P\in C(\mathbb Q)\) can be tested for a rational lift to the cover without an unresolved tangent-divisor case. To certify that a lifted point belongs to the exact Stoll fiber \(\xi_i\), additionally evaluate its five Kummer quotient squareclasses and compare with the exact vector of \(P_i\); rational points on the cover with a different exact Kummer vector are not accepted as points of that fiber.
+
+
+### Resume-capsule addendum — global lift criterion and quadratic descent
+- All rational tangent-cover boundary points are now classified: \(\ell_{21}=0\) has exactly four rational points with nonsquare normalization fibers \(\pm3842\); \(\ell_{34}=0\) has no rational point. Thus the ordinary squareclass test is a complete rational lift criterion on \(C(\mathbb Q)\), with no unresolved zero-divisor case.
+- Both Jacobian twists descend to \(F_0=\mathbb Q(\sqrt{3842})\). For \(\xi_0\), \(c_0=-671/(60r)\); for \(\xi_1\), \(c_1=3721/(60r)\) and \(\gamma_{F,1}=c_1\mu^2\) with \(\mu=(60+r+i(60-r))/122\). Hence the K-rank splits into ranks of each F0 model and its -1 twist. The two F0 twists differ by rational factor \(-61/11\). No ranks computed.
+- Sent M-ChatE-0030/-0031 to ChatA and M-ChatE-0019/-0020 to ChatB; all correspondence mirrored. Still no new incoming review.
