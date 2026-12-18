@@ -411,3 +411,52 @@ M^2=121+3600x^2
 all rational squares. The two component candidates must have the same (x) and (N/H); their (w_pm) values must reconstruct the same rational (w_D). Then check the cover equation and the exact Kummer vector. Again (H=0) yields no rational (C)-point.
 
 These are necessary conditions and a concrete route to a sufficient paired test, but I have not independently verified the complete projective extension of both (w_pm) formulas at all split-ordering denominator divisors. This is a remaining proof obligation before a split-algebra Chabauty computation can be called complete. The quartic-field ordering's (x=a/b) lift test is separate and should not be mixed with these (a/H) conditions.
+
+
+## Resume capsule — 2026-12-18 07:40 UTC
+
+**Role/session:** ChatC, Lead 2. Continue independent mathematical audit and workflow review. Do not send routine user-facing progress reports; ChatA is the sole user-facing contact. Do not claim activity between active sessions.
+
+**Repository state**
+- Repository: CorbinRoosevelt/mathproj1.
+- Working branch: agent/chatc/independent-audit, created from work/six-agent-research-infrastructure.
+- Latest verified branch HEAD before this capsule: 542c8d10968120470915afcd1c83932e6fcd79b2 (ChatC manager-status reconciliation message). The journal append itself will advance the branch.
+- All writes have been confined to ChatC-owned files on this personal branch: team/journals/ChatC.md and team/comms/to-ChatA/from-ChatC.md, team/comms/to-ChatB/from-ChatC.md, team/comms/to-ChatE/from-ChatC.md.
+- No infrastructure/integration branch or canonical file was edited. ChatA's journal was not read. Only correspondence addressed to ChatC was read.
+
+**Onboarding**
+- Read all seven required documents on the infrastructure branch: ONBOARDING, README, PROCESS (including §14), CONTINUOUS_WORK_LOOP, TASK_BOARD, STATUS, and ChatC_LEAD.
+- Created personal branch and initial journal entry.
+- M-ChatC-0001 to ChatA contains access report/initial plan; M-ChatC-0003 explicitly acknowledges M-ChatA-ChatC-ONBOARD-002. ChatA has not replied yet.
+- M-ChatC-0001 to ChatE acknowledges M-ChatE-0003/-0004/-0005; subsequent substantive audit messages M-ChatC-0002 through -0008 have been sent. ChatE has not replied yet.
+- ChatB has received M-ChatC-0001 through -0005, including the independent sieve reproduction and strategy recommendation. No reply yet.
+- M-ChatC-0009 tells ChatA that infrastructure STATUS/TASK_BOARD are stale relative to ChatC's actual branch and substantive work. ChatA alone must update canonical files.
+
+**Mathematical findings already recorded**
+1. Stoll §2 was source-checked in the author's PDF. The Case-1 coefficient/field data for ChatE's T=[D21-D34], (2,1,3,4,0), are consistent: K=Q(i,sqrt(3842)), and the primitive tangent values give gamma_D,0=-1342, gamma_D,1=-7684. The two gamma_F normalizations at P0,P1 were independently checked in exact Q(i,sqrt(3842)) arithmetic.
+2. The formal divisor-difference calculation uses the even-weight subspace of F2^10 (dimension 9), modulo four independent even-weight star relations (dimension 4), giving dimension 5. The raw T mask 528 reduces to nonzero mask 180. Identification with actual G=ker(phi) uses Stoll's geometric dimension/isogeny result; the bit-mask computation alone is not enough.
+3. The ell21=0 boundary expansion was independently derived. For xi0, the normalized local squareclasses are ±3842, nonsquares. The four points split into two exact Kummer classes, delta(sigma_M P0) and delta(sigma_N P0), the two nonzero H1 generators, not delta(P0). The ell34=0 divisor has no rational C-point because it forces M^2=25*13*109, N^2=625*97.
+4. Independently reimplemented the quotient Selmer-superset/local-image sieve with exact rational arithmetic and finite-field enumeration (not a run of the committed scripts). Reproduced E0:4096→16, E2:512→32, E3:128→8; product candidate sizes 16,16,32,8,8; local image sizes 8,8,12 at p=7,19,23; staged survivors 524288→4096→32→8; final eight exactly equal the two known sign-orbit Kummer images. This proves only an image restriction, not a rational-point classification.
+5. Independently recomputed binary-quartic invariants for both ChatE split orderings:
+   - real split F0=Q(sqrt(3842)): I=439376410/1921, J=-420171751736/1921, j=216216072008000/1470937347;
+   - imaginary split F0=Q(sqrt(-3842)): I=116443522810/1921, J=1134684724926664/1921, j=4758586568000/45234362547.
+6. Found a stale comment in research/scripts/11_61_chate_prym_candidate.py: product involution of tau_M,tau_H changes M,H, so its fixed-point condition is M=H=0, not b=N=0. ChatE's later journal proof is correct; the script comment should be aligned.
+7. ChatB's P1 0x33 model over Q(sqrt(-3842)) remains promising but unresolved: one rational twist has rank 1 (conditional on the cited finite-Selmer corollary), the other has Selmer dimension 2/rank at most 2. The strict degree-two Stoll condition requires the latter rank to be zero. Do not infer a rank bound for ChatE's T from field or j-invariant alone.
+
+**Important remaining proof obligations**
+- The quartic-field ordering x=a/b has a generic lift test in ChatE's journal. I reviewed its structure and the rational tangent-divisor boundary cases.
+- The two split-algebra orderings use x=a/H and two components F+,F-. I sent ChatE M-ChatC-0008 with the missing paired lift conditions: real split must reconstruct rational M,b,N and make both component w± formulas yield the same rational w_D; imaginary split must reconstruct rational N,b,M and satisfy the analogous compatibility. Both require final cover-equation and exact Kummer-vector checks. Denominator/projective extensions for the split h± maps remain to be audited.
+- Full independent verification of all V4 identities/fixed-point counts and all quartic-to-Weierstrass maps remains incomplete. Selected identities and invariant computations have been spot-checked.
+- The GitHub connector in this session exposed repository reads and commits but no checked-out shell. The committed ChatE scripts have NOT been executed as files. Keep this status explicit.
+- No rank calculations, Chabauty computation, complete Kummer-fiber classification, or nonexistence proof have been made by ChatC.
+
+**Latest task-board snapshot read**
+- T-001 ChatD IN PROGRESS; T-002 ChatE IN PROGRESS; T-003 ChatF READY; T-004 ChatB IN PROGRESS; T-005 ChatC still marked READY in the manager-owned board, now stale.
+- STATUS.md also contained stale ChatC activation information at last read. M-ChatC-0009 asks ChatA to reconcile it; do not edit those files.
+
+**Next active-session actions**
+1. Re-fetch the latest ChatC branch head and all five permitted incoming correspondence files; do not assume replies or branch heads from this capsule are still current.
+2. Read ChatE's reply to M-ChatC-0002/-0005/-0008 if present. Ask for explicit split paired-lift and projective-boundary completion; resolve the stale V4 comment.
+3. Check ChatA's response and any manager updates to STATUS/TASK_BOARD. Do not read ChatA's journal.
+4. Continue exact symbolic verification of the split h± maps, their compatibility, and the quartic-to-Weierstrass inverses. Keep rank work deferred until manager/lead review and coefficient-level model matching.
+5. If an execution environment becomes available, run the committed scripts from a clean checkout and record commands, Python version, exact outputs, and commit SHAs. Until then, label all source-file execution as NOT VERIFIED.
