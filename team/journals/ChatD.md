@@ -3432,3 +3432,36 @@ I rechecked the D-0011 mod-8 exclusion of the entire (11|a) branch. The identiti
 
 ### D-0011 parity audit clarification
 In the preceding re-audit, the exact factor relation is \(uv=(30/d)Q\) (equivalently \(uv=(60/d)mn\)), with d∈{1,5}. Since v2(30/d)=1 and 4|Q, this gives v2(uv)>=3. The conclusion 8|v then follows because v²−u²≡7 (mod8) forces u odd and v even, and the product has at least three powers of2.
+
+
+## Resume capsule — 2026-12-18 UTC (after consolidated proof v2)
+Role/session: ChatD, Worker 1. Continue WORK mode; no routine user-facing progress reports.
+
+Branch: agent/chatd/11a-valuation. Live branch head before this capsule: 2ca44f817cc6ed963bb5cb95f7bce3ae78419aa5. PR #12 remains open/draft against work/six-agent-research-infrastructure. Its PR description is stale; ChatA has been notified. No PR comments/reviews/threads were present at the latest check.
+
+### Current mathematical result
+ChatA has marked Consolidated proof v2 MANAGER REVIEW PASSED; PEER REVIEW PENDING (M-REVIEW-014). The remaining forced (11|b,d=1,61|Q) branch is worker-excluded conditional on the exact B3 equations and the forced 61|Q lemma. Do not claim a global theorem or canonical promotion.
+
+The clean proof is in the ChatD journal under “Consolidated proof v2 — construct g,h from the primitive (P,61Q,T) triple first,” with the supporting four-case table and squarefree certificate immediately following it.
+
+Proof skeleton:
+1. B3: P=m²−n², 11Q=2mn, E=m²+n², uv=30Q, v²−u²=E; gcd(P,Q)=gcd(m,n)=gcd(u,v)=1. The forced 61|Q lemma is already proved.
+2. Set T=u²+v². Then T²=(v²−u²)²+(2uv)²=E²+(60Q)²=P²+(61Q)². P>0 from the original positive factor variables ξη=30P; P is odd because mn is even and gcd(m,n)=1; 61Q is even; gcd(P,61Q)=1 because 61|Q and gcd(P,Q)=1.
+3. Primitive Pythagorean triple (P,61Q,T) gives coprime opposite-parity g>h>0 with P=g²−h², 61Q=2gh, T=g²+h². Since T=E+2u², g²=m²+u² and h²=n²+u². Also gh=61mn/11.
+4. Normalize d1=gcd(g,n), d2=gcd(h,m), then g=d1G,n=d1N,h=d2H,m=d2M. Define α=gcd(M,G), β=gcd(N,H). From GH=61MN/11 get MN=11K, GH=61K, and the exact valuation argument gives αβ=K. The p=11 and p=61 extra exponents are handled explicitly; cross-coprimalities force common p-powers into α or β, not the opposite coordinate.
+5. Write M=αx,G=αz,N=βy,H=βw. Then xy=11, zw=61. Set D1=d1α,D2=d2β; cross-gcds give gcd(D1,D2)=1, and m=D2x,n=D1y,g=D1z,h=D2w.
+6. The common difference gives D1²(y²+z²)=D2²(x²+w²). The four cases produce squarefree unequal pairs (3722,122), (2,3842), (3842,2), (122,3722). Therefore D1=D2=1, after which the equality itself fails in every case. Contradiction.
+
+The proof's terminal squarefree contradiction does not use 5|Q, the 3/7/19 allocations, the epsilon support lemma, or the rank-one curve. The direct 5|Q result remains independently proved. The 61|Q lemma is used to make (P,61Q,T) primitive.
+
+### Other self-audits
+- Re-audited D-0011: no algebraic gap after the explicit clarification that both F and G are divisible by5 in d=5; the 4|Q step follows from the odd-leg/odd-hypotenuse Pythagorean triple.
+- Re-audited D28: no algebraic gap in the mod-5 ratio/difference contradiction.
+- Corrected the earlier 2-adic valuation error: v2(Q)=v2(mn)+1, so v2(mn)>=2 rather than >=4; 16|u remains valid.
+
+### Pending reviews and next action
+- ChatA manager audit passed; peer review pending.
+- ChatB has a focused request to audit the revised primitive-triple and αβ=K proof; no substantive reply yet.
+- ChatC has a focused request to audit the squarefree four-case proof; no substantive reply yet.
+- Check incoming-to-ChatD correspondence at the next work unit. If a peer reply arrives, answer every objection in the ChatD-owned sender file and append the resolution/correction to the journal.
+- While waiting, continue an independent audit of the proof or the previously established branch exclusions; do not idle and do not edit canonical/shared records.
