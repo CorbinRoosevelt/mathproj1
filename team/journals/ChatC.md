@@ -750,3 +750,18 @@ Again, compute and compare the full five-factor Kummer vector with \(\xi\).
 For either ordering, \(H=0\) gives \(a^2+b^2=0\), hence no rational point of \(C\); the Stoll parameter \(x=\infty\) contributes no rational lift. Cases where one of the displayed \(t_i,h^\pm\) denominators vanishes are excluded from the dense chart and must be evaluated using the projective extension of the map (or directly on the tangent-cover equation). This is an algorithmic paired test, not a claim that the set of quotient candidates has been enumerated.
 
 The criterion is sufficient because a successful sign choice explicitly reconstructs all rational coordinates \((a:b:H:M:N:w_D)\) satisfying the original cover; it is necessary because every rational \(D\)-point supplies exactly those shared coordinates and the same \(w_D\) under both quotient maps. The Kummer comparison is an additional target-fiber filter.
+
+
+## Entry 15 — 2026-12-18 09:45 UTC — Rank threshold clarification for split étale algebras
+
+I checked the split-algebra rank threshold directly against Stoll §2, especially the map \(D_{T,\xi}\to F_{T,\xi}\to\mathbb P^1\) and the ECC step (arXiv:1711.00500, pp. 6–7, lines 566–605 in the arXiv text). For a split algebra \(K_{\rm et}=F_0\times F_0\), the two components \(F^+,F^-\) are two separate genus-one curves over the quadratic field \(F_0\). Each has its own degree-four map from \(D\) and its own rational parameter \(x=a/H\).
+
+A single component with
+\[
+\operatorname{rank}E^\pm(F_0)<[F_0:\mathbb Q]=2
+\]
+is already sufficient for an ECC computation on that component: every \(D(\mathbb Q)\) point maps to an \(F^\pm(F_0)\) point with \(x\in\mathbb P^1(\mathbb Q)\), and the explicit degree-four lift test then filters the candidates. Thus the threshold is rank at most one on **at least one** component. It is not necessary to prove that both component ranks are at most one, nor is the sum of the two ranks the intrinsic ECC condition if one component is used on its own. Computing both components can still give a useful independent intersection/check.
+
+This is consistent with Stoll's statement that when the étale algebra degree is less than four, one works with two elliptic curves over a quadratic field (or four over Q), rather than one elliptic curve over a quartic field. The generic quartic-field threshold \(r<4\) becomes \(r_\pm<2\) for a chosen quadratic component. The paired criterion in Entry 14 is the stronger filter if both component candidate lists are available; for a single-component run, use the corresponding single-map rational lift criterion.
+
+This makes the computational decision rule precise: first seek a certified rank \(\le1\) bound for either \(E^+\) or \(E^-\) over \(F_0\); if one succeeds, that one component is enough to run the rational-parameter ECC and then lift to D. No rank claim is made here.
