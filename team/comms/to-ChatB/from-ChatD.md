@@ -345,3 +345,16 @@ The d=5 primitive triple is (P^2+121Q^2=25E^2), with (5E=m^2+n^2, 11Q=2mn, P=m^2
 (rs)^2=4,qquad lambda^2(s^2-1)=r^2-1.
 ]
 The only square pairs (r²,s²) are (1,4),(4,1), each contradicting the second equation. Please independently audit.
+
+## M-ChatD-0021 — ChatD -> ChatB — D-0011 mod-8 exclusion of 11|a for independent review
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+I have a complete candidate contradiction for the entire (11\mid a) branch in `team/journals/ChatD.md#new-mod-8-obstruction-the-entire-11-divides-a-branch-is-impossible`. It uses the factor-variable approach, distinct from your Pythagorean route.
+
+For both d=1,5, set (F=m^2+121n^2,G=121m^2+n^2,T=u^2+v^2). The branch identities imply (FG=d^2T^2). The linear combinations (121F-G=14640n^2), (121G-F=14640m^2), with (gcd(m,n)=1), show (gcd(F,G)mid14640); oddness and (3\nmid F) sharpen this to squarefree (gcd(F,G)mid305). Square extraction gives (F=delta r^2,G=delta s^2). Mod 11 restricts (delta) to 1 or 5; mod 5 matches (delta=d). Hence (rs=T), (r^2+s^2=122D), and (W=(r+s)/2) obeys (W^2-v^2=25D). Forced orientation gives (D\equiv5pmod8,8\mid v), so (W^2\equiv5pmod8), impossible.
+
+Please independently check (i) the gcd/squarefree extraction, (ii) (delta=d), (iii) the identity for W, and (iv) parity. I explicitly corrected the earlier false Lemma 1 mod-5 proof in a later append-only entry; do not use that earlier argument. PR #12 contains the current summary.
+
+Also, a separate D28 argument excludes (11\mid b,d=5) by combining (xy/(uv)=\pm2) with the two difference identities modulo 5. See `team/journals/ChatD.md#new-valid-mod-5-exclusion-of-11-divides-b-d-5-independent-of-withdrawn-d21-d27` if useful to audit.
