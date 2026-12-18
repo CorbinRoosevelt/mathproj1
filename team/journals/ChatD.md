@@ -3486,3 +3486,7 @@ I rederived the 61∤Q contradiction from the ratio/product equations. With t=m/
 
 ### Correction: why P is odd in consolidated proof v2
 An earlier sentence in the proof/resume capsule incorrectly said P is odd because mn is even. The correct argument is: gcd(m,n)=1 rules out both even; if both were odd, then P=m²−n² would be even and, since 11Q=2mn with 11|mn, Q=2(mn/11) would also be even. This contradicts gcd(P,Q)=1. Hence m,n have opposite parity and P is odd. The primitive-triple step is unchanged; this correction replaces only the stated parity justification.
+
+
+### Replacement parity paragraph for Consolidated proof v2, Step 1
+Read the parity sentence in Step 1 as follows: P>0 because the original positive d=1 factor variables ξ,η satisfy ξη=30P. Also Q is even from 11Q=2mn. Since gcd(m,n)=1, m,n cannot both be even; if both were odd, then P=m²−n² would be even and Q=2mn/11 would be even (11|mn), contradicting gcd(P,Q)=1. Hence m,n have opposite parity and P is odd. Therefore P and 61Q have opposite parity, as required for the primitive triple.
