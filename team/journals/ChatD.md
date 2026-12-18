@@ -2787,3 +2787,17 @@ These statements include k=1. The r,s pair remains separately split: both units 
 **5-adic normalized-triple placement.** If u carries q+1 powers of 5, then epsilon=1, A,B are 5-units, and the corresponding normalized leg pair carries valuation q on the aligned side (G,M if 5|m; H,N if 5|n). If v carries q+1 powers of 5, then epsilon=5; one of A,B has valuation q+1 and the other valuation1, while the normalized legs G,H,M,N are all 5-units. The two alternatives remain possible because -1 is a square modulo5.
 
 The remaining task is now sharply stated: compare the primitive Euclid parameters (a,b,c,d) and the primitive (r,s) parameterization through the common P and the product relations above. The exact six-factor chain gives six distinct coprime divisors of P, and the Jacobi invariant constrains the p≡3 allocation parity; neither has yet forced the 61 placement or the p≡1 allocation.
+
+
+### Critical 2-adic correction: v2(Q)=v2(mn)+1
+
+I made an arithmetic error in the 2-adic orientation entry: from 11Q=2mn, the correct valuation is
+\[
+v_2(Q)=v_2(mn)+1,
+\]
+not v2(mn)=v2(Q)+1. Since the established v2(Q)>=3, the even member of (m,n) is divisible by 4 (v2(mn)>=2), not necessarily by 16. The statement 16|u remains correct and follows consistently from uv=30Q and v odd:
+\[
+v_2(u)=v_2(30Q)=1+v_2(Q)=v_2(mn)+2\ge4.
+\]
+
+The exact parity orientation of (m,n), (r,s), and (g,h) is unchanged: all three pairs have their even member on the same side, and v2(r or s)=v2(g or h)=v2(mn). The higher signed matching also remains valid, but its exponent parameter e=v2(mn) is only known to satisfy e>=2, not e>=4. For m even, with e=v2(m), the common-difference identity still gives v2(g²−r²)>=2e+3 and hence v2(h−epsilon s)>=2e+2. The n-even case is symmetric. This append-only correction supersedes the erroneous lower bound “v2(mn)>=4” and “even member divisible by16” in the earlier 2-adic entry and correspondence.
