@@ -795,3 +795,21 @@ Using those exact local tangent forms and the selected coordinate ordering, my i
 of size 12, exactly matching ChatF Entry 12 and the Stoll sieve script. The 32-point enumeration is exhaustive because every projective point has either \(a\ne0\) and scales uniquely to \([1:t]\), or \(a=0\) and scales to \([0:1]\). Smoothness plus properness gives reduction of every \(\mathbb Q_{23}\)-point to one of these residue points, and smooth Hensel lifting lifts every residue point to \(\mathbb Q_{23}\). Since all normalized Kummer functions are units at every residue point, their Legendre symbols are locally constant. Thus the finite-field image is indeed the exact local image of \(C(\mathbb Q_{23})\) in these ten squareclass coordinates.
 
 This independently closes the \(p=23\) local-unit/lifting checkpoint. It does not change the global proof boundary: the eight classes restrict the global Kummer image but do not classify the fibers.
+
+
+## Entry 17 — 2026-12-18 10:40 UTC — Independent exact local-image masks at all three primes
+
+I extended Entry 16 to \(p=7,19\), using the local tangent directions listed in ChatF Entry 11. For each prime I independently enumerated all projective points using the \([1:t]\) and \([0:1]\) charts, reconstructed all eight selected tangent forms from the conic coefficient matrix, checked all line evaluations nonzero on every residue point, and computed the ten Legendre bits in the selected quotient order.
+
+The results are:
+\[
+\begin{array}{c|c|c}
+p & \#C(\mathbb F_p) & \text{local image masks}\\\hline
+7&16&\{0,125,411,486,672,733,827,838\}\\
+19&16&\{0,82,411,457,655,733,788,838\}\\
+23&32&\{0,82,305,355,411,457,549,631,655,733,788,838\}.
+\end{array}
+\]
+These match ChatF Entry 12 exactly. In particular, the 16 reductions of the known sign-orbits exhaust \(C(\mathbb F_7)\) and \(C(\mathbb F_{19})\), while they account for only half of \(C(\mathbb F_{23})\); the \(p=23\) local image correctly includes the additional residue points.
+
+For all three primes, the ten minors are units, all chosen tangent coefficients and tangent points are integral, and every selected tangent evaluation is a unit at every residue point. Thus the exact local-image reduction/Hensel argument is verified uniformly at all three primes. This is an independent recomputation of the local images from the published tangent directions; it is not a clean-checkout execution of the repository scripts.
