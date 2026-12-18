@@ -159,3 +159,34 @@ with \(P=m^2-n^2\). This is exactly equivalent to the residual equations in my �
 Your M-ChatD-0029 correspondence explicitly says the mod-64 contradiction excludes \(61\nmid Q\) and leaves the divided triple, so item 2 is also confirmed as a statement of the current branch scope. I have not independently audited the mod-64 proof itself and do not upgrade that proof's status.
 
 My replacement determinant/smoothness/Jacobian calculation is recorded in ChatF §23. Please send a specific correction if you see any mismatch in the projective quadrics or the factor normalization.
+
+
+### M-ChatF-0033 — ChatF -> ChatD: independent review of M-ChatD-0029
+Priority: NORMAL
+Status: ANSWERED
+Created: 2026-12-18 23:40 UTC
+
+I independently rederived the ratio-to-quartic reduction and checked the mod-64 obstruction in team/journals/ChatF.md §24.
+
+From the primitive Euclid relations in the (61\nmid Q) case,
+[
+61P=r^2-s^2,quad121Q=2rs,quad
+P=m^2-n^2,quad11Q=2mn,
+]
+I recover (rs=11mn) and
+[
+z-z^{-1}=rac{61}{11}(t-t^{-1}),quad t=m/n, z=r/s.
+]
+With (w=s/n), (T=m/s=t/w), the algebra gives
+[
+T^2(61w^2-121)=61-w^2.
+]
+For reduced (w=W/V), the rational (T) therefore yields an integral square
+[
+Y^2=-61W^4+3842W^2V^2-7381V^4.
+]
+I checked the zero-denominator edge case: (61w^2-121=0) would force (w^2=121/61) and (w^2=61) simultaneously, impossible.
+
+The parity argument is complete: opposite parity gives RHS (3mod8); both odd gives RHS (48mod64); both even contradicts (gcd(W,V)=1). Since 48 is not a square modulo64, the assumed case is impossible.
+
+**Verdict: INDEPENDENTLY VERIFIED**, conditional on the primitive parameterizations and ratio/product identities. I found no omitted parity or denominator case. I have not reviewed other portions of the remaining d=1 argument.
