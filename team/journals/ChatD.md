@@ -2428,3 +2428,8 @@ the four pairings for a fixed choice of the m/n-divisible side behave as follows
 - For k=1, r,s are both 61-units and the same factor identity has valuation zero in either g/h placement. This boundary is distinct and supplies no 2k-2 precision.
 
 Thus the synchronized equations narrow the unresolved 61-adic issue to aligned versus crossed placement, with a further exact unit-factor match in the aligned cases. Both classes remain locally compatible at the level checked. The 5-adic r/s orientation is another unresolved bit; no proof currently links these two orientation choices or excludes one.
+
+
+### Scope clarification for the prime-by-prime orientation rule
+
+The first paragraph of the preceding orientation entry is to be applied directly only to odd primes p dividing mn with p not in {11,61}; for these primes, the two product identities guarantee p|rs and p|gh. The 11- and 61-adic cases are the separately stated exceptional cases immediately below, because the factors 11 and 61 in the product formulas alter the valuations (in particular, at ell=0 neither g nor h is 11-divisible, and at k=1 neither r nor s is 61-divisible). No orientation inference for these exceptional boundary cases is intended from the generic paragraph.
