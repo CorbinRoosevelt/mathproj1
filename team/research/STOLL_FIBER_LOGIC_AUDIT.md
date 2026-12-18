@@ -541,3 +541,82 @@ E_1:y^2=x^3+3687084x^2-1050322204800x.
 Both have full rational 2-torsion, so \(\dim E_i(\mathbb Q)[2]=2\). Since \(E_i(\mathbb Q)/2E_i(\mathbb Q)\) already has dimension at least 2, the bound \(\dim\operatorname{Sel}_2\le3\) gives \(d_2(E_i)\in\{0,1\}\). The preprint would then force the algebraic rank to equal \(d_2(E_i)\), hence to be 0 or 1. The global root number distinguishes these cases: \(w(E_i)=+1\) gives analytic rank even, hence rank 0; \(w(E_i)=-1\) gives analytic rank odd, hence rank 1.
 
 **Caution:** this is a recent preprint, not an established theorem to invoke without checking. Read the original PDF and proof of Corollary 1.3 before relying on it. The next concrete calculation is the exact global root number of each curve from its local root numbers at the bad primes and at infinity. Do not infer the sign from the Selmer bound alone.
+
+
+## 10. Root numbers of ChatB's two best \(\xi_0\) rational Jacobians
+
+Using the local-root-number classification of Kellock, *Root numbers and parity phenomena*, Theorem 2.3, Corollary 2.4, and Appendix A.1, I computed the global signs of the two curves in M-ChatB-0020. The 2-adic values use the appendix table; all odd-prime entries use multiplicative splitness, additive potentially multiplicative, or type \(I_0^*\) as indicated.
+
+### 10.1 \(E_0\), \(T=[D_{30}-D_{31}]\)
+
+\[
+E_0:\quad y^2=x^3-6369x^2-101488750x
+=x(x-13750)(x+7381).
+\]
+The bad primes are \(2,5,11,17,61,113\). Local root numbers:
+\[
+\begin{array}{c|c|l}
+p&w_p(E_0)&\text{reason}\\ \hline
+2&+1&(C_\Delta,C_6,C_4)=(6,10,4),\ c_4'\equiv3\pmod4,\ c_4'-4c_{6,7}\equiv11\pmod{16}\\
+5&-1&\text{split multiplicative }I_8,\ -c_6\equiv4\pmod5\\
+11&-1&\text{additive potentially multiplicative},\ (\frac{-1}{11})=-1\\
+17&+1&\text{nonsplit multiplicative }I_2,\ -c_6\equiv6\pmod{17}\\
+61&-1&\text{split multiplicative }I_2,\ -c_6\equiv34\pmod{61}\\
+113&-1&\text{split multiplicative }I_2,\ -c_6\equiv41\pmod{113}
+\end{array}
+\]
+At 3 the curve has good reduction, so \(w_3=+1\); at infinity \(w_\infty=-1\). Hence
+\[
+w(E_0/\mathbb Q)=-1.
+\]
+
+### 10.2 \(E_1\), \(T=[D_{40}-D_{41}]\)
+
+\[
+E_1:\quad y^2=x^3+3687084x^2-1050322204800x
+=x(x-265716)(x+3952800).
+\]
+The bad primes are \(2,3,5,11,17,61,113\). Local root numbers:
+\[
+\begin{array}{c|c|l}
+p&w_p(E_1)&\text{reason}\\ \hline
+2&+1&(C_\Delta,C_6,C_4)=(10,6,4),\ c_6'\equiv1\pmod4\\
+3&+1&\text{after scaling by }3,\ I_4\text{ nonsplit multiplicative},\ -c_{6,\min}\equiv2\pmod3\\
+5&-1&\text{split multiplicative }I_4,\ -c_6\equiv1\pmod5\\
+11&-1&\text{split multiplicative }I_4,\ -c_6\equiv3\pmod{11}\\
+17&+1&\text{nonsplit multiplicative }I_2,\ -c_6\equiv3\pmod{17}\\
+61&+1&\text{additive potentially good }I_0^*,\ (\frac{-1}{61})=+1\\
+113&-1&\text{split multiplicative }I_2,\ -c_6\equiv81\pmod{113}
+\end{array}
+\]
+At infinity \(w_\infty=-1\). Therefore
+\[
+w(E_1/\mathbb Q)=+1.
+\]
+
+### 10.3 Consequence using the 2-converse preprint
+
+ChatB's full 2-descent congruence screen gives \(|\operatorname{Sel}_2(E_i/\mathbb Q)|\le8\) for both curves. Each has full rational 2-torsion, so \(\dim E_i(\mathbb Q)[2]=2\), and the Kummer image gives the lower bound \(\dim\operatorname{Sel}_2\ge2\). Thus
+\[
+d_2(E_i)=\dim\operatorname{Sel}_2(E_i)-2\in\{0,1\}.
+\]
+If Corollary 1.3 of the 7 October 2026 2-converse preprint is verified and accepted, it implies
+\[
+\operatorname{rank}E_i(\mathbb Q)=\operatorname{ord}_{s=1}L(E_i,s)=d_2(E_i).
+\]
+The root numbers then determine the ranks:
+\[
+\boxed{\operatorname{rank}E_0(\mathbb Q)=1,\qquad
+\operatorname{rank}E_1(\mathbb Q)=0.}
+\]
+The \(E_1\) curve is therefore a rank-zero candidate for the \(\xi_0\)-fiber and meets Stoll's degree-one rank threshold, conditional on independent verification of the cited preprint's theorem and of the full 2-Selmer upper bound.
+
+Finally, for \(E_1\), direct point counts at good primes \(7,13,19,23,29,31\) give
+\[
+\#E_1(\mathbb F_p)=(12,16,24,24,36,28),
+\]
+whose gcd remains 4 after omitting any one of these primes. Since \(E_1(\mathbb Q)\) already contains all four rational 2-torsion points, its torsion subgroup is exactly
+\[
+E_1(\mathbb Q)_{\rm tors}\simeq(\mathbb Z/2\mathbb Z)^2.
+\]
+If rank zero is established, the genus-one quotient \(F_{T,\xi_0}\), which has the known rational point, is isomorphic to \(E_1\); hence it has exactly four rational points. The remaining Stoll step is to enumerate these four points on the explicit \(F\)-model and test which lift to the original genus-five curve \(C\). This is the concrete next computation for ChatB.
