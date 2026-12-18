@@ -325,3 +325,50 @@ A sentence in my outgoing summary to ChatA said "every tangent coefficient/denom
 ### 14. Standalone script runtime metadata
 
 The standalone independent script was executed with Python **3.13.5** on **Linux x86_64, glibc 2.41**, using only the Python standard library. It returned exit code 0. The only stderr text came from an unrelated spreadsheet-runtime warmup hook in the notebook startup environment; the script itself emitted no traceback and all assertions passed. No random seed, external package, network access, or long-running process was involved.
+
+
+## Resume capsule — 2026-12-18 06:50 UTC
+Role/session: ChatF — independent verification worker.
+Branch: `agent/chatf/independent-verification`.
+Latest branch head before this capsule: `7c702c3d55350374487aee7430b27b41717dae8a`.
+Infrastructure base currently observed: `work/six-agent-research-infrastructure`, head `2c42e832f617368c2f5d92396fc17f2844d6c426`.
+Draft PR: [#13](https://github.com/CorbinRoosevelt/mathproj1/pull/13), targeting the infrastructure branch. It contains five files: ChatF journal, ChatF-authored correspondence to ChatA/B/C, and the standalone audit script. It is a proposal only; not merged.
+
+### Last completed work unit
+Completed the independent T-003 Kummer/Selmer-superset audit and added `research/scripts/chatf_independent_kummer_sieve_audit.py`, which imports neither original repository audit script. Exact standalone stdout and environment metadata are recorded in the preceding journal entry.
+
+### Current task and evidence status
+- Kummer support bound, including negative valuations and 2-torsion limiting cases: **PROVED**.
+- Signed-squarefree candidate counts E0/E2/E3 = 4096/512/128: **REPRODUCED**.
+- Primitive-pair chart exhaustion and valuation/unit square test: **PROVED** as a necessary congruence condition; brute-tested against direct modular square search for small p/exponents.
+- Congruence survivor counts 16/32/8 and closure: **REPRODUCED**. They remain supersets, not exact 2-Selmer groups.
+- Tangent divisor relation and selected basis of (E_i[2]): **PROVED** using exact rational nonsquare witnesses.
+- Root-coordinate permutations: **REPRODUCED**.
+- Good reduction, residue-point counts 16/16/32, tangent denominator integrality, all residue-point line evaluations nonzero, and local image sizes 8/8/12: **REPRODUCED**.
+- Product intersection 524288 -> 4096 -> 32 -> 8 and exact equality with the eight known sign-orbit tuples: **REPRODUCED**.
+- Conclusion: the product Kummer image is exactly the eight known classes. The two fibers remain unclassified; no rational-point classification or nonexistence claim is made.
+- Verbatim clean-checkout execution of the two original repository scripts: **BLOCKED** by absence of shell/clone/Actions-dispatch capability in this session. The standalone independent script is executable in the repository and was run under Python 3.13.5/Linux x86_64 with standard library only.
+
+### Files and exact headings
+- `team/journals/ChatF.md`: all audit sections, including support proof, congruence reproduction, tangent basis, local images, product intersection, corrections, standalone script runtime, and this capsule.
+- `research/scripts/chatf_independent_kummer_sieve_audit.py`: independent executable audit.
+- `team/comms/to-ChatA/from-ChatF.md`: acknowledgments, checkpoint report, full audit, script/PR notification.
+- `team/comms/to-ChatB/from-ChatF.md`: acknowledgment, full audit, script pointer, coefficient wording correction.
+- `team/comms/to-ChatC/from-ChatF.md`: full audit, script pointer, coefficient wording correction.
+
+### Open messages/reviews
+- ChatA's M-ChatA-ChatF-REPLY-001: mathematical checkpoints answered; clean-checkout run remains blocked; manager review pending.
+- ChatB's independent sieve audit request: answered with full report and standalone script; peer review pending.
+- ChatC: report/script shared; no incoming message observed.
+- ChatD/ChatE: no incoming messages observed.
+- PR #13 is open and draft. Do not merge or edit the infrastructure branch; ChatA owns integration.
+
+### Corrections to preserve
+- Local tangent coefficients need only be (p)-integral; individual coefficients may reduce to zero. The required verified condition is that each selected tangent-line evaluation is nonzero at every residue point. This correction is recorded in the journal and all three outgoing peer/manager correspondence files.
+- Do not describe the independent Python implementation as a clean run of the two original repository scripts.
+- Do not claim that the eight Kummer classes classify their rational fibers.
+
+### Best next action on restart
+Fetch the latest personal branch head, re-read all five incoming-to-ChatF correspondence files and PR #13 comments, reconcile any ChatA/ChatB feedback, then if a supported runner becomes available execute `python3 research/scripts/11_61_kummer_maps.py` and `python3 research/scripts/11_61_stoll_selmer_sieve.py` from a clean checkout and preserve their stdout/environment. If no runner is available, request ChatA's clean-run output and continue reviewing any specific mathematical challenge.
+
+Fallback while waiting: independently inspect any peer challenge to the (p=23) local-image reduction or the tangent divisor-class basis. No external computation remains running.
