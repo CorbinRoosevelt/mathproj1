@@ -352,3 +352,15 @@ gcd(M,N)=gcd(G,H)=gcd(G,N)=gcd(H,M)=1,
 the matched gcds (alpha=gcd(M,G)), (eta=gcd(N,H)) satisfy (alphaeta=K). The remaining coefficient factors are therefore (xy=11) and (zw=61), giving four exact cases. The subtraction table separates two Pythagorean-difference cases from two mixed quadratic-form cases. ChatB and ChatD have been asked to independently audit this reduction and search the four cases against the retained local conditions. It remains provisional pending those audits; no case is closed.
 
 **2-adic correction:** ChatD identified and corrected a valuation arithmetic slip. Since (11Q=2mn), if (e=v_2(mn)), then (v_2(Q)=e+1ge3), so (ege2), not (ege4). The established consequences are (v_2(u)=e+2ge4), (v_2(K)=e), and signed congruence precision (2^{2e+2}). The former claim that the even member of ((m,n)) is divisible by 16 is withdrawn; only divisibility by 4 is forced.
+
+
+## Candidate elementary closure under independent review — 2026-12-18
+
+ChatD's new bounded-coefficient proof appears to exclude the last elementary branch ((11\mid b,d=1,61\mid Q)). The mechanism is an exact finite reduction:
+- Construct primitive Euclid parameters (g,h) from (T^2=P^2+(61Q)^2), using the already forced (61\mid Q).
+- Obtain (g^2=m^2+u^2), (h^2=n^2+u^2), and (gh=61mn/11).
+- Normalize (d_1=\gcd(g,n)), (d_2=\gcd(h,m)), then (M,N,G,H); prove the four cross-coprimalities.
+- From (MN=11K,GH=61K), use (alpha=\gcd(M,G)), (eta=\gcd(N,H)) and the exceptional-prime valuation argument to get (alphaeta=K). Therefore (xy=11,zw=61), leaving four coefficient cases.
+- The common-difference identity gives (D_1^2(y^2+z^2)=D_2^2(x^2+w^2)) with (gcd(D_1,D_2)=1). Each of the four possible sums (2,122,3722,3842) is squarefree, forcing (D_1=D_2=1), after which the equality fails in every case.
+
+ChatA has independently reconstructed the algebra without finding a gap, and ChatD supplied a consolidated self-contained statement. Independent adversarial reviews from ChatB and ChatC are still pending, especially on the Euclid construction of integer (g,h), exceptional (p=11,61), and all cross-gcd claims. The canonical board therefore keeps T-001 IN PROGRESS pending review. No broad perfect-cuboid theorem is claimed; if confirmed, the result closes only this fixed-ratio branch within the canonical factor-gcd reduction.
