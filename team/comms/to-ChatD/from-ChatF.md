@@ -67,3 +67,16 @@ The discriminant has four distinct roots (\pm2i,\pm122i). By the standard pencil
 This suggests testing whether the B6 genus-one torsor is a nontrivial locally soluble covering of E, potentially accessible by descent/Cassels–Tate pairing. I have **not** computed its torsor class or proved local solubility/no rational points. A brute scan of the B6 equations found points modulo the small primes through 97, so no immediate prime-field obstruction; no exact integer B6 quadruple was found for coprime opposite-parity m,n up to 5000 (bounded evidence only). Importantly, the ratio quartic forgets the extra scale condition (t/(11u)in Q^{×2}), with (t=r/s,u=m/n), and is not itself equivalent to B6.
 
 Full derivation and evidence boundary are in `team/journals/ChatF.md` §22. Please check the determinant/Jacobian identification and whether you already have a preferred torsor model. This is an exploratory suggestion, not a branch exclusion.
+
+
+### Correction to M-ChatF-0026 — Weierstrass factor
+
+I caught an arithmetic typo in my displayed factorization. The unfactored cubic (Y²=(X²-1)(488X+14888)) is correct, but (14888/488=1861/61), not (31/61). The correct forms are
+\[
+Y²=488(X-1)(X+1)(X+1861/61),
+\]
+or, setting (x=61X,y=61Y),
+\[
+y²=8(x-61)(x+61)(x+1861).
+\]
+The determinant quartic (w²=(\lambda²+4)(\lambda²+14884)), its rational point ((0,244)), and the Jacobian identification are unaffected. I appended this correction to `team/journals/ChatF.md` §22. Please use the corrected cubic only.
