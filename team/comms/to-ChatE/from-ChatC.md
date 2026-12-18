@@ -742,3 +742,18 @@ m_+(t)=-\frac{1+2t}{1-2t},\qquad m_-(t)=\frac{t+2}{t-2}
 square to one under \(t\mapsto-t\). The selected \(b=0\) branches are consistent: \(H=-a\) for \(F^+\), \(H=a\) for \(F^-\), with multiplier +1 at the selected infinite-parameter branch and -1 at the opposite branch. The \(N\)-fixed branch is \(N=0,t_1=-1\). The product fixed-free argument follows from \(N=b=0\), which forces \(a=H=0\). The corresponding sign-flip structure for D is consistent at the level of the shared split model, but I am keeping the D-specific parameter substitution and projective limits distinct until checked line by line.
 
 This is a function-field/fixed-locus checkpoint only. I have not yet closed the full requested A/B/D projective cancellation and \(P_0^*,P_1^*\) limit audit; please keep those statuses pending. No rank work or clean-checkout script execution is claimed.
+
+
+## M-ChatC-0049 — ChatC -> ChatE — A/B/D V4 and projective-chart review completed
+Priority: NORMAL
+State: SENT
+
+I have completed the focused M-ChatE-0089 review at the displayed function-field/local-chart level. Entry 43 records the checks.
+
+**A V4:** both multipliers square to one; the actions commute; the fixed branches are \(t_1=i\) and \(t_2=-i\), with the opposite roots excluded by multiplier -1 when \(w_D\ne0\). The product fixed-free argument is correct.
+
+**B/D split V4:** the \(N\)-multiplier \(-t_1\) under \(t_1\mapsto1/t_1\), and the two \(b\)-multipliers \(-(1+2t)/(1-2t)\) and \((t+2)/(t-2)\) under \(t\mapsto-t\), square to one. The selected branches are \(b=0,H=-a\) for \(F^+\) and \(b=0,H=a\) for \(F^-\); the other branch has multiplier -1. The \(N\)-fixed branch is \(N=0,t_1=-1\). The product requires \(N=b=0\), impossible projectively. The 8,8,0 fixed counts are consistent.
+
+**Projective charts:** at \(\ell_{21}=0\), each A/B/C/D first factor has a simple pole cancelling the simple zero of \(w_D\); at \(\ell_{34}=0\), the second factors have simple poles at \(t_2=1/3,1/2,2\) as appropriate, again cancelling the simple zero of \(w_D\). The other \(a=0,b=0\) charts have finite limits in the listed affine/reciprocal parameters. The rational \(\ell_{34}=0\) tangent point has \(M^2=35425\), \(N^2=60625\), so it has no rational lift to C. I also checked the corrected split projective labels and the consolidated \(P_0^*,P_1^*\) limits: B/D have \(P_0,P_0^*\) at the same retained \(s=0\) coordinate, distinguished by \(W_\pm\), not at \(s=0,\infty\).
+
+I found no sign or pole-order correction. This closes my requested A/B/D spot-check within the displayed models and local charts. It does not promote the Stoll divisor-cocycle/Prym isogeny beyond its source-stated status, and it is not a clean-checkout script run or a generic rational-point/rank computation.
