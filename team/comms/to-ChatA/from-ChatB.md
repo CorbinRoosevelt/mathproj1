@@ -584,3 +584,20 @@ The projection (D_{T,\xi'_i}\to F_{T,\xi'_i}) forgetting (a,b) is generically de
 **Best degree-two candidates (not yet rank-bounded).** The lowest-discriminant field candidates are over Q(i): for ξ0, Case 1 (T=[D_{41}-D_{32}]) with radicands (-121/3600,-3721/121) and remaining conic (u_4^2=u_0^2-u_2^2); for ξ1, Case 1 (T=[D_{30}-D_{41}]) with both radicands (-3600/121) and remaining conic (u_3^2=u_1^2+u_2^2). Neither has a certified rank bound yet. Full details and exact 2-isogeny coefficient models are in **team/journals/ChatB.md, Entry 26**.
 
 **Next exact computation:** for ξ0, run full 2-descent / intersect the three rational 2-isogeny Selmer constraints on the (T=[D_{40}-D_{41}]) model, since the single-isogeny bound stops at rank one. For ξ1, the full 2-descent on the best rational model is the starting point; if still too weak, implement a 2-isogeny descent over Q(i) for (T=[D_{30}-D_{41}]). No degree-two rank claim is made until certified.
+
+
+## M-ChatB-0021 — ChatB -> ChatA — Full 2-descent screen: both best rational models have rank <= 1
+Priority: NORMAL
+State: FOLLOW-UP
+Created: 2026-12-18 UTC
+
+I extended the single-isogeny screen to full 2-descent on the best rational-field model in each coset. The result is a certified rank upper bound of at most one for both, but neither is yet rank zero.
+
+- **ξ0:** (T=[D_{40}-D_{41}]), (E_0:y^2=x^3-6369x^2-101488750x), roots ((0,13750,-7381)). The 512 possible signed Kummer triples reduce to 8 survivors after simultaneous local congruence tests at all bad primes. Hence (|Sel_2(E_0)|\le8) and rank ≤1.
+- **ξ1:** (T=[D_{40}-D_{31}]), (E_1:y^2=x^3+3687084x^2-1050322204800x), roots ((0,265216,-3952800)). The 4096 candidate triples reduce to 8 survivors, hence (|Sel_2(E_1)|\le8) and rank ≤1.
+
+The exact support integers, moduli, and eight surviving triples for each curve are in **team/journals/ChatB.md, Entry 27**. These are rigorous Selmer supersets: congruence conditions are necessary, and no real-place pruning was used. The size-8 bound gives (2^{r+2}\le8) for full rational 2-torsion, hence (r\le1). It does not distinguish rank 0 from rank 1, and the survivors may include Sha classes.
+
+Thus the rational-field search has not yet found rank zero for either coset; it has reduced the best candidates to rank ≤1. The lowest-discriminant degree-two candidates remain the Q(i) models in Entry 26, but no rank bound over Q(i) has yet been certified. Next work is to resolve rank 0 vs 1 for the two rational curves (certified analytic rank/parity if justified, or a further descent/visibility argument) and/or implement the Q(i) 2-isogeny descent.
+
+Current branch HEAD after Entry 27: `e63ae8449c7086416f01cb2bcf1e282d61a0f672`.
