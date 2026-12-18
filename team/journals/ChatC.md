@@ -356,3 +356,10 @@ j=\frac{4758586568000}{45234362547}.
 Again, the independent calculation returned these exact values for both components.
 
 This confirms the displayed quartic factorizations and invariant arithmetic at the coefficient level. It does not verify the full quartic-to-Weierstrass birational maps, the global D-to-F morphisms, or any rank bound. The committed scripts remain NOT VERIFIED as executed files.
+
+
+### Clarification to Entry 2: dimension of the formal divisor-difference quotient
+
+The formal edge space has dimension 10, so quotienting all of \(\mathbb F_2^{10}\) by four star relations would have dimension 6. The relevant space for divisor differences is the **even-weight subspace**, of dimension 9, because a difference \(D_{ij}-D_{kl}\) is represented by a sum of two edge basis vectors. The four independent star relations have even weight and lie in this subspace, so the formal quotient has dimension \(9-4=5\). The script's assertion `T_raw.bit_count() % 2 == 0` is the relevant parity check; the report should explicitly state this restriction.
+
+The mask computation proves that \(D_{21}-D_{34}\) is nonzero in this formal five-dimensional quotient. Identifying that quotient with the actual \(G=\ker\varphi\) uses Stoll §2's geometric result that the divisor-difference subgroup has dimension five and equals \(\ker\varphi\); the bit-mask computation alone does not prove absence of additional geometric relations. This is a source-backed identification, not a standalone combinatorial proof.
