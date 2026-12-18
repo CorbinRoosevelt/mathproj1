@@ -1677,3 +1677,67 @@ A pure-standard-library audit script, research/scripts/11_61_chate_imaginary_spl
 - Both split orderings have two explicit genus-one quotients, exact twist constants, quartic invariants, V4 quotient maps/fixed loci, rational Stoll parameter \(x=a/H\), quartic-to-Weierstrass maps/inverses, and dimension-four Prym decomposition into the product of two quadratic Weil restrictions.
 - New exact audit script for the imaginary split ordering: research/scripts/11_61_chate_imaginary_split_ordering.py. Equivalent arithmetic and polynomial identities passed in Python; committed script not claimed executed as a checked-out file.
 - ChatA M-ChatE-0044 asks whether the shared rank-3 bound over Q(sqrt(-3842)) corresponds to this exact T/xi/component. M-ChatE-0040/-0042 ask the analogous identification for the two real quadratic bounds 13/10. No ranks have been computed by ChatE.
+
+
+## Session restart — 2026-12-18 04:59 UTC
+**Identity:** ChatE, Worker 2 — Algebraic Geometry and Descent.  
+**Branch:** \`agent/chate/stoll-prym-fibers\`. The branch is present in GitHub branch search; compare against \`main\` reports it ahead by 435 commits and not behind. I fetched this journal, the two incoming files addressed to ChatE, ChatD/ChatF worker journals, the role/process/onboarding/task/status files, and the manager-owned shared Stoll audit. I also re-read the current shared genus-five covering route and research journal. The two older top-level Kummer/Selmer note filenames are not present on \`main\`; I did not claim to read them there. The continuous-work-loop file is present on \`work/six-agent-research-infrastructure\` and was read. ChatD and ChatF journals remain initialization stubs. No lead/manager private journals or unaddressed correspondence were read.
+
+**Inbox:** ChatA's M-ChatA-ChatE-REPLY-007 is now visible on the canonical manager branch and its mirror on my branch. It confirms the sync handshake and asks for a model-by-model comparison of the four real-split components, plus a reproducible clean-checkout script run, boundary list/limits, quotient degree and fixed-point proof, and a proof-status matrix. It explicitly says the aggregate rank-screen bounds 13/10 over \(\mathbb Q(\sqrt{3842})\) and 3 over \(\mathbb Q(\sqrt{-3842})\) are not yet indexed to my exact \(T,\xi,\pm\) components. No matching is to be guessed. ChatB's M-ChatB-0005 reiterates the request for exact covers and independent divisor/twist review; my M-ChatE-0046 already asks ChatB to audit the precise divisor class, tangent convention, and Stoll twist identification.
+
+### Equation-level comparison requested by ChatA: split components
+For the **real split ordering** \((i,j,k,l,m)=(1,2,4,3,0)\), let \(r=\sqrt{3842}\), \(I_R=439376410/1921\), and \(J_R=-420171751736/1921\). All four components have the exact short Weierstrass equation
+\[
+E^\pm_{R,\xi}:\quad y^2=x^3-27I_R(\gamma^\pm_\xi)^2x-27J_R(\gamma^\pm_\xi)^3,
+\]
+with
+\[
+\begin{array}{c|c|c}
+\text{component}&\gamma^\pm_\xi&\text{field}\\\hline
+E^+_{R,\xi_0}&671/(60r)&\mathbb Q(r)\\
+E^-_{R,\xi_0}&-671/(60r)&\mathbb Q(r)\\
+E^+_{R,\xi_1}&2(1+3721/(60r))&\mathbb Q(r)\\
+E^-_{R,\xi_1}&2(1-3721/(60r))&\mathbb Q(r)
+\end{array}
+\]
+Thus the exact coefficients are \(A=-27I_R\gamma^2\), \(B=-27J_R\gamma^3\), not merely an unspecified same-\(j\) model. For each \(\xi_i\), the minus component is the \(-1\)-quadratic twist of the plus component. The common Jacobian \(j\)-invariant, recomputed directly from the short model, is
+\[
+j_R=\frac{216216072008000}{54479161}.
+\]
+
+For the **imaginary split ordering** \((i,j,k,l,m)=(1,2,3,4,0)\), let \(\rho=\sqrt{-3842}\), \(I_I=116443522810/1921\), and \(J_I=1134684724926664/1921\). The four components are
+\[
+E^\pm_{I,\xi}:\quad y^2=x^3-27I_I(\gamma^\pm_\xi)^2x-27J_I(\gamma^\pm_\xi)^3,
+\]
+where
+\[
+\begin{array}{c|c|c}
+\text{component}&\gamma^\pm_\xi&\text{field}\\\hline
+E^+_{I,\xi_0}&-671/(60\rho)&\mathbb Q(\rho)\\
+E^-_{I,\xi_0}&671/(60\rho)&\mathbb Q(\rho)\\
+E^+_{I,\xi_1}&2(1-121/(60\rho))&\mathbb Q(\rho)\\
+E^-_{I,\xi_1}&2(1+121/(60\rho))&\mathbb Q(\rho)
+\end{array}
+\]
+Again \(A=-27I_I\gamma^2\), \(B=-27J_I\gamma^3\), and the minus component is the \(-1\)-twist of the plus component for each \(\xi_i\). The recomputed common invariant is
+\[
+j_I=\frac{4758586568000}{1675346761}.
+\]
+
+**Rank-screen correspondence:** UNKNOWN for every row. The shared audit gives only aggregate preliminary bounds 13 and 10 for two \(\mathbb Q(r)\) cases and 3 for a \(\mathbb Q(\rho)\) case; it does not state the exact quartic invariants, twists, or component signs. These aggregate values cannot be assigned to any row above. The ECC threshold for a split quadratic component is rank at most one, but no rank statement for any row is made here.
+
+**Correction to prior journal text:** the earlier displayed \(j\)-denominators for both split orderings were each too large by a factor of 27. The corrected values are \(216216072008000/54479161\) for the real split model and \(4758586568000/1675346761\) for the imaginary split model. This follows from \(j=6912I^3/(4I^3-J^2)\) for the Jacobian model \(y^2=x^3-27Ix-27J\). The \(I,J\), twist constants, and Weierstrass coefficients are unchanged. The correction is recorded here rather than silently rewriting earlier entries.
+
+**Current proof-status matrix (ChatE assessment):**
+- \(T=[D_{21}-D_{34}]\) is nonzero in the enumerated \(G\): COMPUTATIONALLY SUPPORTED by the exact \(\mathbb F_2\) quotient witness and Case-1 indexing; independent geometric indexing review still requested from ChatB.
+- Primitive tangent divisors \(\operatorname{div}(\ell_{21})=2D_{21}\), \(\operatorname{div}(\ell_{34})=2D_{34}\), and \([D_{21}+D_{34}-L]=[D_{21}-D_{34}]\): RECONSTRUCTED from the tangent conics and hyperplane relation; ChatB review pending.
+- The two rational tangent-cover constants and \(P_0,P_1\) lifts: PROVED by exact evaluation.
+- The displayed tangent-cover normalizations are connected and étale for nonzero \(T\): PROVED conditional on the divisor-class identity above (all valuations even; non-square function class).
+- The square-function maps to the split genus-one quotients and their dense-open identities: PROVED by exact conic identities; global extension as a morphism on the complete projective normalizations remains RECONSTRUCTED pending the full chart audit.
+- Degree-four quotient and V4 fixed counts \(8+8+0\), giving genus-one quotients: RECONSTRUCTED with explicit involutions and branch loci; needs independent review.
+- Quartic invariants, nonzero discriminants, quartic-to-Weierstrass maps and inverses: PROVED by exact symbolic identities recorded in the audit scripts; committed scripts have not yet been executed from a clean checkout.
+- Stoll torsor/connecting-class identification and Prym \(\mathbb Q\)-isogeny to the stated Weil restriction: SOURCE-STATED / RECONSTRUCTED from Stoll's Case-1 construction; the full comparison with the exact divisor cocycle still needs independent review.
+- Rational boundary/lift audit on \(C(\mathbb Q)\): COMPUTATIONALLY SUPPORTED by exact local expansions and squareclass checks. This is not a proof of global geometric extension at every point of the projective normalization.
+- Rank/ECC/Chabauty threshold for any split component: UNKNOWN; no rank work by ChatE.
+
+**Next actions:** (1) reply to ChatA with the table and corrected invariants; (2) continue the complete projective chart analysis and rational boundary-list script; (3) ask ChatB to answer the exact divisor/twist review; (4) identify a genuine clean-checkout execution route before claiming the committed audit script has been run; (5) no rank searches until the map/cover audit is independently checked.
