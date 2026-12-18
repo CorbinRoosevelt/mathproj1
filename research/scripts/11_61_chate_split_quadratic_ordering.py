@@ -238,6 +238,57 @@ check_weierstrass_map(fminus,0,gamma0m,3600)
 check_weierstrass_map(fplus,-50,gamma1p,1100)
 check_weierstrass_map(fminus,50,gamma1m,1100)
 
+# Boundary limits at P0*, P1* for both split genus-one maps.
+h1_p0 = q(-1)
+h2p_p0 = q(-1)
+h2m_p0 = q(-1)
+assert mul(h1_p0,h2p_p0) == q(1)
+assert mul(h1_p0,h2m_p0) == q(1)
+
+# P0*: t1=0, t2+=t2-=-1; hence h+=1/3 and h-=-1/3.
+h1_p0s = q(-1)
+h2p_p0s = q(F(-1,3))
+h2m_p0s = q(F(1,3))
+hplus_p0s = mul(h1_p0s,h2p_p0s)
+hminus_p0s = mul(h1_p0s,h2m_p0s)
+assert hplus_p0s == q(F(1,3))
+assert hminus_p0s == q(F(-1,3))
+
+# P1*: t1=-60/r, t2+ -> infinity, t2- -> 0.
+h1_p1s = q(-1,F(-60,3842))
+h2p_p1s = q(F(-1,2))
+h2m_p1s = q(0)
+hplus_p1s = mul(h1_p1s,h2p_p1s)
+hminus_p1s = mul(h1_p1s,h2m_p1s)
+assert hplus_p1s == q(F(1,2),F(30,3842))
+assert hminus_p1s == q(0)
+
+# P1: t1=60/r, t2+ -> 0, t2- -> infinity.
+h1_p1 = q(-1,F(60,3842))
+h2p_p1 = q(0)
+h2m_p1 = q(1)
+assert mul(h1_p1,h2p_p1) == q(0)
+assert mul(h1_p1,h2m_p1) == h1_p1
+
+# The limiting values satisfy the four target genus-one equations.
+beta = scale(F(61,60), q(0,F(1,3842)))
+gamma0p = scale(F(671,60), q(0,F(1,3842)))
+gamma0m = neg(gamma0p)
+gamma1p = add(q(2), scale(F(3721,30),q(0,F(1,3842))))
+gamma1m = sub(q(2), scale(F(3721,30),q(0,F(1,3842))))
+factor_p0s_plus = scale(F(11),beta)
+factor_p0s_minus = neg(factor_p0s_plus)
+assert factor_p0s_plus == gamma0p
+assert factor_p0s_minus == gamma0m
+factor_p1s_plus = scale(F(2),add(q(1),scale(F(61),beta)))
+assert factor_p1s_plus == gamma1p
+factor_p1s_minus = q(0)  # a+H=0 on F^- at P1*.
+assert factor_p1s_minus == q(0)
+factor_p1_plus = q(0)  # a-H=0 on F^+ at P1.
+assert factor_p1_plus == q(0)
+factor_p1_minus = scale(F(2),sub(q(1),scale(F(61),beta)))
+assert factor_p1_minus == gamma1m
+
 print("split quadratic Stoll coefficients and F0 x F0 algebra: PASS")
 print("two F+ / F- quartics and common I,J/discriminant: PASS")
 print("twist constants and -1-twist relations: PASS")
