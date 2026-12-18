@@ -1185,3 +1185,15 @@ Therefore every rational point of \(C\) where the tangent-cover equation has a z
 
 
 The exact audit script now also asserts the \(\ell_{34}=0\) exclusion using \(M^2=35425\) and \(N^2=60625\), neither rational square. The equivalent exact square tests passed in Python.
+
+
+### Global rational lifting criterion on \(C(\mathbb Q)\)
+The preceding boundary classification upgrades the dense-open square test to a complete criterion on rational points of \(C\):
+- If \(\ell_{21}(P)\ell_{34}(P)\ne0\), then \(P\) has a rational point above it on the normalized \(D_{T,\xi}\) if and only if
+\[
+\ell_{21}(P)\ell_{34}(P)/\gamma_D\in\mathbb Q^{\times2}.
+\]
+- If \(\ell_{21}(P)=0\), the only rational possibilities are the four points over \(R_{21}\) listed above, and none has a rational point above it on the normalization.
+- If \(\ell_{34}(P)=0\), there is no rational point \(P\in C(\mathbb Q)\).
+
+Thus every rational \(P\in C(\mathbb Q)\) can be tested for a rational lift to the cover without an unresolved tangent-divisor case. To certify that a lifted point belongs to the exact Stoll fiber \(\xi_i\), additionally evaluate its five Kummer quotient squareclasses and compare with the exact vector of \(P_i\); rational points on the cover with a different exact Kummer vector are not accepted as points of that fiber.
