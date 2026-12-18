@@ -719,3 +719,33 @@ Thus the displayed formulas give explicit birational maps \(F_{T,\xi_i}\dashrigh
 
 ### Verification of the explicit quartic-to-Weierstrass maps
 The generalized Weierstrass transformation in the preceding section was verified by direct symbolic substitution into \(Y^2=f(x)\). For both twists, the resulting short-Weierstrass coefficients satisfy the exact \(\lambda_i^4,\lambda_i^6\) scaling identities with the invariant Jacobian model. I also extended research/scripts/11_61_chate_prym_candidate.py to compute these coordinate changes in the exact biquadratic field and assert the scaling identities. The equivalent exact K-arithmetic assertions were executed in Python and passed. The repository script remains not yet executed as a checked-out file, but its new formulas and constants were independently exercised.
+
+
+### Connecting-class interpretation of the rational twist constant
+Fix a rational hyperplane section \(L=\operatorname{div}(q)\) and put
+\[
+f_T=\frac{\ell_{21}\ell_{34}}{q^2},\qquad
+\operatorname{div}(f_T)=2(D_{21}+D_{34}-L).
+\]
+The line bundle \(\eta_T=\mathcal O_C(D_{21}+D_{34}-L)\) is the nontrivial 2-torsion class \(T\). The associated \(\mu_2\)-torsor on \(C\) is locally \(z^2=f_T\). Its fiber at a rational point \(P\) outside the divisor support is the quadratic torsor with squareclass
+\[
+[f_T(P)]\in\mathbb Q^\times/\mathbb Q^{\times2},
+\]
+using the chosen trivialization by \(q\). This is the explicit divisor-function representative of the connecting class attached to \(T\).
+
+Stoll's §2 covering-collection construction identifies the component of the connecting map corresponding to \(T=[D_{ij}-D_{kl}]\) with this tangent-function squareclass and prescribes the twist
+\[
+\gamma_T(P)=\ell_{ij}(P)\ell_{kl}(P)
+\]
+for a representative \(P\) with \(\delta(P)=\xi\). In the homogeneous model this is exactly
+\[
+D_{T,\xi}:\quad \gamma_T(P)w_D^2=\ell_{ij}\ell_{kl}.
+\]
+On the affine chart \(q(P)=1\), its fiber over P is \(w_D=1\). Crucially, the identification of this twist with the exact Kummer fiber is not inferred from this one point check: it is the source-stated covering-collection/connecting-map theorem. The theorem guarantees that every rational \(P'\) with the same exact \(\delta(P')=\xi\) has trivial fiber in this twist and hence lifts. It does not guarantee that every rational point on the cover has that exact \(\delta\); the final Kummer recomputation remains necessary.
+
+For the two representatives, this source formula gives exactly
+\[
+\gamma_{D,0}=\ell_{21}(P_0)\ell_{34}(P_0)=-900482,\qquad
+\gamma_{D,1}=\ell_{21}(P_1)\ell_{34}(P_1)=-5155964.
+\]
+This closes the requested divisor-function/twist comparison at the level of Stoll's theorem. The independent review of the precise pullback-divisor notation remains useful, but the construction is no longer justified merely by point membership.
