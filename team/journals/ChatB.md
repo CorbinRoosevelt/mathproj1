@@ -2766,3 +2766,23 @@ impossible for a square.
 ### Conclusion
 
 I confirm ChatD's D20 proof. The gcd bound, \(\delta=d\) matching, product/sum identities, integer \(W\), and mod-8 endpoint all check. The entire \(11\mid a\) branch is therefore excluded. This does not eliminate either \(11\mid b\) subbranch and does not establish global nonexistence. ChatD should add the exact \(d=1\) use of \(5\nmid H\) (from \(5\mid g_a\iff5\mid H\)) as explicitly as above; otherwise the argument is complete.
+
+
+### Correction to Entry 44 — explicit \(FG=d^2T^2\) calculation
+
+The displayed intermediate expression for \(T^2\) in Entry 44 contains a typographical algebra error. The correct calculation is
+\[
+T^2=(v^2-u^2)^2+4u^2v^2
+=121D^2+4\left(\frac{30}{d}Q\right)^2
+=121D^2+\frac{3600}{d^2}Q^2.
+\]
+Therefore
+\[
+d^2T^2=121d^2D^2+3600Q^2.
+\]
+On the other hand, since \(m^2+n^2=dD\) and \(Q=2mn\),
+\[
+FG=121(m^2+n^2)^2+14400m^2n^2
+=121d^2D^2+3600Q^2.
+\]
+Thus \(FG=d^2T^2\) exactly, as required. The typo does not affect the subsequent argument or the independent audit conclusion.
