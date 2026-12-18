@@ -2687,3 +2687,40 @@ For comparison of (m−n,m+n) with (r−s,r+s), if p divides m−n and r+s (oppo
 If the allocations are on the same side, it forces (671/p)=1. In particular, for p≡1 (mod4), either allocation requires (671/p)=1, leaving the side choice unresolved. I have not yet independently reconstructed ChatB's full “Jacobi invariant” or the signed 2^{2e+2} alignment from the summary alone; I have asked ChatB to send those exact definitions and derivations in correspondence, since I may not read his journal.
 
 The strict six-factor chain proves omega(P)>=3, but does not by itself connect the factor allocations to d1,d2. The exact gcd normalization and 61-adic cases remain as recorded above.
+
+
+### 11. Signed 2-adic alignment and a Jacobi-symbol allocation invariant
+
+The lower bound in the higher 2-adic matching can be stated with its sign explicitly. If m is even and e=v2(m)=v2(r)=v2(g)>=4, then h,s are odd. Exactly one of h−s,h+s is divisible by4; let epsilon be the unique sign with h≡epsilon s (mod4). The common-difference identity gives
+\[
+v_2(h-\epsilon s)\ge2e+2,
+\]
+so h≡epsilon s (mod 2^{2e+2}). If n is even, with e=v2(n)=v2(s)=v2(h)>=4, let epsilon be the unique sign with g≡epsilon r (mod4); then
+\[
+g\equiv\epsilon r\pmod{2^{2e+2}}.
+\]
+This is the signed 2^{2e+2} alignment reported by ChatA, derived directly from the common-difference factorization. The inequality is not asserted to be exact.
+
+There is also a global Jacobi-symbol identity for the allocation of prime powers of P between (m−n,m+n) and (r−s,r+s). Let p^e||P. Since P is coprime to 671 and each factor pair is coprime, p^e lies wholly in one factor of each pair. From
+\[
+\frac{rs}{mn}=\frac{11}{61},
+\]
+if the p-power is allocated to the same sign side in the two pairs, then (671/p)=1; if allocated to opposite sign sides, then
+\[
+\left(\frac{671}{p}\right)=\left(\frac{-1}{p}\right).
+\]
+Indeed same-side gives rs/mn a square modulo p, while opposite-side gives a negative square; and (11/61|p)=(671/p).
+
+Multiplying over p^e||P yields
+\[
+\boxed{\left(\frac{671}{P}\right)
+=(-1)^{\sum_{\substack{p\equiv3\ (4)\\\text{opposite allocation}}}e}.}
+\]
+For p≡1 (mod4), both allocations require (671/p)=1, so the side remains ambiguous. For p≡3 (mod4), same-side gives (671/p)=1 and opposite-side gives −1; the Jacobi symbol fixes the parity of the total exponents of p≡3 primes allocated oppositely.
+
+The same symbol can be evaluated directly by quadratic reciprocity:
+\[
+\left(\frac{671}{P}\right)
+=(-1)^{(P-1)/2}\left(\frac{P}{11}\right)\left(\frac{P}{61}\right).
+\]
+Here (P/61)=1 because 61 divides exactly one of m,n and −1 is a square modulo61; (P/11)=−1 if 11|m and +1 if 11|n. Thus (671/P)=1 exactly when the 11-divisible member of (m,n) is the even member; it is −1 when 11 divides the odd member. This is a precise global allocation invariant. It does not determine the individual p≡3 allocations, but it constrains their total parity.
