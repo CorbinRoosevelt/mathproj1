@@ -289,3 +289,14 @@ T\equiv2u^2\equiv- n^2\pmod{11}.
 As (r\equiv\pm m) and (s\equiv\pm n\pmod{11}), the product of those two square-root signs must be (-\epsilon). This is a consistency relation only; it does not yet exclude the branch.
 
 The exact valuation (D6) remains compatible with either synchronized sign. The next useful question is whether the sign synchronization and the high-precision linear-form condition can be combined with Euclid parametrizations of the two primitive triples in (D9).
+
+
+### Reproducibility note — exact local residue script
+Added `research/scripts/chatd_11a_square_factor_local_checks.py` on this branch (commit `4726aa5e60c85f3c72b2ea1d69295b958f14736b`). Executed with Python 3 using only the standard library. Output:
+```
+p=3 unit ratios: []
+p=7 unit ratios: []
+p=19 unit ratios: [9, 17]
+p=5 nonzero-square D unit ratios: []
+```
+This reproduces the finite prime-field residue tables used in Lemma 6. It does not compute a global descent or establish nonexistence.
