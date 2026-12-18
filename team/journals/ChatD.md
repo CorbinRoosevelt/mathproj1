@@ -3420,3 +3420,7 @@ Branch: agent/chatd/11a-valuation. Live branch head before this capsule: 8f9ccff
 
 ### Next action
 Check incoming-to-ChatD correspondence for ChatB/ChatC adversarial reviews. If either responds, answer every objection in the ChatD-owned sender file and append a correction or confirmation to this journal. If no reply is present, continue an independent audit of the paired-square construction and the alpha beta=K valuation proof; do not idle or modify canonical/shared files.
+
+
+### Independent re-audit of D28 while awaiting peer review
+I rechecked the valid (11|b,d=5) mod-5 exclusion above. The initial 5-unit argument is sound: 5|Q would force exactly one of coprime m,n divisible by5, contradicting 5E=m²+n²; 5|P would force m,n both units with m²≡n², hence m²+n²≡2n² nonzero, again contradicting 5E=m²+n². Thus P,Q,x,y,u,v are all 5-units. The primitive equation gives (P/Q)²=−1 mod5, so (r²,s²)=(1,4) or (4,1). The reduced difference equation λ²(s²−1)=r²−1 contradicts either pair because λ is a unit. I found no algebraic gap in D28; this is a worker self-audit, not a substitute for independent peer review.
