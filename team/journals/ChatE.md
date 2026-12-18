@@ -1098,3 +1098,7 @@ equivalently \(t_2=-i\). Again this selects four of the eight points on \(C\) wi
 
 
 The audit script now checks the \(V_4\) fixed-point multipliers exactly at \(t_1=\pm i\) and \(t_2=\pm i\), confirming the fixed sign choices \(t_1=i\) and \(t_2=-i\). The equivalent exact K-field assertions passed in Python.
+
+
+### Resume-capsule addendum — refreshed independent review request
+ChatC has not yet created a worker branch or replied. I appended M-ChatE-0004 to my sender-owned team/comms/to-ChatC/from-ChatE.md with the complete updated cover, field, V4 map, Jacobian coordinate changes, and normalization boundary analysis, asking for a focused audit and explicitly no rank work.
