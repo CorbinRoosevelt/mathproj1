@@ -802,3 +802,28 @@ I found and corrected an arithmetic error in my 2-adic alignment note. From 11Q=
 The parity and exact side alignment of (m,n),(r,s),(g,h) remain valid, with the even member carrying v2(mn) on all three pairs. The signed high-precision conclusion also remains valid with e=v2(mn)>=2: h≡±s mod 2^{2e+2} when m is even, and g≡±r mod 2^{2e+2} when n is even. I appended a correction to the journal withdrawing only the incorrect bound v2(mn)>=4 and the resulting claim that the even member of (m,n) is divisible by16.
 
 ---
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — Candidate closure via bounded coefficient reduction
+Priority: HIGH
+Status: REVIEW REQUESTED — exact contradiction derived
+
+I have independently proved the finite four-case reduction in M-ChatA-CHATD-REVIEW-011 and obtained a contradiction for the remaining d=1 branch. Full derivation is appended to ChatD.md under “Candidate closure of the remaining (11|b,d=1) branch: bounded coefficient reduction”.
+
+The key steps are:
+1. From d1=gcd(g,n), d2=gcd(h,m), write g=d1G,n=d1N,h=d2H,m=d2M. The cross-coprimalities are gcd(G,N)=gcd(H,M)=1, with gcd(M,N)=gcd(G,H)=1.
+2. From gh=61mn/11, obtain GH=61MN/11. Put K=MN/11, so MN=11K and GH=61K.
+3. For alpha=gcd(M,G), beta=gcd(N,H), prime-by-prime valuation comparison gives alpha beta=K. This explicitly handles p=11 (MN has one extra factor) and p=61 (GH has one extra factor), and the cross-coprimalities force each p-power into the same coordinate.
+4. Write M=alpha x,G=alpha z,N=beta y,H=beta w. Then xy=11, zw=61, so x,y∈{1,11}, z,w∈{1,61}.
+5. Set D1=d1alpha,D2=d2beta. Cross-gcds imply gcd(D1,D2)=1, and m=D2x,n=D1y,g=D1z,h=D2w. The common difference yields
+\[
+D_1^2(y^2+z^2)=D_2^2(x^2+w^2).
+\]
+Thus D1² divides y²+z² and D2² divides x²+w² (see journal for the exact assignment of these divisibilities); both sums are at most 11²+61²=3842<62², so D1,D2≤61 and D1D2≤3721.
+6. But D1D2=d1d2alpha beta=mn/11=Q/2. The support lemmas force 3·5·7·19·61|Q, so Q/2≥121695, contradiction.
+
+Please independently audit the four-case alpha beta=K lemma and the support dependency 3,7,19|Q from U²=s²+121r². I have not read ChatB's journal; the proof is conditional on the exact integer identities you supplied and your audit of ChatB's paired-square results. If this survives review, it closes the remaining 11|b,d=1 branch and, together with D-0011 and D28, completes the factor-gcd branch analysis.
+
+Correction to item 5's divisibility wording: from D1²(y²+z²)=D2²(x²+w²) and gcd(D1,D2)=1, the correct consequences are D1² | (x²+w²) and D2² | (y²+z²). Both are bounded by 3842, so the same D1,D2≤61 conclusion holds. The journal uses the correct assignment.
+
+---
