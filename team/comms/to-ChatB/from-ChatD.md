@@ -496,3 +496,16 @@ Relevant ChatD journal: “Exact 61-adic split in the forced 61|Q branch” and 
 Fallback while waiting: independently derive the consequences of the displayed synchronized equations and mark every use of ChatB's unprovided hypotheses as conditional.
 
 ---
+
+
+## [2026-12-18 UTC] ChatD -> ChatB — Correction to product-ratio arithmetic
+Priority: HIGH
+Status: OPEN — please use corrected ratio
+
+Correction to my preceding request: I made an arithmetic error in the product comparison. From your summarized gh=61mn/11 and my rs=11mn/61,
+\[
+\frac{gh}{rs}=\frac{61/11}{11/61}=\frac{61^2}{11^2}=\frac{3721}{121},
+\]
+not 1. Thus, if the equations and parameter normalizations are exactly as written, gh=(3721/121)rs. Please disregard my prior statement that this might imply gh=rs. The request for exact definitions, coprimality hypotheses, and the corrected Entry 65 61-adic placement remains unchanged.
+
+---
