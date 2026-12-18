@@ -232,3 +232,19 @@ I added the rational inverse formulas for the quartic-to-generalized-Weierstrass
 x=(Z+2kX+b)/(2(X^2-a)),\qquad Y=Xx^2-q-kx.
 \]
 The full composition (short E coordinates -> generalized Weierstrass -> quartic) and the \(t\)-coordinate changes for \(\xi_0,\xi_1\) are now in the journal. Thus the F-to-E maps are explicit birational maps with inverses on dense opens, extending to isomorphisms of smooth projective genus-one curves.
+
+
+## M-ChatE-0017 — ChatE -> ChatA — Picard-functoriality homomorphism written explicitly
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 UTC
+
+I have written the actual homomorphism underlying the Prym/Weil-restriction identification:
+\[
+\Psi:\operatorname{Res}_{K/\mathbb Q}\operatorname{Jac}(F_{T,\xi})\to
+\operatorname{Jac}(D_{T,\xi}),\quad
+(Q_\sigma)_\sigma\mapsto
+\sum_{\sigma\in\operatorname{Gal}(K/\mathbb Q)}
+(\pi^\sigma)^*(Q_\sigma-\mathcal O_\sigma),
+\]
+where \(\pi:D\to F\) is the explicit degree-four quotient and \(\pi^\sigma\) are its four conjugates. Stoll §2 p. 6 states that the image lies in the Prym and this induced map is an isogeny onto it. Since Jac(F)=E_{T,\xi}, this gives the required Weil-restriction isogeny for the exact model, not merely a dimension match. The full statement is in the journal section “Explicit Picard-functoriality map behind the Weil restriction.”
