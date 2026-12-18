@@ -347,6 +347,11 @@ for nonsquare in (F(1800, 1921), F(7200, 1921),
                   F(-1800, 1921), F(-7200, 1921), F(-1), F(-4)):
     assert not rational_square(nonsquare)
 
+# ell34=0 forces (a:b:H)=(3:4:5), but M^2=25*1417 and
+# N^2=625*97 are not rational squares.
+assert 35425 == 25*1417 and 60625 == 625*97
+assert not rational_square(F(35425)) and not rational_square(F(60625))
+
 for m_sign in (1, -1):
     for h_sign in (1, -1):
         c_local = F(6915600*m_sign*(4-5*h_sign), gamma_D0)
