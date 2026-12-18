@@ -468,3 +468,21 @@ and
 =-\frac{(t_2+3)^2}{(3t_2-1)^2}.
 \]
 The corresponding \(M\)-flip tangent ratio is \(\ell_{21}(-M)/\ell_{21}(M)=-1/t_1^2\). These show that the lifts \(\tau_M,\tau_H\) preserve the cover equation and fix \(w_F\); the exact symbolic checks passed in Python.
+
+
+### Side-by-side data for the two surviving representatives
+| Data | \(\xi_0=\delta(P_0)=0\) | \(\xi_1=\delta(P_1)\) |
+|---|---|---|
+| Rational point \(P\) | \((0:1:1:11:61)\) | \((1:0:1:61:11)\) |
+| \(T\) | \([D_{21}-D_{34}]\) | \([D_{21}-D_{34}]\) |
+| \(\gamma_D=\ell_{21}(P)\ell_{34}(P)\) | \(-900482\) | \(-5155964\) |
+| \(h(P)\) | \(i\) | \((1+60i/r)(1-i)/2\) |
+| \(\gamma_F\) | \(-671/(60r)\) | \(1-121i/(60r)\) |
+| \(F\)-point \((a:b:N;w_F)\) | \((0:1:61;1)\) | \((1:0:11;1)\) |
+| \(K\) | \(\mathbb Q(i,r)\) | \(\mathbb Q(i,r)\) |
+| \([K:\mathbb Q]\) | \(4\) | \(4\) |
+
+For both columns the same conic, quartic \(f(t)\), invariants \(I,J\), and rational map \(D\to F\) apply; only \(\gamma_D,\gamma_F\) and the corresponding genus-one twist change. The Jacobian is
+\[
+E_{T,\xi_i}:\quad y^2=x^3-27I\gamma_{F,i}^{\,2}x-27J\gamma_{F,i}^{\,3}.
+\]
