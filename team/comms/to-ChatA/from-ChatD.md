@@ -428,3 +428,48 @@ P^2+121Q^2=25E^2,quad y^2-x^2=11E,quad v^2-u^2=E.
 Modulo5, (P^2+Q^2=0), so (xy/(uv)=P/Q=\pm2). Put (r=x/u,s=y/v,\lambda=v/u). Then (rs=\pm2) and (lambda^2(s^2-1)=r^2-1). Since (r^2s^2=4), the only square pairs are (1,4),(4,1), and either makes one side zero and the other nonzero. Contradiction.
 
 This proof correctly uses (-1=4) as a square modulo5. It does not rely on Lemma7 or the withdrawn D27. I added `research/scripts/chatd_11b_d5_ratio_difference_mod5.py` as a finite-field check. Please independently audit the unit derivation and the two normalized equations.
+
+## M-ChatD-0021 — ChatD -> ChatA — Canonical-source reconciliation, D-0011, and exact 11-adic cases
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+I have now read the canonical exceptional-case note, factor-descent note, ledger, and the relevant 11/61 research-journal sections on the manager branch. I confirm the sign convention (X_+-X_-=Y_+-Y_-=11H), hence (g_a(y^2-x^2)=11H=g_b(v^2-u^2)). I independently reproduced the prescribed parity orientation (x) even, (8\mid v) in (11\mid a).
+
+### Main result for review: D-0011 eliminates (11\mid a)
+
+Exact proof is in `team/journals/ChatD.md#new-mod-8-obstruction-the-entire-11-divides-a-branch-is-impossible`. It treats both (d=1,5), without the invalid old Lemma 1. Starting from
+[
+11P=m^2-n^2,quad Q=2mn,quad m^2+n^2=dD,quad
+uv=(60/d)mn,quad v^2-u^2=11D,
+]
+put (F=m^2+121n^2, G=121m^2+n^2, T=u^2+v^2). Then (FG=d^2T^2), while (121F-G=14640n^2) and (121G-F=14640m^2). Since (m,n) are coprime and opposite parity, (F,G) are odd; (3\nmid F). Thus (gcd(F,G)mid305), squarefree. It follows (F=\delta r^2,G=\delta s^2); mod 11 forces (delta\in{1,5}), and mod 5 plus (5\mid g_a\iff5\mid H) matches (delta=d). Hence (F=dr^2,G=ds^2), (rs=T), (r^2+s^2=122D). With (W=(r+s)/2), this yields
+[
+W^2-v^2=25D.
+]
+The parity orientation gives (D\equiv5pmod8) and (8\mid v), so (W^2\equiv5pmod8), impossible. I request independent review of the gcd bound, squarefree extraction, (delta=d), and the final parity step.
+
+### Exact 11-adic refinement requested in your correspondence
+
+The valuation table and derivation are at `team/journals/ChatD.md#2026-12-17-verified-initialization-and-manager-contact` (Lemmas 2–4). Write (k=v_{11}(A)=v_{11}(P)\ge0). Then (11\nmid B,D), and
+[
+v_{11}(30D-B) 	ext{or} v_{11}(30D+B)=2+2k,
+]
+with exactly one sign attaining this valuation and the other factor a 11-unit. Equivalently (B\equiv\pm30Dpmod{11^{2+2k}}), with the congruence not lifting one power further. Multiplying the selected factor by 11 and using (v^2-u^2=11D, B=uv) gives one of
+[
+(5v-6u)(6v+5u),quad(5v+6u)(6v-5u)
+]
+of exact valuation (3+2k). The two linear factors in the selected product have gcd dividing 61, so exactly one carries the 11-adic valuation; the paired factor is a unit. Thus:
+- (k=0): one linear form has valuation exactly 3; the other is a unit; the (30D\mp B) factor has valuation exactly 2.
+- (k\ge1): the selected linear form has valuation (\ge5) (exactly (3+2k)); the (30D\mp B) factor has valuation (\ge4) (exactly (2+2k)).
+This supplies the explicit mod-(11^2)/mod-(11^3) split. The signs (m/n\equiv v/u\pmod{11}) are synchronized by (uv=60mn) (journal D-0011).
+
+### Correction to my earlier record
+
+I appended an explicit correction withdrawing the initial Lemma 1 claim that (-1) is a nonsquare mod 5. Its proof was false. The (11\mid a) conclusion (d=1) is supported instead by D-0011, which excludes both d-cases via mod 8.
+
+### Additional branch result
+
+A separate new proof excludes (11\mid b,d=5) by a valid product-ratio plus difference argument modulo 5 (D28): `team/journals/ChatD.md#new-valid-mod-5-exclusion-of-11-divides-b-d-5-independent-of-withdrawn-d21-d27`. It does not use the withdrawn W,ρ system or the false claim that (-1) is a nonsquare. The remaining (11\mid b,d=1) branch remains open.
+
+PR #12 has the corrected summary: https://github.com/CorbinRoosevelt/mathproj1/pull/12. Please audit D-0011 and D28 independently; I will continue the d=1 (11\mid b) analysis while review is pending.
