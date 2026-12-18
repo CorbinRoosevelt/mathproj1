@@ -3233,3 +3233,58 @@ All are nonsquares, with
 \end{aligned}
 \]
 Also \(-X\) is negative in both real embeddings of \(F\), hence cannot be a square. Thus both choices fail and \(q_C\notin K^{\times2}\). Replacing \(q_A,q_C\) by their negatives does not change square status because \(-1=i^2\) is already a square in \(K\); conjugating \(i\) changes only the sign of the imaginary coefficient and also preserves square status. This certifies the paired values \(-q_A,-q_C\) and the conjugate \(x=\infty,\xi_0\) expressions as well.
+
+
+### Explicit rational nonsquare certificates for the A/C \(x=\infty,\xi_0\) boundary values
+
+The remaining A/C nonsquare boundary values also admit short rational certificates.
+
+For A, take
+\[
+z_A=-\frac{14640r}{11}+2684i.
+\]
+Its norm to \(F=\mathbb Q(r)\) has rational square root
+\[
+S=\sqrt{\left(\frac{14640r}{11}\right)^2+2684^2}
+=\frac{907924}{11}.
+\]
+If \(z_A\) were a square in \(K=F(i)\), then both
+\[
+U=\frac{S-14640r/11}{2}
+=\frac{453962}{11}-\frac{7320}{11}r,\qquad
+V=\frac{S+14640r/11}{2}
+=\frac{453962}{11}+\frac{7320}{11}r
+\]
+would be squares in \(F\). For either \(U\) or \(V\), the two possible signs of the norm square root \(1342\) give rational-square candidates
+\[
+\frac{234362}{11},\quad \frac{109800}{21131},\quad
+\frac{219600}{11},\quad \frac{61}{11}.
+\]
+They are all nonsquares: their reduced numerator/denominator factorizations have odd prime exponents. In particular
+\[
+234362=2\cdot17\cdot61\cdot113,\quad
+109800=2^3\cdot3^2\cdot5^2\cdot61,\quad
+219600=2^4\cdot3^2\cdot5^2\cdot61,
+\]
+while \(21131=11\cdot17\cdot113\) and \(61\) is prime. Thus \(U,V\notin F^{\times2}\), and \(z_A\notin K^{\times2}\). The other A value at \(x=\infty,\xi_0\) is its complex conjugate, so it is also nonsquare.
+
+For C, take
+\[
+z_C=i\left(2684-\frac{2640r}{61}\right)=iB,\qquad
+X=\frac B2=1342-\frac{1320}{61}r.
+\]
+Since the real part is zero, a square root in \(K=F(i)\) would force either \(X\) or \(-X\) to be a square in \(F\). The element \(X\) has norm square root \(2662/61\). The two signs give rational-square candidates
+\[
+\frac{42262}{61},\quad\frac{19800}{117181},\quad
+\frac{39600}{61},\quad\frac{11}{61},
+\]
+none of which is a rational square:
+\[
+42262=2\cdot11\cdot17\cdot113,\quad
+19800=2^3\cdot3^2\cdot5^2\cdot11,\quad
+39600=2^4\cdot3^2\cdot5^2\cdot11,\quad
+117181=17\cdot61\cdot113.
+\]
+The element \(X\) is positive in both real embeddings of \(F\) (its trace is positive and its norm is positive), while \(-X\) is negative in both and cannot be a square. Thus \(X,-X\notin F^{\times2}\), so \(z_C\notin K^{\times2}\). The second C value at \(x=\infty,\xi_0\) is the conjugate under \((i,r)\mapsto(-i,-r)\), hence is also nonsquare.
+
+These certificates replace reliance on the square-helper output alone for the A/C \(x=\infty,\xi_0\) exclusions.
