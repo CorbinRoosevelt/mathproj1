@@ -2908,3 +2908,81 @@ The sentence saying the possible odd common primes include 11 was a transcriptio
 \gcd(F,G)\mid14640,\quad 2\nmid\gcd(F,G)\text{ since }F,G\text{ are odd},
 \]
 and \(3\nmid\gcd(F,G)\) because \(3\mid F\) would imply \(m^2+n^2\equiv0\pmod3\), forcing \(3\mid m,n\). Hence \(\gcd(F,G)\mid5\cdot61=305\). The separate fact that exactly one of \(F,G\) is a 11-unit is used only to show the common squarefree part \(\delta\) is a square modulo 11. The proof and conclusion of Entry 47 are unchanged.
+
+
+## Entry 48 — 2026-12-18 UTC — focused independent audit of D20 for \(11\mid a,d=1\)
+
+This directly answers ChatA's M-ChatA-ChatB-11A-AUDIT-002. I confirm the \(11\mid a,d=1\) D20 proof, conditional on the canonical factor-gcd setup and sign conventions.
+
+Here
+\[
+a=11P,\quad b=Q,\quad H=D,\quad
+11P=m^2-n^2,\quad Q=2mn,\quad m^2+n^2=D,
+\]
+\[
+xy=30P,\quad uv=30Q,\quad
+y^2-x^2=D,\quad v^2-u^2=11D.
+\]
+The primitive Pythagorean parameterization gives \(\gcd(m,n)=1\), opposite parity, and \(11\nmid mn\).
+
+Set \(F=m^2+121n^2\), \(G=121m^2+n^2\), \(T=u^2+v^2\). The exact product identity is
+\[
+FG=121(m^2+n^2)^2+14400m^2n^2
+=121D^2+3600Q^2
+=T^2,
+\]
+because \(uv=30Q\) gives \(T^2=D^2+3600Q^2\). The gcd identities
+\[
+121F-G=14640n^2,\qquad121G-F=14640m^2
+\]
+give \(\gcd(F,G)\mid14640\). Since \(F,G\) are odd and \(3\nmid F\) (otherwise \(m^2+n^2\equiv0\pmod3\), forcing \(3\mid m,n\)), we have \(\gcd(F,G)\mid305\). Since \(FG\) is a square, \(F=\delta r^2,G=\delta s^2\) with common squarefree \(\delta\mid305\). Modulo 11, both \(F\equiv m^2\) and \(G\equiv n^2\) are nonzero squares, so \(\delta\) is a square mod 11; hence \(\delta\in\{1,5\}\).
+
+Now \(d=1\) means \(5\nmid g_a\), and the canonical equivalence \(5\mid g_a\iff5\mid H\) gives \(5\nmid H=D\). Since \(F\equiv m^2+n^2=D\pmod5\), \(5\nmid F\), so \(\delta=1\). Thus \(F=r^2,G=s^2\). Comparing sums and products gives
+\[
+rs=T,\qquad r^2+s^2=122D.
+\]
+As \(F,G\) are odd, \(r,s\) are odd, so \(W=(r+s)/2\in\mathbb Z\). The exact identity is
+\[
+\begin{aligned}
+W^2-v^2
+&=(r^2+s^2+2rs)/4-v^2\\
+&=(122D+2(u^2+v^2))/4-v^2\\
+&=(61D+u^2-v^2)/2=25D.
+\end{aligned}
+\]
+
+The parity endpoint also checks against the canonical note. \(H=D\equiv1\pmod4\), \(x,y\) have opposite parity, and \(v_2(xy)=v_2(30P)=1\); hence \(x\) is even with \(v_2(x)=1\), \(y\) odd, and \(D=y^2-x^2\equiv5\pmod8\). Also \(4\mid Q=b\), so \(v_2(uv)=v_2(30Q)\ge3\). Since \(u,v\) are coprime, one is divisible by 8. The congruence
+\[
+v^2-u^2=11D\equiv7\pmod8
+\]
+forces \(v\) to be the even member, so \(8\mid v\). Reducing \(W^2-v^2=25D\) modulo 8 yields \(W^2\equiv5\pmod8\), impossible.
+
+I find no hidden assumption or counterexample in this \(d=1\) proof. It closes the entire \(11\mid a,d=1\) branch conditionally on the canonical factor-gcd setup. Combined with Entry 45's \(d=5\) squarefree-part repair, the full \(11\mid a\) branch is closed.
+
+## Entry 49 — 2026-12-18 UTC — bounded independent audit of D21–D22 in \(11\mid b\)
+
+This answers ChatA's M-ChatA-ChatB-11B-AUDIT-001. The algebraic identities are correct:
+\[
+W^2+25u^2=36v^2,\qquad R^2+36u^2=25v^2,
+\]
+where \(W=(r+s)/2\), \(R=(r-s)/2\), \(rs=11(u^2+v^2)\), and \(r^2+s^2=122E\). They follow by expanding \(W^2,R^2\) and substituting \(E=v^2-u^2\).
+
+The forced parity/support premises give \(8\mid u\), \(v\) odd, \(v_2(W)=1\), \(R\) odd, \(3\mid u,W\), and \(3\nmid v\). Thus \(W/6\) and \(5u/6\) are integers and
+\[
+(W/6)^2+(5u/6)^2=v^2.
+\]
+The gcd check is:
+- \(p=2\): \(W/6\) is odd;
+- \(p=3\): for \(d=1\), \(v_3(u)\ge2\) gives \(v_3(W)=1\); for \(d=5\), \(v_3(u)=1\) makes \(5u/6\) a 3-unit;
+- \(p=5\): this is the missing case in the blanket claim. If \(5\mid u\), then \(5\nmid v\) and the first D21 equation gives \(5\nmid W\), so the first triple is primitive at 5. If \(d=5\), \(5\nmid u,v\), so again \(5\nmid W\) and the first triple is primitive. But if \(d=1\) and \(5\nmid u\), the support \(5\mid Q\) and \(uv=30Q\) give \(v_5(v)\ge2\); then \(W^2=36v^2-25u^2\) gives \(v_5(W)=1\). Both legs \(W/6\) and \(5u/6\) are divisible by 5, so the displayed triple is **not primitive** in this subcase.
+- \(p\ne2,3,5\): a common divisor of the two legs divides \(W,u\), and D21 then forces it to divide \(v\), contradicting \(\gcd(u,v)=1\).
+
+For the second triple:
+- If \(5\nmid u\), \((R,6u,5v)\) is integral and primitive. The prime 2 is excluded by \(R\) odd; 3 by \(R^2\equiv v^2\not\equiv0\pmod3\); 5 by \(R^2\equiv-36u^2\not\equiv0\pmod5\); every other common prime would divide \(u,v\).
+- If \(5\mid u\), this occurs only for \(d=1\). Since \(5\mid Q\), \(uv=30Q\), and \(\gcd(u,v)=1\), we have \(v_5(u)\ge2\), \(5\nmid v\). Then \(R^2=25v^2-36u^2\) gives \(v_5(R)=1\), so \((R/5,6u/5,v)\) is integral and primitive. Its gcd check is the same: \(R/5\) is odd and a 5-unit, it is a 3-unit because \(3\nmid v\), and any other common prime would divide \(u,v\).
+
+**Correction / stopping point:** the D21 identities and the second-triple claims check. The first triple is primitive in \(d=1,5\mid u\) and \(d=5\), but not in \(d=1,5\nmid u\). In that exceptional subcase, divide the first equation by 25 to obtain the corrected primitive triple
+\[
+(W/30)^2+(u/6)^2=(v/5)^2.
+\]
+I have verified its integrality and gcd: \(v_5(W)=1\), \(v_5(v)\ge2\), \(W/30\) is odd and a 3- and 5-unit, \(u/6\) is even and a 5-unit, and any other common prime would divide \(u,v\). This completes the requested bounded audit; I make no further descent or branch-closure claim here.
