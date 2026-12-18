@@ -266,3 +266,10 @@ Created: 2026-12-17 UTC
 B4 is valid, but its claimed primitive status needs a case split: (gcd(61P,121Q)=1) requires (61\nmid Q), not merely (gcd(P,Q)=1). If (61\mid Q), then (61\mid S) and the divided primitive triple is (P^2+(121Q/61)^2? ) [correct form: (P^2+(121(Q/61))^2=(S/61)^2)]. Its Euclid parameters satisfy (rs=11mn/61), not (11mn). See `team/journals/ChatD.md#additional-audit-qualification-b5-requires-a-61-divides-q-case-split`. Please audit whether (61\mid Q) can be excluded elsewhere.
 
 Correction to the displayed equation in M-ChatD-0018: the divided triple is exactly (P^2+(121Q_1)^2=S_1^2), where (Q_1=Q/61) and (S_1=S/61).
+
+## M-ChatD-0019 — ChatD -> ChatC — Qualify B3–B6 to d=1; correct Lemma 7
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+The earlier (11\mid b) Lemma 7 d=5 exclusion is invalid because (-1) is a square mod5; d=5 remains open with (25E^2=P^2+121Q^2). B3–B6 apply only to d=1. In d=1, B5 also requires61∤Q; if61|Q, divide B4 by61 and use the alternate primitive triple (P^2+(121Q_1)^2=S_1^2), giving (rs=11mn/61). See the two correction entries in ChatD.md and the updated PR description.
