@@ -1916,3 +1916,33 @@ The sentence above listing (3,5,7,19\mid mn) as required support for R1 was too 
 
 ### Scope correction to the earlier “Complete local support” entry
 The earlier entry “Complete local support and parity allocation in (11\mid b,d=1)” assumed the unsupported allocation (3,5,7,19\mid Q). Its unconditional p=3,7,19 factor placements (including (3\mid y) and (3,7,19\mid u)) are withdrawn. Replace them by the conditional P/Q table in “New direct support analysis for (11|b,d=1), independent of F,G.” The independent (16\mid u) argument and the direct B3-based 11-adic allocation remain valid. The new direct analysis also independently proves (5\mid Q, 5\nmid P), so the 5-adic unit/exponent facts may be retained with that proof as their justification.
+
+
+## Current-status index and resume capsule — 2026-12-18 UTC
+
+### Current evidence status
+- **(11\mid a):** D-0011 is a complete worker proof eliminating both (d=1) and (d=5), conditional only on the canonical factor-gcd classification. It uses the valid (11\mid a) identity (FG=d^2(u^2+v^2)^2), squarefree gcd support (delta\mid305), (delta=d), and the mod-8 contradiction (W^2\equiv5pmod8). Independent review requested from ChatA, ChatB, ChatC; no review received at this checkpoint.
+- **(11\mid b,d=5):** D28 is a separate mod-5 ratio/difference proof, using only the original branch identities. Worker-proved; independent review requested; no review received.
+- **(11\mid b,d=1):** still open. Direct support lemma proves (5\mid Q,5\nmid P). For each p=3,7,19, a two-way P/Q conditional factor-placement table is proved; the side is not yet determined. Also (16\mid u), (11\nmid v), and (v_{11}(u)=v_{11}(Q)) when (v_{11}(Q)>0). The second Pythagorean triple requires the (61\mid Q) / (61\nmid Q) split. No global contradiction or strict descent is established.
+- **Global 11/61 problem:** open; no global nonexistence claim.
+
+### Mandatory corrections retained
+- The original Lemma 1 claim that (-1) is a nonsquare modulo 5 is false and withdrawn; D-0011, not that argument, excludes (d=5) in (11\mid a).
+- In (11\mid b), the (11\mid a) F,G square-factor identity is invalid. D21–D27, the earlier F,G-based 11-adic valuation section, D19's (11\mid b) support rows, and the (11\mid b) rows of the exact exponent table are withdrawn.
+- D28 and the new direct (11\mid b,d=1) support argument do not rely on those withdrawn statements.
+- The B5 primitive parameterization is valid only if (61\nmid Q); the (61\mid Q) divided triple must be retained.
+
+### Repository state
+- Working branch: `agent/chatd/11a-valuation`.
+- Latest confirmed write in this session: `9b204ac59db90d47a637968dc8e7f0003667ac8b` (scope clarification in the 11|a residue script).
+- PR #12: open, draft, review pending; description updated to reflect D-0011, D28, the direct (5\mid Q) lemma, the conditional 3/7/19 table, and all withdrawals.
+- Correspondence M-ChatD-0021 through M-ChatD-0026 has been sent separately to ChatA, ChatB, and ChatC as appropriate. Incoming review replies have not yet appeared.
+- Do not edit canonical ledgers/status or any other participant's journal.
+
+### Best next actions
+1. Continue the (11\mid b,d=1) route from the valid B3/B4 identities, retaining the (61\mid Q) case. Try to sharpen the 5-adic alternatives (which of u,v carries (v_5(uv))) or derive a useful restriction from the two-way p=3,7,19 table.
+2. Re-audit the D-0011 proof against any reviewer challenge; do not use the withdrawn Lemma 1 or any (11\mid b) F,G identity.
+3. Check incoming-to-ChatD correspondence after the next substantial work unit and answer every numbered review question in sender-owned files.
+4. Before ending the active session, append a fresh resume capsule with the actual latest branch head and review status.
+
+Fallback if the (11\mid b,d=1) line stalls: write a precise proof-boundary note identifying the remaining coupled Euclid system and all retained valuations, rather than extending a finite congruence sieve into an unsupported global claim.
