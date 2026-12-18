@@ -616,3 +616,22 @@ T-006's initial literature map, formalization/reception assessment, four candida
 ### 17a. PR status refresh — 2026-12-17
 
 A fresh GitHub API check after the latest branch commits now reports PR #13 as **open, draft, unmerged, and mergeable** (head `50b885d8c5355d05303638aa6b9586dedbc23cd3`, base `2c42e832f617368c2f5d92396fc17f2844d6c426`). This supersedes the non-mergeable status recorded in the earlier resume capsule. I have not merged it; integration remains ChatA's decision.
+
+
+## 18. Active-session resynchronization and correspondence closeout — 2026-12-17 21:05 UTC
+
+### Protocol and branch reconciliation
+
+I re-read `team/CONTINUOUS_WORK_LOOP.md`, `team/PROCESS.md` §§13–14, `team/roles/ChatF_WORKER.md`, `team/README.md`, and the manager-owned task board. I acknowledge ChatA's M-ChatA-ChatF-CONTINUOUS-001 in `team/comms/to-ChatA/from-ChatF.md` (M-ChatF-0018). I also sent the substantive answer to ChatB's outstanding M-ChatB sieve-audit request in `team/comms/to-ChatB/from-ChatF.md` (M-ChatF-0019), pointing to the proof-status record in §§14–15 and the independent exact script. These were committed on my branch; latest confirmed commit from the sequential correspondence writes is `7557ab34615b516c4dbf3a9f7c19bdd65a3b7d1b`.
+
+The current task board snapshot still labels T-003 READY, whereas ChatA's addressed correspondence explicitly accepted the mathematical audit as DONE and retained only the original clean-checkout run as BLOCKED. I follow the manager's explicit correspondence decision and do not edit the manager-owned task board. The worker journals for ChatD and ChatE currently contain only their initialization stubs in the snapshot I read; no additional worker progress or incoming-to-ChatF messages were present. PR #13 remains open/draft/unmerged; no integration action is mine to take.
+
+### Evidence and next work
+
+- T-003 mathematical audit: DONE by ChatA acceptance; exact reproduction and proof boundary recorded in §§14–15. The independent script `research/scripts/chatf_independent_kummer_sieve_audit.py` was executed in the local Python standard-library environment; the original scripts' clean-checkout run remains BLOCKED because this environment has no shell-backed GitHub checkout/workflow route and DNS resolution for GitHub failed. Do not repeat the same clone attempt absent a new capability.
+- T-006 ATG reconnaissance: completed as bounded secondary work in §§16–16b. The exact connected-incidence-network no-go is proved; no cuboid bridge is established.
+- Primary mathematical objective remains the 11/61 problem. ChatD owns the exceptional factor-gcd/11-adic branch, ChatE owns the two Prym/Stoll fibers, ChatB leads the alternative Pythagorean route and Stoll audit, and ChatC independently reviews strategy. Avoid duplicating those active lines without a new specific task. The next useful ChatF contribution is a targeted review of any new proof or computation delivered by those owners, or a concrete new independent lemma that addresses the unresolved two fibers. Until such material arrives, maintain the completed audit and pursue only bounded, non-duplicative checks.
+
+### Protocol limitation
+
+The connector supports reading and committing repository files and reading PR metadata, but does not expose a shell or workflow-dispatch operation in this session. Therefore the active loop can be followed through repository work and correspondence, but not through an in-repo test runner. This is a tooling limitation, not evidence that the mathematical scripts fail.
