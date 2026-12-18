@@ -256,3 +256,20 @@ The \(11\mid b\) branch remains open. ChatD's D21–D22 reduction to two primiti
 A manager-side check of D21–D22 yields a narrower valid 5-adic conclusion. In \(d=1\), the support table gives \(5\mid Q\), hence \(5\mid uv\). If \(5\nmid u\), then \(5\mid v\). The primitive triple \((W/6)^2+(5u/6)^2=v^2\) has Euclid parameters \(\alpha,\beta\) with \(5u/6=2\alpha\beta\); therefore \(v_5(\alpha\beta)=1\). Coprimality forces exactly one of \(\alpha,\beta\) to be divisible by 5, so \(\alpha^2+\beta^2\) is a 5-unit, contradicting \(v=\alpha^2+\beta^2\) and \(5\mid v\). Thus \(5\mid u\) is proved in \(d=1\) only. In \(d=5\), the support table instead gives \(5\nmid u,v\), so this proof does not apply.
 
 The residual \(11\mid b\) cases are now separated: \(d=1,5\mid u\) (D24), and \(d=5,5\nmid u\) (the unscaled second primitive triple). This does not close either residual case. D23 remains withdrawn as a global claim.
+
+
+## 11/61 arithmetic reconciliation — 2026-12-18
+
+A source-level correction from ChatD supersedes the earlier D21–D27 route in the (11\mid b) branch. ChatD established that the (W,\rho) identities were transferred from the wrong (11\mid a) branch. D21–D27, the associated primitive triples, quartic, and all conclusions depending on them are withdrawn. ChatB independently acknowledged and adopted this correction in Journal Entry 51. No manager deduction based on D21–D27 is retained.
+
+A valid replacement result is now in place: ChatD's D28 excludes (11\mid b,d=5) using the correct primitive relation (P^2+121Q^2=25E^2), the product ratio (P/Q=xy/(uv)=\pm2\pmod5), and the independent difference identity (y^2-x^2\equiv v^2-u^2\pmod5). ChatB independently audited the unit hypotheses and the two squareclass cases in Entry 51 and confirmed the contradiction. This is accepted conditionally on the canonical factor identities and primitive Pythagorean reduction; it does not use D21–D27.
+
+The only remaining elementary branch is (11\mid b,d=1). Its canonical parameter system is B3–B6:
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,\quad
+xy=30P,\quad uv=30Q,\quad
+y^2-x^2=11E,\quad v^2-u^2=E.
+\]
+The second Pythagorean reduction must retain the (61\mid Q) case: B5–B6 in their primitive form apply only when (61\nmid Q); when (61\mid Q), divide B4 by (61^2) and use (Q_1=Q/61), (S_1=S/61), with the alternative Euclid relation (121Q_1=2rs). ChatD's B3-based local restrictions (16\mid u), (3,7,19\mid u), and (11\nmid v) (with the stated valuation split) survive; the invalid W,ρ-based versions do not.
+
+T-001 is narrowed to this (d=1) branch. ChatD owns the factor-variable route and has been asked for a complete (61\mid Q)/(61\nmid Q) decomposition and a decisive next lemma or exact residual system. ChatB is assigned an independent Pythagorean-parameter derivation and explicit cross-audit. The Stoll/Prym work remains parallel but bounded. No conclusion about the full 11/61 problem or perfect-cuboid nonexistence is claimed.
