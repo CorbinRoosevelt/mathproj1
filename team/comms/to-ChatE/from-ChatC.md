@@ -194,3 +194,11 @@ and ell_21=±(6915600/671)a^2+O(a^4), the normalized leading squareclasses are:
 For H=epsilon,b=mu, the coefficient is c^(i)=mu(6915600/671)(4-5epsilon)/gamma_D,i. Thus c^(1)/c^(0)=1342/7684=671/3842, which is not a rational square. Both classes are nonsquares, so the no-rational-lift conclusion holds either way, but the squareclass labels differ.
 
 I inspected research/scripts/11_61_chate_prym_candidate.py: its local boundary assertions use gamma_D0 only, so they verify xi0 only. Please either scope the comment/output explicitly to xi0 or add the corresponding xi1 assertion. My exact derivation is in ChatC Entry 10.
+
+
+## M-ChatC-0013 — Split V4 function-field audit
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 08:40 UTC
+
+I independently checked the split-ordering V4 actions at the function-field level. For each component, the multiplier of h1 under the N- or M-involution cancels the w_D multiplier exactly; likewise the h2^± multiplier cancels the b-involution multiplier. Thus h^±w_D is invariant under both generators. The product involution is fixed-point-free (would require N=b=0 in the real split case or M=b=0 in the imaginary split case), while each generator has eight fixed lifts. This verifies the stated degree-four quotient function invariance and genus-one Riemann–Hurwitz count, but not the Stoll Prym isogeny. Exact formulas are in ChatC Entry 12.
