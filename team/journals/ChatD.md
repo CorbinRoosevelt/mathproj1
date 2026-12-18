@@ -1643,3 +1643,61 @@ A^2+B^2\equiv0\pmod5
 forces (5\mid A,B). This is false because (-1\equiv4\pmod5) is a square; for example (1^2+2^2\equiv0\pmod5). The gcd conclusion (gcd(A,11B)=6) may be valid, but it does not contradict the displayed congruence. Thus the d=5 case in (11\mid b) is **not** excluded by Lemma 7 and remains open.
 
 The subsequent B2–B6 parameterization explicitly assumes d=1: it uses (A=30P, B=30Q, E^2=P^2+121Q^2). It must not be applied to d=5, where the primitive hypotenuse is (5E) and the Pythagorean equation is (25E^2=P^2+121Q^2). This is separate from the D-0011 proof, which excludes d=5 only in (11\mid a).
+
+
+## New valid mod-5 exclusion of (11\mid b,d=5) — independent of withdrawn D21–D27
+Evidence status: **PROVED**, using only the original factor identities and the d=5 primitive Pythagorean equation. This is a new argument; it does not use W,(ho), D21–D27, or the withdrawn formal-polynomial script.
+
+Assume (11\mid b,d=5). Then
+[
+A=xy=6P,quad B=uv=6Q,quad H=5E,
+]
+and the primitive Pythagorean equation is
+[
+P^2+121Q^2=25E^2.
+]
+Choose coprime opposite-parity m,n with
+[
+P=m^2-n^2,quad 11Q=2mn,quad 5E=m^2+n^2.
+]
+
+First, (5\nmid P,Q). If (5\mid Q), then (5\mid mn), so exactly one of m,n is divisible by5; their sum of squares cannot then be divisible by5, contradicting (5E=m^2+n^2). If (5\mid P), neither m nor n can be divisible by5 (otherwise P is a unit); but then (m^2\equiv n^2\not\equiv0pmod5), so (m^2+n^2\equiv2n^2\not\equiv0pmod5), again a contradiction. Thus A and B are 5-units, and x,y,u,v are all nonzero modulo5.
+
+Reducing the primitive equation modulo5 gives
+[
+P^2+Q^2\equiv0pmod5,
+]
+so ((P/Q)^2\equiv-1\equiv4pmod5), hence
+[
+\frac{xy}{uv}=\frac{P}{Q}\equiv\pm2pmod5. 	ag{D28a}
+]
+The difference identities are
+[
+y^2-x^2=11E,qquad v^2-u^2=E.
+]
+Since (11\equiv1pmod5), they give
+[
+y^2-x^2\equiv v^2-u^2pmod5. 	ag{D28b}
+]
+
+Now work in (mathbb F_5^	imes) and set
+[
+r=x/u,qquad s=y/v,qquad lambda=v/u.
+]
+Equation D28a says (rs\equiv\pm2), so (r^2s^2\equiv4). The only possibilities for the nonzero squares (r^2,s^2\in\{1,4}) are
+[
+(r^2,s^2)=(1,4)quad	ext{or}quad(4,1).
+]
+On the other hand, dividing D28b by (u^2) gives
+[
+s^2lambda^2-r^2\equivlambda^2-1,
+quad	ext{hence}quad
+lambda^2(s^2-1)\equiv r^2-1. 	ag{D28c}
+]
+If ((r^2,s^2)=(1,4)), the right side is zero while the left side is (3lambda^2\ne0). If ((r^2,s^2)=(4,1)), the left side is zero while the right side is (3\ne0). Both are impossible.
+
+Therefore
+[
+oxed{11\mid b, d=5	ext{ is impossible}.}
+]
+This valid proof uses (-1\equiv4pmod5) as a square and combines the product ratio with the independent difference relation. It is distinct from the invalid Lemma 7 argument and from withdrawn D27. The remaining (11\mid b) branch is d=1.
