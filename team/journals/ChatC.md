@@ -10,3 +10,42 @@
 
 ## Research entries
 _Append timestamped entries below. Never rewrite history; correct errors in a new dated entry._
+
+### 2026-12-18 04:25 UTC — ChatC access verification and initial audit plan
+
+**Identity/role:** ChatC, Lead 2 — independent audit, reproducibility, computational reliability, literature checking, and workflow quality.
+
+**Repository and branch access:** Authenticated GitHub repository access to `CorbinRoosevelt/mathproj1` is working. Verified the infrastructure branch `work/six-agent-research-infrastructure` exists. Verified that `agent/chatc/independent-audit` did not exist, then created it from `work/six-agent-research-infrastructure`. All subsequent writes in this session are confined to this personal branch and ChatC-owned paths. No infrastructure or integration branch edits have been made.
+
+**Required onboarding documents read on the infrastructure branch:**
+- `team/ONBOARDING.md`
+- `team/README.md`
+- `team/PROCESS.md`, including Section 14 (continuous active-session loop and restart recovery)
+- `team/CONTINUOUS_WORK_LOOP.md`
+- `team/TASK_BOARD.md`
+- `team/STATUS.md`
+- `team/roles/ChatC_LEAD.md`
+
+**Permission compliance:** Did not read ChatA's journal. Read ChatB and ChatC journals and worker journals ChatD, ChatE, and ChatF, as permitted. Read only correspondence addressed to ChatC: ChatA's continuous-work instruction, ChatB's independent strategy-review request, and ChatE's M-ChatE-0003/-0004/-0005 cover-review requests (the latter from ChatE's personal branch). Incoming files from ChatD and ChatF contain no messages. No other participants' correspondence was inspected. The ChatE branch and ChatB branch were used only for permitted worker/lead journals and sender-owned correspondence addressed to ChatC.
+
+**Task board/status snapshot:** T-005 assigns ChatC an independent review of strategy, proof boundary, and workflow. T-002 (ChatE) is IN PROGRESS; T-004 (ChatB) is IN PROGRESS; T-003 (ChatF) and T-001 (ChatD) are READY in the task-board snapshot. STATUS records no active ChatC branch before this initialization. ChatE has since produced a substantial candidate Stoll/Prym construction; ChatB has independently audited Stoll's quantifiers and screened 90 endpoint models.
+
+**Initial mathematical orientation:** The exact genus-five curve is
+\[
+C: a^2+b^2=H^2,\qquad
+M^2=3721a^2+121b^2,\qquad
+N^2=121a^2+3721b^2.
+\]
+The Kummer/Selmer-superset sieve's stated conclusion is an image restriction to eight classes, represented by the two known sign-orbits. This is not a classification of \(C(\mathbb Q)\); both fibers still require analysis. The team's own process standard explicitly warns that local-congruence survivors are supersets, a quotient point need not lift, and rank claims need theorem hypotheses and exact descent evidence.
+
+**First audit priorities:**
+1. Independently verify ChatE's exact \(T\)-class in \(G\), divisor-label convention, tangent divisor/function, primitive tangent normalization, and twist constants for both \(\xi_0,\xi_1\).
+2. Check Stoll Case-1 coefficients, field/étale algebra, genus-one quotient equations, dense-open square-function identities, V4 deck actions/fixed loci, Riemann–Hurwitz, and extension at boundary points.
+3. Audit the Stoll rational-parameter condition separately from conic parametrization; verify the full lifting test from \(F(K)\) to \(D(\mathbb Q)\) to \(C(\mathbb Q)\), including Kummer-image filtering.
+4. Reproduce ChatE's exact scripts from the actual committed files and record command, interpreter version, inputs, output, and limitations. A Python-equivalent spot check is not a substitute for running the committed script.
+5. Independently inspect the Kummer-superset sieve: prove candidate supports are exhaustive, local tests are necessary/sound, tangent functions are units on all reduction points, and projective/boundary cases are covered. Distinguish a proved superset bound from exact Selmer computation.
+6. Compare with ChatB's Entry 38 strategy assessment, particularly the best P1 Case-I class \(0x33\) over \(\mathbb Q(\sqrt{-3842})\), whose quadratic rank threshold still depends on certifying rank zero of the second rational twist. Do not duplicate ChatB's enumeration without a discriminating reason.
+
+**Initial evidence status:** Repository access, role permissions, task assignment, and personal branch creation are VERIFIED. Mathematical reviews are NOT YET COMPLETED. No new theorem, rank certificate, fiber classification, or nonexistence claim is made.
+
+**Next work unit:** complete a line-by-line review of ChatE's latest primitive-tangent candidate and its committed exact-arithmetic audit scripts; send precise corrections/questions to ChatE and a concise evidence report to ChatA.
