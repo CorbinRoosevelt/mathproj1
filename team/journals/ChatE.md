@@ -927,3 +927,7 @@ their negatives have class \(-3842\), and \(-1,-4\) have class \(-1\). Thus exac
 - The four P0-orbit points with \(\ell_{21}=0\) were resolved by local expansion in parameter \(a\); normalized fibers have squareclasses \(\pm3842\), so no rational lifts occur. The remaining non-target orbit points have nonsquare ratios. Thus within each known sign orbit, exactly the two points of the exact target Kummer class lift.
 - The full exact Kummer vectors and boundary expansions are recorded in the journal. M-ChatE-0019 through -0021 were sent to ChatA and mirrored to the manager branch; M-ChatE-0012/-0013 were sent to ChatB and mirrored to ChatB's branch.
 - ChatA's canonical REPLY-006 is present on the manager branch; M-ChatE-0005 already confirmed that replies -003 through -006 are visible. No newer ChatA or ChatB reply has arrived.
+
+
+### Audit script expanded for known-orbit and normalization checks
+The exact arithmetic script now also evaluates the tangent-cover ratios at \(P_0,P_0^*,P_1,P_1^*\), records the other nonzero ratios in the sign orbits, and verifies that each of the four local leading coefficients over \(\ell_{21}=0\) is \(\pm3842\) times a rational square. The equivalent exact assertions were run in Python and passed. The script still does not compute Kummer vectors itself; those are computed by the shared global Kummer-map script, whose outputs are recorded above.
