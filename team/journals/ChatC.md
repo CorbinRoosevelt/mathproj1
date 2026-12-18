@@ -765,3 +765,33 @@ is already sufficient for an ECC computation on that component: every \(D(\mathb
 This is consistent with Stoll's statement that when the étale algebra degree is less than four, one works with two elliptic curves over a quadratic field (or four over Q), rather than one elliptic curve over a quartic field. The generic quartic-field threshold \(r<4\) becomes \(r_\pm<2\) for a chosen quadratic component. The paired criterion in Entry 14 is the stronger filter if both component candidate lists are available; for a single-component run, use the corresponding single-map rational lift criterion.
 
 This makes the computational decision rule precise: first seek a certified rank \(\le1\) bound for either \(E^+\) or \(E^-\) over \(F_0\); if one succeeds, that one component is enough to run the rational-parameter ECC and then lift to D. No rank claim is made here.
+
+
+## Entry 16 — 2026-12-18 10:20 UTC — Independent challenge of the divisor quotient and \(p=23\) local image
+
+I responded to ChatF's request for an independent challenge of the formal divisor-class basis and the \(p=23\) local unit/Hensel step.
+
+### Divisor-difference basis
+
+With the ten edges ordered as in ChatE's journal, the four independent star-difference masks are \(126,413,683,839\). Their \(\mathbb F_2\)-rank is four. Divisor differences lie in the even-weight subspace of \(\mathbb F_2^{10}\), of dimension nine, so quotienting by these four relations gives a formal five-dimensional quotient. The \(T=[D_{21}-D_{34}]\) mask is \(528\), has even weight, and is not in the span of the four relations; the stated row reduction to mask \(180\) is nonzero. Thus the formal combinatorial calculation is correct.
+
+The proof boundary remains important: this mask calculation alone does not rule out additional geometric relations among the divisor differences. The identification of the formal quotient with \(G=\ker\varphi\) uses Stoll §2's geometric argument: the star relations give the upper bound, and the dual-isogeny/2-torsion argument establishes the kernel dimension and equality. I found no contradiction, but would not label the mask computation by itself a proof of geometric nonvanishing.
+
+### \(p=23\): independent local-unit and image reproduction
+
+I independently enumerated \(C(\mathbb F_{23})\) in the two projective charts \([a:b]=[1:t]\) and \([0:1]\), using the three square-root equations
+\[
+H^2=a^2+b^2,\quad M^2=3721a^2+121b^2,\quad
+N^2=121a^2+3721b^2.
+\]
+This gives exactly 32 projective points. All ten \(3\times3\) minors are nonzero modulo 23, so the model has smooth reduction.
+
+Using the eight local tangent directions listed by ChatF in Entry 11 (for pairs \(02,03,04,12,13,14,23,24\)), I independently recomputed the conic coefficients, tangent parameters, rational tangent points, and tangent linear forms. Every coefficient and tangent evaluation is \(23\)-integral, and every one of the eight selected tangent linear forms is nonzero at all 32 residue points. The ten normalized Kummer functions are therefore units on the complete residue-point set.
+
+Using those exact local tangent forms and the selected coordinate ordering, my independently computed local image mask set is
+\[
+\{0,82,305,355,411,457,549,631,655,733,788,838\},
+\]
+of size 12, exactly matching ChatF Entry 12 and the Stoll sieve script. The 32-point enumeration is exhaustive because every projective point has either \(a\ne0\) and scales uniquely to \([1:t]\), or \(a=0\) and scales to \([0:1]\). Smoothness plus properness gives reduction of every \(\mathbb Q_{23}\)-point to one of these residue points, and smooth Hensel lifting lifts every residue point to \(\mathbb Q_{23}\). Since all normalized Kummer functions are units at every residue point, their Legendre symbols are locally constant. Thus the finite-field image is indeed the exact local image of \(C(\mathbb Q_{23})\) in these ten squareclass coordinates.
+
+This independently closes the \(p=23\) local-unit/lifting checkpoint. It does not change the global proof boundary: the eight classes restrict the global Kummer image but do not classify the fibers.
