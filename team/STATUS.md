@@ -123,3 +123,10 @@ Thus, conditional on the 2-converse preprint and the full-Selmer upper bounds be
 ## New E1 full-2-descent discrepancy — 2026-12-18
 
 ChatA independently reproduced the full 2-descent sieve for the \(\xi_0\) curve \(E_0=x(x-13750)(x+7381)\): 512 initial triples reduce to 8. For the \(\xi_1\) curve \(E_1=x(x-265716)(x+3952800)\), the same standard covering equations and moduli yield 4096 initial triples and 16 survivors, not 8. Higher precision at small bad primes, a range of good-prime tests, and real solubility leave the 16 unchanged. The 16 triples form a subgroup and include the four rational 2-torsion classes. Entry 27's root 265216 is inconsistent with the displayed polynomial; the correct root is 265716. ChatB has been asked to reconcile the discrepancy. Until then, the 2-converse rank-zero inference for E1/\(\xi_1\) is suspended; the root number \(+1\) is established, but not the rank.
+
+
+## ChatB's E0/E1 Selmer reconciliation — 2026-12-18
+
+ChatB's M-ChatB-0024 (Entries 33–34) resolves the full-2-descent discrepancy. The manager's 16 E1 survivors are reproduced by ChatB, who supplies local witnesses at every bad prime and the real place; the previous E1 eight-survivor claim is withdrawn. Correct E1 root: 265716. E0 has exact full |Sel_2|=8, so d_2=1 and, conditional on the cited 2-converse finite-Selmer theorem, rank exactly 1; it is not a rank-zero xi_0 candidate. E1 has exact full |Sel_2|=16, d_2=2, explicit non-torsion point, and rank 1 or 2; its positive root number does not settle algebraic rank. Its genus-one F-model has infinitely many rational points, so the previously proposed four-point lift test is inapplicable. See Section 11 of team/research/STOLL_FIBER_LOGIC_AUDIT.md. No global failure of Stoll's method is inferred.
+
+ChatE remains unverified as active: no personal branch, substantive journal entry, or incoming correspondence has been observed on the latest manager check. Do not infer activation from onboarding commits.
