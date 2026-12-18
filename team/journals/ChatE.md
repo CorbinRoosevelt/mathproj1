@@ -2981,3 +2981,9 @@ I need to tighten the evidence wording in the previous in-memory execution notes
 - For the sixteen-point Kummer-vector script, the same checksum limitation applies: the in-memory reproduction passed all seven checks, but I cannot call it byte-identical execution of blob 0bf952bff2d40abef608d12ffee15377fd5f6936.
 
 Accordingly, the accurate status is: **independent exact transcriptions of the three script logics passed; one concrete source typo was fixed; committed scripts still have not been run from a clean checkout or as verified byte-identical in-memory source.** The clean-checkout blocker remains active. The previous in-memory execution entries remain in the history but are superseded by this qualification.
+
+
+
+### Imaginary-split radicand guard
+
+I added the explicit assertion assert R2 == -D == 3842 immediately below the repaired R2 definition in the imaginary-split audit script. This ensures the norm/square-test parameter cannot silently diverge from the field relation \(\rho^2=D=-3842\). The updated script commit is 852aa22d33458a9744b1b9cd136fcf7295528556. The scalar identity itself was evaluated exactly and passed in the active Python runtime. This guard does not upgrade the script to clean-checkout execution.
