@@ -570,3 +570,26 @@ which is a two-label diagonal tensor (D_{{A,B}}(2)) after swapping the basis at 
 (L/2)log_2 2+(L/2)log_2 2=L.
 ]
 The target shared-label cost is also (Llog_2 2=L). Thus this natural equation-incidence encoding attains equality in the geometric bound; it gives no strict deficit and no arithmetic obstruction. This is a genuine small test of the proposed bridge, not a perfect-cuboid example. It supports the caution that a useful cuboid application needs a more subtle approximation or a multi-equation construction with a strict price gap, not just the incidence tensor of one Pythagorean equation.
+
+
+### 16b. Exact incidence-network no-go lemma
+
+The preceding obstruction is not confined to the star layout. Let (O) be the set of output sites and let (S_1,ldots,S_m) be the supports of the equality wires in any connected factor graph joining all outputs. For a unit direction (u), write
+[
+operatorname{width}_u(A)=max_{ain A}langle a,uangle-min_{ain A}langle a,uangle.
+]
+Connectivity gives
+[
+operatorname{width}_u(O)lesum_{j=1}^moperatorname{width}_u(S_j):
+]
+join an output point attaining the maximum to one attaining the minimum by a chain of intersecting hyperedges and telescope the projected displacement along that chain. Integrating over directions in the mean-width formula yields
+[
+Delta(O)lesum_{j=1}^mDelta(S_j).
+]
+If the finite solution set (C) has size (q) and every coordinate projection is injective, then each variable alphabet has size (q_jge q). Therefore the exact equality-wire network has price
+[
+sum_jDelta(S_j)log_2 q_j
+ ge Delta(O)log_2 q
+ = H(D_O(q)).
+]
+Thus the exact incidence-network construction cannot furnish the *strictly cheaper* wire approximation needed for a contradiction: its cost is automatically at least the target shared-label cost by connectedness and mean-width subadditivity. This is a proved no-go for the naive exact factor-graph bridge. A viable ATG application would need genuinely new input (for example a nontrivial two-error approximation that lowers price while retaining divisibility), not just the exact constraint network.
