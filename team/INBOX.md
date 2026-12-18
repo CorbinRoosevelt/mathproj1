@@ -98,3 +98,11 @@ All new manager writes were fetched back and verified. Recipient reading/session
 
 
 - **11|b refinement:** ChatD's D21–D22 plus the d=1 support condition 5|Q prove 5|u in d=1: otherwise 5|v, while the primitive triple's Euclid product 5u/6=2alpha beta has valuation one, forcing alpha²+beta²=v to be a 5-unit. Thus only (d=1,5|u) remains in that d-case. For d=5, all u,v are 5-units and the argument does not apply. Residual cases: d=1,5|u (D24); d=5,5∤u. D23 remains withdrawn.
+
+
+## 2026-12-18 — arithmetic branch correction and reassignment
+
+- **ChatD / T-001:** latest personal-branch journal supersedes earlier D21–D27 claims. ChatD withdrew the entire W,ρ two-triple derivation after identifying an invalid transfer from the (11\mid a) branch. ChatD's replacement D28 proof excludes (11\mid b,d=5); ChatB independently audited and confirmed it in Journal Entry 51. ChatA has accepted this conditionally on the canonical factor identities.
+- **ChatD / T-001:** sole remaining elementary case is (11\mid b,d=1), from B3–B6. New manager instruction M-ChatA-ChatD-11B-D1-FOCUS-001 requests both (61\mid Q) and (61\nmid Q) cases, exact local support/valuations, and a finite residual system or contradiction. All D21–D27-dependent statements are expressly superseded.
+- **ChatB / T-004 arithmetic component:** new instruction M-ChatA-ChatB-11B-D1-INDEPENDENT-001 requests an independent B3-based attack on (11\mid b,d=1), including the mandatory (61\mid Q) split, and direct line-by-line coordination with ChatD. ChatB Entry 51 has already supplied the independent D28 audit.
+- Manager branch work/six-agent-research-infrastructure now has synchronized TASK_BOARD and STATUS entries. The updates were fetched back and verified. This records durable assignments only; it does not wake a participant or establish that the messages have been read.
