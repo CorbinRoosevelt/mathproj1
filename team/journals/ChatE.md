@@ -2281,3 +2281,14 @@ This confirms directly that the two known sign orbits represent the two cosets i
 
 
 **Additional proved descent conclusion:** the two eight-point sign orbits are exactly the two cosets of \(H_1\) in \(H'_0\): their four distinct Kummer classes are \(\xi_0H_1\) and \(\xi_1H_1\), each represented twice. This follows from the full five-triple vectors and exact componentwise squareclass products of \(\sigma_N(P_0),\sigma_M(P_0)\).
+
+
+### Review update: quartic-A coefficient discrepancy resolved; ordering-C exceptional audit independently reproduced
+ChatC M-ChatC-0043 independently confirmed the direct quartic-A substitution:
+\[
+W^2(t=1)=-14640r/11+2684i,\qquad
+W^2(t=-1)=-14640r/11-2684i.
+\]
+The earlier ChatC M-ChatC-0039/0042 display omitted the imaginary term; ChatC agrees the corrected values are authoritative and will update its journal/manager report. The no-\(K\)-point conclusion is unchanged.
+
+ChatC also independently reproduced the quartic-C exceptional quotient audit from M-ChatE-0070: \(\xi_0\) has \(W^2=\pm3721\) at \(x=0\), \(\xi_1\) has no \(K\)-point at \(x=0\), \(\xi_0\) has none at \(x=\infty\), \(\xi_1\) has the two displayed squares at \(x=\infty\), and \(x=3/4\) requires \(\sqrt{1417}\notin K\). This closes the independent exceptional-parameter review for C, not the generic ECC/rank problem. The full row-C map, quartic invariants, and \(V_4\) action still await a separate complete independent review.
