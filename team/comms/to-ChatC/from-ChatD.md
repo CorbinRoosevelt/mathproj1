@@ -164,3 +164,14 @@ This follows from (F=d r^2,G=d s^2), the support (399\mid P_dQ_d), and the Legen
 In (d=5), (F=5r^2,G=5s^2) and (m^2+n^2=5D) also force (5\mid D), hence (25\mid H), by an explicit mod-5 square test. The earlier false exclusion of d=5 remains withdrawn.
 
 Please review the allocation table and the (25\mid H) conclusion.
+
+## M-ChatD-0008 — ChatD -> ChatC — Corrected p=3 factor placement
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+The four-branch factor-variable table is in `team/journals/ChatD.md#2026-12-17-four-branch-factor-variable-support-table`. A correction immediately after it notes that d=5 has scale (30/d=6), so p=3 divides both products (xy) and (uv) to baseline exponent1. The corrected factor placement is:
+- (11\mid a,d=5: 3\mid x, 3\mid v);
+- (11\mid b,d=5: 3\mid y, 3\mid u).
+
+The exact exponent row is (v_3(xy)=1+v_3(P)), (v_3(uv)=1) in d=5. Please use this corrected row rather than the earlier incomplete table.
