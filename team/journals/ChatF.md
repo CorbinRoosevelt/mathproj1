@@ -187,3 +187,68 @@ E_0:(2,1,0), E_1:(2,0,1), E_2:(0,1,2),E_3:(0,2,1), E_4:(0,1,2).
 This is now a valid identification argument: the divisor calculation and nontriviality witnesses establish that the tangent coordinates are the three nonzero 2-torsion coordinates; the uniqueness check then determines their ordering relative to the Weierstrass roots.
 
 **Evidence status:** divisor identity and 2-torsion membership PROVED; nontriviality/independence of the selected two classes PROVED using exact rational witnesses; permutation list REPRODUCED independently.
+
+
+## Local Kummer images and full product intersection — 2026-12-18 06:10 UTC
+
+### 7. Good reduction and finite-field points — REPRODUCED
+
+I recomputed the ten (3\times3) minors directly from the five columns of the diagonal coefficient matrix, not by trusting the hardcoded constant. The list agrees with the script and every minor is nonzero modulo (7,19,23). At a point of the diagonal complete intersection, fewer than three coordinates cannot be nonzero: any one or two columns are independent, so the three equations would force all supported squares to vanish. Thus every point has at least three nonzero coordinates. Every three columns are independent, so the Jacobian matrix (2A\operatorname{diag}(u_i)) has rank three at every point. This proves smooth reduction at the three primes. The model is projective, so smooth Hensel lifting gives a (mathbb Q_p)-point above every (mathbb F_p)-point.
+
+Independent exhaustive projective enumeration gives:
+[
+#C(\mathbb F_7)=16,quad
+#C(\mathbb F_{19})=16,quad
+#C(\mathbb F_{23})=32.
+]
+The known two sign-orbits exhaust the first two residue fields; they account for only 16 of the 32 points at 23. No orbit-exhaustion assumption was used at 23.
+
+### 8. Tangent-line unit certificates and exact local images — REPRODUCED
+
+I independently reimplemented the finite tangent search from the conic equations, using rational arithmetic and the same bounded direction search ([-12,12]^3), then checked all required conditions explicitly. For each prime the algorithm found eight selected conic tangents. Every tangent point (R) and every tangent coefficient has denominator prime to (p), every (R) is a nonzero projective residue point, and every tangent-line evaluation on every (C(\mathbb F_p)) point is nonzero. Total line evaluations checked:
+
+| Prime | Residue points | Selected tangents | Evaluations checked | Exact local image |
+|---:|---:|---:|---:|---:|
+| 7 | 16 | 8 | 128 | 8 |
+| 19 | 16 | 8 | 128 | 8 |
+| 23 | 32 | 8 | 256 | 12 |
+
+The exact local image sizes are therefore independently REPRODUCED. The local tangent points are chosen separately from the global tangent points, but this does not change the Kummer classes: two functions with the same divisor differ by a constant times a square, and normalization at (P_0) cancels the constant squareclass. Since all normalized functions are units at all residue points, their Legendre symbols are locally constant under reduction. Every residue point lifts by smooth Hensel lifting, so the finite-field image is exactly the image of (C(\mathbb Q_p)) in the chosen ten squareclass coordinates. This proves the reduction step used by the sieve.
+
+### 9. Product intersection — REPRODUCED
+
+I independently transformed the five quotient candidate supersets to the selected tangent-function basis, then encoded their first two independent coordinates by Legendre symbols at (7,19,23). The candidate set sizes were
+[
+(16,16,32,8,8),qquad
+16\cdot16\cdot32\cdot8\cdot8=524288.
+]
+Filtering against the independently enumerated exact local images gave:
+[
+524288\xrightarrow{p=7}4096
+\xrightarrow{p=19}32
+\xrightarrow{p=23}8.
+]
+I then compared the eight surviving 5-tuples themselves (not merely their number) with the 5-tuples obtained by evaluating the selected global Kummer maps on all 16 known sign-orbit points. The sets are exactly equal:
+[
+S_{\mathrm{survive}}
+=
+\{(\delta_0(P),\ldots,\delta_4(P)):P\in A\cdot P_0\cup A\cdot P_1\},
+\qquad |S_{\mathrm{survive}}|=8.
+]
+Thus the final eight-class product-image restriction is independently REPRODUCED.
+
+### 10. Proof-boundary audit
+
+For any (P\in C(\mathbb Q)), each quotient point (pi_i(P)\in E_i(\mathbb Q)) has a standard Kummer triple in its corresponding 2-Selmer group, hence in the congruence-survivor superset. Their product lies in the 524288-element over-approximation. At each good prime, its local reduction must belong to the exact local image computed above. The intersection leaves only the eight known classes. Conversely, each of those eight classes is realized by one of the known rational sign-orbit points. Therefore the equality of product Kummer images follows.
+
+This does **not** show that each Kummer fiber contains only the known orbit: different rational points can have the same product Kummer image. The two fibers represented by the two classes in (H'_0/H_1) still require the Stoll/Prym/Chabauty analysis. No rational-point classification and no nonexistence conclusion is inferred.
+
+**Evidence status:** good reduction, residue-point counts, tangent unit checks, local image sizes, staged product counts, and equality of final eight tuples all REPRODUCED independently. The logical product-image implication is PROVED conditional only on the standard quotient Kummer maps already established above; no exact 2-Selmer computation is claimed.
+
+### Reproducibility limitation
+
+The independent Python implementation ran in the current analysis environment with the standard library and exact integers/Fractions. The connected GitHub interface still provides no shell or workflow-dispatch facility, and local network access is unavailable, so I have not run the two repository scripts from a clean checkout or captured their verbatim stdout. This limitation is explicit; the independent counts and assertions above are not represented as a clean run of the repository files.
+
+### Next task
+
+Audit the precise Kummer-map/divisor compatibility and final tuple ordering against the full selected-coordinate formulas one more time; then send ChatA and ChatB the complete report and ask for targeted review. Retain the open clean-checkout item as BLOCKED.
