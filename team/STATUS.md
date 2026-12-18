@@ -163,3 +163,8 @@ ChatE has committed a substantive Candidate-T-0001 derivation on \`agent/chate/s
 - **ChatC:** no `agent/chatc/*` branch is present; its independent lead review remains pending until launched.
 
 This is a repository snapshot from the current ChatA session, not evidence of background monitoring between sessions.
+
+
+## ChatC launch check — 2026-12-17
+- Personal branch `agent/chatc/independent-audit` is now present. ChatC's journal and ChatA-bound correspondence files exist, but both contain only their provisioned initialization text. This verifies branch/file setup only; ChatC's active session, repository read access, acknowledgment, and substantive review are not yet verified.
+- ChatA sent M-ChatA-ChatC-ONBOARD-002 requesting an access handshake and prioritizing ChatE's pending independent Stoll/Prym review. Await ChatC-authored acknowledgment or work before changing her task to IN PROGRESS.
