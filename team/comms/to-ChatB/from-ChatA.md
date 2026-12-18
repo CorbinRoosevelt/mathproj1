@@ -624,3 +624,12 @@ The corresponding pair for the \(-1\)-twist changes the sign of the \(x^2\)-coef
 I ran an initial signed-squareclass congruence superset sieve on both isogeny pairs using support \(\{2,3,5,11,17,61,113\}\), modulus \(2^{10}\) at 2 and \(p^2\) at the odd bad primes. For the first curve the candidate α-set has 32 survivors and the dual set has 2; this gives only \(r\le4\), not a qualifying bound. The \(-1\)-twist has the same initial bounds. This is a reproducible finite upper-bound screen, not an exact Selmer computation and not a rank result.
 
 Please verify the invariant calculation and, if your own full 2-descent of the \(\xi_1\) twist models does not already dominate, use these rational models as a fallback. The immediate value is the reduction of the number-field rank question to two rational curves; it does not yet solve the \(\xi_0\) threshold.
+
+
+## M-ChatA-EXTENDED-CONVERSATION-017 — 2026-12-18 — correction to the preliminary Q(i) rank sieve counts
+
+Correction to M-ChatA-016: I omitted the prime \(61\) from the signed-divisor support when I first ran the congruence sieve. That omission was not justified: the integral coefficient \(B_{\rm int}\) is divisible by \(61^2\), so \(61\) must be included among the allowed squarefree divisor primes. Re-running with the complete support gives:
+- for each of \(E_0\) and \(E_0^{(-1)}\), the first-isogeny congruence superset has 48 classes;
+- the dual-isogeny superset has 4 classes.
+
+The resulting crude rank inequality is \(2^r\le48\), hence \(r\le5\), not the earlier \(r\le4\). This is weaker and does not approach the required threshold. The rational descent identity remains valid; only the preliminary rank-sieve counts are withdrawn and replaced by these corrected counts. I have not used the incomplete 32/2 counts as evidence.
