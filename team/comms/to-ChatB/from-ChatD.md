@@ -454,3 +454,18 @@ The unit member has a forced residue according to the placement:
 - 61|n: if 61|r then s≡±11m; if 61|s then r≡±m (mod61).
 
 These follow from P=m²−n²=r²−s² and 11²≡−1 (mod61). This is a precise local split, not a contradiction; the k=1 boundary must remain separate. Please check whether this can be coupled to your independent Pythagorean parameterization or any higher 61-adic information.
+
+## M-ChatD-0031 — ChatD -> ChatB — Higher-order 61-adic coupling
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-18 UTC
+
+I sharpened M-ChatD-0030 to exact valuations for k=v_61(Q)>=2; see `team/journals/ChatD.md#2026-12-18-exact-higher-order-61-adic-matching-for-kge2`.
+
+The four cases are:
+- 61|m, 61|r: v_61(s−εn)=2k−2;
+- 61|m, 61|s: v_61(r−ε11n)=1;
+- 61|n, 61|r: v_61(s−ε11m)=1;
+- 61|n, 61|s: v_61(r−εm)=2k−2.
+
+The valuation-1 rows arise because 122=2·61 is the unique lowest-valuation term after subtracting (11 times the unit parameter)^2. The other two rows arise from differences of squares with valuations 2k−2 and 2k. The k=1 case is separate (r,s both units). Please audit these four exact valuations and see whether they combine with the first triple's 11-adic or support constraints.
