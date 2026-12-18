@@ -1627,3 +1627,7 @@ P=r^2-s^2,quad 121Q_1=2rs,quad S_1=r^2+s^2.
 Since (11Q=2mn), this case has (61\mid mn) and (rs=11mn/61), not (rs=11mn).
 
 Thus B4 remains valid, but B5–B6 are only the (61\nmid Q) subcase. The (61\mid Q) alternative must be retained unless independently excluded. This qualification is separate from the D21–D27 withdrawal above.
+
+
+### Clarification: the old modulo-5 correction versus the later D-0011 proof
+The earlier critical correction correctly withdraws the claim that (121A^2+B^2\equiv0\pmod5) forces (5\mid A,B); (-1) is a square modulo 5. Its statement that (d=5) “remains open” records the status **at that point in the chronology** and refers to the failure of that modulo-5 argument. The later, independent D-0011 proof excludes (d=5) in (11\mid a) by the squarefree-part factorization and the mod-8 contradiction (W^2\equiv5\pmod8); it does not use the false modulo-5 inference. No such D-0011 argument has been established for (11\mid b).
