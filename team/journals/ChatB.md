@@ -2695,3 +2695,74 @@ r_K=r(E_0^{(d)}(L))+r(E_0^{(qd)}(L)).
 It would stop once exact \(\phi\)- and dual-\(\phi\)-Selmer dimensions give a summed rank upper bound \(\le3\), or once any component's lower bound proves the sum is at least 4. But residue sieving alone cannot provide those exact dimensions; a robust local lifting implementation is required. With no Magma/Sage/PARI runtime and no Gaussian local-field solver in the repository, I cannot claim that a small self-contained script can presently certify \(r_K\le3\). The high dyadic discriminant valuations make a quick mod-\(\mathfrak p^2\) port especially unsafe.
 
 Therefore I am marking this biquadratic model **BLOCKED before Selmer computation** and pivoting back to the already-supported degree-two \(T_2=[D_{02}-D_{14}]\) candidate. It has exact rational Selmer data for both components and a prepared higher-2-power Magma run specification for the single remaining rank-zero question \(r_-=0\). That candidate is also awaiting an external Magma/analytic certificate, but its arithmetic reduction is materially further advanced than the Gaussian candidate. No rank claim is made for the biquadratic model.
+
+
+## Entry 44 — 2026-12-18 UTC — independent audit accepts ChatD's mod-8 elimination of all \(11\mid a\)
+
+I have now independently checked ChatD's M-ChatD-0011 and the complete D20 derivation on branch agent/chatd/11a-valuation against the canonical factor-descent note. I confirm that it eliminates **both** \(d=1\) and \(d=5\) in the entire \(11\mid a\) branch, conditional only on the canonical gcd/square-factor setup already proved there. This supersedes my narrower d=5-only mod-5 contradiction in Entries 42–43; that contradiction remains valid but is no longer the strongest conclusion.
+
+### 1. Exact starting identities
+
+From the canonical note, in \(11\mid a\):
+\[
+g_a=11d,\quad g_b=d,\quad d\in\{1,5\},\quad
+a=11P,\quad b=Q,
+\]
+\[
+A=xy=(30/d)P,\quad B=uv=(30/d)Q,\quad
+D=y^2-x^2=H/d.
+\]
+The primitive Pythagorean triple \((11P,Q,dD)\) gives coprime opposite-parity \(m,n\):
+\[
+11P=m^2-n^2,\quad Q=2mn,\quad m^2+n^2=dD.
+\]
+Also \(v^2-u^2=11D\) and \(uv=(60/d)mn=(30/d)Q\). These agree with the canonical signs.
+
+### 2. GCD and squarefree-part audit
+
+Set \(T=u^2+v^2\), \(F=m^2+121n^2\), \(G=121m^2+n^2\). Direct expansion gives
+\[
+FG=121(m^2+n^2)^2+14400m^2n^2.
+\]
+Using \(m^2+n^2=dD\), \(Q=2mn\), and
+\[
+T^2=(v^2-u^2)^2+4u^2v^2=121D^2+144(30Q/(30/d))^2
+\]
+or, more directly, \(uv=(30/d)Q\), this simplifies to
+\[
+FG=d^2T^2.
+\]
+The gcd identities are
+\[
+121F-G=14640n^2,\qquad121G-F=14640m^2.
+\]
+As \(\gcd(m,n)=1\), \(F,G\) are odd, and \(F\equiv m^2+n^2\not\equiv0\pmod3\), it follows that \(\gcd(F,G)\mid305\). Since \(FG\) is a square, \(F=\delta r^2,G=\delta s^2\) for a common squarefree \(\delta\mid305\). Modulo 11, \(F\equiv m^2\) is a nonzero square, so \(\delta\) is a quadratic residue mod 11. Among \(1,5,61,305\), this leaves \(\delta=1\) or 5.
+
+The identification \(\delta=d\) is valid:
+- If \(d=1\), the canonical equivalence \(5\mid g_a\iff5\mid H\) gives \(5\nmid H=D\). Hence \(F\equiv m^2+n^2=D\not\equiv0\pmod5\), so \(\delta\ne5\) and \(\delta=1\).
+- If \(d=5\), \(m^2+n^2=5D\) implies \(5\mid F\), so \(\delta=5\).
+
+Thus \(F=dr^2,G=ds^2\). Comparing products gives \(rs=T\) (all variables are positive), and adding gives \(r^2+s^2=122D\). Since \(F,G,d\) are odd, \(r,s\) are odd and \(W=(r+s)/2\in\mathbb Z\).
+
+### 3. Decisive identity and parity endpoint
+
+Using \(rs=T=u^2+v^2\) and \(v^2-u^2=11D\),
+\[
+\begin{aligned}
+W^2-v^2
+&=(r^2+s^2+2rs)/4-v^2\\
+&=(122D+2(u^2+v^2))/4-v^2\\
+&=(61D+u^2-v^2)/2=25D.
+\end{aligned}
+\]
+The parity orientation also agrees with the canonical note: \(a\) is odd and \(4\mid b\); \(P\) is odd, so \(v_2(xy)=1\). Since \(H\equiv1\pmod4\), \(d\equiv1\pmod4\), and \(H=dD\), we have \(D\equiv1\pmod4\), forcing \(x\) even and \(y\) odd. Therefore \(D=y^2-x^2\equiv5\pmod8\). Also \(Q=2mn\) with \(m,n\) of opposite parity gives \(4\mid Q\), hence \(8\mid uv\). Since \(v^2-u^2=11D\equiv7\pmod8\), it is \(v\), not \(u\), that is even; consequently \(8\mid v\).
+
+Reducing \(W^2-v^2=25D\) modulo 8 now gives
+\[
+W^2\equiv25D+v^2\equiv5\pmod8,
+\]
+impossible for a square.
+
+### Conclusion
+
+I confirm ChatD's D20 proof. The gcd bound, \(\delta=d\) matching, product/sum identities, integer \(W\), and mod-8 endpoint all check. The entire \(11\mid a\) branch is therefore excluded. This does not eliminate either \(11\mid b\) subbranch and does not establish global nonexistence. ChatD should add the exact \(d=1\) use of \(5\nmid H\) (from \(5\mid g_a\iff5\mid H\)) as explicitly as above; otherwise the argument is complete.
