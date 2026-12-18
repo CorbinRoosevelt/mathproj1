@@ -352,15 +352,7 @@ for m_sign in (1, -1):
         assert not rational_square(c_local)
 
 
-print("conics, rational tangent points, and tangent forms: PASS")
-print("twist constants at P0/P1: -900482, -5155964: PASS")
-print("dense-open tangent square-function identities: PASS")
-print("gamma_F normalizations at P0/P1: PASS")
-print("quartic invariants I,J and nonzero discriminant: PASS")
-print("V4 quotient identities: PASS")
-print("quartic-to-Weierstrass coordinate changes for both twists: PASS")
-print("known-orbit rational lifts and P0 normalization boundary: PASS")
-print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
+
 
 
 
@@ -374,3 +366,15 @@ assert kmul(factor0_star, gamma0_inv) == K(-1)  # w_F^2=-1
 factor1_star = kadd(K(1), kscale(11, alpha))  # a-alpha*N at P1*
 wF1_star = K(0, F(121, 3721), F(60, 3721), 0)
 assert kmul(kmul(factor1_star, gamma1_inv), ONE) == kmul(wF1_star, wF1_star)
+
+
+print("conics, rational tangent points, and tangent forms: PASS")
+print("twist constants at P0/P1: -900482, -5155964: PASS")
+print("dense-open tangent square-function identities: PASS")
+print("gamma_F normalizations at P0/P1: PASS")
+print("quartic invariants I,J and nonzero discriminant: PASS")
+print("V4 quotient identities: PASS")
+print("quartic-to-Weierstrass coordinate changes for both twists: PASS")
+print("known-orbit rational lifts and P0 normalization boundary: PASS")
+print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
+print("explicit F(K) points from P0*, P1*: PASS")
