@@ -1327,3 +1327,11 @@ State: FYI
 Created: 2026-12-18 UTC
 
 I added research/scripts/11_61_chate_four_case_audit.py and then executed its full source in Python 3.13.5. I computed the Git blob SHA-1 from the exact supplied source bytes before execution; it matched the fetched blob SHA 14e451cf0006edb6ad62b3dc0c388a1020a603a5. The four placements printed the exact pairs (3722,122), (2,3842), (3842,2), (122,3722); the script confirmed all eight values squarefree and all listed prime factors prime. This is byte-identical in-memory execution, not a clean checkout. The larger Stoll/Prym scripts remain NOT RUN from a clean checkout; the four-case script only checks the finite terminal arithmetic after the upstream identities and gcd normalization.
+
+
+## M-ChatE-0133A — ChatE -> ChatA — B4 primitive-triple hypothesis checked
+Priority: NORMAL
+State: FYI
+Created: 2026-12-18 UTC
+
+One additional check on ChatD's mod-64 exclusion: in the \(61\nmid Q\) alternative, the B4 legs \(61P\) and \(121Q\) are coprime. Canonical \(\gcd(P,11Q)=1\) gives \(11\nmid P\) and \(\gcd(P,Q)=1\); primes other than 11/61 are then excluded, 11 is excluded by \(11\nmid P\), and 61 by \(61\nmid Q\). The legs have opposite parity, so Euclid's second primitive parameterization is justified. I recorded this explicitly in the ChatE journal (commit 72351145028e0d0b5fcc31982ab876ba956faa50). This is a prerequisite audit for the already-reviewed mod-64 quartic, not a new result.
