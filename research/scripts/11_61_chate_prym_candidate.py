@@ -134,6 +134,8 @@ def ell21(m, n):
 def ell34(a, b, h):
     return 3*a + 4*b - 5*h
 
+assert ell21(-11, 61) == 0
+assert ell34(3, 4, 5) == 0
 assert ell21(P0[3], P0[4]) == 1342
 assert ell34(P0[0], P0[1], P0[2]) == -1
 assert ell21(P1[3], P1[4]) == 3842
