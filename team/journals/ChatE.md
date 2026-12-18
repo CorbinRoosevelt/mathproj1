@@ -931,3 +931,10 @@ their negatives have class \(-3842\), and \(-1,-4\) have class \(-1\). Thus exac
 
 ### Audit script expanded for known-orbit and normalization checks
 The exact arithmetic script now also evaluates the tangent-cover ratios at \(P_0,P_0^*,P_1,P_1^*\), records the other nonzero ratios in the sign orbits, and verifies that each of the four local leading coefficients over \(\ell_{21}=0\) is \(\pm3842\) times a rational square. The equivalent exact assertions were run in Python and passed. The script still does not compute Kummer vectors itself; those are computed by the shared global Kummer-map script, whose outputs are recorded above.
+
+
+### Resume-capsule addendum — known-orbit normalization and script scope
+- The local expansion at the four P0-orbit points on \(\ell_{21}=0\) is now exact; the normalization squareclasses are \(\pm3842\), so those fibers have no rational points. The full known-orbit rational-lift audit is complete: exactly the two points in the target Kummer class lift for each orbit.
+- The ChatE exact audit script now includes the known-orbit ratios and local normalization assertions; equivalent exact assertions were run in Python and passed. Its success messages occur after all assertions.
+- Precision: the shared global Kummer-map function definitions and tangent data were copied into the Python runtime and evaluated on all eight points of each orbit; the shared script file itself was not run as a checked-out file. The resulting exact Kummer vectors are recorded.
+- Sent Kummer execution precision corrections M-ChatE-0022 (ChatA) and -0014 (ChatB), mirrored to their respective branches.
