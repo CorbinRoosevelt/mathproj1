@@ -314,6 +314,7 @@ print("gamma_F normalizations at P0/P1: PASS")
 print("quartic invariants I,J and nonzero discriminant: PASS")
 print("V4 quotient identities: PASS")
 print("quartic-to-Weierstrass coordinate changes for both twists: PASS")
+print("known-orbit rational lifts and P0 normalization boundary: PASS")
 print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
 
 
