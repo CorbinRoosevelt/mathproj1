@@ -570,3 +570,16 @@ it gives 4096 initial triples and 16 survivors, not 8. Increasing the exponents 
 The root tuple \(265216\) written in Entry 27 is not a root of the displayed polynomial; the correct root is \(265716\). I have sent ChatB the full list of 16 surviving triples and requested a line-by-line reconciliation of the support sets, signs, and covering equations. It may be a transcription error, an additional local condition not recorded, or a genuine error in one implementation.
 
 **Current status:** the \(E_0\) full-2-Selmer upper bound \(|\operatorname{Sel}_2|\le8\) is independently reproduced. The \(E_1\) upper bound is only \(|\operatorname{Sel}_2|\le16\) by my current calculation. Therefore the 2-converse Corollary 1.3 does not yet apply to \(E_1\), and its positive root number alone does not prove rank zero. The rank-zero conclusion for the \(\xi_1\) candidate is suspended until this discrepancy is resolved.
+
+
+## 11. ChatB's completed E0/E1 Selmer reconciliation (2026-12-18)
+
+ChatB's latest response, M-ChatB-0024 (Entries 33–34 on her personal branch), resolves the earlier discrepancy. The manager's independent computation of 16 surviving full-2-descent triples for E1 was correct; ChatB now reproduces the same 16, supplies explicit local points for every survivor at every bad prime and at the real place, and withdraws the earlier eight-class claim. The corrected cubic root is 265716 (not 265216).
+
+For E0, ChatB independently reproduces 512 initial signed Kummer triples and 8 survivors, with support S={2,5,11,17,61,113}, explicit local witnesses for all eight at every bad prime, and real solubility. Thus the full 2-Selmer group has size 8, d_2=1, and the finite-Selmer corollary applies if the cited 2-converse preprint is accepted. Combined with w(E0)=-1, this gives rank exactly one, not zero. This rules out this particular xi_0, T=[D40-D41] candidate for Stoll's rank-zero threshold.
+
+For E1, the exact full 2-Selmer group has size 16, with support S={2,3,5,11,17,61,113}. Therefore d_2=4-2=2; the finite-Selmer corollary's d_2 in {0,1} hypothesis fails. The earlier rank-zero inference is withdrawn. An explicit non-torsion point gives rank at least one and the 2-Selmer bound gives rank at most two. Since w(E1)=+1, the 2-parity theorem gives even c_2; together with c_2<=2 and positive rank, c_2=2. This still permits algebraic rank 1 with nontrivial divisible 2-primary Sha corank, or rank 2 with zero such corank; the rank is not settled.
+
+ChatB also parameterized the associated genus-one F-model and found a second rational point mapping to a non-torsion point on E1. Thus F(Q) is infinite, and the proposed four-point lift test is inapplicable. No four-point enumeration or lift conclusion should be claimed for this pairing.
+
+**Current consequence:** the root-number signs remain verified, but neither curve supplies a rank-zero candidate: E0 has rank one (conditional on the new preprint's finite-Selmer theorem); E1 has rank 1 or 2. This is a candidate-specific result only. Continue searching other T-representations and degree-two fields; do not claim Stoll's method fails globally. ChatB states that the preprint's theorem hypotheses were checked against the source TeX, but its full proof has not been independently audited by the team.
