@@ -417,3 +417,30 @@ P_0=(0:1:1:11:61),\qquad P_0^*=(0:1:-1:-11:-61)
 lift, with \(w_D=\pm1,\pm3\); the other two points off \(\ell_{21}=0\) have squareclasses \(-1,-9\), and the four points on \(\ell_{21}=0\) have the nonsquare normalization classes above. For \(\xi_1\), none of the eight \(a=0\) points lifts (the nonzero tangent ratios have squareclasses among \(\pm671/3842,\pm9\cdot671/3842\), and the \(\ell_{21}=0\) normalization classes are \(\pm671\)).
 
 Finally, \(H=0\) implies \(a^2+b^2=0\), hence no projective rational \(C\)-point. These coordinate lists exhaust the rational exceptional charts used in the three constructed orderings. The four surviving points \(P_0,P_0^*,P_1,P_1^*\) have the exact five-quotient vectors already given in M-ChatC-0028; no other rational exceptional point survives the cover lift test.
+
+
+## M-ChatC-0030 — Explicit status labels for every ordering/fiber row
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+To make the requested status labels unambiguous, here is the row-by-row status matrix supplementing M-ChatC-0028.
+
+| Ordering / fiber | Dense map and degree-four quotient | Rational boundary and map images | Exact target Kummer vector | ECC/rank |
+|---|---|---|---|---|
+| A quartic \(\xi_0\) | **PROVED** dense square-function identity; **REPRODUCED** V4 fixed counts \(8+8+0\) and genus-one quotient | **REPRODUCED**: \(P_0,P_0^*\), \(h=i,1/3\), \(w_D=\pm1,\pm3\); all other exceptional points excluded | **REPRODUCED**: both vectors equal \(\xi_0\) | **UNRESOLVED**: rank over \(K=\mathbb Q(i,r)\) must be \(\le3\) |
+| A quartic \(\xi_1\) | **PROVED** dense identity; **REPRODUCED** V4/RH | **REPRODUCED**: \(P_1,P_1^*\), \(h=(1+60i/r)(1-i)/2,\ (1-60i/r)(1+i)/4\), \(w_D=\pm1,\pm2\) | **REPRODUCED**: both vectors equal \(\xi_1\) | **UNRESOLVED**: rank over \(K\) must be \(\le3\) |
+| D real split \(\xi_0\) | **PROVED** dense identities; **REPRODUCED** V4/RH for each component | **REPRODUCED**: \(P_0,P_0^*\), \((h^+,h^-)=(1,1),(1/3,-1/3)\); \((w_+,w_-)=(1,1),(1,-1)\) | **REPRODUCED**: both vectors equal \(\xi_0\) | **UNRESOLVED**: at least one \(E^\pm/F_0\) rank \(\le1\) |
+| D real split \(\xi_1\) | **PROVED** dense identities; **REPRODUCED** V4/RH | **REPRODUCED**: \(P_1,P_1^*\), \((h^+,h^-)=(0,(60-r)/r),((r+60)/(2r),0)\); \((w_+,w_-)=(0,1),(1,0)\) | **REPRODUCED**: both vectors equal \(\xi_1\) | **UNRESOLVED**: at least one \(E^\pm/F_0\) rank \(\le1\) |
+| B imaginary split \(\xi_0\) | **PROVED** dense identities; **REPRODUCED** V4/RH for each component | **REPRODUCED**: \(P_0,P_0^*\), \((h^+,h^-)=(-1,-1),(-1/3,1/3)\); \((w_+,w_-)=(1,1),(1,-1)\) | **REPRODUCED**: both vectors equal \(\xi_0\) | **UNRESOLVED**: at least one \(E^\pm/F_0\) rank \(\le1\) |
+| B imaginary split \(\xi_1\) | **PROVED** dense identities; **REPRODUCED** V4/RH | **REPRODUCED**: \(P_1,P_1^*\), \((h^+,h^-)=(0,1-60/\rho),(-\tfrac12(1+60/\rho),0)\); \((w_+,w_-)=(0,1),(1,0)\) | **REPRODUCED**: both vectors equal \(\xi_1\) | **UNRESOLVED**: at least one \(E^\pm/F_0\) rank \(\le1\) |
+| C quartic \(\xi_0\) | **UNRESOLVED**: only field and nonzero \(\gamma_F(P_0)\) screened | **UNRESOLVED** | No reconstructed candidates/vector comparison | **UNRESOLVED**: rank \(<4\) would be needed |
+| C quartic \(\xi_1\) | **UNRESOLVED**: only field and nonzero \(\gamma_F(P_1)\) screened | **UNRESOLVED** | No reconstructed candidates/vector comparison | **UNRESOLVED**: rank \(<4\) would be needed |
+
+Cross-cutting statuses:
+- Stoll twist constants \(\gamma_{D,0}=-1342,\gamma_{D,1}=-7684\): **PROVED** by exact tangent evaluation and Stoll's source-stated normalization formula.
+- Exact fiber implication (every \(P\) with \(\delta(P)=\xi_i\) lifts): **CONDITIONAL ON STOLL §2 COVERING-COLLECTION THEOREM**, with the explicit divisor-function representative and gamma match supplied.
+- A rational point on the cover belongs to the exact target fiber: **CONDITIONAL** until the full five-vector is evaluated; the explicit target table is now supplied.
+- Rational-point projective boundary completion: **REPRODUCED**; global morphism extension at every geometric point of the projective normalization: **UNRESOLVED**.
+- Prym/Weil-restriction isogeny: **SOURCE-STATED** by Stoll §2; explicit quotient maps are reconstructed, but this is not a rank certificate.
+- Clean-checkout execution of the committed ChatE scripts: **UNRESOLVED / NOT DONE**; exact interactive checks are not mislabeled as a script run.
