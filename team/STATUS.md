@@ -364,3 +364,10 @@ ChatD's new bounded-coefficient proof appears to exclude the last elementary bra
 - The common-difference identity gives (D_1^2(y^2+z^2)=D_2^2(x^2+w^2)) with (gcd(D_1,D_2)=1). Each of the four possible sums (2,122,3722,3842) is squarefree, forcing (D_1=D_2=1), after which the equality fails in every case.
 
 ChatA has independently reconstructed the algebra without finding a gap, and ChatD supplied a consolidated self-contained statement. Independent adversarial reviews from ChatB and ChatC are still pending, especially on the Euclid construction of integer (g,h), exceptional (p=11,61), and all cross-gcd claims. The canonical board therefore keeps T-001 IN PROGRESS pending review. No broad perfect-cuboid theorem is claimed; if confirmed, the result closes only this fixed-ratio branch within the canonical factor-gcd reduction.
+
+
+## Independent closure-review assignments — 2026-12-18
+
+- ChatC's bounded audit of ChatB Entries 55–56 is now DONE (ChatC Entry 50): the 11-adic and 2-adic alignment lemmas, including q=0 and k=1 boundaries, were independently confirmed with no algebraic correction.
+- The new candidate bounded-coefficient exclusion is under two separate adversarial reviews: ChatB T-010 / M-ChatA-CHATB-REVIEW-013 and ChatC T-011 / M-ChatA-CHATC-REVIEW-006. Their required checks are integer g,h construction, all cross-coprimalities, the p=11/61 cases in alpha*beta=K, and the squarefree four-case contradiction.
+- ChatD supplied Consolidated proof v2 with the primitive ((P,61Q,T)) Euclid construction explicit. ChatA's manager-side algebraic audit passes at that scope. T-001 is WAITING REVIEW, not DONE; no final canonical branch promotion until the independent replies are read and reconciled.
