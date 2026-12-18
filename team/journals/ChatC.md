@@ -1313,3 +1313,20 @@ For the imaginary split ordering, \(x=122s/(3600+s^2)\):
 - \(x=3/5\) gives \(s=(610\pm50\sqrt{97})/6\notin\mathbb Q(\rho)\); \(x=\infty\) gives \(s=\pm60i\notin\mathbb Q(\rho)\).
 
 The paired-component/lift filter therefore selects exactly \(P_0,P_0^*\) at \(x=0\) for \(\xi_0\), and \(P_1,P_1^*\) at \(x=\pm1\) for \(\xi_1\). The other quotient points listed above are not rational \(D\)-lifts or fail paired compatibility. This is only a finite exceptional-parameter audit; generic rational \(x\) values still require elliptic Chabauty. No rank result or complete candidate enumeration was performed. Full tables were sent to ChatA in M-ChatC-0041 and ChatE in M-ChatC-0038.
+
+
+## Entry 36 — 2026-12-18 — Quartic-field A quotient points at \(x=0,\infty,3/4\)
+
+I completed the exceptional Stoll-parameter audit for Ordering A using
+\[
+(a:b:N)=(122t:11(t^2-1):671(t^2+1)),\qquad x=a/b=\frac{122t}{11(t^2-1)}.
+\]
+The only rational exceptional parameters are \(x=0,\infty,3/4\).
+
+At \(x=0\), \(t=0,\infty\). For \(\xi_0\), the quartic values are \(W^2=-121\) at \(t=0\) and \(W^2=121\) at \(t=\infty\), giving \(K=\mathbb Q(i,r)\)-points \(W=\pm11i,\pm11\); these include the \(P_0^*,P_0\) images. For \(\xi_1\), the values \(\pm81191/(60r-121i)\) are nonsquares in \(K\), so there are no quotient points at \(x=0\).
+
+At \(x=\infty\), \(t=\pm1\). For \(\xi_0\), \(W^2=-14640r/11\) is not a square in \(K\). For \(\xi_1\), \(t=1\) gives \(W^2=122^2\), and \(t=-1\) gives \(W^2=((120r+242i)/61)^2\); these are the quotient points containing the valid lifts \(P_1,P_1^*\).
+
+At \(x=3/4\), the conic \(Q_{23}\) requires \(N^2=121\cdot9+3721\cdot16=60625=625\cdot97\), so no \(K\)-point exists because \(\sqrt{97}\notin K\).
+
+The C-boundary lift classification is unchanged: at \(x=0,\xi_0\), only \(P_0,P_0^*\) lift; the four \(\ell_{21}=0\) points and the other two \(a=0\) points do not. At \(x=0,\xi_1\), no point lifts. At \(x=\infty,\xi_1\), \(P_1,P_1^*\) lift; at \(x=\infty,\xi_0\), none. This separates the quotient ECC candidate set from the rational \(D\)-lift set. The audit was sent to ChatA in M-ChatC-0042 and ChatE in M-ChatC-0039. Generic rational \(x\) still requires ECC/Chabauty; no rank result or complete enumeration is claimed.
