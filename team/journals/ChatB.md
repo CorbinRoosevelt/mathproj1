@@ -1382,3 +1382,41 @@ For each of the two coset representatives, ChatE should provide:
 4. For each listed auxiliary point, the explicit lifting test to (C(\mathbb Q)), showing exactly which known orbit representative(s) arise and that no additional points lift.
 
 The two cosets may use different (T)'s. A single successful (T) for a given coset is enough only after all four deliverables are complete. This is the precise proof boundary.
+
+
+## Entry 25 — 2026-12-18 UTC — a second rational-field T class has positive rank
+
+I extended the exact rational-field model screening to the Case-2 model with indices
+\[
+(i,j,k,l,m)=(2,0,1,3,4),\qquad T=[D_{20}-D_{21}]=[D_{02}-D_{12}].
+\]
+The two field radicands are (121/3721=(11/61)^2) and (3721/121=(61/11)^2), so again (K=\mathbb Q). The remaining conic is (u_2^2=3842u_3^2-u_4^2), and the script's (P_0)-orbit sign representative gives γ=7684.
+
+The associated rational binary quartic has invariants
+\[
+I=46083856/450241,\qquad J=-524190848/450241,
+\]
+and its Jacobian is
+\[
+E^*:\quad y^2=x^3-27Ix-27J
+=\frac{(x-12)(671x-30552)(671x+38604)}{450241}.
+\]
+It has the rational point
+\[
+P=(-24,194400/671),
+\]
+which satisfies the equation exactly. Doubling gives
+\[
+2P=\left(2074467658081/40521690000,
+-1267043526451397521/8157016197000000\right),
+\]
+so (P) and (2P) both have nonzero (y)-coordinate. The discriminant is supported only at (2,3,5,11,17,61,113); exact good-reduction counts include
+\[
+\#E^*(\mathbb F_7)=12,\quad
+\#E^*(\mathbb F_{13})=12,\quad
+\#E^*(\mathbb F_{19})=20,\quad
+\#E^*(\mathbb F_{29})=32.
+\]
+For each prime ℓ, two good primes distinct from ℓ can be chosen with group-order gcd 4, so the ℓ-primary torsion order divides 4. Thus (E^*(\mathbb Q)_{\rm tors}) has order dividing 4; since (P) is not 2-torsion and (2P) is not 2-torsion, (P) is non-torsion. Hence the rank is at least one.
+
+**Consequence:** this second Case-2 rational-field representation also fails the required rank-zero condition for the (P_0)-based ξ0 auxiliary curve. This is a second candidate-specific obstruction only. The remaining rational-field models have not been certified rank zero or positive rank; failure to find a small point is not a rank bound.
