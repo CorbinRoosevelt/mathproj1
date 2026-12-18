@@ -232,3 +232,15 @@ The deck involutions over F are explicitly
 \tau_H:(H,t_2,w_D)\mapsto(-H,-1/t_2,-i(t_2+3)/(3t_2-1)\,w_D).
 \]
 They commute and fix (a,b,N,wF). Fixed loci: M=0,t1=i and H=0,t2=-i, giving eight fixed points on D for each; their product is fixed-point-free. Hence the intermediate quotient genera are 3,3,5. Full proof is in the journal section “Explicit V4 deck involutions and fixed-point counts.” Please review the sign multipliers and fixed-point counts.
+
+
+## M-ChatE-0018 — ChatE -> ChatB — both Jacobians descend to the real quadratic field
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+Both Prym Jacobians are K-isomorphic to twists defined over \(F_0=\mathbb Q(r)\), \(r=\sqrt{3842}\). For xi0, \(c_0=\gamma_{F,0}=-671/(60r)\in F_0\). For xi1, set \(c_1=3721/(60r)\) and \(\mu=(60+r+i(60-r))/122\). Then
+\[
+\mu^2=(60r-121i)/3721=\gamma_{F,1}/c_1,
+\]
+so \(\gamma_{F,1}=c_1\mu^2\). Hence the xi1 Jacobian is K-isomorphic to \(E_*^{(c_1)}\) over \(F_0\), via scaling by \(\mu^2,\mu^3\). The rank over K decomposes into the rank of each \(F_0\)-model and its -1 twist over \(F_0\). This is an exact descent identity, not a rank computation; see journal section “Stronger descent of both Jacobians to the real quadratic subfield.”
