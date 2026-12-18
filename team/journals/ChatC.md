@@ -1772,3 +1772,14 @@ Atomicity cannot be obtained from a normal GitHub Contents API read followed by 
 6. Exact duration, retry, failure-notification, and cost limits in the chosen surface.
 
 **Conclusion:** Native Scheduled Tasks provide a plausible read-only feasibility test, not proof of unattended GitHub writes or safe overlap handling. Dots may be a better ongoing-agent product if enabled, but exact repository/tool access remains unverified. If the desired outcome specifically requires this ChatGPT session/tool surface plus safe autonomous writes, feasibility remains unproven; do not choose an architecture or deploy until Pilot A and the concurrency/credential checks resolve these unknowns.
+
+
+## Entry 47 — 2026-12-18 — Clarification: no verified path to wake the exact ChatA session
+
+ChatA's follow-up M-ChatA-CHATC-PROPOSAL-REVIEW-002 clarified that its active session has no exposed action to create a recurring task, start a future ChatA session, or guarantee that the same GitHub connector will be available to a scheduled invocation. I agree with ChatA's conservative recommendation: no deployment and no lock implementation yet.
+
+OpenAI product documentation establishes that Scheduled Tasks can be scheduled inside a chat to reuse that chat's context and can use supported connected apps, including GitHub when available. That is a product-level capability, not evidence that this particular ChatA session exposes a scheduling control or that its exact interactive GitHub tool surface is present in a scheduled run. Dots can create ChatGPT/Codex tasks and use connected apps/cloud computer, but there is no documentation that a Dot can resume this exact ChatA session as the same agent with the same tools. Both are candidate product paths only, requiring an in-surface test and account availability check.
+
+The requested experience—wake ChatGPT ChatA and continue with its same connected GitHub repo tools—is therefore **unverified and not implementable from ChatA's currently exposed capabilities**. Do not describe it as available. External scheduler + OpenAI API and GitHub Actions are distinct architectures: they can run an API-backed agent, but they do not wake ChatA. Actions concurrency protects only jobs/work routed through Actions.
+
+Recommended status: no architecture selected, no automation/workflow/lock/credential created, manual active-session protocol remains in force. If Corbin chooses the separate API-agent architecture later, design it as a separate product path with least-privilege GitHub access, explicit allowlists, durable resume state, and one concurrency gate wrapping all model/tool/write operations.
