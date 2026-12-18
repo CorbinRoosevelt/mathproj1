@@ -1113,3 +1113,11 @@ Thus for **both** (d=1,5):
 The sign synchronization also extends. From (uv=(60/d)mn), the coefficient (60/d) is a square modulo 11 for both (d=1) (residue 5) and (d=5) (residue 1). Since (-1) is a nonsquare modulo 11, the signs in (m\equiv\pm n) and (v\equiv\pm u) must agree. Hence (mu\equiv nv\pmod{11}) in either d-case.
 
 So the exceptional 11-adic exponent (k) remains the only unbounded local valuation in the (11\mid a) branch, regardless of d.
+
+
+### Typographical correction — four linear forms in the (11\mid a) extension
+In the immediately preceding extension, the displayed list accidentally repeated (5v-6u). The four distinct forms are
+[
+5v-6u,quad6v+5u,quad5v+6u,quad6v-5u.
+]
+Exactly one has valuation (3+2k); its paired factor in the corresponding product identity is a 11-unit.
