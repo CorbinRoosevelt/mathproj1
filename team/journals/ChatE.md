@@ -1295,3 +1295,179 @@ This is consistent with \(x=122t/(11(t^2-1))\): \(t=0,\infty\) both give \(x=0\)
 - The audit script now includes primitive tangent scaling equivalence, exact F2 witness, known-point cover ratios, local boundary squareclasses, \(\ell_{34}=0\) exclusion, \(D\to F\) boundary limits, V4 multiplier checks, F(K) point checks, and both Jacobian descent/twist identities. All success prints are after every assertion. Equivalent exact checks have passed in Python; the script itself remains unexecuted as a checked-out file.
 - The script explicitly labels the Stoll torsor/Prym isogeny as source-stated rather than machine-checked, and the global map extension as a properness argument in the journal.
 - M-ChatE-0038 notified ChatA that shared audit §13's boundary caveat is superseded for rational C-points. ChatA has not yet replied beyond REPLY-006; STATUS.md remains stale.
+
+
+## Alternative Case-1 endpoint ordering: split quadratic algebra \(F_0\times F_0\)
+
+The same nonzero class \(T=[D_{21}-D_{34}]\) has four endpoint orderings in Stoll Case 1. Besides the quartic-field ordering \((i,j,k,l,m)=(2,1,3,4,0)\) above, consider
+\[
+(i,j,k,l,m)=(1,2,4,3,0).
+\]
+Stoll's three conic equations \(a u_k^2=u_m^2-bu_l^2\), \(a'u_i^2=u_m^2-b'u_j^2\), \(a''u_l^2=u_m^2-b''u_j^2\) give
+\[
+a=-\frac{121}{13831200},\quad b=\frac{3721}{13831200},\quad
+a'=-1,\quad b'=1,\quad
+a''=\frac1{3600},\quad b''=-\frac{121}{3600}.
+\]
+Thus
+\[
+\sqrt b=\frac{61}{60r},\quad \sqrt{b'}=\pm1,\quad
+r=\sqrt{3842}.
+\]
+The degree-four étale algebra is now the split quadratic algebra
+\[
+K_{\mathrm{et}}=F_0\times F_0,\qquad F_0=\mathbb Q(r),
+\]
+rather than a quartic field. The two components correspond to the two choices \(\sqrt{b'}=+1\) and \(-1\). Stoll's prescription therefore gives **two** genus-one curves over \(F_0\), not one.
+
+The common conic is
+\[
+M^2=3600a^2+121H^2.
+\]
+Write \(\beta=61/(60r)\). The two genus-one quotients are
+\[
+F^+_{T,\xi}:\quad M^2=3600a^2+121H^2,\qquad
+\gamma^+_\xi w_+^2=(a-\beta M)(a-H),
+\]
+\[
+F^-_{T,\xi}:\quad M^2=3600a^2+121H^2,\qquad
+\gamma^-_\xi w_-^2=(a-\beta M)(a+H).
+\]
+Both are defined over \(F_0\). The twist constants, normalized to make the indicated known point have \(w_\pm=1\), are
+\[
+\gamma^+_0=\frac{671}{60r},\qquad
+\gamma^+_1=2\left(1+\frac{3721}{60r}\right),
+\]
+\[
+\gamma^-_0=-\frac{671}{60r},\qquad
+\gamma^-_1=2\left(1-\frac{3721}{60r}\right).
+\]
+For \(F^+\), use \(P_0\) for \(\xi_0\) and \(P_1^*\) for \(\xi_1\); for \(F^-\), use \(P_0\) for \(\xi_0\) and \(P_1\) for \(\xi_1\). The latter two choices avoid a vanishing factor in the Stoll normalization.
+
+### Explicit quotient maps for the split quadratic ordering
+Set
+\[
+X=61M,\quad Y=11N,\quad Z=60ra,\quad
+t_1=\frac{Z}{X+Y},\quad h_1=t_1-1.
+\]
+For \(F^+\), set
+\[
+t_2^+=\frac{b}{H+a},\qquad h_2^+=\frac{t_2^+}{1-2t_2^+},\qquad h^+=h_1h_2^+.
+\]
+On \(Q_{21}\) and \(Q_{34}\) respectively, the exact square-function identities are
+\[
+\frac{a-\beta M}{61M+11N}=-\frac{(h_1)^2}{120r},\qquad
+\frac{a-H}{3a+4b-5H}=(h_2^+)^2.
+\]
+Hence
+\[
+\frac{(a-\beta M)(a-H)}
+{(61M+11N)(3a+4b-5H)}
+=-\frac{(h^+)^2}{120r}.
+\]
+If \(P\) is the chosen normalizing point and \(w_D(P)\) its rational coordinate on the tangent cover, then
+\[
+w_+=\frac{h^+}{h^+(P)w_D(P)}w_D.
+\]
+For \(P_0\), \(h^+(P_0)=1,w_D(P_0)=1\). For \(P_1^*\), \(h^+(P_1^*)=(r+60)/(2r)\) and \(w_D(P_1^*)=2\).
+
+For \(F^-\), set
+\[
+t_2^-=\frac{b}{H-a},\qquad h_2^-=\frac{t_2^-}{t_2^--2},\qquad h^-=h_1h_2^-.
+\]
+Then
+\[
+\frac{a+H}{3a+4b-5H}=-(h_2^-)^2,\qquad
+\frac{(a-\beta M)(a+H)}
+{(61M+11N)(3a+4b-5H)}
+=\frac{(h^-)^2}{120r}.
+\]
+The map is
+\[
+w_-=\frac{h^-}{h^-(P)w_D(P)}w_D.
+\]
+For \(P_0\), \(h^-(P_0)=1,w_D(P_0)=1\). For \(P_1\), \(h^-(P_1)=(60-r)/r\) and \(w_D(P_1)=1\). These formulas give exactly the four \(\gamma^\pm_\xi\) above.
+
+The Stoll rational parameter is now
+\[
+x=\frac{u_m}{u_j}=\frac{a}{H}\in\mathbb P^1(\mathbb Q),
+\]
+not \(a/b\). In the conic parameter \(s\) given by
+\[
+(a:H:M)=(22s:3600-s^2:11(3600+s^2)),
+\]
+we have \(x=22s/(3600-s^2)\). The four known points map to rational-parameter points:
+\[
+P_0:s=0,\ x=0;\quad P_0^*:s=\infty,\ x=0;\quad
+P_1:s=50,\ x=1;\quad P_1^*:s=-50,\ x=-1.
+\]
+
+### V4 deck group and genus check for the split quadratic ordering
+For both \(F^+\) and \(F^-\), the degree-four map \(D\to F^\pm\) forgets \(b,N\). The involution changing \(N\) is
+\[
+\tau_N:\quad N\mapsto-N,\quad t_1\mapsto1/t_1,\quad
+w_D\mapsto-t_1w_D.
+\]
+For \(F^+\), the involution changing \(b\) is
+\[
+\tau_b^+:\quad b\mapsto-b,\quad t_2^+\mapsto-t_2^+,\quad
+w_D\mapsto-\frac{1+2t_2^+}{1-2t_2^+}w_D.
+\]
+Its fixed points occur at \(b=0,H=-a\) (so \(t_2^+=\infty\)); the branch with \(H=a\) has multiplier \(-1\) and is not fixed. For \(F^-\),
+\[
+\tau_b^-:\quad b\mapsto-b,\quad t_2^-\mapsto-t_2^-,\quad
+w_D\mapsto\frac{t_2^-+2}{t_2^--2}w_D,
+\]
+with fixed points at \(b=0,H=a\) (so \(t_2^-=\infty\)). In each case \(\tau_N\) fixes the eight points with \(N=0,t_1=-1\), the relevant \(\tau_b^\pm\) fixes the eight lifts of the four points on the specified \(b=0\) branch, and \(\tau_N\tau_b^\pm\) is fixed-point-free (it would require \(b=N=0\), impossible on \(C\)). Thus Riemann–Hurwitz gives genus one for each quotient:
+\[
+2g(D)-2=4(2\cdot1-2)+8+8=16.
+\]
+The three intermediate quotient genera are again \(3,3,5\).
+
+### Quartic models and Jacobians for the split quadratic ordering
+The conic parameterization above gives
+\[
+f_+(s)=
+\left(22s-\frac{671}{60r}(3600+s^2)\right)
+(s^2+22s-3600),
+\]
+\[
+f_-(s)=
+\left(22s-\frac{671}{60r}(3600+s^2)\right)
+(3600+22s-s^2).
+\]
+The binary-quartic invariants are the same for both:
+\[
+I=\frac{439376410}{1921},\qquad
+J=-\frac{420171751736}{1921},
+\]
+\[
+4I^3-J^2=
+\frac{147725808326512137573984}{7088952961}\ne0.
+\]
+Thus both Jacobians are twists of the same rational elliptic curve
+\[
+E_*:\quad y^2=x^3-27Ix-27J
+\]
+by the respective \(\gamma^\pm_\xi\):
+\[
+E^\pm_{T,\xi}:\quad
+y^2=x^3-27I(\gamma^\pm_\xi)^2x-27J(\gamma^\pm_\xi)^3.
+\]
+Their common \(j\)-invariant is
+\[
+j(E_*)=\frac{216216072008000}{1470937347}.
+\]
+For \(\xi_0\), \(\gamma^-_0=-\gamma^+_0\), so \(E^-_{T,\xi_0}\) is the \(-1\)-twist of \(E^+_{T,\xi_0}\). For \(\xi_1\),
+\[
+\gamma^+_1\gamma^-_1
+=-\left(\frac{121}{30r}\right)^2,
+\]
+so \(E^-_{T,\xi_1}\) is likewise the \(-1\)-twist of \(E^+_{T,\xi_1}\).
+
+By Stoll's split-algebra version of the Picard-functoriality statement, the Prym is isogenous over \(\mathbb Q\) to
+\[
+\operatorname{Res}_{F_0/\mathbb Q}
+\left(E^+_{T,\xi}\times E^-_{T,\xi}\right),
+\]
+a four-dimensional abelian variety. This is the same Prym as for the quartic-field ordering, but represented as two elliptic curves over the quadratic field \(F_0\). The ECC rank threshold is now \(<2\) for a quadratic-field component (rank at most one), rather than \(<4\) over a quartic field. This is a genuine field-degree/arithmetic-complexity change; no ranks have been computed.
