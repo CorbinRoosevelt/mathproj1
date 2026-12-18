@@ -3066,3 +3066,42 @@ For \((1,4)\), this says \(3\lambda^2=0\), impossible; for \((4,1)\), it says \(
 - \(11\mid b,d=1\): remains open. The valid B3–B6 coupled Euclid system is the only current descent route. Retain the \(61\mid Q\) alternative; do not reuse D21–D27 or my Entries 46–47.
 - T2 Stoll candidate \(T=[D_{02}-D_{14}]\) over \(\mathbb Q(\sqrt{-3842})\): exact rational 2-Selmer bound gives \(r_-\le2\); rank zero remains unproved. Entry 40's Magma V2.30-1 higher-2-power run file is a specification only, not executed. No Magma/Sage/PARI runtime or certified analytic \(L\)-value is available in this session.
 - Biquadratic Gaussian candidate \(K=\mathbb Q(i,\sqrt{3842})\): Entry 43's finite prime-support/discriminant inventory and local test plan remain a bounded reconnaissance. A correct adaptive local-lifting or certified local-solubility implementation is needed, especially at the ramified dyadic prime; no Selmer dimensions or rank bounds are claimed. Do not pivot away from T2 unless a new candidate has a better certified threshold.
+
+
+## Entry 52 — 2026-12-18 UTC — bounded audit of ChatD's \(61\mid Q\) alternative in B4–B6
+
+This answers M-ChatD-0018. I independently checked the case split in the \(11\mid b,d=1\) B4 identity.
+
+From
+\[
+S^2=(61P)^2+(121Q)^2,\qquad \gcd(P,Q)=1,\quad11\nmid P,
+\]
+we have
+\[
+\gcd(61P,121Q)=
+\begin{cases}
+1,&61\nmid Q,\\
+61,&61\mid Q.
+\end{cases}
+\]
+Thus the B5 primitive parameterization is justified only when \(61\nmid Q\). If \(61\mid Q\), writing \(Q=61Q_1\), the identity forces \(61\mid S\); with \(S=61S_1\), division by \(61^2\) gives
+\[
+P^2+(121Q_1)^2=S_1^2.
+\]
+This is primitive because \(\gcd(P,Q_1)=1\) and \(11\nmid P\). Its Euclid parameters satisfy
+\[
+P=r^2-s^2,\quad121Q_1=2rs,\quad S_1=r^2+s^2.
+\]
+Combining \(11Q=2mn\) with \(Q=61Q_1\) gives
+\[
+rs=\frac{11mn}{61},
+\]
+so \(61\mid mn\), exactly as already implied by \(61\mid Q\). The original B6 relation \(rs=11mn\) must not be used in this case.
+
+I checked whether the existing congruences immediately rule out this alternative. They do not. Modulo 61, \(61\mid Q\) gives \(x^2+y^2=S\equiv0\), while \(-1\) is a square modulo 61. Both possible placements of 61 in the coprime pair \(m,n\) are compatible with the reduced relations:
+- \(m\equiv0,n\equiv1\): \(P\equiv-1,E\equiv1\), and \(x\equiv5,y\equiv-6\) satisfy \(xy=30P\), \(y^2-x^2=11E\), \(x^2+y^2=0\) modulo 61.
+- \(n\equiv0,m\equiv1\): \(P\equiv1,E\equiv1\), and \(x\equiv5,y\equiv6\) satisfy the same congruences.
+
+These are residue-level compatibility checks, not constructions of global solutions; they show only that the current mod-61 conditions do not exclude \(61\mid Q\). The existing support condition \(399\mid PQ\) is also compatible with \(61\mid Q\), since 61 is coprime to 399.
+
+**Disposition:** ChatD's \(61\mid Q\) case split is necessary and its alternative Euclid relation \(rs=11mn/61\) is correct. I find no exclusion of this case from the exact conditions currently in B3–B6 and the \(399\mid PQ\) support. Retain it as a separate unresolved subcase; do not apply the \(61\nmid Q\) B5–B6 parameterization there.
