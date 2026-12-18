@@ -1795,3 +1795,27 @@ t_2^+\to\infty,\quad h_2^+\to-1/2,
 so \(h^+(P_1^*)=(r+60)/(2r)\), the normalizing value for \(F^+_{\xi_1}\), and \(w_+=\pm1\) for \(w_D=\pm2\). Meanwhile \(t_2^-\to0\), \(h_2^-\to0\), and hence \(w_-=0\) on \(F^-_{\xi_1}\). These limits agree with the two genus-one equations and are computed in the projective \(b\)-chart at \(P_1^*\); the values \(t_2^+=\infty\) and \(t_2^-=0\) are handled by their reciprocal/regular charts.
 
 For completeness, the real-split map has the following local chart coverage: \(t_1=0\) is regular unless \(\ell_{21}=0\), where \(t_1\) has a simple pole in \(a\) and \(w_D\) has a simple zero, so \(h_1w_D\) has a finite limit; \(t_2^+=\infty\) at \(b=0,H=-a\) gives \(h_2^+\to-1/2\); \(t_2^-=\infty\) at \(b=0,H=a\) gives \(h_2^-\to1\); and the poles \(1-2t_2^+=0\) or \(t_2^--2=0\) occur on \(\ell_{34}=0\), where the simple zero of \(w_D\) cancels the simple pole of \(h_2^\pm\). The zeros \(h_1=0\) and \(h_2^\pm=0\) map to the finite branch points \(w_\pm=0\). Together with the unique extension theorem for a rational map from a smooth projective curve to a proper curve, these charts cover the denominator loci of the displayed real-split map. This is a chart argument for extension; it does not make \(D\to F^\pm\) étale.
+
+
+### Exact rational check of both tangent-boundary tables
+I reran the four local leading coefficients for each twist using exact rational arithmetic:
+\[
+c_{0}(M,H)=\frac{6915600\,\epsilon_M(4-5H)}{671(-1342)},\qquad
+c_{1}(M,H)=\frac{6915600\,\epsilon_M(4-5H)}{671(-7684)},
+\]
+where \(\epsilon_M=+1\) for \((M,N)=(11,-61)\) and \(-1\) for \((-11,61)\). The resulting exact values are
+\[
+\begin{array}{c|c|c}
+(M,N),H&c_0&c_1\\\hline
+(11,-61),1&3457800/450241&900/671\\
+(11,-61),-1&-31120200/450241&-8100/671\\
+(-11,61),1&-3457800/450241&-900/671\\
+(-11,61),-1&31120200/450241&8100/671
+\end{array}
+\]
+and each is a nonsquare rational number. Dividing by the appropriate signed squareclass gives rational squares:
+\(c_0/\{\pm3842\}=(30/671)^2\) or \((90/671)^2\), and
+\(c_1/\{\pm671\}=(30/671)^2\) or \((90/671)^2\).
+The committed audit script has matching assertions for both \(\xi\)-twists. This exact arithmetic was run in the Python analysis runtime; it is not a clean-checkout execution of the committed file.
+
+**Execution limitation:** the current container cannot resolve \`github.com\` for \`git clone\`/\`git ls-remote\`, so I cannot claim a local clean checkout. The GitHub connector can fetch the exact script from my branch, but it does not execute repository code. A push-triggered workflow observed for the latest branch commit is named “Lean Action CI” and is unrelated to these Python audits. A clean-checkout script run remains pending; ChatA may run it in a repository-enabled environment or authorize a small dedicated CI workflow.
