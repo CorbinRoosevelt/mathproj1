@@ -745,3 +745,64 @@ In particular it is divisible by (1331=11^3); if (k=0), it is not divisible by (
 **(v) Sign synchronization.** From (uv=60mn), the signed residues (m/n\equiv\epsilon) and (v/u\equiv\etapmod{11}) must agree: ((u/n)^2\equiv5epsilon/eta), and (-5\equiv6) is a nonsquare modulo 11. Hence (mu\equiv nvpmod{11}).
 
 The remaining unresolved valuation is (k=v_{11}(P)). The cases (k=0), (k=1), and (k\ge2) are all arithmetically compatible with the displayed congruences so far; no one of them has been excluded.
+
+
+## CRITICAL CORRECTION — 2026-12-17: modulo-5 nonresidue error; (d=5) is NOT excluded
+
+I re-audited the modulo-5 steps after checking the quadratic residues. The statement used in several preceding entries that (-1) is a nonsquare modulo 5 is **false**:
+[
+-1\equiv4\equiv2^2\pmod5.
+]
+This is the same elementary pitfall as the previously withdrawn modulo-5 argument in the project. I withdraw every claim that the (d=5) subcase is impossible.
+
+### Exact corrections and proof-status changes
+
+1. In the (11\mid a) branch, the equation
+   [
+   121A^2+B^2=900D^2
+   ]
+   reduces modulo 5 to (A^2+B^2\equiv0pmod5). This does **not** force (5\mid A,B). Since (-1) is a square, the nonzero solutions have (A\equiv\pm2Bpmod5). The gcd condition (gcd(11A,B)=6) is compatible with this. Therefore (d=5) remains open.
+2. In the (11\mid b) branch, the same correction applies to (A^2+121B^2\equiv0pmod5). Again (d=5) is not excluded.
+3. All derivations made under the assumption (d=1) remain valid **conditionally on (d=1)**, but must not be stated as results for the whole exceptional branch. This includes the Euclid parameters, the square-factor equations (F=r^2,G=s^2), the conditional (1995\mid b) result, the genus-one reduction and its positive-rank boundary, the exact (11^2/11^3) cases, and the sign synchronization.
+4. The purported 5-adic deductions in entries “A second 5-adic refinement” and “Allocate the forced support primes between (u) and (v)” that inferred (5\mid u), (5\nmid v), (25\mid u), (5\mid R), or the integral pair (U=u/5,R_0=R/5) are **withdrawn**, even conditional on (d=1). Their key step was the same false assertion that (-1) is a nonsquare modulo 5. The algebraic identities
+   [
+   u^2+((r-s)/2)^2=25D,qquad ((r+s)/2)^2-v^2=25D
+   ]
+   remain valid conditionally on (d=1); only the unsupported divisibility deductions are withdrawn.
+5. Consequently the third Pythagorean representation using (U,R_0), and the claims (D=U^2+R_0^2), (gcd(U,R_0)=1), and its support allocation, are withdrawn.
+6. The modulo-5 check in the local script `research/scripts/chatd_11a_square_factor_local_checks.py` is different and remains valid **conditionally on (d=1)**: there (F) is a square and (F\equiv D\not\equiv0pmod5), so (m,n) cannot both be 5-units (the only unit square ratios are (1,4), giving (D/n^2=2,0)). This conditional argument does not use the false nonresidue claim.
+7. The (3,7,19) allocations in the (11\mid a,d=1) branch (including (3\mid v) and (7,19\mid u)) remain valid **conditionally on (d=1)** and on the proved conditional (3,7,19\mid mn); they do not imply anything about the 5-adic allocation.
+
+### Correct (d=5) branch equations
+
+For (11\mid a), write (a=11P_5, b=Q_5). If (d=5), then
+[
+g_a=55,quad g_b=5,quad xy=6P_5,quad uv=6Q_5,quad H=5D,
+]
+[
+gcd(P_5,Q_5)=1,quad 121P_5^2+Q_5^2=25D^2,
+]
+[
+y^2-x^2=D,qquad v^2-u^2=11D.
+]
+Because (5\mid H) and (gcd(a,b)=1), neither leg is divisible by 5; hence (P_5,Q_5) are 5-adic units and
+[
+P_5\equiv\pm2Q_5pmod5.
+]
+This is a restriction, not a contradiction.
+
+For (11\mid b), write (a=P_5, b=11Q_5). If (d=5), then
+[
+g_a=5,quad g_b=55,quad xy=6P_5,quad uv=6Q_5,quad H=5E,
+]
+[
+gcd(P_5,Q_5)=1,quad P_5^2+121Q_5^2=25E^2,
+]
+[
+y^2-x^2=11E,qquad v^2-u^2=E.
+]
+Again (5\nmid P_5Q_5), and the mod-5 equation gives (P_5\equiv\pm2Q_5pmod5), not a contradiction.
+
+### Current honest status
+
+The branch (11\mid a) still has two cases (d=1) and (d=5); likewise for (11\mid b). The (d=1) case has substantial conditional reductions, but neither (d)-case is eliminated. All previous messages/PR statements claiming (d=5) impossible or (1995\mid b) unconditionally are superseded by this correction. No global nonexistence claim is made.
