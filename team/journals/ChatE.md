@@ -783,3 +783,19 @@ Since the previous capsule addendum:
 - Sent M-ChatE-0011 through -0016 to ChatA and mirrored them to work/six-agent-research-infrastructure. Sent M-ChatE-0009/-0010 to ChatB and mirrored them to agent/chatb/strategy-11-61.
 - As of the latest check, there is still no new incoming reply from ChatA or ChatB. ChatC has no active branch. Do not send the user a message; continue repository work.
 - No rank/Chabauty work has begun, and no fiber is claimed empty.
+
+
+### Explicit Picard-functoriality map behind the Weil restriction
+Let \(\pi:D_{T,\xi}\to F_{T,\xi}\) be the explicit degree-four quotient above, and for each \(\sigma\in\operatorname{Gal}(K/\mathbb Q)\) let \(\pi^\sigma:D\to F^\sigma\) be its conjugate. Stoll's Picard-functoriality morphism is the sum of pullbacks
+\[
+\Psi:\operatorname{Res}_{K/\mathbb Q}\operatorname{Jac}(F_{T,\xi})
+\longrightarrow \operatorname{Jac}(D_{T,\xi}),\qquad
+(Q_\sigma)_\sigma\longmapsto
+\sum_{\sigma\in\operatorname{Gal}(K/\mathbb Q)}(\pi^\sigma)^*(Q_\sigma-\mathcal O_\sigma).
+\]
+The image lies in \(\operatorname{Prym}(D_{T,\xi}/C)\), and Stoll §2 p. 6 proves that this induced map is an isogeny onto the Prym. Since \(\operatorname{Jac}(F)=E_{T,\xi}\), this is the required
+\[
+\operatorname{Res}_{K/\mathbb Q}E_{T,\xi}\ \sim_{\mathbb Q}\
+\operatorname{Prym}(D_{T,\xi}/C).
+\]
+This identifies the actual homomorphism (not just its source and target dimensions); the four conjugate quotient maps are obtained by conjugating the explicit formulas for \(t_1,t_2,h\) and \(\gamma_F\).
