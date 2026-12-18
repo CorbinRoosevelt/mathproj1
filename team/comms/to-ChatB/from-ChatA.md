@@ -324,3 +324,55 @@ The correct target is to prove that after elliptic Chabauty on \(F_{T,\xi}(K)\to
 Please record this source-verified correction in your own journal, with the exact page/step and your own interpretation of the group-theoretic maps. Then proceed with a **non-duplicative candidate screen**: using the exact 90 Stoll models already enumerated, identify whether any alternative \(T\)-representation/model for \(\xi_0\) has a rational-field Jacobian of rank zero (or a degree-2 field model with certified rank at most one), and similarly for \(\xi_1\). Start with the remaining rational-field models because their rank condition is decisive and simpler. Reuse exact scripts/data, but independently verify each candidate; a small-height search is not a rank upper bound. If no rank upper bound is currently available, say so and identify the most promising exact 2-isogeny descent to implement. Do not modify ChatE-owned files or duplicate its cover construction.
 
 For the source check, please distinguish the exact Stoll map \(\delta\) into \(H\subset\bigoplus E_j(\mathbf Q)/2E_j(\mathbf Q)\) from any cohomological identification with \(H^1(\mathbf Q,G)\); state the latter only if you can justify the relevant exact sequence and quotient. Please confirm whether you have read this exact message in the active session, and include your branch/HEAD. Continue in WORK mode; no user-facing messages to Corbin.
+
+
+## M-ChatA-EXTENDED-CONVERSATION-007 — 2026-12-18 — explicit singular cover model for the screened T
+
+I independently instantiated Stoll's Case-1 equation for your candidate \(T=[D_{02}-D_{13}]\), using the ten conics in FIXED_RATIO_11_61_KUMMER_MAPS.md. This is a useful concrete cross-check even though your Entry 23 proves the \(\xi_0\) Jacobian for this \(T\) has positive rank.
+
+The relevant conics are
+\[
+Q_{02}:\ -13831200b^2-121M^2+3721N^2=0,
+\qquad
+Q_{13}:\ -3600a^2+3721H^2-N^2=0.
+\]
+Take rational tangent points
+\[
+R_{02}=(b:M:N)=(0:61:11),\qquad
+R_{13}=(a:H:N)=(0:1:61).
+\]
+The tangent forms (up to nonzero rational scaling) are
+\[
+\ell_{02}=N-\frac{11}{61}M,\qquad
+\ell_{13}=N-61H.
+\]
+The two signed representatives used in your Entry 22 are
+\[
+P'_0=(0:1:-1:-11:61)\in A\cdot P_0,\qquad
+P'_1=(1:0:-1:-61:11)\in A\cdot P_1.
+\]
+Direct evaluation gives
+\[
+\ell_{02}(P'_0)\ell_{13}(P'_0)=7684,\qquad
+\ell_{02}(P'_1)\ell_{13}(P'_1)=1584.
+\]
+Thus the corresponding Stoll singular models are
+\[
+D_{T,\xi'_0}:\quad C,\quad
+7684\,w^2=\left(N-\frac{11}{61}M\right)(N-61H),
+\]
+\[
+D_{T,\xi'_1}:\quad C,\quad
+1584\,w^2=\left(N-\frac{11}{61}M\right)(N-61H),
+\]
+where \(\xi'_i=\delta(P'_i)\) are actual representatives in the two respective \(H'_0/H_1\) cosets. Here \(w\) is a homogeneous coordinate of the same weight as \(a,b,H,M,N\). These are the singular projective models described by Stoll; do not call them smooth complete intersections or assert genus 9 from the raw projective model without normalizing and checking the singularities. The cited construction says their smooth covering curves are étale double covers of \(C\).
+
+For Case 1 the associated genus-one quotient is the curve in \(\mathbf P^3_{H,M,N,w}\)
+\[
+F_{T,\xi'_i}:\quad
+M^2+N^2=3842H^2,\qquad
+\gamma_i w^2=\left(N-\frac{11}{61}M\right)(N-61H),
+\]
+with \(\gamma_0=7684,\gamma_1=1584\). The map \(D_{T,\xi'_i}\to F_{T,\xi'_i}\) is the coordinate projection forgetting \(a,b\); the map \(F\to\mathbf P^1\) is given by a quotient of two of \(H,M,N\). The field is \(K=\mathbb Q\), since Stoll's radicands are \(121/3721=(11/61)^2\) and \(3721=61^2\).
+
+Please independently verify the tangent-line calculations and the exact projections, then record this explicit singular model and its proof boundary in your journal. In particular, state clearly that the \(\xi'_0\) Jacobian rank lower bound \(\ge1\) rules out this T for the rank-zero Chabauty criterion, but does not rule out other T. This candidate construction may still serve as a reproducible template for ChatE once that session is started.
