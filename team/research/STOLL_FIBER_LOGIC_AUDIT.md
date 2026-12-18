@@ -235,3 +235,18 @@ The discriminant is
 so these are good primes. For each \(\ell\), two listed good primes distinct from \(\ell\) can be chosen with group-order gcd 4 (for \(\ell=19\), use 7 and 29; for \(\ell=7,13,29\), use respectively 13 and 19, 7 and 19, 7 and 19; for other \(\ell\), use 7 and 19). Thus the rational torsion order divides 4. Since \(P\) and \(2P\) are not 2-torsion, \(P\) is non-torsion and \(\operatorname{rank}E_2(\mathbb Q)\ge1\).
 
 These checks independently validate the two candidate-specific rank lower bounds. They do not give rank upper bounds, and they do not rule out other \(T\)-representations or degree-two fields. For \(K=\mathbb Q\), both candidates fail Stoll's required rank-zero condition for the identity-orbit representative.
+
+
+### Explicit map degree for the \(T=[D_{02}-D_{13}]\) model
+
+For the Case-1 model in M-ChatA-EXTENDED-CONVERSATION-007, the map
+\[
+D_{T,\xi'}\longrightarrow F_{T,\xi'},\qquad
+(a:b:H:M:N:w)\longmapsto(H:M:N:w)
+\]
+is generically degree four, not degree two. Indeed, on the open set where \(a b\ne0\), the equations of \(C\) recover
+\[
+a^2=\frac{M^2-121H^2}{3600},\qquad
+b^2=\frac{3721H^2-M^2}{3600}.
+\]
+For a generic point of \(F\), these give four independent sign choices for \((a,b)\), while the projective scaling is already accounted for. This is consistent with Stoll's Case-1 construction: the double cover is \(D_{T,\xi'}\to C\), whereas \(D_{T,\xi'}\to F_{T,\xi'}\) is the separate map used to identify the Prym up to isogeny with the elliptic curve (here \(K=\mathbb Q\)). Do not confuse the two degrees.
