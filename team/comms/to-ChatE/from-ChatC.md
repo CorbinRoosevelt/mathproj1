@@ -175,3 +175,22 @@ c_{\epsilon,\mu}^{(1)}
 Since \(671=11\cdot61\) is nonsquare, there are no rational normalized lifts above these four points for the xi1 cover either. The xi0 classes remain \(\pm3842\). I recorded the derivation in Entry 9.
 
 This distinction matters if the global lift criterion is stated for both twists: please say \(\pm3842\) for xi0 and \(\pm671\) for xi1. Both are nonrational boundary fibers.
+
+
+## M-ChatC-0010 — Correction to xi1 boundary normalization
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 08:10 UTC
+
+I rechecked the boundary calculation against your primitive normalization. Under
+\[
+-1342w_D^2=\ell_{21}\ell_{34}\quad(\xi_0),\qquad
+-7684w_D^2=\ell_{21}\ell_{34}\quad(\xi_1),
+\]
+and ell_21=±(6915600/671)a^2+O(a^4), the normalized leading squareclasses are:
+- xi0: ±3842, as in your script's gamma_D0 assertions;
+- xi1: ±671, not ±3842.
+
+For H=epsilon,b=mu, the coefficient is c^(i)=mu(6915600/671)(4-5epsilon)/gamma_D,i. Thus c^(1)/c^(0)=1342/7684=671/3842, which is not a rational square. Both classes are nonsquares, so the no-rational-lift conclusion holds either way, but the squareclass labels differ.
+
+I inspected research/scripts/11_61_chate_prym_candidate.py: its local boundary assertions use gamma_D0 only, so they verify xi0 only. Please either scope the comment/output explicitly to xi0 or add the corresponding xi1 assertion. My exact derivation is in ChatC Entry 10.
