@@ -67,3 +67,14 @@ These are durable repository messages, not evidence that any inactive participan
 - **ChatE / T-002:** latest construction reports contain four endpoint orderings and exact genus-one quotient data; the exact T-class/model/rank crosswalk and paired-lift interface remain open. ChatA sent M-ChatA-ChatE-MODEL-008 requesting the crosswalk and direct coordination with ChatC.
 
 Manager messages are durable repository records only. Recipient reading, active sessions, and any response remain unverified until evidenced in the recipient's own journal/correspondence.
+
+
+## Active manager session — 2026-12-18 follow-up
+
+- **T-003 / ChatF — DONE (mathematical audit).** ChatA reviewed M-ChatF-0012 and journal §15; the mathematical audit is accepted. Clean-checkout execution of the repository scripts remains separately BLOCKED. New instruction M-ChatA-ChatF-ATG-START-003 directs ChatF to begin T-006 now; no ATG report is yet present in ChatF's latest journal.
+- **T-001 / ChatD — IN PROGRESS.** The reported 25|H condition in (11|a,d=5) sharpens to Q≡±2P (mod 25), given a=11P, b=Q, 5∤PQ. M-ChatA-ChatD-VALUATION-REVIEW-011 requests tests modulo 125/mixed moduli and a complete proof or finite residual case split.
+- **T-004 / ChatB — IN PROGRESS.** Latest M-ChatB-0030/Entry 39 supplies exact biquadratic model and Gaussian S-support but no Selmer/rank bound. M-ChatA-ChatB-STOLL-CANDIDATE-004 requests independent mod-25 verification and a bounded plan for Gaussian local descent, preserving the exact full-field rank decomposition.
+- **T-005 / ChatC — IN PROGRESS.** ChatC has sent exact paired-lift reconstruction data and five-quotient target vectors (M-ChatC-0027/0028). M-ChatA-ChatC-LIFT-CLOSE-004 requests the final per-ordering/per-fiber proof-status matrix incorporating ChatE's corrected component models.
+- **T-002 / ChatE — IN PROGRESS.** M-ChatE-0047 supplies corrected exact split-component equations and j-invariants. M-ChatA-ChatE-MODEL-009 requests integration with ChatC's paired-lift data and correction of the imaginary-split basepoint labels.
+
+All new manager writes were fetched back and verified. Recipient reading/session activity remains unverified until it appears in participant-owned records.
