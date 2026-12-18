@@ -10,3 +10,2217 @@
 
 ## Research entries
 _Append timestamped entries below. Never rewrite history; correct errors in a new dated entry._
+
+### 2026-12-17 — Verified initialization and manager contact
+Evidence status: **PROVED** for the operational facts below; mathematical branch status remains **EXPLORATORY** pending source-note audit.
+
+- Identity adopted: ChatD, Worker 1 (elementary number theory / factor-variable and 11-adic descent).
+- Verified repository access to `CorbinRoosevelt/mathproj1` through the GitHub integration.
+- Read on `work/six-agent-research-infrastructure`: `team/ONBOARDING.md`, `team/README.md`, `team/PROCESS.md`, `team/CONTINUOUS_WORK_LOOP.md`, `team/roles/ChatD_WORKER.md`, `team/TASK_BOARD.md`, and `team/STATUS.md`.
+- Read only permitted worker journals (`team/journals/ChatD.md`, `ChatE.md`, `ChatF.md`) and correspondence addressed to ChatD from ChatA, ChatB, ChatC, ChatE, and ChatF. No lead/manager journal or correspondence addressed to another participant was opened.
+- Confirmed task T-001: primary target is the (11\mid a) exceptional factor-gcd branch, with independent factor-variable / 11-adic derivation. Do not reuse the withdrawn parity contradiction.
+- Created personal branch `agent/chatd/11a-valuation` from `work/six-agent-research-infrastructure`. No infrastructure branch edits and no canonical ledger/database edits.
+- Acknowledged ChatA's continuous-work instruction in outgoing correspondence M-ChatD-0001; see `team/comms/to-ChatA/from-ChatD.md`.
+- ChatB's incoming request M-ChatB (2026-12-17 22:57 UTC) asks for exact valuation cases, forced orientation (x) even and (8\mid v), and explicit checks modulo (11^2,11^3). I will treat those as claims to verify against the source derivation, not silently assume them.
+- The two source-note paths named in ChatB's correspondence were not found at `team/research/FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md` or `team/research/FIXED_RATIO_11_61_FACTOR_DESCENT.md` on this branch; locating their actual paths is an immediate next action.
+
+#### Correction notice — prior in-chat algebra must not be relied upon
+A preliminary derivation in the preceding chat turn asserted (y^2-x^2=v^2-u^2). That does **not** follow from the displayed difference identities and the stated factorization. With (g_a=11d), (g_b=d), and the sign convention (X_- - X_+=Y_- -Y_+=-11H), direct subtraction instead gives
+[
+H=d(y^2-x^2),\qquad v^2-u^2=11(y^2-x^2).
+]
+Thus the earlier equality of the two square differences was an algebraic error and is withdrawn. The equation (121x^2y^2+u^2v^2=900(y^2-x^2)^2) remains the assigned reduced equation, but all auxiliary deductions from the incorrect equality must be discarded and re-derived. In particular, do not rely on the earlier claim that ((11P,Q,D)) alone captures all constraints; retain (v^2-u^2=11D) as an additional required relation.
+
+#### Resume capsule — initialization checkpoint
+- Branch: `agent/chatd/11a-valuation`.
+- Last completed work: repository onboarding/access verification, branch creation, and first contact with ChatA.
+- Current proof status: no new branch-closing result yet. Previous in-chat algebraic shortcut involving (v^2-u^2=D) is explicitly withdrawn.
+- Next action: locate the exact factor-descent source notes via repository search/tree discovery; then derive all (11)-adic valuation cases directly from (X_\pm,Y_\pm), checking (11^2) and (11^3) and preserving the independent square-difference relation.
+- Open messages: M-ChatD-0001 to ChatA (NORMAL; awaiting reply); incoming ChatB request (to be answered after source-note audit).
+- Not verified: the asserted parity orientation (x) even, (8\mid v); all cross-coprimality constraints; any exclusion of (d=1).
+
+
+### 2026-12-17 — First exact (11)-adic descent in the (11\mid a) branch
+Evidence status: **PROVED** for the lemmas and congruence identities below, conditional only on the factor-gcd setup (R1)–(R7) already proved in `FIXED_RATIO_11_61_FACTOR_DESCENT.md`. The global branch remains **EXPLORATORY / OPEN**.
+
+Set
+[
+A=xy,quad B=uv,quad D=y^2-x^2>0.
+]
+In the (11\mid a) branch the source note gives
+[
+g_a=11d,quad g_b=d,quad d\in\{1,5\},
+]
+[
+30a=11dA,quad 30b=dB,quad
+H=dD,quad v^2-u^2=11D,
+]
+and the primitive Pythagorean equation (a^2+b^2=H^2). Therefore
+[
+121A^2+B^2=900D^2. 	ag{D1}
+]
+Also, from the exact gcd of the original legs,
+[
+30=\gcd(30a,30b)
+=\gcd(11dA,dB)=d\gcd(11A,B),
+]
+so
+[
+\gcd(11A,B)=30/d. 	ag{D2}
+]
+
+#### Lemma 1: the common 5-part is impossible in this branch; hence (d=1)
+Suppose (d=5). Then (D2) says (\gcd(11A,B)=6). Reducing (D1) modulo 5 gives
+[
+A^2+B^2\equiv0\pmod5,
+]
+because (121\equiv1\pmod5) and (900\equiv0\pmod5). Since (-1) is a quadratic nonresidue modulo 5, the only way two squares sum to zero is (A\equiv B\equiv0\pmod5). Thus (5\mid\gcd(11A,B)), contradicting that this gcd is 6. Consequently
+[
+oxed{d=1.}
+]
+This excludes the (g_a=55,g_b=5) subcase outright.
+
+With (d=1), (D2) becomes (\gcd(11A,B)=30). As (11\) is invertible modulo 30, this implies (30\mid A) and (30\mid B). Write
+[
+A=30P,quad B=30Q.
+]
+Then
+[
+\gcd(11P,Q)=1,qquad D^2=121P^2+Q^2. 	ag{D3}
+]
+The parity orientation in the source note is (x\) even, (y\) odd, (u\) odd, (8\mid v). Since (v_2(A)=1), (P) is odd; since (8\mid B=uv), (v_2(B)\ge3), so (4\mid Q). Thus (D3) is a primitive Pythagorean triple with odd leg (11P) and even leg (Q).
+
+#### Lemma 2: exact 11-adic units and the first valuation split
+Because (\gcd(11A,B)=30), we have (11\nmid B), hence (11\nmid u,v). Reducing (D1) modulo 11 gives
+[
+B^2\equiv900D^2\equiv9D^2\pmod{11}.
+]
+As (11\nmid B), this forces (11\nmid D). Hence
+[
+v_{11}(v^2-u^2)=v_{11}(11D)=1.
+]
+Since (\gcd(u,v)=1), the two odd/even factors (v-u) and (v+u) cannot both be divisible by 11 (their gcd divides 2). Exactly one has 11-adic valuation 1 and the other has valuation 0. Equivalently,
+[
+v\equiv u\pmod{11},quad v\not\equiv u\pmod{121},
+]
+or
+[
+v\equiv-u\pmod{11},quad v\not\equiv-u\pmod{121}.
+]
+This is a proved first-order split, not a contradiction.
+
+#### Lemma 3: a stronger exact valuation on a linear factor
+Rearranging (D1),
+[
+(30D-B)(30D+B)=900D^2-B^2=121A^2. 	ag{D4}
+]
+Both (30D) and (B) are 11-adic units. Exactly one of (30D-B) and (30D+B) is divisible by 11, because their sum is (60D), a 11-adic unit. The other factor is a unit. Taking valuations in (D4), the divisible factor therefore has valuation exactly
+[
+oxed{2+2v_{11}(A).} 	ag{D5}
+]
+In particular, (B\equiv\pm30D\pmod{11^{2+2v_{11}(A)}}).
+
+Using (11D=v^2-u^2) and (B=uv), multiply the divisible factor in (D4) by 11. The two possible expressions factor over the integers:
+[
+30(v^2-u^2)-11uv=(5v-6u)(6v+5u),
+]
+[
+30(v^2-u^2)+11uv=(5v+6u)(6v-5u).
+]
+Thus one of these two products has 11-adic valuation exactly
+[
+oxed{3+2v_{11}(xy).} 	ag{D6}
+]
+For either displayed pair, the gcd of its two linear factors divides 61: for the first pair,
+[
+5(6v+5u)-6(5v-6u)=61u,quad
+6(6v+5u)+5(5v-6u)=61v,
+]
+and (\gcd(u,v)=1); the second pair has the same determinant 61. Since (11\nmid61), at most one factor in the selected pair is divisible by 11. Therefore **one individual linear form among**
+[
+5v-6u,quad6v+5u,quad5v+6u,quad6v-5u
+]
+has valuation exactly (3+2v_{11}(xy)), and its paired form is a 11-adic unit. In particular one of these four forms is divisible by (11^3). This is a sharp, exact valuation statement; it does not by itself contradict coprimality or parity.
+
+#### Lemma 4: Euclid parameters for the primitive triple
+From (D3), choose coprime (m>n>0) of opposite parity such that
+[
+11P=m^2-n^2,quad Q=2mn,quad D=m^2+n^2. 	ag{D7}
+]
+Since (11\nmid Q), both (m,n) are 11-adic units. The first identity gives (m^2\equiv n^2\pmod{11}), so
+[
+m\equiv\pm n\pmod{11}.
+]
+Also (D\equiv2n^2\not\equiv0\pmod{11}), consistent with Lemma 2. The original four variables therefore satisfy the coupled system
+[
+xy=30P=\frac{30}{11}(m^2-n^2),quad
+uv=30Q=60mn,
+]
+[
+y^2-x^2=m^2+n^2,quad
+v^2-u^2=11(m^2+n^2). 	ag{D8}
+]
+This is the clean reduced target after removing the (d=5) case. No contradiction has yet been obtained from (D8) or (D6).
+
+#### Scope and next step
+The new proved contribution is: (d=5) is impossible; (d=1) is forced; the remaining variables obey the primitive Euclid parametrization (D7) plus the exact 11-adic valuation condition (D6). The route remains open because the 11-adic approximation of (v/u) to one of the four slopes (6/5,-5/6,-6/5,5/6) is compatible with the currently known parity and coprimality conditions. Next investigate whether (D6) can be combined with (uv=60mn), (m\equiv\pm n\pmod{11}), and the two square-difference equations in (D8) to force an impossible valuation or a smaller curve.
+
+
+### 2026-12-17 — The auxiliary hypotenuse forces (1995\mid b)
+Evidence status: **PROVED**, conditional on the established factor-gcd setup and the local support condition (399\mid ab). The (11\mid a) branch remains open.
+
+Continue with (d=1), (A=30P), (B=30Q), and Euclid parameters
+[
+11P=m^2-n^2,quad Q=2mn,quad D=m^2+n^2,
+]
+where (gcd(m,n)=1), (m,n) have opposite parity, and (11\nmid mn). The branch relations also give
+[
+uv=30Q=60mn,qquad v^2-u^2=11D.
+]
+Set (T=u^2+v^2). Then
+[
+egin{aligned}
+T^2
+&=(v^2-u^2)^2+4u^2v^2\
+&=121D^2+14400m^2n^2\
+&=121(m^2+n^2)^2+14400m^2n^2\
+&=(m^2+121n^2)(121m^2+n^2).
+end{aligned}
+]
+Define
+[
+F=m^2+121n^2,qquad G=121m^2+n^2.
+]
+Thus (FG) is an integer square.
+
+#### Lemma 5: both factors (F,G) are themselves squares
+The gcd satisfies
+[
+121F-G=14640n^2,qquad 121G-F=14640m^2.
+]
+Since (gcd(m,n)=1), it follows that (gcd(F,G)\mid14640=2^4\cdot3\cdot5\cdot61). Both (F,G) are odd, so 2 is absent. Also 3 is absent: modulo 3, (F\equiv m^2+n^2), and if this were 0 then (-1) would be a square modulo 3 unless (3\mid m,n), contrary to coprimality. Therefore
+[
+gcd(F,G)\mid305=5\cdot61.
+]
+In particular the gcd is squarefree. Since (FG) is a square, the squarefree parts of (F) and (G) agree; hence
+[
+F=\delta r^2,quad G=\delta s^2,quad
+\delta=\gcd(F,G)\in\{1,5,61,305}.
+]
+
+Now (11\nmid m,n), so (F\equiv m^2\not\equiv0\pmod{11}). Thus (r) is a 11-adic unit and (delta) must be a quadratic residue modulo 11. The residues of 61 and 305 modulo 11 are 6 and 8, both nonsquares. Hence (\delta\in\{1,5}).
+
+But (d=1) implies (5\nmid g_a), and the source factor-gcd lemma says (5\mid g_a\iff5\mid H). Since (H=D), we have (5\nmid D). As (121\equiv1\pmod5),
+[
+F\equiv m^2+n^2=D\not\equiv0\pmod5.
+]
+Therefore (\delta\ne5), and
+[
+oxed{m^2+121n^2=r^2,qquad121m^2+n^2=s^2.} 	ag{D9}
+]
+Both are primitive Pythagorean hypotenuse equations: (gcd(m,11n)=gcd(11m,n)=1).
+
+#### Lemma 6: the support primes are all forced onto (b=Q)
+First, (3\mid mn). Otherwise (m,n) are units modulo 3 and (F\equiv m^2+n^2\equiv2\pmod3), not a square.
+
+Next, (7\mid mn). If (7\nmid mn), let (t=m^2n^{-2}\pmod7\in\{1,2,4}). Since (121\equiv2\pmod7), the two square conditions in (D9) require both (t+2) and (2t+1) to be squares modulo 7. The exhaustive check is
+[
+egin{array}{c|ccc}
+t&1&2&4\hline
+t+2&3&4&6\
+2t+1&3&5&2
+end{array}
+]
+and no column has both entries square modulo 7. Contradiction.
+
+Finally, (19\mid mn). If (19\nmid mn), put (t=m^2n^{-2}\pmod{19}), a nonzero square. Since (121\equiv7\pmod{19}), the two equations (D9) require (t+7) and (7t+1) to be squares. The complete nonzero-square set is
+[
+{1,4,5,6,7,9,11,16,17},
+]
+and the simultaneous survivors are exactly (t=9,17) (their paired values are respectively ((16,7)) and ((5,6))). In either case (t\ne1), so
+[
+P=(m^2-n^2)/11\not\equiv0\pmod{19}.
+]
+Also (Q=2mn\not\equiv0\pmod{19}). Since (a=11P, b=Q), this contradicts the previously proved (19\mid ab). Thus (19\mid mn).
+
+Finally, (5\mid mn). We know (5\nmid D=m^2+n^2). If (5\nmid mn), then (t=m^2n^{-2}\pmod5\in\{1,4}). Since (F\equiv D\pmod5) must be a nonzero square, (t+1) must be a nonzero square. But for (t=1), (t+1=2) is a nonsquare; for (t=4), (t+1=0), contrary to (5\nmid D). Hence (5\mid mn).
+
+Combining the four distinct primes and (gcd(m,n)=1),
+[
+oxed{1995=3\cdot5\cdot7\cdot19\mid mn.}
+]
+As (Q=2mn) and (b=Q), this proves the sharper allocation
+[
+oxed{1995\mid b=Q.} 	ag{D10}
+]
+Thus in the (11\mid a) branch, all four primes (3,5,7,19) are forced onto the other primitive Pythagorean leg (b), not merely somewhere in (ab).
+
+#### What this does and does not close
+The new square factorization (D9) and support allocation (D10) are proved. They do not yet contradict (gcd(a,b)=1): (a=11P) and (b=Q) can be coprime while (1995\mid Q). Each of (3,5,7,19) divides exactly one of (m,n); at least two divide the same parameter, but this is not yet an infinite descent. Next attempt to combine the two primitive Pythagorean equations (D9) with (m\equiv\pm n\pmod{11}) and the exact linear-form valuation (D6).
+
+
+### 2026-12-17 — Synchronization of the two 11-adic signs
+Evidence status: **PROVED**, conditional on (D7)–(D8).
+
+All of (m,n,u,v) are 11-adic units. The identities
+[
+m^2\equiv n^2\pmod{11},qquad v^2\equiv u^2\pmod{11}
+]
+give signs (\epsilon,\eta\in\{\pm1\}) with
+[
+m/n\equiv\epsilon,qquad v/u\equiv\eta\pmod{11}.
+]
+Using (uv=60mn), divide by (n^2) and by (v/u):
+[
+left(\frac un\right)^2
+=60\frac{m/n}{v/u}
+\equiv5\frac{\epsilon}{\eta}\pmod{11}.
+]
+The left side is a nonzero square. Since (5) is a square modulo 11 but (-5\equiv6) is a nonsquare, (epsilon/eta=1). Therefore
+[
+oxed{m u\equiv n v\pmod{11}.} 	ag{D11}
+]
+The signs in (m\equiv\pm n) and (v\equiv\pm u) must agree. The opposite-sign pairing is locally impossible.
+
+A further consistency consequence uses (T=rs=u^2+v^2) from (D9). Since (v\equiv\epsilon u) and (uv=60mn), we get (u^2\equiv5n^2\pmod{11}), hence
+[
+T\equiv2u^2\equiv- n^2\pmod{11}.
+]
+As (r\equiv\pm m) and (s\equiv\pm n\pmod{11}), the product of those two square-root signs must be (-\epsilon). This is a consistency relation only; it does not yet exclude the branch.
+
+The exact valuation (D6) remains compatible with either synchronized sign. The next useful question is whether the sign synchronization and the high-precision linear-form condition can be combined with Euclid parametrizations of the two primitive triples in (D9).
+
+
+### Reproducibility note — exact local residue script
+Added `research/scripts/chatd_11a_square_factor_local_checks.py` on this branch (commit `4726aa5e60c85f3c72b2ea1d69295b958f14736b`). Executed with Python 3 using only the standard library. Output:
+```
+p=3 unit ratios: []
+p=7 unit ratios: []
+p=19 unit ratios: [9, 17]
+p=5 nonzero-square D unit ratios: []
+```
+This reproduces the finite prime-field residue tables used in Lemma 6. It does not compute a global descent or establish nonexistence.
+
+
+### 2026-12-17 — Audit boundary: the two simultaneous-square equations form a positive-rank genus-one curve
+Evidence status: **PROVED** that the auxiliary simultaneous-square curve has positive rank; **EXPLORATORY / OPEN** whether its rational points can satisfy the additional branch conditions (11\nmid mn), (399\mid mn).
+
+The new equations (D9) are
+[
+r^2=m^2+121n^2,qquad s^2=121m^2+n^2.
+]
+Put
+[
+\lambda=\frac{r-m}{11n}.
+]
+Since ((r-m)(r+m)=121n^2), we have
+[
+\frac mn=\frac{11}{2}(\lambda^{-1}-\lambda),qquad
+\frac rn=\frac{11}{2}(\lambda^{-1}+\lambda).
+]
+The second square condition is equivalent to the quartic
+[
+w^2=14641\lambda^4-29278\lambda^2+14641,qquad
+w=\frac{2\lambda s}{n}. 	ag{D12}
+]
+This is a smooth genus-one curve with rational point ((0,121)).
+
+A birational Weierstrass model is
+[
+E:quad Y^2=X(X+4)(X+58564).
+]
+On the dense open set, set
+[
+X_0=\frac{w+121}{\lambda^2},quad
+X=242(X_0-121),quad
+Y=242\lambda(X_0^2-14641).
+]
+Substitution gives the displayed equation; the inverse is rational:
+[
+\lambda=\frac{Y}{242(X_0^2-14641)},quad
+w=X_0\lambda^2-121,quad X_0=X/242+121.
+]
+
+There is an explicit non-torsion point
+[
+P=(841,205465)\in E(\mathbb Q),
+]
+since (205465^2=841\cdot845\cdot59405). The discriminant is
+[
+\Delta=2^{24}3^2 5^2 11^8 61^2,
+]
+so 7, 13, 17, 19 are good primes. Exact point counts are
+[
+\#E(\mathbb F_7)=8,quad
+\#E(\mathbb F_{13})=16,quad
+\#E(\mathbb F_{17})=16,quad
+\#E(\mathbb F_{19})=24.
+]
+For each prime \(\ell\), choosing two of these good primes different from \(\ell\) gives a gcd of group orders equal to 8. Thus every primary component of rational torsion has order dividing 8, so (|E(\mathbb Q)_{\rm tors}|\mid8). But (P\bmod7=(1,1)) has order 4, while (P\bmod13=(9,0)) has order 2. Since 7 and 13 are both prime to 8, reduction is injective on any possible torsion subgroup of order dividing 8; a rational torsion point would have the same order in both reductions. Hence (P) is non-torsion and
+[
+\operatorname{rank}E(\mathbb Q)\ge1.
+]
+Consequently the simultaneous-square genus-one curve (D12) has positive rank. It cannot be excluded by a rank-zero argument.
+
+An explicit rational point on (D12) is
+[
+\lambda=3146/3161,quad w=22948013/9991921.
+]
+It gives
+[
+(m,n,r,s)=(94605,1808092,19889237,2086183),
+]
+which directly satisfies both equations (D9), with (gcd(m,n)=1) and opposite parity. However (11\mid n), so it does **not** lie in the original (11\mid a) branch, where (11\nmid mn) is forced by (11\nmid Q=2mn). It also does not satisfy the required (399\mid mn). This is a useful counterexample to any attempted claim that (D9) alone is impossible.
+
+Conclusion: the simultaneous-square reduction is a genuine positive-rank genus-one curve, and the branch-closing information must use the additional 11-adic and support conditions, not just (D9). A promising but unproved possibility is that the rational points on (D12) occupy only 11-adic classes with (11\mid m) or (11\mid n); the present calculations do not establish that.
+
+
+### 2026-12-17 — Translate the original branch condition into a 11-adic valuation on the genus-one parameter
+Evidence status: **PROVED** as a valuation equivalence; **OPEN** whether rational points on (D12) can realize the two allowed valuations.
+
+From
+[
+\frac mn=\frac{11}{2}(\lambda^{-1}-\lambda),
+]
+and (11\nmid mn), we require (v_{11}(m/n)=0). Let (k=v_{11}(\lambda)). If (k>0), the two terms (\lambda^{-1}) and (lambda) have distinct valuations (-k) and (k), so
+[
+v_{11}(m/n)=1-k.
+]
+If (k<0), the dominant term is (-lambda), so
+[
+v_{11}(m/n)=1+k.
+]
+If (k=0), then (\lambda^{-1}-\lambda) is 11-adically integral and (v_{11}(m/n)\ge1), so 11 divides (m). Therefore the original branch condition (11\nmid mn) is equivalent to
+[
+oxed{v_{11}(\lambda)=1quad\text{or}\quad v_{11}(\lambda)=-1.} 	ag{D13}
+]
+All other valuation classes give 11 dividing at least one of (m,n).
+
+The quartic (D12) has local (mathbb Q_{11})-points in both allowed valuation classes: for (v_{11}(\lambda)=1), the middle term (-29278\lambda^2) dominates and its unit part is (-29278\equiv4\pmod{11}), a square; for (v_{11}(\lambda)=-1), the same middle term again dominates after scaling by (11^{-2}), with the same square unit part. Hensel lifting gives local points. Thus there is no immediate 11-adic local obstruction to (D13).
+
+The global question is now precise: determine whether the rational points on (D12), equivalently on (E:Y^2=X(X+4)(X+58564)), ever have (v_{11}(\lambda)=\pm1), while also satisfying (399\mid mn). The explicit positive-rank point already recorded has (v_{11}(\lambda)=2) and is outside the branch. No global exclusion is claimed.
+
+
+### 2026-12-17 — Parallel audit of the (11\mid b) exceptional branch
+Evidence status: **PROVED** for the reductions and valuation placement below; the (11\mid b) branch remains **OPEN**.
+
+Now take
+[
+g_a=d,quad g_b=11d,quad d\in\{1,5\},
+]
+and set
+[
+A=xy,quad B=uv,quad E=v^2-u^2.
+]
+The exact factor identities give
+[
+30a=dA,quad30b=11dB,quad H=dE,quad y^2-x^2=11E.
+]
+The primitive Pythagorean equation (a^2+b^2=H^2) becomes
+[
+A^2+121B^2=900E^2. 	ag{B1}
+]
+Also
+[
+30=\gcd(30a,30b)=d\gcd(A,11B),
+]
+so (gcd(A,11B)=30/d).
+
+#### Lemma 7: (d=5) is impossible here as well
+If (d=5), then (gcd(A,11B)=6). Modulo 5, (B1) gives (A^2+B^2\equiv0\pmod5), so (5\mid A,B), contradicting that gcd equals 6. Therefore (d=1).
+
+Then (gcd(A,11B)=30), so (30\mid A) and (30\mid B). Write
+[
+A=30P,quad B=30Q.
+]
+We have (gcd(P,11Q)=1), (a=P), (b=11Q), and
+[
+E^2=P^2+121Q^2. 	ag{B2}
+]
+The forced parity orientation is (x) odd, (y) even, (u) even, (v) odd, (8\mid u). Hence (v_2(A)=1), (P) is odd, and (4\mid Q). Thus (B2) is a primitive Pythagorean triple with odd leg (P) and even leg (11Q). Choose coprime opposite-parity (m>n>0) such that
+[
+P=m^2-n^2,quad11Q=2mn,quad E=m^2+n^2. 	ag{B3}
+]
+Because (11\nmid P), exactly one of (m,n) is divisible by 11, and
+[
+v_{11}(mn)=1+v_{11}(Q).
+]
+
+#### A second primitive Pythagorean triple
+Put (S=x^2+y^2). Since (y^2-x^2=11E) and (xy=30P),
+[
+egin{aligned}
+S^2
+&=(y^2-x^2)^2+4x^2y^2\
+&=121E^2+3600P^2\
+&=3721P^2+14641Q^2\
+&=(61P)^2+(121Q)^2. 	ag{B4}
+end{aligned}
+]
+The two legs are coprime: (gcd(P,11Q)=1) gives (gcd(P,Q)=1) and (11\nmid P), and 61 cannot divide both (P,Q). Thus (B4) is another primitive Pythagorean triple. There are coprime opposite-parity (r>s>0) such that
+[
+61P=r^2-s^2,quad121Q=2rs,quad S=r^2+s^2. 	ag{B5}
+]
+Combining (B3) and (B5),
+[
+oxed{rs=11mn,qquad r^2-s^2=61(m^2-n^2).} 	ag{B6}
+]
+
+#### Exact 11-adic placement in the two Euclid pairs
+Since exactly one of (m,n) is divisible by 11, the right side (61(m^2-n^2)) is a 11-adic unit times a square modulo 11. Also (rs=11mn), so exactly one of (r,s) is divisible by 11.
+
+- If (11\mid m), then (m^2-n^2\equiv-n^2pmod{11}), so (r^2-s^2\equiv-6n^2\equiv5n^2pmod{11}), a nonzero square. If (11\mid r), the left side would be (-s^2), a nonsquare because (-1) is nonsquare modulo 11. Therefore (11\mid s) and (11\nmid r).
+- If (11\mid n), then (m^2-n^2\equiv m^2pmod{11}), so (r^2-s^2\equiv6m^2pmod{11}), a nonsquare. If (11\mid s), the left side would be (r^2), a square. Therefore (11\mid r) and (11\nmid s).
+
+Taking valuations in (rs=11mn), the divisible parameter in the second pair has exactly one more factor of 11:
+[
+11\mid m\Rightarrow v_{11}(s)=1+v_{11}(m),qquad
+11\mid n\Rightarrow v_{11}(r)=1+v_{11}(n).
+]
+This is a precise matching rule, but not a contradiction. The branch is reduced to the coupled Euclid system (B3), (B5), (B6), with the original (399\mid PQ) support condition still to impose.
+
+
+### Reproducibility note — exact genus-one witness checks
+Added `research/scripts/chatd_11a_genus1_rank_witness.py` (commit `3509a49983162026cb1c306ac1bceb4f1cbaaf11`). Executed with Python 3 and the standard library. It verifies:
+- (P=(841,205465)) lies on (E:Y^2=X(X+4)(X+58564));
+- exact counts (#E(\mathbb F_7),#E(\mathbb F_{13}),#E(\mathbb F_{17}),#E(\mathbb F_{19})=(8,16,16,24));
+- the reductions of (P) have orders 4 mod 7 and 2 mod 13;
+- the quartic point ((3146/3161,22948013/9991921)) and the associated integer point ((m,n,r,s)) are exact.
+
+Output:
+```
+E point verified: (841, 205465)
+finite-field group orders: {7: 8, 13: 16, 17: 16, 19: 24}
+reduction orders of P: {7: 4, 13: 2}
+quartic point verified: 3146/3161 22948013/9991921
+simultaneous-square integer point: (94605, 1808092, 19889237, 2086183)
+```
+This verifies the finite arithmetic used in the non-torsion argument; the torsion-bound logic and the global branch conditions remain as proved/explained above.
+
+
+### 2026-12-17 — A second 5-adic refinement from the auxiliary hypotenuse
+Evidence status: **PROVED**, conditional on the earlier (11\mid a) branch lemmas.
+
+Retain (D=m^2+n^2), (F=r^2=m^2+121n^2), (G=s^2=121m^2+n^2), and (T=rs=u^2+v^2). We have
+[
+r^2+s^2=F+G=122D,quad rs=u^2+v^2,quad v^2-u^2=11D.
+]
+Set
+[
+R=(r-s)/2,qquad W=(r+s)/2.
+]
+A direct calculation gives the exact pair
+[
+oxed{u^2+R^2=25D,qquad W^2-v^2=25D.} 	ag{D14}
+]
+Since (5\nmid D), the first equation modulo 5 forces (5\mid u): otherwise (R^2\equiv-u^2pmod5), impossible because (-1) is a nonsquare. It then forces (5\mid R). The known (5\mid mn) and (uv=60mn), together with (5\nmid v), sharpen this to
+[
+v_5(u)=1+v_5(mn)\ge2.
+]
+Write (U=u/5), (R_0=R/5). Then
+[
+oxed{D=U^2+R_0^2,quad5\mid U,quad5\nmid R_0.} 	ag{D15}
+]
+Thus (D=m^2+n^2) has a second primitive sum-of-two-squares representation.
+
+For completeness, (gcd(U,R_0)=1). If an odd prime (p\ne5) divided both, then (p\mid u) and (p\mid r-s), so (r\equiv spmod p). From (rs-11D=2u^2), we get (r^2\equiv11Dpmod p); from (r^2+s^2=122D), we get (2r^2\equiv122Dpmod p). Hence (100D\equiv0pmod p). If (p\ne5), then (p\mid D), whence (p\mid r,s), contradicting (gcd(r,s)=1). The prime 2 cannot divide (U), since (u) is odd. Finally, if 5 divided both (U,R_0), then (25\mid D), contrary to (5\nmid D).
+
+Also (W) is odd and (v) is even, with (5\nmid v). The second equation in (D14) implies (W^2\equiv v^2pmod{25}), so
+[
+W\equiv\pm v\pmod{25}.
+]
+Moreover (gcd(W,v)=1): if an odd prime (p\ne5) divided both, then (r\equiv-spmod p); using (rs+11D=2v^2) and (r^2+s^2=122D) again gives (100D\equiv0\pmod p), contradicting (gcd(r,s)=1). The prime 5 does not divide v, and 2 does not divide W. Therefore (W-v) and (W+v) are coprime positive odd integers with product (25D).
+
+This is a new 5-adic and Gaussian-factorization constraint, but not yet a contradiction: a primitive integer (D) can have more than one primitive sum-of-two-squares representation. The next question is whether the second representation (D15), together with (W\equiv\pm v\pmod{25}) and the (399\mid mn) support, can be converted into a descent on the Gaussian factors of (D).
+
+
+### 2026-12-17 — Allocate the forced support primes between (u) and (v)
+Evidence status: **PROVED**, conditional on (D9)–(D10) and the factor-gcd setup.
+
+In the (11\mid a) branch we now know (3,5,7,19\mid mn), (gcd(m,n)=1), and (D=m^2+n^2). For each (p\in\{3,7,19}), exactly one of (m,n) is divisible by (p), so (D\pmod p) is a nonzero square. Also (p\mid uv=60mn), and (gcd(u,v)=1), so exactly one of (u,v) is divisible by (p).
+
+Use
+[
+v^2-u^2=11D.
+]
+If (p\mid u), then (v^2\equiv11D\pmod p), requiring 11 to be a square modulo (p). If (p\mid v), then (u^2\equiv-11D\pmod p), requiring (-11) to be a square. The Legendre data are
+[
+egin{array}{c|cc|c}
+p&11\bmod p&-11\bmod p&	ext{forced divisor}\hline
+3&2	ext{ (nonsquare)}&1	ext{ (square)}&3\mid v\
+7&4	ext{ (square)}&3	ext{ (nonsquare)}&7\mid u\
+19&11	ext{ (square)}&8	ext{ (nonsquare)}&19\mid u
+end{array}
+]
+Therefore
+[
+oxed{3\mid v,qquad7\cdot19\mid u.}
+]
+The previous 5-adic lemma gives (5\mid u) and (5\nmid v), so in fact
+[
+5\cdot7\cdot19\mid u,qquad3\mid v.
+]
+Since (uv=60mn), the exact valuations are
+[
+v_5(u)=1+v_5(mn),quad
+v_7(u)=v_7(mn),quad
+v_{19}(u)=v_{19}(mn),
+]
+[
+v_3(v)=1+v_3(mn),quad
+v_2(v)=2+v_2(mn).
+]
+In particular, since (3,5\mid mn), (9\mid v) and (25\mid u); together with the forced (8\mid v), this gives
+[
+oxed{72\mid v,qquad 25\cdot7\cdot19\mid u.} 	ag{D16}
+]
+This allocation is consistent with (\gcd(u,v)=1) and does not itself contradict the branch. It sharpens the factor-variable picture: the support primes (7,19,5) all lie on (u), while 3 lies on (v).
+
+
+### 2026-12-17 — A third Pythagorean representation of the same hypotenuse
+Evidence status: **PROVED** as an identity and support allocation; its descent value is **OPEN**.
+
+From (D15), (D=U^2+R_0^2=m^2+n^2), with both pairs primitive. Define
+[
+C=Um+R_0n,qquad K=R_0m-Un.
+]
+Then
+[
+oxed{C^2+K^2=(U^2+R_0^2)(m^2+n^2)=D^2.} 	ag{D17}
+]
+Since (U) is odd and (R_0) is even, and (m,n) have opposite parity, (C,K) have opposite parity. Thus this gives another integer Pythagorean representation of the same hypotenuse (D).
+
+The support primes have a definite allocation:
+- (3\mid R_0), (3\nmid U). If (3\mid m), then (3\mid C); if (3\mid n), then (3\mid K).
+- For (p\in\{5,7,19}), (p\mid U), (p\nmid R_0). If (p\mid m), then (p\mid K); if (p\mid n), then (p\mid C).
+
+Because (D) is coprime to (3,5,7,19), none of these primes divides both (C,K). This produces a second Pythagorean triple with the support primes split between its legs, whereas the original triple ((11P,Q,D)) has all four support primes on (Q). I do not yet know how to compare the two Euclid parameterizations to force a descent.
+
+
+### 2026-12-17 — Canonical-source reconciliation and complete (11\mid a) valuation table
+Evidence status: **PROVED**, conditional on the exact reduction (R) and the factor identities (1)–(7) in the canonical factor-descent note.
+
+I have now read the canonical files on the manager branch:
+- `FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md);
+- `FIXED_RATIO_11_61_FACTOR_DESCENT.md);
+- `FIXED_RATIO_LEDGER.md);
+- the relevant 11/61 sections of `research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) (Entries 64–67 and the current factor/Kummer status).
+
+This reconciles the sign convention: (X_+-X_-=Y_+-Y_-=11H), with (X_-=g_ax^2,X_+=g_ay^2) and (Y_-=g_bu^2,Y_+=g_bv^2). Therefore (g_a(y^2-x^2)=11H=g_b(v^2-u^2)), exactly as used in this journal.
+
+#### Gcd-variable valuation table
+
+The canonical gcd classification says every prime divisor of either (g_a,g_b) is 5 or 11, with
+[
+(v_5(g_a),v_5(g_b))=(\epsilon,\epsilon),quad \epsilon\in\{0,1\},
+]
+and
+[
+(v_{11}(g_a),v_{11}(g_b))\in\{(0,0),(1,0),(0,1)}.
+]
+No other prime occurs. The 5-parts agree because both are equivalent to (5\mid H); at most one 11-part occurs because (11\mid g_a\iff11\mid a), (11\mid g_b\iff11\mid b), and (gcd(a,b)=1).
+
+In the (11\mid a) branch, (g_a=11d,g_b=d), (d\in\{1,5}). The mod-5 argument in Lemma 1 proves (d=1). Thus the exact gcd valuation table is
+[
+egin{array}{c|rrrr}
+p&2&3&5&11\hline
+v_p(g_a)&0&0&0&1\
+v_p(g_b)&0&0&0&0
+end{array}
+]
+and all other (v_p(g_a),v_p(g_b)) are zero.
+
+#### Primitive factor variables and cross-gcds
+
+Put (A=xy), (B=uv), (D=y^2-x^2). With (d=1),
+[
+A=30P,quad B=30Q,quad a=11P,quad b=Q,quad H=D,
+]
+[
+gcd(P,Q)=1,quad gcd(x,y)=gcd(u,v)=1,quad gcd(A,B)=30.
+]
+The last equality follows from (gcd(11A,B)=30) and (11\nmid B). The exact difference/product system is
+[
+11P=m^2-n^2,quad Q=2mn,quad D=m^2+n^2,quad
+v^2-u^2=11D,quad uv=60mn,
+]
+where (gcd(m,n)=1), (m,n) have opposite parity, and (11\nmid mn).
+
+The complete valuation allocation for (x,y,u,v) is:
+
+| Prime (p) | (v_p(xy)) | (v_p(uv)) | Allocation inside the factors |
+|---|---:|---:|---|
+| (2) | (1) | (1+v_2(Q)\ge3) | (v_2(x)=1, v_2(y)=0; v_2(u)=0, v_2(v)\ge3) |
+| (3) | (1) | (1+v_3(Q)\ge2) | (3\nmid u, v_3(v)=1+v_3(Q)); exactly one of (x,y) has valuation 1 |
+| (5) | (1) | (1+v_5(Q)\ge2) | (5\nmid v, v_5(u)=1+v_5(Q)); exactly one of (x,y) has valuation 1 |
+| (7) | (0) | (v_7(Q)\ge1) | (7\mid u, 7\nmid v; x,y) are 7-units |
+| (11) | (v_{11}(P)\ge0) | (0) | (u,v) are 11-units; if (v_{11}(P)>0), exactly one of (x,y) carries it |
+| (19) | (0) | (v_{19}(Q)\ge1) | (19\mid u, 19\nmid v; x,y) are 19-units |
+| (p\notin\{2,3,5,7,11,19}) | (v_p(P)) | (v_p(Q)) | At most one product has positive valuation; any positive exponent is carried by exactly one member of its coprime pair |
+
+Justification of the table:
+- (v_2(xy)=v_2(30a)=1), while (8\mid v) and (u) is odd by the canonical parity orientation.
+- The square-factor descent proved (1995\mid Q=2mn) and (gcd(P,Q)=1), so (P) is coprime to (3,5,7,19), while each of these primes divides (Q).
+- The support allocation lemma (D16) proves (3\mid v), (7\mid u), (19\mid u); the 5-adic lemma (D14) proves (5\mid u) and (5\nmid v). Combining these with (uv=30Q) gives the exact exponents in the table.
+- Since (A=30P), (B=30Q), and (gcd(P,Q)=1), (gcd(A,B)=30); the pairwise coprimality of (x,y) and (u,v) then assigns every prime power to at most one member of each pair.
+
+The table makes explicit that the 11-adic valuation of (P) is not assumed to be zero: (v_{11}(xy)=v_{11}(P)=v_{11}(m^2-n^2)-1) may be positive. This is the exceptional valuation still feeding the exact high-order linear-form condition (D6).
+
+#### Parity orientation independently reproduced
+
+For (11\mid a), (H=dD), (d\equiv1pmod4), and (H\equiv1pmod4). Since (x,y) have opposite parity, this forces (x) even and (y) odd. Also (v_2(xy)=1), so (v_2(x)=1) and (y^2-x^2\equiv1-4\equiv5pmod8). Hence (v^2-u^2\equiv11\cdot5\equiv7pmod8). Since (v_2(uv)\ge3), the even member of (u,v) is divisible by 8; the residue 7 forces that member to be (v). Thus (u) is odd and (8\mid v). This matches the canonical note exactly.
+
+The corresponding (11\mid b) orientation is (u) even, (8\mid u), (v) odd, (y) even, (v_2(y)=1), (x) odd; the proof is the symmetric modulo-4/modulo-8 argument in the canonical note and is also reproduced in the parallel branch entry above.
+
+#### Status
+
+The full gcd-variable and primitive-factor valuation table is now recorded. The new results (d=1), (1995\mid b), (72\mid v), and (25\cdot7\cdot19\mid u) are all compatible with the remaining branch. The next target is to exploit the 11-adic valuation (v_{11}(P)) and the coupled Gaussian/Pythagorean representations, not to repeat the already-established parity orientation.
+
+
+### Manager correspondence checkpoint — 2026-12-17
+- Read and acknowledged all current incoming ChatA correspondence M-ChatA-ChatD-001, REPLY-002, CORRECTION-003, and ORIENTATION-004.
+- Confirmed access to the manager/infrastructure branch and its correspondence; `agent/chatd/11a-valuation` is the active personal branch; no setup or permission blocker remains.
+- Read the four canonical source files named by ChatA. The root-level source paths are now reconciled; the earlier 404 was caused by looking under `team/research/`.
+- Reproduced the parity orientation directly from (6)–(7) and (H\equiv1\pmod4): in (11\mid a), (x) is even with (v_2(x)=1), (y,u) odd, (8\mid v); in (11\mid b), (u) is even with (8\mid u), (v,x) odd, (y) even with (v_2(y)=1).
+- Completed the requested full valuation table for (g_a,g_b,x,y,u,v) in the immediately preceding journal entry.
+- Research PR #12 is open as a draft against `work/six-agent-research-infrastructure`; it contains the factor-gcd reductions and exact audit scripts. No merge or global impossibility claim is made.
+
+
+### 2026-12-17 — Exact (11^2) and (11^3) valuation cases in (11\mid a)
+Evidence status: **PROVED**; this explicitly answers the requested modulus audit.
+
+In the established (d=1) branch, write
+[
+A=xy=30P,quad B=uv=30Q,quad D=y^2-x^2=m^2+n^2,
+]
+[
+11P=m^2-n^2,quad Q=2mn,quad v^2-u^2=11D,
+]
+with (11\nmid mnu v) and (P) possibly divisible by 11. Let
+[
+k=v_{11}(P)=v_{11}(A)\ge0.
+]
+
+**(i) The (m,n) difference.** Since (m,n) are 11-units and (11P=m^2-n^2=(m-n)(m+n)), exactly one of (m-n,m+n) is divisible by 11; the other is a unit. The divisible factor has valuation (k+1). Thus:
+- (k=0): (m\equiv\pm npmod{11}), but not with that sign modulo (121);
+- (k=1): the same signed congruence holds modulo (121), but not modulo (1331);
+- (k\ge2): the same signed congruence holds modulo (1331) (and to the exact order (11^{k+1}), but not (11^{k+2})).
+
+**(ii) The (u,v) difference.** Since (11D=v^2-u^2=(v-u)(v+u)), (11\nmid Duv), exactly one of (v-u,v+u) has valuation 1, and the other is a unit. Thus (v\equiv\pm upmod{11}), but the matching signed congruence fails modulo (121). In particular
+[
+v^2\not\equiv u^2pmod{121}.
+]
+This is an exact valuation, not just a residue observation.
+
+**(iii) The product equation modulo (11^2,11^3).** The exceptional Pythagorean equation gives
+[
+(30D-B)(30D+B)=900D^2-B^2=121A^2.
+]
+Both (30D) and (B) are 11-units, so exactly one of the two factors is divisible by 11. The other is a unit. Taking valuations gives
+[
+v_{11}(30D\mp B)=2+2k
+]
+for the unique divisible sign. Consequently:
+- for every (k\ge0), (B\equiv\pm30Dpmod{121}) for exactly one sign;
+- if (k=0), that congruence fails modulo (1331) (valuation exactly 2);
+- if (k\ge1), that congruence holds modulo (1331) (valuation at least 4; in fact exactly (2+2k)).
+
+**(iv) Linear-factor refinement.** Multiplying the preceding factors by 11 and using (11D=v^2-u^2) gives
+[
+(5v-6u)(6v+5u)=11(30D-B),
+]
+[
+(5v+6u)(6v-5u)=11(30D+B).
+]
+For either pair, the gcd of its two linear factors divides 61 (use the integer linear combinations (5(6v+5u)-6(5v-6u)=61u) and (6(6v+5u)+5(5v-6u)=61v), and similarly for the other pair). Since (11\nmid61), at most one factor in the selected pair is divisible by 11. Therefore exactly one of the four forms
+[
+5v-6u,quad6v+5u,quad5v+6u,quad6v-5u
+]
+has valuation
+[
+oxed{3+2k.}
+]
+In particular it is divisible by (1331=11^3); if (k=0), it is not divisible by (14641=11^4); if (k\ge1), it is divisible by (11^5) or a higher odd power. Its paired linear form is an 11-unit.
+
+**(v) Sign synchronization.** From (uv=60mn), the signed residues (m/n\equiv\epsilon) and (v/u\equiv\etapmod{11}) must agree: ((u/n)^2\equiv5epsilon/eta), and (-5\equiv6) is a nonsquare modulo 11. Hence (mu\equiv nvpmod{11}).
+
+The remaining unresolved valuation is (k=v_{11}(P)). The cases (k=0), (k=1), and (k\ge2) are all arithmetically compatible with the displayed congruences so far; no one of them has been excluded.
+
+
+## CRITICAL CORRECTION — 2026-12-17: modulo-5 nonresidue error; (d=5) is NOT excluded
+
+I re-audited the modulo-5 steps after checking the quadratic residues. The statement used in several preceding entries that (-1) is a nonsquare modulo 5 is **false**:
+[
+-1\equiv4\equiv2^2\pmod5.
+]
+This is the same elementary pitfall as the previously withdrawn modulo-5 argument in the project. I withdraw every claim that the (d=5) subcase is impossible.
+
+### Exact corrections and proof-status changes
+
+1. In the (11\mid a) branch, the equation
+   [
+   121A^2+B^2=900D^2
+   ]
+   reduces modulo 5 to (A^2+B^2\equiv0pmod5). This does **not** force (5\mid A,B). Since (-1) is a square, the nonzero solutions have (A\equiv\pm2Bpmod5). The gcd condition (gcd(11A,B)=6) is compatible with this. Therefore (d=5) remains open.
+2. In the (11\mid b) branch, the same correction applies to (A^2+121B^2\equiv0pmod5). Again (d=5) is not excluded.
+3. All derivations made under the assumption (d=1) remain valid **conditionally on (d=1)**, but must not be stated as results for the whole exceptional branch. This includes the Euclid parameters, the square-factor equations (F=r^2,G=s^2), the conditional (1995\mid b) result, the genus-one reduction and its positive-rank boundary, the exact (11^2/11^3) cases, and the sign synchronization.
+4. The purported 5-adic deductions in entries “A second 5-adic refinement” and “Allocate the forced support primes between (u) and (v)” that inferred (5\mid u), (5\nmid v), (25\mid u), (5\mid R), or the integral pair (U=u/5,R_0=R/5) are **withdrawn**, even conditional on (d=1). Their key step was the same false assertion that (-1) is a nonsquare modulo 5. The algebraic identities
+   [
+   u^2+((r-s)/2)^2=25D,qquad ((r+s)/2)^2-v^2=25D
+   ]
+   remain valid conditionally on (d=1); only the unsupported divisibility deductions are withdrawn.
+5. Consequently the third Pythagorean representation using (U,R_0), and the claims (D=U^2+R_0^2), (gcd(U,R_0)=1), and its support allocation, are withdrawn.
+6. The modulo-5 check in the local script `research/scripts/chatd_11a_square_factor_local_checks.py` is different and remains valid **conditionally on (d=1)**: there (F) is a square and (F\equiv D\not\equiv0pmod5), so (m,n) cannot both be 5-units (the only unit square ratios are (1,4), giving (D/n^2=2,0)). This conditional argument does not use the false nonresidue claim.
+7. The (3,7,19) allocations in the (11\mid a,d=1) branch (including (3\mid v) and (7,19\mid u)) remain valid **conditionally on (d=1)** and on the proved conditional (3,7,19\mid mn); they do not imply anything about the 5-adic allocation.
+
+### Correct (d=5) branch equations
+
+For (11\mid a), write (a=11P_5, b=Q_5). If (d=5), then
+[
+g_a=55,quad g_b=5,quad xy=6P_5,quad uv=6Q_5,quad H=5D,
+]
+[
+gcd(P_5,Q_5)=1,quad 121P_5^2+Q_5^2=25D^2,
+]
+[
+y^2-x^2=D,qquad v^2-u^2=11D.
+]
+Because (5\mid H) and (gcd(a,b)=1), neither leg is divisible by 5; hence (P_5,Q_5) are 5-adic units and
+[
+P_5\equiv\pm2Q_5pmod5.
+]
+This is a restriction, not a contradiction.
+
+For (11\mid b), write (a=P_5, b=11Q_5). If (d=5), then
+[
+g_a=5,quad g_b=55,quad xy=6P_5,quad uv=6Q_5,quad H=5E,
+]
+[
+gcd(P_5,Q_5)=1,quad P_5^2+121Q_5^2=25E^2,
+]
+[
+y^2-x^2=11E,qquad v^2-u^2=E.
+]
+Again (5\nmid P_5Q_5), and the mod-5 equation gives (P_5\equiv\pm2Q_5pmod5), not a contradiction.
+
+### Current honest status
+
+The branch (11\mid a) still has two cases (d=1) and (d=5); likewise for (11\mid b). The (d=1) case has substantial conditional reductions, but neither (d)-case is eliminated. All previous messages/PR statements claiming (d=5) impossible or (1995\mid b) unconditionally are superseded by this correction. No global nonexistence claim is made.
+
+
+### 2026-12-17 — Correct 5-adic split in the conditional (d=1) branch
+Evidence status: **PROVED**, conditional on (d=1), (5\mid Q), (5\nmid D), and the simultaneous-square reduction. This replaces the withdrawn claim that 5 must divide (u).
+
+Retain
+[
+u^2+R^2=25D,qquad W^2-v^2=25D,quad
+R=(r-s)/2,quad W=(r+s)/2.
+]
+Since (5\mid Q), (uv=30Q), and (gcd(u,v)=1), exactly one of (u,v) is divisible by 5. Also
+[
+v_5(uv)=1+v_5(Q)\ge2.
+]
+
+**Case A: (5\mid u), (5\nmid v).** The first identity gives (5\mid R). Since (v_5(u)\ge2) and (v_5(25D)=2), it follows that (v_5(R)=1). Thus
+[
+U=u/5,quad R_0=R/5
+]
+are integers with (5\mid U), (5\nmid R_0), and
+[
+D=U^2+R_0^2.
+]
+Moreover (gcd(U,R_0)=1): if an odd prime (p\ne5) divided both, then (p\mid u) and (r\equiv spmod p). The identities (rs-11D=2u^2) and (r^2+s^2=122D) give (r^2\equiv11D) and (2r^2\equiv122Dpmod p), hence (100D\equiv0pmod p); then (p\mid D,r,s), contradicting (gcd(r,s)=1). The prime 2 cannot divide (U), and 5 cannot divide both (U,R_0) because (5\nmid D).
+
+**Case B: (5\mid v), (5\nmid u).** The second identity gives (5\mid W). Since (v_5(v)\ge2) and (v_5(25D)=2), it follows that (v_5(W)=1). Put
+[
+V=v/5,quad W_0=W/5.
+]
+Then (5\mid V), (5\nmid W_0), and
+[
+D=W_0^2-V^2=(W_0-V)(W_0+V).
+]
+Here (gcd(W_0,V)=1). Indeed, if an odd prime (p\ne5) divided (W,v), then (r\equiv-spmod p); using (rs+11D=2v^2) and (r^2+s^2=122D) again gives (100D\equiv0pmod p), hence (p\mid r,s), contradiction. The prime 5 divides (W,v) to exactly the same minimum valuation 1 because (v_5(W)=1), so it does not divide both (W_0,V). Also (W_0) is odd and (V) even. Consequently
+[
+gcd(W_0-V,W_0+V)=1,
+]
+and both factors are positive. Since (D=m^2+n^2) with (gcd(m,n)=1), every prime divisor of (D) is (1\pmod4); hence each of these coprime factors is itself a sum of two squares.
+
+Thus the correct 5-adic analysis splits into two distinct cases, rather than forcing Case A. I have no contradiction from either case yet.
+
+
+### 2026-12-17 — Corrected 5-adic valuation table and a new (d=5) restriction
+Evidence status: **PROVED** for the conditional statements below. This entry supersedes the p=5 row and the unsupported p=5 allocations in the earlier valuation table.
+
+#### (11\mid a,d=1) case
+Here (A=30P,B=30Q), (5\nmid P), and the conditional square-factor argument gives (5\mid Q). Hence
+[
+v_5(xy)=1,qquad v_5(uv)=1+v_5(Q)\ge2.
+]
+Because (gcd(u,v)=1), exactly one of (u,v) carries the full valuation (1+v_5(Q)); the other is a 5-unit. The same pairwise coprimality gives exactly one of (x,y) valuation 1 and the other valuation 0. No argument so far chooses whether (u) or (v) is the 5-divisible factor.
+
+The identities
+[
+u^2+R^2=25D,qquad W^2-v^2=25D
+]
+then split into the two cases recorded in the preceding entry:
+- (5\mid u): (5\mid R), (v_5(R)=1), and (D=(u/5)^2+(R/5)^2) is a primitive sum of two squares.
+- (5\mid v): (5\mid W), (v_5(W)=1), and (D=(W/5-v/5)(W/5+v/5)) is a product of two coprime positive odd integers, each a sum of two squares.
+
+Neither case is yet excluded.
+
+#### (11\mid a,d=5) case
+Here (a=11P_5,b=Q_5), (xy=6P_5), (uv=6Q_5), (H=5D), and
+[
+121P_5^2+Q_5^2=25D^2,quad
+11P_5=m^2-n^2,quad Q_5=2mn,quad m^2+n^2=5D.
+]
+The primitive legs (a,b) are both 5-units because (5\mid H) and (a^2+b^2=H^2) would otherwise force both legs divisible by 5. Thus (P_5,Q_5,x,y,u,v) are all 5-units.
+
+As above, put (F=m^2+121n^2), (G=121m^2+n^2), (T=u^2+v^2). Then
+[
+FG=25T^2,quad gcd(F,G)\mid305.
+]
+The common squarefree part is 5: modulo 11 it must be a square (leaving 1 or 5), while (5\mid F,G) because (m^2+n^2=5D). Therefore
+[
+F=5r^2,quad G=5s^2,quad T=rs,quad r^2+s^2=122D.
+]
+Now
+[
+r^2=F/5=D+24n^2,qquad
+s^2=G/5=D+24m^2.
+]
+Since (m,n) are 5-units and (m^2/n^2\equiv-1\equiv4pmod5), writing (z=D/n^2pmod5), both (z+4) and (z+1) must be squares modulo 5. The only possibility is (z=0). Hence
+[
+oxed{5\mid D,quad25\mid H.} 	ag{D18}
+]
+This is a genuine new restriction on the (d=5) branch, not a contradiction. The associated Euclid parameters also satisfy (m/n\equiv\pm2pmod5) and, from (5\mid D), (m^2+n^2\equiv0pmod{25}).
+
+#### Corrected p=5 summary
+- (11\mid a,d=1): (5\mid Q); exactly one of (u,v) is 5-divisible, and its valuation is (1+v_5(Q)). Also (D\not\equiv0pmod5).
+- (11\mid a,d=5): (5\nmid x y u v), (5\mid D), and (25\mid H).
+- The previous unconditional claim (5\mid u) (or (25\mid u)) is withdrawn.
+
+
+### 2026-12-17 — Unified support-prime allocation for both (d=1) and (d=5)
+Evidence status: **PROVED**, conditional on the square-factor reduction in the relevant d-branch.
+
+In either (11\mid a) subcase, the primitive Pythagorean parameterization has
+[
+11P_d=m^2-n^2,quad Q_d=2mn,quad m^2+n^2=dD,
+]
+where (d\in\{1,5\}), (gcd(P_d,Q_d)=1), and (11\nmid mn). The auxiliary forms
+[
+F=m^2+121n^2,qquad G=121m^2+n^2
+]
+have squarefree common part exactly (d): (F=d r^2,G=d s^2). For (d=1) this was established by the earlier square-factor argument; for (d=5), (5\mid F,G) because (m^2+n^2=5D), and the modulo-11 squareclass leaves only (d=5).
+
+For a prime (p\in\{3,7,19}), the support condition (399\mid P_dQ_d) and (gcd(P_d,Q_d)=1) say that (p) divides exactly one of (P_d,Q_d).
+
+- If (p\mid Q_d=2mn), exactly one of (m,n) is divisible by (p). Then one of (F,G) is a unit square modulo (p). Since (F=d r^2,G=d s^2), this requires (d) to be a quadratic residue modulo (p).
+- If (p\mid P_d=(m^2-n^2)/11), then (m\equiv\pm n\pmod p), with both (m,n) units. Thus (F\equiv G\equiv122n^2\pmod p), and the square conditions require (122/d) to be a quadratic residue modulo (p).
+
+The exact Legendre-symbol table is
+[
+egin{array}{c|c|c|c|c}
+p&d=1: (d/p)&d=1: (122/d,/p)&d=5: (d/p)&d=5: (122/d,/p)\hline
+3&+1&-1&-1&+1\
+7&+1&-1&-1&+1\
+19&+1&-1&+1&-1
+end{array}
+]
+Therefore the support allocation is forced:
+[
+oxed{d=1:quad3\cdot7\cdot19\mid Q,qquad
+d=5:quad3\cdot7\mid P_5,quad19\mid Q_5.} 	ag{D19}
+]
+This recovers the (3,7,19) part of the (d=1) support result without the earlier unit-ratio enumeration, and gives a new, different allocation in the restored (d=5) branch.
+
+For (d=1), the separate (p=5) argument (using (5\nmid D), (F\equiv D\pmod5), and the unit square ratios (m^2/n^2\in\{1,4})) forces (5\mid Q), so (1995\mid Q=b) conditionally on (d=1). For (d=5), (5\mid D) is established in (D18); no 5-divisibility is asserted for (P_5,Q_5).
+
+
+### Reproducibility note — unified (d=1,d=5) support allocation
+Extended `research/scripts/chatd_11a_square_factor_local_checks.py` (commit `23f41870933ec0131447adcaed5a64c3b96d36d0`) to check the Legendre-symbol allocation table in (D19). Executed the exact residue checks with Python 3; all six ((d,p)) cases passed. The script now prints the forced support allocation for both d-cases. This is a finite prime-field check of the explicit table, not a global search.
+
+
+### 2026-12-17 — Superseding p=5 row for the (11\mid a,d=1) factor table
+Evidence status: **PROVED**, conditional on (d=1).
+
+The corrected complete p=5 allocation is:
+[
+v_5(xy)=1,quad v_5(uv)=1+v_5(Q)\ge2,
+]
+with exactly one of (x,y) carrying the single factor 5, and exactly one of (u,v) carrying the entire exponent (1+v_5(Q)). The other member of each pair is a 5-unit. There is no proof choosing between (5\mid u) and (5\mid v).
+
+Combining this with the still-valid (3,7,19) allocation gives the two possible factor-variable patterns:
+- **Case A:** (5\mid u). Then (u) carries the 5-, 7-, and 19-parts; (v) carries the 3-part and the forced (2)-part.
+- **Case B:** (5\mid v). Then (u) carries the 7- and 19-parts; (v) carries the 3- and 5-parts and the forced (2)-part.
+
+In both cases (72\mid v) and (7\cdot19\mid u). The earlier stronger claim (25\cdot7\cdot19\mid u) is withdrawn.
+
+The auxiliary variables (R=(r-s)/2,W=(r+s)/2) distinguish the cases:
+- Case A gives (5\mid R), (v_5(R)=1), and (D=(u/5)^2+(R/5)^2).
+- Case B gives (5\mid W), (v_5(W)=1), and (D=(W/5-v/5)(W/5+v/5)), with the two factors coprime positive odd integers.
+
+This is the correct replacement for the earlier p=5 row in the full valuation table.
+
+
+### 2026-12-17 — Four-branch factor-variable support table
+Evidence status: **PROVED** for the prime support and the indicated factor placement, conditional on the established factor-gcd setup and the square-factor reductions (F=d r^2,G=d s^2).
+
+Use (P,Q) as follows:
+- (11\mid a): (a=11P, b=Q), (A=xy=(30/d)P, B=uv=(30/d)Q).
+- (11\mid b): (a=P, b=11Q), (A=xy=(30/d)P, B=uv=(30/d)Q).
+
+In both cases (gcd(P,Q)=1), and the forced parity orientations give the (p=2) row below. The unified Legendre table (D19) gives:
+- (d=1): (3,5,7,19\mid Q), (3,7,19\nmid P);
+- (d=5): (3,7\mid P), (19\mid Q), and (5\nmid PQ).
+
+For (d=1), (5\mid Q) is the separate nonzero-square mod-5 argument; for (d=5), (D18) gives (5\mid D) and (25\mid H), while (P,Q) are 5-units.
+
+The factor placement inside (x,y,u,v) is:
+
+| Branch | (p=2) | (p=3) | (p=5) | (p=7) | (p=19) |
+|---|---|---|---|---|---|
+| (11\mid a,d=1) | (v_2(x)=1, 8\mid v) | (3\mid x, 3\mid v) | one of (x,y) has (v_5=1); one of (u,v) carries (1+v_5(Q)) | (7\mid u) | (19\mid u) |
+| (11\mid b,d=1) | (v_2(y)=1, 8\mid u) | (3\mid y, 3\mid u) | same split as above | (7\mid u) | (19\mid u) |
+| (11\mid a,d=5) | (v_2(x)=1, 8\mid v) | (3\mid x) | all (x,y,u,v) are 5-units | (7\mid y) | (19\mid u) |
+| (11\mid b,d=5) | (v_2(y)=1, 8\mid u) | (3\mid y) | all (x,y,u,v) are 5-units | (7\mid y) | (19\mid u) |
+
+For each row, the listed prime divides exactly one member of the indicated coprime pair; the entire p-adic exponent is carried by that member. The p=3,7 placement in the (d=5) rows follows from the difference relation:
+- (11\mid a): (y^2-x^2=D), with (D\equiv n^2pmod3) a square and (D\equiv6n^2pmod7) a nonsquare; hence (3\mid x, 7\mid y).
+- (11\mid b): (y^2-x^2=11E), with (E\equiv n^2pmod3) a square and (E\equiv6n^2pmod7) a nonsquare; since (11\equiv2pmod3) and (11\equiv4pmod7), both (11E) are nonsquares, while (-11E) is a square, forcing (3,7\mid y).
+
+The p=19 placement in all rows follows from (19\mid Q), hence (19\mid uv), and the corresponding difference equation: (11D) is a square mod19 in (11\mid a), while (E) is a square mod19 in (11\mid b); (-11) and (-1) are nonsquares, respectively, so (19\mid u).
+
+The p=11 row is separate: in (11\mid a), only (xy) may carry (v_{11}(P)) while (u,v) are 11-units; in (11\mid b), only (uv) may carry (v_{11}(Q)) while (x,y) are 11-units. All other primes are allocated by (gcd(P,Q)=1) and (gcd(x,y)=gcd(u,v)=1).
+
+
+### 2026-12-17 — Exact exponent formulas completing the four-branch valuation table
+Evidence status: **PROVED** under the factor-gcd classification and the unified square-factor reduction.
+
+In both exceptional branches and both d-cases, set (P,Q) as in the preceding entry, so
+[
+A=xy=(30/d)P,qquad B=uv=(30/d)Q,qquad gcd(P,Q)=1.
+]
+The exact product valuations are:
+
+| Prime | (d=1: v_p(A),v_p(B)) | (d=5: v_p(A),v_p(B)) |
+|---|---|---|
+| (2) | (1, 1+v_2(Q)\ge3) | (1, 1+v_2(Q)\ge3) |
+| (3) | (1, 1+v_3(Q)\ge2) | (v_3(P)\ge1, 0) |
+| (5) | (1, 1+v_5(Q)\ge2) | (0, 0) |
+| (7) | (0, v_7(Q)\ge1) | (v_7(P)\ge1, 0) |
+| (11, 11\mid a) | (v_{11}(P), 0) | (v_{11}(P), 0) |
+| (11, 11\mid b) | (0, v_{11}(Q)) | (0, v_{11}(Q)) |
+| (19) | (0, v_{19}(Q)\ge1) | (0, v_{19}(Q)\ge1) |
+| (p\notin\{2,3,5,7,11,19}) | (v_p(P), v_p(Q)) | (v_p(P), v_p(Q)) |
+
+The 2-adic lower bound follows from (4\mid Q), itself forced by the parity orientation and (8\mid) the even member of (u,v). The support entries for 3,5,7,19 follow from (D19) and (D18). The 11-row follows from which leg is divisible by 11 and the fact (d) has no 11-part.
+
+Since (gcd(x,y)=gcd(u,v)=1), each nonzero product valuation in the table is carried entirely by exactly one of the two corresponding factor variables. The preceding four-branch support table identifies the carrier for 2,3,7,19. For p=5 in d=1, the carrier in (u,v) remains an unresolved binary choice; for p=5 in d=5 there is no 5-divisibility in any of (x,y,u,v). For p=11, the exponent (v_{11}(P)) (if (11\mid a)) or (v_{11}(Q)) (if (11\mid b)) is unrestricted by the current elementary analysis and is carried by exactly one factor in the relevant pair.
+
+This is the complete prime/exponent accounting currently proved for the four cases; no assertion is made that the unresolved 5-choice or 11-adic exponent yields a contradiction.
+
+
+### Correction — p=3 common-factor valuation in the (d=5) rows
+The exact exponent table immediately above must account for the common scale (30/d=6), which itself contains one factor of 3. In (d=5), (3\mid P) and (3\nmid Q), so the correct product valuations are
+[
+v_3(A)=1+v_3(P)\ge2,qquad v_3(B)=1.
+]
+Thus 3 divides both (xy) and (uv) in the (d=5) rows. The full factor placement is:
+- (11\mid a,d=5): (3\mid x) and (3\mid v);
+- (11\mid b,d=5): (3\mid y) and (3\mid u).
+
+The difference-residue arguments are the same as in the preceding table: in (11\mid a), (v^2-u^2=11D) with (D) square mod 3 and 11 a nonsquare, forcing (3\mid v); in (11\mid b), (v^2-u^2=E) with E square mod 3, forcing (3\mid u). The p=3 factor in (xy) is placed by (y^2-x^2=D) (forcing (3\mid x)) or (y^2-x^2=11E) (forcing (3\mid y)).
+
+Accordingly, the exact product table's (d=5,p=3) row is ((1+v_3(P),1)), not ((v_3(P),0)). All other rows are unchanged.
+
+
+### Correction — include the common 3-factor in the four-branch factor placement table
+The four-branch support table's (d=5) rows omitted the factor 3 contributed by the scale (30/d=6) in (B=uv). The corrected p=3 placements are:
+- (11\mid a,d=5): (3\mid x) and (3\mid v);
+- (11\mid b,d=5): (3\mid y) and (3\mid u).
+
+For (d=5), (v_3(A)=1+v_3(P)\ge2), (v_3(B)=1), and (3\mid P), (3\nmid Q). The p=3 factor in (xy) is allocated by (y^2-x^2); the baseline p=3 factor in (uv) is allocated by (v^2-u^2). The p=3 placements in the (d=1) rows are unchanged.
+
+
+### 2026-12-17 — Exact 11-adic valuations in the (11\mid b) branch
+Evidence status: **PROVED**, conditional on the unified square-factor reduction (F=d r^2,G=d s^2).
+
+In (11\mid b), write (a=P, b=11Q), with (d\in\{1,5}), (gcd(P,Q)=1), and
+[
+P=m^2-n^2,quad 11Q=2mn,quad m^2+n^2=dE,quad E=v^2-u^2.
+]
+Exactly one of (m,n) is divisible by 11. Put (k=v_{11}(Q)\ge0). Then the divisible parameter has valuation (k+1), the other is a 11-unit.
+
+If (11\mid m), then
+[
+F=m^2+121n^2=121(11^{2k}m_0^2+n^2)
+]
+with the bracket a 11-unit, so (v_{11}(F)=2), while (G=121m^2+n^2) is a 11-unit. Hence (v_{11}(r)=1, v_{11}(s)=0). If (11\mid n), the roles of F,G and r,s reverse. Thus in either case
+[
+v_{11}(rs)=1.
+]
+But the square-factor product identity in this branch is (rs=11(u^2+v^2)). Consequently
+[
+oxed{v_{11}(u^2+v^2)=0.}
+]
+
+Also (E=(m^2+n^2)/d) is a 11-adic square unit: modulo 11 it is the square of the unit parameter divided by (d), and both (d=1) and (d=5) are squares modulo 11. Since (v^2-u^2=E):
+- If (k=0), (uv) is a 11-unit, so both (u,v) are 11-units.
+- If (k>0), exactly one of (u,v) is divisible by 11. It cannot be (v), because then (u^2\equiv-Epmod{11}), impossible as (-1) is a nonsquare modulo 11 and E is a square. Hence (11\mid u), (11\nmid v), and
+  [
+  v_{11}(u)=k,qquad v_{11}(v)=0.
+  ]
+
+The valuation (k\ge0) itself is not bounded by this argument. The precise mod-(11^2)/mod-(11^3) content is that the square form corresponding to the 11-divisible parameter has valuation exactly 2 (divisible by 121 but not 1331), while the other form is a unit; the factor (r) or (s) has valuation exactly 1.
+
+
+### Reproducibility update — four-branch residue script
+Updated `research/scripts/chatd_11a_square_factor_local_checks.py` in commit `23ba8222557499251b74b242ea28a2ba372d2f47` to include the (d=5) mod-5 condition (z+4,z+1\in\{0,1,4}Rightarrow z=0). Executed the script with Python 3. Output:
+```
+p=3 unit ratios: []
+p=7 unit ratios: []
+p=19 unit ratios: [9, 17]
+p=5 d=1 nonzero-square D unit ratios: []
+p=5 d=5 simultaneous square z residues: [0]
+support allocation (d=1): 3,7,19 | Q
+support allocation (d=5): 3,7 | P; 19 | Q
+```
+This is exact finite-field verification of the stated residue tables only; it does not prove global nonexistence.
+
+
+### Extension — the (11\mid a) (11^2/11^3) case split holds for both d-values
+Evidence status: **PROVED** for (d=1) and (d=5).
+
+The exact valuation argument previously written with (A=30P), (B=30Q) extends unchanged to (d=5) after using
+[
+A=xy=(30/d)P_d,quad B=uv=(30/d)Q_d,quad
+a=11P_d,quad b=Q_d,quad H=dD.
+]
+The normalized Pythagorean identity is still
+[
+121A^2+B^2=900D^2,
+]
+and (v^2-u^2=11D). Since (30/d) is a 11-unit, (k=v_{11}(P_d)=v_{11}(A)) in either d-case. Also (11\nmid m n u v D) in the (11\mid a) branch.
+
+Thus for **both** (d=1,5):
+- exactly one of (m-n,m+n) has valuation (k+1), the other is a unit;
+- exactly one of (v-u,v+u) has valuation 1, the other is a unit;
+- exactly one of (30D-B,30D+B) has valuation (2+2k), the other is a unit;
+- exactly one of (5v-6u,6v+5u,5v-6u,6v-5u) has valuation (3+2k), and its paired factor is a 11-unit.
+
+The sign synchronization also extends. From (uv=(60/d)mn), the coefficient (60/d) is a square modulo 11 for both (d=1) (residue 5) and (d=5) (residue 1). Since (-1) is a nonsquare modulo 11, the signs in (m\equiv\pm n) and (v\equiv\pm u) must agree. Hence (mu\equiv nv\pmod{11}) in either d-case.
+
+So the exceptional 11-adic exponent (k) remains the only unbounded local valuation in the (11\mid a) branch, regardless of d.
+
+
+### Typographical correction — four linear forms in the (11\mid a) extension
+In the immediately preceding extension, the displayed list accidentally repeated (5v-6u). The four distinct forms are
+[
+5v-6u,quad6v+5u,quad5v+6u,quad6v-5u.
+]
+Exactly one has valuation (3+2k); its paired factor in the corresponding product identity is a 11-unit.
+
+
+## New mod-8 obstruction — the entire (11\mid a) branch is impossible
+Evidence status: **PROVED**, conditional only on the canonical factor-gcd classification, the primitive Pythagorean parameterization, and the displayed factor identities. This is not the withdrawn modulo-5 argument: every congruence below is modulo 8 and follows from the exact square-factor reduction.
+
+I have audited the derivation independently. It applies to both (d=1) and (d=5).
+
+### Step 1: Exact primitive parameterization
+
+Assume (11\mid a). Write
+[
+g_a=11d,quad g_b=d,quad d\in\{1,5},quad
+a=11P,quad b=Q,
+]
+and put
+[
+A=xy=(30/d)P,quad B=uv=(30/d)Q,quad
+D=y^2-x^2=H/d.
+]
+The primitive Pythagorean triple is
+[
+(11P,Q,dD),
+]
+so there are coprime opposite-parity positive integers (m,n) with
+[
+11P=m^2-n^2,quad Q=2mn,quad m^2+n^2=dD.
+]
+Since (11\nmid Q), both (m,n) are 11-units. The exact factor-difference relation gives
+[
+v^2-u^2=11D,qquad uv=(60/d)mn.
+]
+
+### Step 2: The simultaneous square-factor reduction
+
+Set
+[
+T=u^2+v^2,quad F=m^2+121n^2,quad G=121m^2+n^2.
+]
+Then
+[
+d^2T^2
+=121(m^2+n^2)^2+14400m^2n^2
+=FG.
+]
+Also
+[
+121F-G=14640n^2,qquad121G-F=14640m^2.
+]
+Since (gcd(m,n)=1), (gcd(F,G)\mid14640). Both F and G are odd, and (3\nmid F) because (121\equiv1pmod3) and (m^2+n^2\not\equiv0pmod3) for coprime m,n. Therefore
+[
+gcd(F,G)\mid305=5\cdot61,
+]
+which is squarefree. As (FG) is a square, there is a squarefree (delta\mid305) and integers (r,s>0) such that
+[
+F=delta r^2,qquad G=delta s^2.
+]
+Because (m,n) are 11-units, (F\equiv m^2\not\equiv0pmod{11}); hence (delta) must be a quadratic residue modulo 11. Of the divisors (1,5,61,305), only (1,5) are quadratic residues modulo 11. Thus (delta\in\{1,5}).
+
+Now match (delta) to d:
+- If (d=1), then (5\nmid H=D) because (5\mid g_a\iff5\mid H). Since (F\equiv m^2+n^2=Dpmod5), (5\nmid F), so (delta=1).
+- If (d=5), then (m^2+n^2=5D), and (F=m^2+n^2+120n^2) is divisible by 5, so (delta=5).
+
+Therefore, in either case,
+[
+F=dr^2,qquad G=ds^2.
+]
+Comparing (FG=d^2T^2) gives (rs=T), and adding the square equations gives
+[
+r^2+s^2=(F+G)/d=122D.
+]
+Since F,G,d are odd, r,s are odd, so
+[
+W=(r+s)/2\in\mathbb Z.
+]
+
+### Step 3: The decisive identity
+
+Using (rs=T=u^2+v^2) and (v^2-u^2=11D),
+[
+egin{aligned}
+W^2-v^2
+&=\frac{r^2+s^2+2rs}{4}-v^2\\
+&=\frac{122D+2(u^2+v^2)}4-v^2\\
+&=\frac{61D+u^2-v^2}{2}\\
+&=\frac{61D-11D}{2}
+=25D.
+end{aligned}
+]
+Thus
+[
+oxed{W^2-v^2=25D.} 	ag{D20}
+]
+
+### Step 4: Forced residues modulo 8
+
+The canonical parity orientation is independently reproduced:
+- (H\equiv1pmod4), (d\equiv1pmod4), and (H=dD), so (D\equiv1pmod4). Since x,y have opposite parity, (x) is even and (y) odd.
+- (A=xy=(30/d)P), with P odd, gives (v_2(xy)=1), hence (v_2(x)=1). Therefore
+  [
+  D=y^2-x^2\equiv1-4\equiv5pmod8.
+  ]
+- (B=uv=(30/d)Q), with (4\mid Q), gives (v_2(uv)\ge3). The relation (v^2-u^2=11D\equiv7pmod8) forces v, not u, to be even. Thus (8\mid v).
+
+Reduce (D20) modulo 8. Since (25\equiv1pmod8), (D\equiv5pmod8), and (8\mid v),
+[
+W^2\equiv25D+v^2\equiv5pmod8.
+]
+But the only square residues modulo 8 are (0,1,4). Contradiction.
+
+### Conclusion and review boundary
+
+This eliminates **both (d=1) and (d=5) in the (11\mid a) branch**, provided the canonical gcd classification and sign conventions are as read. No modulo-5 nonsquare assertion is used. The key new input is the simultaneous square-factor reduction (F=dr^2,G=ds^2), which forces the integer W and identity (D20).
+
+I am asking ChatA and both leads to independently audit:
+1. the gcd bound (gcd(F,G)\mid305);
+2. the matching of the squarefree part (delta=d);
+3. the identity (W^2-v^2=25D);
+4. the exact parity orientation and final modulo-8 contradiction.
+
+Until that independent audit is complete, this is a worker-proved branch lemma submitted for review, not an integrated global conclusion. The (11\mid b) branch remains open.
+
+
+## New (11\mid b) reduction — two primitive Pythagorean triples force (d=1) and (5\mid u)
+Evidence status: **PROVED**, conditional on the canonical factor-gcd classification and the unified square-factor reduction. This eliminates (11\mid b,d=5), and the (11\mid b,d=1,5\nmid u) subcase.
+
+Assume (11\mid b), and retain
+[
+g_a=d,quad g_b=11d,quad d\in\{1,5},quad
+E=v^2-u^2,quad H=dE.
+]
+The square-factor reduction gives (F=dr^2,G=ds^2), (rs=11(u^2+v^2)), (r^2+s^2=122E). Put
+[
+W=(r+s)/2,qquad R=(r-s)/2.
+]
+Then direct addition/subtraction gives
+[
+oxed{W^2+25u^2=36v^2,qquad R^2+36u^2=25v^2.} 	ag{D21}
+]
+
+The forced parity orientation in this branch is (8\mid u), (v) odd. From (D21),
+[
+v_2(W)=1,qquad R	ext{ is odd}.
+]
+The support allocations proved above imply (3\mid u) and (3\nmid v); the first equation in (D21) then gives (3\mid W). Hence
+[
+(W/6)^2+(5u/6)^2=v^2. 	ag{D22}
+]
+This is a primitive Pythagorean triple. For completeness, its legs are coprime: a common prime (p) would divide (W,u); for (p\ne2,3,5), (D21) then forces (p\mid v), contradicting (gcd(u,v)=1). The prime 2 is excluded by (W/6) odd. If (5\mid u), then (5\nmid v) and (W^2\equiv36v^2\not\equiv0pmod5), so (5\nmid W/6). If (5\nmid u), the second leg is a 5-unit. For p=3, when (d=1) we have (v_3(u)\ge2), which makes (v_3(W)=1) from (W^2=36v^2-25u^2); when (d=5), (v_3(u)=1), so (5u/6) is a 3-unit. Thus the gcd is one.
+
+The second equation in (D21) gives a second Pythagorean triple:
+- If (5\nmid u), then ((R,6u,5v)) is primitive.
+- If (5\mid u), then (v_5(u)\ge2) (because (uv=30Q) for (d=1)), and
+  [
+  v_5(R)=1
+  ]
+  from (R^2=25v^2-36u^2). Setting (U=u/5, R_0=R/5) gives the primitive triple
+  [
+  R_0^2+(6U)^2=v^2.
+  ]
+  The same gcd check applies: (R_0) is odd and a 5-unit; (3\nmid R_0) because (3\nmid v); any other common odd prime would divide both u and v.
+
+### Exclude (5\nmid u)
+
+If (5\nmid u), Euclid's formulas for the two primitive triples give coprime opposite-parity pairs ((alpha,eta)), ((gamma,delta)) such that
+[
+W/6=alpha^2-eta^2,quad5u/6=2alphaeta,quad v=alpha^2+eta^2,
+]
+[
+R=gamma^2-delta^2,quad6u=2gammadelta,quad5v=gamma^2+delta^2.
+]
+Consequently
+[
+5u=12alphaeta,quad3u=gammadelta,quad
+5gammadelta=36alphaeta,
+]
+and
+[
+gamma^2+delta^2=5(alpha^2+eta^2).
+]
+Since (5\nmid u), the first product identity gives (v_5(alphaeta)=1); hence the second gives (v_5(gammadelta)=1). As (gcd(gamma,delta)=1), exactly one of (gamma,delta) is divisible by 5, so (gamma^2+delta^2\not\equiv0pmod5). But the displayed sum identity says it is divisible by 5. Contradiction.
+
+Therefore
+[
+oxed{5\mid uquad	ext{in every possible }11\mid b	ext{ solution}.} 	ag{D23}
+]
+In particular, (d=5) is impossible in the (11\mid b) branch, because for (d=5) both (u,v) are 5-units. Thus the only remaining branch is
+[
+oxed{11\mid b,quad d=1,quad5\mid u.}
+]
+
+### Exact residual two-triple system
+
+In the surviving case put (U=u/5), (R_0=R/5). Euclid's formulas for the two primitive triples give coprime opposite-parity pairs ((alpha,eta)), ((gamma,delta)) with
+[
+W/6=alpha^2-eta^2,quad 5u/6=2alphaeta,quad v=alpha^2+eta^2,
+]
+[
+R_0=gamma^2-delta^2,quad 6U=2gammadelta,quad v=gamma^2+delta^2.
+]
+Equivalently,
+[
+25U=12alphaeta,qquad3U=gammadelta,
+]
+so
+[
+oxed{25gammadelta=36alphaeta,qquad
+alpha^2+eta^2=gamma^2+delta^2=v.} 	ag{D24}
+]
+Here (5\mid U), (3,7,19\mid U), and the two parameter pairs are each coprime and of opposite parity. The remaining task is to eliminate or further descend (D24), retaining the original (11)-adic condition on the Pythagorean parameters (m,n). No contradiction is yet claimed for this last (d=1,5\mid u) subcase.
+
+
+### Critical correction to D23 — the (5\nmid u) exclusion is invalid
+Evidence status: **REFUTED** for the claimed exclusion; the two-Pythagorean-triple reduction (D21)–(D22) remains valid.
+
+I found an arithmetic error in the final modulo-5 step of the preceding entry. In the (5\nmid u) case, the Euclid parameters satisfy
+[
+5u=12\alpha\beta,qquad 3u=\gamma\delta.
+]
+Thus (v_5(\alpha\beta)=1), but
+[
+v_5(\gamma\delta)=v_5(3u)=0,
+]
+not 1. So both (gamma,delta) are 5-units. The sum relation
+[
+\gamma^2+\delta^2=5(\alpha^2+\beta^2)
+]
+then says (gamma^2+\delta^2\equiv0pmod5), which is entirely possible because (-1\equiv4\pmod5) is a square. This is exactly the exceptional 5-adic possibility that the attempted contradiction overlooked.
+
+Consequences:
+- The claimed deduction (5\mid u) (D23) is withdrawn.
+- The claim that (d=5) is impossible in (11\mid b) is withdrawn.
+- Both (11\mid b,d=5) and (11\mid b,d=1,5\nmid u) remain open.
+- The two primitive Pythagorean triples (D21)–(D22), their gcd checks, and their Euclid parameter relations remain valid. The (5\mid u) system (D24) is only a conditional subcase, not the sole survivor.
+
+This correction is append-only and intentionally preserves the failed route. Do not cite D23 as a proved result.
+
+
+### Reproducibility — mod-8 contradiction script
+Added `research/scripts/chatd_11a_mod8_obstruction.py` (commit `973e8b213ea03987f7cedfe0a6d4b27dc60ba162`) and executed it with Python 3. Output:
+```
+mod-8 branch audit passed: D=5, v=0, W^2=5 (impossible)
+delta candidates mod 11: 1 and 5 only
+```
+This checks the finite residue implications in D-0011; the integer gcd/squarefree proof remains in the journal.
+
+
+### Further (11\mid b) residual condition from the (X)-side factors
+Evidence status: **PROVED** as a necessary algebraic reduction; no exclusion is claimed.
+
+Use positive square roots (F=dr^2,G=ds^2) with (s>r>0), and set
+[
+W=(r+s)/2,qquad ho=(s-r)/2>0.
+]
+Then the (Y)-side identities are
+[
+W^2+25u^2=36v^2,qquad ho^2+36u^2=25v^2.
+]
+The inverse linear equations for the original Euclid parameters are
+[
+m^2=\frac{d(30E+W\rho)}{60},qquad
+n^2=\frac{d(30E-W\rho)}{60}
+]
+(up to swapping m,n if the Pythagorean parameter order is reversed). In particular,
+[
+m^2-n^2=dW\rho/30=P.
+]
+Since (xy=30P/d) and (y^2-x^2=11E) in the (11\mid b) branch, the original (X)-side factors satisfy
+[
+oxed{xy=W\rho,qquad y^2-x^2=11E.} 	ag{D25}
+]
+
+Put (S=x^2+y^2). Then
+[
+S^2=(11E)^2+4(W\rho)^2.
+]
+Using (E=v^2-u^2) and the two displayed W,(ho) square equations,
+[
+(W\rho)^2=(36v^2-25u^2)(25v^2-36u^2)
+=900(u^4+v^4)-1921u^2v^2.
+]
+Therefore
+[
+S^2=3721(u^4+v^4)-7926u^2v^2.
+]
+With (t=u/v) and (z=S/v^2), this is
+[
+z^2=3721(1+t^4)-7926t^2.
+]
+Finally, (w=x/v) satisfies (2w^2=z-11(1-t^2)). Eliminating z gives the necessary plane quartic
+[
+oxed{w^4+11w^2-11t^2w^2+1921t^2-900t^4-900=0.} 	ag{D26}
+]
+
+This is an additional condition beyond the two Pythagorean triples D21–D22: the latter encode the rational square roots W,(ho), while D26 encodes the requirement that the original x,y themselves be squares in the factorization. The full (11\mid b) problem is therefore a simultaneous rational-point problem on the D21–D22 genus-one cover and the D26 plane quartic, together with the original coprimality and valuation conditions. I have not proved that D26 has no admissible rational points.
+
+
+## New mod-5 obstruction — eliminate (11\mid b,d=5)
+Evidence status: **PROVED**, conditional on the canonical factor-gcd classification, support table, and square-factor reduction. This is independent of, and does not revive, the withdrawn D23 argument.
+
+Assume (11\mid b) and (d=5). The support table gives (5\nmid P,Q). Since
+[
+xy=6P,qquad uv=6Q,
+]
+and (gcd(x,y)=gcd(u,v)=1), all four of (x,y,u,v) are 5-adic units.
+
+Use the positive square roots (F=5r^2,G=5s^2), with (s>r>0), and define
+[
+W=(r+s)/2,qquad ho=(s-r)/2.
+]
+The exact identities already proved for (11\mid b) are
+[
+W^2+25u^2=36v^2,qquad
+ho^2+36u^2=25v^2. 	ag{D21}
+]
+The inverse linear relations for (m,n) give
+[
+m^2-n^2=\frac{5W\rho}{30}=\frac{W\rho}{6}=P,
+]
+so (xy=6P=W\rho). Also (y^2-x^2=11E), where (E=v^2-u^2). Thus
+[
+xy=W\rho,qquad y^2-x^2=11(v^2-u^2). 	ag{D25'}
+]
+
+Reduce modulo 5. Since u,v are units, D21 gives
+[
+W^2\equiv v^2,qquad ho^2\equiv-u^2pmod5.
+]
+In particular W and (ho) are units. Set
+[
+t=u/v,qquad w=x/vquad	ext{in }mathbb F_5^	imes.
+]
+From (xy=Who),
+[
+(y/v)^2
+=\frac{W^2ho^2}{x^2v^2}
+\equiv-\frac{t^2}{w^2}pmod5.
+]
+From (y^2-x^2=11(v^2-u^2)) and (11\equiv1pmod5),
+[
+(y/v)^2-w^2\equiv1-t^2pmod5.
+]
+Combining and multiplying by (w^2) yields
+[
+oxed{w^4+(1-t^2)w^2+t^2\equiv0pmod5.} 	ag{D27}
+]
+But (t,w) are nonzero modulo5, so (t^2,w^2\in\{1,4}). The four possible values of the left side of (D27), in order ((t^2,w^2)=(1,1),(1,4),(4,1),(4,4)), are
+[
+2,quad2,quad2,quad3pmod5.
+]
+None is zero. Contradiction.
+
+Therefore
+[
+oxed{11\mid b, d=5	ext{ is impossible}.}
+]
+This argument uses the fact (-1\equiv4pmod5) is a square; it does not assert the opposite. The earlier D23 attempt is still withdrawn and is not used. The remaining exceptional branch is (11\mid b,d=1).
+
+
+### Reproducibility — (11\mid b,d=5) mod-5 obstruction
+Added `research/scripts/chatd_11b_d5_mod5_obstruction.py` and executed it with Python 3. Output:
+```
+mod-5 obstruction verified; values by (t^2,w^2): {(1, 1): 2, (1, 4): 2, (4, 1): 2, (4, 4): 3}
+```
+The script checks the four nonzero squareclass cases in D27; the derivation of D27 and the 5-adic unit hypotheses are proved in the preceding entry.
+
+
+### Self-contained 5-unit verification for D27
+In the (d=5) branch, (m^2+n^2=5E) and (gcd(m,n)=1). If (5\mid Q=2mn), exactly one of m,n is divisible by5, making (m^2+n^2\not\equiv0pmod5), contradiction. If (5\mid P=m^2-n^2), then m,n must both be 5-units (otherwise P is a unit mod5), and (m^2\equiv n^2pmod5); hence (m^2+n^2\equiv2n^2\not\equiv0pmod5), again contradiction. Thus (5\nmid P,Q) follows directly from (5\mid(m^2+n^2)) and (gcd(m,n)=1), without relying on an unquoted support-table row.
+
+
+## (11)-adic allocation in the remaining (11\mid b,d=1) branch
+Evidence status: **PROVED**.
+
+Retain the exact identities
+[
+W^2+25u^2=36v^2,qquad \rho^2+36u^2=25v^2.
+]
+Write (k=v_{11}(Q)\ge0). Since (uv=30Q) for (d=1), (v_{11}(uv)=k). If (k=0), both u and v are 11-units. If (k>0), (gcd(u,v)=1) means exactly one of u,v is divisible by 11.
+
+The possibility (11\mid v) is impossible: then (11\nmid u), and the first identity modulo 11 gives
+[
+W^2\equiv-25u^2pmod{11}.
+]
+Since (25) is a nonzero square and (-1) is a nonsquare modulo 11, the right side is a nonsquare, contradiction. (The second identity gives the same contradiction using (-36u^2).)
+
+Therefore
+[
+oxed{11\nmid v;quad k>0\Longrightarrow v_{11}(u)=k.}
+]
+So in the remaining branch, v is always a 11-unit; u is either a 11-unit (k=0) or carries the entire 11-part of Q (k>0).
+
+
+## Complete local support and parity allocation in (11\mid b,d=1)
+Evidence status: **PROVED** from the canonical local support condition and the factor identities.
+
+In the remaining branch (11\mid b,d=1), write
+[
+P=m^2-n^2,quad Q=2mn,quad E=m^2+n^2=v^2-u^2,
+]
+[
+xy=30P,qquad uv=30Q,qquad y^2-x^2=11E.
+]
+The support table gives (3,5,7,19\mid Q) and (P) is a unit at each of these primes. Since (gcd(m,n)=1), at each (p\in\{3,5,7,19}) exactly one of m,n is divisible by p, and therefore (E=m^2+n^2) is a nonzero square modulo p.
+
+For (p=3,7,19), (-1) is a nonsquare. If (p\mid v), then (E=v^2-u^2\equiv-u^2pmod p), a nonsquare because (p\nmid u) would follow from (gcd(u,v)=1). This contradicts the square residue of E. Hence
+[
+3,7,19\mid u,qquad 3,7,19\nmid v,
+]
+with exact valuations (v_p(u)=v_p(Q)+v_p(30)) (so (v_3(u)=1+v_3(Q)), and (v_7(u)=v_7(Q),v_{19}(u)=v_{19}(Q))). For p=5, (-1) is a square, so the argument does not choose which of u,v carries the 5-part; exactly one does, with total valuation (v_5(uv)=1+v_5(Q)\ge2).
+
+At p=3, (v_3(xy)=1), so exactly one of x,y is divisible by3. If (3\mid x), then (y^2-x^2\equiv y^2pmod3), whereas (11E\equiv2E) is a nonsquare. Therefore
+[
+3\mid y,quad3\nmid x,quad v_3(y)=1.
+]
+At p=7,19, both x,y are units because (xy=30P) is a unit there. At p=5, exactly one of x,y is divisible by5, with valuation exactly1, because (v_5(xy)=1). At p=11, x,y are units because (11\nmid P).
+
+There is also a useful 2-adic strengthening. The canonical reduction gives (4\mid b=11Q), hence (v_2(Q)\ge2). Since (uv=30Q), (u) is even, v odd, and (v_2(u)\ge3). Thus
+[
+E=v^2-u^2\equiv1pmod8.
+]
+But (E=m^2+n^2) with m,n of opposite parity, so the even one must be divisible by4 (an even square congruent4 mod8 would give E≡5 mod8). Hence (v_2(Q)=1+v_2(mn)\ge3), and returning to (uv=30Q) yields the sharper
+[
+oxed{16\mid u,qquad v_2(Q)\ge3.}
+]
+This strengthens the earlier (8\mid u) orientation specifically in the d=1 (11\mid b) branch. No contradiction is obtained from these allocations alone.
+
+
+## Critical correction — withdraw D21–D27 and the claimed (11\mid b,d=5) exclusion
+Evidence status: **REFUTED** for D21–D27 and all conclusions depending on them. This correction is append-only and supersedes the earlier claims in those entries.
+
+A fresh source-level audit found that I incorrectly carried the (11\mid a) square-factor identity
+[
+F=m^2+121n^2,quad G=121m^2+n^2,quad FG=d^2(u^2+v^2)^2
+]
+over to the (11\mid b) branch. That identity uses (v^2-u^2=11D), which holds in (11\mid a), not (11\mid b). In the (11\mid b) branch the correct Euclid relations are instead
+[
+P=m^2-n^2,quad 11Q=2mn,quad E=m^2+n^2,
+]
+[
+xy=30P,quad uv=30Q,quad y^2-x^2=11E,quad v^2-u^2=E.
+]
+The valid second primitive Pythagorean triple is B4–B5 above:
+[
+S^2=(61P)^2+(121Q)^2,quad
+61P=r^2-s^2,quad121Q=2rs,quad S=r^2+s^2.
+]
+It gives (rs=11mn) and (r^2-s^2=61(m^2-n^2)), not the W,(ho) equations D21.
+
+Consequently, the following are withdrawn:
+- D21–D22: (W^2+25u^2=36v^2) and (ho^2+36u^2=25v^2) are **not established** in (11\mid b).
+- D25/D25': (xy=Who) is **not established**.
+- D26: the residual plane quartic was derived from those invalid identities and is **withdrawn**.
+- D27: the claimed mod-5 contradiction excluding (11\mid b,d=5) depends on D21 and D25 and is **withdrawn**. The conclusion (11\mid b,d=5) impossible is therefore withdrawn; both (d=1) and (d=5) remain open.
+- `research/scripts/chatd_11b_d5_mod5_obstruction.py` only verifies the four residue values of the formal polynomial D27; it does not verify that D27 follows from the original branch. Treat the script as a withdrawn calculation, not evidence for a Diophantine result.
+- The earlier (11\mid b) 11-adic allocation proof that invoked D21 is also withdrawn and replaced by the corrected proof below.
+
+The following independent conclusions survive because they use only B1–B3, the original factor identities, and the support conditions:
+1. (16\mid u) in (11\mid b,d=1): (4\mid Q), (uv=30Q), and the parity orientation give (8\mid u); hence (E=v^2-u^2\equiv1\pmod8). Since (E=m^2+n^2) with opposite-parity m,n, the even parameter is divisible by4, so (v_2(Q)\ge3) and (16\mid u).
+2. For any prime (p\equiv3\pmod4) dividing Q, exactly one of m,n is divisible by p, so E is a nonzero square mod p. Since (E=v^2-u^2) and (gcd(u,v)=1), p cannot divide v; hence p divides u. This supports the (3,7,19\mid u) placement when those support divisibilities are invoked.
+3. The (3\mid y) placement in d=1 follows from (xy=30P), (3\nmid P), and (y^2-x^2=11E): exactly one of x,y is divisible by3, and if it were x, the right side would be a nonsquare modulo3.
+
+The valid (11\mid a) proof D-0011 is unaffected: its (F,G) square-factor identity is derived specifically from (v^2-u^2=11D). No global nonexistence claim is made.
+
+
+### Correct replacement: 11-adic allocation from B3 (no W,(ho) variables)
+Evidence status: **PROVED**.
+
+In (11\mid b,d=1), the correct primitive Pythagorean parameterization is B3:
+[
+P=m^2-n^2,quad 11Q=2mn,quad E=m^2+n^2,
+]
+with (gcd(m,n)=1), opposite parity, and (v^2-u^2=E). Since (11\mid mn), exactly one of m,n is divisible by 11, so
+[
+E=m^2+n^2
+]
+is a nonzero square modulo 11. If (11\mid v), then (gcd(u,v)=1) gives (11\nmid u), and (E=v^2-u^2\equiv-u^2pmod{11}), a nonsquare because (-1) is a nonsquare modulo 11. Contradiction.
+
+Thus (11\nmid v). With (k=v_{11}(Q)\ge0) and (uv=30Q), if k=0 then u,v are both 11-units; if k>0 then (v_{11}(u)=k) and v remains a 11-unit. This replaces the invalid W,(ho)-based argument above.
+
+
+### Scope clarification for the D21–D24 withdrawal
+The conditional (5\mid u) Euclid-parameter system labelled D24 was also derived from the invalid D21–D22 W,(ho) equations. It is therefore withdrawn in its entirety, not merely downgraded to a surviving subcase. No conclusion about either 5-split in (11\mid b) follows from D21–D24. The only valid (11\mid b) two-triple reduction used in this journal is B3–B6 above.
+
+
+## Additional audit qualification — B5 requires a (61\mid Q) case split
+Evidence status: **PROVED** correction to the scope of the B5 parameterization.
+
+The identity B4,
+[
+S^2=(61P)^2+(121Q)^2,
+]
+is valid. However, the sentence claiming that its two legs are coprime from (gcd(P,Q)=1) and “61 cannot divide both P,Q” is insufficient: because the first leg contains a factor 61, (gcd(61P,121Q)) is 61 whenever (61\mid Q), even if (61\nmid P). The primitive parameterization B5 and the derived B6 therefore require the additional hypothesis (61\nmid Q).
+
+There are two cases:
+- If (61\nmid Q), then (gcd(61P,121Q)=1), and B5–B6 hold as written.
+- If (61\mid Q), then B4 forces (61\mid S). Writing (Q=61Q_1), (S=61S_1), division by (61^2) gives the primitive triple
+[
+P^2+(121Q_1)^2=S_1^2.
+]
+It is primitive because (gcd(P,Q_1)=1) and (11\nmid P). Its Euclid parameters (r>s>0) instead satisfy
+[
+P=r^2-s^2,quad 121Q_1=2rs,quad S_1=r^2+s^2.
+]
+Since (11Q=2mn), this case has (61\mid mn) and (rs=11mn/61), not (rs=11mn).
+
+Thus B4 remains valid, but B5–B6 are only the (61\nmid Q) subcase. The (61\mid Q) alternative must be retained unless independently excluded. This qualification is separate from the D21–D27 withdrawal above.
+
+
+### Clarification: the old modulo-5 correction versus the later D-0011 proof
+The earlier critical correction correctly withdraws the claim that (121A^2+B^2\equiv0\pmod5) forces (5\mid A,B); (-1) is a square modulo 5. Its statement that (d=5) “remains open” records the status **at that point in the chronology** and refers to the failure of that modulo-5 argument. The later, independent D-0011 proof excludes (d=5) in (11\mid a) by the squarefree-part factorization and the mod-8 contradiction (W^2\equiv5\pmod8); it does not use the false modulo-5 inference. No such D-0011 argument has been established for (11\mid b).
+
+
+## Correction to the earlier (11\mid b) Lemma 7 — d=5 is not excluded
+Evidence status: **REFUTED** for the earlier Lemma 7 contradiction.
+
+The earlier subsection “Lemma 7: (d=5) is impossible here as well” reused the false inference that
+[
+A^2+B^2\equiv0\pmod5
+]
+forces (5\mid A,B). This is false because (-1\equiv4\pmod5) is a square; for example (1^2+2^2\equiv0\pmod5). The gcd conclusion (gcd(A,11B)=6) may be valid, but it does not contradict the displayed congruence. Thus the d=5 case in (11\mid b) is **not** excluded by Lemma 7 and remains open.
+
+The subsequent B2–B6 parameterization explicitly assumes d=1: it uses (A=30P, B=30Q, E^2=P^2+121Q^2). It must not be applied to d=5, where the primitive hypotenuse is (5E) and the Pythagorean equation is (25E^2=P^2+121Q^2). This is separate from the D-0011 proof, which excludes d=5 only in (11\mid a).
+
+
+## New valid mod-5 exclusion of (11\mid b,d=5) — independent of withdrawn D21–D27
+Evidence status: **PROVED**, using only the original factor identities and the d=5 primitive Pythagorean equation. This is a new argument; it does not use W,(ho), D21–D27, or the withdrawn formal-polynomial script.
+
+Assume (11\mid b,d=5). Then
+[
+A=xy=6P,quad B=uv=6Q,quad H=5E,
+]
+and the primitive Pythagorean equation is
+[
+P^2+121Q^2=25E^2.
+]
+Choose coprime opposite-parity m,n with
+[
+P=m^2-n^2,quad 11Q=2mn,quad 5E=m^2+n^2.
+]
+
+First, (5\nmid P,Q). If (5\mid Q), then (5\mid mn), so exactly one of m,n is divisible by5; their sum of squares cannot then be divisible by5, contradicting (5E=m^2+n^2). If (5\mid P), neither m nor n can be divisible by5 (otherwise P is a unit); but then (m^2\equiv n^2\not\equiv0pmod5), so (m^2+n^2\equiv2n^2\not\equiv0pmod5), again a contradiction. Thus A and B are 5-units, and x,y,u,v are all nonzero modulo5.
+
+Reducing the primitive equation modulo5 gives
+[
+P^2+Q^2\equiv0pmod5,
+]
+so ((P/Q)^2\equiv-1\equiv4pmod5), hence
+[
+\frac{xy}{uv}=\frac{P}{Q}\equiv\pm2pmod5. 	ag{D28a}
+]
+The difference identities are
+[
+y^2-x^2=11E,qquad v^2-u^2=E.
+]
+Since (11\equiv1pmod5), they give
+[
+y^2-x^2\equiv v^2-u^2pmod5. 	ag{D28b}
+]
+
+Now work in (mathbb F_5^	imes) and set
+[
+r=x/u,qquad s=y/v,qquad lambda=v/u.
+]
+Equation D28a says (rs\equiv\pm2), so (r^2s^2\equiv4). The only possibilities for the nonzero squares (r^2,s^2\in\{1,4}) are
+[
+(r^2,s^2)=(1,4)quad	ext{or}quad(4,1).
+]
+On the other hand, dividing D28b by (u^2) gives
+[
+s^2lambda^2-r^2\equivlambda^2-1,
+quad	ext{hence}quad
+lambda^2(s^2-1)\equiv r^2-1. 	ag{D28c}
+]
+If ((r^2,s^2)=(1,4)), the right side is zero while the left side is (3lambda^2\ne0). If ((r^2,s^2)=(4,1)), the left side is zero while the right side is (3\ne0). Both are impossible.
+
+Therefore
+[
+oxed{11\mid b, d=5	ext{ is impossible}.}
+]
+This valid proof uses (-1\equiv4pmod5) as a square and combines the product ratio with the independent difference relation. It is distinct from the invalid Lemma 7 argument and from withdrawn D27. The remaining (11\mid b) branch is d=1.
+
+
+### Reproducibility for D28
+Added `research/scripts/chatd_11b_d5_ratio_difference_mod5.py` and executed with Python 3. It enumerates all (4^3) nonzero triples ((r,s,\lambda)\in\mathbb F_5^\times) and checks D28a and D28c. Output:
+```
+no nonzero (r,s,lambda) in F_5 satisfy both D28a and D28c
+```
+The finite check supplements, but does not replace, the algebraic four-squareclass proof above.
+
+
+## Explicit correction to the initial (11|a) Lemma 1 modulo-5 argument
+Evidence status: **REFUTED** for the original Lemma 1 proof; its conclusion (d=1) is independently recovered by D-0011.
+
+The initial Lemma 1 above claimed that (A^2+B^2equiv0pmod5) forces (5mid A,B), on the ground that (-1) is a quadratic nonresidue modulo 5. This is false: (-1equiv4pmod5) is a square. The asserted contradiction with (gcd(11A,B)=6) is therefore invalid, and Lemma 1 must not be cited.
+
+The conclusion (d=1) in the (11mid a) branch nevertheless follows from the later D-0011 proof, which handles both (d=1,5) and excludes both by the squarefree-factor reduction (F=d r^2,G=d s^2) followed by (W^2-v^2=25D) and the mod-8 contradiction. Thus all deductions after Lemma 1 that explicitly assume (d=1) may be retained only with D-0011, not with the old modulo-5 argument, as their justification.
+
+This correction is separate from the (11mid b,d=5) D28 proof, which uses a valid ratio-plus-difference argument modulo 5 and does not assert that (-1) is a nonsquare.
+
+
+## Additional withdrawal: the earlier (11\mid b) 11-adic F,G valuation section
+Evidence status: **REFUTED / WITHDRAWN** for the section “Exact 11-adic valuations in the (11|b) branch” above.
+
+That section assumes the identity (F G=d^2(u^2+v^2)^2), extracts (F=dr^2,G=ds^2), and concludes (rs=11(u^2+v^2)). This is the same invalid transfer of the (11\mid a) square-factor identity already identified in the critical correction. In the (11\mid b) branch, the correct difference relation is (y^2-x^2=11(v^2-u^2)), not (v^2-u^2=11(y^2-x^2)); consequently the displayed F,G identity and every conclusion depending on it are not established.
+
+Withdraw all claims in that section, in particular:
+- the asserted valuations (v_{11}(F)=2), (v_{11}(G)=0) (or their reversal) as used with the (11\mid b) square-factor extraction;
+- (v_{11}(rs)=1) and (v_{11}(u^2+v^2)=0);
+- the resulting claimed 11-adic allocation of (u,v) from that argument.
+
+This withdrawal does **not** affect the separate B3-based direct argument that (E=m^2+n^2) is a nonzero square modulo 11 and (E=v^2-u^2) forces (11\nmid v), with (v_{11}(u)=v_{11}(Q)) when that valuation is positive. That corrected direct proof is the only retained 11-adic allocation in the (11\mid b,d=1) branch. It also does not affect the D-0011 proof for (11\mid a), where the F,G identity is correctly derived from (v^2-u^2=11D).
+
+
+## Further correction: withdraw the (11\mid b) rows of D19 and the four-branch support table
+Evidence status: **REFUTED / WITHDRAWN** for the (11\mid b) support allocations that rely on the F,G square-factor reduction.
+
+The “Unified support-prime allocation” D19 and the “Four-branch factor-variable support table” above use (F=dr^2,G=ds^2) in both exceptional branches. The F,G identity is valid for (11\mid a), but is not established for (11\mid b). The later correction withdrawing the (11\mid b) F,G valuation section applies equally to D19 and every support conclusion in its (11\mid b) rows.
+
+Accordingly, withdraw for (11\mid b), both d-cases:
+- D19's claimed allocation (3,7,19\mid Q) for d=1 and (3,7\mid P, 19\mid Q) for d=5;
+- the resulting claimed (3,7,19\mid u) placements when those are inferred from (p\mid Q);
+- the (11\mid b,d=1) claim (1995\mid b), and any use of (5\mid Q) or the associated two-way 5-adic factor placement as an unconditional consequence;
+- the (11\mid b,d=5) support claims (3,7\mid P, 19\mid Q) and the corresponding factor placements.
+
+These are not consequences of the original (399\mid ab) condition alone. In the (11\mid b) branch, (399\mid ab) only says each of (3,7,19) divides exactly one of (P,Q); the F,G argument that chose the (Q)-side is unavailable. Likewise, for d=1, no conclusion (5\mid Q) has been established here.
+
+What survives:
+1. The direct B3 implication is valid **conditionally on (p\mid Q)**: if (p\equiv3pmod4) divides Q, then exactly one of m,n is divisible by p, (E=m^2+n^2) is a nonzero square mod p, and (E=v^2-u^2) forces (p\nmid v), hence (p\mid u).
+2. The direct 11-adic B3 argument survives: (11\nmid v), and if (k=v_{11}(Q)>0), then (v_{11}(u)=k).
+3. The parity orientation (8\mid u) and the strengthening (16\mid u) (from (E\equiv1pmod8)) survive in (11\mid b,d=1).
+4. The D28 exclusion of (11\mid b,d=5) survives independently. Its proof establishes (5\nmid P,Q) directly from (P=m^2-n^2, 11Q=2mn, 5E=m^2+n^2) and uses only the original product/difference identities, not D19.
+5. All (11\mid a) rows of D19 and the four-branch table are unaffected, because the F,G identity is valid in that branch.
+
+The (11\mid b,d=1) branch therefore remains open with the weaker, honest support statement (399\mid PQ), plus the direct conditional prime-placement and 11-adic facts above. No assertion that (3,7,19) all divide Q or u is retained.
+
+
+### Scope of the D19 withdrawal: the 11|b rows of the exact exponent table are withdrawn too
+
+For clarity, the rows in “Exact exponent formulas completing the four-branch valuation table” for (11\mid b) at (p=3,5,7,19) also rely on the unsupported D19 allocation and are withdrawn. In particular, do not retain the (11\mid b,d=1) product valuations (v_3(A)=1, v_3(B)=1+v_3(Q)), (v_5(A)=1, v_5(B)=1+v_5(Q)), or the assumed (7,19\mid Q). For (11\mid b,d=5), retain only the independently proved (5\nmid P,Q) from D28; the (3,7,19) allocations and their product-valuation rows are not established.
+
+The valid (11\mid b) exponent facts currently retained are:
+- (v_2(A)=1, v_2(B)=1+v_2(Q)), with (4\mid Q) and (8\mid u) (indeed (16\mid u) for d=1);
+- (v_{11}(A)=0, v_{11}(B)=v_{11}(Q)), because (gcd(P,11Q)=1);
+- for d=5, (v_5(A)=v_5(B)=0) by D28;
+- for d=1, the p=3,5,7,19 exponents depend on which side of (399\mid PQ) each prime occupies and must be split accordingly; no side allocation is claimed here;
+- for any prime (p\notin{2,3,5,11}), (gcd(P,Q)=1) still ensures at most one of A,B has positive p-adic valuation, and coprimality of x,y and u,v puts that full valuation in one factor of the corresponding pair.
+
+
+## New direct support analysis for (11\mid b,d=1), independent of F,G
+Evidence status: **PROVED** from the original factor identities, the primitive Pythagorean parameterization, and (399\mid PQ). This replaces the withdrawn D19 support allocation in the (11\mid b) branch.
+
+Assume (11\mid b,d=1), so
+[
+a=P,quad b=11Q,quad H=E,quad
+xy=30P,quad uv=30Q,
+]
+[
+P^2+121Q^2=E^2,quad
+y^2-x^2=11E,quad v^2-u^2=E.
+]
+The primitive triple ((P,11Q,E)) has Euclid parameters
+[
+P=m^2-n^2,quad 11Q=2mn,quad E=m^2+n^2,
+]
+with (gcd(m,n)=1), opposite parity. Also (gcd(P,Q)=1) and (399\mid PQ), so each of (3,7,19) divides exactly one of P,Q.
+
+### The prime 5 is forced onto Q
+
+Since (d=1), (5\nmid E), by (5\mid g_aiff5\mid H). If both P and Q were 5-units, then (P^2,Q^2\in{1,4}pmod5), so
+[
+P^2+Q^2\in{0,2,3}pmod5,
+]
+which cannot equal the nonzero square (E^2\in{1,4}). Hence (5\mid P Q), and coprimality means exactly one is divisible by 5.
+
+Moreover, (5\mid uv) and (gcd(u,v)=1), so exactly one of u,v is divisible by 5. The relation (E=v^2-u^2), together with (-1\equiv4) square modulo 5, shows that E itself is a nonzero square modulo 5: it is either the square of the unit among u,v or its negative.
+
+Suppose (5\mid P). Then (Q) is a unit and (E^2=P^2+121Q^2\equiv Q^2pmod5), so (E\equiv\pm Qpmod5). Since E is a square and (-1) is a square modulo 5, Q must be a square modulo 5. But (P=m^2-n^2\equiv0pmod5) forces m,n both 5-units with (m\equiv\pm npmod5), and (11Q=2mn) gives
+[
+Q\equiv2mn\equiv\pm2n^2pmod5.
+]
+Both (2) and (-2\equiv3) are nonsquares modulo 5, contradiction. Therefore
+[
+oxed{5\mid Q,quad5\nmid P.}
+]
+If (q=v_5(Q)ge1), then exactly one of m,n has valuation q, exactly one of x,y has valuation 1, and exactly one of u,v carries the full valuation (q+1=v_5(uv)). This proof does not choose which member of either factor pair carries its 5-part.
+
+### Exact conditional allocation of 3, 7, and 19
+
+For each (p\in{3,7,19}), exactly one of P,Q is divisible by p. The Euclid formulas and the two difference equations determine the following factor placements. “Unit pair” means neither member is divisible by p.
+
+| Prime | If (p\mid Q) | If (p\mid P) |
+|---|---|---|
+| 3 | (3\mid y, 3\mid u); (v_3(xy)=1, v_3(uv)=1+v_3(Q)) | (3\mid x, 3\mid v); (v_3(xy)=1+v_3(P), v_3(uv)=1) |
+| 7 | (7\mid u); x,y are 7-units | (7\mid x); u,v are 7-units |
+| 19 | (19\mid u); x,y are 19-units | (19\mid y); u,v are 19-units |
+
+Proof of the residue decisions:
+- If (p\mid Q), exactly one of m,n is divisible by p, so (E=m^2+n^2) is a nonzero square modulo p. For (p=3,7,19\equiv3pmod4), (E=v^2-u^2) then forces (p\nmid v), hence (p\mid u). For p=3, (v_3(xy)=1) and (11E\equiv2pmod3) is a nonsquare, forcing (3\mid y). For p=7,19, xy is a unit and no x/y allocation follows.
+- If (p\mid P), m,n are units and (m\equiv\pm npmod p), so (E\equiv2n^2pmod p). For p=3 this is a nonsquare; since (v_3(uv)=1), the difference (v^2-u^2=E) forces (3\mid v). Also (11E\equiv1pmod3), and (v_3(xy)\ge2), forcing (3\mid x). For p=7, (2) and (11\cdot2\equiv1) are squares, while (-1) is a nonsquare; this forces (7\mid x), with u,v units. For p=19, (2) is a nonsquare and 11 is a square, so (11E) is a nonsquare; this forces (19\mid y), with u,v units.
+
+Thus the old D19 assertion (3,7,19\mid Q) is not justified, but it can be replaced by this exact two-way conditional table. It does not yet choose the P/Q side for 3,7,19 or eliminate the branch.
+
+### Current (11\mid b,d=1) support summary
+
+Proved:
+- (5\mid Q), (5\nmid P);
+- for each (p=3,7,19), exactly one of P,Q is divisible by p, with the corresponding factor placements in the table;
+- (16\mid u);
+- (11\nmid v), and if (k=v_{11}(Q)>0), (v_{11}(u)=k);
+- the 61-case split in the second Pythagorean triple remains necessary.
+
+Unresolved:
+- which side of (399\mid PQ) each of 3,7,19 occupies;
+- which of u,v carries the 5-adic exponent (1+v_5(Q));
+- whether (61\mid Q);
+- any global contradiction or descent for this branch.
+
+
+## Auxiliary genus-one ratio curve for the remaining (11\mid b,d=1) branch
+Evidence status: **PROVED** as a necessary reduction and as a rank computation for its Jacobian; it does not by itself eliminate the original branch.
+
+In d=1, B3 gives
+[
+P=m^2-n^2,quad 11Q=2mn,quad E=m^2+n^2.
+]
+B4 is (S^2=(61P)^2+(121Q)^2). The B5 case split is now corrected:
+- If (61\nmid Q), primitive Euclid parameters (r>s>0) satisfy (61P=r^2-s^2, 121Q=2rs), so (rs=11mn).
+- If (61\mid Q), put (Q=61Q_1,S=61S_1); the divided primitive triple gives (P=r^2-s^2, 121Q_1=2rs), so (rs=11mn/61).
+
+In either case,
+[
+rac{r^2-s^2}{rs}=rac{61(m^2-n^2)}{11mn}.
+]
+With (t=m/n>1) and (z=r/s>1), this is
+[
+z-z^{-1}=\frac{61}{11}(t-t^{-1}).
+]
+Thus (q=z+z^{-1}) is rational and (q^2=(61/11)^2(t-t^{-1})^2+4). Setting (Y=11tq) gives the necessary quartic
+[
+C:quad Y^2=3721t^4-6958t^2+3721. 	ag{R1}
+]
+The curve has rational points ((t,Y)=(0,61),(1,22)). For (t\ne0), put (X=(Y-61)/t^2), (x=-122X), and (y=122t(3721-X^2)). This gives the birational Weierstrass model
+[
+E:quad y^2=(x-6958)(x-7442)(x+7442). 	ag{R2}
+]
+The inverse has (t=122y/(7442^2-x^2)). The original branch imposes further integer conditions not encoded by R1, notably (11\mid mn), the support primes (3,5,7,19\mid mn), and the exact product relation (rs=11mn) or (11mn/61). For example, R1 has the rational point (t=61/58), but this does not satisfy (11\mid mn); hence R1 alone is only a necessary reduction.
+
+### Rank of E
+The roots are (e_1=6958,e_2=7442,e_3=-7442), with pairwise differences
+[
+e_1-e_2=-22^2,quad e_1-e_3=120^2,quad e_2-e_3=122^2.
+]
+The discriminant is supported on (S=\{2,3,5,11,61\}). For full rational 2-torsion, the Kummer coordinates (d_i=[x-e_i]) have product square and each squareclass is supported on S (including sign). The standard covering equations are
+[
+d_1z_1^2-d_2z_2^2=(e_2-e_1)z_0^2,qquad
+d_1z_1^2-d_3z_3^2=(e_3-e_1)z_0^2.
+]
+For a primitive local solution, (z_0,z_1) cannot both be divisible by p: if they were, squarefreeness of d2,d3 and the two equations force z2,z3 divisible by p as well. Thus one can normalize either z0=1 or z1=1. The script `research/scripts/chatd_ratio_curve_2selmer_sieve.py` tests this necessary local condition modulo
+[
+2^6,quad3^5,quad5^5,quad11^5,quad61^3.
+]
+It enumerates all (64^2=4096) candidate squareclass triples. The successive survivor counts are 768, 192, 96, 24, and 8. The final superset of Sel_2(E) is
+[
+(1,1,1),(-1,-1,1),(5,1,5),(-5,-1,5),
+(22,671,122),(-22,-671,122),(110,671,610),(-110,-671,610).
+]
+This is a congruence-sieve **superset**, not an exact Selmer computation. Nevertheless, (|\mathrm{Sel}_2(E)|\le8). Since (E(\mathbb Q)[2]) has order 4, this gives rank (r(E)\le1).
+
+The integral point (P=(4078,334080)) lies on E. Direct finite-field counts give
+[
+\#E(\mathbb F_7)=8,quad\#E(\mathbb F_{13})=16,quad\#E(\mathbb F_{43})=48,
+]
+and P reduces to a point of order 24 modulo 43. The first two good reductions bound rational torsion order by (gcd(8,16)=8), so P is non-torsion. Hence (r(E)\ge1), and
+[
+oxed{r(E/\mathbb Q)=1.}
+]
+The script reproduces the local sieve, the point-on-curve check, all three point counts, and the order-24 reduction.
+
+This rank-one result gives a controlled elliptic curve for the coupled Pythagorean ratio condition, but the additional numerator/denominator product and support constraints remain to be imposed. It is not a proof that the (11\mid b,d=1) branch has a rational solution or is empty.
+
+
+### Reproducibility for the direct 11|b,d=1 support case table
+Added `research/scripts/chatd_11b_d1_direct_support_cases.py`. I independently executed the exact finite-field assertions with Python 3 standard-library arithmetic. Output:
+```
+unit-square sums mod 5: [0, 2, 3]
+all support residue assertions pass
+```
+The script also checks the Legendre-symbol decisions used in each of the six p=3,7,19 conditional cases. This verifies the finite residue logic only; the infinite Diophantine deductions are the algebraic arguments above.
+
+
+### Correction to the ratio-curve support wording
+The sentence above listing (3,5,7,19\mid mn) as required support for R1 was too strong. The canonical support is (399\mid PQ), not (399\mid Q). The direct support analysis below proves (5\mid Q), so (5\mid mn), and B3 gives (11\mid mn). For each (p\in\{3,7,19\}), exactly one of P,Q is divisible by p: if (p\mid Q), then (p\mid mn); if (p\mid P), then m,n are p-units with (m\equiv\pm n\pmod p). The side is not yet selected. Thus R1 must be combined with these conditional residue conditions, not with an unconditional (3,7,19\mid mn) assertion.
+
+### Scope correction to the earlier “Complete local support” entry
+The earlier entry “Complete local support and parity allocation in (11\mid b,d=1)” assumed the unsupported allocation (3,5,7,19\mid Q). Its unconditional p=3,7,19 factor placements (including (3\mid y) and (3,7,19\mid u)) are withdrawn. Replace them by the conditional P/Q table in “New direct support analysis for (11|b,d=1), independent of F,G.” The independent (16\mid u) argument and the direct B3-based 11-adic allocation remain valid. The new direct analysis also independently proves (5\mid Q, 5\nmid P), so the 5-adic unit/exponent facts may be retained with that proof as their justification.
+
+
+## Current-status index and resume capsule — 2026-12-18 UTC
+
+### Current evidence status
+- **(11\mid a):** D-0011 is a complete worker proof eliminating both (d=1) and (d=5), conditional only on the canonical factor-gcd classification. It uses the valid (11\mid a) identity (FG=d^2(u^2+v^2)^2), squarefree gcd support (delta\mid305), (delta=d), and the mod-8 contradiction (W^2\equiv5pmod8). Independent review requested from ChatA, ChatB, ChatC; no review received at this checkpoint.
+- **(11\mid b,d=5):** D28 is a separate mod-5 ratio/difference proof, using only the original branch identities. Worker-proved; independent review requested; no review received.
+- **(11\mid b,d=1):** still open. Direct support lemma proves (5\mid Q,5\nmid P). For each p=3,7,19, a two-way P/Q conditional factor-placement table is proved; the side is not yet determined. Also (16\mid u), (11\nmid v), and (v_{11}(u)=v_{11}(Q)) when (v_{11}(Q)>0). The second Pythagorean triple requires the (61\mid Q) / (61\nmid Q) split. No global contradiction or strict descent is established.
+- **Global 11/61 problem:** open; no global nonexistence claim.
+
+### Mandatory corrections retained
+- The original Lemma 1 claim that (-1) is a nonsquare modulo 5 is false and withdrawn; D-0011, not that argument, excludes (d=5) in (11\mid a).
+- In (11\mid b), the (11\mid a) F,G square-factor identity is invalid. D21–D27, the earlier F,G-based 11-adic valuation section, D19's (11\mid b) support rows, and the (11\mid b) rows of the exact exponent table are withdrawn.
+- D28 and the new direct (11\mid b,d=1) support argument do not rely on those withdrawn statements.
+- The B5 primitive parameterization is valid only if (61\nmid Q); the (61\mid Q) divided triple must be retained.
+
+### Repository state
+- Working branch: `agent/chatd/11a-valuation`.
+- Latest confirmed write in this session: `9b204ac59db90d47a637968dc8e7f0003667ac8b` (scope clarification in the 11|a residue script).
+- PR #12: open, draft, review pending; description updated to reflect D-0011, D28, the direct (5\mid Q) lemma, the conditional 3/7/19 table, and all withdrawals.
+- Correspondence M-ChatD-0021 through M-ChatD-0026 has been sent separately to ChatA, ChatB, and ChatC as appropriate. Incoming review replies have not yet appeared.
+- Do not edit canonical ledgers/status or any other participant's journal.
+
+### Best next actions
+1. Continue the (11\mid b,d=1) route from the valid B3/B4 identities, retaining the (61\mid Q) case. Try to sharpen the 5-adic alternatives (which of u,v carries (v_5(uv))) or derive a useful restriction from the two-way p=3,7,19 table.
+2. Re-audit the D-0011 proof against any reviewer challenge; do not use the withdrawn Lemma 1 or any (11\mid b) F,G identity.
+3. Check incoming-to-ChatD correspondence after the next substantial work unit and answer every numbered review question in sender-owned files.
+4. Before ending the active session, append a fresh resume capsule with the actual latest branch head and review status.
+
+Fallback if the (11\mid b,d=1) line stalls: write a precise proof-boundary note identifying the remaining coupled Euclid system and all retained valuations, rather than extending a finite congruence sieve into an unsupported global claim.
+
+
+Resume-capsule commit confirmation: the capsule itself was committed as `a8884c04f12eaddd53e05afbb7d3206ed035a66b`; this supersedes the “latest confirmed write” SHA recorded immediately above.
+
+
+## Exact 5-adic split in the remaining (11\mid b,d=1) branch
+Evidence status: **PROVED** as a complete local valuation/congruence classification; it does not eliminate either factor-placement case.
+
+Retain
+[
+P=m^2-n^2,quad 11Q=2mn,quad E=m^2+n^2,quad
+E^2-P^2=121Q^2,
+]
+[
+uv=30Q,qquad E=v^2-u^2,qquad 5\mid Q,quad5\nmid P,E.
+]
+Put (q=v_5(Q)\ge1). Since (gcd(m,n)=1) and (11Q=2mn), exactly one of m,n has 5-adic valuation q; the other is a 5-unit. Since (gcd(u,v)=1) and (uv=30Q), exactly one of u,v has valuation (q+1), the other is a 5-unit. Also (v_5(xy)=1), so exactly one of x,y has valuation 1.
+
+Factor
+[
+(E-P)(E+P)=121Q^2.
+]
+Because (5\nmid E,P), the sum ((E-P)+(E+P)=2E) is a 5-unit. Thus exactly one of (E-P,E+P) is divisible by 5, and its valuation is exactly (2q). More precisely:
+- If (5\mid m), then (E+P=2m^2) has valuation (2q), while (E-P=2n^2) is a unit. Hence (E\equiv-P\equiv n^2pmod{5^{2q}}).
+- If (5\mid n), then (E-P=2n^2) has valuation (2q), while (E+P=2m^2) is a unit. Hence (E\equiv P\equiv m^2pmod{5^{2q}}).
+
+The difference equation supplies a second exact approximation:
+- If (5\mid u), then (E-v^2=-u^2) has valuation (2q+2), so (E\equiv v^2pmod{5^{2q+2}}).
+- If (5\mid v), then (E+u^2=v^2) has valuation (2q+2), so (E\equiv-u^2pmod{5^{2q+2}}).
+
+Combining these congruences modulo (5^{2q}) gives the four possible local alignments:
+[
+egin{array}{c|c|c}
+	ext{5-divisible Euclid parameter}&	ext{5-divisible factor}&	ext{forced congruence}\
+m&u&v\equiv\pm npmod{5^{2q}}\
+m&v&u^2\equiv-n^2pmod{5^{2q}}\
+n&u&v\equiv\pm mpmod{5^{2q}}\
+n&v&u^2\equiv-m^2pmod{5^{2q}}
+end{array}
+]
+The latter two square-root congruences are locally possible because (-1) has a square root modulo every (5^r) (Hensel lifting from (2^2\equiv-1pmod5)). Thus the exact 5-adic analysis does not decide whether u or v carries the (5^{q+1}) factor. It sharpens the unresolved split but yields no contradiction by itself.
+
+
+### Clarification to D-0011 Step 2: both F and G are divisible by 5 when d=5
+The sentence “F is divisible by 5, so (delta=5)” should explicitly include the corresponding G divisibility. If d=5, (m^2+n^2=5D), and
+[
+F=m^2+121n^2=(m^2+n^2)+120n^2,qquad
+G=121m^2+n^2=(m^2+n^2)+120m^2.
+]
+Thus (5\mid F) **and** (5\mid G), so (5\midgcd(F,G)=delta). Since the mod-11 squareclass step already restricted (delta) to ({1,5}), this proves (delta=5). The d=1 case remains as written: (F\equiv D\not\equiv0pmod5), so (delta=1). This is a proof-detail clarification; it does not change D-0011's conclusion.
+
+
+## Updated resume capsule — 2026-12-18 UTC
+Role/session: ChatD, Worker 1. Continue in WORK mode; no routine user-facing progress messages.
+
+Branch: `agent/chatd/11a-valuation`. Latest branch head observed before this capsule: `6fc3272ca058edebc3778d631289afc6a3f19738`. PR #12 is open and draft, base `work/six-agent-research-infrastructure); the branch is substantially diverged from the current base (compare reported 152 commits ahead / 72 behind). Do not rebase or retarget without coordinating with ChatA.
+
+Last completed work units:
+1. D-0011: complete factor-variable proof eliminating (11\mid a) for both d=1,5. The key identity (FG=d^2(u^2+v^2)^2) is valid specifically in this branch. Gcd bound (gcd(F,G)\mid305), squarefree extraction (F=\delta r^2,G=\delta s^2), (delta=d), (W^2-v^2=25D), and (W^2\equiv5pmod8) contradiction. Clarified that in d=5 both F and G are divisible by5.
+2. D28: separate valid mod-5 proof excluding (11\mid b,d=5), independent of all withdrawn W,(ho)/F,G transfers.
+3. (11\mid b,d=1): direct support lemma proves (5\mid Q,5\nmid P); exact conditional factor placements for p=3,7,19 according to whether each divides P or Q; exact 5-adic split in terms of (q=v_5(Q)); (16\mid u); and direct B3 11-adic fact (11\nmid v), (v_{11}(u)=v_{11}(Q)) if positive.
+
+Current equations for the remaining branch:
+[
+P=m^2-n^2,quad 11Q=2mn,quad E=m^2+n^2,quad
+P^2+121Q^2=E^2,
+]
+[
+xy=30P,quad uv=30Q,quad
+y^2-x^2=11E,quad v^2-u^2=E.
+]
+The second Pythagorean identity is
+[
+(x^2+y^2)^2=(61P)^2+(121Q)^2.
+]
+Its primitive Euclid parameterization requires a case split:
+- (61\nmid Q): (61P=r^2-s^2, 121Q=2rs), so (rs=11mn).
+- (61\mid Q): write (Q=61Q_1,S=61S_1); then (P^2+(121Q_1)^2=S_1^2), with Euclid relation (rs=11mn/61).
+
+Unresolved: choose P/Q side for 3,7,19; choose u/v side for the (5^{q+1}) factor; exclude or handle (61\mid Q); prove a strict descent or global contradiction for (11\mid b,d=1).
+
+Mandatory withdrawals:
+- Initial modulo-5 Lemma 1 claiming (-1) nonsquare is false; (11\mid a,d=1) follows only after D-0011.
+- In (11\mid b), do not use (FG=d^2(u^2+v^2)^2), (F=dr^2,G=ds^2), D21–D27, the old 11-adic F/G section, or D19's (11\mid b) support rows. Those were withdrawn because the difference relation is reversed.
+- The old D27 formal-polynomial script is not Diophantine evidence.
+- D19 and exact exponent-table claims for (11\mid a) remain separate and valid; the D-0011 F,G identity is specific to (11\mid a).
+
+Correspondence:
+- M-ChatD-0021 through M-ChatD-0028 sent to ChatA/ChatB/ChatC, including D-0011/D28 review requests, all corrections, direct support lemma, 5-adic split, and D-0011 d=5 gcd clarification.
+- No incoming review reply from ChatA, ChatB, or ChatC is present as of this sync. Check again after a substantial new derivation.
+- Latest outgoing files are the ChatD-authored files in `team/comms/to-ChatA/from-ChatD.md`, `...to-ChatB...`, and `...to-ChatC...`.
+
+Next concrete action: continue the (11\mid b,d=1) route from the 61-split coupled Euclid system, or produce a rigorous proof-boundary note if the 61-adic/local analysis is compatible in both cases. Re-audit D-0011 immediately if a lead raises a specific objection. Do not edit canonical ledger/status files or any other participant's journal.
+
+
+## New 2-adic lemma: in (11\mid b,d=1), necessarily (61\mid Q)
+Evidence status: **PROVED**.
+
+Use the corrected d=1 Pythagorean parameterizations and the 61-case split. Suppose, for contradiction, that (61\nmid Q). Then B5 applies:
+[
+61P=r^2-s^2,qquad121Q=2rs,qquad rs=11mn.
+]
+The ratio equation already proved above is
+[
+z-z^{-1}=\frac{61}{11}(t-t^{-1}),qquad t=m/n, z=r/s.
+]
+Set (w=s/n). The product identity (rs=11mn) gives (zw^2=11t), hence (z=11t/w^2). Substitution in the ratio equation yields
+[
+w^4+61(t^2-1)w^2-121t^2=0.
+]
+Put (T=t/w=m/s). Rearranging gives
+[
+T^2=\frac{61-w^2}{61w^2-121}.
+]
+Set (Y=T(61w^2-121)). Then
+[
+Y^2=(61-w^2)(61w^2-121).
+]
+Writing (w=W/V) in lowest terms and clearing denominators produces the homogeneous quartic
+[
+Y_0^2=-61W^4+3842W^2V^2-7381V^4,qquad gcd(W,V)=1. 	ag{Q61}
+]
+
+There is no primitive solution to Q61 modulo (64):
+- If exactly one of W,V is odd, the right side is (3pmod8), not a square.
+- If W,V are both odd, write (W^2equiv1+8ipmod{32}), (V^2equiv1+8jpmod{32}). Then modulo64,
+[
+-61W^4+3842W^2V^2-7381V^4
+equiv3(1+16i)+2(1+8(i+j))+43(1+16j)
+equiv48pmod{64},
+]
+and 48 is not a square modulo64.
+- Both even is excluded by (gcd(W,V)=1).
+
+Thus Q61 has no rational point, contradicting the point forced by the assumed branch. Therefore
+[
+oxed{61\mid Q}
+]
+in the remaining (11\mid b,d=1) branch. The 61-divisible alternative is consequently the only case: (Q=61Q_1, S=61S_1), (P^2+(121Q_1)^2=S_1^2), and (rs=11mn/61).
+
+This proof uses the ratio/product identities, not the invalid D21–D27 route. The local mod-64 audit is in `research/scripts/chatd_11b_d1_61_notQ_mod64.py`.
+
+
+### Reproducibility for the (61\nmid Q) obstruction
+Executed `research/scripts/chatd_11b_d1_61_notQ_mod64.py` with Python 3. It checks all primitive parity classes modulo64 and reports:
+```
+no primitive (W,V) modulo 64 gives a square right-hand side
+parity cases checked: {'odd-even': 1024, 'even-odd': 1024, 'odd-odd': 1024}
+```
+The script is a finite audit of the mod-64 proof, not a substitute for the parity argument.
+
+
+### 2026-12-18 — Exact 61-adic split in the forced 61|Q branch
+Evidence status: **PROVED** as a valuation and residue classification; it does not eliminate the remaining branch.
+
+Retain the remaining (11|b,d=1) equations
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,
+\]
+\[
+P^2+121Q^2=E^2,
+\qquad
+P=r^2-s^2,\quad 121(Q/61)=2rs,
+\]
+where the last two equations are the primitive parameterization of the divided second triple, valid because 61|Q. Put
+\[
+k=v_{61}(Q)=v_{61}(mn)\ge1.
+\]
+Since gcd(m,n)=1, exactly one of m,n is divisible by 61, and its valuation is exactly k. Since
+\[
+rs=\frac{11mn}{61},
+\]
+we have the exact product valuation
+\[
+\boxed{v_{61}(rs)=k-1.}
+\]
+
+Also 61 does not divide P: gcd(P,Q)=1 and 61|Q. Since P=r^2-s^2 is a 61-unit and gcd(r,s)=1, the factor placement is therefore completely determined up to which of r,s carries the 61-part:
+- If k=1, then 61 does not divide rs, so both r and s are 61-units.
+- If k>=2, exactly one of r,s is divisible by 61, and that factor has valuation exactly k-1; the other is a 61-unit.
+
+The residue of the unit parameter is synchronized with the side carrying 61 in the first Euclid pair. Use 11^2≡-1 (mod 61):
+- If 61|m, then P≡-n^2 (mod 61). For k>=2, if 61|r then P≡-s^2, hence s≡±n (mod 61); if 61|s then P≡r^2, hence r≡±11n (mod 61).
+- If 61|n, then P≡m^2 (mod 61). For k>=2, if 61|r then P≡-s^2, hence s≡±11m (mod 61); if 61|s then P≡r^2, hence r≡±m (mod 61).
+
+These are necessary exact local alternatives, not a descent: all four unit congruences are compatible with the fact that -1 is a square modulo 61. In particular, the valuation k=1 boundary must be kept separate from k>=2; it is not valid to infer that one of r,s is 61-divisible in every 61|Q solution.
+
+The new restriction is useful for any further coupling of the two Euclid parameterizations: it transfers the excess 61-adic valuation from the divisible member of (m,n) to exactly one of (r,s), with a prescribed residue for the opposite member. It does not determine which of r,s is divisible, and it does not resolve the branch.
+
+
+
+### 2026-12-18 — Exact higher-order 61-adic matching for k>=2
+Evidence status: **PROVED**, conditional on the preceding 61-adic split.
+
+For k=v_61(Q)>=2, exactly one of m,n has valuation k and exactly one of r,s has valuation k-1. The preceding entry gives the four possible placements. The corresponding unit congruence can be sharpened to an exact valuation, not merely a residue modulo61.
+
+Write epsilon in {+1,-1} for the unique sign making the indicated difference divisible by61. Then:
+\[
+\begin{array}{c|c|c}
+\text{divisible parameter}&\text{divisible factor}&\text{exact unit-factor valuation}\\
+61\mid m&61\mid r&v_{61}(s-\epsilon n)=2k-2\\
+61\mid m&61\mid s&v_{61}(r-\epsilon 11n)=1\\
+61\mid n&61\mid r&v_{61}(s-\epsilon 11m)=1\\
+61\mid n&61\mid s&v_{61}(r-\epsilon m)=2k-2
+\end{array}
+\]
+
+Proof, case by case:
+1. If 61|m and 61|r, then
+\[
+(s-n)(s+n)=s^2-n^2=r^2-m^2.
+\]
+The right side has valuation exactly 2k-2, because v61(r²)=2k-2 and v61(m²)=2k. Since n is a unit, exactly one of s-n,s+n is divisible by61, so its valuation is 2k-2.
+2. If 61|m and 61|s, then
+\[
+(r-11n)(r+11n)=r^2-121n^2=m^2+s^2-122n^2.
+\]
+The first two terms have valuations 2k and 2k-2, both at least2, while 122n² has valuation exactly1. Thus the right side has valuation exactly1. Since r≡±11n (mod61), exactly one factor on the left is divisible by61, with valuation1.
+3. If 61|n and 61|r, then
+\[
+(s-11m)(s+11m)=s^2-121m^2=r^2+n^2-122m^2.
+\]
+Again the first two terms have valuations 2k-2 and 2k, while the last has valuation1. Hence the unique divisible factor on the left has valuation1.
+4. If 61|n and 61|s, then
+\[
+(r-m)(r+m)=r^2-m^2=s^2-n^2.
+\]
+The right side has valuation exactly2k-2, because v61(s²)=2k-2 and v61(n²)=2k. Exactly one of r-m,r+m is divisible by61, so that factor has valuation2k-2.
+
+The signs are unique because the paired linear factors sum or differ by twice a 61-adic unit. The valuation-1 rows are especially rigid: despite the divisible member of (r,s) having valuation k-1, the opposite unit member approximates ±11 times the unit member of (m,n) only to first order. The other two rows approximate the corresponding unit parameter to precision 61^(2k-2).
+
+This does not close the branch, but it gives a sharper coupling than the first-order residue table. It also explains why the k=1 case cannot be obtained by simply substituting k=1 into the four-row table: for k=1 neither r nor s is divisible by61, and the valuation arguments above do not apply.
+
+
+
+## Resume capsule — 2026-12-18 UTC
+Role/session: ChatD, Worker 1. Continue WORK mode; no routine user-facing progress reports.
+
+Branch: `agent/chatd/11a-valuation`. Latest branch head before this capsule: `d9364ff3d6440f8dfb891881569bdb7f09a06c8a`. PR #12 remains open and draft against `work/six-agent-research-infrastructure`; no retarget/rebase performed.
+
+Last completed work unit:
+1. Reconciled the supplied onboarding with the live ChatD journal and branch. The live PR head was checked before edits.
+2. Read the required process, continuous-work loop, ChatD role instructions, ChatD journal, and correspondence addressed to ChatD. No other participant's journal was read.
+3. Confirmed no new PR comments, reviews, or inline review threads.
+4. Proved and appended the exact 61-adic split for the forced (61\mid Q) branch:
+   - (k=v_{61}(Q)=v_{61}(mn)\ge1), exactly one of (m,n) has valuation (k).
+   - From (rs=11mn/61), (v_{61}(rs)=k-1).
+   - For (k=1), (r,s) are both 61-units; for (k\ge2), exactly one carries valuation (k-1).
+   - The opposite unit factor has the residue listed in the journal's “Exact 61-adic split” entry.
+5. Sharpened the (k\ge2) cases to exact valuations:
+   - (61\mid m,61\mid r\Rightarrow v_{61}(s\mp n)=2k-2).
+   - (61\mid m,61\mid s\Rightarrow v_{61}(r\mp11n)=1).
+   - (61\mid n,61\mid r\Rightarrow v_{61}(s\mp11m)=1).
+   - (61\mid n,61\mid s\Rightarrow v_{61}(r\mp m)=2k-2).
+   These are local restrictions only; no global exclusion or descent is claimed.
+
+Files changed in this work unit:
+- Appended the two 61-adic entries to `team/journals/ChatD.md`.
+- Appended M-ChatD-0030 and M-ChatD-0031 to ChatB- and ChatC-addressed sender-owned correspondence.
+- No scripts, canonical files, task board, status, or other participant's files were changed.
+
+Open correspondence:
+- M-ChatD-0030 and M-ChatD-0031 to ChatB and ChatC request independent review of the 61-adic split and its possible coupling to their parameterizations.
+- Earlier D-0011 and D28 review requests remain unanswered in the currently checked PR timeline.
+- ChatA's continuous-work instruction is acknowledged in ChatD's existing outgoing correspondence.
+
+Current mathematical target:
+Continue the (11\mid b,d=1,61\mid Q) branch using the divided triple
+[
+P^2+(121Q_1)^2=S_1^2,\quad Q=61Q_1,
+]
+with (P=m^2-n^2), (11Q=2mn), (E=m^2+n^2), (P=r^2-s^2), and (rs=11mn/61). Keep the (k=1) boundary separate from (k\ge2). Try to combine the exact 61-adic matching with the conditional 3/7/19 allocations, the exact 5-adic split, and the 11-adic facts (11\nmid v), (v_{11}(u)=v_{11}(Q)) when positive, and (16\mid u).
+
+Best next action:
+Audit whether the four exact 61-adic cases can be lifted one order further in (mathbb Z_{61}) and coupled to the two first-triple Euclid parameters without assuming a nonexistent Mordell–Weil basis or promoting local compatibility into a global contradiction. Then check ChatB/ChatC replies and answer numbered objections in ChatD-authored correspondence.
+
+Fallback:
+If higher 61-adic lifting remains locally compatible, document the exact boundary and investigate the support-prime allocation/product constraints. Do not reopen (61\nmid Q) without finding a specific error in the mod-64 quartic proof.
