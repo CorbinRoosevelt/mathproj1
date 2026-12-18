@@ -806,3 +806,43 @@ Again (5\nmid P_5Q_5), and the mod-5 equation gives (P_5\equiv\pm2Q_5pmod5), not
 ### Current honest status
 
 The branch (11\mid a) still has two cases (d=1) and (d=5); likewise for (11\mid b). The (d=1) case has substantial conditional reductions, but neither (d)-case is eliminated. All previous messages/PR statements claiming (d=5) impossible or (1995\mid b) unconditionally are superseded by this correction. No global nonexistence claim is made.
+
+
+### 2026-12-17 — Correct 5-adic split in the conditional (d=1) branch
+Evidence status: **PROVED**, conditional on (d=1), (5\mid Q), (5\nmid D), and the simultaneous-square reduction. This replaces the withdrawn claim that 5 must divide (u).
+
+Retain
+[
+u^2+R^2=25D,qquad W^2-v^2=25D,quad
+R=(r-s)/2,quad W=(r+s)/2.
+]
+Since (5\mid Q), (uv=30Q), and (gcd(u,v)=1), exactly one of (u,v) is divisible by 5. Also
+[
+v_5(uv)=1+v_5(Q)\ge2.
+]
+
+**Case A: (5\mid u), (5\nmid v).** The first identity gives (5\mid R). Since (v_5(u)\ge2) and (v_5(25D)=2), it follows that (v_5(R)=1). Thus
+[
+U=u/5,quad R_0=R/5
+]
+are integers with (5\mid U), (5\nmid R_0), and
+[
+D=U^2+R_0^2.
+]
+Moreover (gcd(U,R_0)=1): if an odd prime (p\ne5) divided both, then (p\mid u) and (r\equiv spmod p). The identities (rs-11D=2u^2) and (r^2+s^2=122D) give (r^2\equiv11D) and (2r^2\equiv122Dpmod p), hence (100D\equiv0pmod p); then (p\mid D,r,s), contradicting (gcd(r,s)=1). The prime 2 cannot divide (U), and 5 cannot divide both (U,R_0) because (5\nmid D).
+
+**Case B: (5\mid v), (5\nmid u).** The second identity gives (5\mid W). Since (v_5(v)\ge2) and (v_5(25D)=2), it follows that (v_5(W)=1). Put
+[
+V=v/5,quad W_0=W/5.
+]
+Then (5\mid V), (5\nmid W_0), and
+[
+D=W_0^2-V^2=(W_0-V)(W_0+V).
+]
+Here (gcd(W_0,V)=1). Indeed, if an odd prime (p\ne5) divided (W,v), then (r\equiv-spmod p); using (rs+11D=2v^2) and (r^2+s^2=122D) again gives (100D\equiv0pmod p), hence (p\mid r,s), contradiction. The prime 5 divides (W,v) to exactly the same minimum valuation 1 because (v_5(W)=1), so it does not divide both (W_0,V). Also (W_0) is odd and (V) even. Consequently
+[
+gcd(W_0-V,W_0+V)=1,
+]
+and both factors are positive. Since (D=m^2+n^2) with (gcd(m,n)=1), every prime divisor of (D) is (1\pmod4); hence each of these coprime factors is itself a sum of two squares.
+
+Thus the correct 5-adic analysis splits into two distinct cases, rather than forcing Case A. I have no contradiction from either case yet.
