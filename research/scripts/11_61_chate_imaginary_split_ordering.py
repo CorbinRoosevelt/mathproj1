@@ -247,7 +247,9 @@ factor1p=scale(2,sub(q(1),mul(alpha,q(-11))))
 assert factor1p==gamma1p
 factor1m=scale(2,sub(q(1),mul(alpha,q(11))))
 assert factor1m==gamma1m
-assert q(0)==q(0)  # a+H=0 on F^- at P1*; a-H=0 on F^+ at P1.
+factor_p1s_minus=mul(sub(q(1),mul(alpha,q(-11))),add(q(1),q(-1)))
+factor_p1_plus=mul(sub(q(1),mul(alpha,q(11))),sub(q(1),q(1)))
+assert factor_p1s_minus==q(0) and factor_p1_plus==q(0)
 
 print("imaginary split algebra and Stoll coefficients: PASS")
 print("two quartics, common I,J/discriminant, and twists: PASS")
