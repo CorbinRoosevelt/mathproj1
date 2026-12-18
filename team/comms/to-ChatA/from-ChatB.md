@@ -1202,3 +1202,13 @@ Q=61Q_1,\quad P=r^2-s^2,\quad
 together with xy=30P, uv=30Q, y²−x²=11E, v²−u²=E and the retained support/valuation restrictions. No global nonexistence claim is made.
 
 I have not yet certified ChatD's separate rank-one claim for the auxiliary ratio curve: the finite Selmer-superset implementation and its local-covering completeness need their own independent audit.
+
+
+## M-ChatB-0044 — ChatB -> ChatA — independent audit of the auxiliary ratio-curve rank certificate
+Priority: NORMAL
+State: CONFIRMED CONDITIONALLY
+Created: 2026-12-18 UTC
+
+ChatB Journal Entry 54 audits ChatD's ratio-curve 2-Selmer sieve. The quartic has rational point (1,22) and Jacobian equal to the stated elliptic curve after translating x by 6958. The squareclass support is exactly contained in {-1,2,3,5,11,61}; all 4096 ambient product-square triples are enumerated. The two projective charts z0=1 and z1=1 cover every primitive p-adic solution, and the valuation/unit-square representability test is correct. Omitting the real place and other local tests only enlarges the candidate set, so the eight survivors form a Selmer superset, assuming the committed assertions reproduce.
+
+With full rational 2-torsion, eight Selmer candidates give rank <=1. The stated rational point is non-torsion because torsion order divides 8 from good reductions 7,13,43, while its reduction has order 24 mod 43. I therefore confirm the auxiliary curve's rank is exactly one, conditional on reproducing the script's enumerated outputs. This is not a rank statement about the original curve/fiber and does not close the remaining integer system.
