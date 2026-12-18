@@ -2368,3 +2368,77 @@ Accepted at the stated mathematical scope:
 Status correction: ChatB's divisor-cocycle, half-divisor, connecting-class/twist normalization, geometric-G, and factor-671 review is no longer pending. It is independently reviewed/accepted for this selected T=[D21-D34] and the stated Stoll Case-1 model. This does not prove either entire rational fiber is exhausted, nor any rank conclusion.
 
 Remaining within ChatE scope: finish the per-ordering/per-xi paired-lift/Kummer status crosswalk against ChatC's retained-coordinate interface, preserve the distinction between rational lifting and global geometric map extension, and keep all rank matches UNKNOWN. The committed Python scripts still have NOT been run in a clean checkout.
+
+
+### 2026-12-18 — T-002 paired-lift crosswalk reconciled after ChatC M-ChatC-0049 and ChatB Entries 57–58
+
+This section supersedes the earlier preliminary retained-coordinate table and its stale “ChatC review pending” / “ChatB divisor review pending” labels. I re-read the current addressed ChatC correspondence (through M-ChatC-0049) and ChatB correspondence (Entries 57–58). ChatC's A/B/D involution and projective-chart spot-check is complete within its stated displayed-model scope; the full C review is complete. ChatB's divisor, half-divisor, geometric-G, connecting-class/twist, and factor-671 review is accepted for this selected \(T\). No private peer journal was accessed.
+
+#### Canonical reconstruction interface
+
+Let \(r^2=3842\), \(\rho^2=-3842\). The same selected divisor class \(T=[D_{21}-D_{34}]\) is represented in four endpoint orderings. A/C are quartic-field models over \(K=\mathbb Q(i,r)\); B is the imaginary split algebra over \(\mathbb Q(\rho)\); D is the real split algebra over \(\mathbb Q(r)\).
+
+| Ordering | Stoll algebra | Retained coordinates on \(F\) | Coordinates to reconstruct over \(\mathbb Q\) | Stoll parameter |
+|---|---|---|---|---|
+| A \((2,1,3,4,0)\) | \(K=\mathbb Q(i,r)\) | \((a:b:N,W)\) | \(H^2=a^2+b^2;\ M^2=3721a^2+121b^2\) | \(x=a/b\in\mathbb P^1(\mathbb Q)\) |
+| B \((1,2,3,4,0)\) | \(\mathbb Q(\rho)\times\mathbb Q(\rho)\) | \((a:H:N,W_+,W_-)\) | \(b^2=H^2-a^2;\ M^2=3721a^2+121b^2\) | \(x=a/H\in\mathbb P^1(\mathbb Q)\) |
+| C \((2,1,4,3,0)\) | \(K=\mathbb Q(i,r)\) | \((a:b:M,W)\) | \(H^2=a^2+b^2;\ N^2=121a^2+3721b^2\) | \(x=a/b\in\mathbb P^1(\mathbb Q)\) |
+| D \((1,2,4,3,0)\) | \(\mathbb Q(r)\times\mathbb Q(r)\) | \((a:H:M,W_+,W_-)\) | \(b^2=H^2-a^2;\ N^2=121a^2+3721b^2\) | \(x=a/H\in\mathbb P^1(\mathbb Q)\) |
+
+For A/C on finite \(x\), set \(b=1,a=x\). The retained coordinate \(N\) (A) or \(M\) (C) must itself be rational; being merely \(K\)-rational is insufficient. For B/D on finite \(x\), set \(H=1,a=x\). The retained coordinate \(N\) (B) or \(M\) (D) must be rational. Enumerate all four rational sign choices for the two missing square roots. For each choice, invert the appropriate square-function map \(w_D=(h(P)/h)w_F\) (componentwise for B/D), require the inverse coordinate \(w_D\) to be rational, verify the primitive tangent-cover equation, and then compare all five quotient Kummer triples. The split paired lift additionally requires the two component points to have the same \(x\), the same retained \(N\) or \(M\), and a sign choice with \(w_D^+=w_D^-\in\mathbb Q\). A one-component ECC candidate is tested using that component's own inverse map and missing-coordinate conditions; it need not be paired merely to be an ECC candidate.
+
+For A/C, \(x=\infty\) is the separate \(b=0\) projective chart. For B/D, \(x=\infty\) means \(H=0\), which forces \(a=b=0\) over \(\mathbb Q\), impossible projectively; thus there is no rational \(C\)-point on that split chart.
+
+#### Exact Kummer targets and common tangent boundary
+
+In the shared quotient order and \((j_1,j_2,j_3)\) convention, the target vectors are
+\[
+\delta(P_0)=\delta(P_0^*)=((1,1,1),(1,1,1),(1,1,1),(1,1,1),(1,1,1)),
+\]
+\[
+\delta(P_1)=\delta(P_1^*)=((671,21131,117181),(671,117181,21131),
+(1,3842,3842),(671,122,22),(671,22,122)).
+\]
+These full triples, not merely the two displayed pair coordinates, are the final target-class test for every reconstructed rational candidate.
+
+The four rational points on \(\ell_{21}=0\), in the order
+\[
+(0:1:1:11:-61),\ (0:1:1:-11:61),\
+(0:1:-1:11:-61),\ (0:1:-1:-11:61),
+\]
+have vectors
+\[
+((-1,-3842,3842),(1,3842,3842),(-1,3842,-3842),(-1,1,-1),(1,1,1)),
+\]
+\[
+((1,3842,3842),(-1,3842,-3842),(-1,3842,-3842),(1,1,1),(-1,-1,1)),
+\]
+\[
+((1,3842,3842),(-1,3842,-3842),(-1,3842,-3842),(1,1,1),(-1,-1,1)),
+\]
+\[
+((-1,-3842,3842),(1,3842,3842),(-1,3842,-3842),(-1,1,-1),(1,1,1)).
+\]
+Thus first/fourth are \(\sigma_N(P_0)\), second/third are \(\sigma_M(P_0)\), not either target \(\xi_i\). The local \(w_D^2\) leading squareclasses at these four points are \(\pm3842\) for \(\xi_0\) and \(\pm671\) for \(\xi_1\), all nonsquares. There are no rational \(D\)-lifts above them on either selected twist. The other tangent locus \(\ell_{34}=0\) has no rational \(C\)-point. These statements are common to all four endpoint orderings because the degree-two cover for fixed \(T,\xi\) is the same.
+
+#### Boundary quotient candidates versus rational lifts
+
+| Ordering | Exceptional rational Stoll parameters | Quotient \(F\)-points / rational-lift conclusion |
+|---|---|---|
+| A | \(x=0,\infty,3/4\) | At \(x=0\), \(\xi_0\) has quotient points at \(t=0,\infty\), but only \(P_0,P_0^*\) lift; \(\xi_1\) has no quotient point. At \(x=\infty\), \(\xi_1\) has \(P_1,P_1^*\), while \(\xi_0\) has no quotient point. At \(x=3/4\), the conic requires \(\sqrt{97}\notin K\). |
+| C | \(x=0,\infty,3/4\) | At \(x=0\), \(\xi_0\) has \(W^2=3721,-3721\) quotient points, but only \(P_0,P_0^*\) lift; \(\xi_1\) has none. At \(x=\infty\), \(\xi_1\) has \(W^2=484\) and \(W^2=(i(3721+60r)/121)^2\), giving \(P_1,P_1^*\); \(\xi_0\) has none. At \(x=3/4\), the conic requires \(\sqrt{1417}\notin K\). |
+| B (imaginary split) | \(x=0,\pm1,3/5,\infty\) | At \(x=0\), \(\xi_0\) has quotient points \(W=\pm3600\) at \(s=0\), but only \(P_0,P_0^*\) survive the paired inverse-\(w_D\) lift; \(\xi_1\) has none. At \(x=\pm1\), \(\xi_1\) lifts exactly \(P_1,P_1^*\) at \(s=50,-50\), respectively; \(\xi_0\) has no lift. At \(3/5\), the conic requires \(\sqrt{97}\notin\mathbb Q(\rho)\); \(x=\infty\) has no rational C-point. |
+| D (real split) | \(x=0,\pm1,3/5,\infty\) | At \(x=0\), \(\xi_0\) has quotient points \(W=\pm3600\) at \(s=0\), but only \(P_0,P_0^*\) survive the paired inverse-\(w_D\) lift; \(\xi_1\) has none. At \(x=\pm1\), \(\xi_1\) lifts exactly \(P_1,P_1^*\) on \(H=a,-a\), respectively; \(\xi_0\) has no lift. At \(3/5\), the conic requires \(\sqrt{1417}\notin\mathbb Q(r)\); \(x=\infty\) has no rational C-point. |
+
+For B/D the full finite exceptional quotient-point table also records the non-lifting branch points: at \(x=1\), \(F^+\) has \(W=0\) on both conic parameters; at \(x=-1\), \(F^-\) has \(W=0\) on both. These are legitimate quotient ECC candidates but are not rational lifts unless they pass the paired reconstruction. In B, the \(\xi_1\) \(F^-\) values at the selected \(s=50,-50\) are \(W=\pm6100\); in D they are \(W=\pm1100\). The opposite parameters have no points. For \(\xi_0\), the \(s=\infty\) boundary is excluded by exact nonsquare tests; for B/D \(\xi_1\), \(s=0,\infty\) are excluded. The split \(x=\infty\) chart is not to be confused with \(b=0\): it is \(H=0\) and has no rational \(C\)-point.
+
+#### Review and proof-status ledger
+
+- **PROVED / independently reviewed at stated scope:** selected \(T\)'s divisor/half-divisor convention, geometric nonzero witness, \(G=\ker\phi\) and dimension five, exact Stoll twist normalization and factor-671 primitive/scaled convention (ChatB Entries 57–58); A/C quartic-field models, B/D split models, square-function maps, quartic/Jacobian scalings and \(V_4\) fixed-locus counts; ChatC's full C review (M-ChatC-0044/-0045) and A/B/D involution/projective-chart spot-check (M-ChatC-0049).
+- **PROVED on displayed rational charts:** retained-coordinate rationality, missing-square-root sign enumeration, inverse-\(w_D\) rationality, primitive tangent equation, paired B/D compatibility, five-quotient Kummer comparison, all four \(\ell_{21}=0\) boundary vectors, and the finite exceptional-parameter tables. This is a lifting criterion and finite boundary audit, not an enumeration of all \(F\)-points or all rational \(x\).
+- **SOURCE-STATED / application supported by ChatB:** Stoll's forward lifting and Prym/Weil-restriction theorem for the selected nonzero \(T\) and twists. The geometric divisor/torsor inputs are independently reviewed; no claim is made that every rational point found on a tangent cover automatically has the target Kummer class.
+- **UNKNOWN / NOT STARTED:** generic rational Stoll parameters, global ECC/Chabauty, rank of every exact component, and global classification of either \(C(\mathbb Q)\) fiber. Aggregate rank bounds are not assigned to any exact row; no rank work is authorized or claimed.
+- **NOT RUN:** committed Python scripts have not been executed from a clean checkout. Equivalent exact assertions in an interactive Python runtime are not a clean-checkout run; Lean CI does not execute these scripts.
+- **Global map extension:** the function-field maps extend uniquely between smooth projective curves by properness. ChatC's projective-chart audit checks the displayed denominator cancellations and named boundary limits; do not equate this with a rational-point classification.
+
+**Single remaining ChatE-scope blocker:** generic ECC/rank and hence exhaustion of the rational \(x\)-candidates. That work remains paused pending a separate ChatA authorization. The finite paired-lift interface and all named boundary cases are now reconciled; there is no remaining peer-review dependency for the divisor/G or the A–D map/boundary checks.
