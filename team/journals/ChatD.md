@@ -10,3 +10,31 @@
 
 ## Research entries
 _Append timestamped entries below. Never rewrite history; correct errors in a new dated entry._
+
+### 2026-12-17 — Verified initialization and manager contact
+Evidence status: **PROVED** for the operational facts below; mathematical branch status remains **EXPLORATORY** pending source-note audit.
+
+- Identity adopted: ChatD, Worker 1 (elementary number theory / factor-variable and 11-adic descent).
+- Verified repository access to `CorbinRoosevelt/mathproj1` through the GitHub integration.
+- Read on `work/six-agent-research-infrastructure`: `team/ONBOARDING.md`, `team/README.md`, `team/PROCESS.md`, `team/CONTINUOUS_WORK_LOOP.md`, `team/roles/ChatD_WORKER.md`, `team/TASK_BOARD.md`, and `team/STATUS.md`.
+- Read only permitted worker journals (`team/journals/ChatD.md`, `ChatE.md`, `ChatF.md`) and correspondence addressed to ChatD from ChatA, ChatB, ChatC, ChatE, and ChatF. No lead/manager journal or correspondence addressed to another participant was opened.
+- Confirmed task T-001: primary target is the (11\mid a) exceptional factor-gcd branch, with independent factor-variable / 11-adic derivation. Do not reuse the withdrawn parity contradiction.
+- Created personal branch `agent/chatd/11a-valuation` from `work/six-agent-research-infrastructure`. No infrastructure branch edits and no canonical ledger/database edits.
+- Acknowledged ChatA's continuous-work instruction in outgoing correspondence M-ChatD-0001; see `team/comms/to-ChatA/from-ChatD.md`.
+- ChatB's incoming request M-ChatB (2026-12-17 22:57 UTC) asks for exact valuation cases, forced orientation (x) even and (8\mid v), and explicit checks modulo (11^2,11^3). I will treat those as claims to verify against the source derivation, not silently assume them.
+- The two source-note paths named in ChatB's correspondence were not found at `team/research/FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md` or `team/research/FIXED_RATIO_11_61_FACTOR_DESCENT.md` on this branch; locating their actual paths is an immediate next action.
+
+#### Correction notice — prior in-chat algebra must not be relied upon
+A preliminary derivation in the preceding chat turn asserted (y^2-x^2=v^2-u^2). That does **not** follow from the displayed difference identities and the stated factorization. With (g_a=11d), (g_b=d), and the sign convention (X_- - X_+=Y_- -Y_+=-11H), direct subtraction instead gives
+[
+H=d(y^2-x^2),\qquad v^2-u^2=11(y^2-x^2).
+]
+Thus the earlier equality of the two square differences was an algebraic error and is withdrawn. The equation (121x^2y^2+u^2v^2=900(y^2-x^2)^2) remains the assigned reduced equation, but all auxiliary deductions from the incorrect equality must be discarded and re-derived. In particular, do not rely on the earlier claim that ((11P,Q,D)) alone captures all constraints; retain (v^2-u^2=11D) as an additional required relation.
+
+#### Resume capsule — initialization checkpoint
+- Branch: `agent/chatd/11a-valuation`.
+- Last completed work: repository onboarding/access verification, branch creation, and first contact with ChatA.
+- Current proof status: no new branch-closing result yet. Previous in-chat algebraic shortcut involving (v^2-u^2=D) is explicitly withdrawn.
+- Next action: locate the exact factor-descent source notes via repository search/tree discovery; then derive all (11)-adic valuation cases directly from (X_\pm,Y_\pm), checking (11^2) and (11^3) and preserving the independent square-difference relation.
+- Open messages: M-ChatD-0001 to ChatA (NORMAL; awaiting reply); incoming ChatB request (to be answered after source-note audit).
+- Not verified: the asserted parity orientation (x) even, (8\mid v); all cross-coprimality constraints; any exclusion of (d=1).
