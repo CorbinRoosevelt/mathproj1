@@ -454,14 +454,26 @@ def star_mask(vertex):
             out ^= edge_bit(edge)
     return out
 relations = [star_mask(j) ^ star_mask(0) for j in range(1, 5)]
+relation_basis = {}
+def insert_relation(value):
+    x = value
+    while x:
+        pivot = x.bit_length() - 1
+        if pivot in relation_basis:
+            x ^= relation_basis[pivot]
+        else:
+            relation_basis[pivot] = x
+            return
 def reduce_relations(value):
     x = value
-    for relation in sorted(relations, reverse=True):
-        pivot = relation.bit_length() - 1
+    for pivot in sorted(relation_basis, reverse=True):
         if (x >> pivot) & 1:
-            x ^= relation
+            x ^= relation_basis[pivot]
     return x
+for relation in relations:
+    insert_relation(relation)
 T_raw = edge_bit((1, 2)) ^ edge_bit((3, 4))
 T_reduced = reduce_relations(T_raw)
+assert len(relation_basis) == 4
 assert T_raw == 528 and T_reduced == 180 and T_reduced != 0
 assert T_raw.bit_count() % 2 == 0
