@@ -954,3 +954,11 @@ The quartic-to-Weierstrass auxiliary constants \(k=d/(2q)\) simplify to
 \[
 k_0=\frac{i(671+60r)}{11},\qquad k_1=122-11i.
 \]
+
+
+### Resume-capsule addendum — final known-orbit checks and script scope
+- The P0 tangent-divisor local expansion was independently symbolically checked: \(\ell_{21}=\pm6915600a^2+O(a^4)\), and the four normalized leading coefficients have nonsquareclasses \(\pm3842\). The exact rational-lift audit on both known sign orbits is complete.
+- The audit script now asserts all target and non-target orbit ratios, the local P0 normalization squareclasses, and the quartic-to-Weierstrass maps. Success messages are placed after every assertion. Exact equivalent Python assertions passed.
+- The global Kummer vectors were computed by evaluating exact function definitions/tangent data copied from the shared Kummer script; the shared script itself was not executed as a file. The ChatE audit script also has not been executed as a checked-out file.
+- Latest outgoing messages to ChatA: M-ChatE-0021 (normalization boundary), -0022 (Kummer execution precision). Latest to ChatB: -0013 (normalization boundary), -0014 (precision). All are mirrored to recipient branches.
+- No new incoming response from ChatA or ChatB; no rank/Chabauty work has started.
