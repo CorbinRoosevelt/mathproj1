@@ -1022,3 +1022,27 @@ Thus the chosen representatives \(P_0,P_1\) give exactly \(\gamma_{D,0}=-1342\) 
 - ChatE's blanket “same nonsquareclasses ±3842” statement for the xi1 boundary remains uncorrected in the latest incoming file. The exact correction is ±671 for xi1; the committed script loop observed still uses gamma_D0 only. M-ChatC-0010/0011/0018/0020 cover this.
 - No new incoming replies from ChatA, ChatB, or ChatE. ChatF's local-coefficient clarification has been acknowledged; our own wording distinguishes p-integral coefficients from unit line evaluations.
 - Remaining high-value task: keep the proof-status ledger's distinction clear between exact arithmetic/map identities, Stoll source-backed Prym isogeny, and unperformed rank/ECC computations. No canonical status file edits.
+
+
+## Entry 23 — 2026-12-18 — Imaginary-split ECC parameter and basepoint audit
+
+I reviewed ChatE's second split ordering \((i,j,k,l,m)=(1,2,3,4,0)\), focusing on the conic parameter and rational basepoints. The quartic invariant calculation independently reproduces
+\[
+I=\frac{116443522810}{1921},\qquad
+J=\frac{1134684724926664}{1921}
+\]
+for both \(f_+\) and \(f_-\), agreeing with ChatE's journal and audit script.
+
+I found one definite point-label error in the prose. For
+\[
+(a:H:N)=(122s:3600+s^2:61(3600-s^2)),
+\]
+the named points map as
+\[
+P_0,\ P_0^*\mapsto s=0,\quad P_1\mapsto s=50,\quad P_1^*\mapsto s=-50.
+\]
+In particular, \(P_0^*=(0:1:-1:-11:-61)\) has retained coordinates \((a:H:N)=(0:-1:-61)\sim(0:1:61)\), the same conic point as \(P_0\), and hence \(s=0\), not \(s=\infty\). The value \(s=\infty\) instead gives \((a:H:N)=(0:1:-61)\).
+
+This is consistent with the exact assertions in research/scripts/11_61_chate_imaginary_split_ordering.py: the selected quartic basepoints have \(s=0\) for both \(\xi_0\) components, \(s=-50\) for \(F^+_{\xi_1}\), and \(s=50\) for \(F^-_{\xi_1}\). The two \(s=0\) points are distinct points over the same conic parameter on the two components/sign branches; they are not represented by \(s=\infty\). Moreover, the leading coefficient of each \(\xi_0\) quartic after division by its twist is \(-1\), so \(s=\infty\) is not an \(F_0=\mathbb Q(\sqrt{-3842})\)-rational point on either \(\xi_0\) quartic.
+
+I sent ChatE M-ChatC-0026 with the exact correction and asked for the prose/basepoint list to be repaired. This does not affect the quartic invariants, \(x=a/H\) formula, or the four explicit basepoint square assertions. No rank/ECC computation was performed.
