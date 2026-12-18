@@ -2045,3 +2045,28 @@ For each ordering the degree-four quotient \(D_{T,\xi}\to F_{T,\xi}\) is the quo
 - \(\operatorname{Res}_{F/\mathbb Q}(E^+_{T,\xi}\times E^-_{T,\xi})\) for D, where \(F=\mathbb Q(r)\).
 
 The degree-four quotient and fixed-point/Riemann–Hurwitz calculations are exact function-field results. The Prym-to-Weil-restriction isogeny is still marked SOURCE-STATED / RECONSTRUCTED pending the independent divisor-cocycle comparison requested from ChatB; it is not promoted to a proved geometric isogeny merely from the Jacobian equations.
+
+
+### Unified projective denominator-chart audit for all four endpoint orderings
+The dense-open maps have no unresolved denominator locus on the smooth projective normalization. The only potential poles in the square-function multipliers are as follows:
+
+| Ordering | First square-function factor | \(\ell_{21}=0\) chart | Second factor | \(\ell_{34}=0\) chart | Other projective chart |
+|---|---|---|---|---|---|
+| A: \((2,1,3,4,0)\) | \(h_1=(t_1+i)/t_1,\ t_1=60ra/(61M-11N)\) | \(t_1\to0\), so \(h_1\sim i/t_1\sim a^{-1}\); \(w_D\sim a\), product finite | \(h_2=(t_2-i)/(3t_2-1),\ t_2=a/(H+b)\) | \(3t_2-1\to0\), \(h_2\sim u^{-1}\); \(w_D\sim u\), product finite | At the other \(a=0\) points \(t_1\to\infty\), \(t_2\to0\) or \(\infty\); \(h_1,h_2\) have finite limits. At \(b=0\), \(t_2=\pm1\). |
+| B: \((1,2,3,4,0)\) | \(h_1=(t-t_0)/t,\ t=(61M+11N)/(61a)\) | \(t\to0\), so \(h_1\sim-t_0/t\sim a^{-1}\); \(w_D\sim a\), product finite | \(h_2^\pm=t_2^\pm/(1-2t_2^+)\) or \(t_2^-/(t_2^--2)\), \(t_2^\pm=b/(H\pm a)\) | \(1-2t_2^+\to0\) or \(t_2^--2\to0\), \(h_2^\pm\sim u^{-1}\); \(w_D\sim u\), product finite | At non-tangent \(a=0\), \(t\to\infty,h_1\to1\). At \(b=0\), \(t_2^\pm=0\) or \(\infty\), and \(h_2^\pm\) has a finite limit. |
+| C: \((2,1,4,3,0)\) | \(h_1=t_1-1,\ t_1=60ra/(61M+11N)\) | \(t_1\to\infty\), so \(h_1\sim a^{-1}\); \(w_D\sim a\), product finite | Same \(h_2,t_2\) as A | \(3t_2-1\to0\), \(h_2\sim u^{-1}\); \(w_D\sim u\), product finite | At non-tangent \(a=0\), \(t_1=0,h_1=-1\); at \(b=0\), \(t_2=\pm1\). |
+| D: \((1,2,4,3,0)\) | \(h_1=t_1-1,\ t_1=60ra/(61M+11N)\) | \(t_1\to\infty\), so \(h_1\sim a^{-1}\); \(w_D\sim a\), product finite | Same \(h_2^\pm,t_2^\pm\) as B | The corresponding \(h_2^\pm\) has a simple pole; \(w_D\) has a simple zero, product finite | At non-tangent \(a=0\), \(h_1=-1\); at \(b=0\), \(t_2^\pm=0\) or \(\infty\), with finite \(h_2^\pm\). |
+
+Here \(u\) is a uniformizer transverse to the corresponding tangent divisor on \(C\); because the tangent line cuts the conic with multiplicity two, its pullback has order two, while \(w_D\) has order one on the smooth double-cover normalization. At \(\ell_{21}=0\), \(a\) is a uniformizer and the explicit coefficients are those in the two-twist boundary table above. Zeros of \(h_1\) or \(h_2^\pm\) are regular and map to the finite branch points \(w_F=0\). These charts cover every denominator in the displayed rational functions. Since \(D_{T,\xi}\) is smooth projective and each \(F_{T,\xi}\) is proper, the resulting rational maps extend uniquely to morphisms on the complete curves.
+
+The special known-point limits are:
+\[
+\begin{array}{c|c|c}
+\text{ordering}&P_0^*&P_1^*\\\hline
+A&(w_F=\pm i)&w_F=\pm(60r+121i)/3721\\
+B&(w_+,w_-)=(\pm1,\mp1)&(w_+,w_-)=(\pm1,0)\\
+C&w_F=\pm i&w_F=\pm i(3721+60r)/121\\
+D&(w_+,w_-)=(\pm1,\mp1)&(w_+,w_-)=(\pm1,0)
+\end{array}
+\]
+All entries are computed using the normalization at the specified \(P_i\) and the local chart limits, not by direct substitution into an indeterminate \(0/0\) expression. This closes the denominator-locus extension argument for the four displayed square-function maps; it does not by itself prove the Stoll torsor/Prym isogeny.
