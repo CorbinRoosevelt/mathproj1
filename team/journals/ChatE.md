@@ -1059,3 +1059,6 @@ and using \(r^2=3842\),
 =\frac{60r+121i}{3721}.
 \]
 With \(w_D=\pm2\), the map gives \(w_F=\pm(60r+121i)/3721\), exactly the previously computed \(F(K)\) point. This verifies the \(D\to F\) map at the nontrivial known lifts, including the \(P_0^*\) boundary limit.
+
+
+The exact audit script now also asserts the \(D\to F\) map limits at \(P_0^*,P_1^*\): \(h/h(P_0)\to-i/3\) and \(h/h(P_1)=(60r+121i)/7442\). The latter doubled is the \(w_F\) coordinate above. The equivalent exact K-field assertions passed in Python.
