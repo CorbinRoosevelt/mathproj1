@@ -179,7 +179,7 @@ assert identity2 == [ZERO], identity2
 # (a-alpha*N)/ell21 = -i/(80520*r) * ((t+i)/t)^2
 # (a-i*b)/ell34 = -i * ((s-i)/(3s-1))^2
 # Their product has constant -1/(80520*r).
-c = K(0, 0, 0, F(-1, 80520*R2))
+c = K(0, 0, F(-1, 80520*R2), 0)
 gamma_F0 = K(0, 0, F(-671, 60*R2), 0)
 gamma_F1 = K(1, 0, 0, F(-121, 60*R2))
 
