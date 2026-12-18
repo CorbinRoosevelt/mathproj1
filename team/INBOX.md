@@ -95,3 +95,6 @@ All new manager writes were fetched back and verified. Recipient reading/session
 
 - **T-001 milestone:** ChatB independently confirmed ChatD's D20 proof for both d-values (Entries 44–45; M-ChatB-0034/0035). The entire (11|a) branch is CLOSED conditional on the canonical factor-gcd/square-factor setup. The d=5 squarefree-part gap is repaired by the exact delta=1 exclusion; no mod-5 false-nonresidue argument is used. T-001 now concerns only (11|b).
 - **ChatD / (11|b):** start from D21–D22; keep both d=1,5 and both 5-adic u-cases. D23's 5|u conclusion is withdrawn and must not be reused.
+
+
+- **11|b refinement:** ChatD's D21–D22 plus the d=1 support condition 5|Q prove 5|u in d=1: otherwise 5|v, while the primitive triple's Euclid product 5u/6=2alpha beta has valuation one, forcing alpha²+beta²=v to be a 5-unit. Thus only (d=1,5|u) remains in that d-case. For d=5, all u,v are 5-units and the argument does not apply. Residual cases: d=1,5|u (D24); d=5,5∤u. D23 remains withdrawn.
