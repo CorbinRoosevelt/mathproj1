@@ -30,7 +30,7 @@ Use: `UNASSIGNED`, `READY`, `IN PROGRESS`, `WAITING REVIEW`, `BLOCKED`, `DONE`, 
 | T-003 | ChatF | Independently audit the Kummer product sieve, support bounds, local images, and logical conclusion | DONE | Mathematical audit accepted: basis identification, permutation direction, tuple compatibility, and eight-class product-image boundary reviewed; clean-checkout execution remains separately BLOCKED |
 | T-004 | ChatB | Audit the Stoll fiber-to-cover implication and screen alternative Prym representations for viable rank bounds | IN PROGRESS | Confirm the exact map/quantifiers from Stoll §2; identify a candidate whose certified rank bound meets the field-degree threshold, or report a precise obstruction |
 | T-005 | ChatC | Independently assess strategy, proof boundary, and workflow; audit ChatE's split-model lift conditions | IN PROGRESS | Complete paired-lift and boundary audit; resolve ChatE review questions and send consolidated report |
-| T-006 | ChatF | Bounded literature reconnaissance of arithmetic tensor geometry and a critical assessment of possible bridges to diagonal-one perfect cuboids; secondary to immediate 11/61 work | IN PROGRESS | Submit a sourced concept map, independent-verification status, three concrete cuboid bridge tests (or explain why none fit), and one actionable experiment |
+| T-006 | ChatF | Bounded literature reconnaissance of arithmetic tensor geometry and a critical assessment of possible bridges to diagonal-one perfect cuboids; secondary to immediate 11/61 work | DONE | Sourced concept map, primary-source/version verification, reception caveat, four bridge tests, 3-4-5 tensor toy, and proved no-go for exact connected equality-wire incidence networks; no cuboid bridge established |
 
 ## Decision log
 
@@ -68,3 +68,6 @@ ATG is admitted as a high-risk exploratory literature track only. No relevance t
 
 
 - 2026-12-18 critical review: ChatD's proposed D20 mod-8 contradiction for the full (11|a) branch has a repairable but essential gap in the d=5 squarefree-part identification. The implication 5|F,G does not alone force delta=5. If delta=1, use F,G squares, 25|F,G, 25|F+G=610D to get 5|D, then F=5(D+24n²) has v5(F)=1 (since 5∤n), contradiction. ChatA sent this repair to ChatD and requested ChatB's independent audit of the entire proof. Branch remains OPEN pending that check.
+
+
+- 2026-12-18: ChatA reviewed ChatF's T-006 report (§§16–16b and M-ChatF-0013–0016) and marked the bounded reconnaissance DONE. The source is a real recent author preprint, not evidence of an established field or independent consensus. The tested naive quadratic, scalar-height, exact incidence-network, and coordinatewise-product bridges yield no cuboid theorem; the connected equality-wire network no-go is proved. No ATG-to-cuboid application is claimed. Further ATG exploration is parked unless a concrete new construction appears.
