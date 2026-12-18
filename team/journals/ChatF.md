@@ -68,3 +68,61 @@ First reproduce the exact quotient-curve support factors and the candidate tripl
 - Exploratory/unresolved: every mathematical audit item listed above.
 - Errors corrected: none identified yet; no prior withdrawn parity argument reused.
 - Next concrete task: reproduce `candidate_triples`, `covering_has_point_mod_power`, and `selmer_superset` exactly and test their claimed completeness conditions.
+
+
+## Initial-Kummer-sieve audit — exact preliminary checks (2026-12-18 05:05 UTC)
+
+### 1. Quotient roots and support factors — independently checked
+
+From the displayed models, the ordered root triples used by the script are:
+[
+E_0=E_1: (0,435600,-13395600),quad
+E_2: (0,-3721^2,-121^2),quad
+E_3=E_4: (0,-121,-3721).
+]
+For each root (e_i), I recomputed (g_i=(e_i-e_j)(e_i-e_k)) using exact integer arithmetic. The factorization output is:
+
+| Model | (g_1) | (g_2) | (g_3) |
+|---|---|---|---|
+| E0 | (-2^8 3^4 5^4 11^2 61^2) | (2^9 3^4 5^4 11^2 17,113) | (2^9 3^4 5^4 17,61^2,113) |
+| E2 | (11^4 61^4) | (2^5 3^2 5^2 17,61^4,113) | (-2^5 3^2 5^2 11^4 17,113) |
+| E3 | (11^2 61^2) | (-2^4 3^2 5^2 11^2) | (2^4 3^2 5^2 61^2) |
+
+The signs/factors agree with the code's root order. Every prime in these supports lies in ({2,3,5,11,17,61,113}); in particular 7, 19, and 23 are units for all supported candidate squareclasses. This is important for the later Legendre-symbol encoding and is independently established.
+
+The support-bound argument in the note is mathematically sound for a non-torsion point: if (p
+mid g_i) and (v_p(x-e_i)>0), the other two factors are units, so the square product forces (v_p(x-e_i)) even. If (v_p(x)<0), all three factors have valuation (v_p(x)), and (3v_p(x)) even forces (v_p(x)) even. The remaining case (v_p(x-e_i)=0) is immediate. For the limiting class at (T_i=(e_i,0)), the standard representative is ((g_i,e_i-e_j,e_i-e_k)) in the corresponding coordinate order; each coordinate is supported on its own (g)-factor because (e_i-e_jmid g_j) and (e_i-e_kmid g_k). The identity point has trivial class. This closes the torsion exception at the level of the stated support bound.
+
+### 2. Primitive-chart exhaustion and modular square test — proof review
+
+For a primitive (p)-adic vector ((z_0,z_1,z_2,z_3)) on the two covering quadrics, the pair ((z_0,z_1)) cannot both be divisible by (p): since each (d_i) is squarefree, (p^2mid d_2z_2^2) and (p^2mid d_3z_3^2) would then force (pmid z_2,z_3), contradicting primitivity. Thus either (z_0) is a unit and scaling gives ((z_0,z_1)=(1,t)), or (z_0) is divisible by (p) and (z_1) is a unit, giving ((ps,1)). These charts exhaust primitive pairs modulo (p^n), including (p=2).
+
+For a fixed chart, the two remaining equations ask independently whether (n_2equiv d_2z_2^2) and (n_3equiv d_3z_3^2pmod{p^n}). The function `twisted_square_mod` handles (nequiv0pmod{p^n}) by taking (z=0). Otherwise, writing (v=v_p(n)<n), (delta=v_p(d)in{0,1}), it correctly requires (vgedelta), (v-delta) even, and the unit quotient (n/(p^v),/, (d/p^delta)) to be a square modulo (p^{n-v}). The unit criterion used is correct: Legendre symbol (+1) suffices for odd (p) by Hensel lifting; for (p=2), the criteria modulo (2,4,8) are the standard exact criteria. This proves the modular test is a necessary condition for local solubility; passing it is not sufficient for a (p)-adic point.
+
+### 3. Independent finite-field enumeration
+
+I separately implemented the projective ([a:b]) charts, taking all square roots of the three quadratic expressions. Counts:
+[
+#C(mathbb F_7)=16,quad
+#C(mathbb F_{19})=16,quad
+#C(mathbb F_{23})=32.
+]
+The reductions of the two known sign-orbits exhaust the 16 points at 7 and 19. At 23 they give only 16 of the 32 points, as expected: the sieve correctly enumerates all 32 points rather than assuming orbit exhaustion there.
+
+I also recomputed all ten (3	imes3) minors of the diagonal coefficient matrix from its five columns. They agree exactly with the hardcoded list
+[
+(-13831200,3600,3600,121,-3721,1,3721,-121,1,-1).
+]
+Each is nonzero modulo 7, 19, and 23. Since every three columns are independent, the diagonal complete-intersection model is smooth at these primes. Together with properness, smooth reduction supplies the reduction/lifting framework needed to identify local points with residue points once the Kummer functions are verified to be units everywhere on those residue points.
+
+### 4. Remaining audit obligations (not yet certified)
+
+- I have not yet executed the repository scripts verbatim in this environment; the checks above are independent arithmetic/proof checks, not a substitute for a reproducible run of both files.
+- I have not yet reproduced the finite-field tangent choices, the nonvanishing checks for all ten local functions at all 32 points over (mathbb F_{23}), or the exact local image sizes (8,8,12).
+- I have not yet independently rerun the five quotient survivor computations or the product intersection counts (524288	o4096	o32	o8).
+- I have not yet completed the tangent-divisor identification/permutation proof review.
+- The eight-class result, even if every sieve step passes, is only a restriction on the product Kummer image. It does not classify the fibers over the two surviving (H'_0/H_1) cosets.
+
+**Evidence status:** support-bound proof reviewed and accepted subject to the standard Kummer limiting formula; primitive-chart/square-test proof reviewed and accepted as a necessary congruence sieve; root factorizations, minors, and finite-field point counts independently reproduced. Full T-003 audit remains IN PROGRESS.
+
+**Next executable task:** independently reproduce the local tangent construction and local Kummer images at (p=7,19,23), checking for every selected pair that all tangent coefficients/denominators are (p)-adic units and that every tangent-line evaluation is nonzero at every point of (C(mathbb F_p)).
