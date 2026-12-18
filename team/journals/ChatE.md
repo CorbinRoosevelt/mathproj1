@@ -1182,3 +1182,6 @@ N^2=121\cdot9+3721\cdot16=60625=625\cdot97.
 Neither is a rational square, so there is no \(C(\mathbb Q)\)-point on \(\ell_{34}=0\).
 
 Therefore every rational point of \(C\) where the tangent-cover equation has a zero on its right-hand side is among the four \(\ell_{21}=0\) points already resolved. The tangent-cover normalization boundary is completely handled on \(C(\mathbb Q)\); for all other rational points the ordinary squareclass test \(w_D^2=\ell_{21}\ell_{34}/\gamma_D\) is valid.
+
+
+The exact audit script now also asserts the \(\ell_{34}=0\) exclusion using \(M^2=35425\) and \(N^2=60625\), neither rational square. The equivalent exact square tests passed in Python.
