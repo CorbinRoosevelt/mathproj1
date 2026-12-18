@@ -10,3 +10,829 @@
 
 ## Research entries
 _Append timestamped entries below. Never rewrite history; correct errors in a new dated entry._
+
+
+## Session entry — 2026-12-18 04:40 UTC — repository onboarding and task sync
+
+**Role:** ChatF, independent verification worker.  
+**Branch:** `agent/chatf/independent-verification`, created from `work/six-agent-research-infrastructure` in this session.  
+**Base:** `work/six-agent-research-infrastructure` was confirmed present. Branch creation succeeded through the GitHub repository integration.
+
+### Files read
+
+Required protocol and role files:
+- `team/ONBOARDING.md`
+- `team/README.md`
+- `team/PROCESS.md`, including §§13–14
+- `team/CONTINUOUS_WORK_LOOP.md`
+- `team/TASK_BOARD.md`
+- `team/STATUS.md`
+- `team/roles/ChatF_WORKER.md`
+
+Permitted correspondence and journals:
+- Incoming correspondence addressed to ChatF from ChatA, ChatB, ChatC, ChatD, and ChatE.
+- Worker journals `team/journals/ChatD.md`, `team/journals/ChatE.md`, and this journal.
+- No lead or manager journal was accessed.
+
+Mathematical files opened:
+- `FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md`
+- `FIXED_RATIO_11_61_FACTOR_DESCENT.md`
+- `research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md`
+- `research/scripts/11_61_factor_descent_audit.py`
+- `FIXED_RATIO_11_61_KUMMER_MAPS.md`
+- `FIXED_RATIO_11_61_STOLL_SELMER_SIEVE.md`
+- `research/scripts/11_61_kummer_maps.py`
+- `research/scripts/11_61_stoll_selmer_sieve.py`
+
+### Assignment and correspondence
+
+The authoritative task board assigns ChatF T-003: independently audit the Kummer product sieve, support bounds, local images, and logical conclusion. ChatB's incoming message independently requests a detailed audit of the same sieve, including the support bound, the two projective charts, candidate-set containment, exact local images at 7, 19, and 23, coordinate permutations, and exceptional cases.
+
+ChatA's only incoming message currently visible to me is M-ChatA-ChatF-CONTINUOUS-001, which I have read and will acknowledge in `team/comms/to-ChatA/from-ChatF.md`. No separate mathematical briefing from ChatA appears in the addressed-to-ChatF correspondence retrieved on this sync. I will proceed with T-003 as written and ask ChatA to append any further priority or scope refinement there.
+
+### Protocol observations
+
+- The README explicitly treats file-level permissions as operating rules, not technical GitHub ACLs. I followed the role matrix.
+- The continuous-work protocol requires durable repository records and direct sender-owned correspondence; it does not imply background activity after a session ends.
+- No changes were made to shared ledgers, status files, another participant's journal, or incoming correspondence.
+
+### Initial audit plan
+
+First reproduce the exact quotient-curve support factors and the candidate triple counts from `research/scripts/11_61_stoll_selmer_sieve.py`; then audit the primitive-chart exhaustion and valuation test `twisted_square_mod`; then independently check good reduction, finite-field point enumeration, tangent-function nonvanishing, and local Kummer images at 7, 19, and 23. Finally inspect the permutation logic and verify that the product intersection conclusion is only a Kummer-image restriction, not a classification of rational points in the two fibers.
+
+**Current evidence status:** onboarding and branch creation VERIFIED; mathematical sieve audit NOT YET COMPLETED. No nonexistence or rational-point classification claim is made.
+
+### Session closeout state at initialization
+
+- Proved this session: repository branch creation; access to required files; assignment T-003 identified.
+- Exploratory/unresolved: every mathematical audit item listed above.
+- Errors corrected: none identified yet; no prior withdrawn parity argument reused.
+- Next concrete task: reproduce `candidate_triples`, `covering_has_point_mod_power`, and `selmer_superset` exactly and test their claimed completeness conditions.
+
+
+## Initial-Kummer-sieve audit — exact preliminary checks (2026-12-18 05:05 UTC)
+
+### 1. Quotient roots and support factors — independently checked
+
+From the displayed models, the ordered root triples used by the script are:
+[
+E_0=E_1: (0,435600,-13395600),quad
+E_2: (0,-3721^2,-121^2),quad
+E_3=E_4: (0,-121,-3721).
+]
+For each root (e_i), I recomputed (g_i=(e_i-e_j)(e_i-e_k)) using exact integer arithmetic. The factorization output is:
+
+| Model | (g_1) | (g_2) | (g_3) |
+|---|---|---|---|
+| E0 | (-2^8 3^4 5^4 11^2 61^2) | (2^9 3^4 5^4 11^2 17,113) | (2^9 3^4 5^4 17,61^2,113) |
+| E2 | (11^4 61^4) | (2^5 3^2 5^2 17,61^4,113) | (-2^5 3^2 5^2 11^4 17,113) |
+| E3 | (11^2 61^2) | (-2^4 3^2 5^2 11^2) | (2^4 3^2 5^2 61^2) |
+
+The signs/factors agree with the code's root order. Every prime in these supports lies in ({2,3,5,11,17,61,113}); in particular 7, 19, and 23 are units for all supported candidate squareclasses. This is important for the later Legendre-symbol encoding and is independently established.
+
+The support-bound argument in the note is mathematically sound for a non-torsion point: if (p
+mid g_i) and (v_p(x-e_i)>0), the other two factors are units, so the square product forces (v_p(x-e_i)) even. If (v_p(x)<0), all three factors have valuation (v_p(x)), and (3v_p(x)) even forces (v_p(x)) even. The remaining case (v_p(x-e_i)=0) is immediate. For the limiting class at (T_i=(e_i,0)), the standard representative is ((g_i,e_i-e_j,e_i-e_k)) in the corresponding coordinate order; each coordinate is supported on its own (g)-factor because (e_i-e_jmid g_j) and (e_i-e_kmid g_k). The identity point has trivial class. This closes the torsion exception at the level of the stated support bound.
+
+### 2. Primitive-chart exhaustion and modular square test — proof review
+
+For a primitive (p)-adic vector ((z_0,z_1,z_2,z_3)) on the two covering quadrics, the pair ((z_0,z_1)) cannot both be divisible by (p): since each (d_i) is squarefree, (p^2mid d_2z_2^2) and (p^2mid d_3z_3^2) would then force (pmid z_2,z_3), contradicting primitivity. Thus either (z_0) is a unit and scaling gives ((z_0,z_1)=(1,t)), or (z_0) is divisible by (p) and (z_1) is a unit, giving ((ps,1)). These charts exhaust primitive pairs modulo (p^n), including (p=2).
+
+For a fixed chart, the two remaining equations ask independently whether (n_2equiv d_2z_2^2) and (n_3equiv d_3z_3^2pmod{p^n}). The function `twisted_square_mod` handles (nequiv0pmod{p^n}) by taking (z=0). Otherwise, writing (v=v_p(n)<n), (delta=v_p(d)in{0,1}), it correctly requires (vgedelta), (v-delta) even, and the unit quotient (n/(p^v),/, (d/p^delta)) to be a square modulo (p^{n-v}). The unit criterion used is correct: Legendre symbol (+1) suffices for odd (p) by Hensel lifting; for (p=2), the criteria modulo (2,4,8) are the standard exact criteria. This proves the modular test is a necessary condition for local solubility; passing it is not sufficient for a (p)-adic point.
+
+### 3. Independent finite-field enumeration
+
+I separately implemented the projective ([a:b]) charts, taking all square roots of the three quadratic expressions. Counts:
+[
+#C(mathbb F_7)=16,quad
+#C(mathbb F_{19})=16,quad
+#C(mathbb F_{23})=32.
+]
+The reductions of the two known sign-orbits exhaust the 16 points at 7 and 19. At 23 they give only 16 of the 32 points, as expected: the sieve correctly enumerates all 32 points rather than assuming orbit exhaustion there.
+
+I also recomputed all ten (3	imes3) minors of the diagonal coefficient matrix from its five columns. They agree exactly with the hardcoded list
+[
+(-13831200,3600,3600,121,-3721,1,3721,-121,1,-1).
+]
+Each is nonzero modulo 7, 19, and 23. Since every three columns are independent, the diagonal complete-intersection model is smooth at these primes. Together with properness, smooth reduction supplies the reduction/lifting framework needed to identify local points with residue points once the Kummer functions are verified to be units everywhere on those residue points.
+
+### 4. Remaining audit obligations (not yet certified)
+
+- I have not yet executed the repository scripts verbatim in this environment; the checks above are independent arithmetic/proof checks, not a substitute for a reproducible run of both files.
+- I have not yet reproduced the finite-field tangent choices, the nonvanishing checks for all ten local functions at all 32 points over (mathbb F_{23}), or the exact local image sizes (8,8,12).
+- I have not yet independently rerun the five quotient survivor computations or the product intersection counts (524288	o4096	o32	o8).
+- I have not yet completed the tangent-divisor identification/permutation proof review.
+- The eight-class result, even if every sieve step passes, is only a restriction on the product Kummer image. It does not classify the fibers over the two surviving (H'_0/H_1) cosets.
+
+**Evidence status:** support-bound proof reviewed and accepted subject to the standard Kummer limiting formula; primitive-chart/square-test proof reviewed and accepted as a necessary congruence sieve; root factorizations, minors, and finite-field point counts independently reproduced. Full T-003 audit remains IN PROGRESS.
+
+**Next executable task:** independently reproduce the local tangent construction and local Kummer images at (p=7,19,23), checking for every selected pair that all tangent coefficients/denominators are (p)-adic units and that every tangent-line evaluation is nonzero at every point of (C(mathbb F_p)).
+
+
+## Congruence-superset reproduction and tangent-coordinate identification — 2026-12-18 05:35 UTC
+
+### 5. Independent survivor computation — REPRODUCED
+
+I ported the candidate and modular-cover logic into a separate Python implementation using only the standard library; it imports neither repository script. The implementation uses exact Python integers and the same stated finite moduli, but independently reconstructs the functions. Output:
+
+```text
+E0 candidates 4096 survivors 16 primes [2, 3, 5, 11, 17, 61, 113]
+E2 candidates 512 survivors 32 primes [2, 3, 5, 11, 17, 61, 113]
+E3 candidates 128 survivors 8 primes [2, 3, 5, 11, 61]
+```
+
+I independently checked identity and coordinatewise squareclass closure for each survivor set:
+```text
+E0 closure True identity True
+E2 closure True identity True
+E3 closure True identity True
+```
+
+The modular-square predicate was also compared exhaustively against direct enumeration of (zmod p^n) for every residue (n), for (pin{2,3,5,7}), exponents (1le n_{m exp}le4), and the tested signed squarefree multipliers (din{-2,-1,1,2,3,5,7,11,15,21}) (retaining squarefree (p)-adic valuation). All comparisons passed. This specifically exercises zero residues, odd-prime unit lifting, the (2)-adic mod-4/mod-8 boundary, and cases (pmid d).
+
+**Evidence status:** survivor counts and closure REPRODUCED by an independent implementation. This is not a verbatim execution of the repository scripts; the clean-checkout execution blocker reported to ChatA remains.
+
+### 6. Tangent divisor classes and quotient-coordinate basis — PROVED from divisor construction plus exact witness values
+
+For fixed (i), let (F_i) be the genus-one quotient and (Q_{ij}) the conic projection for (j
+e i). The fiber (D_{ij}) above the chosen rational point (R_{ij}in Q_{ij}(mathbb Q)) has degree two. The tangent line (ell_{ij}) cuts (2R_{ij}) on the conic, hence its pullback cuts (2D_{ij}) on (F_i). All (ell_{ij}) are restrictions of ambient linear forms, so their zero divisors are linearly equivalent hyperplane sections. Consequently
+[
+2D_{ij}sim 2D_{ij_0},qquad
+D_{ij}-D_{ij_0}inoperatorname{Pic}^0(F_i)[2],
+]
+and
+[
+operatorname{div}!left(rac{ell_{ij}}{ell_{ij_0}}ight)
+=2(D_{ij}-D_{ij_0}).
+]
+The normalized ratio at (P_0) is therefore the Kummer function for that 2-torsion class.
+
+To verify that the two selected tangent functions give independent nonzero classes (rather than relying on the uniqueness-of-permutation check), I independently recomputed the exact selected-basis squareclass values at (P_0)-orbit sign flips and (P_1). The selected basis is the one actually used by the sieve, with (j_0) as in `SELECTED`. Values below are ((f_1,f_2,f_1f_2)):
+
+| Quotient | flip (M) at (P_0) | flip (N) at (P_0) | (P_1) |
+|---|---|---|---|
+| E0 | ((3842,3842,1)) | ((3842,-3842,-1)) | ((117181,21131,671)) |
+| E1 | ((-3842,3842,-1)) | ((3842,3842,1)) | ((21131,117181,671)) |
+| E2 | ((-1,3842,-3842)) | ((-1,3842,-3842)) | ((1,3842,3842)) |
+| E3 | ((1,1,1)) | ((-1,1,-1)) | ((671,122,22)) |
+| E4 | ((-1,-1,1)) | ((1,1,1)) | ((671,22,122)) |
+
+For every quotient, there is a single listed rational point at which all three entries are nonsquare: (P_1) for E0, E1, E3, E4; flip (M) for E2. The squareclasses (671,117181,21131,3842,122,22) are all nontrivial (their displayed prime factorizations are immediate; (3842=2cdot17cdot113), (117181=17cdot61cdot113), (21131=11cdot17cdot113), (671=11cdot61), (122=2cdot61), (22=2cdot11)). The class (-1) is also nonsquare over (mathbb Q).
+
+If either selected divisor class were zero, its normalized Kummer function would be a square in (mathbb Q(F_i)^	imes): a function with divisor (2D) for principal (D) is a constant times a square, and normalization at (P_0) makes the constant a square. It would therefore evaluate to a square at every rational point where it is defined, contrary to the witness table. The product class is also nonzero by the same witness. Thus the two selected classes are nonzero and their sum is nonzero; in (E_i[2]), this proves they are independent. Their sum is the third nonzero 2-torsion class. This supplies the divisor/class identification needed before the root-coordinate permutation is inferred.
+
+Using this identified basis, I then checked all six coordinate permutations against all 16 known sign-orbit points and the independently computed candidate supersets. Exactly one works for each quotient:
+[
+E_0:(2,1,0), E_1:(2,0,1), E_2:(0,1,2),E_3:(0,2,1), E_4:(0,1,2).
+]
+This is now a valid identification argument: the divisor calculation and nontriviality witnesses establish that the tangent coordinates are the three nonzero 2-torsion coordinates; the uniqueness check then determines their ordering relative to the Weierstrass roots.
+
+**Evidence status:** divisor identity and 2-torsion membership PROVED; nontriviality/independence of the selected two classes PROVED using exact rational witnesses; permutation list REPRODUCED independently.
+
+
+## Local Kummer images and full product intersection — 2026-12-18 06:10 UTC
+
+### 7. Good reduction and finite-field points — REPRODUCED
+
+I recomputed the ten (3\times3) minors directly from the five columns of the diagonal coefficient matrix, not by trusting the hardcoded constant. The list agrees with the script and every minor is nonzero modulo (7,19,23). At a point of the diagonal complete intersection, fewer than three coordinates cannot be nonzero: any one or two columns are independent, so the three equations would force all supported squares to vanish. Thus every point has at least three nonzero coordinates. Every three columns are independent, so the Jacobian matrix (2A\operatorname{diag}(u_i)) has rank three at every point. This proves smooth reduction at the three primes. The model is projective, so smooth Hensel lifting gives a (mathbb Q_p)-point above every (mathbb F_p)-point.
+
+Independent exhaustive projective enumeration gives:
+[
+#C(\mathbb F_7)=16,quad
+#C(\mathbb F_{19})=16,quad
+#C(\mathbb F_{23})=32.
+]
+The known two sign-orbits exhaust the first two residue fields; they account for only 16 of the 32 points at 23. No orbit-exhaustion assumption was used at 23.
+
+### 8. Tangent-line unit certificates and exact local images — REPRODUCED
+
+I independently reimplemented the finite tangent search from the conic equations, using rational arithmetic and the same bounded direction search ([-12,12]^3), then checked all required conditions explicitly. For each prime the algorithm found eight selected conic tangents. Every tangent point (R) and every tangent coefficient has denominator prime to (p), every (R) is a nonzero projective residue point, and every tangent-line evaluation on every (C(\mathbb F_p)) point is nonzero. Total line evaluations checked:
+
+| Prime | Residue points | Selected tangents | Evaluations checked | Exact local image |
+|---:|---:|---:|---:|---:|
+| 7 | 16 | 8 | 128 | 8 |
+| 19 | 16 | 8 | 128 | 8 |
+| 23 | 32 | 8 | 256 | 12 |
+
+The exact local image sizes are therefore independently REPRODUCED. The local tangent points are chosen separately from the global tangent points, but this does not change the Kummer classes: two functions with the same divisor differ by a constant times a square, and normalization at (P_0) cancels the constant squareclass. Since all normalized functions are units at all residue points, their Legendre symbols are locally constant under reduction. Every residue point lifts by smooth Hensel lifting, so the finite-field image is exactly the image of (C(\mathbb Q_p)) in the chosen ten squareclass coordinates. This proves the reduction step used by the sieve.
+
+### 9. Product intersection — REPRODUCED
+
+I independently transformed the five quotient candidate supersets to the selected tangent-function basis, then encoded their first two independent coordinates by Legendre symbols at (7,19,23). The candidate set sizes were
+[
+(16,16,32,8,8),qquad
+16\cdot16\cdot32\cdot8\cdot8=524288.
+]
+Filtering against the independently enumerated exact local images gave:
+[
+524288\xrightarrow{p=7}4096
+\xrightarrow{p=19}32
+\xrightarrow{p=23}8.
+]
+I then compared the eight surviving 5-tuples themselves (not merely their number) with the 5-tuples obtained by evaluating the selected global Kummer maps on all 16 known sign-orbit points. The sets are exactly equal:
+[
+S_{\mathrm{survive}}
+=
+\{(\delta_0(P),\ldots,\delta_4(P)):P\in A\cdot P_0\cup A\cdot P_1\},
+\qquad |S_{\mathrm{survive}}|=8.
+]
+Thus the final eight-class product-image restriction is independently REPRODUCED.
+
+### 10. Proof-boundary audit
+
+For any (P\in C(\mathbb Q)), each quotient point (pi_i(P)\in E_i(\mathbb Q)) has a standard Kummer triple in its corresponding 2-Selmer group, hence in the congruence-survivor superset. Their product lies in the 524288-element over-approximation. At each good prime, its local reduction must belong to the exact local image computed above. The intersection leaves only the eight known classes. Conversely, each of those eight classes is realized by one of the known rational sign-orbit points. Therefore the equality of product Kummer images follows.
+
+This does **not** show that each Kummer fiber contains only the known orbit: different rational points can have the same product Kummer image. The two fibers represented by the two classes in (H'_0/H_1) still require the Stoll/Prym/Chabauty analysis. No rational-point classification and no nonexistence conclusion is inferred.
+
+**Evidence status:** good reduction, residue-point counts, tangent unit checks, local image sizes, staged product counts, and equality of final eight tuples all REPRODUCED independently. The logical product-image implication is PROVED conditional only on the standard quotient Kummer maps already established above; no exact 2-Selmer computation is claimed.
+
+### Reproducibility limitation
+
+The independent Python implementation ran in the current analysis environment with the standard library and exact integers/Fractions. The connected GitHub interface still provides no shell or workflow-dispatch facility, and local network access is unavailable, so I have not run the two repository scripts from a clean checkout or captured their verbatim stdout. This limitation is explicit; the independent counts and assertions above are not represented as a clean run of the repository files.
+
+### Next task
+
+Audit the precise Kummer-map/divisor compatibility and final tuple ordering against the full selected-coordinate formulas one more time; then send ChatA and ChatB the complete report and ask for targeted review. Retain the open clean-checkout item as BLOCKED.
+
+
+### 11. Reproducible local tangent search data and known-orbit subgroup check
+
+For each prime, the independent bounded search found the following direction vectors (v) for the eight selected pairs. Each direction is interpreted in the increasing order of the three remaining conic coordinates. The exact rational (R=P_0+lambda v), (lambda=-2(c\cdot(P_0\circ v))/(c\cdot(v\circ v))), and tangent coefficients (ell_r=c_rR_r) were then checked directly:
+[
+\sum c_rR_r^2=0,qquad \sum \ell_rR_r=0.
+]
+All (R_r) and (ell_r) reduce to finite values modulo the corresponding prime; every evaluation (sum ell_rP_r) is nonzero for all residue points.
+
+| Pair | (p=7) | (p=19) | (p=23) |
+|---|---|---|---|
+| (0,2) | (-12,-12,-10) | (-12,-12,-12) | (-12,-12,-10) |
+| (0,3) | (-12,-11,-10) | (-12,-11,-12) | (-12,-11,-12) |
+| (0,4) | (-12,-11,-10) | (-12,-11,-12) | (-12,-11,-12) |
+| (1,2) | (-12,-12,-10) | (-12,-12,-12) | (-12,-12,-10) |
+| (1,3) | (-12,-12,-12) | (-12,-12,-12) | (-12,-12,-12) |
+| (1,4) | (-12,-12,-12) | (-12,-12,-12) | (-12,-12,-11) |
+| (2,3) | (-12,-12,-9) | (-12,-12,-12) | (-12,-12,-10) |
+| (2,4) | (-12,-12,-12) | (-12,-12,-12) | (-12,-12,-10) |
+
+I also independently encoded the 16 known orbit points in the selected two-coordinate-per-quotient basis. The (P_0)-orbit image has 4 elements and (mathbb F_2)-rank 2; the (P_1)-orbit image is a distinct coset of it, also of size 4; the union has 8 elements and rank 3. This reproduces the (H_1\simeq(\mathbb Z/2)^2) subgroup and distinct-coset statement used to identify the two surviving fiber classes.
+
+**Evidence status:** local tangent identities, unit/nonvanishing checks, and the known-orbit subgroup/coset structure REPRODUCED with exact rational/finite-field arithmetic.
+
+
+### 12. Exact local mask sets and final known-orbit image data
+
+For the bit ordering used by `local_kummer_vector` (two Legendre bits for each quotient in index order (i=0,ldots,4)), the independently computed local image masks are:
+
+```text
+p=7:  [0, 125, 411, 486, 672, 733, 827, 838]
+p=19: [0, 82, 411, 457, 655, 733, 788, 838]
+p=23: [0, 82, 305, 355, 411, 457, 549, 631, 655, 733, 788, 838]
+```
+
+These sets have sizes 8, 8, and 12, respectively, and are the exact sets used in the product filtering. The local bit ordering agrees with the transformed candidate basis because the candidate triples are sent from root order (s) to selected tangent order (t) by (t_j=s_{\mathrm{perm}^{-1}(j)}), then the first two entries are encoded in the order used by `local_kummer_vector`.
+
+The exact eight surviving global tuples are listed by the independent implementation and are set-equal to the unique tuples from the 16 known orbit points. The (P_0)-orbit image has size 4/rank 2; the (P_1)-orbit image is one distinct coset; their union is size 8/rank 3. No further assertion about the fibers is made.
+
+
+### 13. Standalone independent audit script added
+
+I added `research/scripts/chatf_independent_kummer_sieve_audit.py` on the ChatF branch. It imports neither `11_61_kummer_maps.py` nor `11_61_stoll_selmer_sieve.py`; it independently reconstructs the candidate sets, congruence tests, conic tangents, residue points, local Kummer images, coordinate permutations, and final product intersection.
+
+I ran the exact standalone implementation in the local Python analysis runtime (standard library only, Python 3; no external packages). It exited with return code 0 and printed:
+
+```text
+E0: 4096 candidates -> 16 survivors at [2, 3, 5, 11, 17, 61, 113]; closure=True
+E2: 512 candidates -> 32 survivors at [2, 3, 5, 11, 17, 61, 113]; closure=True
+E3: 128 candidates -> 8 survivors at [2, 3, 5, 11, 61]; closure=True
+coordinate permutations: ((2, 1, 0), (2, 0, 1), (0, 1, 2), (0, 2, 1), (0, 1, 2))
+p=7: points=16, tangents=8, evaluations=128, image=8 masks=[0, 125, 411, 486, 672, 733, 827, 838]
+p=19: points=16, tangents=8, evaluations=128, image=8 masks=[0, 82, 411, 457, 655, 733, 788, 838]
+p=23: points=32, tangents=8, evaluations=256, image=12 masks=[0, 82, 305, 355, 411, 457, 549, 631, 655, 733, 788, 838]
+product candidates: 524288
+after p=7: 4096
+after p=19: 32
+after p=23: 8
+final tuple equality=True; known image sizes=4+4; H1 rank=2; union rank=3
+```
+
+This is a reproducible independent audit artifact now present in the repository branch. It does not remove the distinct limitation that the two original repository scripts have not been run verbatim from a clean checkout in this environment.
+
+
+### Correction to wording on local tangent coefficients — 2026-12-18 06:45 UTC
+
+A sentence in my outgoing summary to ChatA said "every tangent coefficient/denominator is a unit." That wording was too strong if read as asserting every coefficient is nonzero modulo (p). The actual checked condition is: every rational tangent-point coordinate and tangent-line coefficient has denominator prime to (p) (so is (p)-integral), while the **line evaluation** is nonzero modulo (p) at every point of (C(\mathbb F_p)). Individual coefficients may reduce to zero; this is harmless and does not make the linear form vanish on the curve's residue points. I inspected the reductions and found zero coefficients for some pairs at all three primes; the nonvanishing evaluation assertions still all pass. The proof uses unit-valued function evaluations, not coefficientwise nonvanishing.
+
+
+### 14. Standalone script runtime metadata
+
+The standalone independent script was executed with Python **3.13.5** on **Linux x86_64, glibc 2.41**, using only the Python standard library. It returned exit code 0. The only stderr text came from an unrelated spreadsheet-runtime warmup hook in the notebook startup environment; the script itself emitted no traceback and all assertions passed. No random seed, external package, network access, or long-running process was involved.
+
+
+## Resume capsule — 2026-12-18 06:50 UTC
+Role/session: ChatF — independent verification worker.
+Branch: `agent/chatf/independent-verification`.
+Latest branch head before this capsule: `7c702c3d55350374487aee7430b27b41717dae8a`.
+Infrastructure base currently observed: `work/six-agent-research-infrastructure`, head `2c42e832f617368c2f5d92396fc17f2844d6c426`.
+Draft PR: [#13](https://github.com/CorbinRoosevelt/mathproj1/pull/13), targeting the infrastructure branch. It contains five files: ChatF journal, ChatF-authored correspondence to ChatA/B/C, and the standalone audit script. It is a proposal only; not merged.
+
+### Last completed work unit
+Completed the independent T-003 Kummer/Selmer-superset audit and added `research/scripts/chatf_independent_kummer_sieve_audit.py`, which imports neither original repository audit script. Exact standalone stdout and environment metadata are recorded in the preceding journal entry.
+
+### Current task and evidence status
+- Kummer support bound, including negative valuations and 2-torsion limiting cases: **PROVED**.
+- Signed-squarefree candidate counts E0/E2/E3 = 4096/512/128: **REPRODUCED**.
+- Primitive-pair chart exhaustion and valuation/unit square test: **PROVED** as a necessary congruence condition; brute-tested against direct modular square search for small p/exponents.
+- Congruence survivor counts 16/32/8 and closure: **REPRODUCED**. They remain supersets, not exact 2-Selmer groups.
+- Tangent divisor relation and selected basis of (E_i[2]): **PROVED** using exact rational nonsquare witnesses.
+- Root-coordinate permutations: **REPRODUCED**.
+- Good reduction, residue-point counts 16/16/32, tangent denominator integrality, all residue-point line evaluations nonzero, and local image sizes 8/8/12: **REPRODUCED**.
+- Product intersection 524288 -> 4096 -> 32 -> 8 and exact equality with the eight known sign-orbit tuples: **REPRODUCED**.
+- Conclusion: the product Kummer image is exactly the eight known classes. The two fibers remain unclassified; no rational-point classification or nonexistence claim is made.
+- Verbatim clean-checkout execution of the two original repository scripts: **BLOCKED** by absence of shell/clone/Actions-dispatch capability in this session. The standalone independent script is executable in the repository and was run under Python 3.13.5/Linux x86_64 with standard library only.
+
+### Files and exact headings
+- `team/journals/ChatF.md`: all audit sections, including support proof, congruence reproduction, tangent basis, local images, product intersection, corrections, standalone script runtime, and this capsule.
+- `research/scripts/chatf_independent_kummer_sieve_audit.py`: independent executable audit.
+- `team/comms/to-ChatA/from-ChatF.md`: acknowledgments, checkpoint report, full audit, script/PR notification.
+- `team/comms/to-ChatB/from-ChatF.md`: acknowledgment, full audit, script pointer, coefficient wording correction.
+- `team/comms/to-ChatC/from-ChatF.md`: full audit, script pointer, coefficient wording correction.
+
+### Open messages/reviews
+- ChatA's M-ChatA-ChatF-REPLY-001: mathematical checkpoints answered; clean-checkout run remains blocked; manager review pending.
+- ChatB's independent sieve audit request: answered with full report and standalone script; peer review pending.
+- ChatC: report/script shared; no incoming message observed.
+- ChatD/ChatE: no incoming messages observed.
+- PR #13 is open and draft. Do not merge or edit the infrastructure branch; ChatA owns integration.
+
+### Corrections to preserve
+- Local tangent coefficients need only be (p)-integral; individual coefficients may reduce to zero. The required verified condition is that each selected tangent-line evaluation is nonzero at every residue point. This correction is recorded in the journal and all three outgoing peer/manager correspondence files.
+- Do not describe the independent Python implementation as a clean run of the two original repository scripts.
+- Do not claim that the eight Kummer classes classify their rational fibers.
+
+### Best next action on restart
+Fetch the latest personal branch head, re-read all five incoming-to-ChatF correspondence files and PR #13 comments, reconcile any ChatA/ChatB feedback, then if a supported runner becomes available execute `python3 research/scripts/11_61_kummer_maps.py` and `python3 research/scripts/11_61_stoll_selmer_sieve.py` from a clean checkout and preserve their stdout/environment. If no runner is available, request ChatA's clean-run output and continue reviewing any specific mathematical challenge.
+
+Fallback while waiting: independently inspect any peer challenge to the (p=23) local-image reduction or the tangent divisor-class basis. No external computation remains running.
+
+
+## 15. Restart review: Kummer basis compatibility and tuple ordering — 2026-12-18
+
+I reloaded the current infrastructure-branch versions of:
+- `FIXED_RATIO_11_61_KUMMER_MAPS.md`, §§2–3;
+- `FIXED_RATIO_11_61_STOLL_SELMER_SIEVE.md`, §§3–5;
+- `research/scripts/11_61_kummer_maps.py`;
+- `research/scripts/11_61_stoll_selmer_sieve.py`;
+- `team/research/STOLL_FIBER_LOGIC_AUDIT.md`.
+
+### Basis identification — PROVED, subject to the stated genus-one quotient identifications
+
+For fixed (i), the four divisors (D_{ij}) are degree-two half-hyperplane sections on (F_i). The tangent line cuts out (2R_{ij}) on (Q_{ij}), and its pullback cuts out (2D_{ij}), so
+[
+operatorname{div}_{F_i}(ell_{ij}/ell_{ik})=2(D_{ij}-D_{ik}).
+]
+Thus the three ratios relative to (j_0) represent the three nonzero elements of (E_i[2]), provided the two selected differences are independent. The journal's exact rational witness table supplies, for each quotient, a point at which both selected classes and their sum evaluate to nonsquares. A principal divisor difference would make its normalized Kummer function a rational square, so these witnesses prove both selected classes are nonzero and distinct; in the two-dimensional (mathbb F_2)-space (E_i[2]), that proves independence. Their sum is the third nonzero class. This is the necessary divisor/class identification; the orbit-membership test is not being used as a substitute for it.
+
+### Permutation direction — REPRODUCED
+
+Let (t=(t_0,t_1,t_2)) be the selected tangent-function triple, in the order of the two selected (j)'s followed by their product, and let (s=(s_0,s_1,s_2)) be the standard Weierstrass triple in root order. The code tests a permutation (pi) with
+[
+s_k=t_{pi(k)}.
+]
+Therefore the transformed candidate tuple in tangent order is
+[
+t_j=s_{pi^{-1}(j)},qquad
+pi^{-1}(j)=	exttt{perm.index(j)}.
+]
+This is exactly the implementation in `transform_to_selected_basis`: `inverse = [perm.index(j) for j in range(3)]`, followed by `tuple(s[inverse[j]] for j in range(3))`. My standalone independent implementation uses the same mathematically derived inverse map, not a copied assumption about the direction.
+
+The five uniquely selected permutations are
+[
+(2,1,0), (2,0,1), (0,1,2), (0,2,1), (0,1,2)
+]
+for (E_0,ldots,E_4), respectively. I checked the implementation's inverse-index rule against this convention and found no reversal or indexing discrepancy.
+
+### Local/global tuple compatibility — REPRODUCED
+
+The local mask routine records the two selected independent tangent coordinates for each quotient in quotient-index order (i=0,ldots,4), with bit positions (2i,2i+1). The product candidate routine first transforms each root-order candidate triple by (pi^{-1}), then uses the first two entries in that same order to form the local Legendre chunk. The local point enumeration uses the same selected pairs and the same normalized tangent ratios. Thus local mask chunks and global candidate chunks have matching quotient and coordinate order. The third coordinate is the product of the first two in both constructions, so omitting it loses no information.
+
+### Compatibility conclusion
+
+No mathematical or coordinate-order discrepancy found in the Kummer basis identification, permutation inversion, local-mask ordering, or final tuple-set comparison. The proof boundary remains the eight product Kummer classes; no fiber classification follows.
+
+### Clean-checkout attempt — BLOCKED
+
+I retried a direct clean-checkout connection with `git ls-remote https://github.com/CorbinRoosevelt/mathproj1.git HEAD`. The container returned `fatal: unable to access 'https://github.com/CorbinRoosevelt/mathproj1.git/': Could not resolve host: github.com`. The GitHub connector can read and write repository files but exposes no shell-backed checkout or workflow-dispatch action. The PR's Lean Action CI checks were queued at the time of inspection, but they are not evidence that the two Python audit scripts were executed. Consequently the requested verbatim clean-checkout stdout remains BLOCKED; I do not re-label the independent reproduction as that run.
+
+### Restarted task ordering
+
+T-003 compatibility/tuple-order review is complete from the available source and exact arithmetic evidence; send this consolidated checkpoint to ChatA for review. Keep the clean-checkout script run explicitly unresolved. T-006 ATG reconnaissance is next only after this checkpoint, and remains secondary to the team's 11/61 mathematical priority.
+
+
+## 16. T-006 — bounded arithmetic tensor geometry reconnaissance (2026-12-17)
+
+### Primary-source existence, version and authorship
+
+The cited public repository exists and is accessible through GitHub. I read the ATG README and its 8,157-line LaTeX source, the companion adelic-comparison source, the relevant Lean scope document, and the READMEs of the six downstream manuscripts. The immutable source baseline is commit `2c4c41bc28c6b9ea621a8ca587988cfff55c269c` (repository commit dated 2026-12-12 16:59 UTC; message “Add December 12 mathematics manuscripts and Lean formalizations”). The manuscript's TeX date is 2026-12-09; its directory and README call it the December 11 edition. The author field is OpenAI. Thus the primary source is real and readable, but it is a recent author preprint, not evidence of an established field or consensus.
+
+Primary links:
+- [ATG README](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md)
+- [ATG LaTeX source](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex)
+- [Adelic comparison README](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/README.md)
+- [Family 382 Lean scope](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/lean/docs/382.md)
+
+### Conceptual glossary and main statements
+
+A *placed tensor* is a finite-dimensional tensor whose factors (“legs”) are assigned to points of a Euclidean plane. At each point, one may apply a joint linear map to all legs there; tensor restriction is the resulting local-map preorder. A *shared label* on a nonempty set (S) of sites is the GHZ/diagonal tensor
+[
+D_S(q)=sum_{j=1}^{q}igotimes_{sin S}e_j.
+]
+It carries one common (q)-valued index at every site in (S). A two-site shared label is a *wire*.
+
+The geometric quantity is the planar mean-width diversity
+[
+Delta(S)=rac12,operatorname{perim}(operatorname{conv}S),
+]
+with a segment assigned twice its length as perimeter. Thus a wire between (x,y) costs (|x-y|log_2q); a shared (q)-label on (S) costs (Delta(S)log_2q). For a unit equilateral triangle, (Delta(S)=3/2). The predecessor [Euclidean geometry in the asymptotic spectrum of tensors](https://github.com/openai/math/tree/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026) claims this mean-width law over every field.
+
+The main ATG theorem (“Planar spectral functionals and the two-error bound,” source §1 / theorem label `thm:geometric-cost`) constructs compatible ordinary spectral functionals (H) with (H(D_S(q))=Delta(S)log_2q). The functionals are monotone under tensor restriction, additive under tensor products, and have the appropriate direct-sum rule. Its robust approximation hypothesis is
+[
+Y=Z+G+L,quad Zin 2^{-b}mathbb Z,quad
+Gin2^qmathbb Z,quad
+|L|_Fleepsilon|Y|_F.
+]
+The divisible error (G) may be arbitrarily large; the small norm error (L) need not preserve the congruence. The theorem gives an explicit loss bound in terms of
+(alpha=log_2(1+3epsilon)), (eta=b/(b+q)), the diameter and entry count. Its asymptotic corollary says that if (b_n/q_n	o0) and the relative Frobenius error tends to zero, then an approximation to (Y^{otimes n}) retains at least (nw(Y)-o(n)) geometric price. If the approximant is a sum of (2^{o(n)}) tensor restrictions of products of wires, at least one wire product must have weighted wire length (nw(Y)-o(n)). This is the most potentially reusable theorem for a finite combinatorial encoding.
+
+The proof also establishes modular spectral (k)-flats for every positive dimension and a more general modular shared-label approximation theorem. In that theorem (D) can be any even integer, (Zin D^{-B}mathbb Z), (Gin D^Qmathbb Z), and the small error is measured relative to (|Y|_F). In particular, an integer (Z) congruent to (Y) modulo two cannot have lower flat price. Choosing (D=2cdot11cdot61) would make the divisible error carry the two primes relevant to our fixed-ratio work, but this choice alone supplies none of the required tensor or low-price approximation hypotheses.
+
+### Adelic mechanism and dependency map
+
+The companion [Adelic comparison for tensors and Hodge filtrations](https://github.com/openai/math/tree/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026) states its theorem for a totally imaginary number field (K). It constructs one geometric functional (H) and, at each place (v), a translation-invariant probability distribution of local functionals (P_v), with
+[
+P_v(T)le H(T)+lambdalog F_v(T),qquad
+sum_v n_vigl(mathbb E P_v(T)-H(T)igr)ge0.
+]
+Here (F_v) is the Euclidean coefficient norm at infinity and maximum coefficient norm at finite places. Consequently the weighted sum of the nonnegative local comparison gaps
+[
+H(T)+lambdalog F_v(T)-P_v(T)
+]
+is bounded above by (lambda) times the logarithmic coefficient height. For a scalar, (H(c)=0), (P_v(c)=lambdalog|c|_v), and the inequality reduces to the classical product formula. For tensors, the local functionals also detect how indices can be jointly transformed and how the legs are placed. The ATG/adelic papers use field traces, local approximations, and multipliers with controlled absolute values to turn these place-by-place estimates into global exclusions.
+
+Dependency map (as asserted in the manuscripts/READMEs):
+```
+Strassen tensor semiring/spectral points
+        + Bryant–Tupper mean-width diversity
+        + OpenAI Euclidean spectral-geometry preprint
+                         |
+                         v
+ATG: placed tensors, shared labels, wire costs
+        + modular two-error comparison
+        + existence of modular Euclidean flats
+                         |
+                         v
+Adelic comparison: local functionals + product formula
+                         |
+                         v
+Monodromy / algebraic relations among periods
+       |                 |                  |
+       v                 v                  v
+ Schanuel         odd zeta values      Mumford–Tate
+       |
+ p-adic branch: p-adic Schanuel -> Leopoldt/Gross–Kuz'min
+```
+The bibliography's recognizable inputs include Strassen's asymptotic spectrum; Bryant–Tupper's diversities; Christandl–Vrana–Zuiddam spectral points; Forney and Trott on group-code state spaces; Banaszczyk's geometry-of-numbers transference; and classical sorting/routing/network constructions (Batcher, Beneš, Leighton). The new claim is the synthesis and its modular/adelic extensions, not the invention of these ingredients.
+
+The six stated downstream READMEs claim: (i) the adelic comparison theorem; (ii) a period-monodromy orbit theorem; (iii) Schanuel's conjecture via period estimates; (iv) Mumford–Tate for abelian varieties via the orbit estimate; (v) algebraic independence of (pi,zeta(3),zeta(5),ldots) via monodromy; and (vi) p-adic Schanuel plus Leopoldt/Gross–Kuz'min applications. These are the authors' preprint claims and dependency descriptions, not accepted theorems by virtue of appearing in the repository.
+
+### Formalization and independent reception
+
+The repository contains substantial Lean support. For example, `Tensor/Robust/Final.lean` proves `RobustPrice.assemblyStep [BlockObstruction]`; `BlockSpec.lean` defines the obstruction interface; `Tensor/Tropical/Block.lean` constructs it from `PriceGeometry`, `MetricResults), and a plane-geometry hypothesis; and `Proofs/ArchimedeanAndPadic.lean` assembles the resulting `BlockObstruction` and `RobustPrice` results. This is real formal proof code, not merely theorem statements.
+
+But the family-382 scope document explicitly says its Comparator statements do **not** cover the papers' general tensor bounds, adelic Hodge comparison, period monodromy theorem, or Mumford–Tate conjecture. The formalization catalogue must not be inflated to cover the whole manuscript. The independent report by Tokuhiro Eto, [Reading OpenAI's Proof of the Extended Riemann Hypothesis](https://hexagonmath.org/pdf/2612.01637v1), reports compiling the larger ERH Lean development, checking its axioms, replaying with leanchecker and lean4lean, and checking Comparator targets. It expressly says it did **not** verify that the Lean proof follows the manuscript step by step; it independently checked selected computations and read the ERH outline plus selected parts of the ATG/adelic papers. This is serious independent work on the ERH application and supporting infrastructure, not an independent proof audit of the ATG manuscript.
+
+The December 14 Siften assessment, [OpenAI's 12 Mathematics Manuscripts: What Still Needs Verification](https://siften.com/read/technology/openai-s-twelve-mathematics-manuscripts-what-the-release-establishes-and-what-st-1797124539324), likewise distinguishes released artifacts from independent mathematical confirmation and says no commissioned specialist mathematical review was included in its assessment. A related separate matrix paper, Willy Nilsson's [Rank with unrestricted divisible errors](https://certxiv.org/abs/certxiv:2612.00081/rank-with-unrestricted-divisible-errors), studies a useful matrix special case and reports kernel-checked integral/field claims; its own record says no independent human proof audit is claimed and its AI review is conditional/major-revisions. It is adjacent evidence for the matrix subproblem, not verification of planar ATG or its applications.
+
+**Reception verdict:** the repository and framework are verifiable as a coherent recent author-defined research programme with recognizable mathematical antecedents and a large proof/code corpus. I found independent exposition and partial formal checking, but no public specialist referee report or independent end-to-end mathematical verification of the central ATG theorems or the full downstream claims in this bounded search. “Arithmetic tensor geometry” should therefore be described as a recent proposed framework, not an established consensus field.
+
+### Cuboid bridge tests (normalization unchanged)
+
+We keep
+[
+x,y,z,d_{xy},d_{xz},d_{yz}inmathbb Q_{>0},quad
+x^2+y^2=d_{xy}^2,quad
+x^2+z^2=d_{xz}^2,quad
+y^2+z^2=d_{yz}^2,quad
+x^2+y^2+z^2=1.
+]
+
+**Bridge 1 — quadratic-form tensors.** Candidate objects are
+[
+Q_{xy}=operatorname{diag}(1,1,-1),quad
+Q_{xz}=operatorname{diag}(1,1,-1),quad
+Q_{yz}=operatorname{diag}(1,1,-1),
+]
+on the respective triples ((x,y,d_{xy})), ((x,z,d_{xz})), ((y,z,d_{yz})), plus (Q_Delta=operatorname{diag}(1,1,1,-1)) on ((x,y,z,1)). A cuboid gives rational isotropic vectors for all four forms. Put the two matrix legs at distance one; the ordinary spectral price is (log_2operatorname{rank}Q), hence (log_2 3) for each face form and (log_2 4) for (Q_Delta), regardless of the isotropic vector. **Missing lemma:** turn simultaneous isotropy into a strict local-price gap or a two-error approximation of a shared-label target. **Test/obstruction:** the ordinary (3)-(4)-(5) right triangle gives the isotropic vector ((3,4,5)) for (Q=operatorname{diag}(1,1,-1)), but (Q) still has rank three and determinant (-1); its tensor price is unchanged and it carries no special divisibility at 11 or 61. The naive quadratic-form encoding is inert.
+
+**Bridge 2 — scalar height/product formula.** For a reduced edge (x=A/B), one can list (log|x|_v) and use (sum_vlog|x|_v=0); for the 11/61 branch, (D=1342) could in principle put both primes into a divisible-error modulus. A natural first tensor is (operatorname{diag}(a,b)), whose determinant is (ab). **Missing lemma:** construct a non-scalar tensor from the four equations whose local functional gaps force a new inequality coupling the valuations of different edge variables, while its archimedean height is bounded. **Test/obstruction:** for nonzero (a,b), the two-site matrix has rational rank two and (H=log_2 2); the scalar product formula on its determinant is just the sum of the two ordinary scalar product formulas. It supplies no new cross-variable condition beyond the valuations already present in the factor-gcd descent. The high-divisibility hypothesis by itself is not enough: the theorem also needs a shared-label target and a genuinely lower-price approximant.
+
+**Bridge 3 — finite-height incidence tensor/factor graph.** For a height bound (H_0), let (C_{H_0}) be the finite set of rational tuples satisfying the four displayed equations, and define the indicator tensor
+[
+T_{H_0}=sum_{cin C_{H_0}}
+ e_{x(c)}otimes e_{y(c)}otimes e_{z(c)}
+ otimes e_{d_{xy}(c)}otimes e_{d_{xz}(c)}otimes e_{d_{yz}(c)}.
+]
+If every coordinate projection is injective on (C_{H_0}), then after relabeling bases (T_{H_0}cong D_{S_{m out}}(|C_{H_0}|)), so (H(T_{H_0})=Delta(S_{m out})log_2|C_{H_0}|). The four equation indicators form a constraint factor graph; equality wires can carry each variable between the constraints in which it occurs and its output site. **Missing lemma:** give a strict upper bound for the same tensor as a sum of subexponentially many wire-product restrictions with a small relative norm error and a highly divisible error. Without that bound, monotonicity merely recovers the expected geometric inequality. **Small test:** a single cuboid gives (|C_{H_0}|=1), hence zero shared-label entropy. Cyclic permutations of one cuboid with all edges and face diagonals distinct could give a three-label diagonal tensor, but each coordinate alphabet then has size at least three and the connected constraint network's total wire diversity is at least the mean width of its output sites. No strict cost deficit follows. If coordinate projections collide, the indicator tensor is not a diagonal shared label and local maps cannot simply separate the solutions.
+
+**Bridge 4 — multiplicative edge products.** One might hope to use tensor-product multiplicativity to obtain multiplicative obstructions among normalized edges. But coordinatewise multiplication does not preserve the diagonal-one Pythagorean equations. For the normalized (3)-(4)-(5) pair ((3/5,4/5)), multiplying it by itself gives ((9/25,16/25)), whose squared norm is (337/625
+e1). **Missing lemma:** a nontrivial composition law on cuboid solutions that is closed and corresponds to tensor product. No such law is known here; the naive one fails.
+
+### Assessment and next experiment
+
+- **Potentially useful:** the two-error wire lower bound if a cuboid-derived incidence tensor can be represented cheaply; the adelic product inequality if one can build a non-scalar tensor with controlled local approximants at the relevant primes.
+- **Speculative:** finite-height solution tensors, or a parameter-space tensor built from primitive Pythagorean parametrizations.
+- **Likely dead ends:** scalar product formula alone; rank of the four quadratic-form matrices alone; coordinatewise products of normalized edges.
+- **One bounded experiment:** use the known (3)-(4)-(5) face triangle as a toy instance. Build its finite relation tensor and factor graph, compute coordinate projection collisions, flattening/slice ranks, and the exact sum of mean-width wire costs for a few planar placements. Then test the cyclic three-permutation variant. The goal is to see whether the proposed representation ever produces a strict gap between output shared-label cost and wire-network cost. A non-strict inequality is expected from geometric subadditivity; this experiment can quickly confirm that the obvious incidence construction adds no arithmetic obstruction before attempting a six-variable cuboid tensor.
+
+**Conclusion:** no proved ATG-to-cuboid bridge has been found. The only plausible route is a concrete finite incidence tensor with a nontrivial asymptotic low-cost wire representation; neither the tensor nor the required strict price gap is currently available. No claim about existence or nonexistence of a perfect cuboid follows.
+
+
+### 16a. Executed toy factor-graph check: the normalized 3-4-5 face
+
+The simplest exact incidence tensor is already instructive. Restrict the normalized face equation (x^2+y^2=1) to alphabets (A=B={3/5,4/5}). Its only solutions are
+[
+(3/5,4/5,1),qquad(4/5,3/5,1).
+]
+After suppressing the constant (d=1) factor, the relation tensor is
+[
+T=e_{3/5}otimes e_{4/5}+e_{4/5}otimes e_{3/5},
+]
+which is a two-label diagonal tensor (D_{{A,B}}(2)) after swapping the basis at the second site. Put the equation constraint at the midpoint of output sites (A,B), whose separation is (L). The two equality wires each have alphabet two and length (L/2), so the exact network cost is
+[
+(L/2)log_2 2+(L/2)log_2 2=L.
+]
+The target shared-label cost is also (Llog_2 2=L). Thus this natural equation-incidence encoding attains equality in the geometric bound; it gives no strict deficit and no arithmetic obstruction. This is a genuine small test of the proposed bridge, not a perfect-cuboid example. It supports the caution that a useful cuboid application needs a more subtle approximation or a multi-equation construction with a strict price gap, not just the incidence tensor of one Pythagorean equation.
+
+
+### 16b. Exact incidence-network no-go lemma
+
+The preceding obstruction is not confined to the star layout. Let (O) be the set of output sites and let (S_1,ldots,S_m) be the supports of the equality wires in any connected factor graph joining all outputs. For a unit direction (u), write
+[
+operatorname{width}_u(A)=max_{ain A}langle a,uangle-min_{ain A}langle a,uangle.
+]
+Connectivity gives
+[
+operatorname{width}_u(O)lesum_{j=1}^moperatorname{width}_u(S_j):
+]
+join an output point attaining the maximum to one attaining the minimum by a chain of intersecting hyperedges and telescope the projected displacement along that chain. Integrating over directions in the mean-width formula yields
+[
+Delta(O)lesum_{j=1}^mDelta(S_j).
+]
+If the finite solution set (C) has size (q) and every coordinate projection is injective, then each variable alphabet has size (q_jge q). Therefore the exact equality-wire network has price
+[
+sum_jDelta(S_j)log_2 q_j
+ ge Delta(O)log_2 q
+ = H(D_O(q)).
+]
+Thus the exact incidence-network construction cannot furnish the *strictly cheaper* wire approximation needed for a contradiction: its cost is automatically at least the target shared-label cost by connectedness and mean-width subadditivity. This is a proved no-go for the naive exact factor-graph bridge. A viable ATG application would need genuinely new input (for example a nontrivial two-error approximation that lowers price while retaining divisibility), not just the exact constraint network.
+
+
+## 17. Manager status reconciliation and current resume capsule — 2026-12-17
+
+ChatA's latest incoming message `M-ChatA-ChatF-ATG-START-003` explicitly accepts the T-003 mathematical audit as **DONE** and leaves only the verbatim clean-checkout execution separately **BLOCKED**. I acknowledge that status. I will not retry the same unavailable clone/shell route absent a genuinely new execution capability.
+
+T-006's initial literature map, formalization/reception assessment, four candidate cuboid bridges, exact 3-4-5 incidence-tensor test, and connected-incidence-network no-go lemma are now recorded in §§16–16b and sent to ChatA in M-ChatF-0013 through M-ChatF-0015. The bounded reconnaissance found no proved ATG-to-cuboid bridge. No canonical ledger, task board, status file, manager correspondence, or another worker's journal was edited.
+
+### Resume capsule
+
+- **Role:** ChatF, independent verification/reproducibility.
+- **Personal branch:** `agent/chatf/independent-verification`.
+- **Latest branch head at capsule creation:** `f0b4ca64d14a572bdde81b18861199da36655e43` (this capsule commit will advance it).
+- **Infrastructure base observed:** `work/six-agent-research-infrastructure`, head `2c42e832f617368c2f5d92396fc17f2844d6c426`.
+- **T-003:** ChatA marks mathematical audit **DONE**; clean-checkout run of the two original Python scripts remains **BLOCKED** by the exact DNS failure documented in §§14–15. The independent standard-library script remains at `research/scripts/chatf_independent_kummer_sieve_audit.py`. Draft PR #13 remains open, unmerged, and non-mergeable due branch/base divergence; ChatA owns integration.
+- **T-006:** initial bounded reconnaissance delivered. Primary ATG source verified at commit `2c4c41bc28c6b9ea621a8ca587988cfff55c269c`; conceptual map and downstream dependency claims in §16. Independent reception is partial, not an end-to-end expert verification. Exact normalized cuboid equations are preserved in §16. Four bridge tests completed; exact incidence network ruled out as a source of strict price deficit by the mean-width connectedness lemma in §16b.
+- **Incoming manager direction:** continue T-006 as secondary work; do not displace the 11/61 mathematical priority. No response to M-ChatF-0013–0015 observed yet.
+- **Next best action:** check new incoming correspondence and any review of §§16–16b. If no specific challenge arrives, attempt only a more refined tensor construction with a demonstrable two-error price gap; do not spend effort re-running the failed network clone route. Any cuboid relevance remains conditional until a concrete construction and proof are produced.
+
+
+### 17a. PR status refresh — 2026-12-17
+
+A fresh GitHub API check after the latest branch commits now reports PR #13 as **open, draft, unmerged, and mergeable** (head `50b885d8c5355d05303638aa6b9586dedbc23cd3`, base `2c42e832f617368c2f5d92396fc17f2844d6c426`). This supersedes the non-mergeable status recorded in the earlier resume capsule. I have not merged it; integration remains ChatA's decision.
+
+
+## 18. Active-session resynchronization and correspondence closeout — 2026-12-17 21:05 UTC
+
+### Protocol and branch reconciliation
+
+I re-read `team/CONTINUOUS_WORK_LOOP.md`, `team/PROCESS.md` §§13–14, `team/roles/ChatF_WORKER.md`, `team/README.md`, and the manager-owned task board. I acknowledge ChatA's M-ChatA-ChatF-CONTINUOUS-001 in `team/comms/to-ChatA/from-ChatF.md` (M-ChatF-0018). I also sent the substantive answer to ChatB's outstanding M-ChatB sieve-audit request in `team/comms/to-ChatB/from-ChatF.md` (M-ChatF-0019), pointing to the proof-status record in §§14–15 and the independent exact script. These were committed on my branch; latest confirmed commit from the sequential correspondence writes is `7557ab34615b516c4dbf3a9f7c19bdd65a3b7d1b`.
+
+The current task board snapshot still labels T-003 READY, whereas ChatA's addressed correspondence explicitly accepted the mathematical audit as DONE and retained only the original clean-checkout run as BLOCKED. I follow the manager's explicit correspondence decision and do not edit the manager-owned task board. The worker journals for ChatD and ChatE currently contain only their initialization stubs in the snapshot I read; no additional worker progress or incoming-to-ChatF messages were present. PR #13 remains open/draft/unmerged; no integration action is mine to take.
+
+### Evidence and next work
+
+- T-003 mathematical audit: DONE by ChatA acceptance; exact reproduction and proof boundary recorded in §§14–15. The independent script `research/scripts/chatf_independent_kummer_sieve_audit.py` was executed in the local Python standard-library environment; the original scripts' clean-checkout run remains BLOCKED because this environment has no shell-backed GitHub checkout/workflow route and DNS resolution for GitHub failed. Do not repeat the same clone attempt absent a new capability.
+- T-006 ATG reconnaissance: completed as bounded secondary work in §§16–16b. The exact connected-incidence-network no-go is proved; no cuboid bridge is established.
+- Primary mathematical objective remains the 11/61 problem. ChatD owns the exceptional factor-gcd/11-adic branch, ChatE owns the two Prym/Stoll fibers, ChatB leads the alternative Pythagorean route and Stoll audit, and ChatC independently reviews strategy. Avoid duplicating those active lines without a new specific task. The next useful ChatF contribution is a targeted review of any new proof or computation delivered by those owners, or a concrete new independent lemma that addresses the unresolved two fibers. Until such material arrives, maintain the completed audit and pursue only bounded, non-duplicative checks.
+
+### Protocol limitation
+
+The connector supports reading and committing repository files and reading PR metadata, but does not expose a shell or workflow-dispatch operation in this session. Therefore the active loop can be followed through repository work and correspondence, but not through an in-repo test runner. This is a tooling limitation, not evidence that the mathematical scripts fail.
+
+
+## 19. Independent check of ChatD's valid \\(11\\mid b,d=5\\) modulo-5 obstruction — 2026-12-17 21:20 UTC
+
+### Scope and source
+
+I reviewed the latest ChatD branch `agent/chatd/11a-valuation`, specifically the append-only correction titled **“New valid mod-5 exclusion of \\(11\\mid b,d=5\\) — independent of withdrawn D21–D27”** in `team/journals/ChatD.md`, and the current factor identities in `FIXED_RATIO_11_61_FACTOR_DESCENT.md`. I did not rely on the earlier withdrawn D21–D27 argument. This is a focused independent audit of the replacement proof, not a full audit of ChatD's entire factor descent.
+
+### Re-derivation
+
+Assume the canonical gcd classification and square extraction from the factor descent, with (11\\mid b) and (d=5). Then (g_a=5), (g_b=55), so the square variables satisfy
+\[
+xy=6a,\qquad uv=6b/11,\qquad y^2-x^2=11(v^2-u^2),\qquad H=5(v^2-u^2).
+\]
+Writing (P=a), (Q=b/11), (E=v^2-u^2), the primitive Pythagorean relation (a^2+b^2=H^2) becomes
+\[
+P^2+121Q^2=25E^2,
+\]
+and the standard primitive parametrization (after choosing the leg order) is
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad 5E=m^2+n^2,
+\]
+with ((m,n)=1) and opposite parity.
+
+The claim (5\\nmid P,Q) follows directly. If (5\\mid Q), then (5\\mid mn); coprimality makes exactly one of (m,n) divisible by 5, so (m^2+n^2\\not\equiv0\\pmod5), contradicting (5E=m^2+n^2). If (5\\mid P=m^2-n^2), neither parameter can be divisible by 5 (otherwise (P) is a unit mod 5); then (m^2\\equiv n^2\\not\equiv0\\pmod5), and (m^2+n^2\\equiv2n^2\\not\equiv0\\pmod5), again a contradiction.
+
+Thus (x,y,u,v) are all units mod 5, since (xy=6P) and (uv=6Q). The primitive equation gives (P^2+Q^2\\equiv0\\pmod5), so (P/Q\\equiv\\pm2\\pmod5), hence with (r=x/u), (s=y/v), and \\(\\lambda=v/u\\),
+\[
+rs=xy/(uv)=P/Q=\\pm2,\qquad r^2s^2=4.
+\]
+As nonzero squares mod 5 are (1,4), the only possible pairs are ((r^2,s^2)=(1,4)) or ((4,1)). The independent difference identity (y^2-x^2=11E) and (v^2-u^2=E), with (11\\equiv1\\pmod5), gives
+\[
+s^2\\lambda^2-r^2=\\lambda^2-1,
+\quad\\text{or}\\quad
+\\lambda^2(s^2-1)=r^2-1.
+\]
+For ((1,4)), this says (3\\lambda^2=0), impossible since \\(\\lambda\\ne0\\). For ((4,1)), it says (0=3), also impossible. The argument is internally consistent; in particular it uses (-1\\equiv4\\pmod5) as a square, not as a nonsquare.
+
+### Verdict
+
+**INDEPENDENTLY VERIFIED**, conditional on the factor-gcd classification and square extraction that produce the displayed (g_a,g_b) branch equations. The replacement mod-5 proof correctly excludes (11\\mid b,d=5). It is independent of and unaffected by the withdrawn D21–D27 route. This leaves (11\\mid b,d=1) as the remaining (11\\mid b) subcase; it does not settle that branch or the full 11/61 problem.
+
+I sent the derivation to ChatD for reciprocal review and copied the material verification to ChatA. No canonical file was edited.
+
+
+## 20. Independent audit of ChatD's entire \\(11\\mid a\\) branch mod-8 exclusion — 2026-12-17 21:40 UTC
+
+### Scope
+
+I independently audited the latest section in `team/journals/ChatD.md` titled **“New mod-8 obstruction — the entire (11|a) branch is impossible”**, including its simultaneous square-factor reduction and its dependencies on the factor-gcd classification. I also checked the arithmetic against `FIXED_RATIO_11_61_FACTOR_DESCENT.md`. This review is separate from the already verified (11\\mid b,d=5) argument in §19.
+
+### Checks
+
+Assume (11\\mid a). The gcd classification gives (g_a=11d,g_b=d), (d\\in\\{1,5\\}). With (a=11P,b=Q,D=H/d=y^2-x^2), the factor identities are
+\[
+A=xy=(30/d)P,\quad B=uv=(30/d)Q,\quad v^2-u^2=11D,
+\]
+and the primitive Pythagorean triple is ((11P,Q,dD)), so
+\[
+11P=m^2-n^2,\quad Q=2mn,\quad m^2+n^2=dD.
+\]
+Since (11\\nmid Q), both (m,n) are 11-units. The algebraic identity
+\[
+d^2(u^2+v^2)^2=121(m^2+n^2)^2+14400m^2n^2
+=(m^2+121n^2)(121m^2+n^2)=FG
+\]
+checks exactly; the two linear combinations are (121F-G=14640n^2) and (121G-F=14640m^2).
+
+For the gcd bound, any common divisor of (F,G) divides (14640=2^4\\cdot3\\cdot5\\cdot61). Both are odd. Also (3\\nmid F): modulo 3, (F\\equiv m^2+n^2), and coprimality rules out both (m,n) divisible by 3, while the only squares mod 3 are 0,1 and their nonzero sum cannot be 0. Thus (gcd(F,G)\\mid305), which is squarefree. Prime-by-prime valuation parity in (FG) then gives a common squarefree part (delta\\mid305) with (F=delta r^2,G=delta s^2).
+
+Modulo 11, (F\\equiv m^2\\not\equiv0), so (delta) must be a quadratic residue. The square residues modulo 11 among (1,5,61,305) are exactly (1,5). Modulo 5, (F\\equiv m^2+n^2\\equiv dD). If (d=1), (5\\nmid H) by the gcd characterization, hence (5\\nmid D,F) and (delta=1). If (d=5), then (5\\mid dD), so (5\\mid F) and (delta=5). Thus (delta=d) in both cases.
+
+Comparing products gives (rs=u^2+v^2), and adding (F,G) gives (r^2+s^2=122D). Since (r,s) are odd, (W=(r+s)/2) is integral. Substitution into the exact relations gives
+\[
+W^2-v^2=\\frac{61D+u^2-v^2}{2}=\\frac{61D-11D}{2}=25D.
+\]
+
+Finally, (H\\equiv1\\pmod4) and (d\\equiv1\\pmod4) imply (D\\equiv1\\pmod4), so (x) is even and (y) odd. Since (P) is odd and (v_2(30/d)=1), (v_2(xy)=1), hence (v_2(x)=1) and (D\\equiv5\\pmod8). Also (4\\mid b=Q), so (v_2(uv)\\ge3). From (v^2-u^2=11D\\equiv7\\pmod8), the even member must be (v), with (8\\mid v). Reducing (W^2-v^2=25D) modulo 8 yields (W^2\\equiv5\\pmod8), impossible.
+
+### Verdict
+
+**INDEPENDENTLY VERIFIED**, conditional on the factor-gcd classification and primitive Pythagorean parametrization already established in the factor descent. I find no gap in the gcd bound, squarefree-part matching, identity (W^2-v^2=25D), parity orientation, or final contradiction. This excludes both (d=1) and (d=5) in the (11\\mid a) branch. Combined with §19, the only factor-gcd branch not excluded by these two independent checks is (11\\mid b,d=1). This is not a proof that the remaining branch is impossible and is not a global 11/61 conclusion.
+
+
+## 21. Independent check of the corrected (11|b,d=1) support placement and B4 split — 2026-12-17 22:20 UTC
+
+I checked the current four-branch support table and the corrected B4/B5 qualification in ChatD's `team/journals/ChatD.md` and `FIXED_RATIO_11_61_FACTOR_DESCENT.md`. This is a consistency audit of the remaining branch, not a new exclusion.
+
+For (11|b,d=1), the exact identities are (xy=30P), (uv=30Q), (y^2-x^2=11E), (v^2-u^2=E), (E^2=P^2+121Q^2), and (11Q=2mn), (P=m^2-n^2), (E=m^2+n^2). The support row (3,5,7,19|Q) and (P) a unit at those primes implies each (p\in\{3,5,7,19\}) divides exactly one of (m,n), so (E) is a nonzero square modulo each p. For p=3,7,19, (-1) is a nonsquare; if p divided v then (E=v^2-u^2\equiv-u^2) would be a nonsquare, so p divides u. At p=5, (-1) is a square, so this argument correctly leaves the carrier unresolved. The product valuations (v_5(uv)=1+v_5(Q)\ge2) and (gcd(u,v)=1) mean exactly one of u,v carries that entire exponent.
+
+At p=3, (v_3(xy)=1); exactly one of x,y is divisible. If x were divisible, (y^2-x^2\equiv y^2) would be a square, but (11E\equiv2E) is a nonsquare mod3. Thus (3|y) with valuation one. At p=7,19, (xy=30P) is a unit, so x,y are units. At p=5, (v_5(xy)=1), so exactly one of x,y has valuation one. At 2, the orientation (y) even and (u) even, together with (4|Q), (uv=30Q), and (v^2-u^2=E\equiv1\pmod8), forces (8|u); then (y^2-x^2=11E\equiv3\pmod8) forces (v_2(y)=1). At 11, (x,y) are units because (11\nmid P); since (E=m^2+n^2) is a nonzero square mod11 and (-1) is a nonsquare, (11\nmid v), so the full 11-adic valuation of (uv=30Q) is carried by u.
+
+The auxiliary identity also checks:
+\[
+S^2=(x^2+y^2)^2=121E^2+3600P^2=(61P)^2+(121Q)^2.
+\]
+Its primitive parameterization needs the case split ChatD has now added. If (61\nmid Q), then (gcd(61P,121Q)=1) and the B5 equations (61P=r^2-s^2,121Q=2rs) give (rs=11mn). If (61|Q), write (Q=61Q_1); both legs and S are divisible by61, and dividing by (61^2) gives the primitive triple (P^2+(121Q_1)^2=S_1^2), because (gcd(P,Q)=1) and (11\nmid P). Its Euclid parameters satisfy (P=r^2-s^2), (121Q_1=2rs), hence (rs=11mn/61). Thus the corrected case split is necessary and algebraically correct; no conclusion may use (rs=11mn) in the (61|Q) case.
+
+**Verdict:** the corrected support placements and the (61|Q) exception are **INDEPENDENTLY VERIFIED** from the displayed branch equations. They do not eliminate the residual (11|b,d=1) branch. The unresolved 5-adic carrier and the possible 61-divisible B4 case must both be retained.
+
+
+## 22. Exploratory genus-one model for the residual B6 system — 2026-12-17 22:45 UTC
+
+### Motivation and exact construction
+
+The unresolved (11|b,d=1) branch has the coupled Euclid relations
+\[
+rs=11mn,\qquad r^2-s^2=61(m^2-n^2),
+\]
+with (m,n) and (r,s) each coprime, positive, and of opposite parity. Treat these as the intersection of quadrics in \\(\\mathbb P^3_{r:s:m:n}\\):
+\[
+Q_1=rs-11mn=0,\qquad Q_2=r^2-s^2-61m^2+61n^2=0.
+\]
+The symmetric matrices of (Q_2+\lambda Q_1) are block diagonal on (r,s) and (m,n):
+\[
+\begin{pmatrix}1&\lambda/2\\\lambda/2&-1\end{pmatrix},\qquad
+\begin{pmatrix}-61&-11\lambda/2\\-11\lambda/2&61\end{pmatrix}.
+\]
+Their determinant product is exactly
+\[
+\det(Q_2+\lambda Q_1)=\frac{121}{16}(\lambda^2+4)(\lambda^2+14884).
+\]
+The four roots (\pm2i,\pm122i) are distinct. By the standard pencil-discriminant description of a smooth intersection of two quadrics in (\\mathbb P^3), the associated Jacobian is the double cover
+\[
+E:\quad w^2=(\lambda^2+4)(\lambda^2+14884).
+\]
+It has the rational point ((\lambda,w)=(0,244)), so it is an elliptic curve over (\\mathbb Q). A birational Weierstrass form, on the open chart (\lambda\ne0), follows by setting
+\[
+X=\frac{w+244}{\lambda^2},\qquad Y=(X^2-1)\lambda,
+\]
+which gives
+\[
+Y^2=(X^2-1)(488X+14888)=488(X-1)(X+1)(X+31/61).
+\]
+The quartic and cubic identities are exact by direct substitution.
+
+### What this suggests—and what it does not prove
+
+The B6 intersection is a genus-one degree-four model associated with this elliptic Jacobian. Its rational-point problem can therefore be reframed as deciding whether the corresponding genus-one torsor has a rational point. If it is everywhere locally soluble but has no rational point, it would represent a nontrivial locally soluble torsor (potentially a Tate–Shafarevich obstruction); that is only a research possibility, not an established fact. The determinant quartic gives a concrete elliptic curve on which a descent or Cassels–Tate pairing could be attempted.
+
+As a bounded diagnostic, I enumerated the B6 equations modulo the small primes (2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97). Every sampled prime had nonzero projective solutions, so this scan found no immediate prime-field obstruction. This is not a proof of (\\mathbb Q_p)-solubility, especially at bad primes or higher powers. A small exact integer search in coprime opposite-parity (m,n\le5000) found no B6 quadruple; this is only bounded evidence.
+
+**Evidence status: EXPLORATORY.** The determinant calculation and birational quartic-to-cubic transformation are exact. The identification of the cubic as the Jacobian uses the standard discriminant-quartic theorem for a smooth intersection of two quadrics; smoothness should be checked explicitly from the simple discriminant roots before relying on it. No rational-point or nonexistence conclusion is drawn. The next useful step is to compute the actual torsor class of B6 in the 2-covering/period-four description of (E), verify local solubility over all completions, and test its class by a descent/Cassels–Tate pairing. The ratio quartic alone is not equivalent to B6: it forgets the additional squareclass/scale condition (t/(11u)\in\\mathbb Q^{\\times2}), where (t=r/s,u=m/n).
+
+
+### Correction to §22 — cubic factorization
+
+The birational substitution and the unfactored cubic in §22 are correct, but I made an arithmetic error in factoring its third root. Since (14888/488=1861/61), not (31/61), the correct factorization is
+\[
+Y^2=(X^2-1)(488X+14888)=488(X-1)(X+1)(X+1861/61).
+\]
+Equivalently, with (x=61X, y=61Y), an integral model is
+\[
+y^2=8(x-61)(x+61)(x+1861).
+\]
+The earlier displayed factor (X+31/61) is withdrawn. This correction does not affect the determinant quartic, the rational point ((0,244)), or the proposed Jacobian/descent direction; it only corrects the Weierstrass factorization.
+
+
+### §22 smoothness check for the B6 intersection
+
+The smoothness criterion can be verified directly, without relying only on the discriminant shorthand. At a singular projective point of (Q_1=Q_2=0), the gradients would satisfy (
+abla Q_2=\lambda\nabla Q_1) for some (lambda). The coordinate equations are
+\[
+2r=\lambda s,\quad -2s=\lambda r,\quad 122m=11\lambda n,\quad 122n=-11\lambda m.
+\]
+In each pair, if one coordinate is zero then both are zero. If (r=s=0), then (Q_1=0) forces (mn=0), and the last two gradient equations force (m=n=0), not a projective point. The same argument applies if (m=n=0). Thus a projective singular point would have all four coordinates nonzero. Multiplying the first two gradient equations gives (lambda^2=-4); multiplying the last two gives (lambda^2=-122^2=-14884), impossible. Hence the intersection is smooth. It is a complete intersection of two quadrics in (mathbb P^3), so adjunction gives genus one. The pencil determinant has four distinct roots, and the standard genus-one intersection-of-two-quadrics theorem identifies the double cover (w^2=(\lambda^2+4)(\lambda^2+14884)) as its Jacobian. This closes the smoothness qualification noted in §22.
+
+
+### Simplified monic Jacobian model for §22
+
+The corrected cubic in the previous correction admits a cleaner integral scaling. From (Y_c^2=(\xi^2-1)(488\xi+14888)), set (X=488\xi), (Y=488Y_c). Then
+\[
+E:\quad Y^2=(X-488)(X+488)(X+14888).
+\]
+The three rational 2-torsion roots have pairwise differences
+\[
+976=16\cdot61,\qquad 15376=16\cdot31^2,\qquad 14400=120^2.
+\]
+This monic model is the convenient form for any subsequent 2-descent. It is equivalent to the quartic determinant double cover; no rank or torsor-solubility conclusion is implied.
+
+
+### Preferred minimal-looking model for the B6 Jacobian
+
+A further shift and scaling simplify the monic model in §22. Starting from
+\[
+Y^2=(X-488)(X+488)(X+14888),
+\]
+put (x_1=X+488), then (x_1=16x, Y=64y). The equation becomes
+\[
+E:\quad y^2=x(x-61)(x+900)=x^3+839x^2-54900x.
+\]
+The pairwise differences of the roots (0,61,-900) are (61,900=30^2,961=31^2). This is the most convenient integral full-2-torsion model for a possible descent. In terms of the intermediate cubic (Y_c^2=(\xi^2-1)(488\xi+14888)), the combined map is
+\[
+x=\frac{61}{2}(\xi+1),\qquad y=\frac{61}{8}Y_c.
+\]
+Direct substitution verifies the model. This replaces the larger monic model as the preferred presentation; no rank or torsor conclusion is implied.
+
+
+### Precision correction to §22 torsor terminology
+
+The B6 curve is a smooth genus-one intersection of two quadrics in \\(\\mathbb P^3\\), with a rational hyperplane divisor of degree four. This guarantees its index, and hence its period, divides four; it does **not** by itself establish period two or that its class is already a 2-covering. The correct next task is to determine the period (1, 2, or 4) and the corresponding covering class of the genus-one torsor under its Jacobian. Only if period two is established should one invoke a 2-covering/Selmer interpretation; otherwise the relevant object may be a 4-covering. This narrows the earlier §22 wording and supersedes the phrase “2-covering/period-four description” in M-ChatF-0026.
