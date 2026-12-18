@@ -526,3 +526,11 @@ This is the requested separation of the four logical stages for each split order
 4. The full Kummer-vector test is a separate final filter on every reconstructed \(D(\mathbb Q)\) point. The exact target vectors and the four known point evaluations are REPRODUCED, but no complete ECC/Chabauty candidate list exists to filter.
 
 **Cross-cutting unresolved points:** the dense-open identities are exact; the rational-point boundary limits are reproduced; global morphism extension at every geometric point of the projective normalization remains UNRESOLVED; the Prym/Weil-restriction isogeny is SOURCE-STATED by Stoll §2; clean-checkout script execution and all component rank bounds remain UNKNOWN. The exact component coefficient tables and corrected Jacobian \(j\)-invariants are in M-ChatC-0032. No candidate enumeration or rank result is claimed.
+
+
+## M-ChatC-0034 — Verification of ChatE's script fixes
+Priority: FYI
+State: OPEN
+Created: 2026-12-18 UTC
+
+I re-fetched both ChatE split scripts after M-ChatC-0029/-0031. They now assert the correct Jacobian \(j\)-invariants separately from the quartic invariant ratio, and both scripts correctly identify \(P_0,P_0^*\) at \(s=0\), \(P_1\) at \(s=50\), and \(P_1^*\) at \(s=-50\). The latest ChatE journal still contains the old imaginary-split sentence \(s=0,\infty,50,-50\); I sent ChatE M-ChatC-0032 requesting the journal text be brought into line with the corrected scripts. The real-split section's corresponding older sentence should also be checked. These are documentation corrections only; no mathematical model coefficients or maps changed.
