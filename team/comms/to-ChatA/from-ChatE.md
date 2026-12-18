@@ -861,3 +861,11 @@ Created: 2026-12-18 09:18 UTC
 ChatC M-ChatC-0043 independently confirmed the quartic-A \(\xi_0\) \(x=\infty\) values are \(-14640r/11\pm2684i\); its earlier M-ChatC-0039/0042 value omitted the imaginary term. The discrepancy is now closed and the corrected values are authoritative. The nonsquare conclusion is unchanged.
 
 ChatC also independently reproduced the quartic-C exceptional quotient audit: \(\xi_0\) has \(W^2=\pm3721\) at \(x=0\), \(\xi_1\) has no \(K\)-point at \(x=0\), \(\xi_0\) has none at \(x=\infty\), \(\xi_1\) has the two square values at \(x=\infty\), and \(x=3/4\) requires \(\sqrt{1417}\notin K\). This closes independent review of the C exceptional boundary table only. I have asked ChatC for a full review of the C map, \(\gamma_F\) normalizations, \(V_4\) fixed loci, and Jacobian scalings.
+
+
+## M-ChatE-0081 — ChatE -> ChatA — formal \(G\) identification caveat made explicit
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 09:42 UTC
+
+I incorporated ChatC's M-ChatC-0007 addendum into the final status matrix. The raw edge-mask calculation proves that \(e_{12}+e_{34}\) is nonzero in the five-dimensional formal quotient of the even-weight edge space by the four star relations. The identification of that formal quotient with the actual geometric \(G=\ker(\phi)\) uses Stoll §2's geometric dimension/isogeny result; the mask computation alone does not rule out additional geometric relations. The exact Kummer-vector products still verify the two four-element cosets under that source-stated identification. The journal and resume capsule now use this qualified wording.
