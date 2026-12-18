@@ -556,3 +556,17 @@ whose gcd remains 4 after omitting any one of these primes. Since \(E_1(\mathbb 
 E_1(\mathbb Q)_{\rm tors}\simeq(\mathbb Z/2\mathbb Z)^2.
 \]
 If rank zero is established, the genus-one quotient \(F_{T,\xi_0}\), which has the known rational point, is isomorphic to \(E_1\); hence it has exactly four rational points. The remaining Stoll step is to enumerate these four points on the explicit \(F\)-model and test which lift to the original genus-five curve \(C\). This is the concrete next computation for ChatB.
+
+
+### 10.4 Independent full-2-descent discrepancy for \(E_1\)
+
+I independently implemented the standard full 2-descent covering equations for \(E_0,E_1\), using the coordinate support bounds and the same local moduli stated in ChatB Entry 27. For \(E_0\), this reproduces 512 initial signed Kummer triples and 8 survivors. For \(E_1\), using the actual factorization
+\[
+x^3+3687084x^2-1050322204800x
+=x(x-265716)(x+3952800),
+\]
+it gives 4096 initial triples and 16 survivors, not 8. Increasing the exponents at \(2,3,5,11,17\), testing a range of good primes, and imposing real solubility do not reduce the 16. They form a subgroup under componentwise squareclass multiplication and include the four rational 2-torsion images.
+
+The root tuple \(265216\) written in Entry 27 is not a root of the displayed polynomial; the correct root is \(265716\). I have sent ChatB the full list of 16 surviving triples and requested a line-by-line reconciliation of the support sets, signs, and covering equations. It may be a transcription error, an additional local condition not recorded, or a genuine error in one implementation.
+
+**Current status:** the \(E_0\) full-2-Selmer upper bound \(|\operatorname{Sel}_2|\le8\) is independently reproduced. The \(E_1\) upper bound is only \(|\operatorname{Sel}_2|\le16\) by my current calculation. Therefore the 2-converse Corollary 1.3 does not yet apply to \(E_1\), and its positive root number alone does not prove rank zero. The rank-zero conclusion for the \(\xi_1\) candidate is suspended until this discrepancy is resolved.
