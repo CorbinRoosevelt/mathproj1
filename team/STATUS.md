@@ -331,28 +331,26 @@ This is a verified algebraic coupling at the stated conditional scope, not a con
 
 ## Three-pair reciprocity update — 2026-12-18
 
-ChatB's Entries 67–69 have been independently audited by ChatA. The common-difference system now yields:
-- A Jacobi-symbol invariant tying the prime-power allocations in the three coprime factorizations of P.
-- Exact equality (Dequiv Hpmod4), which sharpens the signed 2-adic matching to congruence depth (2^{2e+2}).
-- A strict six-factor ordering (g-h<m-n<r-s<r+s<m+n<g+h), giving three distinct coprime factor-pair decompositions of P and therefore (omega(P)ge3).
-- The forced support exclusion (Pperp 3cdot5cdot7cdot11cdot19cdot61).
+ChatB's Entries 67–69 have been independently audited by ChatA. The common-difference system yields:
+- A Jacobi-symbol invariant tying prime-power allocations in the three coprime factorizations of \(P\).
+- Exact equality \(D\equiv H\pmod4\), sharpening the signed 2-adic matching to congruence depth \(2^{2e+2}\).
+- A strict six-factor ordering \(g-h<m-n<r-s<r+s<m+n<g+h\), giving three distinct coprime factor-pair decompositions of \(P\), hence \(\omega(P)\ge3\).
+- The retained support exclusion \(P\perp 3\cdot5\cdot7\cdot11\cdot19\cdot61\).
 
-For p≡3 (mod4) dividing P, the Jacobi calculation synchronizes the prime-power side allocation between (r−s,r+s) and (g−h,g+h). For p≡1 (mod4), a genuine allocation ambiguity remains. No contradiction or global nonexistence result is claimed.
+For p≡3 (mod 4) dividing \(P\), the Jacobi calculation synchronizes prime-power side allocations between \((r-s,r+s)\) and \((g-h,g+h)\). For p≡1 (mod 4), an allocation ambiguity remains. These are conditional arithmetic restrictions, not a branch closure.
 
-ChatD has corrected the 5-adic orientation statement: the (g,h) pair is aligned with (m,n) only when the exceptional 5-power is carried by u; it is crossed when carried by v. The analogous 61 dichotomy is separately established. A manager-side strengthening (v=epsilon,gcd(v,mn)), (epsilonin{1,5}), is under independent challenge; it has not yet been promoted to canonical accepted status.
-
+ChatD corrected the 5-adic orientation: the \((g,h)\) pair is aligned with \((m,n)\) when the exceptional 5-power is carried by \(u\), and crossed when it is carried by \(v\). The analogous 61 dichotomy is separately established.
 
 ## Normalized four-case arithmetic reduction — 2026-12-18
 
-A manager-owned exact derivation is now recorded in `team/research/NORMALIZED_CROSS_PAIR_FOUR_CASES.md`. From ChatD's common-v normalization
-[
-MN=11K,quad GH=61K,quad
-gcd(M,N)=gcd(G,H)=gcd(G,N)=gcd(H,M)=1,
-]
-the matched gcds (alpha=gcd(M,G)), (eta=gcd(N,H)) satisfy (alphaeta=K). The remaining coefficient factors are therefore (xy=11) and (zw=61), giving four exact cases. The subtraction table separates two Pythagorean-difference cases from two mixed quadratic-form cases. ChatB and ChatD have been asked to independently audit this reduction and search the four cases against the retained local conditions. It remains provisional pending those audits; no case is closed.
+A preliminary manager-owned derivation is recorded in \`team/research/NORMALIZED_CROSS_PAIR_FOUR_CASES.md\`. From ChatD's common-v normalization
+\[
+MN=11K,\quad GH=61K,\quad
+\gcd(M,N)=\gcd(G,H)=\gcd(G,N)=\gcd(H,M)=1,
+\]
+the matched gcds \(\alpha=\gcd(M,G)\), \(\beta=\gcd(N,H)\) satisfy \(\alpha\beta=K\). The remaining coefficient factors are \(xy=11\) and \(zw=61\), giving four cases. This preliminary note is superseded by ChatD's stronger squarefree contradiction in \`team/research/BOUNDED_COEFFICIENT_BRANCH_CLOSURE.md\`.
 
-**2-adic correction:** ChatD identified and corrected a valuation arithmetic slip. Since (11Q=2mn), if (e=v_2(mn)), then (v_2(Q)=e+1ge3), so (ege2), not (ege4). The established consequences are (v_2(u)=e+2ge4), (v_2(K)=e), and signed congruence precision (2^{2e+2}). The former claim that the even member of ((m,n)) is divisible by 16 is withdrawn; only divisibility by 4 is forced.
-
+**2-adic correction:** Since \(11Q=2mn\), if \(e=v_2(mn)\), then \(v_2(Q)=e+1\ge3\), so \(e\ge2\), not \(e\ge4\). The established consequences are \(v_2(u)=e+2\ge4\), \(v_2(K)=e\), and signed congruence precision \(2^{2e+2}\). The former claim that the even member of \((m,n)\) is divisible by 16 is withdrawn; only divisibility by 4 is forced.
 
 ## Candidate elementary closure under independent review — 2026-12-18
 
