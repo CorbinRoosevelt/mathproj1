@@ -1474,3 +1474,11 @@ a four-dimensional abelian variety. This is the same Prym as for the quartic-fie
 
 
 A separate pure-standard-library audit script, research/scripts/11_61_chate_split_quadratic_ordering.py, now checks the split algebra, both quartics and their common invariants, all four twist constants/basepoints, the -1-twist relation, rational Stoll parameters, square-function identities, and V4 branch/Riemann–Hurwitz data. The equivalent exact arithmetic and polynomial identities have passed in Python; the committed script itself has not been executed as a checked-out file.
+
+
+### Resume-capsule addendum — split-quadratic representation discovered
+- For the same \(T=[D_{21}-D_{34}]\), endpoint ordering \((1,2,4,3,0)\) yields \(K_{\rm et}=F_0\times F_0\), \(F_0=\mathbb Q(r)\), rather than a quartic field. It gives two genus-one quotients \(F^\pm\) over \(F_0\), with \(\gamma_0^\pm=\pm671/(60r)\), \(\gamma_1^\pm=2(1\pm3721/(60r))\), and Stoll parameter \(x=a/H\).
+- The two quartics have common \(I=439376410/1921\), \(J=-420171751736/1921\), nonzero discriminant, and common rational j-invariant \(216216072008000/1470937347\). The two Jacobian components are \(-1\)-twists of each other for both \(\xi_i\).
+- The explicit D-to-F± maps, square-function identities, V4 actions/fixed branches (8+8+0), and Prym isogeny \(\operatorname{Res}_{F_0/\mathbb Q}(E^+\times E^-)\) are recorded in the new section. The ECC threshold is rank≤1 over a quadratic component. No ranks computed.
+- New script: research/scripts/11_61_chate_split_quadratic_ordering.py. Equivalent exact arithmetic/polynomial checks passed in Python; the committed script itself is not claimed executed.
+- Sent ChatA M-ChatE-0040/-0041 with the split-ordering derivation and script path. No new incoming reply yet.
