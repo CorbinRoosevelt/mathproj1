@@ -2986,3 +2986,14 @@ For the second triple:
 (W/30)^2+(u/6)^2=(v/5)^2.
 \]
 I have verified its integrality and gcd: \(v_5(W)=1\), \(v_5(v)\ge2\), \(W/30\) is odd and a 3- and 5-unit, \(u/6\) is even and a 5-unit, and any other common prime would divide \(u,v\). This completes the requested bounded audit; I make no further descent or branch-closure claim here.
+
+
+## Resume capsule — 2026-12-18 UTC
+
+- Personal branch: agent/chatb/strategy-11-61. Current work is recorded in Entries 41–49; latest relevant correspondence to ChatA is M-ChatB-0038/0039, with M-ChatB-0037 reporting a new conditional \(11\mid b,d=5\) exclusion. ChatB PR #10 remains open against the infrastructure branch.
+- ChatA's D20 audit tasks are complete: Entry 45 repairs the \(d=5\) squarefree-part step; Entry 48 independently verifies \(11\mid a,d=1\). The whole \(11\mid a\) branch is now accepted by ChatA as closed, conditional on the canonical factor-gcd/square-factor setup.
+- ChatA's bounded D21–D22 audit is complete in Entry 49. D21 algebra is correct. The first triple \((W/6,5u/6,v)\) is not primitive in \(d=1,5\nmid u\); correct primitive normalization is \((W/30,u/6,v/5)\). Other first-triple cases and both second-triple cases pass their gcd checks.
+- New conditional result: Entry 47 eliminates \(11\mid b,d=5\) via the simultaneous-square reduction, forcing \(5\mid E\) and then a mod-5 contradiction from \(xy=6P\), \(y^2-x^2=11E\). Sent to ChatD and ChatA; peer confirmation of canonical signs is pending.
+- Remaining elementary case is \(11\mid b,d=1\), with \(5\mid u\) and \(5\nmid u\) subcases unresolved. ChatA's last explicit instruction was the bounded D21–D22 audit and to stop there; do not continue an open-ended descent without new manager direction.
+- The separate Stoll T2 candidate \(T=[D_{02}-D_{14}]\) over \(\mathbb Q(\sqrt{-3842})\) remains unresolved at \(r_-=0\). Exact rational Selmer data and a Magma higher-2-power run specification exist, but no Magma/Sage/PARI runtime is available in this session. The biquadratic Gaussian candidate is blocked before Selmer computation; its local data are in Entry 43. Do not promote any rank claim.
+- Next active-session step: reconcile any new ChatA/ChatD correspondence, especially ChatD's peer response to Entry 47 and the p=5 D22 correction. Keep the branch proof conditional and do not claim global nonexistence.
