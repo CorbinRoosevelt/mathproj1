@@ -399,3 +399,82 @@ All other valuation classes give 11 dividing at least one of (m,n).
 The quartic (D12) has local (mathbb Q_{11})-points in both allowed valuation classes: for (v_{11}(\lambda)=1), the middle term (-29278\lambda^2) dominates and its unit part is (-29278\equiv4\pmod{11}), a square; for (v_{11}(\lambda)=-1), the same middle term again dominates after scaling by (11^{-2}), with the same square unit part. Hensel lifting gives local points. Thus there is no immediate 11-adic local obstruction to (D13).
 
 The global question is now precise: determine whether the rational points on (D12), equivalently on (E:Y^2=X(X+4)(X+58564)), ever have (v_{11}(\lambda)=\pm1), while also satisfying (399\mid mn). The explicit positive-rank point already recorded has (v_{11}(\lambda)=2) and is outside the branch. No global exclusion is claimed.
+
+
+### 2026-12-17 — Parallel audit of the (11\mid b) exceptional branch
+Evidence status: **PROVED** for the reductions and valuation placement below; the (11\mid b) branch remains **OPEN**.
+
+Now take
+[
+g_a=d,quad g_b=11d,quad d\in\{1,5\},
+]
+and set
+[
+A=xy,quad B=uv,quad E=v^2-u^2.
+]
+The exact factor identities give
+[
+30a=dA,quad30b=11dB,quad H=dE,quad y^2-x^2=11E.
+]
+The primitive Pythagorean equation (a^2+b^2=H^2) becomes
+[
+A^2+121B^2=900E^2. 	ag{B1}
+]
+Also
+[
+30=\gcd(30a,30b)=d\gcd(A,11B),
+]
+so (gcd(A,11B)=30/d).
+
+#### Lemma 7: (d=5) is impossible here as well
+If (d=5), then (gcd(A,11B)=6). Modulo 5, (B1) gives (A^2+B^2\equiv0\pmod5), so (5\mid A,B), contradicting that gcd equals 6. Therefore (d=1).
+
+Then (gcd(A,11B)=30), so (30\mid A) and (30\mid B). Write
+[
+A=30P,quad B=30Q.
+]
+We have (gcd(P,11Q)=1), (a=P), (b=11Q), and
+[
+E^2=P^2+121Q^2. 	ag{B2}
+]
+The forced parity orientation is (x) odd, (y) even, (u) even, (v) odd, (8\mid u). Hence (v_2(A)=1), (P) is odd, and (4\mid Q). Thus (B2) is a primitive Pythagorean triple with odd leg (P) and even leg (11Q). Choose coprime opposite-parity (m>n>0) such that
+[
+P=m^2-n^2,quad11Q=2mn,quad E=m^2+n^2. 	ag{B3}
+]
+Because (11\nmid P), exactly one of (m,n) is divisible by 11, and
+[
+v_{11}(mn)=1+v_{11}(Q).
+]
+
+#### A second primitive Pythagorean triple
+Put (S=x^2+y^2). Since (y^2-x^2=11E) and (xy=30P),
+[
+egin{aligned}
+S^2
+&=(y^2-x^2)^2+4x^2y^2\
+&=121E^2+3600P^2\
+&=3721P^2+14641Q^2\
+&=(61P)^2+(121Q)^2. 	ag{B4}
+end{aligned}
+]
+The two legs are coprime: (gcd(P,11Q)=1) gives (gcd(P,Q)=1) and (11\nmid P), and 61 cannot divide both (P,Q). Thus (B4) is another primitive Pythagorean triple. There are coprime opposite-parity (r>s>0) such that
+[
+61P=r^2-s^2,quad121Q=2rs,quad S=r^2+s^2. 	ag{B5}
+]
+Combining (B3) and (B5),
+[
+oxed{rs=11mn,qquad r^2-s^2=61(m^2-n^2).} 	ag{B6}
+]
+
+#### Exact 11-adic placement in the two Euclid pairs
+Since exactly one of (m,n) is divisible by 11, the right side (61(m^2-n^2)) is a 11-adic unit times a square modulo 11. Also (rs=11mn), so exactly one of (r,s) is divisible by 11.
+
+- If (11\mid m), then (m^2-n^2\equiv-n^2pmod{11}), so (r^2-s^2\equiv-6n^2\equiv5n^2pmod{11}), a nonzero square. If (11\mid r), the left side would be (-s^2), a nonsquare because (-1) is nonsquare modulo 11. Therefore (11\mid s) and (11\nmid r).
+- If (11\mid n), then (m^2-n^2\equiv m^2pmod{11}), so (r^2-s^2\equiv6m^2pmod{11}), a nonsquare. If (11\mid s), the left side would be (r^2), a square. Therefore (11\mid r) and (11\nmid s).
+
+Taking valuations in (rs=11mn), the divisible parameter in the second pair has exactly one more factor of 11:
+[
+11\mid m\Rightarrow v_{11}(s)=1+v_{11}(m),qquad
+11\mid n\Rightarrow v_{11}(r)=1+v_{11}(n).
+]
+This is a precise matching rule, but not a contradiction. The branch is reduced to the coupled Euclid system (B3), (B5), (B6), with the original (399\mid PQ) support condition still to impose.
