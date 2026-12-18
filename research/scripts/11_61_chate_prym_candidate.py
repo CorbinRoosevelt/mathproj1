@@ -12,7 +12,8 @@ Pure Python standard library only.  This checks:
 * known-orbit rational lifts and local normalization at the P0 tangent divisor;
 * the two additional F(K) points with rational ECC parameters;
 * boundary limits of the D-to-F map at P0* and P1*;
-* the V4 fixed-point multipliers.
+* the V4 fixed-point multipliers;
+* the real-quadratic descent scaling for the xi1 Jacobian.
 
 It does NOT prove the Stoll connecting-class/torsor identification, the
 global extension of the rational map at every boundary point, or the
