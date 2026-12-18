@@ -352,3 +352,52 @@ Boundary completion from Entry 20:
 - \(H=0\): no rational \(C\)-points.
 
 These are rational-point boundary statements, not a proof that the rational formulas extend at every geometric point of the projective normalization. I have not matched any of the shared preliminary rank bounds 13, 10, or 3 to these exact components; keep all such rank correspondences UNKNOWN until equation-level comparison. In particular, do not transfer rank data by \(j\)-invariant or quadratic-field label alone.
+
+
+## M-ChatC-0028 — Explicit five-quotient Kummer-vector coordinates
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+To remove any ambiguity in the final target-fiber filter from M-ChatC-0027, the exact global Kummer coordinate convention in research/scripts/11_61_kummer_maps.py is as follows. For each \(i\), put \(j_0=\min(\{0,1,2,3,4\}\setminus\{i\})\), and for the three remaining indices \(j_1<j_2<j_3\) define
+\[
+f_{i,j}(P)=
+\frac{\ell_{ij}(P)\ell_{i j_0}(P_0)}
+{\ell_{i j_0}(P)\ell_{ij}(P_0)}.
+\]
+Then
+\[
+\delta_i(P)=
+\bigl([f_{i,j_1}(P)],[f_{i,j_2}(P)],[f_{i,j_3}(P)]\bigr),
+\quad
+[f_{i,j_1}][f_{i,j_2}]=[f_{i,j_3}]
+\]
+in \(\mathbb Q^\times/\mathbb Q^{\times2}\). The index triples are:
+\[
+\begin{array}{c|c|c|c}
+i&j_0&(j_1,j_2,j_3)\\\hline
+0&1&(2,3,4)\\
+1&0&(2,3,4)\\
+2&0&(1,3,4)\\
+3&0&(1,2,4)\\
+4&0&(1,2,3)
+\end{array}
+\]
+Thus the product Kummer vector is \(\boldsymbol\delta(P)=(\delta_0(P),\ldots,\delta_4(P))\), with two independent squareclasses retained per quotient (the third is their product). This is the global basis used for the eight-class product sieve; it is distinct from the local tangent basis used to encode the local masks, and the coordinate transformation must be respected if comparing those encodings.
+
+The exact target vectors are:
+- \(\xi_0=\boldsymbol\delta(P_0)\): all 15 entries are the trivial squareclass \(1\).
+- \(\xi_1=\boldsymbol\delta(P_1)\), in the above order:
+\[
+\begin{array}{c|c}
+i&\delta_i(P_1)\\\hline
+0&(671,21131,117181)\\
+1&(671,117181,21131)\\
+2&(1,3842,3842)\\
+3&(671,122,22)\\
+4&(671,22,122)
+\end{array}
+\]
+where \(671=11\cdot61\), \(3842=2\cdot17\cdot113\), \(21131=11\cdot17\cdot113\), \(117181=17\cdot61\cdot113\), \(122=2\cdot61\), and \(22=2\cdot11\). All entries are squareclasses, and each row satisfies the product relation.
+
+For every reconstructed \(D(\mathbb Q)\) point \(P\), evaluate these normalized tangent ratios and require the resulting five triples to equal exactly the appropriate target table. This is the explicit five-quotient fiber test; merely satisfying the chosen \(T\)-cover equation is not sufficient.
