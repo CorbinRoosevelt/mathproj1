@@ -2783,3 +2783,26 @@ Reducing the raw class mask 528 by this basis gives
 528\longmapsto180\ne0.
 \]
 Since the even-weight subspace on ten edges has dimension nine and the star-difference relation space has dimension four, the formal quotient has dimension five. This is an independent reconstruction of the formal edge-mask calculation; its identification with the actual geometric \(G\) is supplied by the independently audited quotient/isogeny argument above, not by the bitmask alone.
+
+
+### Off-diagonal norm/pullback vanishing: expanded invariant-subvariety argument
+
+For completeness, fix \(i\ne j\) and write \(\pi_i:C\to E_i=C/\langle\sigma_i\rangle\), \(\pi_j:C\to E_j=C/\langle\sigma_j\rangle\). The standard double-cover identity is
+\[
+\pi_j^*\pi_{j,*}=1+\sigma_j
+\quad\text{on }J(C).
+\]
+The image of
+\[
+(1+\sigma_j)\pi_i^*:J(E_i)\longrightarrow J(C)
+\]
+is fixed by \(\sigma_j\) by construction and by \(\sigma_i\) because \(\sigma_i\pi_i^*=\pi_i^*\). Its connected image therefore lies in the connected common invariant abelian subvariety for \(V_4=\langle\sigma_i,\sigma_j\rangle\). The latter is the pullback of \(J(C/V_4)\); the independently audited Riemann–Hurwitz computation gives \(g(C/V_4)=0\), so this connected invariant subvariety is zero. Hence
+\[
+\pi_j^*\pi_{j,*}\pi_i^*=(1+\sigma_j)\pi_i^*=0.
+\]
+
+The map \(\pi_j\) is ramified because \(\sigma_j\) has eight fixed points. Pullback \(\pi_j^*:J(E_j)\to J(C)\) is injective: a nontrivial element of its kernel would be a nontrivial 2-torsion line bundle (since \(\pi_{j,*}\pi_j^*=[2]\)); its associated connected étale double cover of \(E_j\) would receive a lift from \(C\), forcing the degree-two cover \(C\to E_j\) itself to be that unramified cover, contrary to ramification. Therefore
+\[
+\pi_{j,*}\pi_i^*=0\qquad(i\ne j).
+\]
+For \(i=j\), the norm/pullback identity gives \(\pi_{i,*}\pi_i^*=[2]\). This supplies the diagonal composition matrix used in the preceding exact \(G=\ker\phi\) degree calculation, with no appeal to non-isogeny or distinctness of the \(E_i\).
