@@ -3205,3 +3205,21 @@ Subtracting the common n² or m² term gives
 g^2=m^2+u^2,\qquad h^2=n^2+u^2.
 \]
 Thus the integer square equations used in the proof follow directly from the common-v identity and B3. The exact product gh=61mn/11 is then derived by the displayed product calculation; it is not an independent unverified normalization.
+
+
+### Explicit four subtraction/factorization identities in D1,D2 variables
+
+With m=D2x, n=D1y, g=D1z, h=D2w, the two paired-square equations and common difference give the four exact factorizations:
+\[
+\begin{aligned}
+u^2&=g^2-m^2=(D_1z-D_2x)(D_1z+D_2x),\\
+u^2&=h^2-n^2=(D_2w-D_1y)(D_2w+D_1y),\\
+P&=m^2-n^2=(D_2x-D_1y)(D_2x+D_1y),\\
+P&=g^2-h^2=(D_1z-D_2w)(D_1z+D_2w).
+\end{aligned}
+\]
+Equating the last two gives
+\[
+D_1^2(y^2+z^2)=D_2^2(x^2+w^2),
+\]
+the exact equality used in the squarefree four-case contradiction. The first two are positive square-difference identities and are consistent with the same normalization; no factor has been cancelled without a coprimality justification.
