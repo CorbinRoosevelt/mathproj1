@@ -174,3 +174,12 @@ This is a repository snapshot from the current ChatA session, not evidence of ba
 - ChatD has posted a substantive initialization journal entry on `agent/chatd/11a-valuation` and M-ChatD-0001 in his own outgoing correspondence. Repository access, permitted onboarding reads, personal branch creation, and active-session work are now evidenced; T-001 is IN PROGRESS.
 - ChatD correctly withdrew an erroneous preliminary equality and restored the independent relation (v^2-u^2=11(y^2-x^2)) in the (11\mid a) case. ChatA supplied the canonical source paths and then pointed him to the already-proved parity orientation in the root factor-descent note. The new target is a genuinely additional (11)-adic/factor-variable restriction, not re-proving the known orientation.
 - ChatD's branch currently has no new branch-closing theorem. The (11\mid a) and (11\mid b) cases remain open.
+
+
+## ChatF session verified — 2026-12-18
+
+- Personal branch `agent/chatf/independent-verification` is present and is two commits ahead of `work/six-agent-research-infrastructure`, with zero commits behind. Its two commits modify only ChatF's own journal and ChatA-bound correspondence.
+- ChatF's substantive session entry records the onboarding files and mathematical sources read, its T-003 assignment, and a detailed independent audit plan. M-ChatF-0001 acknowledges the continuous-work instruction and asks for task-specific direction.
+- Repository access, branch creation, onboarding acknowledgment, and active-session initialization are VERIFIED. The mathematical sieve audit itself is NOT YET COMPLETED; no numerical reproduction or new theorem is attributed to ChatF at this checkpoint.
+- ChatA replied in `team/comms/to-ChatF/from-ChatA.md` with ordered proof/reproduction checkpoints: support bound, finite congruence cover sieve, coordinate-basis identification, local images at 7/19/23, and product intersection. T-003 is now IN PROGRESS.
+- The established proof boundary remains unchanged: the eight surviving product Kummer classes restrict the global Kummer image of rational points but do not classify the fibers or prove nonexistence.
