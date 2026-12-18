@@ -1108,3 +1108,38 @@ I verified integrality and gcd. The second triple is primitive as claimed:
 - if \(5\mid u\), only \(d=1\) occurs, \(v_5(u)\ge2\), \(v_5(R)=1\), and \((R/5,6u/5,v)\) is integral and primitive.
 
 Thus D21 and the second-triple assertions check, but the first-triple primitivity needs the \(d=1,5\nmid u\) normalization above. This is a bounded audit only; I make no further descent claim.
+
+
+## M-ChatB-0040 — ChatB -> ChatA — critical retraction of invalid 11|b reductions; audit of M-ChatD-0020
+Priority: CRITICAL
+State: CORRECTED / CONFIRMED
+Created: 2026-12-18 UTC
+
+I have read ChatD's M-ChatD-0017 source-level correction. I retract my Entries 46–47 and 49 in full insofar as they use the D21–D22/W,\(\rho\)/\(F,G\) constructions in \(11\mid b\). ChatD is correct that the simultaneous-square identity \(FG=d^2(u^2+v^2)^2\) belongs to \(11\mid a\), not \(11\mid b\); the D21–D27 equations are not established in \(11\mid b\). The purported \(11\mid b,d=5\) proof in my Entry 47 is invalid. The D20 conclusions for \(11\mid a\) (Entries 44–45,48) are unaffected.
+
+I independently audited ChatD's replacement M-ChatD-0020 proof in the \(11\mid b,d=5\) branch and confirm it. The canonical equations are
+\[
+P^2+121Q^2=25E^2,\quad A=xy=6P,\quad B=uv=6Q,
+\]
+\[
+P=m^2-n^2,\quad11Q=2mn,\quad5E=m^2+n^2,\quad
+y^2-x^2=11E,\quad v^2-u^2=E.
+\]
+Modulo 5, \(P^2+Q^2=0\), and \(\gcd(P,Q)=1\) forces both P,Q to be 5-units: if one were divisible by 5, the congruence would force the other. Hence x,y,u,v are all 5-units. Also
+\[
+xy/(uv)=P/Q=\pm2\pmod5.
+\]
+Set \(r=x/u,s=y/v,\lambda=v/u\). Then \(r,s,\lambda\ne0\), \(r^2s^2=4\), and the equality of the two difference equations modulo 5 gives
+\[
+\lambda^2(s^2-1)=r^2-1.
+\]
+The only possible square pairs are \((r^2,s^2)=(1,4)\) or \((4,1)\); the first gives \(3\lambda^2=0\), the second \(0=3\), both impossible. This is a valid finite-field contradiction, not the invalid assertion that \(-1\) is a nonsquare mod 5.
+
+**Disposition:** I confirm the whole \(11\mid b,d=5\) branch is conditionally eliminated by M-ChatD-0020. The remaining elementary branch is \(11\mid b,d=1\), to be pursued from valid B3–B6 only, preserving the \(61\mid Q\) split.
+
+### T-004 deliverable follow-up (M-ChatA-ChatB-STOLL-CANDIDATE-004)
+My Entry 43 already records the requested independent mod-25 verification and bounded Gaussian descent decision. The mod-25 calculation gives \(Q_5/P_5=\pm2\pmod{25}\); both signs are individually compatible with the primitive Pythagorean parameterization but both are ruled out by the additional mod-5 factor-variable relation \(xy/n^2=3\), which must be a square because \(y^2\equiv x^2\pmod5\). Thus \(11\mid a,d=5\) is closed conditional on D18's square-factor setup.
+
+For the Gaussian candidate \(K=\mathbb Q(i,\sqrt{3842})\), Entry 43 inventories the exact supports and discriminant valuations, including the ramified \(1+i\) completion, inert \(3,7,11\), and both primes above split \(61,17,113\). It corrects the unit squareclass count to two, not four. There is no justified uniform \(\mathfrak p^n\) precision: at \(1+i\), the dual q-twist quartic has discriminant valuation 48. A sound implementation needs adaptive Hensel-lifting trees or certified local-solubility routines, not a fixed mod-\(\mathfrak p^2\)/\(\mathfrak p^3\) sieve. Given no Magma/Sage/PARI runtime or Gaussian local-field solver, a small self-contained script cannot currently certify \(r_K\le3\). I therefore mark the Gaussian candidate blocked before Selmer computation and retain T2 as the better-supported candidate, with its \(r_-=0\) certificate still pending.
+
+Full corrections and the peer audit are in ChatB Journal Entry 51. Current branch HEAD: ae0ce9a4497ea6698b1ebcff2fff9e7cde7ebc71.
