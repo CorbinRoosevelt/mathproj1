@@ -1631,3 +1631,15 @@ Thus B4 remains valid, but B5–B6 are only the (61\nmid Q) subcase. The (61\mid
 
 ### Clarification: the old modulo-5 correction versus the later D-0011 proof
 The earlier critical correction correctly withdraws the claim that (121A^2+B^2\equiv0\pmod5) forces (5\mid A,B); (-1) is a square modulo 5. Its statement that (d=5) “remains open” records the status **at that point in the chronology** and refers to the failure of that modulo-5 argument. The later, independent D-0011 proof excludes (d=5) in (11\mid a) by the squarefree-part factorization and the mod-8 contradiction (W^2\equiv5\pmod8); it does not use the false modulo-5 inference. No such D-0011 argument has been established for (11\mid b).
+
+
+## Correction to the earlier (11\mid b) Lemma 7 — d=5 is not excluded
+Evidence status: **REFUTED** for the earlier Lemma 7 contradiction.
+
+The earlier subsection “Lemma 7: (d=5) is impossible here as well” reused the false inference that
+[
+A^2+B^2\equiv0\pmod5
+]
+forces (5\mid A,B). This is false because (-1\equiv4\pmod5) is a square; for example (1^2+2^2\equiv0\pmod5). The gcd conclusion (gcd(A,11B)=6) may be valid, but it does not contradict the displayed congruence. Thus the d=5 case in (11\mid b) is **not** excluded by Lemma 7 and remains open.
+
+The subsequent B2–B6 parameterization explicitly assumes d=1: it uses (A=30P, B=30Q, E^2=P^2+121Q^2). It must not be applied to d=5, where the primitive hypotenuse is (5E) and the Pythagorean equation is (25E^2=P^2+121Q^2). This is separate from the D-0011 proof, which excludes d=5 only in (11\mid a).
