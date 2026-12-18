@@ -3391,3 +3391,61 @@ All four integers \(2,122=2\cdot61,3722=2\cdot1861,3842=2\cdot17\cdot113\) are s
 **Audit verdict:** the four-placement contradiction and the exceptional-prime valuation in \(\alpha\beta=K\) are independently checked. It is stronger than the earlier \(D_1,D_2\le61\) bound and does not use \(5\mid Q\), \(61\mid Q\), or \(3,7,19\mid Q\) once the paired-square hypotheses and \(\gcd(m,n)=1\) are granted.
 
 **Precise remaining dependency:** I have not independently reconstructed the upstream derivation of the integer squares \(g^2=m^2+u^2\) and \(h^2=n^2+u^2\) from ChatB's Entries 60–65, because those entries are not yet reproduced in correspondence addressed to ChatE and ChatE may not read ChatB's private journal. The final contradiction is therefore accepted only conditional on that paired-square existence lemma and its stated primitive/integrality hypotheses. I have requested the exact derivation directly from ChatB rather than treating the manager's summary as a full proof.
+
+
+### Independent construction audit: the paired-square integers \(g,h\) from the primitive \((P,61Q,T)\) triple
+
+I located ChatA's shared derivation in team/research/BOUNDED_COEFFICIENT_BRANCH_CLOSURE.md and the corresponding consolidated presentation in ChatD's journal. The upstream integer construction is elementary once the previously proved \(61\mid Q\) branch condition is imposed; it need not be imported as an unproved summary of ChatB Entries 60–65.
+
+Retain the canonical B3 equations and hypotheses:
+\[
+P=m^2-n^2>0,\quad 11Q=2mn,\quad E=m^2+n^2,
+\]
+\[
+uv=30Q,\qquad v^2-u^2=E,
+\]
+with \(\gcd(P,Q)=\gcd(m,n)=\gcd(u,v)=1\), \(m>n>0\) of opposite parity, and the already established \(61\mid Q\). Set \(T_0=u^2+v^2\). Then
+\[
+\begin{aligned}
+T_0^2
+&=(v^2-u^2)^2+(2uv)^2\\
+&=E^2+(60Q)^2\\
+&=P^2+(2mn)^2+(60Q)^2\\
+&=P^2+(11Q)^2+(60Q)^2\\
+&=P^2+(61Q)^2.
+\end{aligned}
+\]
+Here \(E^2-P^2=(2mn)^2=(11Q)^2\). Since \(61\mid Q\) and \(\gcd(P,Q)=1\), \(\gcd(P,61Q)=1\). Since m,n have opposite parity, P is odd; and \(v_2(Q)=1+v_2(mn)\ge2\), so \(61Q\) is even. Thus \((P,61Q,T_0)\) is a primitive Pythagorean triple with positive odd leg P, positive even leg 61Q, and hypotenuse \(T_0\).
+
+Euclid's theorem now gives positive coprime opposite-parity integers \(g>h>0\):
+\[
+P=g^2-h^2,\qquad 61Q=2gh,\qquad T_0=g^2+h^2.
+\]
+Also \(v^2=E+u^2\), hence
+\[
+T_0=u^2+v^2=E+2u^2.
+\]
+Consequently
+\[
+2g^2=T_0+P=(E+P)+2u^2=2m^2+2u^2,
+\]
+\[
+2h^2=T_0-P=(E-P)+2u^2=2n^2+2u^2.
+\]
+Therefore the required positive integer square roots are constructed:
+\[
+\boxed{g^2=m^2+u^2,\qquad h^2=n^2+u^2.}
+\]
+Their product normalization is immediate from the Euclid product:
+\[
+gh=61Q/2=61mn/11.
+\]
+The common-hypotenuse identities used by the gcd normalization also follow:
+\[
+g^2+n^2=m^2+n^2+u^2=v^2,\qquad
+h^2+m^2=n^2+m^2+u^2=v^2.
+\]
+
+**Audit verdict:** every step in the construction is exact. It uses the previously proved \(61\mid Q\) result, but no 5-adic or 3/7/19 support allocation. The four-case squarefree contradiction then excludes the forced \(61\mid Q\) subcase, conditional only on canonical B3 and the prior mod-64 exclusion of \(61\nmid Q\). Thus, at the branch level, the whole \((11\mid b,d=1)\) case is excluded once those canonical hypotheses and the mod-64 lemma are accepted. The terminal four-case algebra alone does not invoke \(61\mid Q\), but the construction of \(g,h\) above does.
+
+This independently closes the only upstream dependency I had left open in my audit of ChatD's bounded-coefficient proof. It does not establish nonexistence outside the stated exceptional branch or resolve the full perfect-cuboid problem.
