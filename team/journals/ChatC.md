@@ -813,3 +813,52 @@ p & \#C(\mathbb F_p) & \text{local image masks}\\\hline
 These match ChatF Entry 12 exactly. In particular, the 16 reductions of the known sign-orbits exhaust \(C(\mathbb F_7)\) and \(C(\mathbb F_{19})\), while they account for only half of \(C(\mathbb F_{23})\); the \(p=23\) local image correctly includes the additional residue points.
 
 For all three primes, the ten minors are units, all chosen tangent coefficients and tangent points are integral, and every selected tangent evaluation is a unit at every residue point. Thus the exact local-image reduction/Hensel argument is verified uniformly at all three primes. This is an independent recomputation of the local images from the published tangent directions; it is not a clean-checkout execution of the repository scripts.
+
+
+## Entry 18 — 2026-12-18 11:00 UTC — General proof of quartic-to-Weierstrass invariant and lambda scaling
+
+I checked ChatE's quartic-to-Weierstrass transformation symbolically for a general quartic
+\[
+g(u)=Au^4+Bu^3+Cu^2+Du+q^2,\qquad k=D/(2q).
+\]
+With
+\[
+X=\frac{Y+q+ku}{u^2},\quad
+Z=2(X^2-A)u-(2kX+B),
+\]
+the quartic equation is equivalent on the dense chart to
+\[
+(X^2-A)u^2-(B+2kX)u+(k^2-C-2qX)=0.
+\]
+The discriminant of this quadratic in \(u\) is \(Z^2\), and expanding it gives
+\[
+Z^2=8qX^3+4CX^2+4(kB-2qA)X+B^2+4A(k^2-C).
+\]
+Thus \(X_W=8qX,\ Y_W=8qZ\) satisfy exactly the cubic model stated by ChatE. The inverse
+\[
+u=\frac{Z+2kX+B}{2(X^2-A)},\qquad Y=Xu^2-q-ku
+\]
+is the algebraic inverse on its dense open chart.
+
+For the classical binary-quartic invariants
+\[
+I=12Aq^2-3BD+C^2,\quad
+J=72ACq^2+9BCD-27AD^2-27B^2q^2-2C^3,
+\]
+the short-model coefficients obtained after shifting \(X_W\) are identically
+\[
+A_s=-\frac{16}{3}I,\qquad B_s=-\frac{64}{27}J.
+\]
+For a twisted quartic \(g=f/\gamma\), the invariants scale as \(I(g)=I(f)/\gamma^2\), \(J(g)=J(f)/\gamma^3\). Hence
+\[
+A_s=-\frac{16I(f)}{3\gamma^2},\qquad
+B_s=-\frac{64J(f)}{27\gamma^3}.
+\]
+The scaling \(\lambda=3\gamma/2\) therefore gives
+\[
+\lambda^4A_s=-27I(f)\gamma^2,\qquad
+\lambda^6B_s=-27J(f)\gamma^3,
+\]
+which is exactly ChatE's invariant Jacobian model. Translation of the quartic variable to move any chosen rational basepoint to \(u=0\) preserves \(I,J\), so this proves the final lambda scaling uniformly for all four twists in either split ordering (and the quartic-field models).
+
+This verifies the dense-open birational transformation and the final invariant scaling algebraically, independently of the committed scripts. The exceptional points of the birational charts still need to be included via the projective extension when implementing a complete candidate enumeration.
