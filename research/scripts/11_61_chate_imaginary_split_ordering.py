@@ -270,7 +270,8 @@ assert not square_in_Qrho(div(peval(fplus,q(-72)),gamma0p))
 assert not square_in_Qrho(div(peval(fplus,q(-72)),gamma1p))
 
 # x=3/5 requires sqrt(97), not in Q(rho); x=infinity requires s=+/-60i.
-assert F(-97,3842)<0  # Q(sqrt(97)) is real; Q(rho) is imaginary.
+assert not rational_square(F(97))
+assert F(-97,3842)<0  # sqrt(97) is irrational real; Q(rho) is imaginary.
 
 # Boundary limits at P0*, P1* for both imaginary-split genus-one maps.
 # P0 and P0* both have t1=infinity, hence h1=1; t2+/-=-1 on P0*.
