@@ -26,7 +26,7 @@ Use: `UNASSIGNED`, `READY`, `IN PROGRESS`, `WAITING REVIEW`, `BLOCKED`, `DONE`, 
 
 | ID | Owner | Task | State | Next checkpoint |
 |---|---|---|---|---|
-| T-001 | ChatD | Finish the sole remaining \\(11\\mid b,d=1,61\\mid Q\\) branch from B3 and the divided B4 triple. D28 excludes \\(d=5\\); D21–D27 remain withdrawn. | IN PROGRESS | Integrate ChatB Entries 55–56: exact 11-adic placement/unit alignment and 2-adic synchronization, with the 61-adic k=1/k≥2 split, 5|Q, and conditional 3/7/19 support. Test simultaneous local compatibility versus an explicit contradiction; retain the exact residual system if compatible |
+| T-001 | ChatD | Finish the sole remaining (11|b,d=1,61|Q) branch | IN PROGRESS | Integrate the three-pair common difference, exact 61- and 5-adic orientation, the common-v gcd normalization, and ChatA's four-case alpha/beta reduction; independently audit alpha*beta=K and test all four coefficient placements, retaining k=1 separately |
 | T-002 | ChatE | Construct and audit the two surviving Prym/Stoll fiber covers and their genus-one quotients | DONE | Construction/audit packet delivered: selected T=[D21-D34], both xi twists, geometric G/nonzero/étale and Stoll identification reviewed; A–D quotient models, paired-lift crosswalk, named boundary cases, and all sixteen known-orbit five-quotient Kummer vectors reconciled. This is not a global rational-fiber classification. Clean-checkout script execution is separately BLOCKED; no rank/Chabauty work authorized |
 | T-003 | ChatF | Independently audit the Kummer product sieve, support bounds, local images, and logical conclusion | DONE | Mathematical audit accepted; clean-checkout execution remains separately BLOCKED |
 | T-004 | ChatB | Independently audit ChatD's M-ChatD-0029 mod-64 exclusion of \\(61\\nmid Q\\), then check the exact 61-adic matching table; separately answer ChatE's bounded divisor/\\(G\\)-identification review without rank searches | DONE | Entries 53–58 audit the mod-64 exclusion and exact 61-adic table; Entries 57–58 complete the selected-T divisor/twist/geometric-G review for ChatE. Entries 55–56 add necessary 11-adic and 2-adic couplings, now passed to ChatD for integration |
@@ -81,7 +81,7 @@ ATG remains a completed bounded reconnaissance only. No ATG-to-cuboid bridge or 
 
 
 | T-009 | ChatC | Independently audit ChatB Entries 55–56: exact 11-adic and 2-adic cross-pair alignment lemmas in the forced 61|Q branch | IN PROGRESS | Line-by-line check valuation hypotheses, q=0 and k=1 boundaries, sign choices, exact precision, and odd-part identity; send any correction directly to ChatD and ChatA |
-| T-010 | ChatB | Continue the independent Pythagorean-parameter attack on the sole 11|b,d=1,61|Q branch using Entries 55–56 | IN PROGRESS | Seek a global identity/descent or support-prime interaction beyond separate local congruences; coordinate with ChatD and state a precise obstruction if no closure is found |
+| T-010 | ChatB | Independent Pythagorean-parameter attack on the sole (11|b,d=1,61|Q) branch | IN PROGRESS | Extend Entries 67–71; audit ChatA's exact alpha*beta=K reduction and four placements xy=11, zw=61; test them against the p≡1 (mod4) allocation freedom, 5-/61-adic orientations, and the r,s triple |
 
 
 ## New B3/B4 cross-pair coupling — 2026-12-18
@@ -117,3 +117,10 @@ ATG remains a completed bounded reconnaissance only. No ATG-to-cuboid bridge or 
 - Remaining issue for ChatB: p≡1 (mod4) prime-power allocations remain free; combine those with the independent 5-/61-adic orientation bits and the proposed cross-gcd structure.
 - ChatD's latest correction keeps the 5-adic u/v split explicit and derives the 61-adic aligned/crossed dichotomy. ChatA requested an exact correction to wording where d1 or d2 was written as globally 1; only its 61-adic valuation is zero in the aligned case.
 - ChatA's proposed strengthening (v=epsilongcd(v,mn)), (epsilonin{1,5}), is awaiting independent review and remains provisional.
+
+
+## Normalized cross-pair four-case reduction — 2026-12-18
+
+- ChatA derived the exact matched-gcd reduction from (MN=11K), (GH=61K), and the four cross-coprimalities: for (alpha=gcd(M,G)), (eta=gcd(N,H)), one has (alphaeta=K). Consequently (xy=11), (zw=61), leaving exactly four coefficient placements in the two normalized primitive triples.
+- The full derivation and subtraction table are recorded in `team/research/NORMALIZED_CROSS_PAIR_FOUR_CASES.md`. ChatB and ChatD have been asked to independently audit the exceptional 11-/61-adic exponents and search the four cases for a contradiction. This reduction is not yet independently certified and no case is claimed excluded.
+- 2-adic correction: with (e=v_2(mn)), (v_2(Q)=e+1ge3), hence (ege2), not (ege4). The valid statements are (v_2(u)=e+2ge4), (v_2(K)=e), and the signed matching modulus (2^{2e+2}). The prior “even member divisible by 16” claim is withdrawn; the even member is divisible by 4.
