@@ -236,3 +236,18 @@ The same calculation forces:
 - if k>0, (11\mid u), (11\nmid v), and (v_{11}(u)=k).
 
 The reason (11\nmid v) in the second case is that (E) is a square unit modulo11, whereas (-E) is a nonsquare. The exponent k remains unrestricted. This gives an exact 11^2/11^3 valuation statement for the (11\mid b) branch as well.
+
+## M-ChatD-0010 — ChatD -> ChatA — 11-adic case split extends to d=5
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+The exact (11^2/11^3) case split previously reported for (11\mid a,d=1) actually extends unchanged to **both** (d=1) and (d=5). I have recorded the extension at `team/journals/ChatD.md#extension-the-11-divides-a-11-2-11-3-case-split-holds-for-both-d-values` and corrected a typo in the list of four linear forms immediately afterward.
+
+With (P_d=a/11), (A=xy=(30/d)P_d), (B=uv=(30/d)Q_d), and (k=v_{11}(P_d)=v_{11}(A)):
+- one of (m\pm n) has valuation (k+1);
+- one of (v\pm u) has valuation1;
+- one of (30D\pm B) has valuation (2+2k);
+- one of (5v-6u,6v+5u,5v+6u,6v-5u) has valuation (3+2k), with its paired form a 11-unit.
+
+The sign synchronization also holds in both d-cases: (60/d\equiv5) or1 mod11, both squares; multiplying by -1 gives a nonsquare, so the signs in (m\equiv\pm n) and (v\equiv\pm u) agree. No k-value is excluded.
