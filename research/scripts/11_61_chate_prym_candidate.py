@@ -469,6 +469,12 @@ assert T_raw == 528 and T_reduced == 180 and T_reduced != 0
 assert T_raw.bit_count() % 2 == 0
 
 
+
+
+
+# The two F0 twists differ by the rational factor -61/11.
+assert kscale(F(-61, 11), gamma_F0) == c1_real
+
 print("conics, rational tangent points, and tangent forms: PASS")
 print("twist constants at P0/P1: -1342, -7684: PASS")
 print("dense-open tangent square-function identities: PASS")
@@ -481,13 +487,7 @@ print("Stoll torsor identification, global boundary extension, and Prym isogeny:
 print("explicit F(K) points from P0*, P1*: PASS")
 print("D-to-F boundary limit checks at P0*, P1*: PASS")
 print("V4 fixed-point multiplier checks: PASS")
-
 print("no rational ell34=0 boundary points: PASS")
 print("nonzero F2 class T in G: PASS")
-
-
-# The two F0 twists differ by the rational factor -61/11.
-assert kscale(F(-61, 11), gamma_F0) == c1_real
-
 print("real-quadratic descent of xi1 Jacobian: PASS")
 print("rational twist relation c1/c0=-61/11: PASS")
