@@ -159,7 +159,7 @@ where \(\gamma_D=-1342,-7684\), respectively. The induced rational map on the de
 \]
 It extends to the smooth projective models. Generically it has degree four, with the two omitted square-root coordinates \(H,M\). This map and the Prym identification are submitted for independent review.
 
-**Stoll rational-parameter/lifting boundary.** One must determine \(F_{T,\xi}(K)\) points whose conic parameter \(t\) lies in \(\mathbb P^1(\mathbb Q)\); only then test which candidates lift to \(D_{T,\xi}(\mathbb Q)\), and then which lifts project to \(C(\mathbb Q)\). A \(K\)-point on \(F\), or a point with rational \(t\), does not automatically lift to \(D\) or \(C\). The omitted coordinates \(H,M\) impose additional square conditions. No rank bound, Chabauty computation, or fiber classification has yet been done.
+**Stoll rational-parameter/lifting boundary.** One must determine \(F_{T,\xi}(K)\) points whose Stoll parameter \(x=a/b=122t/(11(t^2-1))\) lies in \(\mathbb P^1(\mathbb Q)\); only then test which candidates lift to \(D_{T,\xi}(\mathbb Q)\), and then which lifts project to \(C(\mathbb Q)\). A \(K\)-point on \(F\), or a point with rational conic parameter \(t\), does not automatically lift to \(D\) or \(C\). The omitted coordinates \(H,M\) impose additional square conditions. No rank bound, Chabauty computation, or fiber classification has yet been done.
 
 **Next work:** obtain independent review of the nonzero \(T\) and explicit map; derive a fully explicit lift test; then audit both twists separately. No rational-point fiber is declared empty.
 
