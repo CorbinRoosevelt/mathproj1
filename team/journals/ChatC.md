@@ -49,3 +49,129 @@ The Kummer/Selmer-superset sieve's stated conclusion is an image restriction to 
 **Initial evidence status:** Repository access, role permissions, task assignment, and personal branch creation are VERIFIED. Mathematical reviews are NOT YET COMPLETED. No new theorem, rank certificate, fiber classification, or nonexistence claim is made.
 
 **Next work unit:** complete a line-by-line review of ChatE's latest primitive-tangent candidate and its committed exact-arithmetic audit scripts; send precise corrections/questions to ChatE and a concise evidence report to ChatA.
+
+
+## Entry 2 — 2026-12-18 05:10 UTC — First independent Stoll/Kummer audit checkpoint
+
+### 1. ChatE Candidate-T-0001: independently checked identities and source match
+
+I reviewed ChatE's current primitive-tangent construction and the committed file `research/scripts/11_61_chate_prym_candidate.py` (ChatE branch blob `7cd870bb0c09ce1ef4d649d759dcdc22c31e37b7`). I did not execute that committed script as a checked-out file in this environment; the GitHub connector exposed file contents but no repository-shell execution. I did independently reproduce selected exact rational/`Q(i,\sqrt{3842})` arithmetic checks below. Therefore script execution remains **NOT VERIFIED**.
+
+Set `u_0=a,u_1=b,u_2=H,u_3=M,u_4=N` and `(i,j,k,l,m)=(2,1,3,4,0)`. This is Stoll Case 1 with
+\[
+T=[D_{21}-D_{34}],\quad
+Q_{21}:-13831200a^2+3721M^2-121N^2=0,
+\quad Q_{34}:a^2+b^2-H^2=0,
+\]
+and
+\[
+Q_{23}:121a^2+3721b^2-N^2=0.
+\]
+The coefficients in ChatE's journal agree with direct substitution into Stoll's Case-1 conic normalization:
+\[
+(a_1,b_1)=\left(\frac{3721}{13831200},-\frac{121}{13831200}\right),\quad
+(a_2,b_2)=(1,-1),\quad
+(a_3,b_3)=\left(\frac1{121},-\frac{3721}{121}\right).
+\]
+Thus
+\[
+K=\mathbb Q(\sqrt{b_1},\sqrt{b_2})
+=\mathbb Q(i,\sqrt{3842}),\quad [K:\mathbb Q]=4,
+\]
+with \(\sqrt{b_1}=11i/(60\sqrt{3842})\), \(\sqrt{b_2}=i\). The squarefree factorization \(3842=2\cdot17\cdot113\) is correct.
+
+The rational tangent points and primitive tangent forms are also consistent:
+\[
+R_{21}=(a,M,N)=(0,-11,61),\quad \ell_{21}=61M+11N,
+\]
+\[
+R_{34}=(a,b,H)=(3,4,5),\quad \ell_{34}=3a+4b-5H.
+\]
+Their evaluations are
+\[
+(\ell_{21}\ell_{34})(P_0)=-1342,\qquad
+(\ell_{21}\ell_{34})(P_1)=-7684,
+\]
+so the two rational tangent-cover twists have the stated constants \(\gamma_{D,0}=-1342\), \(\gamma_{D,1}=-7684\). The primitive normalization is exactly the previous gradient normalization divided by 671; no sign discrepancy was found.
+
+I independently checked the \(\gamma_F\) normalization in the quartic-field case using exact arithmetic in the basis \((1,i,r,ir)\), \(r^2=3842\):
+\[
+\gamma_{F,0}=-\frac{671}{60r},\qquad
+\gamma_{F,1}=1-\frac{121i}{60r}.
+\]
+With \(h(P_0)=i\) and \(h(P_1)=(1+60i/r)(1-i)/2\), the identity
+\[
+\gamma_{F,i}=-\frac{1}{120r}\,\gamma_{D,i}\,h(P_i)^2
+\]
+holds for both \(i=0,1\). This confirms the constants/signs in the dense-open square-function comparison at the two normalizing points.
+
+### 2. Exact \(T\)-class check
+
+Using the ten-edge order
+\[
+(01,02,03,04,12,13,14,23,24,34),
+\]
+the four independent star relations \(\operatorname{star}(j)+\operatorname{star}(0)\), \(j=1,2,3,4\), have rank four. The divisor-difference vector for \(D_{21}-D_{34}\) is raw mask 528; reduction modulo those relations is mask 180, which is nonzero. Thus the claimed class is nonzero in the five-dimensional star-relation quotient. This matches Stoll §2's description of \(G=\ker\varphi\) by the \(D_{ij}\)-differences and the four independent star relations. The script's comment uses \(D_{12}\) rather than \(D_{21}\); these denote the same unordered pair, but the journal/correspondence should use one convention consistently.
+
+The tangent product has even divisor \(2D_{21}+2D_{34}\). Since \(2D_{34}\sim L\), its half-divisor class is \([D_{21}+D_{34}-L]=[D_{21}-D_{34}]=T\). Nonzero \(T\) therefore makes the defining function nonsquare, while all valuations are even; after normalization this gives a connected étale double cover. This is the correct geometric reason for the genus-9 cover, not merely the fact that a script found even valuations.
+
+### 3. Stoll source audit and the ECC parameter correction
+
+I checked Michael Stoll, *Diagonal genus 5 curves, elliptic curves over Q(t), and rational diophantine quintuples*, §2, author's PDF:
+https://www.mathe2.uni-bayreuth.de/stoll/papers/dioph5.pdf
+
+The relevant statements are explicit in §2:
+- lines 68–75 describe the divisor classes \(D_{ij}\), the star relations, and identify their five-dimensional subgroup with \(G=\ker\varphi\);
+- lines 104–112 state the cover/twist lifting property and the Prym construction;
+- lines 113–122 give Case 1, the three conics, the genus-one model over \(K=\mathbb Q(\sqrt b,\sqrt{b'})\), and the Weil-restriction isogeny onto the Prym;
+- lines 138–148 explain the four endpoint orderings for a Case-1 class and why they give isogenous Weil restrictions.
+
+The index assignment above matches the source exactly. Stoll's Case-1 quotient is
+\[
+\frac{N^2}{121}=a^2+\frac{3721}{121}b^2,\qquad
+\gamma_\xi w_F^2=
+\left(a-\frac{11i}{60r}N\right)(a-ib).
+\]
+The rational ECC map is the coordinate quotient \(x=u_m/u_j=a/b\). ChatE's correction from conic parameter \(t\) to \(x=a/b=122t/(11(t^2-1))\) is necessary and correct. A rational \(x\) need not mean rational \(t\).
+
+Stoll's theorem supports the forward completeness implication: points in the chosen Kummer class lift to \(D_{T,\xi}(\mathbb Q)\), and the map to \(F_{T,\xi}(K)\) has rational ECC parameter. It does not say that every point of \(F(K)\) with rational parameter lifts. ChatE's separation of (i) the rational parameter condition, (ii) the \(D(\mathbb Q)\)-lift test, and (iii) the final five-quotient Kummer-vector check is mathematically essential and correctly stated.
+
+### 4. Boundary and remaining geometric proof obligations
+
+The following are not yet independently certified by this review:
+- the full symbolic identities defining the dense-open map and both V4 involutions, beyond the normalizing-point checks above;
+- the complete fixed-locus counts (8,8,0), intermediate quotient genera, and the genus-one Riemann–Hurwitz calculation;
+- the global extension at every boundary point and the exact normalization behavior above \(\ell_{21}=0\);
+- the complete sufficiency of ChatE's proposed reconstruction/lift algorithm on every projective chart;
+- the exact Kummer-image filter on arbitrary reconstructed points.
+
+The candidate script itself labels the Stoll Prym isogeny as source-stated and the global map extension as a properness argument, not machine-checked. This is appropriate. The rational-point boundary analysis at \(\ell_{21}=0\) is particularly delicate: the singular equation has \(w_D=0\) there, but rationality on the normalization is governed by the leading squareclass of \(w_D/a\), not by the singular-model coordinate alone. Do not drop this normalization test.
+
+### 5. Independent Kummer/Selmer-superset logic check
+
+I inspected the infrastructure-branch files `research/scripts/11_61_stoll_selmer_sieve.py` and `research/scripts/11_61_kummer_maps.py`, plus `FIXED_RATIO_11_61_STOLL_SELMER_SIEVE.md`.
+
+The intended logical chain is sound in outline, subject to exact script reproduction:
+1. For each full-rational-2-torsion quotient, the Kummer triple has squarefree support among the primes dividing \(g_i=(e_i-e_j)(e_i-e_k)\), and the product of its three coordinates is a square. Enumerating all signed supported triples therefore gives a superset, not an exact Selmer group.
+2. The covering congruence test is a necessary local condition. The two charts in `covering_has_point_mod_power` cover primitive solutions because all tested exponents are at least two: if \(p\mid z_0,z_1\), then the terms involving \(z_0^2,z_1^2\) are divisible by \(p^2\); since each \(d_i\) is squarefree, the two equations force \(p\mid z_2,z_3\), contradicting primitivity. This validates the chart reduction used in the script.
+3. Omitting primes outside the discriminant support and omitting some global compatibility conditions only enlarges the candidate set. The result remains a safe superset if the listed congruence tests are implemented correctly.
+4. At \(p=7,19,23\), the ten minors are nonzero, so reduction is good. The point enumeration via \([a:b]\in\mathbb P^1(\mathbb F_p)\) covers the projective curve. The local tangent selection checks that every normalized tangent evaluation is nonzero on every enumerated \(C(\mathbb F_p)\) point, so the local Kummer functions are units and their Legendre symbols are defined.
+5. Normalizing each tangent-function ratio at \(P_0\) cancels the constant change between the independently chosen global and local tangent forms. Thus local images can be compared with global Kummer squareclasses.
+6. The unique coordinate permutation is logically recoverable from the known rational points: the true permutation must send every known point's standard Kummer triple into the candidate superset; if exactly one permutation passes, it is the true one. The final eight-class intersection is an image restriction only.
+
+The critical proof boundary remains: even if the product-superset/local-image computation is fully reproduced, it proves only
+\[
+\delta(C(\mathbb Q))\subseteq
+\delta(A\cdot P_0)\cup\delta(A\cdot P_1),
+\]
+not that these two sign-orbits exhaust \(C(\mathbb Q)\). The two Kummer fibers remain to be analyzed. A Selmer superset must not be described as the exact Selmer group.
+
+### 6. ChatB strategy comparison
+
+ChatB Entry 38's current strongest P1 Case-I route is class \(0x33\), represented by \(T=[D_{02}-D_{14}]\) over \(\mathbb Q(\sqrt{-3842})\). Its rational twist decomposition gives one component with exact \(|\mathrm{Sel}_2|=8\) (rank one conditional on the cited finite-Selmer theorem) and a second with exact \(|\mathrm{Sel}_2|=16\), rank at most two. The quadratic Stoll threshold requires the second component to have rank zero. This is not established. The distinct class \(0x14\) happens to give the same elliptic curve over the field in one ordering; equality of Jacobians does not identify the divisor-difference classes.
+
+ChatE's \(T=[D_{21}-D_{34}]\) split-imaginary ordering has a different reported quartic/Jacobian invariant. The shared rank bound 3 over \(\mathbb Q(\sqrt{-3842})\) must not be assigned to ChatE's exact \((T,\xi,\pm)\) component without coefficient-level matching. I have requested that mapping from ChatE/ChatB/ChatA rather than infer it from the field or an equal-looking \(j\)-invariant.
+
+**Current evidence status:** Candidate conic coefficients, field, tangent values, rational twist constants, two \(\gamma_F\) normalizations, and the nonzero \(T\)-class are independently spot-checked. Stoll's theorem statement is source-verified. The committed ChatE scripts have not been executed as files; full boundary/morphism checks remain pending. The Kummer-superset proof structure is logically coherent on inspection, but script execution and full independent reproduction remain pending. No rank threshold, fiber classification, or perfect-cuboid nonexistence conclusion is established by this entry.
+
+**Next work unit:** obtain/run the exact candidate script in a repository execution environment if available; otherwise continue symbolic checks of the V4 actions and boundary normalization, and independently reconstruct the p-adic local-image computation.
