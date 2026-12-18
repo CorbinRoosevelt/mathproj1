@@ -682,3 +682,71 @@ Using \(\rho^2=-3842\) and simplifying gives
 The two \(b,H,a\) identities are the same conic calculations as above, with the same \(h_2^\pm\). Thus the product constants are \(+1/(120\rho)\) for \(F^+\) and \(-1/(120\rho)\) for \(F^-\), exactly as recorded by ChatE.
 
 This verifies all six elementary square-function identities underlying the two split quotient maps on their dense open charts. The morphisms extend uniquely from the smooth projective source curve to the proper genus-one targets; this standard properness step does not itself enumerate rational points or prove the Stoll Prym isogeny.
+
+
+## Entry 14 — 2026-12-18 09:25 UTC — Explicit paired-lift criterion for the split orderings
+
+The two split quotient maps can be combined into a concrete necessary-and-sufficient generic lifting test. A point on either genus-one quotient alone is not enough; the two quotient points must reconstruct the same point of the original tangent cover.
+
+### Real split ordering \((1,2,4,3,0)\)
+
+Let \(Q_+\in F^+_{T,\xi}(F_0)\) and \(Q_-\in F^-_{T,\xi}(F_0)\), with \(F_0=\mathbb Q(r)\). On the dense chart \(H\ne0\), normalize \(H=1\). The two component points must agree on their retained conic coordinates:
+\[
+x=\frac aH\in\mathbb Q,\qquad m=\frac MH\in\mathbb Q.
+\]
+Then choose \(b,n\in\mathbb Q\) satisfying
+\[
+b^2=1-x^2,\qquad n^2=3721-3600x^2.
+\]
+These are exactly the missing \(C\)-coordinates \(b/H,N/H\). Enumerate all sign choices for \(b,n\), and set
+\[
+t_1=\frac{60rx}{61m+11n},\quad
+t_2^+=\frac b{1+x},\quad t_2^-=\frac b{1-x},
+\]
+\[
+h^+=(t_1-1)\frac{t_2^+}{1-2t_2^+},\qquad
+h^-=(t_1-1)\frac{t_2^-}{t_2^--2}.
+\]
+For the chosen normalizing points, the two inverse formulas are
+\[
+w_D^+=\frac{h^+(P_+)w_D(P_+)}{h^+}\,w_+,\qquad
+w_D^-=\frac{h^-(P_-)w_D(P_-)}{h^-}\,w_-,
+\]
+where \(P_+=P_0\) for \(\xi_0\), \(P_+=P_1^*\) for \(\xi_1\), \(P_-=P_0\) for \(\xi_0\), and \(P_-=P_1\) for \(\xi_1\). The constants are those in ChatE's normalization table. A lift exists on this chart exactly when some sign choice gives
+\[
+w_D^+=w_D^-\in\mathbb Q
+\]
+and the reconstructed coordinates satisfy
+\[
+\gamma_{D,\xi}w_D^2=(61m+11n)(3x+4b-5).
+\]
+The resulting \(D(\mathbb Q)\) point is then mapped to \(C(\mathbb Q)\), and its five quotient Kummer squareclasses must equal the exact target \(\xi\). This last filter distinguishes the intended fiber from other rational points on the same cover.
+
+### Imaginary split ordering \((1,2,3,4,0)\)
+
+Now \(F_0=\mathbb Q(\rho)\), \(\rho^2=-3842\). The two component points must agree on
+\[
+x=\frac aH\in\mathbb Q,\qquad n=\frac NH\in\mathbb Q.
+\]
+Choose \(b,m\in\mathbb Q\) with
+\[
+b^2=1-x^2,\qquad m^2=3600x^2+121.
+\]
+Enumerate the signs and set
+\[
+t_1=\frac{61m+11n}{61x},\quad t_0=-\frac{60\rho}{61},\quad
+t_2^+=\frac b{1+x},\quad t_2^-=\frac b{1-x},
+\]
+\[
+h^+=\left(1-\frac{t_0}{t_1}\right)\frac{t_2^+}{1-2t_2^+},\qquad
+h^-=\left(1-\frac{t_0}{t_1}\right)\frac{t_2^-}{t_2^--2}.
+\]
+Use the same two inverse formulas \(w_D^\pm=h^\pm(P_\pm)w_D(P_\pm)w_\pm/h^\pm\). A lift exists generically exactly when a sign choice makes the two reconstructed values equal and rational, followed by the direct cover-equation check
+\[
+\gamma_{D,\xi}w_D^2=(61m+11n)(3x+4b-5).
+\]
+Again, compute and compare the full five-factor Kummer vector with \(\xi\).
+
+For either ordering, \(H=0\) gives \(a^2+b^2=0\), hence no rational point of \(C\); the Stoll parameter \(x=\infty\) contributes no rational lift. Cases where one of the displayed \(t_i,h^\pm\) denominators vanishes are excluded from the dense chart and must be evaluated using the projective extension of the map (or directly on the tangent-cover equation). This is an algorithmic paired test, not a claim that the set of quotient candidates has been enumerated.
+
+The criterion is sufficient because a successful sign choice explicitly reconstructs all rational coordinates \((a:b:H:M:N:w_D)\) satisfying the original cover; it is necessary because every rational \(D\)-point supplies exactly those shared coordinates and the same \(w_D\) under both quotient maps. The Kummer comparison is an additional target-fiber filter.
