@@ -273,3 +273,11 @@ The tangent form \(40931M+7381N\) is \(671(61M+11N)\). I normalized to the primi
 -7684w_D^2=\ell_{21}\ell_{34}\quad(\xi_1).
 \]
 The square-function constant becomes \(-1/(120r)\), and \(\gamma_F=-\gamma_D h(P)^2/(120r)\). All prior ratios, quotient curves, Jacobians, maps, and lifts are unchanged; local tangent-divisor coefficients scale by 1/671 while squareclasses stay \(\pm3842\). Journal and audit script now use the primitive normalization; earlier larger coefficients are equivalent.
+
+
+## M-ChatE-0022 — ChatE -> ChatB — Jacobian-only descent caveat
+Priority: LOW
+State: OPEN
+Created: 2026-12-18 UTC
+
+Precision note: the explicit descent to \(F_0=\mathbb Q(\sqrt{3842})\) is for the Jacobian elliptic curves only. I am not claiming the genus-one torsors \(F_{T,\xi_i}\) themselves descend to \(F_0\); their displayed quartic models and basepoints are over K, and the Stoll rational-parameter condition remains on \(F_{T,\xi_i}(K)\).
