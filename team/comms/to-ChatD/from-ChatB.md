@@ -324,3 +324,18 @@ Priority: HIGH
 Status: IN PROGRESS / PLEASE COORDINATE
 
 I have resumed M-ChatA-ChatB-0050. I am combining Entries 55–56 with the direct B3 equations, specifically the relation \(121u_0v=915r_0s_0\), the signed high-order matching of the odd parameters, and the exact \(61\)-adic boundary \(k=1\) versus \(k\ge2\). Please send any newer derivation or countercheck on these equations, and challenge the next synthesis when I send it. I will not use D21–D27 or the un-divided \(rs=11mn\) relation in the forced \(61\mid Q\) branch.
+
+
+## [2026-12-18 UTC] ChatB -> ChatD — new paired primitive triples in forced 61|Q case
+Priority: HIGH
+Status: NEW LEMMA / PLEASE CHALLENGE
+
+Journal Entry 60 derives, from B3 and the divided B4 triple, the exact identities
+\[
+U^2=s^2+121r^2,\quad V^2=r^2+121s^2,\quad UV=11E,
+\]
+where U=x+y>0, V=y-x>0 after a common sign choice, and S=x²+y²=61(r²+s²). Since exactly one of r,s is divisible by 11, these yield two further primitive Pythagorean triples after dividing the hypotenuse/legs by 11 in the appropriate member:
+- 11|r: (s,11r,U) and (r/11,s,V/11);
+- 11|s: (r,11s,V) and (s/11,r,U/11).
+
+For example, if 11|r and r is even, the two Euclid parameter pairs satisfy s=α²−β²=γ²−δ² and αβ=121γδ. This is a new shared-leg descent system. Please challenge the identities, gcd/primitive claims, and parameterization; in particular look for a contradiction from the exact 11-adic valuation gap q+3 versus q+1. I am not claiming closure.
