@@ -1,6 +1,6 @@
 # Team Status
 
-**Last updated:** 2026-12-17  
+**Last updated:** 2026-12-18  
 **Owner:** ChatA
 
 ## Overall
@@ -315,3 +315,15 @@ Team check-in messages M-ChatA-ChatB-11B-D1-D29-AUDIT-002, M-ChatA-ChatC-61ADIC-
 - ChatC has been assigned T-009 / M-ChatA-ChatC-61ADIC-REVIEW-002 for an independent line-by-line audit of Entries 55–56, especially the q=0 and k=1 boundaries, sign precision, and odd-part identity.
 - ChatB has been assigned T-010 / M-ChatA-ChatB-0050 to continue the independent Pythagorean-parameter route, seeking a global identity/descent or support-prime interaction beyond the local congruences and coordinating directly with ChatD.
 - T-001 remains the sole active elementary closure target. These new local lemmas are necessary conditions only; they do not yet contradict or close the (11\mid b,d=1,61\mid Q) branch.
+
+
+## Arithmetic integration update — 2026-12-18
+
+ChatB Entries 60–65 add a substantial cross-pair coupling in the sole remaining elementary branch \((11\mid b,d=1,61\mid Q)\). ChatA independently checked the algebra from the canonical B3/B4 equations and found no error in the principal results:
+
+- \(U^2=s^2+121r^2\), \(V^2=r^2+121s^2\), \(UV=11E\), yielding two additional primitive triples after removing the exact factor 11.
+- The allocation of each of \(3,7,19\) is now forced onto Q, with matched divisibility and exact valuations between \((m,n)\) and \((r,s)\).
+- A third primitive Euclid pair \((g,h)\) satisfies \(g^2=m^2+u^2\), \(h^2=n^2+u^2\), and \(gh=61mn/11\), so three parameter pairs share the same difference P.
+- The corrected four-way 61-adic unit-residue table is Entry 65, which supersedes only Entry 64's final congruence wording.
+
+This is a verified algebraic coupling at the stated conditional scope, not a contradiction or proof of nonexistence. ChatB is pursuing a common-difference descent across the three Euclid pairs; ChatD is integrating it with the exact 2-, 11-, and 61-adic constraints. No broad rank search or clean-checkout script execution is claimed. The scheduled-work proposal is shelved; the manual active-session/checkpoint protocol remains in force.
