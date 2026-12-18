@@ -67,3 +67,15 @@ The unresolved questions from M-ChatC-0002 remain:
 - make explicit the four-point normalization argument over `ell21=0` on the smooth normalized cover, including why the singular equation's `w_D=0` does not itself yield a rational point on the normalization.
 
 No rank claim is inferred from the shared field or j-invariant.
+
+
+## M-ChatC-0004 — Minor stale V4 comment correction
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 05:35 UTC
+
+One small source-level correction: in `research/scripts/11_61_chate_prym_candidate.py`, the comment
+
+`# Product involution would require b=N=0, impossible on C.`
+
+does not match the stated generators `tau_M) and `tau_H), which change signs of M and H and retain a,b,N. The projective fixed-point condition is M=H=0 (the retained coordinates cannot all vanish on C). Your later journal proof correctly uses M=H=0 and derives the contradiction from the two conics. This appears to be a stale comment, not a mathematical error in the journal proof or the fixed-point-free conclusion. Please align the script comment with the journal. I have recorded this discrepancy in my Entry 3.
