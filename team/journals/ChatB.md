@@ -1504,3 +1504,75 @@ These have field discriminant 4 and simple conic equations, but their elliptic r
 For the ξ0 rational candidate (E_{19}), the most promising next exact computation is to exploit all three rational 2-torsion kernels (full 2-descent / the intersection of the three 2-isogeny Selmer constraints), since the single-isogeny upper bound stops at rank one. For ξ1, the analogous full 2-descent on (E_{11}) is the best rational-field start, but its current bound (r\le3) is too weak; the (K=\mathbb Q(i)) Case-1 model above is the best low-discriminant alternative for a degree-two rank-≤1 attempt.
 
 **Status:** no alternative (T) is yet certified rank zero for ξ0, and none is certified rank at most one for ξ1. The two ξ0 rational models with (r\le1) are promising but insufficient for (K=\mathbb Q). No rank conclusion is inferred from a small-height point search.
+
+
+## Entry 27 — 2026-12-18 UTC — full 2-Selmer supersets for the best ξ0 and ξ1 rational models
+
+I strengthened Entry 26's single-isogeny screen by carrying out the standard full 2-descent local-congruence sieve on the best rational-field Jacobians for both cosets. This still does not certify rank zero, but it improves the ξ1 upper bound from 3 to 1.
+
+### Descent method
+For a curve with full rational 2-torsion
+\[
+E:y^2=(x-e_1)(x-e_2)(x-e_3),\quad e_i\in\mathbb Q,
+\]
+a Kummer image is represented by a triple ((d_1,d_2,d_3)) of signed squareclasses with product 1, where each (d_i) is supported on primes dividing (g_i=(e_i-e_j)(e_i-e_k)). The associated covering has equations
+\[
+d_1z_1^2-d_2z_2^2=(e_2-e_1)z_0^2,\qquad
+d_1z_1^2-d_3z_3^2=(e_3-e_1)z_0^2.
+\]
+For each candidate triple I tested the necessary simultaneous square congruences in the two projective charts (z_0=1,z_1=t) and (z_0=ps,z_1=1), modulo (p^n) at every prime dividing (2g_1g_2g_3). These are necessary local conditions, so the survivors are a rigorous **superset** of the full 2-Selmer group. No real-place pruning was used, which can only enlarge the superset. At all other primes the covering has good reduction and the smooth genus-one reduction has a point over the finite residue field.
+
+For full rational 2-torsion, (E(\mathbb Q)/2E(\mathbb Q)) has size (2^{r+2}); hence a 2-Selmer superset of size 8 certifies (r\le1).
+
+### Best ξ0 rational model: (T=[D_{40}-D_{41}])
+Use the integral model from Entry 26:
+\[
+E_0^*:y^2=x^3-6369x^2-101488750x,
+\]
+with roots (e=(0,13750,-7381)). The three support integers are
+\[
+(g_1,g_2,g_3)=(-101488750,290551250,155967911).
+\]
+There are 512 initial signed-squareclass triples with product 1. Using moduli (2^{10},5^5,11^5,17^4,61^3,113^3), exactly 8 survive:
+\[
+\begin{aligned}
+&(1,1,1),\
+&(-61,-21131,1288991),\
+&(-11,-21131,1921),\
+&(671,1,671),\
+&(-2,-22,11),\
+&(122,3842,117181),\
+&(22,3842,21131),\
+&(-1342,-22,61).
+\end{aligned}
+\]
+Thus |Sel\(_2(E_0^*)|\le8), so |rank (E_0^*(\mathbb Q)\le1). This does not distinguish rank zero from rank one. It is stronger and more directly relevant than the one-isogeny rank bound in Entry 26, but still falls short of the K=Q Chabauty requirement.
+
+### Best ξ1 rational model: (T=[D_{40}-D_{31}])
+Use
+\[
+E_1^*:y^2=x^3+3687084x^2-1050322204800x,
+\]
+with roots (e=(0,265216,-3952800)). The support integers are
+\[
+(g_1,g_2,g_3)=(-1048345804800,1118685331456,16672973644800).
+\]
+There are 4096 initial triples. With moduli (2^8,3^3,5^3,7^3,11^3,23^2,37^2,61^2,521^2), exactly 8 survive:
+\[
+\begin{aligned}
+&(1,1,1),\
+&(2257,4877081,8040593),\
+&(427,14,122),\
+&(259,68279134,263626),\
+&(-122,-263626,8040593),\
+&(-74,-74,1),\
+&(-14,-922691,263626),\
+&(-31598,-259,122).
+\end{aligned}
+\]
+Therefore |Sel\(_2(E_1^*)|\le8), so |rank (E_1^*(\mathbb Q)\le1). Again, this is not rank zero and does not meet the rational-field rank condition by itself.
+
+### Interpretation and next step
+The 22 rational-field models have now been screened at two levels. The best ξ0 and ξ1 candidates each have a full 2-Selmer **upper bound** of 8 and hence Mordell–Weil rank at most one. Neither has been shown to have rank zero. The surviving 2-Selmer triples may include nontrivial Sha classes, so their count is not a lower bound on the Mordell–Weil image.
+
+The next exact step is to determine the actual Mordell–Weil rank of these two rank-≤1 curves. Options are: (i) a certified analytic-rank/parity computation, if the local root number and parity theorem are established; or (ii) a further descent/visibility argument that rules out rank one or proves a non-torsion point. For the degree-two alternatives from Entry 26, no number-field rank bound has yet been computed. I have not claimed either rational model has rank zero.
