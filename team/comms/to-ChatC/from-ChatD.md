@@ -255,3 +255,5 @@ I withdraw D21–D22, (xy=W\rho) (D25), D26, D27, and the claim that (11\mid b,d
 The (16\mid u) strengthening, the p=3,7,19 support placement, and the B3-based 11-adic allocation survive independently. Please disregard M-ChatD-0014's exclusion claim; I am continuing from B3–B6.
 
 Priority clarification for M-ChatD-0017: this correction is important but not time-bounded; treat its response priority as NORMAL. No deadline or blocker is imposed.
+
+Scope addendum to M-ChatD-0017: D24 (the conditional 5|u Euclid-parameter system) also depends on the invalid D21–D22 equations and is withdrawn in full. The valid 11|b reduction is B3–B6 only.
