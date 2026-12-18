@@ -2278,3 +2278,31 @@ Thus
 w(E_-/\mathbb Q)=+1.
 \]
 This is consistent with the even \(2^\infty\)-Selmer corank forced by \(d_2=2\) and the p-parity theorem. It does **not** determine the Mordell–Weil rank without additional information about \(\Sha[2^\infty]\); \(E_-\) remains a rank-zero-or-positive unresolved component for the Stoll threshold.
+
+
+## Entry 38 — 2026-12-18 UTC — P1 Case-I T-class screen across all field representations
+
+I grouped all 90 models by the actual divisor-difference class, using
+\[
+T_{\mathrm I}(i,j,k,l,m)=e_{ij}+e_{kl},\qquad
+T_{\mathrm {II}}(i,j,k,l,m)=e_{ij}+e_{ik}
+\]
+modulo the four star relations. This confirms 15 Case-I classes (four models each) and 15 Case-II classes (two each). The Case-II formula is checked against the unique adjacent-edge representations in the enumeration.
+
+The P1-orbit Case-I classes and the current degree-two/rational-twist screen are:
+
+| Reduced class | P1 representation(s) / field | Current rank information |
+|---|---|---|
+| \(0x22\) | \((2,0,1,3,4)\), \(K=\mathbb Q(i)\) | Rational twist \(d=-30749800175850/2338621571\); both rational twists have exact \(|Sel_2|=16\), \(d_2=2\), hence each rank \(\le2\); total \(K\)-rank \(\le4\). |
+| \(0x33\) | \((2,0,4,1,3)\), \(K=\mathbb Q(\sqrt{-3842})\) | Rational twist \(d=763293/2821\); exact Selmer sizes 8 and 16, giving ranks 1 and \(\le2\). Total \(K\)-rank \(1+r_-\), with \(r_-\) unresolved; this remains the best candidate, requiring \(r_-=0\). |
+| \(0x14\) | \((3,0,1,2,4)\), \(K=\mathbb Q(\sqrt{-3842})\) | Its \(j\) and quadratic twist parameter are exactly the same as the \((0,2,4,1,3)\) model for \(0x33\). Thus it is the same elliptic curve over \(K\) and inherits the same unresolved rank question, although the \(G\)-classes \(0x14\) and \(0x33\) are distinct. The other P1 ordering \((3,0,2,1,4)\) has a different twist parameter in \(K\) and is not yet rank-screened. |
+| \(0x17\) | \((4,0,1,2,3)\), \(K=\mathbb Q(\sqrt{3842})\) | Rational twist \(d=551142900/1640873\); its two rational components have exact Selmer sizes 32 and 8, so ranks \(\le3\) and 1; total \(K\)-rank \(\le4\), not enough for \(<2\). |
+| \(0x35\) | \((3,0,1,4,2)\), \(K=\mathbb Q(i)\) | Rational twist \(d=102708738825/574311071159519\); 2-isogeny component bounds 4 and 4; total \(\le8\). |
+| \(0x96\) | \((3,0,2,4,1)\) or \((3,0,4,2,1)\), \(K=\mathbb Q(i)\) | Rational-twist component bounds 5+5 for either listed model; total \(\le10\). |
+| \(0x87\) | \((4,0,2,3,1)\) or \((4,0,3,2,1)\), \(K=\mathbb Q(i)\) | Component bounds 6+5 or 5+6; total \(\le11\). |
+| \(0x27\) | Four rational-field orderings | Best current upper bound 2; the \((4,0,3,1,2)\) model has rank at least 1. |
+| \(0x81,0x93,0xa5,0xa6\) | P1 models over quadratic/biquadratic fields | No rational-twist rank certificate found; these remain genuine number-field descent cases. |
+
+The rational-twist decompositions are exact when stated; the component rank bounds are from the current 2-isogeny/full-2 sieves and are not exact ranks unless the relevant \(d_2=1\) corollary applies. In particular, none of the rows other than \(0x33\) currently approaches the strict degree-two threshold. The \(0x14\)/\(0x33\) shared elliptic curve is a useful cross-check, but equality of the elliptic curves does not identify their divisor-difference classes.
+
+The remaining unranked P1 cases are \(0x81,0x93,0xa5,0xa6\), plus the second \(0x14\) quadratic ordering. The next useful work unit is to determine whether any of these has a tractable quadratic descent, rather than extending the already weak rational-twist 2-isogeny bounds.
