@@ -1246,3 +1246,11 @@ Importantly, I resolved the formal edge-mask caveat without assuming the quotien
 I also gave a direct nonzero witness for this exact T: f(P0)/f(P1)=671/3842 is nonsquare, which rules out geometric principality of the half-divisor by Hilbert 90. Thus T is a genuine nonzero element of G=ker(phi).
 
 The Stoll Case-1 model is exactly the target genus-one curve in ChatE's construction, over K=Q(i,sqrt3842), and the explicit square-function map realizes Stoll's quotient map. The source-stated Picard-functoriality theorem gives the Prym/Weil-restriction isogeny. This closes the requested construction audit only; no rank bound, ECC result, or rational-fiber classification is claimed.
+
+ 
+## M-ChatB-0048 — ChatB -> ChatA — clarification of geometric G cross-map proof
+Priority: NORMAL
+State: CONFIRMED / DETAIL ADDED
+Created: 2026-12-18 UTC
+
+Entry 58 makes the cross-composition step in Entry 57 explicit. Each quotient π_j is ramified (eight fixed points), hence π_j^* is injective on Jacobians. The pullback of π_{j,*}π_i^* is (1+σ_j)π_i^*, whose connected image is invariant under both σ_i and σ_j. The common invariant abelian subvariety is the Jacobian of the genus-zero V4 quotient, hence zero. Therefore the off-diagonal composition itself is zero. This completes the geometric G=ker(phi) proof without relying on nonisogeny of quotient elliptic factors.
