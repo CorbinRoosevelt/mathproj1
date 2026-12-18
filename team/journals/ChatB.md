@@ -3798,3 +3798,43 @@ and n²−s² is divisible by 2^(2e+3), while v2(u²)=2e+4. Hence
 \]
 
 This improves Entry 56's sign-ambiguous congruence: the odd members of (r,s) and (g,h) are not merely ±-aligned; their sign is the same, and the modulus is at least 2^(2e+2). The proof uses the Jacobi identity, so it is a genuine global-to-2-adic coupling. It does not yet force equality, since the congruence modulus need not exceed the parameters.
+
+
+## Entry 69 — 2026-12-18 — strict divisor-factor ordering and the finite residual shape
+
+The common-difference system has a useful exact ordering. From
+\[
+P=m^2-n^2=r^2-s^2=g^2-h^2,
+\]
+\[
+rs=\frac{11}{61}mn<mn<\frac{61}{11}mn=gh,
+\]
+we obtain
+\[
+r^2+s^2=\sqrt{P^2+4r^2s^2}<\sqrt{P^2+4m^2n^2}=m^2+n^2,
+\]
+so r<m and s<n. Similarly g²+h²>m²+n², so g>m and h>n. Hence
+\[
+\boxed{r<m<g,\qquad s<n<h.}
+\]
+The six odd factors
+\[
+G=g-h,\ A=m-n,\ C=r-s,\ D=r+s,\ B=m+n,\ H=g+h
+\]
+therefore satisfy the strict chain
+\[
+\boxed{G<A<C<D<B<H.}
+\]
+For the first inequality, g²−m²=h²−n²=u² and g+m>h+n imply g−m<h−n, hence G<A. For A<C, use m²−r²=n²−s² and m+r>n+s to get m−r<n−s. The middle C<D is immediate; D<B follows from r<m,s<n; B<H follows from g>m,h>n.
+
+At the same time,
+\[
+GH=AB=CD=P,
+\]
+and each of the three pairs is coprime: gcd(G,H)=gcd(g-h,g+h)=1, and similarly for (A,B),(C,D), because the corresponding Euclid parameters are coprime and opposite parity. Thus P has at least three distinct unordered coprime factor-pair decompositions. A number with at most two distinct prime divisors has at most two such decompositions (the trivial pair (1,P) and, if there are two primes, the unique split into their full prime-power blocks). Therefore
+\[
+\boxed{\omega(P)\ge3.}
+\]
+Moreover P is coprime to 3·5·7·11·19·61: 3,5,7,19,61 divide Q and gcd(P,Q)=1; 11 divides mn and hence cannot divide m²−n². So P has at least three distinct prime divisors outside this six-prime support set.
+
+This is the exact divisor-level residual shape: three distinct coprime factorizations of the same P, strictly interleaved as G<A<C<D<B<H, with the parameter products in geometric progression rs·gh=(mn)² and the exact coefficients 11/61 and 61/11. The ordering and omega(P) bound do not by themselves contradict existence; the prime allocations among the three pairs remain open. No descent is claimed.
