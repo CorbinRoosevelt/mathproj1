@@ -100,7 +100,10 @@ assert Jplus==Jminus==J_expected
 disc=4*I_expected[0]**3-J_expected[0]**2
 assert disc==F(3842169082548307102478753753714784,7088952961)
 assert disc!=0
-assert 256*I_expected[0]**3/disc==F(4758586568000,45234362547)
+j_quartic_ratio=256*I_expected[0]**3/disc
+j_jacobian=6912*I_expected[0]**3/disc
+assert j_quartic_ratio==F(4758586568000,45234362547)
+assert j_jacobian==F(4758586568000,1675346761)
 
 # Twist squareclasses: both pairs are -1 twists.
 assert gamma0m==neg(gamma0p)
