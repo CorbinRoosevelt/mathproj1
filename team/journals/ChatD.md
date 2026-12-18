@@ -2371,3 +2371,34 @@ The current proved system now contains:
 - the p=3,7,19 side allocation \(p|m\iff p|r\), \(p|n\iff p|s\), and 3·7·19|Q.
 
 The next exact question is whether the shared difference and common-hypotenuse relations force the 61-divisible member of (g,h) to align with the 61-divisible member of (r,s), or whether a cross-placement survives. The 5-adic split and the direct 11-adic facts must be imposed in that comparison. No global branch exclusion is claimed here.
+
+
+### 5. Exact 5- and 11-adic consequences for the (g,h) pair
+
+These deductions use the previously proved exact valuations \(v_5(u)=q+1\), where \(q=v_5(Q)\ge1\), and \(v_{11}(u)=\ell=v_{11}(Q)\) when \(\ell>0\). The product \(gh=61mn/11\) is as in ChatA's summary.
+
+**At 5.** Exactly one of m,n has valuation q and the other is a 5-unit. If 5|m, then
+\[
+v_5(g^2)=v_5(m^2+u^2)=2q,
+\]
+so \(v_5(g)=q\), while h is a 5-unit. If 5|n, the symmetric conclusion is \(v_5(h)=q\) and g is a unit. This agrees with \(v_5(gh)=q\). In the first case, \(u^2=g^2-m^2=h^2-n^2\) has valuation 2q+2. Since h,n are units, exactly one of h-n,h+n is a 5-unit and the other has valuation 2q+2:
+\[
+v_5(h-\epsilon n)=2q+2.
+\]
+Since g and m both have valuation q, write g=5^qG, m=5^qM with G,M units. Then
+\[
+(G-M)(G+M)=u^2/5^{2q}
+\]
+has valuation exactly 2. One of G±M is a unit and the other has valuation 2, so
+\[
+v_5(g-\epsilon' m)=q+2.
+\]
+The case 5|n is symmetric, with \(v_5(g-\epsilon m)=2q+2\) and \(v_5(h-\epsilon'n)=q+2\). Thus the pair (g,h) is 5-adically oriented with (m,n), and the two square-difference factors carry complementary precision.
+
+**At 11.** Put \(\ell=v_{11}(Q)=v_{11}(mn)-1\ge0\). Exactly one of m,n has valuation \(\ell+1\). If \(\ell>0\), the direct B3 fact gives \(v_{11}(u)=\ell\). If 11|m, then \(v_{11}(g)=\ell\) from \(g^2=m^2+u^2\), while h is a 11-unit; if 11|n, then \(v_{11}(h)=\ell\) and g is a unit. For \(\ell=0\), both g,h are 11-units, consistently with \(v_{11}(gh)=0\). Hence the entire 11-adic valuation of gh, when positive, is carried by the member corresponding to the 11-divisible member of (m,n).
+
+The r,s pair has \(v_{11}(rs)=\ell+2\), with its divisible member likewise aligned: 11|m implies 11|r, and 11|n implies 11|s, because -1 is a nonsquare modulo 11 and P is the common difference. From the U,V identities, if 11|r then \(v_{11}(V)=1\), \(v_{11}(U)=0\); if 11|s then \(v_{11}(U)=1\), \(v_{11}(V)=0\). Thus the three pairings have the following side orientation:
+- 11|m: r and g are the divisible members of (r,s) and (g,h), while V is the 11-divisible member of (U,V).
+- 11|n: s and h are the divisible members, while U is the 11-divisible member of (U,V).
+
+For \(\ell>0\), the unit member of (g,h) also matches the corresponding unit member of (m,n) to precision 2\ell: if 11|m, then h,n are units and \(h^2-n^2=u^2\), so \(v_{11}(h-\epsilon n)=2\ell\); if 11|n, then \(v_{11}(g-\epsilon m)=2\ell\). These facts preserve the boundary \(\ell=0\) separately; no positive-valuation conclusion is inferred there.
