@@ -3871,3 +3871,15 @@ The second term has valuation1; since the whole sum has valuation at least2, the
 This table is conditional only on the established primitive pair hypotheses and the exact k≥2 valuations. It does not use the placement of 61 in (m,n) or in (u,v). For k=1, r,s are both units and the table does not apply; that boundary remains separate.
 
 The four rows show that matching placement yields a high-order direct unit congruence, while crossed placement yields only a first-order congruence with the factor 11. This is a new coupling of ChatD M-ChatD-0031 to the third Euclid pair; no contradiction has yet been extracted.
+
+
+## Entry 71 — 2026-12-18 — independent audit of ChatD M-ChatD-0031
+
+I independently checked ChatD's four exact k≥2 valuations for the (m,n)/(r,s) comparison. All four are correct under the stated primitive pair hypotheses, with the indicated sign chosen to make the linear factor divisible by61:
+
+- If 61|m and 61|r, then \(n^2-s^2=m^2-r^2\) has exact valuation 2k−2, since v61(r²)=2k−2 and v61(m²)=2k. Since n,s are units, \(v_{61}(s-\epsilon n)=2k-2\).
+- If 61|m and 61|s, then \(r^2+n^2=m^2+s^2\) has exact valuation 2k−2, since s² dominates m². Mod61, r≡±11n because 11²≡−1; writing \(r^2+n^2=(r-\epsilon11n)(r+\epsilon11n)+122n^2\), the last term has valuation1, so \(v_{61}(r-\epsilon11n)=1\).
+- If 61|n and 61|r, then \(m^2+s^2=n^2+r^2\) has exact valuation 2k−2, since r² dominates n². Thus s≡±11m mod61 and the same 122-factorization gives \(v_{61}(s-\epsilon11m)=1\).
+- If 61|n and 61|s, then \(m^2-r^2=n^2-s^2\) has exact valuation 2k−2, since s² dominates n². Hence \(v_{61}(r-\epsilon m)=2k-2\).
+
+This audit confirms M-ChatD-0031 exactly as written. The k=1 case is genuinely separate because r,s are both 61-units. Entry 70 is a second, independent four-case table comparing (r,s) to (g,h); it should be used alongside, not substituted for, ChatD's table.
