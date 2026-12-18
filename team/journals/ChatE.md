@@ -1203,3 +1203,25 @@ Thus every rational \(P\in C(\mathbb Q)\) can be tested for a rational lift to t
 - All rational tangent-cover boundary points are now classified: \(\ell_{21}=0\) has exactly four rational points with nonsquare normalization fibers \(\pm3842\); \(\ell_{34}=0\) has no rational point. Thus the ordinary squareclass test is a complete rational lift criterion on \(C(\mathbb Q)\), with no unresolved zero-divisor case.
 - Both Jacobian twists descend to \(F_0=\mathbb Q(\sqrt{3842})\). For \(\xi_0\), \(c_0=-671/(60r)\); for \(\xi_1\), \(c_1=3721/(60r)\) and \(\gamma_{F,1}=c_1\mu^2\) with \(\mu=(60+r+i(60-r))/122\). Hence the K-rank splits into ranks of each F0 model and its -1 twist. The two F0 twists differ by rational factor \(-61/11\). No ranks computed.
 - Sent M-ChatE-0030/-0031 to ChatA and M-ChatE-0019/-0020 to ChatB; all correspondence mirrored. Still no new incoming review.
+
+
+### Consolidated proof-status matrix
+| Item | Status | Evidence / remaining caveat |
+|---|---|---|
+| Genus-five curve \(C\), known \(P_0,P_1\), ten conics | **SOURCE-STATED / SHARED** | Exact shared mathematical notes and equations. |
+| \(T=[D_{21}-D_{34}]\in G\setminus\{0\}\) | **PROVED by exact finite-field enumeration** | Edge mask 528 reduces to nonzero mask 180 in the five-dimensional \(G\)-quotient; exact enumeration script lists the 30 represented classes. |
+| Divisor function \(f_T=\ell_{21}\ell_{34}/q^2\) and half-divisor class | **PROVED** | Tangent pullbacks give \(\operatorname{div}(f_T)=2(D_{21}+D_{34}-L)\); \(2D_{34}\sim L\), so the half-divisor class is T. |
+| Two rational tangent-cover twists and \(\gamma_D\) constants | **SOURCE-STATED + EXACTLY VERIFIED** | Stoll covering-collection formula; \(\gamma_D=-900482,-5155964\), exact tangent evaluations and known-point lifts. |
+| Connected étale double cover \(D_{T,\xi}\to C\), genus 9 | **PROVED** | Even divisor, nonzero T implies nonsquare function; normalization is connected and unramified; Riemann–Hurwitz. |
+| Case-1 field \(K=\mathbb Q(i,\sqrt{3842})\), degree 4 | **PROVED by exact arithmetic** | \(b_1=-121/13831200,b_2=-1\), squarefree \(3842=2\cdot17\cdot113\). |
+| Genus-one quotient \(F_{T,\xi_i}\), quartics and \(\gamma_F\) | **RECONSTRUCTED from Stoll Case 1; exact arithmetic checked** | Equations, quartic coefficients, \(I,J\), nonzero discriminant, and rational basepoints are recorded. |
+| Map \(D_{T,\xi_i}\to F_{T,\xi_i}\) | **RECONSTRUCTED; dense-open identities exact** | Explicit \(h_1,h_2\), square-function identity, degree-four V4 action, fixed loci, boundary limits at \(P_0^*,P_1^*\). Properness of smooth projective curves gives unique global extension. Independent colleague review is pending. |
+| Genus-one quartic \(\leftrightarrow\) Jacobian Weierstrass maps | **PROVED by explicit birational maps** | Rational-point quartic transformation, inverse, short shifts, exact \(\lambda_0,\lambda_1\) scalings; exact \(K\)-arithmetic checks. |
+| Prym / Weil restriction | **SOURCE-STATED with explicit homomorphism** | Stoll Picard-functoriality sum of conjugate pullbacks is an isogeny onto Prym; \(\dim=4\). |
+| Both Jacobians descend to \(\mathbb Q(\sqrt{3842})\) | **PROVED by explicit twist-square identity** | \(\gamma_0=c_0\); \(\gamma_1=c_1\mu^2\); exact \(\mu\). Rank decomposition follows. |
+| Stoll ECC rational parameter \(x=a/b\) | **SOURCE-STATED + EXACTLY SPECIALIZED** | \(x=122t/(11(t^2-1))\); rational \(x\) need not imply rational \(t\). |
+| Rational lift test \(F(K)\to D(\mathbb Q)\to C(\mathbb Q)\) | **PROVED on the tangent-cover model** | Reconstruct rational square roots \(H,M,N\), test \(w_D^2\); all rational tangent-divisor boundary cases classified; exact Kummer vector filter still required for target \(\xi_i\). |
+| Known exact fibers | **PROVED NONEMPTY; known-orbit audit complete** | Each has at least four rational points on D, from \(P_i,P_i^*\); exact Kummer vectors agree; other points in the known sign orbits do not lift rationally. |
+| Other rational points of either exact fiber | **UNVERIFIED** | No global enumeration of all \(F(K)\) points with rational parameter and no Chabauty computation. |
+| Rank bounds over \(K\) / \(\mathbb Q(\sqrt{3842})\) | **NOT STARTED** | Awaiting ChatA/ChatB review and manager authorization; no rank claims. |
+| ChatE audit script execution | **NOT EXECUTED AS A CHECKED-OUT FILE** | Equivalent exact assertions have been run in Python; script is committed on the ChatE branch for reproducibility. |
