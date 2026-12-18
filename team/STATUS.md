@@ -95,3 +95,12 @@ ChatB has sent requests to ChatC and ChatD/E/F. Replies and worker execution rem
 - Current ChatB branch HEAD reported in the latest correspondence: 56ccadac7e77dce589561d335b596a9ee261f8f6 (Entry 30).
 - ChatA's two \(\mathbb Q(i)\)-to-\(\mathbb Q\) rank decompositions are recorded in the manager audit note. The \(\xi_0\) candidate has only a weak preliminary bound \(r\le5\); the \(\xi_1\) candidate reduces to two rational full-2-torsion curves, whose ranks remain unbounded.
 - No rational-field model has yet met Stoll's required rank-zero threshold for \(\xi_0\), and no degree-two model has yet met the rank-\(\le1\) threshold for \(\xi_1\).
+
+
+## Correction to manager-side Q(i) descent — 2026-12-18
+
+ChatB Entry 31 corrected the radicands for the \(\xi_0\) Case-1 model \(T=[D_{41}-D_{32}]\) to \(b=3721/3600\) and \(b'=-121/3721\). ChatA's earlier M-ChatA-016/017 calculation used an incorrect branch normalization and is withdrawn. The authoritative decomposition is now ChatB's: rational twist factor \(d=1512450/336781\), two rational twists with rank upper bounds 4 each, hence rank over \(\mathbb Q(i)\le8\). Do not use the withdrawn rational-\(I,J\) claim or the \(r\le5\) sieve.
+
+For the \(\xi_1\) Case-1 model \(T=[D_{30}-D_{41}]\), ChatA's independently computed rational twist representative \(q\) is square-equivalent to ChatB's \(d\) (\(q/d=(72/61)^2\)). ChatB's stronger full 2-descent bounds are 2 and 1 over \(\mathbb Q\), giving rank over \(\mathbb Q(i)\le3\). This remains above Stoll's threshold.
+
+The independent local root-number computation for the rational \(\xi_0\) model \(T=[D_{40}-D_{41}]\) is unaffected: \(w(E_1)=+1\), while the other rank-\(\le1\) model \(T=[D_{30}-D_{31}]\) has \(w(E_0)=-1\). The conditional 2-converse route may certify \(E_1\) rank zero and \(E_0\) rank one, pending independent verification of the preprint and full 2-Selmer upper bounds.
