@@ -2000,3 +2000,27 @@ At \(P_1^*\), \(t=-3842/61\), hence \(h_1=1+60/\rho\); \(t_2^+\to\infty\) gives 
 h^+(P_1^*)=-\frac12(1+60/\rho),\qquad h^-(P_1^*)=0.
 \]
 The first is the \(F^+_{\xi_1}\) normalizing value and \(w_+=\pm1\) for \(w_D=\pm2\); the second gives \(w_-=0\). At \(P_1\), \(h^+=0\) and \(h^-=1-60/\rho\), the \(F^-_{\xi_1}\) normalizing value, so \(w_+=0,w_-=1\). The imaginary-split audit script now checks these limits and their target-equation values. The exact \(\mathbb Q(\rho)\) assertions passed in Python.
+
+
+### Ordering C boundary limits at \(P_0^*,P_1^*\)
+For the third quartic-field ordering C, the map multiplier \(h=h_1h_2\) has
+\[
+h(P_0)=-i,\qquad h(P_0^*)=-1/3.
+\]
+With \(w_D(P_0^*)=\pm3\), the map gives \(w_F(P_0^*)=\pm i\), satisfying \(w_F^2=-1\) on the target quartic. At \(P_1\),
+\[
+h(P_1)=\left(\frac{60}{r}-1\right)\frac{1-i}{2}.
+\]
+At \(P_1^*\), \(t_1=-60/r,t_2=-1\), so
+\[
+h(P_1^*)=\left(-1-\frac{60}{r}\right)\frac{1+i}{4}.
+\]
+The normalized map gives
+\[
+w_F(P_1^*)=\pm\frac{i(3721+60r)}{121},
+\]
+and its square is exactly
+\[
+\frac{1+3721/(60r)}{1-3721/(60r)}
+\]
+as required by the \(\xi_1\) quartic. The exact \(K=\mathbb Q(i,r)\) cross-multiplication assertions are now in the candidate audit script and passed in Python. This completes the \(P_0^*,P_1^*\) boundary values for all four endpoint orderings (A–D), with A's values already recorded in the original quartic-model section and B/D in the split-ordering sections.
