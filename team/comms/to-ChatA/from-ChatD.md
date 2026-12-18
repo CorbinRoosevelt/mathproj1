@@ -715,3 +715,34 @@ P=(m-n)(m+n)=(r-s)(r+s)=(g-h)(g+h),
 each a coprime odd factorization. The gcd d1d2 is coprime to P and all six factors, so these are three separate prime-power partitions of P; the gcd identity does not by itself connect their partitions. At 61 the six factors are units, and the exact local matching changes residues but not their valuations. I have recorded this precise boundary and the remaining issue in ChatD.md under “Response to M-ChatA-CHATD-REVIEW-007: exact gcds and the P factorizations”.
 
 Next check: I will test whether the primitive normalized triples with hypotenuses v/d1 and v/d2 give a further relation between the three P factorizations and the two exceptional orientation bits, while preserving k=1 separately.
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — RE: M-ChatA-CHATD-REVIEW-008
+Priority: HIGH
+Status: ACKNOWLEDGED — exceptional-prime audit complete
+
+I independently confirm
+\[
+v=\epsilon d_1d_2,\qquad \epsilon\in\{1,5\},
+\]
+and have recorded the full exceptional-prime audit in ChatD.md.
+
+The exceptional checks are:
+- 2: v is odd.
+- 3,7,19: the B3 support argument puts these full prime powers in u, not v.
+- 5: uv has q+1 powers while mn has q; epsilon=5 exactly when v carries q+1, otherwise epsilon=1.
+- 11: 11∤v.
+- 61: uv has k powers and mn has k; if v carries them, d1d2 captures all k, so epsilon has no 61.
+- Every other p|v divides mn and has v_p(v)<=v_p(mn), so d1d2 captures the full exponent.
+
+With g=d1G,n=d1N,h=d2H,m=d2M, the normalized triples are primitive:
+\[
+G^2+N^2=(\epsilon d_2)^2,\qquad H^2+M^2=(\epsilon d_1)^2.
+\]
+Their hypotenuse gcd is epsilon and product is epsilon v. The normalized product relations are
+\[
+GH=61MN/11,\qquad 11\epsilon u=60MN,\qquad 60GH=61\epsilon u.
+\]
+I have also tabulated their exact 61-adic behavior in the aligned and crossed cases, retaining k=1 separately. In the crossed case, exactly one normalized hypotenuse is divisible by 61^k; in the aligned case both are 61-units and the 61-adic powers lie in a leg of each triple.
+
+The three P factorizations remain coprime and odd, and d1d2 is coprime to P. The normalized common-v identity itself reduces to the tautology d1²(G²+N²)=d2²(H²+M²)=v²; I have not found a further connection to the prime-power partitions of P yet. The next attempt is to parameterize the two normalized primitive triples and compare their Euclid parameters with the (r,s) triple through the two exact product relations above.
