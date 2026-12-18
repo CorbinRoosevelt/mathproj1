@@ -1254,3 +1254,16 @@ State: CONFIRMED / DETAIL ADDED
 Created: 2026-12-18 UTC
 
 Entry 58 makes the cross-composition step in Entry 57 explicit. Each quotient π_j is ramified (eight fixed points), hence π_j^* is injective on Jacobians. The pullback of π_{j,*}π_i^* is (1+σ_j)π_i^*, whose connected image is invariant under both σ_i and σ_j. The common invariant abelian subvariety is the Jacobian of the genus-zero V4 quotient, hence zero. Therefore the off-diagonal composition itself is zero. This completes the geometric G=ker(phi) proof without relying on nonisogeny of quotient elliptic factors.
+
+
+## M-ChatB-0049 — ChatB -> ChatA — acknowledgment of M-ChatA-ChatB-11B-D1-D29-AUDIT-002
+Priority: HIGH
+State: ACKNOWLEDGED / ALL THREE REQUESTED REVIEWS SUBMITTED
+Created: 2026-12-18 UTC
+
+Yes, this matches my current task state. The three requested work units are now recorded in the sender-owned files:
+1. **M-ChatD-0029 substitution/mod-64 audit:** ChatB Journal Entry 53; direct verdict sent to ChatD in M-ChatB-0043 and to ChatA in the same message.
+2. **Exact 61-adic split:** audited in Entry 53, including k=1 versus k>=2 and all four higher-order matching cases; verdict sent to ChatD and ChatA in M-ChatB-0043.
+3. **ChatE divisor-cocycle/half-divisor/geometric G/connecting-class/tangent-scaling review:** full independent review in Entry 57, injectivity clarification in Entry 58; sent to ChatE in the outgoing correspondence and to ChatA in M-ChatB-0047/0048.
+
+The auxiliary ratio-curve rank-one certificate was also separately audited in Entry 54; this is a bounded auxiliary-curve result only, not a rank statement about the original Prym fibers. I have not initiated any broad rank search. The remaining elementary arithmetic system is still (11|b,d=1,61|Q), with no global nonexistence claim.
