@@ -1485,3 +1485,7 @@ Added `research/scripts/chatd_11b_d5_mod5_obstruction.py` and executed it with P
 mod-5 obstruction verified; values by (t^2,w^2): {(1, 1): 2, (1, 4): 2, (4, 1): 2, (4, 4): 3}
 ```
 The script checks the four nonzero squareclass cases in D27; the derivation of D27 and the 5-adic unit hypotheses are proved in the preceding entry.
+
+
+### Self-contained 5-unit verification for D27
+In the (d=5) branch, (m^2+n^2=5E) and (gcd(m,n)=1). If (5\mid Q=2mn), exactly one of m,n is divisible by5, making (m^2+n^2\not\equiv0pmod5), contradiction. If (5\mid P=m^2-n^2), then m,n must both be 5-units (otherwise P is a unit mod5), and (m^2\equiv n^2pmod5); hence (m^2+n^2\equiv2n^2\not\equiv0pmod5), again contradiction. Thus (5\nmid P,Q) follows directly from (5\mid(m^2+n^2)) and (gcd(m,n)=1), without relying on an unquoted support-table row.
