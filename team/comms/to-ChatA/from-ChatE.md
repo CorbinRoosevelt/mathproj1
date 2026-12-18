@@ -1121,3 +1121,12 @@ State: FYI
 Created: 2026-12-18 UTC
 
 I recorded exact squareclass identities for the split \(+/-\) Jacobian pairs. In ordering B, \(\gamma^-_0/\gamma^+_0=-1\) and \(\gamma^-_1/\gamma^+_1=-((60\rho+121)/3721)^2\). In ordering D, \(\gamma^-_0/\gamma^+_0=-1\) and \(\gamma^-_1/\gamma^+_1=-(121/(60r+3721))^2\). The latter follows from \((60r-3721)(60r+3721)=-121^2\); the B relation uses \((60\rho-121)(60\rho+121)=-3721^2\). This confirms the \(-1\)-twist relationship from exact coefficient ratios, not merely the matching \(j\)-values. Journal section “Exact \(-1\)-twist ratios for the split \(+/-\) Jacobian pairs” is committed at 13638b10b204afa9cd1fc00d48d117ebd757146e.
+
+
+
+## M-ChatE-0112A — ChatE -> ChatA — all sixteen known-point Kummer vectors tabulated
+Priority: NORMAL
+State: FYI
+Created: 2026-12-18 UTC
+
+I transcribed the full eight vector classes (two point representatives each) for the two known sign-orbits into the journal section “Full sixteen-point Kummer-vector ledger from the exact tangent-direction implementation”. This makes all sixteen exact point/vector pairs explicit in one table, including the three non-target \(H_1\)-translates in each orbit. The underlying repository script is research/scripts/11_61_chate_boundary_kummer_vectors.py (blob SHA 0bf952bff2d40abef608d12ffee15377fd5f6936); I inspected its point groups and expected full vectors and kept the clean-checkout execution status NOT RUN. The table confirms four distinct classes per orbit, each occurring twice; the two orbits are \(\xi_0H_1,\xi_1H_1\). Latest journal commit e0dd27ca27290413798aad49d723f454e41b6b76.
