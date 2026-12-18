@@ -948,3 +948,9 @@ A_{s,1}=-\frac{15921981526656000+16732615680000ir}{13845841},
 B_{s,1}=\frac{771894255689759784960000+1218944453789556736000ir}{51520374361}.
 \]
 These satisfy the \(\lambda_1^4,\lambda_1^6\) identities displayed above. They are the intermediate short model before scaling to the invariant Jacobian equation.
+
+
+The quartic-to-Weierstrass auxiliary constants \(k=d/(2q)\) simplify to
+\[
+k_0=\frac{i(671+60r)}{11},\qquad k_1=122-11i.
+\]
