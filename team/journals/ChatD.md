@@ -2460,3 +2460,27 @@ g^2=m^2+u^2,\qquad h^2=n^2+u^2,\qquad v^2-u^2=m^2+n^2.
 This identifies the shared hypotenuse with the original B3 factor v and makes the three-pair coupling concrete. It is not merely an auxiliary integer square: the existing coprimality and valuation information for u,v applies directly.
 
 In particular, since \(\gcd(u,v)=1\) and \(uv=30Q\), every prime divisor of v is disjoint from u and its full exponent in 30Q is assigned to v. The two new triples (g,n,v) and (h,m,v) therefore have hypotenuse v, which is already known to satisfy 11∤v and 16|u. The next check is to exploit the primitive/nonprimitive structure of these two triples, especially their common hypotenuse and the 61-adic split, rather than treating w as a free parameter.
+
+
+### 8. Exact 61-adic dichotomy for (u,v) and its coupling to (g,h)
+
+The B3 product \(uv=30Q\), together with \(\gcd(u,v)=1\), gives
+\[
+v_{61}(u)+v_{61}(v)=k,\qquad k=v_{61}(Q)\ge1,
+\]
+and exactly one of u,v carries the full 61-adic valuation k. The g,h product has valuation k+1, and exactly one of g,h carries that full valuation. The square equations force the following exact correspondence.
+
+Assume first 61|m, with v61(m)=k and n a 61-unit.
+- If 61|g, then v61(g)=k+1. From g²=m²+u², the valuations of m and u must be equal: if v61(u)<k then g would have valuation v61(u), and if v61(u)>k then g would have valuation k. Thus v61(u)=k and v61(v)=0. In addition, v²-h²=m², so v²-h² has valuation 2k. Since v,h are units, exactly one of v-h,v+h is divisible by61 and that factor has exact valuation 2k:
+\[
+v_{61}(v-\epsilon h)=2k.
+\]
+- If 61|h, then h²=n²+u² with n a unit forces u to be a 61-unit (otherwise h would be a unit). Hence v61(u)=0 and v61(v)=k. This is the crossed placement.
+
+If instead 61|n, the symmetric alternatives are:
+- 61|h (aligned): v61(u)=k, v61(v)=0, and v61(v-\epsilon g)=2k.
+- 61|g (crossed): v61(u)=0, v61(v)=k.
+
+Thus the 61-adic alternatives for (g,h) are not independent of B3: the aligned placement (the divisible g/h member corresponds to the divisible m/n member) is equivalent to all of 61^k lying in u, with v a unit; the crossed placement is equivalent to all of 61^k lying in v, with u a unit. This statement holds for k=1 as well as k>=2. The (r,s) pair remains separate: for k=1 both r,s are units, while for k>=2 one carries valuation k-1. No inference has been made that its placement is aligned or crossed with (g,h).
+
+This is a stronger coupling than the earlier separate tables. It also brings the known B3 facts (16|u and 11∤v) directly into the aligned/crossed dichotomy. At present, both alternatives remain compatible with the displayed equations modulo61; the aligned case has the additional exact precision 2k between v and the unit member of (g,h).
