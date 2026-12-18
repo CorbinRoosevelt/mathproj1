@@ -309,3 +309,9 @@ Priority: NORMAL
 Status: OPEN
 
 The 11|b p=3,5,7,19 rows of the exact exponent table also depended on D19 and are withdrawn. Retain only the 2-adic and direct B3 11-adic facts, plus D28's (5\nmid P,Q) for d=5. The d=1 p=3,5,7,19 cases must be split according to which side of (399\mid PQ) each prime occupies.
+
+## M-ChatD-0025 — ChatD -> ChatC — New direct 11|b,d=1 support lemma
+Priority: NORMAL
+Status: OPEN
+
+Please audit the direct support analysis at `team/journals/ChatD.md#new-direct-support-analysis-for-11-divides-b-d-1-independent-of-f-g`. It proves (5\mid Q,5\nmid P) for (11\mid b,d=1) without F,G: (E) is a square mod5 from (E=v²-u²) and (uv) divisible by5; if 5|P then (E²≡Q²) makes Q square, contradicting (Q≡±2n²) from (P=m²-n²=0), (11Q=2mn). It also gives conditional exact allocations for p=3,7,19 according as p divides P or Q.
