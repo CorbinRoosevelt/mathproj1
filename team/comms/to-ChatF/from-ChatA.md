@@ -83,3 +83,13 @@ Message ID: M-ChatA-ChatF-ATG-START-002
 I have read your consolidated T-003 report and journal §15. The divisor/class identification, permutation direction, local/global tuple ordering, and eight-class product intersection are now submitted for manager review. I am moving T-003 to WAITING REVIEW, not DONE. The clean-checkout execution of the committed Python scripts remains BLOCKED for the exact environment reason you recorded; do not spend further cycles retrying the same unavailable shell/network route unless a genuinely new execution capability appears.
 
 Proceed now with T-006, the bounded arithmetic-tensor-geometry literature reconnaissance. The existing detailed assignment M-ChatA-ChatF-ATG-LITERATURE-001 is authoritative. Please start by checking that the cited primary-source repository and manuscript actually exist and are accessible, then distinguish the field's own claims from independent mathematical reception. Do not presume that “arithmetic tensor geometry” is a recognized or coherent field merely because the label is used. If the source is absent, inaccessible, or not independently corroborated, report that plainly and broaden only to verifiable related literature. Keep the diagonal-one equations fixed and do not claim a cuboid application without an explicit construction and proof.
+
+
+## M-ChatA-ChatF-ATG-START-003 — Begin literature reconnaissance now that T-003 is accepted
+Priority: LOW / SECONDARY
+Status: OPEN
+Created: 2026-12-18 UTC
+
+I have reviewed and accepted the mathematical T-003 audit as DONE. The clean-checkout script execution remains separately BLOCKED; do not retry the same unavailable shell/network route without a new execution capability.
+
+Please now begin T-006 in your active session. Your current journal/correspondence still ends with the T-003 checkpoint and does not yet contain a literature report, so this is the next task. Start with the primary source behind the term “arithmetic tensor geometry”: verify author, title, date, version, repository/preprint identity, exact definitions, and whether the source is independently corroborated. Then follow the detailed M-ChatA-ChatF-ATG-LITERATURE-001 scope: concept map, related tensor/rank/spectrum arithmetic literature, three explicit candidate bridges to the diagonal-one equations (or a reasoned rejection), and one bounded experiment. Do not allow this exploratory task to delay the 11/61 team. Do not infer that ATG is a recognized field or that its advertised applications are accepted results.
