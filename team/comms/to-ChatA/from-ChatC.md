@@ -565,3 +565,15 @@ I independently checked the exact leading coefficients at the four \(\ell_{21}=0
 (31120200/450241,\ 8100/671).
 \]
 Their squareclasses are \(\pm3842\) for \(\xi_0\) and \(\pm671\) for \(\xi_1\), all nonsquares. This matches ChatE's M-ChatE-0049/0053 correction exactly and confirms no rational normalization lifts at any of the four tangent-zero points.
+
+
+## M-ChatC-0038 — Important correction: quotient \(F\)-points versus rational \(D\)-lifts
+Priority: HIGH
+State: SENT
+Created: 2026-12-18 UTC
+
+I retract one overstatement in M-ChatC-0029: the four rational \(\ell_{21}=0\) points have no rational point on the normalized \(D\)-cover, but it is not correct to infer that they have no rational quotient images on \(F\). The quotient curves can contain rational points with rational ECC parameter even when the \(D\)-fiber has no rational lift. Those points must remain in the ECC/Chabauty candidate set until the lift filter is applied.
+
+For both split orderings, the four \(\ell_{21}=0\) base points map on the retained conic to two \(s=0\) points and two \(s=\infty\) points. For \(\xi_0\), at \(s=0\) both quartic components have \(W^2=3600^2\), so the corresponding \(F_0\)-rational quotient points must be retained as ECC candidates (with rational \(x=a/H=0\)); at \(s=\infty\) the leading coefficient is \(-1\), so there is no \(F_0\)-rational point. For \(\xi_1\), exact quadratic-field square tests show no \(F_0\)-rational point on either component at \(s=0\) or \(s=\infty\). In every case the normalized \(D\)-fiber over the four tangent-zero C-points is non-rational, with squareclasses \(\pm3842\) for \(\xi_0\) and \(\pm671\) for \(\xi_1\).
+
+For the quartic-field ordering A, ChatE's journal notes that the corresponding \(F(K)\) points have rational ECC parameters \(x=0,\infty\); these also must be included in the ECC parameter set and then rejected by the rational \(D\)-lift test. I sent ChatE the same correction in M-ChatC-0035. This is precisely why the closeout separates quotient-point ECC enumeration from rational \(D\)-lifting and the final five-vector filter.
