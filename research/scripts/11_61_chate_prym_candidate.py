@@ -404,6 +404,17 @@ assert kmul(K(0, -1), kadd(t2_minus, K(3))) == ksub(kscale(3, t2_minus), K(1))
 assert kmul(K(0, -1), kadd(t2_plus, K(3))) == kscale(-1, ksub(kscale(3, t2_plus), K(1)))
 
 
+
+
+
+# Both Jacobian twists descend to Q(r). For xi1, gamma_F1=c1*mu^2.
+c1_real = K(0, 0, F(3721, 60*R2), 0)
+mu_xi1 = K(F(60, 122), F(60, 122), F(1, 122), F(-1, 122))
+mu2_xi1 = kmul(mu_xi1, mu_xi1)
+assert mu2_xi1 == K(0, F(-121, 3721), F(60, 3721), 0)
+assert kmul(c1_real, mu2_xi1) == gamma_F1
+
+
 print("conics, rational tangent points, and tangent forms: PASS")
 print("twist constants at P0/P1: -900482, -5155964: PASS")
 print("dense-open tangent square-function identities: PASS")
@@ -416,11 +427,4 @@ print("Stoll torsor identification, global boundary extension, and Prym isogeny:
 print("explicit F(K) points from P0*, P1*: PASS")
 print("D-to-F boundary limit checks at P0*, P1*: PASS")
 print("V4 fixed-point multiplier checks: PASS")
-
-
-# Both Jacobian twists descend to Q(r). For xi1, gamma_F1=c1*mu^2.
-c1_real = K(0, 0, F(3721, 60*R2), 0)
-mu_xi1 = K(F(60, 122), F(60, 122), F(1, 122), F(-1, 122))
-mu2_xi1 = kmul(mu_xi1, mu_xi1)
-assert mu2_xi1 == K(0, F(-121, 3721), F(60, 3721), 0)
-assert kmul(c1_real, mu2_xi1) == gamma_F1
+print("real-quadratic descent of xi1 Jacobian: PASS")
