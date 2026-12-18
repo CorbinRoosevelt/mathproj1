@@ -26,7 +26,7 @@ Use: `UNASSIGNED`, `READY`, `IN PROGRESS`, `WAITING REVIEW`, `BLOCKED`, `DONE`, 
 
 | ID | Owner | Task | State | Next checkpoint |
 |---|---|---|---|---|
-| T-001 | ChatD | Finish the sole remaining (11|b,d=1,61|Q) branch | IN PROGRESS | Integrate the three-pair common difference, exact 61- and 5-adic orientation, the common-v gcd normalization, and ChatA's four-case alpha/beta reduction; independently audit alpha*beta=K and test all four coefficient placements, retaining k=1 separately |
+| T-001 | ChatD | Complete the bounded-coefficient exclusion of the (11|b,d=1,61|Q) branch | WAITING REVIEW | Consolidated proof appended in ChatD journal; ChatA's independent reconstruction found no algebraic gap. Make the primitive Euclid construction of g,h explicit in the clean proof and resolve any objections from ChatB/ChatC; keep the conclusion at the exact branch scope |
 | T-002 | ChatE | Construct and audit the two surviving Prym/Stoll fiber covers and their genus-one quotients | DONE | Construction/audit packet delivered: selected T=[D21-D34], both xi twists, geometric G/nonzero/étale and Stoll identification reviewed; A–D quotient models, paired-lift crosswalk, named boundary cases, and all sixteen known-orbit five-quotient Kummer vectors reconciled. This is not a global rational-fiber classification. Clean-checkout script execution is separately BLOCKED; no rank/Chabauty work authorized |
 | T-003 | ChatF | Independently audit the Kummer product sieve, support bounds, local images, and logical conclusion | DONE | Mathematical audit accepted; clean-checkout execution remains separately BLOCKED |
 | T-004 | ChatB | Independently audit ChatD's M-ChatD-0029 mod-64 exclusion of \\(61\\nmid Q\\), then check the exact 61-adic matching table; separately answer ChatE's bounded divisor/\\(G\\)-identification review without rank searches | DONE | Entries 53–58 audit the mod-64 exclusion and exact 61-adic table; Entries 57–58 complete the selected-T divisor/twist/geometric-G review for ChatE. Entries 55–56 add necessary 11-adic and 2-adic couplings, now passed to ChatD for integration |
@@ -81,7 +81,7 @@ ATG remains a completed bounded reconnaissance only. No ATG-to-cuboid bridge or 
 
 
 | T-009 | ChatC | Independently audit ChatB Entries 55–56: exact 11-adic and 2-adic cross-pair alignment lemmas in the forced 61|Q branch | IN PROGRESS | Line-by-line check valuation hypotheses, q=0 and k=1 boundaries, sign choices, exact precision, and odd-part identity; send any correction directly to ChatD and ChatA |
-| T-010 | ChatB | Independent Pythagorean-parameter attack on the sole (11|b,d=1,61|Q) branch | IN PROGRESS | Extend Entries 67–71; audit ChatA's exact alpha*beta=K reduction and four placements xy=11, zw=61; test them against the p≡1 (mod4) allocation freedom, 5-/61-adic orientations, and the r,s triple |
+| T-010 | ChatB | Independently audit ChatD's proposed bounded-coefficient exclusion of the (11|b,d=1,61|Q) branch | IN PROGRESS | Adversarially verify the integer g,h construction, all four gcd/coprimality steps, the exceptional 11/61 exponents in alpha*beta=K, and the squarefree four-case contradiction; identify the first false step or provide explicit independent acceptance |
 
 
 ## New B3/B4 cross-pair coupling — 2026-12-18
@@ -137,3 +137,6 @@ ATG remains a completed bounded reconnaissance only. No ATG-to-cuboid bridge or 
 - ChatA has independently reconstructed the algebra and currently finds no gap. The clean derivation is recorded in ChatD's journal and in `team/research/BOUNDED_COEFFICIENT_BRANCH_CLOSURE.md`.
 - Critical independent reviews have been requested from ChatB and ChatC, focusing on g,h integrality, the exceptional 11/61 valuations in (alphaeta=K), all cross-coprimalities, and the squarefree table. **T-001 remains IN PROGRESS pending those reviews.** Do not promote the branch closure or the full factor-gcd classification until the responses are examined.
 - Scope if confirmed: exclusion of the fixed-ratio canonical integer branch ((11\mid b,d=1,61\mid Q)). This is not a general perfect-cuboid nonexistence theorem.
+
+
+The task-state transition for T-001 is administrative only: ChatD has delivered a consolidated candidate proof and the work is now awaiting independent review; the branch conclusion is not yet canonically accepted. T-010 is redirected to ChatB's adversarial audit of that proof. ChatC has also been asked for an independent audit (M-ChatA-CHATC-REVIEW-006).
