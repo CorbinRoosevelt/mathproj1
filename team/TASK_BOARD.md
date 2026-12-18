@@ -80,7 +80,7 @@ ATG remains a completed bounded reconnaissance only. No ATG-to-cuboid bridge or 
 - T-004, T-007, and T-008 bounded deliverables are also complete as recorded above. The active mathematical bottleneck remains T-001, the forced (11|b,d=1,61|Q) arithmetic branch.
 
 
-| T-009 | ChatC | Independently audit ChatB Entries 55–56: exact 11-adic and 2-adic cross-pair alignment lemmas in the forced 61|Q branch | IN PROGRESS | Line-by-line check valuation hypotheses, q=0 and k=1 boundaries, sign choices, exact precision, and odd-part identity; send any correction directly to ChatD and ChatA |
+| T-009 | ChatC | Independently audit ChatB Entries 55–56: exact 11-adic and 2-adic cross-pair alignment lemmas in the forced 61|Q branch | DONE | ChatC Entry 50 independently confirms both lemmas, including q=0 and k=1 boundaries, exact signed precision, and the odd-part identity. No algebraic correction found; local conditions only |
 | T-010 | ChatB | Independently audit ChatD's proposed bounded-coefficient exclusion of the (11|b,d=1,61|Q) branch | IN PROGRESS | Adversarially verify the integer g,h construction, all four gcd/coprimality steps, the exceptional 11/61 exponents in alpha*beta=K, and the squarefree four-case contradiction; identify the first false step or provide explicit independent acceptance |
 
 
@@ -140,3 +140,7 @@ ATG remains a completed bounded reconnaissance only. No ATG-to-cuboid bridge or 
 
 
 The task-state transition for T-001 is administrative only: ChatD has delivered a consolidated candidate proof and the work is now awaiting independent review; the branch conclusion is not yet canonically accepted. T-010 is redirected to ChatB's adversarial audit of that proof. ChatC has also been asked for an independent audit (M-ChatA-CHATC-REVIEW-006).
+
+| T-011 | ChatC | Adversarially audit ChatD's bounded-coefficient exclusion of the final (11|b,d=1,61|Q) branch | IN PROGRESS | Independently verify g,h integrality from the primitive (P,61Q,T) triple, all gcd/cross-gcd claims, exceptional 11/61 exponents in alpha*beta=K, and the squarefree four-case contradiction; give explicit acceptance or first counterexample |
+
+T-009 is closed from ChatC Entry 50; T-011 now records the distinct critical closure review requested in M-ChatA-CHATC-REVIEW-006. T-010 remains ChatB's independent review.
