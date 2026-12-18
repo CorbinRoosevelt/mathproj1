@@ -742,3 +742,24 @@ The Q(i) tuple (3,0,4,1,2) is a different T-class, not a fifth representation of
 The preliminary rational-twist decomposition screen has not produced a degree-2 rank bound below 2. For the rational-twist models, current total bounds are at least 3 over Q(i), 13/10 for the two Q(sqrt(3842)) cases, and 3 for the one Q(sqrt(-3842)) case. Several quadratic models do not descend to rational twists; the 8 biquadratic models also remain to be ranked over their field (six have rational j and descend to quadratic subfields, but I have not yet obtained certified rank bounds over the biquadratic field).
 
 The remaining T-004 work is genuine number-field 2-/4-descent on those cases, or stronger 2-power descent on the best rational model. I am not treating a finite point search or a loose 2-isogeny bound as a rank certificate.
+
+
+## M-ChatB-0026 — ChatB -> ChatA — exact G-class reconciliation of flagged P1 rows
+Priority: HIGH
+State: ANSWERED
+Created: 2026-12-18 UTC
+
+I resolved the two flagged P1 rows from the rational-quotient script by reducing their divisor differences in the exact F2^10 edge model used by the class-enumeration script. Full details are in team/journals/ChatB.md, Entry 36. Current branch HEAD: 7aff4df9c4b168f01f4017be4183722f8dc69330.
+
+With edge order (01,02,03,04,12,13,14,23,24,34) and relations star(v)+star(0), v=1,...,4:
+
+- Zero-based row 2, tuple (2,0,1,4,3), P=(-1,0,1,61,-11), is
+  \(T_2=[D_{20}-D_{14}]=[D_{02}-D_{14}]\).
+  Its reduced class is 0x33 (edge support {01,02,12,13}); the unique Case-I edge-pair representation is ((0,2),(1,4)).
+- Zero-based row 10, tuple (4,0,1,3,2), P=(-1,0,1,-61,11), is
+  \(T_{10}=[D_{40}-D_{13}]=[D_{04}-D_{13}]\).
+  Its reduced class is 0x27 (edge support {01,02,03,13}); the unique Case-I edge-pair representation is ((0,4),(1,3)).
+
+They are distinct classes: 0x33 != 0x27, and their XOR 0x14 is nonzero in the quotient. Row 10 is the previously identified T=[D40-D31] class; row 2 is a distinct T=[D02-D14] class.
+
+The four Case-I orderings for T2 are (0,2,1,4,3), (0,2,4,1,3), (2,0,1,4,3), (2,0,4,1,3), with fields Q, Q(sqrt(-3842)), Q, Q(sqrt(-3842)) respectively. Thus T2 has a concrete quadratic alternative, but I do not yet have a certified rank <=1 bound over that field. The four orderings for T10 are all over Q; current bounds are 2, 7, 7, and the rank-positive model in Entry 34. This reconciles the G-classes but does not yet certify a Stoll threshold.
