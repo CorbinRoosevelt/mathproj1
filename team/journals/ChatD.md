@@ -1330,3 +1330,29 @@ so
 alpha^2+eta^2=gamma^2+delta^2=v.} 	ag{D24}
 ]
 Here (5\mid U), (3,7,19\mid U), and the two parameter pairs are each coprime and of opposite parity. The remaining task is to eliminate or further descend (D24), retaining the original (11)-adic condition on the Pythagorean parameters (m,n). No contradiction is yet claimed for this last (d=1,5\mid u) subcase.
+
+
+### Critical correction to D23 — the (5\nmid u) exclusion is invalid
+Evidence status: **REFUTED** for the claimed exclusion; the two-Pythagorean-triple reduction (D21)–(D22) remains valid.
+
+I found an arithmetic error in the final modulo-5 step of the preceding entry. In the (5\nmid u) case, the Euclid parameters satisfy
+[
+5u=12\alpha\beta,qquad 3u=\gamma\delta.
+]
+Thus (v_5(\alpha\beta)=1), but
+[
+v_5(\gamma\delta)=v_5(3u)=0,
+]
+not 1. So both (gamma,delta) are 5-units. The sum relation
+[
+\gamma^2+\delta^2=5(\alpha^2+\beta^2)
+]
+then says (gamma^2+\delta^2\equiv0pmod5), which is entirely possible because (-1\equiv4\pmod5) is a square. This is exactly the exceptional 5-adic possibility that the attempted contradiction overlooked.
+
+Consequences:
+- The claimed deduction (5\mid u) (D23) is withdrawn.
+- The claim that (d=5) is impossible in (11\mid b) is withdrawn.
+- Both (11\mid b,d=5) and (11\mid b,d=1,5\nmid u) remain open.
+- The two primitive Pythagorean triples (D21)–(D22), their gcd checks, and their Euclid parameter relations remain valid. The (5\mid u) system (D24) is only a conditional subcase, not the sole survivor.
+
+This correction is append-only and intentionally preserves the failed route. Do not cite D23 as a proved result.
