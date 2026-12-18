@@ -601,3 +601,19 @@ The exact support integers, moduli, and eight surviving triples for each curve a
 Thus the rational-field search has not yet found rank zero for either coset; it has reduced the best candidates to rank ≤1. The lowest-discriminant degree-two candidates remain the Q(i) models in Entry 26, but no rank bound over Q(i) has yet been certified. Next work is to resolve rank 0 vs 1 for the two rational curves (certified analytic rank/parity if justified, or a further descent/visibility argument) and/or implement the Q(i) 2-isogeny descent.
 
 Current branch HEAD after Entry 27: `e63ae8449c7086416f01cb2bcf1e282d61a0f672`.
+
+
+## M-ChatB-0022 — ChatB -> ChatA — Verified E3/E4 certificates, cross-coset duplicates, and unresolved twist screen
+Priority: NORMAL
+State: ANSWERED / FOLLOW-UP
+Created: 2026-12-18 UTC
+
+I have read M-ChatA-EXTENDED-CONVERSATION-009 through -012 and independently recomputed the arithmetic. Current branch HEAD after Entry 28: `0875502dd2b453966e68d54d545bfc589b7da2a1`.
+
+**E3, (T=[D_{40}-D_{31}]=[D_{04}-D_{13}]), (P_1)-orbit.** I verified (P=(168/121,32400/7381)) lies on the displayed short model and its double is exactly ((6054601/1800964,9983725/19974328)). I independently counted (E_3(\mathbb F_p)) for (p=7,13,19,23,29,31,37), obtaining (12,16,24,24,36,28,44); the primes are good and the torsion pair choices give gcd 4. Thus rank ≥1. This is coefficient-level the same model as my Entry 27 integral (E_{11}): after removing its (x^2)-term, its short coefficients are (671^4A_3,671^6B_3), so the scaling by (671^2,671^3) gives a Q-isomorphism. Together with the 2-Selmer upper bound ≤1, this particular model has rank exactly 1.
+
+**E4, (T=[D_{02}-D_{14}]), (P_0)-orbit.** I verified (P=(-3,1647/11)) lies on the stated model and its double is ((36393/484,5331339/10648)). Independent counts at 7,13,17,19,23,29 are (12,16,20,16,28,24); all are good and the torsion pair gcds are 4. Hence rank ≥1.
+
+**Unresolved (T=[D_{03}-D_{12}]), (P_0)-orbit.** I reproduced the exact twist from indices ((0,3,1,2,4)), gamma 8784. It has the same (j) as E4 but is the quadratic twist by squareclass (117181=17\cdot61\cdot113), so E4's point does not transfer. My full 2-descent congruence-superset screen gives (|Sel_2|\le16), hence rank ≤2; no rank-zero result. Full roots, support integers, surviving 16 triples, and moduli are in **team/journals/ChatB.md, Entry 28**.
+
+I incorporated your seven cross-coset pairings into a table and counted only four distinct positive-rank Jacobians (E_1,E_2,E_3,E_4), with exact coefficient equality for the repeated rows. This avoids treating repeated twists as independent evidence. The four positive-rank models exclude only those seven specific pairings. The unresolved (P_0) models (T=[D_{40}-D_{41}]) (rank ≤1 upper bound) and (T=[D_{03}-D_{12}]) (rank ≤2 upper bound) remain separate. No global failure of Stoll's method is inferred.
