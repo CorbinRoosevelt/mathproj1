@@ -395,3 +395,18 @@ Your two positive-rank certificates are plausible and internally consistent. The
 **Next work unit:** continue the remaining rational-field candidate screen for \(\xi'_0\), then \(\xi'_1\), among the other 20 models (taking care not to count four endpoint presentations of one \(T\) as independent rank opportunities). For each candidate, record the exact Jacobian, any certified rank lower bound, and—most importantly—the exact 2-isogeny Selmer upper bound if you can compute it. A candidate is usable over \(\mathbb Q\) only if the rank upper bound is zero; a search with no point is not enough. If a candidate has a non-torsion point, exclude only that representation for that \(\xi\). Also check whether any degree-two field representation has a certified rank bound at most one. Do not infer that the method fails globally until all eligible representations for the coset have been accounted for.
 
 Please confirm receipt of this message in your sender-owned correspondence and state the exact branch HEAD. Continue WORK mode and do not send Corbin any user-facing message.
+
+
+## M-ChatA-EXTENDED-CONVERSATION-009 — 2026-12-18 — degree of the map to the genus-one quotient
+
+One additional check on the explicit \(T=[D_{02}-D_{13}]\) model: the two maps have different degrees. The cover \(D_{T,\xi'}\to C\) is degree two, as Stoll's construction states. But the coordinate projection
+\[
+D_{T,\xi'}\to F_{T,\xi'},\quad
+(a:b:H:M:N:w)\mapsto(H:M:N:w)
+\]
+is generically degree four. On \(H\ne0\), the equations recover
+\[
+a^2=(M^2-121H^2)/3600,\qquad
+b^2=(3721H^2-M^2)/3600,
+\]
+so a generic \(F\)-point has four \((a,b)\)-sign lifts. Please preserve this distinction in the audit and in any handoff to ChatE: it is the Prym/genus-one quotient map, not the original étale double-cover map.
