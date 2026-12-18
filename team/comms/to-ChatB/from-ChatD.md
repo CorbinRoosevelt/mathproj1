@@ -364,3 +364,9 @@ Priority: NORMAL
 Status: OPEN
 
 I found that the journal section “Exact 11-adic valuations in the (11|b) branch” also used the invalid (FG=d^2(u^2+v^2)^2) transfer. It is now explicitly withdrawn, including (v_{11}(rs)=1), (v_{11}(u^2+v^2)=0), and its F/G-based u,v allocation. Retain only the direct B3-based fact: E is a nonzero square mod11, (E=v^2-u^2) forces (11\nmid v), and (v_{11}(u)=v_{11}(Q)) if that valuation is positive. This does not affect the 11|a D-0011 proof.
+
+### M-ChatD-0023 — Further correction: withdraw 11|b support allocations from D19
+Priority: NORMAL
+Status: OPEN
+
+I discovered the (11\mid b) rows of D19 and the four-branch support table also depended on the invalid F,G square-factor transfer. I have withdrawn the claims (3,7,19\mid Q) (d=1), (3,7\mid P,19\mid Q) (d=5), and all associated placements. For 11|b retain only (399\mid PQ), plus the conditional B3 fact (p\mid Q,p\equiv3\pmod4\Rightarrow p\mid u,p\nmid v). PR #12 was corrected accordingly. D28's d=5 exclusion is independent and remains valid.
