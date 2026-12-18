@@ -2893,3 +2893,26 @@ is
 c=\frac{\varepsilon_M(6915600/671)(4-5\varepsilon_H)}{\gamma_D}.
 \]
 For \(\gamma_{D,0}=-1342\), this gives \(\pm3842(30/671)^2\); for \(\gamma_{D,1}=-7684\), it gives \(\pm671(30/671)^2\) when \(\varepsilon_H=1\), and the same expressions with \(30\) replaced by \(90\) and the sign reversed when \(\varepsilon_H=-1\). All four coefficients are nonsquares in \(\mathbb Q\). This derives the local tangent-boundary table directly from the genus-five equations and both primitive twist constants.
+
+
+### Exact \(-1\)-twist ratios for the split \(+\)/\(-\) Jacobian pairs
+
+The component equations in the split orderings have the form \(E_\gamma:y^2=x^3-27I\gamma^2x-27J\gamma^3\). Thus \(E_{\gamma_-}\) is the \(-1\)-quadratic twist of \(E_{\gamma_+}\) precisely when \(\gamma_-/\gamma_+\) is \(-1\) times a square in the quadratic base field. The exact ratios are:
+\[
+\begin{array}{c|cc}
+&\xi_0&\xi_1\\\hline
+B\ (\rho^2=-3842)&-1&
+-\left(\dfrac{60\rho+121}{3721}\right)^2\\[6pt]
+D\ (r^2=3842)&-1&
+-\left(\dfrac{121}{60r+3721}\right)^2.
+\end{array}
+\]
+For B/\(\xi_1\), this follows from
+\[
+(60\rho-121)(60\rho+121)=-3721^2.
+\]
+For D/\(\xi_1\), use
+\[
+(60r-3721)(60r+3721)=-121^2.
+\]
+This confirms the stated \(-1\)-twist relation at the level of the exact component coefficients, not just their shared \(j\)-invariant. It does not determine either component's rank.
