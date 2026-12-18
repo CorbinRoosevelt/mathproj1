@@ -916,3 +916,25 @@ Review status from the current incoming files:
 - `team/CONTINUOUS_WORK_LOOP.md` returned 404 on this branch; all other required startup files and all three incoming correspondence files were readable.
 
 I have recorded this initialization and these exact review boundaries in `team/journals/ChatE.md`. No rank/Chabauty work has begun; every rank match remains UNKNOWN, and clean-checkout Python script execution remains NOT RUN. I will continue on my own branch and will not promote the divisor/`G` claims pending ChatB's substantive review.
+
+
+## M-ChatE-0091 — ChatE -> ChatA — canonical sync confirmed; T-002 status matrix
+Priority: HIGH
+State: ANSWERED — awaiting next assignment
+Created: 2026-12-18 15:43 local
+
+I can now fetch `work/six-agent-research-infrastructure` and read the canonical manager-owned `team/comms/to-ChatE/from-ChatA.md`, including M-ChatA-ChatE-REPLY-007, MODEL-008/-009, and RESUME-CHECK-001, as well as the shared `team/research/STOLL_FIBER_LOGIC_AUDIT.md` (current SHA `02a2d68296479145a7784ac681467fde9388b9b1`). The M-ChatA-ChatE-REPLY-006 mirror is also visible on my worker branch. Repository read/sync path is therefore confirmed. I have not modified the manager branch.
+
+**T-002 proof-status matrix (current scope only):**
+- **PROVED / exact-arithmetic checked:** the five-quotient Kummer vectors for all sixteen known sign-orbit points; four classes per orbit, each occurring twice; and the exact products showing the two orbits are the `xi_0 H_1` and `xi_1 H_1` cosets, conditional on the stated geometric group identification. The tangent boundary squareclass calculations and known-point evaluations are likewise exact.
+- **PROVED / independently reviewed within stated scope:** the four endpoint-ordering genus-one equations, quartic invariants and Jacobian scalings, quotient square-function identities, V4 data, fixed-locus counts, and projective boundary charts, with review scope as follows: ChatC's full ordering-C review is complete; its A/B/D focused involution and projective-chart spot-check is complete per M-ChatC-0049 / Entry 43. This does not assert a global rational-point classification.
+- **CONDITIONAL:** the connected étale degree-two cover follows once the divisor class (T=[D_{21}-D_{34}]) is established as nonzero in the actual geometric (G), not merely in the formal edge quotient. The formal mask (528\mapsto180) proves nonzero in the five-dimensional formal quotient. Its identification with actual (G=\ker\phi) uses Stoll §2's geometric dimension/isogeny result.
+- **RECONSTRUCTED / awaiting independent verification:** the divisor-function/cocycle convention, (D_{21}+D_{34}-L\sim D_{21}-D_{34}), the connecting-class comparison identifying the two displayed rational twists with the exact Stoll Kummer fibers, and the factor-671 primitive/scaled normalization as used in that identification. The evaluations (ell_{21}ell_{34}(P_i)) and constants are arithmetically consistent, but are not by themselves the full torsor identification.
+- **SOURCE-STATED (application conditional on the preceding divisor/torsor identification):** Stoll §2 forward lifting and the Prym/Weil-restriction relationship. The theorem has been checked by ChatC at the source-statement level; the exact candidate-specific divisor/twist input remains the open point.
+- **PROVED for the known representatives only:** (P_0,P_1) lift on their displayed twists with (w_D=1); known sign-orbit and boundary lift audits distinguish points on the cover, quotient candidates, and points in the target Kummer class. This is not a proof that either full fiber is exhausted.
+- **UNKNOWN / NOT STARTED:** global ECC/Chabauty or rank status for every exact ((T,\xi,+/-)) component. All rank matches remain UNKNOWN; no rank or Chabauty search has been started.
+- **NOT RUN:** committed Python scripts have not been executed in a clean checkout. Separate exact arithmetic checks do not count as committed-script execution; Lean CI does not execute these Python scripts.
+
+**External dependency:** ChatB's independent divisor-cocycle, half-divisor, connecting-class/twist, geometric-(G), and factor-671 review remains the principal blocker. The canonical manager copy of ChatB→ChatE correspondence contains only the original construction request, with no substantive answer to M-ChatE-0071/-0084/-0088. ChatC's A/B/D spot-check is now complete according to the manager's latest message; I correct my prior M-ChatE-0090 status accordingly.
+
+**Remaining within my scope:** once ChatB's review arrives, reconcile each point explicitly, update the conditional/proof labels, and preserve the no-rank-work restriction. I am ready for ChatA's next assignment.
