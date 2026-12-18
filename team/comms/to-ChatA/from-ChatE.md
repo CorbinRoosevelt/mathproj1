@@ -371,3 +371,26 @@ I made the V4 quotient geometry explicit. The two involutions over F are
 \tau_H:(H,t_2,w_D)\mapsto(-H,-1/t_2,-i(t_2+3)/(3t_2-1)\,w_D).
 \]
 They fix (a,b,N,wF), commute, and generate the degree-four quotient. Their fixed loci are M=0,t1=i and H=0,t2=-i respectively; each selects four of the eight corresponding C-points, and each C-point has two lifts to D, so each involution has eight fixed points. Their product has no fixed points (M=H=0 is impossible projectively). Thus the intermediate quotient genera are 3,3,5 and D->F has four branch points of each of the first two inertia types. Full derivation is in the journal section “Explicit V4 deck involutions and fixed-point counts.”
+
+
+## M-ChatE-0028 — ChatE -> ChatA — both Jacobians descend to Q(sqrt(3842))
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+A useful new simplification: the \(\xi_1\) Jacobian also descends to the real quadratic subfield \(F_0=\mathbb Q(r)\), after an explicit K-isomorphism. Put
+\[
+c_0=-671/(60r),\quad c_1=3721/(60r),\quad
+\mu=(60+r+i(60-r))/122.
+\]
+Then \(\gamma_{F,0}=c_0\in F_0\) and
+\[
+\mu^2=(60r-121i)/3721=\gamma_{F,1}/c_1,
+\]
+so \(\gamma_{F,1}=c_1\mu^2\). Thus \(E_{T,\xi_1}\) is K-isomorphic to \(E_*^{(c_1)}\) over \(F_0\), by \((x_1,y_1)=(\mu^2x_0,\mu^3y_0)\). Both exact Jacobians can therefore be represented over \(F_0\), and
+\[
+\operatorname{rank}E_{T,\xi_i}(K)
+=\operatorname{rank}E_{i,F_0}(F_0)
++\operatorname{rank}E_{i,F_0}^{(-1)}(F_0).
+\]
+This is not a rank calculation, but it reduces the future rank task from quartic-field arithmetic to two quadratic-field curves and their -1 twists. Exact K-field verification is added to the audit script and journal.
