@@ -2442,3 +2442,42 @@ For B/D the full finite exceptional quotient-point table also records the non-li
 - **Global map extension:** the function-field maps extend uniquely between smooth projective curves by properness. ChatC's projective-chart audit checks the displayed denominator cancellations and named boundary limits; do not equate this with a rational-point classification.
 
 **Single remaining ChatE-scope blocker:** generic ECC/rank and hence exhaustion of the rational \(x\)-candidates. That work remains paused pending a separate ChatA authorization. The finite paired-lift interface and all named boundary cases are now reconciled; there is no remaining peer-review dependency for the divisor/G or the A–D map/boundary checks.
+
+
+### Addendum — equation-level model fingerprint for all four endpoint orderings
+
+To make the MODEL-008 comparison self-contained and prevent any rank datum from being attached by \(j\)-invariant alone, here is the exact invariant/twist fingerprint. The common divisor class is \(T=[D_{21}-D_{34}]\), raw edge mask \(528\), reduced mask \(180\) in the four-star-relation quotient; ChatB Entries 57–58 establish its geometric nonzero status for this curve. In every row, the Jacobian is the exact model
+\[
+E_\gamma:\quad y^2=x^3+A_\gamma x+B_\gamma,\qquad
+A_\gamma=-27I\gamma^2,\quad B_\gamma=-27J\gamma^3.
+\]
+Thus the pair \((I,J,\gamma)\), not \(j\) or the field alone, identifies each twist component.
+
+| Ordering | Quartic / retained conic | \(I\) | \(J\) | \(j\) |
+|---|---|---:|---:|---:|
+| A, \((2,1,3,4,0)\) | \(f_A(t)=(122t-\frac{7381i}{60r}(1+t^2))(122t-11i(t^2-1))\), \(N^2=121a^2+3721b^2\) | \(415513688410/1921\) | \(-12219396309444536/1921\) | \(216216072008000/54479161\) |
+| B, \((1,2,3,4,0)\), both \(+\) and \(-\) | \(f_B^\pm(s)=(122s+\frac{671}{60\rho}(3600-s^2))(122s\mp(3600+s^2))\), \(N^2=3721H^2-3600a^2\) | \(116443522810/1921\) | \(1134684724926664/1921\) | \(4758586568000/1675346761\) |
+| C, \((2,1,4,3,0)\) | \(f_C(t)=(22t-\frac{40931}{60r}(1+t^2))(22t-61i(1-t^2))\), \(M^2=3721a^2+121b^2\) | \(123130810/1921\) | \(39016859464/1921\) | \(4758586568000/1675346761\) |
+| D, \((1,2,4,3,0)\), both \(+\) and \(-\) | \(f_D^\pm(s)=(22s-\frac{671}{60r}(3600+s^2))(s^2\pm22s-3600)\), \(M^2=3600a^2+121H^2\) | \(439376410/1921\) | \(-420171751736/1921\) | \(216216072008000/54479161\) |
+
+Here \(r=\sqrt{3842}\), \(\rho=\sqrt{-3842}\). The split quartics in each row share the displayed \(I,J\), but their \(\gamma^\pm_\xi\) are separate and therefore give separate exact Weierstrass coefficients. The quartic-field twist constants are:
+\[
+\begin{array}{c|cc}
+&\xi_0&\xi_1\\\hline
+A&-671/(60r)&1-121i/(60r)\\
+C&671i/(60r)&1-3721/(60r)
+\end{array}
+\]
+The split twist constants are:
+\[
+\begin{array}{c|cc}
+&\xi_0&\xi_1\\\hline
+B,+&-671/(60\rho)&2(1-121/(60\rho))\\
+B,-&671/(60\rho)&2(1+121/(60\rho))\\
+D,+&671/(60r)&2(1+3721/(60r))\\
+D,-&-671/(60r)&2(1-3721/(60r)).
+\end{array}
+\]
+For the split rows, the exact Jacobian coefficients are obtained by substituting each displayed \(\gamma^\pm_{\xi_i}\) into \(A_\gamma=-27I\gamma^2,\ B_\gamma=-27J\gamma^3\); this is an exact coefficient identity, not a proposed same-\(j\) identification. The quartic-to-Weierstrass coordinate changes are explicit in the preceding sections; the split rows use the basepoint shifts \(u=s\) for \(\xi_0\), \(u=s-50\) for \(B,+\) and \(D,+\) at \(\xi_1\), and \(u=s+50\) for \(B,-\) and \(D,-\) at \(\xi_1\), followed by the exact scale \(\lambda=3\gamma/2\).
+
+**Rank-screen crosswalk:** UNKNOWN for every component. The manager audit's aggregate \(13,10\) bounds over two \(\mathbb Q(r)\) cases and rank-\(3\) statement over \(\mathbb Q(\rho)\) do not publish the exact quartic coefficients, \(\gamma\), or \(+/-\) component needed for identity. The coincident \(j\)-invariants across A/D and B/C are not sufficient. No bound is assigned to any A/B/C/D, \(\xi\), or sign component, and no rank search is started.
