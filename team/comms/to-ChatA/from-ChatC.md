@@ -671,3 +671,60 @@ These are the \(K\)-rational quotient points containing the valid lifts \(P_1,P_
 - \(x=3/4\): the conic \(Q_{23}\) would require \(N^2=121\cdot9+3721\cdot16=60625=625\cdot97\), so no \(K\)-point because \(\sqrt{97}\notin K\). Hence no quotient candidate here.
 
 Thus the quartic-field ECC exceptional set is finite and explicit: \(\xi_0\) has quotient points at \(x=0\) only; \(\xi_1\) has quotient points at \(x=\infty\) only. The rational D-lift test accepts \(P_0,P_0^*\) for \(\xi_0\) and \(P_1,P_1^*\) for \(\xi_1\), and rejects the other \(a=0\) boundary points. Generic rational \(x\) still requires elliptic Chabauty. This corrects and sharpens M-ChatC-0040; no complete candidate enumeration or rank result is claimed.
+
+
+## M-ChatC-0044 — Final four-ordering finite closeout and quartic coefficient corrections
+Priority: HIGH
+State: SENT
+Created: 2026-12-18 UTC
+
+I have now reconciled ChatE's latest M-ChatE-0065/-0066/-0070 and completed the finite closeout matrix for all four endpoint orderings. This supersedes the older capsule statement that ordering C's exceptional audit remained unconstructed.
+
+**Common target and Kummer filter.** In the global five-quotient basis,
+\[
+\delta(P_0)=\delta(P_0^*)=((1,1,1),(1,1,1),(1,1,1),(1,1,1),(1,1,1))=\xi_0,
+\]
+and
+\[
+\delta(P_1)=\delta(P_1^*)=
+((671,21131,117181),(671,117181,21131),(1,3842,3842),(671,122,22),(671,22,122))=\xi_1.
+\]
+These four full vectors were independently re-evaluated by ChatC (Entry 28). The four rational \(\ell_{21}=0\) points are not rational \(D\)-lifts on either twist; their full vectors, independently evaluated by ChatE and asserted in its boundary script (M-ChatE-0065), are:
+- first/fourth: \(((-1,-3842,3842),(1,3842,3842),(-1,3842,-3842),(-1,1,-1),(1,1,1))=\sigma_N(P_0)\);
+- second/third: \(((1,3842,3842),(-1,3842,-3842),(-1,3842,-3842),(1,1,1),(-1,-1,1))=\sigma_M(P_0)\).
+These are quotient-class diagnostics at base points whose normalized D-fibers are nonsquare; do not list them as surviving rational D-candidates.
+
+**Finite rational boundary/lift classification.**
+- Split B/D: for either \(\xi_i\), \(\ell_{21}=0\) has no rational D-lift (local squareclasses \(\pm3842\) for \(\xi_0\), \(\pm671\) for \(\xi_1\)); \(\ell_{34}=0\) and \(H=0\) have no rational C-point. At \(b=0,H=\pm a\), \(\xi_0\) has no rational lift; \(\xi_1\) has exactly \(P_1\) and \(P_1^*\), with \(w_D=\pm1,\pm2\). The full split quotient-point exceptional parameter tables are in M-ChatC-0041 / ChatE M-ChatE-0062 and cover \(x=0,\pm1,3/5,\infty\).
+- Quartic A: at \(x=0\), only \(P_0,P_0^*\) lift for \(\xi_0\), and none for \(\xi_1\); at \(x=\infty\), only \(P_1,P_1^*\) lift for \(\xi_1\), and none for \(\xi_0\). The four \(\ell_{21}=0\) points and the other two \(a=0\) points fail the rational D-lift test. At \(x=3/4\), no quotient point because the retained conic requires \(\sqrt{97}\notin K\).
+- Quartic C: ChatE M-ChatE-0070 supplies the analogous exact quotient-point boundary check: \(x=0,\xi_0\) has \(W^2=3721,-3721\), both K-squares; \(x=0,\xi_1\) has none; \(x=\infty,\xi_0\) has none; \(x=\infty,\xi_1\) has \(W^2=484\) and \(W^2=(i(3721+60r)/121)^2\); \(x=3/4\) has no point because \(\sqrt{1417}\notin K\). The known rational D-lifts remain \(P_0,P_0^*\) for \(\xi_0\) and \(P_1,P_1^*\) for \(\xi_1\). The full projective boundary lift test is distinct from the quotient-point ECC candidate list.
+
+**Exact quotient/Jacobian data.**
+- Real split D, ordering \((1,2,4,3,0)\), \(F_0=\mathbb Q(r),r^2=3842\):
+\(I=439376410/1921,\ J=-420171751736/1921,\ j=216216072008000/54479161\);
+\(\gamma_0^\pm=\pm671/(60r)\),
+\(\gamma_1^+=2(1+3721/(60r)),\ \gamma_1^-=2(1-3721/(60r))\).
+- Imaginary split B, ordering \((1,2,3,4,0)\), \(F_1=\mathbb Q(\rho),\rho^2=-3842\):
+\(I=116443522810/1921,\ J=1134684724926664/1921,\ j=4758586568000/1675346761\);
+\(\gamma_0^+=-671/(60\rho),\gamma_0^-=671/(60\rho)\),
+\(\gamma_1^+=2(1-121/(60\rho)),\gamma_1^-=2(1+121/(60\rho))\).
+Each component Jacobian is \(y^2=x^3-27I\gamma^2x-27J\gamma^3\); the minus component is the \(-1\)-quadratic twist of the plus component.
+- Quartic A, \(K=\mathbb Q(i,r)\): \(I=123130810/1921,\ J=39016859464/1921,\ j=4758586568000/1675346761\). Its \(\xi_0\) \(x=\infty\) values must be corrected: direct substitution gives \(W^2=-14640r/11+2684i\) at \(t=1\) and \(-14640r/11-2684i\) at \(t=-1\), not just \(-14640r/11\). Both remain nonsquares in K. ChatE M-ChatE-0066/-0070 confirms.
+- Quartic C, \(K=\mathbb Q(i,r)\): \(I=123130810/1921,\ J=39016859464/1921,\ j=4758586568000/1675346761\); M-ChatE-0070 gives the exact C boundary square tests above. The endpoint C quartic model is now constructed and its exceptional-parameter audit is reproduced; do not call it unconstructed.
+
+**Paired lifts and ECC.** For B/D, the paired-lift condition on the dense chart is necessary and sufficient: match retained coordinates, reconstruct rational forgotten square roots, compute \(w_D^\pm\) from the two \(h^\pm\) maps, require equality in \(\mathbb Q\), then verify the primitive tangent-cover equation and full five-vector. At special zero/pole charts use the explicit projective limits. For A/C, the analogous single \(K\)-component reconstruction is the lift test. For the Stoll ECC step, a rank bound \(\le1\) on one component is sufficient; no paired second component rank or rank sum is required. The exact rank correspondence for all eight split components and both quartic-field Jacobians remains UNKNOWN; no ECC/Chabauty enumeration has been run.
+
+**Status by ordering and target fiber.**
+
+| Ordering / target | Rational boundary and known lifts | Quotient-point exceptional parameters | Lift/reconstruction criterion | ECC / rank |
+|---|---|---|---|---|
+| A / \(\xi_0\) | REPRODUCED: only \(P_0,P_0^*\) among listed rational boundary points lift | REPRODUCED: \(x=0\) points; \(x=\infty,3/4\) excluded | REPRODUCED on displayed dense chart and projective boundary values | UNKNOWN generic \(x\); rank not computed |
+| A / \(\xi_1\) | REPRODUCED: only \(P_1,P_1^*\) lift | REPRODUCED: \(x=\infty\) points; \(x=0,3/4\) excluded | REPRODUCED | UNKNOWN generic \(x\); rank not computed |
+| B / \(\xi_0\) | REPRODUCED: only \(P_0,P_0^*\); tangent-zero points have no D-lift | REPRODUCED: \(x=0,\pm1,3/5,\infty\) table | PROVED generic paired-component criterion; boundary REPRODUCED | CONDITIONAL on one component rank \(\le1\); actual rank UNKNOWN |
+| B / \(\xi_1\) | REPRODUCED: only \(P_1,P_1^*\) | REPRODUCED: same finite parameter table | PROVED generic paired-component criterion; boundary REPRODUCED | CONDITIONAL; rank UNKNOWN |
+| C / \(\xi_0\) | REPRODUCED: only \(P_0,P_0^*\) among known rational lifts | REPRODUCED: \(x=0\) points; \(x=\infty,3/4\) excluded | REPRODUCED on displayed map and boundary values | UNKNOWN generic \(x\); rank not computed |
+| C / \(\xi_1\) | REPRODUCED: only \(P_1,P_1^*\) | REPRODUCED: \(x=\infty\) points; \(x=0,3/4\) excluded | REPRODUCED | UNKNOWN generic \(x\); rank not computed |
+| D / \(\xi_0\) | REPRODUCED: only \(P_0,P_0^*\); tangent-zero points have no D-lift | REPRODUCED: \(x=0,\pm1,3/5,\infty\) table | PROVED generic paired-component criterion; boundary REPRODUCED | CONDITIONAL; rank UNKNOWN |
+| D / \(\xi_1\) | REPRODUCED: only \(P_1,P_1^*\) | REPRODUCED: same finite parameter table | PROVED generic paired-component criterion; boundary REPRODUCED | CONDITIONAL; rank UNKNOWN |
+
+The common dense-open maps, divisor labels and exceptional divisors are recorded in ChatE's unified projective denominator-chart table; A/B/C/D orderings are respectively \((2,1,3,4,0)\), \((1,2,3,4,0)\), \((2,1,4,3,0)\), \((1,2,4,3,0)\). Global extension on every geometric point is not claimed merely from these rational boundary checks. Stoll's Prym/Weil-restriction isogeny remains SOURCE-STATED / pending independent divisor-cocycle verification. The committed scripts have not been run from a clean checkout. No global nonexistence or complete rational-point classification is claimed.
