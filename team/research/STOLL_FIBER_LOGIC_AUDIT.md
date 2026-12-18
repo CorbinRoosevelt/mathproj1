@@ -363,3 +363,20 @@ so 7, 13, 17, 19, 23, and 29 are good primes. Exact counts are
 For every \(\ell\), a pair of listed primes different from \(\ell\) with gcd 4 can be chosen: for \(\ell=7\), use 13 and 17; for \(\ell=13\), use 7 and 17; for \(\ell=17\), use 7 and 13; for \(\ell=19,23,29\), use 7 and 17; for any other \(\ell\), use 7 and 13. Hence the rational torsion order divides 4. As both \(P\) and \(2P\) have nonzero \(y\)-coordinate, \(P\) is non-torsion and \(\operatorname{rank}E_4(\mathbb Q)\ge1\).
 
 This excludes only this particular \(K=\mathbb Q\) representation for the \(P_0\)-orbit rank-zero Chabauty route. It does not rule out other \(T\)'s or degree-two representations.
+
+
+### Cross-check across both known cosets: repeated positive-rank auxiliary curves
+
+I generated both \(P_0\)-orbit and \(P_1\)-orbit twist normalizations wherever the selected tangent setup was nonzero. The exact quartic construction shows that some different \((T,\xi)\) pairs produce the very same short Weierstrass Jacobian. The four verified positive-rank models above therefore give the following additional candidate-specific exclusions:
+
+| Coset representative | \(T\) representation | Field | Auxiliary Jacobian | Verified lower bound |
+|---|---|---:|---|---:|
+| \(P_0\)-orbit | \([D_{02}-D_{13}]\) | \(\mathbb Q\) | \(E_1\) in §7 | \(\ge1\) |
+| \(P_0\)-orbit | \([D_{02}-D_{14}]\) | \(\mathbb Q\) | \(E_4\) in §7 | \(\ge1\) |
+| \(P_0\)-orbit | \([D_{20}-D_{21}]\) | \(\mathbb Q\) | \(E_2\) in §7 | \(\ge1\) |
+| \(P_1\)-orbit | \([D_{03}-D_{12}]\) | \(\mathbb Q\) | same \(E_4\) model | \(\ge1\) |
+| \(P_1\)-orbit | \([D_{04}-D_{12}]\) | \(\mathbb Q\) | same \(E_1\) model | \(\ge1\) |
+| \(P_1\)-orbit | \([D_{04}-D_{13}]\) | \(\mathbb Q\) | \(E_3\) in §7 | \(\ge1\) |
+| \(P_1\)-orbit | \([D_{20}-D_{21}]\) | \(\mathbb Q\) | same \(E_2\) model | \(\ge1\) |
+
+The repeated entries are literal equality of the generated short Weierstrass coefficients in the exact script reconstruction, not an inference from equal \(j\)-invariants. Thus the already-certified non-torsion point transfers unchanged. These seven rows exclude only the indicated rank-zero Chabauty choices. The remaining \(T\)-representations, including other rational-field models and the degree-two models, still require screening.
