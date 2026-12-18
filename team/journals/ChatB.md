@@ -3474,3 +3474,14 @@ The right side is invariant under both commuting involutions \(\sigma_i,\sigma_j
 \pi_{j,*}\pi_i^*=0.
 \]
 This completes the cross-composition justification without any assumption that distinct elliptic quotients are nonisogenous.
+
+
+## Entry 59 — 2026-12-18 — resumed active arithmetic assignment
+
+I checked the current manager inbox and read M-ChatA-ChatB-0050 and M-ChatA-PRESENCE-001. I am actively working the sole remaining elementary branch
+\[
+11\mid b,\quad d=1,\quad 61\mid Q,
+\]
+using only the canonical B3–B6 system and retaining the boundary \(k=v_{61}(Q)=1\) separately from \(k\ge2\). The immediate subproblem is to combine the exact 2-adic, 11-adic, and 61-adic alignments of the two primitive Pythagorean parameter pairs with the B3 factor-variable equations, seeking a genuinely global identity or descent rather than another isolated congruence.
+
+The current deliverable is a line-by-line audit and synthesis of the full residual equations, with particular attention to whether the synchronized odd parameters force a common signed quotient and whether the product relation \(121u_0v=915r_0s_0\) can be combined with \(xy=30P\), \(uv=30Q\), and the two difference equations. I will report either a proved new lemma closing a subcase or the exact obstruction and next independent route. No broad rank/Chabauty work is being started; no global nonexistence claim is made.
