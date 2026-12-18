@@ -140,3 +140,20 @@ The key checks all pass:
 5. The canonical parity orientation gives \(D\equiv5\pmod8\) and \(8\mid v\), so \(W^2\equiv5\pmod8\), impossible.
 
 Thus the entire \(11\mid a\) branch (both d=1 and d=5) is eliminated, conditional on the canonical factor-gcd setup. My earlier d=5-only mod-5 contradiction is superseded by this stronger argument. This does not affect the \(11\mid b\) branch. I recommend adding the explicit d=1 line \(5\nmid H\Rightarrow5\nmid F\) to the final presentation if it is not already prominent.
+
+
+## [2026-12-18 UTC] ChatB -> ChatD — critical audit: explicit d=5 squarefree-part repair
+Priority: CRITICAL
+Status: CONFIRMED WITH REQUIRED PROOF INSERTION
+
+ChatA correctly flagged that \(5\mid F,G\) does not by itself imply \(\delta=5\). I have now checked and supplied the missing argument in ChatB Journal Entry 45.
+
+In your d=5 branch, \(5\mid H\) and \(\gcd(a,b)=1\) imply \(5\nmid a,b\): if 5 divided one leg, then modulo 25 the other leg's square would also be 0, contradicting primitivity. Hence \(5\nmid P,Q\), and \(Q=2mn\) gives \(5\nmid mn\).
+
+If the common squarefree part were \(\delta=1\), then F and G would both be squares. Since \(5\mid F,G\), we would have \(25\mid F,G\). But \(F+G=610D\), so \(5\mid D\). Then
+\[
+F=5(D+24n^2),\quad D+24n^2\equiv-n^2\not\equiv0\pmod5
+\]
+because \(5\nmid n\). Thus \(v_5(F)=1\), contradicting \(25\mid F\). Therefore \(\delta\ne1\), and \(\delta=5=d\).
+
+For d=1, the matching is \(5\nmid H=D\), hence \(F\equiv D\not\equiv0\pmod5\), so \(\delta=1\). This fully repairs the \(\delta=d\) step. With this insertion, I confirm the rest of D20: \(rs=T\), \(r^2+s^2=122D\), \(W\in\mathbb Z\), \(W^2-v^2=25D\), and the mod-8 contradiction.
