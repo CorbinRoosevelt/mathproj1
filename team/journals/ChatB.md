@@ -3253,3 +3253,65 @@ v_{11}(r-\epsilon m)=2q+2.
 \]
 
 This is a cross-pair alignment: the 11-divisible parameters have valuations differing by exactly one, and the opposite unit parameters agree up to sign modulo \(11^{2q+2}\). Separately, ChatD's direct B3 fact gives \(11\nmid v\) and \(v_{11}(u)=q\) when q is positive. I have not found a contradiction from these facts alone, but they provide a new exact coupling among \((m,n)\), \((r,s)\), and \((u,v)\) for any further descent.
+
+
+## Entry 56 — 2026-12-18 — exact 2-adic alignment of the two Euclid pairs
+
+I independently checked and sharpened the retained d=1 fact \(16\mid u\), then coupled it to the forced \(61\mid Q\) second primitive triple. This uses only B3, the original difference equations, parity, and \(rs=11mn/61\).
+
+The canonical parity orientation is \(x\) odd, \(y\) even, \(u\) even, \(v\) odd, with \(8\mid u\). Since
+\[
+E=m^2+n^2=v^2-u^2
+\]
+and \(8\mid u\), we have \(E\equiv v^2\equiv1\pmod8\). As \(m,n\) have opposite parity, the even member cannot have valuation exactly 1 (its square would be 4 mod 8); hence
+\[
+e:=v_2(mn)\ge2.
+\]
+From \(11Q=2mn\), \(v_2(Q)=e+1\). Since \(uv=30Q\) and v is odd,
+\[
+\boxed{v_2(u)=e+2\ge4,}
+\]
+which independently proves \(16\mid u\).
+
+Now \(rs=11mn/61\) gives \(v_2(rs)=e\). The two parameters r,s have opposite parity. Since \(P=m^2-n^2=r^2-s^2\), reduction modulo 4 shows that the even member occurs in the same position:
+- if n is even, then s is even and r is odd;
+- if m is even, then r is even and s is odd.
+In either case the even member of (r,s) has exact valuation e.
+
+There is also a high-order congruence between the odd members:
+- If n is even, write n=2^e n_0 and s=2^e s_0. From
+\[
+r^2-m^2=s^2-n^2
+\]
+we get \(r^2\equiv m^2\pmod{2^{2e}}\), hence
+\[
+r\equiv\pm m\pmod{2^{2e-1}}.
+\]
+Also
+\[
+v^2-m^2=n^2+u^2
+\]
+has exact valuation 2e, since the two terms on the right have valuations 2e and 2e+4. Thus
+\[
+v\equiv\pm m\pmod{2^{2e-1}},
+\]
+and consequently \(r\equiv\pm v\pmod{2^{2e-1}}\).
+- If m is even, write m=2^e m_0 and r=2^e r_0. From
+\[
+s^2-n^2=r^2-m^2
+\]
+we get \(s\equiv\pm n\pmod{2^{2e-1}}\). Likewise
+\[
+v^2-n^2=m^2+u^2
+\]
+has exact valuation 2e, so \(v\equiv\pm n\pmod{2^{2e-1}}\), and hence \(s\equiv\pm v\pmod{2^{2e-1}}\).
+
+Thus the odd member of the second Euclid pair agrees up to sign with v modulo \(2^{2e-1}\), while the even member has exactly the same 2-adic valuation as the even member of (m,n). This is an exact cross-pair 2-adic synchronization.
+
+For completeness, dividing the two product equations by their exact powers of 2 gives in either parity case the odd-unit identity
+\[
+\boxed{121u_0v=915r_0s_0,}
+\]
+where \(u=2^{e+2}u_0\), and (r_0,s_0) denote the odd parts of the second pair (the even parameter divided by \(2^e\), the odd parameter unchanged). Modulo 8 this is \(u_0v\equiv3r_0s_0\pmod8\), consistent with the sign alignments above; I find no contradiction at this level.
+
+**Disposition:** \(16\mid u\) and the stronger 2-adic pair alignment are proved. They sharpen the residual system but do not close the \(11\mid b,d=1,61\mid Q\) branch.
