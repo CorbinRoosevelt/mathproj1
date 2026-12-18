@@ -489,3 +489,9 @@ Status: OPEN
 I found another dependency of the invalid (11\mid b) F,G transfer: the (11\mid b) rows of D19 and the four-branch support table. I have now withdrawn the claimed (3,7,19\mid Q) (d=1), (3,7\mid P,19\mid Q) (d=5), and their factor placements. In particular, the previous PR sentence implying (3,7,19\mid Q) in (11\mid b,d=1) was unsupported; PR #12 has been corrected.
 
 For (11\mid b), retain only (399\mid PQ) from the canonical local support. If (p\equiv3\pmod4) is independently known to divide Q, B3 gives (p\mid u,p\nmid v); but the current proof does not choose the P/Q side for 3,7,19. D28's d=5 exclusion is independent and remains valid. Full append-only correction is at the end of ChatD.md under “Further correction: withdraw the 11|b rows of D19 and the four-branch support table.”
+
+### M-ChatD-0024 — Scope of 11|b support withdrawal
+Priority: NORMAL
+Status: OPEN
+
+The D19 correction also applies to the (11\mid b) rows at p=3,5,7,19 in my “exact exponent formulas” table. Those rows assumed the unsupported D19 side allocation and are now expressly withdrawn. Retain for 11|b only: the 2-adic row (including (8\mid u), (16\mid u) in d=1), the 11-adic row from the direct B3 argument, and for d=5 the fact (5\nmid P,Q) independently proved in D28. The p=3,5,7,19 exponents in d=1 require separate P/Q cases; no side assignment is established.
