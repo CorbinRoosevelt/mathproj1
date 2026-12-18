@@ -1168,3 +1168,17 @@ The two real-quadratic twist parameters are themselves related by a rational fac
 \frac{c_1}{c_0}=-\frac{61}{11}.
 \]
 Hence \(E_{1,F_0}\) is the quadratic twist of \(E_{0,F_0}\) by \(-61/11\), and \(E_{1,F_0}^{(-1)}\) is the twist of \(E_{0,F_0}\) by \(61/11\). This is another structural simplification for later rank comparisons; no ranks have been computed.
+
+
+### All rational boundary points of the tangent-cover equation
+The only possible rational points of \(C\) where the tangent-cover function \(\ell_{21}\ell_{34}\) vanishes can be classified exactly.
+
+- If \(\ell_{21}=0\), the image on \(Q_{21}\) is the tangent point \(R_{21}=(0:-11:61)\). The defining equations force \(a=0\), \(M:N=-11:61\), \(H=\pm b\). In the chart \(b=1\), these are exactly the four points with \((M,N)=(11,-61)\) or \((-11,61)\) and \(H=\pm1\). Their normalization fibers were computed above and are all non-rational (squareclasses \(\pm3842\)).
+- If \(\ell_{34}=0\), then \((a:b:H)=(3:4:5)\). The other two coordinates would have to satisfy
+\[
+M^2=3721\cdot9+121\cdot16=35425=25\cdot1417,\qquad
+N^2=121\cdot9+3721\cdot16=60625=625\cdot97.
+\]
+Neither is a rational square, so there is no \(C(\mathbb Q)\)-point on \(\ell_{34}=0\).
+
+Therefore every rational point of \(C\) where the tangent-cover equation has a zero on its right-hand side is among the four \(\ell_{21}=0\) points already resolved. The tangent-cover normalization boundary is completely handled on \(C(\mathbb Q)\); for all other rational points the ordinary squareclass test \(w_D^2=\ell_{21}\ell_{34}/\gamma_D\) is valid.
