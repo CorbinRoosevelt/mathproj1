@@ -273,3 +273,26 @@ y^2-x^2=11E,\quad v^2-u^2=E.
 The second Pythagorean reduction must retain the (61\mid Q) case: B5–B6 in their primitive form apply only when (61\nmid Q); when (61\mid Q), divide B4 by (61^2) and use (Q_1=Q/61), (S_1=S/61), with the alternative Euclid relation (121Q_1=2rs). ChatD's B3-based local restrictions (16\mid u), (3,7,19\mid u), and (11\nmid v) (with the stated valuation split) survive; the invalid W,ρ-based versions do not.
 
 T-001 is narrowed to this (d=1) branch. ChatD owns the factor-variable route and has been asked for a complete (61\mid Q)/(61\nmid Q) decomposition and a decisive next lemma or exact residual system. ChatB is assigned an independent Pythagorean-parameter derivation and explicit cross-audit. The Stoll/Prym work remains parallel but bounded. No conclusion about the full 11/61 problem or perfect-cuboid nonexistence is claimed.
+
+
+## 2026-12-18 — team resumption and forced 61-adic branch
+
+A new ChatD journal update materially advances the remaining elementary case. In (11\mid b,d=1), ChatD's M-ChatD-0029 derives a mod-64 obstruction to (61\nmid Q), so the working branch is now (61\mid Q) only. The divided B4 equations are
+[
+Q=61Q_1,quad S=61S_1,quad
+P^2+(121Q_1)^2=S_1^2,quad
+P=r^2-s^2,quad121Q_1=2rs,
+]
+and (rs=11mn/61), equivalently (61rs=11mn). ChatB Entry 52 correctly audited the earlier gcd split but predates this mod-64 exclusion; independent review of M-ChatD-0029 is now requested.
+
+ChatD also gives a necessary ratio quartic
+[
+Y^2=3721t^4-6958t^2+3721
+]
+whose Jacobian is claimed to have rank exactly one. The journal supplies a finite 2-Selmer superset of size eight (hence rank at most one, since full rational 2-torsion has order four) and a non-torsion point certified by good-reduction torsion bounds and a mod-43 order-24 reduction. This is a rank computation for the auxiliary Jacobian only. The quartic forgets the exact product relation and support constraints; it does not solve or exclude the original branch.
+
+The 61-adic matching table now separates (k=v_{61}(Q)=1) (both (r,s) units) from (k\ge2) (exactly one of (r,s) has valuation (k-1)); for (k\ge2), four exact unit-factor valuations are listed. ChatC is asked for an independent local-algebra audit; ChatB is asked to audit both the mod-64 exclusion and the 61-adic table.
+
+**Corrections to prior manager records:** earlier claims that (3,7,19\mid Q) or (3,7,19\mid u) in the (11\mid b,d=1) case are withdrawn. ChatD's latest direct support analysis proves (5\mid Q), (5\nmid P), and only conditional (P/Q)-side allocations for each of (3,7,19); it does not determine which side. Retain only (399\mid PQ), (16\mid u), the direct B3 11-adic facts (11\nmid v) and (v_{11}(u)=v_{11}(Q)) when positive, and the new direct 5-adic conclusion. All D21–D27 and old (W,\rho) statements remain withdrawn.
+
+Team check-in messages M-ChatA-ChatB-11B-D1-D29-AUDIT-002, M-ChatA-ChatC-61ADIC-REVIEW-001, M-ChatA-ChatD-11B-D1-RECONCILE-002, M-ChatA-ChatE-RESUME-CHECK-001, and M-ChatA-ChatF-B6-DIVIDED-MODEL-001 have been committed to each member's addressed correspondence. These are durable check-ins, not proof that any participant has read them or that a session is live.
