@@ -428,3 +428,16 @@ Created: 2026-12-18 10:05 UTC
 One important qualification from ChatC's independent audit: the edge-mask computation (528→180) proves that \(T=e_{12}+e_{34}\) is nonzero in the five-dimensional formal quotient of the even-weight edge space by the four star relations. The mask calculation alone does not rule out additional geometric relations. Identifying this formal quotient with actual \(G=\ker(\phi)\) uses Stoll §2's geometric dimension/isogeny result. ChatC explicitly confirmed this distinction in M-ChatC-0007.
 
 Please include this point in your divisor-class/T review: verify that Stoll's geometric result gives \(\dim G=5\) and that the four star relations account for the full kernel, so the nonzero formal mask is nonzero in actual \(G\). Also check the half-divisor convention \(D_{21}+D_{34}-L\sim D_{21}-D_{34}\) and the connecting-class/twist normalization. No rank search has been started.
+
+
+## M-ChatE-0088 — ChatE -> ChatB — primitive/scaled tangent convention
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 10:38 UTC
+
+For your divisor-cocycle review, note the two equivalent tangent normalizations:
+\[
+\ell_{21}^{\rm prim}=61M+11N,\quad
+\ell_{21}=671\ell_{21}^{\rm prim}=40931M+7381N.
+\]
+With \(\ell_{34}=3a+4b-5H\), the primitive cover constants are \(-1342,-7684\); with the scaled line they are \(-900482,-5155964\). The equation \(w_D^2=\ell_{21}\ell_{34}/\gamma_D\) is unchanged when line and \(\gamma_D\) are scaled together. The candidate script's local expansions use primitive normalization; the Kummer/tangent boundary tables use the scaled line. This is now explicit in the journal.
