@@ -308,7 +308,7 @@ so the primes \(7,13,19,23,29,31,37\) are all good. Direct counts give
 \#E_3(\mathbb F_{23}),\#E_3(\mathbb F_{29}),\#E_3(\mathbb F_{31}),\#E_3(\mathbb F_{37}))
 =(12,16,24,24,36,28,44).
 \]
-For every prime \(\ell\), two listed primes different from \(\ell\) can be chosen with group-order gcd 4 (for example, for \(\ell=7\) use 13 and 31; for \(\ell=13\) use 7 and 31; for \(\ell=19\) use 7 and 29; for \(\ell=23\) use 7 and 13? instead use 7 and 31; for \(\ell=29,31,37\) use 7 and 19; for other \(\ell\) use 7 and 13). Thus \(E_3(\mathbb Q)_{\rm tors}\) has order dividing 4. Since \(P\) and \(2P\) both have nonzero \(y\)-coordinate, \(P\) is non-torsion and
+For every prime \(\ell\), two listed primes different from \(\ell\) can be chosen with group-order gcd 4 (for example, for \(\ell=7\) use 13 and 31; for \(\ell=13\) use 7 and 31; for \(\ell=19,23,29\) use 7 and 31; for \(\ell=31\) use 13 and 29; for \(\ell=37\) or any other prime use 7 and 13). Thus \(E_3(\mathbb Q)_{\rm tors}\) has order dividing 4. Since \(P\) and \(2P\) both have nonzero \(y\)-coordinate, \(P\) is non-torsion and
 \[
 \operatorname{rank}E_3(\mathbb Q)\ge1.
 \]
