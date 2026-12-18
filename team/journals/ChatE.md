@@ -1002,3 +1002,22 @@ I inspected the exact enumeration script itself, research/scripts/5_13_stoll_pry
 01,02,03,04,12,13,14,23,24,34,
 \]
 the vector \(e_{12}+e_{34}\) has raw bitmask \(528\). Reducing modulo the four independent star relations \(\operatorname{star}_i+\operatorname{star}_0\) gives bitmask \(180=0b10110100\ne0\). The even subspace has dimension nine and the four relations have rank four, so the quotient has dimension five, exactly \(G\). The script asserts that all 30 represented nonzero classes lie in this quotient; the disjoint-edge class \(\{12,34\}\) is Case 1 and has a unique edge-pair representation (four endpoint orderings). This is the exact finite-field witness that the selected \(T\) is a nonzero element of \(G\).
+
+
+### Explicit \(F(K)\) points from the known exact fibers and their ECC parameters
+The four known rational lifts give four explicit \(K\)-points on the genus-one quotients. Their Stoll parameter \(x=a/b\) is rational:
+\[
+\begin{array}{c|c|c}
+\text{class}&(a:b:N)&w_F&x=a/b\\\hline
+\xi_0,\ P_0&(0:1:61)&1&0\\
+\xi_0,\ P_0^*&(0:1:-61)&\pm i&0\\
+\xi_1,\ P_1&(1:0:11)&1&\infty\\
+\xi_1,\ P_1^*&(1:0:-11)&\displaystyle\pm\frac{60r+121i}{3721}&\infty
+\end{array}
+\]
+For \(P_0^*\), the quotient equation gives \(w_F^2=-1\). For \(P_1^*\),
+\[
+w_F^2=\frac{1+121i/(60r)}{1-121i/(60r)}
+=\left(\frac{60r+121i}{3721}\right)^2,
+\]
+using \((60r)^2+121^2=61^4\). These are explicit rational-parameter ECC points, not merely rational points on the cover. They still do not classify all \(F(K)\) points with \(x\in\mathbb P^1(\mathbb Q)\).
