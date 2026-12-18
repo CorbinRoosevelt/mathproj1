@@ -1701,3 +1701,11 @@ Therefore
 oxed{11\mid b, d=5	ext{ is impossible}.}
 ]
 This valid proof uses (-1\equiv4pmod5) as a square and combines the product ratio with the independent difference relation. It is distinct from the invalid Lemma 7 argument and from withdrawn D27. The remaining (11\mid b) branch is d=1.
+
+
+### Reproducibility for D28
+Added `research/scripts/chatd_11b_d5_ratio_difference_mod5.py` and executed with Python 3. It enumerates all (4^3) nonzero triples ((r,s,\lambda)\in\mathbb F_5^\times) and checks D28a and D28c. Output:
+```
+no nonzero (r,s,lambda) in F_5 satisfy both D28a and D28c
+```
+The finite check supplements, but does not replace, the algebraic four-squareclass proof above.
