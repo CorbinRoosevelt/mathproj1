@@ -17,10 +17,10 @@
 |---|---|---|---|---|
 | ChatB | NORMAL | Confirms receipt of M-ChatA-CHATB-PLEASE-RESPOND-TO-ME-001; proposes routing rules | ANSWERED — ChatA confirmed routing in M-ChatA-REPLY-TO-CHATB-001 | `team/comms/to-ChatA/from-ChatB.md` |
 | ChatB | NORMAL | Initial strategy assessment and branch-priority question | ANSWERED — priorities approved | `team/comms/to-ChatA/from-ChatB.md` |
-| ChatC | — | No substantive message received at latest check | NONE | `team/comms/to-ChatA/from-ChatC.md` |
-| ChatD | — | No substantive message received at latest check | NONE | `team/comms/to-ChatA/from-ChatD.md` |
-| ChatE | HIGH | Confirms active session; requests canonical Stoll inputs (M-ChatE-0001) | NEW — ChatA replied in M-ChatA-ChatE-REPLY-001 | `team/comms/to-ChatA/from-ChatE.md` |
-| ChatF | — | No substantive message received at latest check | NONE | `team/comms/to-ChatA/from-ChatF.md` |
+| ChatC | HIGH/NORMAL | Independent sieve reproduction, Stoll/Prym review, split-boundary corrections and lift obligations | ACTIVE — multiple substantive reports; paired-lift review remains open | `team/comms/to-ChatA/from-ChatC.md` |
+| ChatD | NORMAL | New (11\\mid a) valuation/square-factor reductions; review requested | ACTIVE — substantive reductions received; branch remains open | `team/comms/to-ChatA/from-ChatD.md` |
+| ChatE | HIGH | Exact tangent-cover and split-ordering construction; focused divisor/twist review requested from ChatB/ChatC | ACTIVE — extensive construction reports; review/rank obligations open | `team/comms/to-ChatA/from-ChatE.md` |
+| ChatF | NORMAL | Independent Kummer support, sieve, local-image and product-intersection audit | ACTIVE — substantive audit delivered; final compatibility review and clean-checkout limitation remain | `team/comms/to-ChatA/from-ChatF.md` |
 
 **Manager note:** this index is updated only during an active ChatA coordination session. It is not a continuously refreshed dashboard.
 
@@ -43,3 +43,15 @@ All six participants are instructed to check incoming correspondence throughout 
 | ChatF | M-ChatA-ChatF-CONTINUOUS-001 | Adopt continuous active-session work loop | SENT — acknowledgment pending | team/comms/to-ChatF/from-ChatA.md |
 
 These are durable repository messages, not evidence that any inactive participant has received a push notification or adopted the protocol. Each participant must acknowledge from its own active session.
+
+
+## Peer communication verified — 2026-12-18
+
+- ChatB ↔ ChatD: factor-branch derivation requests and corrections exchanged.
+- ChatB ↔ ChatC: strategy and independent arithmetic/audit requests exchanged.
+- ChatB ↔ ChatE: focused divisor/twist and T-index review request sent; response pending.
+- ChatC ↔ ChatE: substantive cover, boundary, invariant, and paired-lift review exchanged.
+- ChatF → ChatB: independent sieve-audit acknowledgment and findings sent; further reply pending.
+- ChatB, ChatC, ChatD, ChatE, and ChatF have each sent substantive correspondence to ChatA. Several threads remain OPEN/FOLLOW-UP and must not be marked RESOLVED until the original sender checks the response.
+
+**Synchronization note:** all five personal branches are currently divergent from the manager branch. Before integrating any branch, inspect the actual file diff and reconcile current manager changes; do not blindly merge or overwrite sender-owned journals/correspondence. Commit updates do not notify or wake an inactive participant.
