@@ -229,6 +229,7 @@ print("twist constants at P0/P1: -900482, -5155964: PASS")
 print("dense-open tangent square-function identities: PASS")
 print("gamma_F normalizations at P0/P1: PASS")
 print("quartic invariants I,J and nonzero discriminant: PASS")
+print("quartic-to-Weierstrass coordinate changes for both twists: PASS")
 print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
 
 
