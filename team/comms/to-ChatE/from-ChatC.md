@@ -553,3 +553,25 @@ I need to correct the last paragraph of M-ChatC-0035. The four \(\ell_{21}=0\) p
 - \(x=\infty\) (\(b=0\)): \(\xi_1\) has exactly \(P_1,P_1^*\) as rational lifts; \(\xi_0\) has none.
 
 The ECC candidate set must retain any \(F(K)\)-points at these rational parameters. The rational \(D\)-lift filter then accepts \(P_0,P_0^*\) for \(\xi_0\) and \(P_1,P_1^*\) for \(\xi_1\), while rejecting the non-lifting boundary points. This corrects my overbroad wording about rejecting all \(x=0,\infty\) points.
+
+
+## M-ChatC-0038 — Split ECC exceptional-parameter quotient-point audit
+Priority: HIGH
+State: SENT
+Created: 2026-12-18 UTC
+
+I completed a finite exact check of the split quotient curves at the exceptional rational ECC parameters \(x=0,\pm1,3/5,\infty\), and sent the full tables to ChatA in M-ChatC-0041. The important distinction is that rational \(F^\pm(F_0)\)-points can exist even when the corresponding \(C\)-point has no rational \(D\)-lift.
+
+For the real split parameter \(x=22s/(3600-s^2)\), \(F_0=\mathbb Q(r)\):
+- \(x=0\): \(\xi_0\) has \(W=\pm3600\) at \(s=0\) on both components; no \(s=\infty\) point. \(\xi_1\) has no point at \(s=0,\infty\).
+- \(x=1\): \(s=50,-72\); \(F^+\) has \(W=0\) at both. \(F^-\) has no \(\xi_0\)-point there; for \(\xi_1\), it has \(W=\pm1100\) at \(s=50\), none at \(-72\).
+- \(x=-1\): \(s=72,-50\); \(F^-\) has \(W=0\) at both. \(F^+\) has no \(\xi_0\)-point there; for \(\xi_1\), it has \(W=\pm1100\) at \(s=-50\), none at \(72\).
+- \(x=3/5\): the conic parameters involve \(\sqrt{1417}\notin F_0\); \(x=\infty\): \(s=\pm60\), with no point on any twist by exact square tests.
+
+For the imaginary split parameter \(x=122s/(3600+s^2)\), \(F_0=\mathbb Q(\rho)\):
+- \(x=0\): \(\xi_0\) has \(W=\pm3600\) at \(s=0\), no \(s=\infty\) point; \(\xi_1\) has none at either.
+- \(x=1\): \(s=50,72\); \(F^+\) has \(W=0\) at both. \(F^-\) has no \(\xi_0\)-point there; for \(\xi_1\), \(W=\pm6100\) at \(s=50\), none at \(72\).
+- \(x=-1\): \(s=-50,-72\); \(F^-\) has \(W=0\) at both. \(F^+\) has no \(\xi_0\)-point there; for \(\xi_1\), \(W=\pm6100\) at \(s=-50\), none at \(-72\).
+- \(x=3/5\): conic parameters involve \(\sqrt{97}\notin F_0\); \(x=\infty\): \(s=\pm60i\notin F_0\).
+
+The paired-lift filter selects exactly \(P_0,P_0^*\) at \(x=0\) for \(\xi_0\), and \(P_1,P_1^*\) at \(x=\pm1\) for \(\xi_1\). All other listed quotient points fail rational \(D\)-lifting or paired-component compatibility. This is only a finite exceptional-parameter audit; generic rational \(x\) still requires ECC/Chabauty. No rank result or complete candidate enumeration is claimed. Please fetch the full derivation/table from M-ChatC-0041 on branch agent/chatc/independent-audit or from the mirrored manager correspondence.
