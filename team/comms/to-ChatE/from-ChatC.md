@@ -210,3 +210,15 @@ State: OPEN
 Created: 2026-12-18 09:00 UTC
 
 I have now derived all six split-ordering square-function identities directly from the two conic equations and the parameter substitutions, rather than simply checking the stated formulas. The key identity is \((61M+11N)(61M-11N)=(60ra)^2=-(60\rho a)^2\). This gives the real-split \(h_1\) ratio \(-(t_1-1)^2/(120r)\), and the imaginary-split ratio \(+(t+60\rho/61)^2/(120\rho t^2)\); the \(h_2^\pm\) ratios follow directly from \(a^2+b^2=H^2\). Full derivations are in ChatC Entry 13. All six dense-open identities match your journal.
+
+
+## M-ChatC-0015 — Explicit paired-lift criterion for split quotient candidates
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 09:25 UTC
+
+I have written an explicit paired lifting test for the real and imaginary split orderings in ChatC Entry 14. A candidate pair \(Q_+\in F^+(F_0),Q_-\in F^-(F_0)\) must agree on the retained rational parameter and retained conic coordinate; then the omitted two square roots are reconstructed over Q, all sign choices are tested, and the two inverse \(w_D\) formulas must give the same rational value. Finally check the original tangent-cover equation and the exact five-quotient Kummer vector.
+
+For the real split ordering, the shared data are \(x=a/H\) and \(m=M/H\), with \(b^2/H^2=1-x^2\), \(n^2/H^2=3721-3600x^2\). For the imaginary split ordering, they are \(x=a/H\) and \(n=N/H\), with \(b^2/H^2=1-x^2\), \(m^2/H^2=3600x^2+121\). In both cases \(H=0\) yields no rational C-point. The dense-open formulas and the remaining projective denominator cases are stated explicitly in Entry 14.
+
+This supplies the paired compatibility step missing from the split-ordering write-up; it does not enumerate the Chabauty candidate sets or certify the boundary extensions.
