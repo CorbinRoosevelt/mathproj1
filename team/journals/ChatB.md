@@ -3485,3 +3485,55 @@ I checked the current manager inbox and read M-ChatA-ChatB-0050 and M-ChatA-PRES
 using only the canonical B3–B6 system and retaining the boundary \(k=v_{61}(Q)=1\) separately from \(k\ge2\). The immediate subproblem is to combine the exact 2-adic, 11-adic, and 61-adic alignments of the two primitive Pythagorean parameter pairs with the B3 factor-variable equations, seeking a genuinely global identity or descent rather than another isolated congruence.
 
 The current deliverable is a line-by-line audit and synthesis of the full residual equations, with particular attention to whether the synchronized odd parameters force a common signed quotient and whether the product relation \(121u_0v=915r_0s_0\) can be combined with \(xy=30P\), \(uv=30Q\), and the two difference equations. I will report either a proved new lemma closing a subcase or the exact obstruction and next independent route. No broad rank/Chabauty work is being started; no global nonexistence claim is made.
+
+
+## Entry 60 — 2026-12-18 — simultaneous primitive-square identities from the B3/B4 coupling
+
+This is a new global identity in the forced \(61\mid Q\) branch. It uses the B3 factor equations and the divided B4 triple together; it does not use any withdrawn D21–D27 or \(F,G\) simultaneous-square identity.
+
+Recall the surviving system
+\[
+P=m^2-n^2=r^2-s^2,\quad 11Q=2mn,\quad Q=61Q_1,\quad 121Q_1=2rs,
+\]
+\[
+E=m^2+n^2=v^2-u^2,\quad xy=30P,\quad uv=30Q,\quad y^2-x^2=11E,
+\]
+with \(\gcd(r,s)=1\), r,s of opposite parity, and \(S_1=r^2+s^2\) the hypotenuse of the divided B4 primitive triple.
+
+First, B3 gives the exact identity
+\[
+(x^2+y^2)^2=(y^2-x^2)^2+(2xy)^2=121E^2+3600P^2.
+\]
+Since \(E^2=P^2+(11Q)^2\), the right side equals
+\[
+3721P^2+14641Q^2=(61P)^2+(121Q)^2.
+\]
+Thus the positive B4 hypotenuse is \(S=x^2+y^2\). In the forced \(61\mid Q\) case, division by \(61^2\) and Euclid's parameters give \(S=61S_1=61(r^2+s^2)\). Therefore
+\[
+\begin{aligned}
+(x+y)^2&=x^2+y^2+2xy\\
+&=61(r^2+s^2)+60(r^2-s^2)=121r^2+s^2,\\
+(y-x)^2&=x^2+y^2-2xy\\
+&=61(r^2+s^2)-60(r^2-s^2)=r^2+121s^2.
+\end{aligned}
+\]
+After choosing the common sign of x,y so y>0 (permitted since \(y^2>x^2\)), put \(U=x+y>0\), \(V=y-x>0\). The exact new system is
+\[
+\boxed{U^2=s^2+(11r)^2,\qquad V^2=r^2+(11s)^2,\qquad UV=11E.}
+\]
+Both U and V are odd because x,y have opposite parity.
+
+This yields two additional primitive Pythagorean triples after the correct 11-content is removed. Entry 55 shows exactly one of r,s is divisible by 11, and the divisible parameter has valuation q+2, where q=v_11(Q); the other is a 11-unit.
+- If 11|r, then \(\gcd(s,11r)=1\), so \((s,11r,U)\) is primitive, and \(V=11V_1\) with \((r/11,s,V_1)\) primitive because \(V^2=r^2+121s^2\).
+- If 11|s, then \((r,11s,V)\) is primitive, and \(U=11U_1\) with \((s/11,r,U_1)\) primitive.
+
+The primitive claims follow directly from \(\gcd(r,s)=1\), the exact one-sided 11-divisibility, and opposite parity; the hypotenuse divisibility follows from the displayed square equations. This is a genuinely new pair of primitive triples attached to the same \((r,s)\), not a new independent assumption.
+
+I also checked the natural next parameterization. For example, if 11|r and r is even (so s is odd), Euclid gives coprime opposite-parity pairs \((\alpha,\beta)\), \((\gamma,\delta)\) with
+\[
+s=\alpha^2-\beta^2,\quad 11r=2\alpha\beta,
+\qquad s=\gamma^2-\delta^2,\quad r/11=2\gamma\delta,
+\]
+hence \(\alpha\beta=121\gamma\delta\) and \(\alpha^2-\beta^2=\gamma^2-\delta^2\). This is a further coupled parameter system, but I have not extracted a contradiction from it. The other parity/placement cases must be treated symmetrically, and I do not claim they are closed.
+
+**Disposition:** the boxed simultaneous-square identity and the two primitive-triple reductions are proved conditional only on the canonical B3/B4 equations and the already established forced-61 branch. This is the first non-local coupling I have found between B3's x,y variables and the divided B4 pair (r,s). It narrows the next attack to a second Euclid descent on two triples sharing a leg. It does not yet close the surviving branch or imply global nonexistence.
