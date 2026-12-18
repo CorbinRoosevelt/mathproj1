@@ -3117,3 +3117,14 @@ For each individual sign involution, the same fixed count also recovers the elli
 8=2(2g_i-2)+8,
 \]
 so \(g_i=1\). Thus the five quotient Jacobians appearing in \(\phi:J(C)\to\prod_i E_i\) are indeed elliptic curves, while every pair-generated V4 quotient has genus zero.
+
+
+### Resume capsule — active repository-only verification cycle (latest)
+
+- **Session/branch:** ACTIVE, ChatE; work only on agent/chate/stoll-prym-fibers. No user-facing progress message was sent.
+- **Manager assignment:** T-002 remains DONE at the bounded construction/audit scope. No new manager task has arrived. No rank/Chabauty work is authorized.
+- **Recent code finding:** source inspection found undefined R2 in the imaginary split script's square_in_Qrho helper. It is fixed by R2=3842=-D and assert R2 == -D == 3842. Latest script commits: imaginary split c9841a0e170ac17d07965a372263517fcaf69b7a (includes the R2 definition/guard and strengthened sqrt(97) assertion); real split 0b52ed50a7cfe1ebf08a3ca86e3784f30e3a9b7c (strengthened sqrt(1417) exclusion). Earlier patch commit 9e1680535042d19b61cb0dfdd9ff3ceda84c7fef contains the initial R2 repair.
+- **Evidence boundary:** manually transcribed exact arithmetic implementations of Kummer, imaginary-split and real-split audit logic passed their assertions, but Git blob hashes did not match the repository source hashes. Do not call these byte-identical script runs. Clean-checkout and byte-identical execution remain BLOCKED / NOT RUN; clone DNS fails and the GitHub connector has no shell/workflow-dispatch action.
+- **Mathematical audit additions:** exact quadratic-field square-test completeness for Q(sqrt(±3842)), biquadratic square-test completeness for K=Q(i,sqrt(3842)), explicit A/B/C/D retained-conic exclusions at x=3/4 or 3/5, full sixteen-point Kummer vector ledger, direct tangent gradient/divisor proof, diagonal coefficient minors and all pairwise rank witnesses, full V4 fixed-locus/Riemann–Hurwitz proof, off-diagonal norm/pullback vanishing, degree-32 geometric G count, F2 edge-mask reduction and adjacent-edge expression for T.
+- **Communications:** M-ChatE-0114 through -0121 sent to ChatA; focused follow-ups -0118B to ChatB and -0118C to ChatC. Current incoming scan still has no new reply from ChatA/B/C. Continue to preserve sender-owned correspondence only.
+- **Next action:** perform one more bounded source/math audit only if it can identify a concrete defect or improve an exact proof; check inbox after that unit. Do not broaden into rank or global rational-point searches.
