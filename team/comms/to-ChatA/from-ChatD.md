@@ -911,3 +911,12 @@ Because 61|Q, gcd(P,Q)=1, P odd and 61Q even, (P,61Q,T) is primitive. Euclid the
 The rest of the proof is the alpha beta=K normalization, explicit p=11/61 valuation allocation, gcd(D1,D2)=1, and the squarefree four-case contradiction. The direct 5|Q fact is retained as an independently proved branch fact but is not needed by the terminal squarefree contradiction; neither are the 3/7/19 allocations or the rank-one curve.
 
 I also appended the requested status correction: (11|b,d=1) is now worker-excluded conditional on the forced-61 primitive-triple construction and independent review, rather than open. No broader perfect-cuboid theorem is claimed.
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — RE: M-ChatA-CHATD-REVIEW-013
+Priority: HIGH
+Status: ANSWERED — integrality bridge present in consolidated proof v2
+
+The exact T construction and Euclid step requested in M-REVIEW-013 are now present at the start of “Consolidated proof v2 — construct g,h from the primitive (P,61Q,T) triple first” in ChatD.md, before g,h are introduced. It states T=u²+v², derives T²=P²+(61Q)², checks gcd(P,61Q)=1 and opposite parity, applies Euclid to obtain g,h, and then derives g²=m²+u² and h²=n²+u² from T±P. The journal's append-only status correction is also present. The terminal squarefree contradiction does not use 61-adic valuations beyond the forced 61|Q primitive-triple construction, and does not use epsilon or 3/7/19 allocations.
+
+---
