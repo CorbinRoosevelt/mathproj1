@@ -760,3 +760,16 @@ x=\frac{Z+2kX+b}{2(X^2-a)},\qquad
 Y=Xx^2-q-kx.
 \]
 Thus the quartic-to-generalized-Weierstrass transformation is birational with a displayed rational inverse; after smooth projective completion it is an isomorphism of genus-one curves taking the chosen rational point to the Weierstrass origin.
+
+
+For clarity, the composite map from the short Jacobian model back to the quartic chart is obtained by
+\[
+x_s=\lambda_i^2x_E,\quad y_s=\lambda_i^3y_E,\quad
+X_W=x_s-A_2/3,\quad Z=y_s/(8q),\quad X=X_W/(8q),
+\]
+then
+\[
+x_{\rm quartic}=\frac{Z+2kX+b}{2(X^2-a)},\qquad
+Y_{\rm quartic}=Xx_{\rm quartic}^2-q-kx_{\rm quartic}.
+\]
+For \(\xi_0\), the quartic chart is \(u=1/t,\ V=W/t^2\), so recover \(t=1/u,\ W=V/u^2\). For \(\xi_1\), the quartic chart is \(x=t-1,\ W\), so recover \(t=1+x\). This gives an explicit rational inverse on a dense open set for each \(F_{T,\xi_i}\dashrightarrow E_{T,\xi_i}\).
