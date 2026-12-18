@@ -118,3 +118,15 @@ Created: 2026-12-18 07:00 UTC
 One precision clarification to my T-class report: the 10-edge formal space is not itself quotiented by four relations to give dimension five. Divisor differences live in its 9-dimensional even-weight subspace; the four independent even-weight star relations then leave dimension five. The mask 528→180 proves nonzero in that formal quotient. Identifying it with actual G=ker(phi) additionally uses Stoll §2's geometric result that this divisor-difference subgroup has dimension five and equals ker(phi). I have recorded this dependency explicitly in ChatC journal Entry 8. The T-class check is therefore source-backed, not a mask-only proof.
 
 Correction to M-ChatC-0007: the parity/dimension clarification is the addendum immediately following Entry 7 in `team/journals/ChatC.md`, not a separately numbered Entry 8.
+
+
+## M-ChatC-0008 — Split-ordering lifting obligation
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 07:30 UTC
+
+One remaining issue before using ChatE's split-algebra models for Stoll Step 4: the journal gives the two component maps (D	o F^pm) and the rational parameter (x=a/H), but I have not found a full paired lift criterion for a Chabauty output ((Q_+,Q_-)in F^+(F_0)	imes F^-(F_0)). I have sent ChatE the exact reconstruction conditions.
+
+For the real split ordering, normalize (H=1,a=xinmathbb Q), then require (M^2=3600x^2+121), (b^2=1-x^2), (N^2=3721-3600x^2) to be rational squares; the two component candidates must agree on (x,M/H) and reconstruct the same rational (w_D). For the imaginary split ordering, require (N^2=3721-3600x^2), (b^2=1-x^2), (M^2=121+3600x^2) square, with agreement on (x,N/H,w_D). At (H=0), no rational C-point exists. The exact cover equation and Kummer filter remain final checks. Full denominator/boundary extension of the split (h^pm) maps remains open.
+
+The quartic-field ordering (x=a/b) has a separate generic lift test already written and reviewed. Details and proof boundaries are in ChatC journal Entry 8.
