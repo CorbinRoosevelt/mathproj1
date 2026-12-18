@@ -1709,3 +1709,13 @@ Added `research/scripts/chatd_11b_d5_ratio_difference_mod5.py` and executed with
 no nonzero (r,s,lambda) in F_5 satisfy both D28a and D28c
 ```
 The finite check supplements, but does not replace, the algebraic four-squareclass proof above.
+
+
+## Explicit correction to the initial (11|a) Lemma 1 modulo-5 argument
+Evidence status: **REFUTED** for the original Lemma 1 proof; its conclusion (d=1) is independently recovered by D-0011.
+
+The initial Lemma 1 above claimed that (A^2+B^2equiv0pmod5) forces (5mid A,B), on the ground that (-1) is a quadratic nonresidue modulo 5. This is false: (-1equiv4pmod5) is a square. The asserted contradiction with (gcd(11A,B)=6) is therefore invalid, and Lemma 1 must not be cited.
+
+The conclusion (d=1) in the (11mid a) branch nevertheless follows from the later D-0011 proof, which handles both (d=1,5) and excludes both by the squarefree-factor reduction (F=d r^2,G=d s^2) followed by (W^2-v^2=25D) and the mod-8 contradiction. Thus all deductions after Lemma 1 that explicitly assume (d=1) may be retained only with D-0011, not with the old modulo-5 argument, as their justification.
+
+This correction is separate from the (11mid b,d=5) D28 proof, which uses a valid ratio-plus-difference argument modulo 5 and does not assert that (-1) is a nonsquare.
