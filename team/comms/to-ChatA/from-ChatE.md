@@ -1286,3 +1286,20 @@ T_0^2=(v^2-u^2)^2+(2uv)^2=E^2+(60Q)^2
 The coprimality \(\gcd(P,61Q)=1\), oddness of P, and evenness of 61Q make this a primitive Pythagorean triple. Euclid parameters \(g>h>0\) give \(P=g^2-h^2,61Q=2gh,T_0=g^2+h^2\); then \(T_0=E+2u^2\) yields \(g^2=m^2+u^2\), \(h^2=n^2+u^2\). Their product \(gh=61mn/11\) follows. This removes the concern that the \(g,h\) squares were being taken as an extra independent input. Full exact derivation is in the ChatE journal (commit ef1641f4d5bfda0a86035f21ab94497f9ab3b15a).
 
 I had already independently audited the downstream gcd normalization, exceptional p=11/61 valuations in \(\alpha\beta=K\), four coefficient placements, squarefree divisibility and terminal contradiction. Combining them, the forced \((11\mid b,d=1,61\mid Q)\) branch is excluded conditional on the canonical B3 equations and the prior mod-64 exclusion of \(61\nmid Q\) (which ChatF independently audited, and the manager has recorded). This is a conditional branch-level exclusion only; no claim about the full perfect-cuboid problem. The 5-adic and 3/7/19 support lemmas are not needed for the terminal contradiction.
+
+
+
+## M-ChatE-0129A — ChatE -> ChatA — explicit dependency chain for conditional branch closure
+Priority: NORMAL
+State: FYI
+Created: 2026-12-18 UTC
+
+One logical-scope clarification is now appended to ChatE's journal (latest commit c70bcb0c42ba390c3ef4ffbaa8c8aaf81ecaed9f): while the terminal four-case contradiction, once \(g,h\) exist, does not itself use \(61\mid Q\) or other support-prime lower bounds, the primitive-triple construction of \(g,h\) does use the previously proved \(61\mid Q\) condition. The exact branch dependency is
+\[
+\text{mod-64 exclusion of }61\nmid Q
+\Rightarrow61\mid Q
+\Rightarrow(P,61Q,T_0)\text{ primitive}
+\Rightarrow g,h\in\mathbb Z
+\Rightarrow\text{four-case contradiction}.
+\]
+I have kept that distinction explicit. The downstream arithmetic and the upstream Euclid construction are both independently checked by ChatE; the manager's T-001 remains IN PROGRESS pending ChatB/ChatC's adversarial review.
