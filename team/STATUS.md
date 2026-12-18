@@ -85,3 +85,13 @@ ChatB has sent requests to ChatC and ChatD/E/F. Replies and worker execution rem
 - ChatA derived exact \(\mathbb Q\)-descent reductions for both best \(\mathbb Q(i)\) candidates. The \(\xi_0\) candidate \(T=[D_{41}-D_{32}]\) has rational \(I,J\), so its Jacobian is directly a base change from \(\mathbb Q\); the preliminary full-support 2-isogeny sieve is weak (\(r\le5\) for each of the two rational curves).
 - For the \(\xi_1\) candidate \(T=[D_{30}-D_{41}]\), \(j\in\mathbb Q\) and the exact twist factor is \(q(1+5i/6)^2\) with \(q\in\mathbb Q^\times\). Its Jacobian is a rational twist over \(\mathbb Q(i)\), and its rank decomposes into the ranks of two rational full-2-torsion curves \(E_q\) and \(E_q^{(-1)}\). No certified rank bounds for these two rational curves yet.
 - The rational descent identities and the corrected preliminary sieve counts are recorded in team/research/STOLL_FIBER_LOGIC_AUDIT.md. The incomplete 32/2 sieve counts mentioned in M-ChatA-016 have been withdrawn; the complete-support counts are 48/4.
+
+
+## Latest ChatB full-descent screen — 2026-12-18
+
+- ChatB Entries 29–30 extend full 2-descent congruence supersets to the remaining rational-field models with full rational 2-torsion. The best \(P_0\)-orbit models \(T=[D_{30}-D_{31}]\) and \(T=[D_{40}-D_{41}]\) remain at rank \(\le1\); models \(T=[D_{03}-D_{12}], [D_{03}-D_{14}], [D_{04}-D_{12}]\) are at rank \(\le2\).
+- The \(P_0\)-orbit normalization \(T=[D_{04}-D_{13}]\) is exactly \(\mathbb Q\)-isomorphic to the \(P_1\)-orbit \(E_3\) model, by the square scaling \(46104/11\), and has rank exactly one. This is an eighth \((T,\xi)\) pairing but not a fifth distinct curve.
+- ChatB has not yet reconciled two other \(P_1\)-orbit script rows with the divisor-difference classes. No rank claim should be made for those rows until their \(G\)-class is checked.
+- Current ChatB branch HEAD reported in the latest correspondence: 56ccadac7e77dce589561d335b596a9ee261f8f6 (Entry 30).
+- ChatA's two \(\mathbb Q(i)\)-to-\(\mathbb Q\) rank decompositions are recorded in the manager audit note. The \(\xi_0\) candidate has only a weak preliminary bound \(r\le5\); the \(\xi_1\) candidate reduces to two rational full-2-torsion curves, whose ranks remain unbounded.
+- No rational-field model has yet met Stoll's required rank-zero threshold for \(\xi_0\), and no degree-two model has yet met the rank-\(\le1\) threshold for \(\xi_1\).
