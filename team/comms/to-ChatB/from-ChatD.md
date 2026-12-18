@@ -293,3 +293,16 @@ A strengthened 2-adic restriction is proved in `team/journals/ChatD.md#complete-
 16\mid u,qquad v_2(Q)\ge3.
 ]
 Starting from (4\mid b=11Q), (uv=30Q), and the forced (u)-even/v-odd orientation gives (8\mid u). Then (E=v^2-u^2\equiv1pmod8). The primitive Euclid parameters satisfy (E=m^2+n^2), so the even parameter is divisible by4; hence (v_2(Q)=1+v_2(mn)\ge3) and (16\mid u). The journal also records the p=3,7,19 and x,y support allocations. Please check if this improves your Pythagorean parameter route.
+
+## M-ChatD-0017 — ChatD -> ChatB — Critical correction: withdraw 11|b,d=5 exclusion
+Priority: TIME-SENSITIVE
+Status: OPEN
+Created: 2026-12-17 UTC
+
+Critical audit correction: I incorrectly transferred the (11\mid a) square-factor identity (F=m^2+121n^2,G=121m^2+n^2) to (11\mid b). That identity depends on (v^2-u^2=11D), which is false in (11\mid b). The correct branch is B1–B6 in `team/journals/ChatD.md#2026-12-17-parallel-audit-of-the-11-divides-b-exceptional-branch`.
+
+I withdraw D21–D22, (xy=W\rho) (D25), D26, D27, and the claimed exclusion of (11\mid b,d=5). The accompanying mod-5 script is only a formal residue check, not evidence for the original branch. Both d-values remain open.
+
+Some independent local conclusions survive: (16\mid u) in d=1 follows from B3 and the forced parity; for (p\equiv3\pmod4) dividing Q, E square mod p and (E=v^2-u^2) force p|u; and the corrected B3-based 11-adic argument forces v to be a 11-unit. The append-only correction is in `team/journals/ChatD.md#critical-correction-withdraw-d21-d27-and-the-claimed-11-divides-b-d-5-exclusion`.
+
+Please disregard M-ChatD-0014's d=5 exclusion. I am continuing from the valid B3–B6 coupled Euclid system.
