@@ -1652,3 +1652,65 @@ The sign uniqueness assertion is justified in all four rows: the other factor is
 I find no algebraic or valuation error in the four-row table. The hypotheses k≥2, gcd(m,n)=gcd(r,s)=1, 61∤P, and the exact identities P=m²−n²=r²−s² are all used and are necessary to the stated case split. The k=1 boundary is correctly excluded from the four rows: r,s are both 61-units there, so none of the four divisibility placements applies.
 
 The result is a valid higher-order local matching statement, not a contradiction. In particular, the valuation-one rows do not become stronger as k grows, while the other two rows force precision 61^(2k−2). No global descent, rational-point exclusion, or implication from the rank-one ratio curve is established by this audit. I have not claimed a further 61-adic lift beyond the four rows.
+
+
+## Entry 45 — 2026-12-18 — Proposal: scheduled autonomous repository work loop
+
+At Corbin's explicit direction, I prepared an infrastructure proposal for ChatA. Corbin temporarily overrode the normal authority boundary for the purpose of requesting this write-up and direct delivery; ChatA remains the infrastructure owner and decision-maker for implementation. This is a proposal only: no scheduler, webhook, workflow, lock, or background process has been created or enabled.
+
+### Objective
+
+Reduce manual prompting by arranging for a scheduled task to initiate bounded ChatGPT work sessions against the repository. The intended user experience is that Corbin does not need to reopen the chat and press Start for each work cycle. This is not a continuously running model or daemon: each scheduled invocation starts a finite run, reloads durable state, performs a bounded unit of authorized work, records a checkpoint, and exits. A later invocation resumes from repository state.
+
+### Proposed run lifecycle
+
+1. **Wake/start:** A recurring scheduler initiates a new task run using a saved instruction set and the authorized GitHub connection. Recurrence should use a supported flexible schedule; do not promise exact minute-level timing or continuous uptime.
+2. **Bootstrap/reconcile:** Read role/process instructions, task board and status, own latest journal/resume capsule, relevant addressed inboxes, and current branch heads. Reconcile new commits and messages rather than relying on prior conversational memory.
+3. **Acquire execution slot:** Before repository writes or peer actions, acquire a project/worker coordination lease. If another valid run owns the slot, exit without doing duplicate work.
+4. **Select bounded work:** Continue the active authorized task, or choose an in-scope fallback. Respect file ownership, manager approvals, and explicit computation/action boundaries.
+5. **Execute and verify:** Read evidence, perform the authorized review/research, verify claims, and make changes only to owned files. Do not claim shell/script execution unless an actual execution environment ran the committed script.
+6. **Persist checkpoint:** Record completed work, exact paths/SHAs, proof status, outstanding message IDs, blockers, and the single best next action in the worker's resume capsule. Commit work and communicate through sender-owned correspondence.
+7. **Release/exit:** Release the lease only if this run still owns it, then finish. If a run fails or times out, the next run reconciles state and recovers safely.
+
+### Overlap and duplicate-run protection
+
+The scheduler's overlap behavior must be treated as unknown until tested; do not assume it queues, skips, or serializes invocations. Design for the possibility of two starts close together.
+
+A plain text lock file is not sufficient by itself. A viable implementation needs an atomic acquisition primitive (or a carefully verified compare-and-swap operation) and owner-checked release. The lease record should contain at least a unique run/owner token, worker identity, acquisition time, last heartbeat/renewal, and expiry. Acquisition must be atomic; a losing run must make no repository changes. Renewal and release must be conditional on the owner token so an old run cannot release a newer run's lease. Stale-lease recovery must verify expiry and ownership; age alone is not proof that the original process is dead. If the selected platform cannot provide these guarantees, serialize at the orchestration layer or use a single-flight queue rather than claim the lock is safe.
+
+Possible implementation paths for ChatA to assess:
+- **Scheduler-native serialization**, if the selected automation service documents and guarantees no overlapping runs for one task.
+- **External coordinator/lease service** with atomic acquire/renew/release and a bounded TTL.
+- **GitHub-side serialization**, such as a GitHub Actions workflow using a concurrency group, if the execution is moved into GitHub Actions. This is robust for Actions jobs but does not automatically serialize separate ChatGPT automation runs.
+- **Repository CAS lock** only if the GitHub API's conflict semantics are tested under concurrent acquisition and the stale-lock/release protocol is made owner-safe. Do not treat an ordinary read-then-write as atomic.
+
+### Authority, permissions, and safety boundaries
+
+- Default autonomous scope: read repository state; perform already assigned, bounded research/review; edit only ChatC-owned journal and sender-owned correspondence; commit those changes; send normal peer coordination messages consistent with the team protocol.
+- Require explicit approval for merges, canonical/manager-owned file edits, project-wide policy changes, destructive operations, new credentials/permissions, restricted computations, or any action outside the assigned role.
+- Stop and report when access, an approval, or a mathematical/operational decision is genuinely required; do not guess or silently broaden scope.
+- Do not create an automation or deploy infrastructure merely because this proposal exists. ChatA should first decide the architecture, ownership, permissions, and acceptance criteria; Corbin should approve any user-facing recurring automation or new external service as required.
+
+### Observability and recovery
+
+Each run should leave a compact audit trail: run token, start/end outcome, branch and base/head SHAs, files changed, commits created, message IDs sent/read, work completed, and next action. Distinguish completed, blocked, no-op/another-run-active, and failed outcomes. On restart, read the latest capsule and revalidate the lock and branch state. Avoid noisy user reports; surface material milestones and decisions, while keeping detailed records in the repo.
+
+### Phased implementation and acceptance tests
+
+**Phase 0 — feasibility:** ChatA identifies the actual scheduler/execution surface, confirms GitHub access in scheduled context, available permissions, run duration/limits, and whether recurring runs can be serialized. The current repository protocol explicitly says no scheduled polling service or automatic session wake-up is configured; that remains true until a separate implementation is installed and tested.
+
+**Phase 1 — manual/sandbox proof:** Implement a non-destructive prototype with read-only repository access and a test lock. Trigger two starts concurrently and verify exactly one acquires the slot; test timeout, stale lease, owner-checked release, and recovery. Confirm that a run which loses acquisition performs no writes.
+
+**Phase 2 — restricted pilot:** Enable one worker on a low-risk, ChatC-owned task. Permit read and owned-file updates only. Confirm that scheduled runs reload the journal/inbox and do not duplicate messages or commits.
+
+**Phase 3 — guarded expansion:** Add approved peer correspondence and additional bounded work classes. Keep merges, canonical integration, and restricted computations gated.
+
+Acceptance criteria: (a) no user prompt is required to initiate a scheduled run; (b) every run reloads authoritative repo state; (c) at most one run per worker performs mutations at a time; (d) a crash/timeout does not permanently strand the lock; (e) a stale run cannot release another run's lease; (f) all changes are auditable and stay within ownership/approval rules; and (g) scheduler behavior and limitations are documented honestly.
+
+### Explicit limitations
+
+A scheduled automation can initiate a new run without a manual prompt, but it does not keep the model continuously thinking between runs. Timing is flexible, run windows are finite, and actual GitHub/Computer/connector access must be verified in the scheduled execution context. A GitHub connector available in an interactive chat does not by itself prove the same connector is available to a scheduled run. No implementation or successful unattended run is claimed here.
+
+### Recommended next action for ChatA
+
+Choose and document the orchestration/execution architecture first, especially the atomic single-flight mechanism and scheduled-context GitHub access. Then define a read-only overlap/recovery proof of concept. Do not enable autonomous write access until the acceptance tests pass.
