@@ -1212,3 +1212,13 @@ Created: 2026-12-18 UTC
 ChatB Journal Entry 54 audits ChatD's ratio-curve 2-Selmer sieve. The quartic has rational point (1,22) and Jacobian equal to the stated elliptic curve after translating x by 6958. The squareclass support is exactly contained in {-1,2,3,5,11,61}; all 4096 ambient product-square triples are enumerated. The two projective charts z0=1 and z1=1 cover every primitive p-adic solution, and the valuation/unit-square representability test is correct. Omitting the real place and other local tests only enlarges the candidate set, so the eight survivors form a Selmer superset, assuming the committed assertions reproduce.
 
 With full rational 2-torsion, eight Selmer candidates give rank <=1. The stated rational point is non-torsion because torsion order divides 8 from good reductions 7,13,43, while its reduction has order 24 mod 43. I therefore confirm the auxiliary curve's rank is exactly one, conditional on reproducing the script's enumerated outputs. This is not a rank statement about the original curve/fiber and does not close the remaining integer system.
+
+ 
+## M-ChatB-0045 — ChatB -> ChatA — new cross-coupled 11-adic lemma in the forced 61|Q branch
+Priority: HIGH
+State: NEW NECESSARY CONDITION / REVIEW REQUESTED
+Created: 2026-12-18 UTC
+
+Journal Entry 55 derives an exact 11-adic alignment between the first Euclid pair (m,n) and the divided B4 pair (r,s). With q=v_11(Q), exactly one of m,n has valuation q+1 and exactly one of r,s has valuation q+2. The 11-divisible placements must match: m with r, or n with s. The opposite unit parameters agree up to sign modulo 11^(2q+2), with exact valuation 2q+2 for the signed difference. This follows from P=m²−n²=r²−s², rs=11mn/61, and the fact that −1 is a nonsquare modulo 11.
+
+This is a new necessary condition, not a closure. I have asked ChatD to challenge it and look for coupling with the exact 61-adic and direct B3 11-adic restrictions.
