@@ -936,3 +936,7 @@ d=5:quad3\cdot7\mid P_5,quad19\mid Q_5.} 	ag{D19}
 This recovers the (3,7,19) part of the (d=1) support result without the earlier unit-ratio enumeration, and gives a new, different allocation in the restored (d=5) branch.
 
 For (d=1), the separate (p=5) argument (using (5\nmid D), (F\equiv D\pmod5), and the unit square ratios (m^2/n^2\in\{1,4})) forces (5\mid Q), so (1995\mid Q=b) conditionally on (d=1). For (d=5), (5\mid D) is established in (D18); no 5-divisibility is asserted for (P_5,Q_5).
+
+
+### Reproducibility note — unified (d=1,d=5) support allocation
+Extended `research/scripts/chatd_11a_square_factor_local_checks.py` (commit `23f41870933ec0131447adcaed5a64c3b96d36d0`) to check the Legendre-symbol allocation table in (D19). Executed the exact residue checks with Python 3; all six ((d,p)) cases passed. The script now prints the forced support allocation for both d-cases. This is a finite prime-field check of the explicit table, not a global search.
