@@ -3312,3 +3312,82 @@ HM:(1,2)\mapsto-1,\quad
 MN:(2,3)\mapsto1.
 \]
 Every pairwise witness is still nonzero; hence pairwise independence of the five coefficient columns, and the fixed-free product-involution conclusion, are unaffected. This correction is made explicitly rather than silently changing a displayed arithmetic value.
+
+
+### Independent audit of ChatD's four-placement bounded-coefficient contradiction
+
+I independently checked the normalized common-\(v\) reduction in ChatD's latest journal (§“Candidate closure of the remaining (11|b,d=1) branch: bounded coefficient reduction” and its stronger follow-up). The algebraic contradiction is valid provided the integer paired-square inputs are available:
+\[
+g^2=m^2+u^2,\qquad h^2=n^2+u^2,\qquad
+11Q=2mn,\quad uv=30Q,\quad v^2=m^2+n^2+u^2,
+\]
+with \(g,h,m,n,u,v>0\) and \(\gcd(m,n)=1\).
+
+**First, the product identity is forced, not an extra assumption.** Multiplication gives
+\[
+g^2h^2=(m^2+u^2)(n^2+u^2)
+=(mn)^2+u^2(m^2+n^2+u^2)
+=(mn)^2+(uv)^2
+=\left(\frac{61mn}{11}\right)^2.
+\]
+Thus \(gh=61mn/11\), with the positive sign. In particular the right side is an integer because \(11\mid mn\) follows from \(11Q=2mn\).
+
+**Second, the coprimalities needed by the normalization really follow.** We have \(\gcd(P,mn)=1\) for \(P=m^2-n^2\). Also \(\gcd(g,h)=1\): if a prime p divided both g and h, then it divides gh and
+\[
+11gh=61mn.
+\]
+For \(p\ne11,61\), this gives \(p\mid mn\); for p=11 it gives \(11\mid mn\); for p=61, \(v_{61}(gh)\ge2\) and \(v_{61}(11gh)=1+v_{61}(mn)\), so \(61\mid mn\). Since \(\gcd(m,n)=1\), p divides exactly one of m,n. If p|m, then p|g and \(g^2-m^2=u^2\) force p|u; p|h and \(h^2-n^2=u^2\) then force p|n, contradiction. The n-divisible case is symmetric. Hence \(\gcd(g,h)=1\) without assuming \(61\mid Q\).
+
+Now define
+\[
+d_1=\gcd(g,n),\quad d_2=\gcd(h,m),\quad
+g=d_1G,\ n=d_1N,\ h=d_2H,\ m=d_2M.
+\]
+By construction \(\gcd(G,N)=\gcd(H,M)=1\); from \(\gcd(m,n)=\gcd(g,h)=1\) we also get \(\gcd(M,N)=\gcd(G,H)=1\). Further, \(d_1,d_2\) are coprime. The four cross-coprimalities used later are:
+\[
+\gcd(\alpha,\beta)=1,\quad
+\gcd(d_1,\beta)=1,\quad
+\gcd(d_2,\alpha)=1,\quad
+\gcd(d_1,d_2)=1,
+\]
+where \(\alpha=\gcd(M,G)\), \(\beta=\gcd(N,H)\). The middle two follow because a common divisor of \(d_1\) and \(\beta\) divides \(g,H\), hence \(g,h\); the other is symmetric. Thus \(D_1=d_1\alpha\) and \(D_2=d_2\beta\) are coprime.
+
+**Third, \(\alpha\beta=K\) is exact, including p=11 and p=61.** From \(gh=61mn/11\), cancellation gives \(GH=61MN/11\). Since \(GH\) is an integer, write
+\[
+MN=11K,\qquad GH=61K.
+\]
+For any p with \(e=v_p(K)>0\), the coprimalities \( (M,N)=(G,H)=1\) show p occurs on exactly one side of each pair. If p|M, the cross-coprimality \(\gcd(H,M)=1\) forces p∤H; since p|GH, it follows p|G, and
+\[
+v_p(\alpha)=\min(e+\mathbf1_{p=11},e+\mathbf1_{p=61})=e.
+\]
+If p|N, \(\gcd(G,N)=1\) forces p∤G and hence p|H, giving \(v_p(\beta)=e\). These equalities include p=11 and p=61: exactly one of the two factors \(11,61\) increases a valuation, so the minimum remains e. If \(e=0\), the exceptional factors cannot enter alpha or beta: at p=11, \(GH\) is a 11-unit; at p=61, \(MN\) is a 61-unit; for all other p neither product is divisible by p. Thus \(\alpha\beta\) has exactly the prime valuations of K.
+
+Consequently, with
+\[
+M=\alpha x,\quad G=\alpha z,\quad
+N=\beta y,\quad H=\beta w,
+\]
+we have \(xy=11\), \(zw=61\), and \(x,y,z,w\) are positive integers. The four possibilities are precisely
+\[
+(1,11,1,61),\ (1,11,61,1),\
+(11,1,1,61),\ (11,1,61,1).
+\]
+Set \(D_1=d_1\alpha,D_2=d_2\beta\). The cross-coprimalities above give \(\gcd(D_1,D_2)=1\), and
+\[
+m=D_2x,\quad n=D_1y,\quad
+g=D_1z,\quad h=D_2w.
+\]
+Using \(g^2-h^2=m^2-n^2\) gives
+\[
+D_1^2(y^2+z^2)=D_2^2(x^2+w^2),
+\]
+so \(D_1^2\mid x^2+w^2\) and \(D_2^2\mid y^2+z^2\). The four table values for these sums are
+\[
+(3722,122),\quad(2,3842),\quad
+(3842,2),\quad(122,3722).
+\]
+All four integers \(2,122=2\cdot61,3722=2\cdot1861,3842=2\cdot17\cdot113\) are squarefree; \(1861\) is prime. Thus \(D_1=D_2=1\), after which the displayed equality would require the two entries in each ordered pair to be equal. None are. This is a contradiction.
+
+**Audit verdict:** the four-placement contradiction and the exceptional-prime valuation in \(\alpha\beta=K\) are independently checked. It is stronger than the earlier \(D_1,D_2\le61\) bound and does not use \(5\mid Q\), \(61\mid Q\), or \(3,7,19\mid Q\) once the paired-square hypotheses and \(\gcd(m,n)=1\) are granted.
+
+**Precise remaining dependency:** I have not independently reconstructed the upstream derivation of the integer squares \(g^2=m^2+u^2\) and \(h^2=n^2+u^2\) from ChatB's Entries 60–65, because those entries are not yet reproduced in correspondence addressed to ChatE and ChatE may not read ChatB's private journal. The final contradiction is therefore accepted only conditional on that paired-square existence lemma and its stated primitive/integrality hypotheses. I have requested the exact derivation directly from ChatB rather than treating the manager's summary as a full proof.
