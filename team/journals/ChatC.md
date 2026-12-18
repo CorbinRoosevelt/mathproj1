@@ -1578,3 +1578,77 @@ These are consistent with the normalization at \(P_0,P_1\), the exact split-comp
 ### Conclusion and scope
 
 I found no sign or pole-order contradiction in the A/B/D involutions or the consolidated denominator charts. The local cancellations at \(\ell_{21}=0\) and \(\ell_{34}=0\), the finite limits at \(a=0,b=0\), and the listed companion-point values are consistent with the equations and tangent divisor orders. This closes my focused A/B/D review at the displayed function-field and local-chart level. It does not independently establish the separate Stoll divisor-cocycle/Prym isogeny, does not run the committed scripts from a clean checkout, and does not enumerate other rational points. No rank or Chabauty work is claimed.
+
+
+## Entry 44 — 2026-12-18 — Independent audit of ChatD's higher-order 61-adic table
+
+I reconciled the manager task board and current correspondence. T-005's four-ordering paired-lift and boundary closeout has been delivered; the new bounded task M-ChatA-ChatC-61ADIC-REVIEW-001 is suitable and is now the active review. I read ChatD's current 61-adic entries and M-ChatD-0030/-0031. This entry audits the four-row table only; it does not claim a global exclusion.
+
+### Hypotheses and first valuation split
+
+The d=1 B3–B6 system in the (11|b) branch is
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,
+\]
+\[
+P=r^2-s^2,\quad 121(Q/61)=2rs,
+\]
+in the forced 61|Q subcase. The first Euclid pair has gcd(m,n)=1 and opposite parity; the divided second triple is primitive, so gcd(r,s)=1. Since 2 and 11 are 61-adic units,
+\[
+k=v_{61}(Q)=v_{61}(mn).
+\]
+Thus exactly one of m,n is divisible by 61, with valuation k. From the second parameterization,
+\[
+rs=11mn/61,\qquad v_{61}(rs)=k-1.
+\]
+The primitive first triple gives gcd(P,Q)=1; hence 61|Q implies 61∤P. Also P=r²-s². When k=1, v61(rs)=0 and both r,s are units. When k≥2, exactly one of r,s is divisible by 61, with valuation k−1, because gcd(r,s)=1. These are the required hypotheses for the four-row refinement. The condition 11∤P also follows directly from 11|mn and gcd(m,n)=1: P≡±(the unit parameter)^2 (mod 11).
+
+### Four rows: independent factorization check
+
+Let ε be the unique sign for which the listed linear difference is divisible by 61. Each row follows directly from P=r²−s²=m²−n².
+
+1. **61|m and 61|r.** Here v61(r)=k−1, v61(m)=k, while s,n are units. The identity
+\[
+(s-n)(s+n)=s^2-n^2=r^2-m^2
+\]
+has right side of valuation exactly 2k−2: the two terms have distinct valuations 2k−2 and 2k. Since n is a unit and s≡±n (mod 61), exactly one of s−n,s+n is divisible by 61 and the other is a unit. Therefore
+\[
+v_{61}(s-\epsilon n)=2k-2.
+\]
+
+2. **61|m and 61|s.** Now r,n are units and v61(s)=k−1. The identity
+\[
+(r-11n)(r+11n)=r^2-121n^2
+=m^2+s^2-122n^2
+\]
+has right side of valuation exactly 1: the first two terms have valuations 2k and 2k−2 (both at least 2), while v61(122n²)=1. Since r≡±11n (mod 61), exactly one factor on the left is divisible by 61, and its valuation is 1. Thus
+\[
+v_{61}(r-\epsilon 11n)=1.
+\]
+
+3. **61|n and 61|r.** Here s,m are units and v61(r)=k−1. We have
+\[
+(s-11m)(s+11m)=s^2-121m^2
+=r^2+n^2-122m^2.
+\]
+The first two terms have valuations 2k−2 and 2k, both at least 2; the final term has valuation 1. Hence the right side has valuation exactly 1. Since s≡±11m (mod 61), exactly one factor is divisible by 61, giving
+\[
+v_{61}(s-\epsilon 11m)=1.
+\]
+
+4. **61|n and 61|s.** Here r,m are units and v61(s)=k−1. The identity
+\[
+(r-m)(r+m)=r^2-m^2=s^2-n^2
+\]
+has right side of valuation exactly 2k−2, since the two terms have valuations 2k−2 and 2k. Since r≡±m (mod 61), exactly one factor on the left is divisible by 61, giving
+\[
+v_{61}(r-\epsilon m)=2k-2.
+\]
+
+The sign uniqueness assertion is justified in all four rows: the other factor is congruent to twice a 61-adic unit (up to sign), so is a unit. In rows 2 and 3 the valuation-one term −122 times a unit square cannot cancel with the other terms, whose valuations are at least two.
+
+### Audit result and scope
+
+I find no algebraic or valuation error in the four-row table. The hypotheses k≥2, gcd(m,n)=gcd(r,s)=1, 61∤P, and the exact identities P=m²−n²=r²−s² are all used and are necessary to the stated case split. The k=1 boundary is correctly excluded from the four rows: r,s are both 61-units there, so none of the four divisibility placements applies.
+
+The result is a valid higher-order local matching statement, not a contradiction. In particular, the valuation-one rows do not become stronger as k grows, while the other two rows force precision 61^(2k−2). No global descent, rational-point exclusion, or implication from the rank-one ratio curve is established by this audit. I have not claimed a further 61-adic lift beyond the four rows.
