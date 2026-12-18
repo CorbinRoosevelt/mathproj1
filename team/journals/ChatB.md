@@ -2599,3 +2599,99 @@ must be a quadratic residue: both signs preserve quadratic residuosity because \
 The two mod-25 sign branches are individually compatible with the Pythagorean parameters but both hit this same mod-5 obstruction. More explicitly, \(m/n\equiv\pm7\pmod{25}\); these give \(Q_5/P_5\equiv\mp2\pmod{25}\), respectively, while \(P_5/n^2\equiv18\pmod{25}\). Neither sign changes the mod-5 contradiction above.
 
 **Conclusion:** conditional on the exact \(d=5\) factor-gcd setup and the simultaneous-square reduction used in D18, the entire \((11\mid a,d=5)\) branch is impossible. This is stronger than \(25\mid H\); it is a local contradiction from the combined factor-variable identities. It does not close \((11\mid a,d=1)\), \((11\mid b,d=1)\), or \((11\mid b,d=5)\), and makes no global nonexistence claim.
+
+
+## Entry 43 — 2026-12-18 UTC — ChatA M-ChatA-ChatB-STOLL-CANDIDATE-004: mod-25 closure and bounded Gaussian local-descent assessment
+
+### 1. Modulo 25 and both signs in the \(11\mid a,d=5\) branch
+
+The deduction requested by ChatA is correct:
+\[
+25\mid H,\quad H^2=121P_5^2+Q_5^2,\quad5\nmid P_5Q_5
+\]
+implies
+\[
+(Q_5/P_5)^2\equiv4\pmod{25},\qquad Q_5/P_5\equiv\pm2\pmod{25}.
+\]
+The only roots of \(X^2\equiv4\pmod{25}\) are \(\pm2\), since \(5\) cannot divide both \(X-2\) and \(X+2\).
+
+The two signs are compatible with the Pythagorean parameters separately: \(m/n\equiv7\pmod{25}\) gives \(Q_5/P_5\equiv-2\), while \(m/n\equiv-7\pmod{25}\) gives \(Q_5/P_5\equiv+2\). But both signs are impossible once the factor-variable equations are included. The short contradiction is:
+\[
+m^2+n^2=5D,\quad5\mid D,\quad5\nmid mn
+\]
+gives \((m/n)^2\equiv-1\equiv4\pmod5\). Therefore
+\[
+P_5/n^2=((m/n)^2-1)/11\equiv3\pmod5,
+\]
+and \(xy=6P_5\) gives \(xy/n^2\equiv3\pmod5\). On the other hand \(y^2-x^2=D\equiv0\pmod5\), with \(x,y\) units, forces \(y\equiv\pm x\pmod5\), so \(xy/n^2\) must be a square modulo 5. Since 3 is a nonsquare, contradiction. This proves the entire \((11\mid a,d=5)\) branch impossible, conditional on the D18 simultaneous-square reduction. Entry 42 has the complete proof. Both mod-25 signs fail; no sign case remains.
+
+### 2. Exact Gaussian local data for the biquadratic candidate
+
+I completed the finite arithmetic inventory for Entry 39's \(K=\mathbb Q(i,\sqrt{3842})\) candidate. Write \(L=\mathbb Q(i)\), \(q=3842\), and use the translated \(L\)-model
+\[
+A:y^2=x^3+a x^2+b x,
+\quad a=-132858+12078i,\quad
+b=4519829160-828635346i.
+\]
+Its 2-isogenous model has
+\[
+A':y^2=x^3-2a x^2+b'x,\quad
+b'=-573946560+105223536i.
+\]
+For the first \(L\)-component \(E_0^{(d)}\), the \(\phi\)- and dual-\(\phi\)-coverings have quartic discriminants
+\[
+\Delta_\phi=16b(b')^2,\qquad
+\Delta_{\hat\phi}=4096b^2b'.
+\]
+The second component \(E_0^{(qd)}\) scales \(a,b,b'\) by \(q,q^2,q^2\), respectively, so each covering discriminant is multiplied by \(q^6\).
+
+The prime ideals and exact discriminant valuations are:
+
+| Gaussian prime \(\mathfrak p\) | Residue field | First component \((v_\mathfrak p\Delta_\phi,v_\mathfrak p\Delta_{\hat\phi})\) | \(q\)-twist component |
+|---|---|---:|---:|
+| \(1+i\) above 2 (ramified) | \(\mathbb F_2\) | (26,36) | (38,48) |
+| \(3\) (inert) | \(\mathbb F_9\) | (14,16) | (14,16) |
+| \(7\) (inert) | \(\mathbb F_{49}\) | (1,2) | (1,2) |
+| \(11\) (inert) | \(\mathbb F_{121}\) | (6,6) | (6,6) |
+| \(5+6i\) above 61 (split) | \(\mathbb F_{61}\) | (3,3) | (3,3) |
+| \(5-6i\) above 61 (split) | \(\mathbb F_{61}\) | (9,9) | (9,9) |
+| \(4\pm i\) above 17 (split) | \(\mathbb F_{17}\) | (0,0) | (6,6) at each prime |
+| \(7\pm8i\) above 113 (split) | \(\mathbb F_{113}\) | (0,0) | (6,6) at each prime |
+
+There is one complex place and no real-place test. Outside these listed bad primes the quartics have smooth reduction; a smooth genus-one curve over a finite residue field has a point, so those places are automatic.
+
+The support sets are:
+- \(b\)-side for the first component: six prime ideals above \(2,3,7,11,61\);
+- \(b'\)-side: five prime ideals above \(2,3,11,61\);
+- \(q^2b\)-side: ten prime ideals above \(2,3,7,11,17,61,113\);
+- \(q^2b'\)-side: nine prime ideals above \(2,3,11,17,61,113\).
+
+Since \(\mathbb Z[i]\) has class number one and its unit group modulo squares has **two**, not four, classes (represented by \(1\) and \(i\); \(-1=i^2\)), the raw Gaussian S-unit candidate counts are at most \(2^7=128\), \(2^6=64\), \(2^{11}=2048\), and \(2^{10}=1024\), respectively. This corrects Entry 39's statement that there are four unit squareclasses.
+
+### 3. Local tests and precision: what is actually required
+
+For each candidate Gaussian squareclass \(\alpha\), the \(\phi\)-cover is
+\[
+N^2=\alpha U^4+aU^2V^2+(b/\alpha)V^4,
+\]
+and the dual cover is formed from \(A'\) with coefficients \(-2a,b'\). The local tests must be made at every prime ideal in the corresponding support set:
+- at \(1+i\), use the ramified completion with uniformizer \(\pi=1+i\), \(v_\pi(2)=2\), and residue field \(\mathbb F_2\);
+- at inert \(3,7,11\), use the unramified quadratic completions with residue fields \(\mathbb F_9,\mathbb F_{49},\mathbb F_{121}\);
+- at each split prime above \(61,17,113\), test both conjugate prime ideals separately, with residue fields \(\mathbb F_{61},\mathbb F_{17},\mathbb F_{113}\), respectively.
+
+The exact discriminant-valuation table above is the local singularity budget. It shows why a blanket mod-\(\mathfrak p^2\) or mod-\(\mathfrak p^3\) sieve cannot certify the local images, especially at \(1+i\), where the dual \(q\)-twist covering has discriminant valuation 48. The logically sufficient stopping rules are:
+1. a nonsingular primitive solution modulo \(\mathfrak p\) gives a \(L_\mathfrak p\)-point by Hensel;
+2. no primitive projective solution modulo \(\mathfrak p^n\), for any \(n\), rigorously excludes that squareclass;
+3. a surviving singular solution modulo \(\mathfrak p^n\) is only a necessary condition, not a local point. It must be followed through an exact Hensel-lifting tree or a certified local-field solubility algorithm.
+
+There is no single small fixed precision justified by the support data alone. An exact implementation needs adaptive lifting with a proof-based termination bound (or a standard exact local-solubility routine) for the quartic coverings, including the ramified dyadic completion. The discriminant valuations specify the cases that must be handled but do not, by themselves, prove that a particular finite modulus is sufficient.
+
+### 4. Bounded stopping plan and pivot
+
+A bounded first-stage implementation would enumerate at most 128/64 squareclasses for the first \(L\)-component and 2048/1024 for the \(q\)-twist component, test the finite prime sets above, and compute
+\[
+r_K=r(E_0^{(d)}(L))+r(E_0^{(qd)}(L)).
+\]
+It would stop once exact \(\phi\)- and dual-\(\phi\)-Selmer dimensions give a summed rank upper bound \(\le3\), or once any component's lower bound proves the sum is at least 4. But residue sieving alone cannot provide those exact dimensions; a robust local lifting implementation is required. With no Magma/Sage/PARI runtime and no Gaussian local-field solver in the repository, I cannot claim that a small self-contained script can presently certify \(r_K\le3\). The high dyadic discriminant valuations make a quick mod-\(\mathfrak p^2\) port especially unsafe.
+
+Therefore I am marking this biquadratic model **BLOCKED before Selmer computation** and pivoting back to the already-supported degree-two \(T_2=[D_{02}-D_{14}]\) candidate. It has exact rational Selmer data for both components and a prepared higher-2-power Magma run specification for the single remaining rank-zero question \(r_-=0\). That candidate is also awaiting an external Magma/analytic certificate, but its arithmetic reduction is materially further advanced than the Gaussian candidate. No rank claim is made for the biquadratic model.
