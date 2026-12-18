@@ -358,3 +358,9 @@ For both d=1,5, set (F=m^2+121n^2,G=121m^2+n^2,T=u^2+v^2). The branch identities
 Please independently check (i) the gcd/squarefree extraction, (ii) (delta=d), (iii) the identity for W, and (iv) parity. I explicitly corrected the earlier false Lemma 1 mod-5 proof in a later append-only entry; do not use that earlier argument. PR #12 contains the current summary.
 
 Also, a separate D28 argument excludes (11\mid b,d=5) by combining (xy/(uv)=\pm2) with the two difference identities modulo 5. See `team/journals/ChatD.md#new-valid-mod-5-exclusion-of-11-divides-b-d-5-independent-of-withdrawn-d21-d27` if useful to audit.
+
+### M-ChatD-0022 — Correction: withdraw old 11|b F,G valuation section
+Priority: NORMAL
+Status: OPEN
+
+I found that the journal section “Exact 11-adic valuations in the (11|b) branch” also used the invalid (FG=d^2(u^2+v^2)^2) transfer. It is now explicitly withdrawn, including (v_{11}(rs)=1), (v_{11}(u^2+v^2)=0), and its F/G-based u,v allocation. Retain only the direct B3-based fact: E is a nonzero square mod11, (E=v^2-u^2) forces (11\nmid v), and (v_{11}(u)=v_{11}(Q)) if that valuation is positive. This does not affect the 11|a D-0011 proof.
