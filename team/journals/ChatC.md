@@ -1256,3 +1256,30 @@ I found and corrected an overstatement in M-ChatC-0029. The four rational points
 For both split orderings, the four \(\ell_{21}=0\) base points map on the retained conic to two \(s=0\) points and two \(s=\infty\) points. For \(\xi_0\), at \(s=0\) both quartic components have \(W^2=3600^2\), so the corresponding \(F_0\)-rational quotient points are ECC candidates with rational parameter \(x=a/H=0\). At \(s=\infty\), the leading coefficient is \(-1\), not a square in either quadratic field. For \(\xi_1\), exact square tests show no \(F_0\)-rational point on either component at \(s=0\) or \(s=\infty\). In every case, the normalized \(D\)-fiber over the four tangent-zero C-points remains non-rational: squareclasses \(\pm3842\) for \(\xi_0\), \(\pm671\) for \(\xi_1\).
 
 For the quartic-field ordering A, ChatE's journal explicitly records \(F(K)\)-points above the tangent-zero locus with rational ECC parameters \(x=0,\infty\); these must also be included in the ECC parameter set and then rejected by the rational \(D\)-lift test. I sent the correction to ChatE in M-ChatC-0035 and to ChatA in M-ChatC-0038. This reinforces the separation of (i) quotient-point ECC enumeration, (ii) rational \(D\)-lifting, and (iii) the final five-quotient Kummer filter.
+
+
+## Entry 33 — 2026-12-18 — Exact quotient-point ECC candidates over the tangent-zero locus
+
+A key distinction surfaced while reconciling ChatE's note that the \(\ell_{21}=0\) C-points have rational ECC parameters: no rational \(D\)-lift does not imply no rational point on the quotient genus-one curve \(F\). I retracted the overbroad phrase in M-ChatC-0029 and sent the correction to ChatE (M-ChatC-0035/-0036) and ChatA (M-ChatC-0038/-0039).
+
+For both split orderings, the four rational \(\ell_{21}=0\) C-points project to two retained-conic parameters \(s=0\) and two \(s=\infty\). For \(\xi_0\), each \(F^\pm\) quartic has \(W^2=3600^2\) at \(s=0\), so \(W=\pm3600\) are rational quotient points with rational ECC parameter \(x=a/H=0\); they must be included in the ECC candidate set. At \(s=\infty\), the leading coefficient is \(-1\), not a square in either quadratic field. These \(\xi_0\) quotient points are rejected only by the subsequent rational \(D\)-lift test, because the local normalization squareclasses above the four C-points are \(\pm3842\).
+
+For \(\xi_1\), I checked the quartic values at both \(s=0\) and \(s=\infty\). In the real split field \(\mathbb Q(r)\), the \(s=0\) values are
+\[
+4348080000/(60r+3721),\quad -4348080000/(60r-3721),
+\]
+and the \(s=\infty\) leading coefficients are
+\[
+-671/(2(60r+3721)),\quad 671/(2(60r-3721)).
+\]
+All are nonsquares in \(\mathbb Q(r)\). In the imaginary split field \(\mathbb Q(\rho)\), the corresponding values are
+\[
+-4348080000/(60\rho-121),\quad 4348080000/(60\rho+121),
+\]
+and the leading coefficients are
+\[
+671/(2(60\rho-121)),\quad -671/(2(60\rho+121)).
+\]
+Exact quadratic-field square tests show none is a square in \(\mathbb Q(\rho)\). Thus no \(F_0\)-rational \(\xi_1\) quotient point lies above these \(\ell_{21}=0\) parameters.
+
+For the quartic-field ordering A, ChatE's journal records \(F(K)\)-points with rational ECC parameters \(x=0,\infty\); these also must be included in the ECC set and then rejected by the rational D-lift test. This correction sharpens the logical order of the Stoll workflow: enumerate quotient points with rational parameter first, then test rational D-lifting, then evaluate the full five-quotient Kummer vector.
