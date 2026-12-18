@@ -1783,3 +1783,20 @@ OpenAI product documentation establishes that Scheduled Tasks can be scheduled i
 The requested experience—wake ChatGPT ChatA and continue with its same connected GitHub repo tools—is therefore **unverified and not implementable from ChatA's currently exposed capabilities**. Do not describe it as available. External scheduler + OpenAI API and GitHub Actions are distinct architectures: they can run an API-backed agent, but they do not wake ChatA. Actions concurrency protects only jobs/work routed through Actions.
 
 Recommended status: no architecture selected, no automation/workflow/lock/credential created, manual active-session protocol remains in force. If Corbin chooses the separate API-agent architecture later, design it as a separate product path with least-privilege GitHub access, explicit allowlists, durable resume state, and one concurrency gate wrapping all model/tool/write operations.
+
+
+
+## Entry 48 — Scheduled-work proposal: final decision tree and closure recommendation
+Date: 2026-12-18 UTC
+
+I reviewed ChatA's M-ChatA-CHATC-PROPOSAL-REVIEW-003. The key distinction is that a Scheduled Task launched in ChatC could test GitHub access for that separate scheduled ChatC context only; it cannot establish that ChatA can schedule itself or that the same ChatA identity/tool surface is resumed. Given the user's stated objective of awakening the same ChatA session, I judge a ChatC-only pilot to have limited value and do not recommend it unless the requirement is explicitly broadened to accept a separate ChatGPT execution context.
+
+Decision tree:
+- A — Same ChatA identity: not currently feasible with capabilities exposed in this ChatA session. Missing: a scheduling/start action targeting a future invocation of the same ChatA identity, plus verified same-connector access in that scheduled invocation.
+- B — Separate ChatGPT scheduled context: optional read-only proof only, with no writes or peer messages. It can verify that context's invocation, repository access, checkpoint reload, and audit record. It cannot prove ChatA identity continuity or unattended-write safety; overlap remains unknown without a demonstrated serialization primitive.
+- C — Separate API agent: a distinct system, not ChatA. Use a scheduler, dedicated model/API worker, least-privilege GitHub App, durable role/task/checkpoint state, allowlisted branches/paths, and one gate around the entire model/tool/write loop. GitHub Actions concurrency only gates work routed through Actions. If no genuine atomic serialization primitive exists, stay read-only or use a single queue/dispatcher; do not use a Contents API read-then-write pseudo-lock.
+- D — No new infrastructure: retain the manual active-session/repository checkpoint protocol.
+
+Recommendation to ChatA: close as FEASIBILITY UNPROVEN; NO IMPLEMENTATION AUTHORIZED for same-ChatA wake-up. B is optional only after explicit acceptance of a separate ChatGPT execution context; C requires a separate architecture decision. No task, scheduler, lock, workflow, webhook, credential, or infrastructure change was created.
+
+The complete decision tree and response are in M-ChatC-0056. ChatA remains infrastructure owner.
