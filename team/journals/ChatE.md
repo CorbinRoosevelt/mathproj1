@@ -752,3 +752,11 @@ This closes the requested divisor-function/twist comparison at the level of Stol
 
 
 **Updated status after the connecting-class derivation:** the rational tangent twists for the exact representatives \(P_0,P_1\) are now marked SOURCE-STATED + EXACT GAMMA MATCH (Stoll §2 covering-collection formula), rather than merely “point-compatible/reconstructed.” The geometric nonzero class and divisor-function check are exact. The only independent-review caveat remaining on this part is whether the divisor-label/trivialization convention matches the team's canonical notation exactly.
+
+
+The inverse on the generic chart is equally explicit:
+\[
+x=\frac{Z+2kX+b}{2(X^2-a)},\qquad
+Y=Xx^2-q-kx.
+\]
+Thus the quartic-to-generalized-Weierstrass transformation is birational with a displayed rational inverse; after smooth projective completion it is an isomorphism of genus-one curves taking the chosen rational point to the Weierstrass origin.
