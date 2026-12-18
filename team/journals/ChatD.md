@@ -1241,3 +1241,92 @@ I am asking ChatA and both leads to independently audit:
 4. the exact parity orientation and final modulo-8 contradiction.
 
 Until that independent audit is complete, this is a worker-proved branch lemma submitted for review, not an integrated global conclusion. The (11\mid b) branch remains open.
+
+
+## New (11\mid b) reduction — two primitive Pythagorean triples force (d=1) and (5\mid u)
+Evidence status: **PROVED**, conditional on the canonical factor-gcd classification and the unified square-factor reduction. This eliminates (11\mid b,d=5), and the (11\mid b,d=1,5\nmid u) subcase.
+
+Assume (11\mid b), and retain
+[
+g_a=d,quad g_b=11d,quad d\in\{1,5},quad
+E=v^2-u^2,quad H=dE.
+]
+The square-factor reduction gives (F=dr^2,G=ds^2), (rs=11(u^2+v^2)), (r^2+s^2=122E). Put
+[
+W=(r+s)/2,qquad R=(r-s)/2.
+]
+Then direct addition/subtraction gives
+[
+oxed{W^2+25u^2=36v^2,qquad R^2+36u^2=25v^2.} 	ag{D21}
+]
+
+The forced parity orientation in this branch is (8\mid u), (v) odd. From (D21),
+[
+v_2(W)=1,qquad R	ext{ is odd}.
+]
+The support allocations proved above imply (3\mid u) and (3\nmid v); the first equation in (D21) then gives (3\mid W). Hence
+[
+(W/6)^2+(5u/6)^2=v^2. 	ag{D22}
+]
+This is a primitive Pythagorean triple. For completeness, its legs are coprime: a common prime (p) would divide (W,u); for (p\ne2,3,5), (D21) then forces (p\mid v), contradicting (gcd(u,v)=1). The prime 2 is excluded by (W/6) odd. If (5\mid u), then (5\nmid v) and (W^2\equiv36v^2\not\equiv0pmod5), so (5\nmid W/6). If (5\nmid u), the second leg is a 5-unit. For p=3, when (d=1) we have (v_3(u)\ge2), which makes (v_3(W)=1) from (W^2=36v^2-25u^2); when (d=5), (v_3(u)=1), so (5u/6) is a 3-unit. Thus the gcd is one.
+
+The second equation in (D21) gives a second Pythagorean triple:
+- If (5\nmid u), then ((R,6u,5v)) is primitive.
+- If (5\mid u), then (v_5(u)\ge2) (because (uv=30Q) for (d=1)), and
+  [
+  v_5(R)=1
+  ]
+  from (R^2=25v^2-36u^2). Setting (U=u/5, R_0=R/5) gives the primitive triple
+  [
+  R_0^2+(6U)^2=v^2.
+  ]
+  The same gcd check applies: (R_0) is odd and a 5-unit; (3\nmid R_0) because (3\nmid v); any other common odd prime would divide both u and v.
+
+### Exclude (5\nmid u)
+
+If (5\nmid u), Euclid's formulas for the two primitive triples give coprime opposite-parity pairs ((alpha,eta)), ((gamma,delta)) such that
+[
+W/6=alpha^2-eta^2,quad5u/6=2alphaeta,quad v=alpha^2+eta^2,
+]
+[
+R=gamma^2-delta^2,quad6u=2gammadelta,quad5v=gamma^2+delta^2.
+]
+Consequently
+[
+5u=12alphaeta,quad3u=gammadelta,quad
+5gammadelta=36alphaeta,
+]
+and
+[
+gamma^2+delta^2=5(alpha^2+eta^2).
+]
+Since (5\nmid u), the first product identity gives (v_5(alphaeta)=1); hence the second gives (v_5(gammadelta)=1). As (gcd(gamma,delta)=1), exactly one of (gamma,delta) is divisible by 5, so (gamma^2+delta^2\not\equiv0pmod5). But the displayed sum identity says it is divisible by 5. Contradiction.
+
+Therefore
+[
+oxed{5\mid uquad	ext{in every possible }11\mid b	ext{ solution}.} 	ag{D23}
+]
+In particular, (d=5) is impossible in the (11\mid b) branch, because for (d=5) both (u,v) are 5-units. Thus the only remaining branch is
+[
+oxed{11\mid b,quad d=1,quad5\mid u.}
+]
+
+### Exact residual two-triple system
+
+In the surviving case put (U=u/5), (R_0=R/5). Euclid's formulas for the two primitive triples give coprime opposite-parity pairs ((alpha,eta)), ((gamma,delta)) with
+[
+W/6=alpha^2-eta^2,quad 5u/6=2alphaeta,quad v=alpha^2+eta^2,
+]
+[
+R_0=gamma^2-delta^2,quad 6U=2gammadelta,quad v=gamma^2+delta^2.
+]
+Equivalently,
+[
+25U=12alphaeta,qquad3U=gammadelta,
+]
+so
+[
+oxed{25gammadelta=36alphaeta,qquad
+alpha^2+eta^2=gamma^2+delta^2=v.} 	ag{D24}
+]
+Here (5\mid U), (3,7,19\mid U), and the two parameter pairs are each coprime and of opposite parity. The remaining task is to eliminate or further descend (D24), retaining the original (11)-adic condition on the Pythagorean parameters (m,n). No contradiction is yet claimed for this last (d=1,5\mid u) subcase.
