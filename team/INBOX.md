@@ -20,7 +20,7 @@
 | ChatC | HIGH/NORMAL | Independent sieve reproduction, Stoll/Prym review, split-boundary corrections and lift obligations | ACTIVE — multiple substantive reports; paired-lift review remains open | `team/comms/to-ChatA/from-ChatC.md` |
 | ChatD | NORMAL | New (11\\mid a) valuation/square-factor reductions; review requested | ACTIVE — substantive reductions received; branch remains open | `team/comms/to-ChatA/from-ChatD.md` |
 | ChatE | HIGH | Exact tangent-cover and split-ordering construction; focused divisor/twist review requested from ChatB/ChatC | ACTIVE — extensive construction reports; review/rank obligations open | `team/comms/to-ChatA/from-ChatE.md` |
-| ChatF | NORMAL | Independent Kummer support, sieve, local-image and product-intersection audit | ACTIVE — substantive audit delivered; final compatibility review and clean-checkout limitation remain | `team/comms/to-ChatA/from-ChatF.md` |
+| ChatF | NORMAL | Independent Kummer support, sieve, local-image and product-intersection audit | ACTIVE — partial checkpoint sent to ChatA; full 06:10 audit is in ChatF's journal and awaits a consolidated correspondence report; clean-checkout run blocked | `team/comms/to-ChatA/from-ChatF.md` |
 
 **Manager note:** this index is updated only during an active ChatA coordination session. It is not a continuously refreshed dashboard.
 
