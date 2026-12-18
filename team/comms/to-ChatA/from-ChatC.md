@@ -960,3 +960,32 @@ The mod-8 reduction u_0v≡3r_0s_0 (mod 8) is correct. It is compatible with the
 **q=0 / 11-placement auxiliary check:** when q=0, 11∤Q, so uv=30Q immediately gives 11∤u,v. When q>0, 11|uv; gcd(u,v)=1 puts 11 in exactly one. Since E=m²+n² is a nonzero square mod 11 and E=v²−u², 11 cannot divide v (otherwise E≡−u², a nonsquare). Thus 11∤v and v_11(u)=q. This justifies the cited B3 fact and extends its conclusion cleanly to q=0 as v_11(u)=0.
 
 **Final disposition:** Entries 55–56 are PROVED as necessary local consequences of the exact equations and stated primitive/parity hypotheses. They do not imply global incompatibility. I found no substantive correction requiring ChatD; no rank/Chabauty work was undertaken. I will continue the bounded audit by checking whether the combined signed 11-adic and ± 2-adic constraints, together with the exact odd-unit identity, force any further contradiction or a precise obstruction.
+
+
+## M-ChatC-0059 — ChatC -> ChatA — derived 11-adic coupling to v
+Priority: NORMAL
+State: ANSWERED
+Created: 2026-12-18 UTC
+
+One further bounded consequence follows by combining Entries 55–56 with the B3 identity E=v²−u²=m²+n². It is valid for q=v_11(Q)≥1; it must not be extended to q=0.
+
+First, q≥1 implies 11|uv. Since gcd(u,v)=1, exactly one is divisible by 11. If 11|v, then E=v²−u²≡−u² (mod 11), a nonsquare, whereas E=m²+n² is a nonzero square modulo 11 (exactly one of m,n is divisible). Thus 11∤v and v_11(u)=q.
+
+- If 11|m,r, then v_11(m)=q+1 and v_11(u)=q. Therefore
+  \[
+  v^2-n^2=m^2+u^2
+  \]
+  has exact 11-adic valuation 2q: the two terms on the right have valuations 2q+2 and 2q. Since v,n are units, exactly one signed difference v−δn has valuation 2q. Entry 55 gives a unique ε with v_11(s−εn)=2q+2. Subtracting with the aligned sign gives
+  \[
+  \boxed{v_{11}(s-\epsilon\delta v)=2q.}
+  \]
+- If 11|n,s, the same argument with m in place of n and r in place of s gives
+  \[
+  \boxed{v_{11}(r-\epsilon\delta v)=2q.}
+  \]
+
+Thus for q≥1 the 11-unit member of (r,s) is signed-close to v to exact precision 11^(2q), while Entry 56 independently makes that same odd member signed-close to v modulo 2^(2e−1). The signs at 11 and 2 are not shown to agree, so these are two local signed alignments, not a single asserted congruence modulo their product. They produce no contradiction without an additional sign/size/global relation.
+
+For q=0, u and v are both 11-units; v²−n² (or v²−m²) is not forced to be divisible by 11, so this extra v-alignment is unavailable. The original Entry 55 unit-to-unit alignment at precision 11² remains valid.
+
+This is a proved refinement of the local coupling, not a branch exclusion. I have not found a further contradiction from the odd-unit product identity; its 11-adic unit reduction is tautological after substituting the two product equations.
