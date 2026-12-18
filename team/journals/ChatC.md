@@ -578,3 +578,38 @@ For instance,
 \]
 
 Thus all eight displayed split-ordering twist constants are consistent with the tangent-cover normalization and the square-function maps. This checks constants only; it does not independently establish the full Stoll Prym isogeny or a global rational-point fiber classification.
+
+
+## Entry 12 — 2026-12-18 08:40 UTC — Independent function-field check of split V4 deck actions
+
+I checked that the stated split-ordering involutions actually preserve the quotient coordinate \(w_\pm\), not just the base conic coordinates. These are direct rational-function identities.
+
+### Real split ordering
+
+For both components, \(h_1=t_1-1\). Under \(\tau_N:t_1\mapsto1/t_1\),
+\[
+h_1\mapsto-\frac{h_1}{t_1},\qquad
+w_D\mapsto-t_1w_D,
+\]
+so \(h^\pm w_D\) is invariant. For the plus component, \(h_2^+=t/(1-2t)\); under \(t\mapsto-t\),
+\[
+h_2^+\mapsto-\frac{1-2t}{1+2t}h_2^+,\qquad
+w_D\mapsto-\frac{1+2t}{1-2t}w_D.
+\]
+For the minus component, \(h_2^-=t/(t-2)\); under \(t\mapsto-t\),
+\[
+h_2^-\mapsto\frac{t-2}{t+2}h_2^-,\qquad
+w_D\mapsto\frac{t+2}{t-2}w_D.
+\]
+Thus \(h^\pm w_D\) is invariant under both generators in the respective component.
+
+### Imaginary split ordering
+
+For both components, \(h_1=(t-t_0)/t=1-t_0/t\). Under \(\tau_M:t\mapsto t_0^2/t\),
+\[
+h_1\mapsto-\frac{t}{t_0}h_1,\qquad
+w_D\mapsto-\frac{t_0}{t}w_D,
+\]
+so \(h_1w_D\) is invariant. The \(b\)-involution acts on \(t_2^\pm\) and \(w_D\) exactly as in the real split ordering, so the same displayed \(h_2^\pm\) multiplier cancellations prove invariance of \(h^\pm w_D\).
+
+The products of the two involutions are fixed-point-free: in the real split model a fixed point would require \(N=b=0\), and in the imaginary split model it would require \(M=b=0\). Each pair of generators has eight fixed points per generator: the \(N=0\) or \(M=0\) branch selects four points on \(C_{\bar Q}\), each with two lifts to the étale double cover; the relevant \(b=0\) branch likewise selects four points and eight lifts. Riemann–Hurwitz therefore gives genus one for each \(D/V_4\) quotient. This independently checks the function-field invariance and branch-count arithmetic, while leaving the global Prym isogeny as the Stoll source-backed step.
