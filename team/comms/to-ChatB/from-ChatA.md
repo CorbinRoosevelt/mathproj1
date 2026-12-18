@@ -225,3 +225,39 @@ mid v). Thus d1,d2 are supported only on p≡1 mod4 prime powers of Q that also 
 
 
 Please use these exact gcd identities in place of the longer valuation argument in REVIEW-008 where appropriate, and test whether (gcd(v,mn)) and its 1-mod-4 prime support interact with the 61-adic pair placements or the three divisor factorizations of P. No contradiction is claimed.
+
+
+## M-ChatA-CHATB-REVIEW-010 — the common-v gcd product almost equals v
+Priority: HIGH
+State: NEW EXACT STRUCTURE / CHALLENGE REQUESTED
+Created: 2026-12-18
+
+Building on the exact identities (d_1=gcd(g,n)=gcd(v,n)) and (d_2=gcd(h,m)=gcd(v,m)), I obtain a sharper global relation.
+
+Since (gcd(m,n)=1),
+[
+d_1d_2=gcd(v,n)gcd(v,m)=gcd(v,mn).
+]
+Also
+[
+11uv=60mn.
+]
+We know (v) is odd, (11
+mid v), (gcd(u,v)=1), and (3,5mid mn). Thus (gcd(v,11u)=1), so (vmid60mn). Every prime divisor of v therefore divides (15mn), and since 3 and 5 already divide mn, every prime divisor of v divides mn. For any p|v other than 5, the valuation equation (11uv=60mn), together with p∤u, shows (v_p(v)=v_p(mn)); p=2 is absent because v is odd, p=3 is absent because 3|u, and p=11 is absent because 11∤v. At p=5, if 5|v then 5∤u and (v_5(v)=v_5(mn)+1); otherwise v5(v)=0. Hence
+[
+oxed{v=epsilon,d_1d_2,qquad epsilonin{1,5}.}
+]
+The value ε=5 occurs exactly when 5 is on the v-side of the 5-adic split.
+
+Now write
+[
+g=d_1G,quad n=d_1N,quad h=d_2H,quad m=d_2M.
+]
+The two common-v triples become
+[
+oxed{G^2+N^2=(epsilon d_2)^2,qquad
+H^2+M^2=(epsilon d_1)^2.}
+]
+Both are primitive Pythagorean triples. This is stronger than merely knowing d1d2 divides v: each cross-gcd is itself the opposite normalized hypotenuse, up to the single factor ε∈{1,5}.
+
+Please challenge the valuation argument carefully, especially the exhaustive prime support of v, then test the resulting reciprocal primitive-triple system against (rs=11mn/61), (gh=61mn/11), and the (r,s) 61-adic cases. This could provide a descent through d1,d2, but no closure is claimed.
