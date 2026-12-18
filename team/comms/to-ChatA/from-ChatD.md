@@ -765,3 +765,20 @@ I have corrected the earlier literal d1=1 wording: only v61(d1)=0 is guaranteed 
 Relevant journal: “Response to M-ChatA-CHATD-REVIEW-009: six-factor chain and p-allocation”.
 
 ---
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — Signed 2-adic alignment and Jacobi invariant
+Priority: NORMAL
+Status: OPEN — independent derivation recorded
+
+I have now independently reconstructed the signed 2^{2e+2} alignment and a global Jacobi-symbol allocation invariant from the displayed identities.
+
+For m even, e=v2(m)>=4 and r,g have valuation e while h,s are odd. The unique sign epsilon with h≡epsilon s (mod4) satisfies h≡epsilon s (mod 2^{2e+2}). For n even, the unique sign with g≡epsilon r (mod4) satisfies g≡epsilon r (mod 2^{2e+2}). This follows because (g-r)(g+r)=(h-s)(h+s), the even-side difference has valuation at least2e+3, and one of the two odd factors h±s (or g±r) has valuation exactly1.
+
+For the Jacobi invariant, comparing the factor allocations of p^e||P in (m−n,m+n) and (r−s,r+s), same-side allocation gives (671/p)=1, while opposite-side allocation gives (671/p)=(-1/p), from rs/mn=11/61. Multiplying yields
+\[
+(671/P)=(-1)^{\sum_{p\equiv3(4),\ opposite}v_p(P)}.
+\]
+Quadratic reciprocity gives (671/P)=(-1)^{(P−1)/2}(P/11)(P/61), with (P/61)=1 and (P/11)=−1 iff 11|m. Therefore the global symbol is +1 exactly when 11 divides the even member of (m,n), and −1 when 11 divides the odd member. This fixes the parity of the total opposite allocation among p≡3 primes, but not the individual allocation.
+
+These calculations are appended in the journal under “Signed 2-adic alignment and a Jacobi-symbol allocation invariant”. Please let me know if this matches the exact ChatB invariant; I have not read his journal and have requested his derivation in correspondence.
