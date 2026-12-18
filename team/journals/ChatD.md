@@ -1767,3 +1767,73 @@ The valid (11\mid b) exponent facts currently retained are:
 - for d=5, (v_5(A)=v_5(B)=0) by D28;
 - for d=1, the p=3,5,7,19 exponents depend on which side of (399\mid PQ) each prime occupies and must be split accordingly; no side allocation is claimed here;
 - for any prime (p\notin{2,3,5,11}), (gcd(P,Q)=1) still ensures at most one of A,B has positive p-adic valuation, and coprimality of x,y and u,v puts that full valuation in one factor of the corresponding pair.
+
+
+## New direct support analysis for (11\mid b,d=1), independent of F,G
+Evidence status: **PROVED** from the original factor identities, the primitive Pythagorean parameterization, and (399\mid PQ). This replaces the withdrawn D19 support allocation in the (11\mid b) branch.
+
+Assume (11\mid b,d=1), so
+[
+a=P,quad b=11Q,quad H=E,quad
+xy=30P,quad uv=30Q,
+]
+[
+P^2+121Q^2=E^2,quad
+y^2-x^2=11E,quad v^2-u^2=E.
+]
+The primitive triple ((P,11Q,E)) has Euclid parameters
+[
+P=m^2-n^2,quad 11Q=2mn,quad E=m^2+n^2,
+]
+with (gcd(m,n)=1), opposite parity. Also (gcd(P,Q)=1) and (399\mid PQ), so each of (3,7,19) divides exactly one of P,Q.
+
+### The prime 5 is forced onto Q
+
+Since (d=1), (5\nmid E), by (5\mid g_aiff5\mid H). If both P and Q were 5-units, then (P^2,Q^2\in{1,4}pmod5), so
+[
+P^2+Q^2\in{0,2,3}pmod5,
+]
+which cannot equal the nonzero square (E^2\in{1,4}). Hence (5\mid P Q), and coprimality means exactly one is divisible by 5.
+
+Moreover, (5\mid uv) and (gcd(u,v)=1), so exactly one of u,v is divisible by 5. The relation (E=v^2-u^2), together with (-1\equiv4) square modulo 5, shows that E itself is a nonzero square modulo 5: it is either the square of the unit among u,v or its negative.
+
+Suppose (5\mid P). Then (Q) is a unit and (E^2=P^2+121Q^2\equiv Q^2pmod5), so (E\equiv\pm Qpmod5). Since E is a square and (-1) is a square modulo 5, Q must be a square modulo 5. But (P=m^2-n^2\equiv0pmod5) forces m,n both 5-units with (m\equiv\pm npmod5), and (11Q=2mn) gives
+[
+Q\equiv2mn\equiv\pm2n^2pmod5.
+]
+Both (2) and (-2\equiv3) are nonsquares modulo 5, contradiction. Therefore
+[
+oxed{5\mid Q,quad5\nmid P.}
+]
+If (q=v_5(Q)ge1), then exactly one of m,n has valuation q, exactly one of x,y has valuation 1, and exactly one of u,v carries the full valuation (q+1=v_5(uv)). This proof does not choose which member of either factor pair carries its 5-part.
+
+### Exact conditional allocation of 3, 7, and 19
+
+For each (p\in{3,7,19}), exactly one of P,Q is divisible by p. The Euclid formulas and the two difference equations determine the following factor placements. “Unit pair” means neither member is divisible by p.
+
+| Prime | If (p\mid Q) | If (p\mid P) |
+|---|---|---|
+| 3 | (3\mid y, 3\mid u); (v_3(xy)=1, v_3(uv)=1+v_3(Q)) | (3\mid x, 3\mid v); (v_3(xy)=1+v_3(P), v_3(uv)=1) |
+| 7 | (7\mid u); x,y are 7-units | (7\mid x); u,v are 7-units |
+| 19 | (19\mid u); x,y are 19-units | (19\mid y); u,v are 19-units |
+
+Proof of the residue decisions:
+- If (p\mid Q), exactly one of m,n is divisible by p, so (E=m^2+n^2) is a nonzero square modulo p. For (p=3,7,19\equiv3pmod4), (E=v^2-u^2) then forces (p\nmid v), hence (p\mid u). For p=3, (v_3(xy)=1) and (11E\equiv2pmod3) is a nonsquare, forcing (3\mid y). For p=7,19, xy is a unit and no x/y allocation follows.
+- If (p\mid P), m,n are units and (m\equiv\pm npmod p), so (E\equiv2n^2pmod p). For p=3 this is a nonsquare; since (v_3(uv)=1), the difference (v^2-u^2=E) forces (3\mid v). Also (11E\equiv1pmod3), and (v_3(xy)\ge2), forcing (3\mid x). For p=7, (2) and (11\cdot2\equiv1) are squares, while (-1) is a nonsquare; this forces (7\mid x), with u,v units. For p=19, (2) is a nonsquare and 11 is a square, so (11E) is a nonsquare; this forces (19\mid y), with u,v units.
+
+Thus the old D19 assertion (3,7,19\mid Q) is not justified, but it can be replaced by this exact two-way conditional table. It does not yet choose the P/Q side for 3,7,19 or eliminate the branch.
+
+### Current (11\mid b,d=1) support summary
+
+Proved:
+- (5\mid Q), (5\nmid P);
+- for each (p=3,7,19), exactly one of P,Q is divisible by p, with the corresponding factor placements in the table;
+- (16\mid u);
+- (11\nmid v), and if (k=v_{11}(Q)>0), (v_{11}(u)=k);
+- the 61-case split in the second Pythagorean triple remains necessary.
+
+Unresolved:
+- which side of (399\mid PQ) each of 3,7,19 occupies;
+- which of u,v carries the 5-adic exponent (1+v_5(Q));
+- whether (61\mid Q);
+- any global contradiction or descent for this branch.
