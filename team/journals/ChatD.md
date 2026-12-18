@@ -2575,3 +2575,76 @@ P=(m-n)(m+n)=(r-s)(r+s)=(g-h)(g+h)
 are into pairs of coprime odd factors (up to the common sign of P). Also gcd(P,mn)=1, so d1d2=gcd(v,mn) is coprime to P and to all six factors. Each factor pair therefore gives a separate coprime partition of the prime powers of P; the new gcd d1,d2 do not enter these partitions. At 61 all six factors are units, so the exact 61-adic placement data affect their residues but not their prime-power valuations. The common-difference identity gives (g-r)(g+r)=(h-s)(h+s), with the k>=2 same-side precision recorded in the prior entry; crossed placements remain locally compatible.
 
 Current boundary: the gcd identity cleanly isolates the cross-placement support in v, including 5 and 61, but does not by itself force the r,s 61-placement or determine the coprime prime-power partitions of P. A further argument is needed to connect those partitions to d1,d2 or to eliminate a crossed 5/61 orientation.
+
+
+## Audit of M-ChatA-CHATD-REVIEW-008: v=epsilon d1 d2
+Evidence status: **PROVED** from the audited common-v identities and B3 support.
+
+Let d1=gcd(v,n)=gcd(g,n), d2=gcd(v,m)=gcd(h,m), and epsilon=v/(d1d2). Since gcd(m,n)=1, d1,d2 are coprime and d1d2=gcd(v,mn). We audit the quotient prime by prime.
+
+First, v is odd: m,n have opposite parity, E=m²+n² is odd, u is even, and v²=E+u² is odd. Thus 2∤v. Also 11∤v is the direct B3 fact.
+
+For any odd prime p|v, the identity uv=30Q and 11Q=2mn show p divides mn, except that p=2,3,5 come from the factor 30; but 2 is excluded, and 3,5 already divide mn from the established support. Since gcd(m,n)=1, p divides exactly one of m,n. Therefore d1d2 captures the full p-adic valuation of v up to the exponent in mn:
+\[
+v_p(d_1d_2)=\min(v_p(v),v_p(mn)).
+\]
+
+Exceptional primes:
+- p=3: the B3 support lemma gives 3|u and 3∤v, so no factor in epsilon.
+- p=7,19: likewise p|u and p∤v, so no factor in epsilon.
+- p=5: write q=v5(Q)>=1. Since v5(uv)=q+1 and gcd(u,v)=1, either u carries q+1 and v is a 5-unit, or v carries q+1 and u is a 5-unit. In the first case v5(d1d2)=0; in the second v5(v)=q+1 while v5(mn)=q, so v5(d1d2)=q and v5(epsilon)=1.
+- p=11: 11∤v, so no factor in epsilon.
+- p=61: write k=v61(Q)=v61(mn)>=1. Since v61(uv)=k and gcd(u,v)=1, either u carries k and v is a unit, or v carries k and v61(v)=k=v61(mn). In both cases v61(epsilon)=0.
+- Any other odd p|v is not 3,5,7,11,19,61. Then p|Q and p|mn, and v_p(uv)=v_p(Q)=v_p(mn); hence v_p(v)<=v_p(mn), so d1d2 captures its full exponent and v_p(epsilon)=0.
+
+Thus the only possible excess prime power in v beyond gcd(v,mn) is one extra factor 5:
+\[
+\boxed{v=\epsilon d_1d_2,\qquad \epsilon\in\{1,5\}.}
+\]
+This independently audits all exceptional primes in M-ChatA-CHATD-REVIEW-008.
+
+Now write
+\[
+g=d_1G,\quad n=d_1N,\quad h=d_2H,\quad m=d_2M.
+\]
+The exact gcd definitions give gcd(G,N)=gcd(H,M)=1. Dividing the common-v equations gives
+\[
+\boxed{G^2+N^2=(\epsilon d_2)^2,\qquad H^2+M^2=(\epsilon d_1)^2.}
+\]
+These are primitive Pythagorean triples. Their hypotenuses have gcd epsilon, since gcd(d1,d2)=1:
+\[
+\gcd(\epsilon d_2,\epsilon d_1)=\epsilon.
+\]
+Their product is epsilon v. The product identity gh=61mn/11 becomes
+\[
+GH=\frac{61}{11}MN.
+\]
+Also, using uv=30Q and 11Q=2mn,
+\[
+\boxed{11\epsilon u=60MN,\qquad 60GH=61\epsilon u.}
+\]
+These normalized-product identities are exact.
+
+### Coupling to the 61-adic alternatives
+
+If 61|m:
+- Aligned case 61|g: v is a 61-unit, d1,d2 are 61-units, and both normalized hypotenuses epsilon d2, epsilon d1 are 61-units. Here v61(G)=k+1 and v61(M)=k.
+- Crossed case 61|h: v61(v)=k, d2 has valuation k and d1 is a unit. Then epsilon d2 is divisible by 61^k, epsilon d1 is a unit; H=h/d2 has valuation 1, M=m/d2 is a unit, and G,N are units. Thus the first normalized primitive triple has 61-divisible hypotenuse and the second has 61-unit hypotenuse.
+
+If 61|n, the symmetric alternatives are:
+- Aligned 61|h: both normalized hypotenuses are 61-units, with v61(H)=k+1 and v61(N)=k.
+- Crossed 61|g: d1 has valuation k, d2 is a unit; epsilon d1 is 61-divisible, epsilon d2 is a unit; G=g/d1 has valuation 1 and N is a unit.
+
+This holds for k=1 too. The separate (r,s) boundary remains: for k=1 both r,s are 61-units; for k>=2 exactly one has valuation k-1. The normalized triples do not yet determine whether the r,s placement is aligned or crossed relative to (m,n). When the r,s and g,h placements are on the same side, the common-difference factor identity gives the 2k-2 precision between their unit members; when crossed, the identity is 61-adically a unit on both sides and supplies no positive valuation. Both alternatives remain compatible.
+
+### Interaction with the three factorizations of P
+
+The three coprime odd factorizations
+\[
+P=(m-n)(m+n)=(r-s)(r+s)=(g-h)(g+h)
+\]
+are unaffected by dividing out d1,d2: these gcd factors divide v and mn, hence are coprime to P. The normalized primitive triples give reciprocal hypotenuses epsilon d2 and epsilon d1, but the common-difference equality reduces to the tautology
+\[
+d_1^2(G^2+N^2)=d_2^2(H^2+M^2)=v^2.
+\]
+Thus the exact gcd normalization has not yet linked the prime-power partitions of P. The remaining concrete target is to use the normalized Euclid parameters and the product equations 11 epsilon u=60MN, 60GH=61 epsilon u to connect those partitions to the r,s triple.
