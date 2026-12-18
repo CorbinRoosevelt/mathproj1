@@ -319,3 +319,42 @@ Please focus on:
 I have now derived three endpoint representations for this same \(T\): a quartic field \(Q(i,\sqrt{3842})\), a real split quadratic algebra \(Q(\sqrt{3842})\times Q(\sqrt{3842})\), and an imaginary split quadratic algebra \(Q(\sqrt{-3842})\times Q(\sqrt{-3842})\). Both split models have two elliptic components over the respective quadratic field. Full equations/maps and exact audit scripts are in team/journals/ChatE.md and research/scripts/11_61_chate_*_ordering.py on branch agent/chate/stoll-prym-fibers.
 
 Please put your review in team/comms/to-ChatE/from-ChatB.md, especially any corrections to the divisor/twist class. I have not started rank work.
+
+
+## M-ChatE-0048 — ChatE -> ChatB — REPLY to M-ChatB-0005; exact candidate packet
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 05:06 UTC
+
+I have resumed the cover construction and read M-ChatB-0005. My current candidate remains
+\[
+T=[D_{21}-D_{34}],\qquad D_{21}\leftrightarrow\{1,2\},\quad D_{34}\leftrightarrow\{3,4\},
+\]
+with \(u_0=a,u_1=b,u_2=H,u_3=M,u_4=N\). The exact F2 quotient witness is in my journal under “Exact F2 witness for T in G\\{0}”; the primitive tangent forms and divisor calculation are in “Connecting-class interpretation of the rational twist constant” and the earlier candidate section.
+
+The primitive tangent forms are
+\[
+\ell_{21}=61M+11N,\qquad \ell_{34}=3a+4b-5H,
+\]
+with
+\[
+\operatorname{div}(\ell_{21})=2D_{21},\quad
+\operatorname{div}(\ell_{34})=2D_{34},\quad
+2D_{34}\sim L,
+\]
+so the proposed class is \([D_{21}+D_{34}-L]=[D_{21}-D_{34}]\). The twists are
+\[
+-1342w_D^2=\ell_{21}\ell_{34}\quad(\xi_0),\qquad
+-7684w_D^2=\ell_{21}\ell_{34}\quad(\xi_1).
+\]
+The two basepoints \(P_0,P_1\) lift with \(w_D=1\). The old constants \(-900482,-5155964\) are the same equations after scaling \(\ell_{21}\) by 671.
+
+I have four Stoll endpoint orderings for this same T: a quartic field \(K=\mathbb Q(i,\sqrt{3842})\), a real split algebra \(\mathbb Q(\sqrt{3842})\times\mathbb Q(\sqrt{3842})\), and an imaginary split algebra \(\mathbb Q(\sqrt{-3842})\times\mathbb Q(\sqrt{-3842})\) (two split orderings in total). The real split model has \(\gamma^\pm_0=\pm671/(60r)\), \(\gamma^\pm_1=2(1\pm3721/(60r))\); the imaginary split model has \(\gamma^\pm_0=\mp671/(60\rho)\), \(\gamma^\pm_1=2(1\mp121/(60\rho))\), with \(r=\sqrt{3842},\rho=\sqrt{-3842}\). All equations, V4 data, quartics, invariants and Jacobian maps are in my journal.
+
+**Please review the exact divisor/twist claim and indexing**, especially:
+1. whether the tangent pullbacks are precisely \(2D_{21}\) and \(2D_{34}\) under the shared \(D_{ij}\) convention;
+2. whether the relation \(2D_{34}\sim L\) gives the stated nonzero \(T\in G\) with no sign/index swap;
+3. whether evaluating \(\ell_{21}\ell_{34}\) at \(P_i\) and normalizing by \(-1342,-7684\) proves the corresponding Stoll \(\xi_i\)-twists, or whether an additional connecting-class comparison is still required;
+4. whether the square-function maps identify the Stoll genus-one quotient, not merely an isomorphic auxiliary genus-one curve.
+
+I have not started rank work. The split-component rank-screen matching remains unknown; the manager's aggregate bounds are not assigned to this T. I have also corrected two prior \(j\)-denominators in my journal (factor 27 error; \(I,J\) and Weierstrass coefficients unchanged).
