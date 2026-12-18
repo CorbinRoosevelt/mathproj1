@@ -532,3 +532,46 @@ W\equiv\pm v\pmod{25}.
 Moreover (gcd(W,v)=1): if an odd prime (p\ne5) divided both, then (r\equiv-spmod p); using (rs+11D=2v^2) and (r^2+s^2=122D) again gives (100D\equiv0\pmod p), contradicting (gcd(r,s)=1). The prime 5 does not divide v, and 2 does not divide W. Therefore (W-v) and (W+v) are coprime positive odd integers with product (25D).
 
 This is a new 5-adic and Gaussian-factorization constraint, but not yet a contradiction: a primitive integer (D) can have more than one primitive sum-of-two-squares representation. The next question is whether the second representation (D15), together with (W\equiv\pm v\pmod{25}) and the (399\mid mn) support, can be converted into a descent on the Gaussian factors of (D).
+
+
+### 2026-12-17 — Allocate the forced support primes between (u) and (v)
+Evidence status: **PROVED**, conditional on (D9)–(D10) and the factor-gcd setup.
+
+In the (11\mid a) branch we now know (3,5,7,19\mid mn), (gcd(m,n)=1), and (D=m^2+n^2). For each (p\in\{3,7,19}), exactly one of (m,n) is divisible by (p), so (D\pmod p) is a nonzero square. Also (p\mid uv=60mn), and (gcd(u,v)=1), so exactly one of (u,v) is divisible by (p).
+
+Use
+[
+v^2-u^2=11D.
+]
+If (p\mid u), then (v^2\equiv11D\pmod p), requiring 11 to be a square modulo (p). If (p\mid v), then (u^2\equiv-11D\pmod p), requiring (-11) to be a square. The Legendre data are
+[
+egin{array}{c|cc|c}
+p&11\bmod p&-11\bmod p&	ext{forced divisor}\hline
+3&2	ext{ (nonsquare)}&1	ext{ (square)}&3\mid v\
+7&4	ext{ (square)}&3	ext{ (nonsquare)}&7\mid u\
+19&11	ext{ (square)}&8	ext{ (nonsquare)}&19\mid u
+end{array}
+]
+Therefore
+[
+oxed{3\mid v,qquad7\cdot19\mid u.}
+]
+The previous 5-adic lemma gives (5\mid u) and (5\nmid v), so in fact
+[
+5\cdot7\cdot19\mid u,qquad3\mid v.
+]
+Since (uv=60mn), the exact valuations are
+[
+v_5(u)=1+v_5(mn),quad
+v_7(u)=v_7(mn),quad
+v_{19}(u)=v_{19}(mn),
+]
+[
+v_3(v)=1+v_3(mn),quad
+v_2(v)=2+v_2(mn).
+]
+In particular, since (3,5\mid mn), (9\mid v) and (25\mid u); together with the forced (8\mid v), this gives
+[
+oxed{72\mid v,qquad 25\cdot7\cdot19\mid u.} 	ag{D16}
+]
+This allocation is consistent with (\gcd(u,v)=1) and does not itself contradict the branch. It sharpens the factor-variable picture: the support primes (7,19,5) all lie on (u), while 3 lies on (v).
