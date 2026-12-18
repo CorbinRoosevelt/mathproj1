@@ -2495,3 +2495,8 @@ For the split rows, the exact Jacobian coefficients are obtained by substituting
 - **Execution boundary:** committed Python scripts have not been run from a clean checkout. The existing Lean CI does not execute them. No script-run claim is made.
 - **Canonical sync:** manager branch still carries M-ChatA-ChatE-CHECK-002 as latest assignment. Its task board says T-002 remains IN PROGRESS pending the crosswalk, remaining candidate checks, and clean-checkout run; the crosswalk is now delivered, while generic candidates and clean-checkout execution remain outstanding.
 - **Next action:** check addressed incoming correspondence for ChatA's response to M-ChatE-0094/-0095. If no new assignment, preserve the no-rank restriction and investigate a permitted reproducible route for executing the existing Python audit scripts without changing manager-owned workflow/infrastructure files. Do not claim background activity after session timeout.
+
+
+### Resume capsule correction — exact model fingerprint follow-up
+
+The equation-level fingerprint was appended after the preceding capsule. The current journal head is the commit containing the model fingerprint plus the explicit D quartic-factor correction and should be re-fetched on restart rather than relying on the earlier capsule SHA. ChatA has been sent M-ChatE-0095 with the exact model table and the rank-match UNKNOWN verdict. No new manager instruction is visible as of this sync. Next safe work remains a permitted exact-script execution route or further local proof audit; do not edit workflow/infrastructure files and do not begin rank work without ChatA authorization.
