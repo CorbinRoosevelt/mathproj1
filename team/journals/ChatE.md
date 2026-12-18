@@ -2024,3 +2024,24 @@ and its square is exactly
 \frac{1+3721/(60r)}{1-3721/(60r)}
 \]
 as required by the \(\xi_1\) quartic. The exact \(K=\mathbb Q(i,r)\) cross-multiplication assertions are now in the candidate audit script and passed in Python. This completes the \(P_0^*,P_1^*\) boundary values for all four endpoint orderings (A–D), with A's values already recorded in the original quartic-model section and B/D in the split-ordering sections.
+
+
+### Complete projective parameter labels and Prym restriction for the four orderings
+The conic parameter values for all four endpoint orderings are now recorded in one place:
+\[
+\begin{array}{c|c|c|c|c}
+\text{ordering}&P_0&P_0^*&P_1&P_1^*\\\hline
+A:\ (2,1,3,4,0)&t=\infty&t=0&t=1&t=-1\\
+B:\ (1,2,3,4,0)&s=0&s=0&s=50&s=-50\\
+C:\ (2,1,4,3,0)&t=0&t=\infty&t=1&t=-1\\
+D:\ (1,2,4,3,0)&s=0&s=0&s=50&s=-50
+\end{array}
+\]
+For B and D, the first two labels are the same projective point in the retained conic coordinates; their two lifts are distinguished by the genus-one \(W\)-coordinate. For A and C, the retained conic coordinates distinguish \(P_0,P_0^*\).
+
+For each ordering the degree-four quotient \(D_{T,\xi}\to F_{T,\xi}\) is the quotient by the displayed \(V_4\) action, with fixed-point counts \(8,8,0\) for the three nonidentity elements. Riemann–Hurwitz gives genus one for \(F_{T,\xi}\), and the three intermediate quotient genera are \(3,3,5\). The associated Prym is \(\mathbb Q\)-isogenous by Stoll's Case-1 theorem to:
+- \(\operatorname{Res}_{K/\mathbb Q} E_{T,\xi}\) for A and C, where \(K=\mathbb Q(i,r)\);
+- \(\operatorname{Res}_{F/\mathbb Q}(E^+_{T,\xi}\times E^-_{T,\xi})\) for B, where \(F=\mathbb Q(\rho)\);
+- \(\operatorname{Res}_{F/\mathbb Q}(E^+_{T,\xi}\times E^-_{T,\xi})\) for D, where \(F=\mathbb Q(r)\).
+
+The degree-four quotient and fixed-point/Riemann–Hurwitz calculations are exact function-field results. The Prym-to-Weil-restriction isogeny is still marked SOURCE-STATED / RECONSTRUCTED pending the independent divisor-cocycle comparison requested from ChatB; it is not promoted to a proved geometric isogeny merely from the Jacobian equations.
