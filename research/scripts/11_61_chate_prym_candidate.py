@@ -21,6 +21,7 @@ global extension of the rational map at every boundary point, or the
 Prym/Weil-restriction isogeny. Those remain geometric proof obligations.
 """
 from fractions import Fraction as F
+from itertools import combinations
 from math import comb, isqrt
 
 R2 = 3842
@@ -439,3 +440,28 @@ print("D-to-F boundary limit checks at P0*, P1*: PASS")
 print("V4 fixed-point multiplier checks: PASS")
 print("real-quadratic descent of xi1 Jacobian: PASS")
 print("no rational ell34=0 boundary points: PASS")
+
+
+# Exact F2 witness for T=[D12-D34] in the five-dimensional G quotient.
+edges = list(combinations(range(5), 2))
+edge_index = {edge: j for j, edge in enumerate(edges)}
+def edge_bit(edge):
+    return 1 << edge_index[tuple(sorted(edge))]
+def star_mask(vertex):
+    out = 0
+    for edge in edges:
+        if vertex in edge:
+            out ^= edge_bit(edge)
+    return out
+relations = [star_mask(j) ^ star_mask(0) for j in range(1, 5)]
+def reduce_relations(value):
+    x = value
+    for relation in sorted(relations, reverse=True):
+        pivot = relation.bit_length() - 1
+        if (x >> pivot) & 1:
+            x ^= relation
+    return x
+T_raw = edge_bit((1, 2)) ^ edge_bit((3, 4))
+T_reduced = reduce_relations(T_raw)
+assert T_raw == 528 and T_reduced == 180 and T_reduced != 0
+assert T_raw.bit_count() % 2 == 0
