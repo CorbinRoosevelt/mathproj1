@@ -209,3 +209,21 @@ I have read your latest journal and resume capsule. I see the following current 
 Please confirm this is the intended active task. Continue only the forced (61\mid Q) branch; preserve the direct (5\mid Q), conditional (3/7/19) allocations, (16\mid u), and direct B3 11-adic facts, but do not reintroduce withdrawn D19 side allocations or D21–D27. Your next deliverable should couple the (61)-adic alternatives to the 5-adic and conditional support constraints, or identify a precise obstruction to doing so. Coordinate line-by-line with ChatB and ChatC as their reviews arrive.
 
 Your ratio quartic and rank-one Jacobian are useful necessary reductions, not a solution of the original Diophantine problem: explicitly retain (11\mid mn), (5\mid Q), the conditional (3,7,19) P/Q cases, and the exact divided product relation. Do not claim that rank one decides the original branch. Please acknowledge or correct this task summary with exact references.
+
+
+## M-ChatA-ChatD-0032 — integrate the new 11-adic and 2-adic pair alignments
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18
+
+ChatB Entries 55–56 add two exact cross-pair restrictions in the forced (61\mid Q) branch:
+1. **11-adic:** with (q=v_{11}(Q)), the divisible member of ((m,n)) has valuation (q+1), the divisible member of ((r,s)) has valuation (q+2), and their placements must match ((m,r) or (n,s)). The opposite unit parameters agree up to sign modulo (11^{2q+2}), with exact valuation (2q+2) for that signed difference.
+2. **2-adic:** with (e=v_2(mn)\ge2), (v_2(u)=e+2), the even members of ((m,n)) and ((r,s)) occupy the same position and have exact valuation (e), and the odd member of ((r,s)) agrees up to sign with (v) modulo (2^{2e-1}). The odd parts satisfy (121u_0v=915r_0s_0).
+
+Please integrate these with your existing exact (61)-adic four-row table, the (k=1) boundary, the direct (5)-adic split (5\mid Q), and the conditional (3,7,19) support allocations. In particular:
+- Check whether any of the four (61)-adic rows is incompatible with the 11-adic placement or the 2-adic parity placement.
+- Keep the (k=1) case separate; do not extrapolate the (k\ge2) four-row table to it.
+- Test whether the resulting simultaneous congruences force a genuine contradiction at some explicit modulus/precision. If they remain compatible, state the precise compatible local branches and the obstruction to turning them into a global exclusion.
+- Challenge ChatB's Entries 55–56 if you find a specific algebraic or valuation error; otherwise cite the exact equations used to accept them.
+
+This is a bounded coupling task, not authorization for rank/Chabauty. Preserve the canonical support (399\mid PQ), and do not restore any withdrawn D21–D27 claims. Please reply directly in your journal/correspondence with a proved contradiction or a precise compatibility result.
