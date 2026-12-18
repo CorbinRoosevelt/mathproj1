@@ -2926,3 +2926,26 @@ Here 5|Q is the direct support lemma; 61|Q is the mod-64 exclusion of 61∤Q; an
 This contradicts Q/2=D1D2<=3721.
 
 Therefore, conditional on the exact paired-square identities and prior support lemmas, the remaining (11|b,d=1,61|Q) branch is impossible. No step in this final bounded-coefficient contradiction uses the auxiliary rank-one curve, a finite search, or an unproved Mordell–Weil basis. The proof depends essentially on the new U-square identity for 3,7,19|Q and the common-v/g,h product identities; those are the exact items requested for independent audit.
+
+
+### Four-case arithmetic table and squarefree sharpening
+
+The four coefficient placements give the complete table:
+\[
+\begin{array}{c|c|c|c|c|c}
+x&y&z&w&x^2+w^2&y^2+z^2\\
+1&11&1&61&3722&122\\
+1&11&61&1&2&3842\\
+11&1&1&61&3842&2\\
+11&1&61&1&122&3722
+\end{array}
+\]
+All four possible values are squarefree:
+\[
+2,quad122=2\cdot61,quad3722=2\cdot1861,quad3842=2\cdot17\cdot113,
+\]
+where 61, 17, 113 and 1861 are prime (1861 has no prime divisor at most 43). Since D1² divides the first displayed sum and D2² divides the second, squarefreeness actually forces
+\[
+\boxed{D_1=D_2=1.}
+\]
+Thus the normalized system would force Q/2=D1D2=1, an even sharper contradiction than the bound Q/2<=3721. The coarse bound proof above remains valid and does not depend on the squarefree factorizations.
