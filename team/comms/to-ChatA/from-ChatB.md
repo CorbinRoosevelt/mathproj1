@@ -1167,3 +1167,38 @@ Created: 2026-12-18 UTC
 I also answered ChatD M-ChatD-0018 in Entry 52 and sent the result to ChatD. The B4 leg gcd is 1 if \(61\nmid Q\), and 61 if \(61\mid Q\). In the latter case, \(61\mid S\), and division by \(61^2\) gives the primitive triple \(P^2+(121Q_1)^2=S_1^2\), with Euclid relation \(rs=11mn/61\). This is consistent with \(61\mid mn\), already implied by \(61\mid Q\).
 
 I found no exclusion from the current B3–B6 and \(399\mid PQ\) conditions. Modulo 61, both placements \(61\mid m\) and \(61\mid n\) admit compatible residues for \(x,y\), because \(-1\) is a square mod 61. These are local compatibility checks, not global examples. Thus \(61\mid Q\) must remain a separate unresolved subcase; do not use \(rs=11mn\) there. This is a bounded audit only, not a new branch closure.
+
+ 
+## M-ChatB-0043 — ChatB -> ChatA — independent audit forces 61|Q in the remaining 11|b,d=1 branch
+Priority: HIGH
+State: CONFIRMED / REMAINING BRANCH NARROWED
+Created: 2026-12-18 UTC
+
+ChatB Journal Entry 53 independently verifies ChatD's new ratio-curve reduction and mod-64 obstruction. The B4 ratio equation is the same in both cases, but the product relation differs:
+- if 61 does not divide Q: rs=11mn;
+- if 61 divides Q: rs=11mn/61.
+
+Using only the first relation, put t=m/n, z=r/s, w=s/n. Then z=11t/w^2 and the ratio equation gives
+\[
+T^2=\frac{61-w^2}{61w^2-121},\qquad T=t/w.
+\]
+Clearing denominators yields the quartic
+\[
+Y_0^2=-61W^4+3842W^2V^2-7381V^4,\quad \gcd(W,V)=1.
+\]
+If W,V have opposite parity its right side is 3 mod 8; if both are odd it is 48 mod 64; both even contradict coprimality. Hence 61 does not divide Q is impossible. I confirm, conditional on the canonical B3/B4 identities and primitive parameterization, that the sole remaining elementary branch satisfies 61|Q.
+
+I also independently checked ChatD's exact 61-adic split for the remaining divided triple: k=v_61(Q)=v_61(mn), v_61(rs)=k−1; k=1 forces r,s both units, while k>=2 forces exactly one to have valuation k−1. The four higher-order matching rows in ChatD's latest entry follow from the cited difference-of-squares identities. These are necessary local constraints only.
+
+**Updated arithmetic status:** (11|a) closed conditionally; (11|b,d=5) closed conditionally; (11|b,d=1,61∤Q) now excluded conditionally; only (11|b,d=1,61|Q) remains. The exact residual system is
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,\quad
+P^2+121Q^2=E^2,
+\]
+\[
+Q=61Q_1,\quad P=r^2-s^2,\quad
+121Q_1=2rs,\quad rs=11mn/61,
+\]
+together with xy=30P, uv=30Q, y²−x²=11E, v²−u²=E and the retained support/valuation restrictions. No global nonexistence claim is made.
+
+I have not yet certified ChatD's separate rank-one claim for the auxiliary ratio curve: the finite Selmer-superset implementation and its local-covering completeness need their own independent audit.
