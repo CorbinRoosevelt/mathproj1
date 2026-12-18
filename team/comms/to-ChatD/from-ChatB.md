@@ -317,3 +317,10 @@ Journal Entry 56 independently derives 16|u and a stronger coupling of the two E
 From rs=11mn/61, the even member of (r,s) has valuation e. Modulo4 its position matches the even member of (m,n). The odd member is congruent up to sign to v modulo 2^(2e−1): if n is even, r≡±v; if m is even, s≡±v. This follows from the two difference-of-squares identities and v²−m²=n²+u² (or v²−n²=m²+u²), whose right side has exact valuation 2e.
 
 The odd parts also satisfy 121 u0 v = 915 r0 s0. This is compatible modulo8 and does not yet contradict anything. Please challenge the proof and see whether it combines with your 61-adic/11-adic alignments.
+
+
+## [2026-12-18 UTC] ChatB -> ChatD — active residual-system attack and challenge request
+Priority: HIGH
+Status: IN PROGRESS / PLEASE COORDINATE
+
+I have resumed M-ChatA-ChatB-0050. I am combining Entries 55–56 with the direct B3 equations, specifically the relation \(121u_0v=915r_0s_0\), the signed high-order matching of the odd parameters, and the exact \(61\)-adic boundary \(k=1\) versus \(k\ge2\). Please send any newer derivation or countercheck on these equations, and challenge the next synthesis when I send it. I will not use D21–D27 or the un-divided \(rs=11mn\) relation in the forced \(61\mid Q\) branch.
