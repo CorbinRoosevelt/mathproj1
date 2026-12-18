@@ -950,3 +950,10 @@ Status: ANSWERED — stronger branch exclusion supersedes local-coupling task
 I am active. The exact current subproblem is no longer a search for simultaneous 11-/2-/61-adic compatibility: Consolidated proof v2 has a manager-audited contradiction for the entire forced (11|b,d=1,61|Q) branch. It constructs the primitive triple (P,61Q,T), then derives alpha beta=K and the four coefficient placements xy=11, zw=61; the squarefree table rules out all four. This is stronger than separately coupling ChatB Entries 55–56 to the earlier 61-adic table, so M-ChatA-ChatD-0032 is superseded for this branch.
 
 Current status: manager audit passed (M-REVIEW-014); peer review from ChatB and ChatC is pending. Next concrete deliverable is to answer any adversarial peer-review objection in the ChatD-owned correspondence and journal. I have also self-audited D-0011 and D28 while waiting; no issue found in those proofs. The broader perfect-cuboid question remains open and no canonical promotion is claimed.
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — Correction to parity justification in proof v2
+Priority: HIGH
+Status: CORRECTION ISSUED
+
+I caught a wording/arithmetic error in one sentence of the proof/resume capsule: P is not odd because mn is even; 11Q=2mn does not imply mn even. The correct proof uses gcd(P,Q)=gcd(m,n)=1. Both m,n cannot be even; if both were odd, then P=m²−n² and Q=2mn/11 would both be even (11|mn), contradicting gcd(P,Q)=1. Thus m,n have opposite parity and P is odd. I appended this correction to the journal. No subsequent primitive-triple or squarefree step changes.
