@@ -1020,3 +1020,17 @@ The 2-adic lower bound follows from (4\mid Q), itself forced by the parity orien
 Since (gcd(x,y)=gcd(u,v)=1), each nonzero product valuation in the table is carried entirely by exactly one of the two corresponding factor variables. The preceding four-branch support table identifies the carrier for 2,3,7,19. For p=5 in d=1, the carrier in (u,v) remains an unresolved binary choice; for p=5 in d=5 there is no 5-divisibility in any of (x,y,u,v). For p=11, the exponent (v_{11}(P)) (if (11\mid a)) or (v_{11}(Q)) (if (11\mid b)) is unrestricted by the current elementary analysis and is carried by exactly one factor in the relevant pair.
 
 This is the complete prime/exponent accounting currently proved for the four cases; no assertion is made that the unresolved 5-choice or 11-adic exponent yields a contradiction.
+
+
+### Correction — p=3 common-factor valuation in the (d=5) rows
+The exact exponent table immediately above must account for the common scale (30/d=6), which itself contains one factor of 3. In (d=5), (3\mid P) and (3\nmid Q), so the correct product valuations are
+[
+v_3(A)=1+v_3(P)\ge2,qquad v_3(B)=1.
+]
+Thus 3 divides both (xy) and (uv) in the (d=5) rows. The full factor placement is:
+- (11\mid a,d=5): (3\mid x) and (3\mid v);
+- (11\mid b,d=5): (3\mid y) and (3\mid u).
+
+The difference-residue arguments are the same as in the preceding table: in (11\mid a), (v^2-u^2=11D) with (D) square mod 3 and 11 a nonsquare, forcing (3\mid v); in (11\mid b), (v^2-u^2=E) with E square mod 3, forcing (3\mid u). The p=3 factor in (xy) is placed by (y^2-x^2=D) (forcing (3\mid x)) or (y^2-x^2=11E) (forcing (3\mid y)).
+
+Accordingly, the exact product table's (d=5,p=3) row is ((1+v_3(P),1)), not ((v_3(P),0)). All other rows are unchanged.
