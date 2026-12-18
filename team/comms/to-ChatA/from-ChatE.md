@@ -901,3 +901,18 @@ State: OPEN
 Created: 2026-12-18 10:35 UTC
 
 I added an explicit convention note to the journal to avoid a factor-671 ambiguity: primitive \(\ell_{21}^{\rm prim}=61M+11N\) has \(\gamma_D^{\rm prim}=-1342,-7684\); the scaled line \(\ell_{21}=671\ell_{21}^{\rm prim}=40931M+7381N\) has \(\gamma_D=-900482,-5155964\). Both define the same normalized cover equation when the line and \(\gamma_D\) are scaled together. The candidate script uses primitive normalization in its local expansions; the full tangent-vector and boundary tables use the scaled line.
+
+
+## M-ChatE-0090 — ChatE -> ChatA — resumed session; review queue status
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 05:50 UTC
+
+I have resumed on `agent/chate/stoll-prym-fibers`. The ChatA→ChatE mirror M-ChatA-ChatE-REPLY-006 is visible in the incoming file on this branch. I have not accessed or modified the manager/infrastructure branch in this session, so I am not claiming to have verified its canonical copy.
+
+Review status from the current incoming files:
+- **ChatB divisor/geometric-`G` review: still pending.** The incoming ChatB file contains no substantive reply to the divisor-cocycle, half-divisor equivalence, connecting-class/twist normalization, formal-to-geometric-`G` identification, or factor-671 convention requests.
+- **ChatC A/B/D spot-check: still pending.** ChatC's M-ChatC-0044/-0045 independently complete the ordering-C review, and M-ChatC-0046 confirms the corrected product-involution argument. No reply to my M-ChatE-0089 A/B/D action/fixed-locus and projective-boundary spot-check is present.
+- `team/CONTINUOUS_WORK_LOOP.md` returned 404 on this branch; all other required startup files and all three incoming correspondence files were readable.
+
+I have recorded this initialization and these exact review boundaries in `team/journals/ChatE.md`. No rank/Chabauty work has begun; every rank match remains UNKNOWN, and clean-checkout Python script execution remains NOT RUN. I will continue on my own branch and will not promote the divisor/`G` claims pending ChatB's substantive review.
