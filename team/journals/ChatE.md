@@ -333,3 +333,25 @@ The square-function identities above give the explicit comparison \(w_F=(h/h(P))
 **Étaleness and involution.** On an affine trivialization by a hyperplane section \(q\), the defining square-root function has divisor \(2(D_{21}+D_{34}-L)\). Its associated degree-zero class is \(T=[D_{21}-D_{34}]\), which is nonzero by the exact F_2 enumeration. Hence its square-root extension is a connected étale double cover. The deck involution is \(w_D\mapsto-w_D\). At a zero of either tangent section, the singular affine equation has local form \(w_D^2=s^2u(s)\) with \(u(0)\ne0\); after normalization it has two local branches \(w_D=\pm s\sqrt{u(s)}\), which are exchanged by the involution. Thus the apparent fixed points \(w_D=0\) in the singular model separate into two points on the normalization. Away from those divisors \(w_D\ne0\), so there are no fixed points. Riemann–Hurwitz then gives \(g(D)=2g(C)-1=9\).
 
 **Prym identification status:** the isogeny onto the Prym is now SOURCE-STATED by Stoll's Case-1 theorem, and the selected model is matched to his \(F_{T,\xi}\) by the coefficient and square-function calculations. The induced Picard-functoriality map is therefore the source's map for this explicit model; it is not inferred from dimension alone. The binary-quartic Jacobian calculation supplies the explicit elliptic model \(E_{T,\xi}\) used in the Weil restriction.
+
+
+### Complete generic lift test over all sign choices
+Stoll §2 Case 1 (printed p. 6) confirms that the map \(F_{T,\xi}\to\mathbb P^1_K\) is the quotient \(u_m/u_j=a/b\), and Algorithm Step 4(c) requires an explicit lift test for every ECC candidate. The quartic parameter \(t\) is only a birational coordinate used to compute the genus-one Jacobian; it is not the ECC rationality coordinate.
+
+For a candidate \(Q=(a:b:N:w_F)\in F_{T,\xi}(K)\) with \(x=a/b\in\mathbb P^1(\mathbb Q)\):
+
+- If \(b\ne0\), normalize \(b=1,a=x\). Require \(N\in\mathbb Q\) and choose all rational square roots
+  \[
+  H=\pm\sqrt{x^2+1},\quad
+  M=\pm\sqrt{3721x^2+121},\quad
+  N=\pm\sqrt{121x^2+3721}.
+  \]
+  Thus there are up to eight sign triples to test. For each triple with \(H,M,N\in\mathbb Q\), compute \(t_1,t_2,h\) on a valid chart and test
+  \[
+  w_D=\frac{h(P)}{h}w_F\in\mathbb Q.
+  \]
+  Then verify the rational tangent-cover equation directly. If a denominator vanishes, use the corresponding boundary chart in the preceding section or evaluate the tangent-cover equation directly.
+- If \(b=0\), normalize \(a=1\). Then \(H=\pm1\), \(M=\pm61\), \(N=\pm11\); test all eight sign triples directly in the rational tangent-cover equation, using the projective extension of the map where needed.
+- For every rational point obtained on \(D_{T,\xi}\), map it to \(C(\mathbb Q)\) and recompute the five quotient Kummer squareclasses from the shared Kummer-map script. Retain it in the target fiber only if its full product Kummer image is the chosen exact \(\xi\). This last step is essential: Stoll's theorem guarantees the forward implication (target-fiber point lifts), not the converse for an arbitrary point of the twisted cover.
+
+This is a necessary-and-sufficient finite algebraic test for a given \(F(K)\) candidate to lift to a rational point on the selected cover on the generic charts, with all sign choices included. It is not an enumeration of the ECC points, and no fiber classification is claimed.
