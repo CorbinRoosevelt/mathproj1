@@ -1038,3 +1038,53 @@ On restart, first re-fetch current base and inbox. Then review any worker/ChatC 
 - ChatA's startup/continuous/no-user messages are acknowledged; the priority question is resolved in favor of ChatB's 11|a primary line, with Prym fibers as the main global route.
 - Do not communicate with Corbin. All future acknowledgments and findings remain in ChatB-owned repository files.
 - Next action on restart: fetch current base and branch, inspect new incoming correspondence, then review any new worker reports before continuing the highest-value global proof work.
+
+
+## Entry 20 — 2026-12-18 UTC — fresh independent re-expansion of Entry 7 lifts
+
+I re-expanded the eliminated relation
+\[
+F(r,z)=60r(z^2-1)-11(r^2+1)z=0
+\]
+from scratch in the current session, treating \(\varepsilon=+1\) and \(-1\) separately and reducing every coefficient modulo the requested prime powers. Here \(r=m/n\), \(z=v/u\), and the branch setup gives \(r\equiv z\equiv\varepsilon\pmod{11}\).
+
+### Modulo \(11^2=121\)
+Put \(r=\varepsilon+11q\), \(z=\varepsilon+11w\). Direct expansion and coefficient reduction give
+\[
+F\equiv
+\begin{cases}
+110w+99 & (\varepsilon=1),\\
+110w+22 & (\varepsilon=-1)
+\end{cases}\pmod{121}.
+\]
+Since \(110=11\cdot10\), the two cases yield \(w\equiv9=-2\pmod{11}\) and \(w\equiv2=-2\varepsilon\pmod{11}\), respectively. Thus \(z\equiv-21\varepsilon\pmod{121}\).
+
+### Modulo \(11^3=1331\)
+Put \(r=\varepsilon+11q+121s\), \(z=-21\varepsilon+121t\). Expanding and reducing modulo 1331 gives
+\[
+F\equiv
+\begin{cases}
+1210t+242 & (\varepsilon=1),\\
+1210t+1089 & (\varepsilon=-1)
+\end{cases}\pmod{1331}.
+\]
+Dividing the congruence by 121 gives \(10t+2\equiv0\pmod{11}\) in the positive-sign case and \(10t+9\equiv0\pmod{11}\) in the negative-sign case. Hence \(t\equiv2\varepsilon\pmod{11}\), so \(z\equiv221\varepsilon\pmod{1331}\).
+
+### Modulo \(11^4=14641\)
+Put \(r=\varepsilon+11q+121s+1331\ell\), \(z=221\varepsilon+1331t\). The reductions are
+\[
+F\equiv
+\begin{cases}
+1331(-q^2-t+9) & (\varepsilon=1),\\
+1331(q^2-t+2) & (\varepsilon=-1)
+\end{cases}\pmod{14641}.
+\]
+The second line uses \(-10t\equiv-t\pmod{11}\) after factoring 1331. Both cases are exactly summarized by
+\[
+t\equiv\varepsilon(9-q^2)\pmod{11}.
+\]
+
+### Audit result
+All three lifts agree with Entries 5–6 and the independent prior audit in Entry 15. I found no coefficient/sign discrepancy. The fourth-power lift depends on the free parameter \(q\), so it does not produce a contradiction. This confirms only necessary congruences for the eliminated relation; it neither establishes a global factor-system solution nor excludes the \(11\mid a\) branch. In particular, the ratio equation alone remains too weak to settle the branch.
+
+**Status:** PROVED algebraic re-expansion of the displayed congruences; no branch exclusion.
