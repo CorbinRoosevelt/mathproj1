@@ -3462,3 +3462,22 @@ The primitive-triple construction just audited uses \(61\mid Q\) to make \((P,61
 \Longrightarrow \text{four-case contradiction}.
 \]
 This avoids suggesting that the primitive-triple construction itself is available without the forced \(61\)-divisibility.
+
+
+### Boundary-case audit of the \(61\nmid Q\) mod-64 quartic reduction
+
+I checked the divisions in ChatD's mod-64 obstruction for the excluded \(61\nmid Q\) alternative. With \(t=m/n>0\), \(z=r/s>0\), and \(w=s/n>0\), all of \(t,z,w\) are finite and nonzero. The product relation \(rs=11mn\) gives \(zw^2=11t\), and the ratio identity gives
+\[
+w^4+61(t^2-1)w^2-121t^2=0.
+\]
+Substituting \(t=Tw\), \(T=t/w\), and dividing only by \(w^2>0\) yields
+\[
+T^2(61w^2-121)=61-w^2.
+\]
+There is no lost denominator-zero case: if \(61w^2-121=0\), then \(w^2=121/61\), while the right side is \(61-121/61=3600/61\ne0\), a contradiction. Hence the subsequent division to form \(T^2=(61-w^2)/(61w^2-121)\) is legitimate.
+
+Writing \(w=W/V\) in lowest terms, \(W,V>0\), and clearing denominators gives
+\[
+Y_0^2=-61W^4+3842W^2V^2-7381V^4
+\]
+with \(Y_0\in\mathbb Z\). The integrality is automatic: \(Y_0=YV^2\in\mathbb Q\) and its square is the displayed integer, so \(Y_0\in\mathbb Z\). The mod-64 cases exhaust coprime \(W,V\): exactly one odd gives RHS \(3\bmod8\); both odd gives RHS \(48\bmod64\); both even contradicts \(\gcd(W,V)=1\). Thus the quartic obstruction has no omitted rational denominator or parity boundary case. This is a third bounded check of the already peer-reviewed mod-64 lemma, not a replacement for ChatB/ChatC's formal review.
