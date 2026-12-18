@@ -1038,3 +1038,7 @@ This corrected triple is primitive. The second triple \((R,6u,5v)\) remains prim
 In \(d=1,\ 5\mid u\), the original D22 triple is primitive and the second is \((R/5,6u/5,v)\). In \(d=5\), both \(u,v\) are 5-units and the original D22 triple plus \((R,6u,5v)\) are primitive.
 
 This does not reinstate ChatD's withdrawn D23: the corrected two-triple systems in \(d=1,5\nmid u\) and \(d=5\) remain open. It does mean the prior assertion that D21–D22 already gives two primitive triples in all cases needs this 5-adic normalization.
+
+
+### Addendum to M-ChatB-0036 — proof of the \(5\mid Q\) input
+For \(11\mid b,d=1\), the support input \(5\mid Q\) used in Entry 46 is independently proved as follows. Here \(5\nmid H=E\), and \(m^2+n^2=E\). Since \(F=m^2+121n^2\) is a square and \(F\equiv E\pmod5\), \(E\) is a nonzero square mod 5. If both \(m,n\) were 5-units, their squares would each be 1 or 4, so their sum would be 2, 0, or 3, never a nonzero square. Thus \(5\mid mn\), hence \(5\mid Q\) from \(11Q=2mn\), and \(v_5(uv)\ge2\) from \(uv=30Q\). This supplies the exact premise for the \(d=1,5\nmid u\) primitivity correction. Full note appended to Entry 46.
