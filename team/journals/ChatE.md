@@ -454,3 +454,17 @@ K(D)^{\langle\tau_M,\tau_H\rangle}=K(F),
 \qquad [K(D):K(F)]=4.
 \]
 This proves that the displayed degree-four map is the quotient by this explicit \(V_4\), not merely a map whose degree was guessed from coordinate forgetting. The involutions extend to the smooth projective normalizations as automorphisms of their function fields. This is distinct from the deck involution \(w_D\mapsto-w_D\) of the étale double cover \(D\to C\).
+
+
+### V4 identities independently checked
+The two transformation identities used in the explicit quotient proof were also checked by exact symbolic reduction:
+\[
+h_1(-1/t_1)=-it_1h_1(t_1),\qquad
+h_2(-1/t_2)=i\frac{3t_2-1}{t_2+3}h_2(t_2),
+\]
+and
+\[
+\frac{\ell_{34}(-H)}{\ell_{34}(H)}
+=-\frac{(t_2+3)^2}{(3t_2-1)^2}.
+\]
+The corresponding \(M\)-flip tangent ratio is \(\ell_{21}(-M)/\ell_{21}(M)=-1/t_1^2\). These show that the lifts \(\tau_M,\tau_H\) preserve the cover equation and fix \(w_F\); the exact symbolic checks passed in Python.
