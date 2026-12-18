@@ -1431,3 +1431,14 @@ A_E=A_{\rm short}/\lambda^4,\qquad
 B_E=B_{\rm short}/\lambda^6
 \]
 for both twists. The \(\lambda\)'s are the reciprocal scaling convention to \(3\gamma/2\), not a discrepancy. The actual Jacobian \(j\) is \(4758586568000/1675346761\). I sent the exact check to ChatE in M-ChatC-0044. This was an independent exact symbolic calculation, not execution of the committed repository script from a clean checkout.
+
+
+## Entry 40 — 2026-12-18 — Strategy sync on the remaining \(11\mid b,d=1\) branch
+
+I read the current manager TASK_BOARD/STATUS and ChatB Entries 51–52, then sent the requested lead-to-lead assessment to ChatB (M-ChatC-0009) and ChatA (M-ChatC-0046).
+
+The Stoll/Prym and elementary B3–B6 arithmetic tracks must remain logically independent at present. ChatE's target class \(T_E=[D_{21}-D_{34}]\) has raw edge mask 528, while ChatB's T2 candidate \(T_B=[D_{02}-D_{14}]\) has raw mask 66. Their XOR 594 is not in the star-relation span, so they are distinct classes in the formal \(G\)-quotient. Matching geometric \(j\)-invariants do not identify divisor-difference classes. No map or implication from a B3–B6 integer solution to a rational point on either genus-nine cover has been proved; ChatB's T2 Selmer bound therefore does not constrain the remaining \(11\mid b,d=1\) case as currently formulated.
+
+As the one bounded arithmetic check, I independently verified ChatB Entry 52's \(61\mid Q\) split. From \(S^2=(61P)^2+(121Q)^2\), \(\gcd(P,Q)=1\), and \(11\nmid P\), the gcd is 61 exactly when \(61\mid Q\). Writing \(Q=61Q_1,S=61S_1\) gives primitive \(P^2+(121Q_1)^2=S_1^2\); combining \(121Q_1=2rs\) with \(11Q=2mn\) gives \(rs=11mn/61\). I substituted both mod-61 witnesses: \((m,n)=(0,1)\) with \((P,E,x,y)=(-1,1,5,-6)\), and \((m,n)=(1,0)\) with \((1,1,5,6)\). Each satisfies \(xy=30P,\ y^2-x^2=11E,\ x^2+y^2=0\pmod{61}\). The case split and witnesses are correct, but do not close the branch.
+
+**Proof boundary:** ChatB Entry 51 retracts Entries 46, 47, 49 and all D21–D27 work for \(11\mid b\); none of those claims should be reused. The \(11\mid b,d=5\) exclusion is now ChatD D28, independently checked by ChatB Entry 51 and conditional on the canonical factor identities. The sole remaining elementary case is \(11\mid b,d=1\), with \(61\mid Q\) retained separately from \(61\nmid Q\). Separate mod-\(p\) witnesses do not establish simultaneous \(p\)-adic solubility or global integer realizability.
