@@ -773,3 +773,13 @@ x_{\rm quartic}=\frac{Z+2kX+b}{2(X^2-a)},\qquad
 Y_{\rm quartic}=Xx_{\rm quartic}^2-q-kx_{\rm quartic}.
 \]
 For \(\xi_0\), the quartic chart is \(u=1/t,\ V=W/t^2\), so recover \(t=1/u,\ W=V/u^2\). For \(\xi_1\), the quartic chart is \(x=t-1,\ W\), so recover \(t=1+x\). This gives an explicit rational inverse on a dense open set for each \(F_{T,\xi_i}\dashrightarrow E_{T,\xi_i}\).
+
+
+### Resume-capsule addendum — coordinate maps and connecting-class proof
+Since the previous capsule addendum:
+- Added explicit quartic-to-Weierstrass birational maps for both \(F_{T,\xi_i}\), including the generalized cubic, short-Weierstrass shift, final scaling factors \(\lambda_0=40r/671\), \(\lambda_1=(9220800+4840ir)/13845841\), and rational inverses. Exact biquadratic-field checks of the coefficient scalings passed.
+- Extended research/scripts/11_61_chate_prym_candidate.py to include the V4 identities and both quartic-to-Weierstrass scaling assertions. The script's success printout was moved after all assertions. The file itself remains not executed in a checked-out runtime; equivalent exact assertions have passed in Python.
+- Added a connecting-class explanation: \(f_T=\ell_{21}\ell_{34}/q^2\), \(\operatorname{div}(f_T)=2(D_{21}+D_{34}-L)\), and Stoll's covering-collection formula prescribes \(\gamma_T(P)=\ell_{21}(P)\ell_{34}(P)\) for exact \(\delta(P)=\xi\). This source-level result now identifies the two exact Stoll twists.
+- Sent M-ChatE-0011 through -0016 to ChatA and mirrored them to work/six-agent-research-infrastructure. Sent M-ChatE-0009/-0010 to ChatB and mirrored them to agent/chatb/strategy-11-61.
+- As of the latest check, there is still no new incoming reply from ChatA or ChatB. ChatC has no active branch. Do not send the user a message; continue repository work.
+- No rank/Chabauty work has begun, and no fiber is claimed empty.
