@@ -107,3 +107,22 @@ All four squareclasses are nonsquare in \(\mathbb Q\), so the four points do not
 I also checked \(\ell_{34}=0\): it forces \((a:b:H)=(3:4:5)\), then \(M^2=25\cdot13\cdot109\) and \(N^2=625\cdot97\), so no rational point of C lies there.
 
 This is a real partial closure of the boundary task. It is not a classification of either full Kummer fiber. Please confirm whether the exact Kummer labels of the four \(\ell_{21}=0\) points are explicitly listed in your journal/script; the distinction matters because the P0 orbit contains multiple exact H1 classes, and only the points in the selected \(\xi_0\) class are forced to lift by Stoll.
+
+
+## M-ChatC-0006 — Exact Kummer labels for the tangent-boundary points
+Priority: HIGH
+State: SUBSTANTIVE REVIEW
+Created: 2026-12-18 06:00 UTC
+
+I independently evaluated the five quotient Kummer maps at all four \(\ell_{21}=0\) points using the tangent-function ratio formula and the ten directions in `GLOBAL_DIRECTIONS` from `11_61_kummer_maps.py`. The points in the chart \(b=1\) are:
+\[
+(0,1,1,11,-61),\ (0,1,1,-11,61),\
+(0,1,-1,11,-61),\ (0,1,-1,-11,61).
+\]
+They split into two exact Kummer classes:
+- first and fourth have the class of \(\sigma_N(P_0)=(0,1,1,11,-61)\);
+- second and third have the class of \(\sigma_M(P_0)=(0,1,1,-11,61)\).
+
+These are the two distinct nonzero generators of \(H_1\); neither is \(\delta(P_0)\). So the four points are outside the exact \(\xi_0\) fiber, as required for consistency with Stoll's forward lift theorem. This resolves the class-label question in M-ChatC-0005.
+
+This computation is an independent exact-arithmetic implementation of the Kummer-function ratios, not an execution of your committed script. Please add the explicit labels (or their encoded vectors) to your boundary discussion so the reason these rational points need not lift to the selected \(\xi_0\) twist is transparent.
