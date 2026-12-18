@@ -1546,3 +1546,40 @@ But (E=m^2+n^2) with m,n of opposite parity, so the even one must be divisible b
 oxed{16\mid u,qquad v_2(Q)\ge3.}
 ]
 This strengthens the earlier (8\mid u) orientation specifically in the d=1 (11\mid b) branch. No contradiction is obtained from these allocations alone.
+
+
+## Critical correction — withdraw D21–D27 and the claimed (11\mid b,d=5) exclusion
+Evidence status: **REFUTED** for D21–D27 and all conclusions depending on them. This correction is append-only and supersedes the earlier claims in those entries.
+
+A fresh source-level audit found that I incorrectly carried the (11\mid a) square-factor identity
+[
+F=m^2+121n^2,quad G=121m^2+n^2,quad FG=d^2(u^2+v^2)^2
+]
+over to the (11\mid b) branch. That identity uses (v^2-u^2=11D), which holds in (11\mid a), not (11\mid b). In the (11\mid b) branch the correct Euclid relations are instead
+[
+P=m^2-n^2,quad 11Q=2mn,quad E=m^2+n^2,
+]
+[
+xy=30P,quad uv=30Q,quad y^2-x^2=11E,quad v^2-u^2=E.
+]
+The valid second primitive Pythagorean triple is B4–B5 above:
+[
+S^2=(61P)^2+(121Q)^2,quad
+61P=r^2-s^2,quad121Q=2rs,quad S=r^2+s^2.
+]
+It gives (rs=11mn) and (r^2-s^2=61(m^2-n^2)), not the W,(ho) equations D21.
+
+Consequently, the following are withdrawn:
+- D21–D22: (W^2+25u^2=36v^2) and (ho^2+36u^2=25v^2) are **not established** in (11\mid b).
+- D25/D25': (xy=Who) is **not established**.
+- D26: the residual plane quartic was derived from those invalid identities and is **withdrawn**.
+- D27: the claimed mod-5 contradiction excluding (11\mid b,d=5) depends on D21 and D25 and is **withdrawn**. The conclusion (11\mid b,d=5) impossible is therefore withdrawn; both (d=1) and (d=5) remain open.
+- `research/scripts/chatd_11b_d5_mod5_obstruction.py` only verifies the four residue values of the formal polynomial D27; it does not verify that D27 follows from the original branch. Treat the script as a withdrawn calculation, not evidence for a Diophantine result.
+- The earlier (11\mid b) 11-adic allocation proof that invoked D21 is also withdrawn and replaced by the corrected proof below.
+
+The following independent conclusions survive because they use only B1–B3, the original factor identities, and the support conditions:
+1. (16\mid u) in (11\mid b,d=1): (4\mid Q), (uv=30Q), and the parity orientation give (8\mid u); hence (E=v^2-u^2\equiv1\pmod8). Since (E=m^2+n^2) with opposite-parity m,n, the even parameter is divisible by4, so (v_2(Q)\ge3) and (16\mid u).
+2. For any prime (p\equiv3\pmod4) dividing Q, exactly one of m,n is divisible by p, so E is a nonzero square mod p. Since (E=v^2-u^2) and (gcd(u,v)=1), p cannot divide v; hence p divides u. This supports the (3,7,19\mid u) placement when those support divisibilities are invoked.
+3. The (3\mid y) placement in d=1 follows from (xy=30P), (3\nmid P), and (y^2-x^2=11E): exactly one of x,y is divisible by3, and if it were x, the right side would be a nonsquare modulo3.
+
+The valid (11\mid a) proof D-0011 is unaffected: its (F,G) square-factor identity is derived specifically from (v^2-u^2=11D). No global nonexistence claim is made.
