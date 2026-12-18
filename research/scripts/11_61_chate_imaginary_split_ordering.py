@@ -179,12 +179,6 @@ check_weierstrass(fminus,50,gamma1m,6100)
 # b=0,H=a (-). Their product would require M=b=0, impossible on C.
 assert 2*9-2==8+8
 
-print("imaginary split algebra and Stoll coefficients: PASS")
-print("two quartics, common I,J/discriminant, and twists: PASS")
-print("four basepoints and rational Stoll parameter x=a/H: PASS")
-print("explicit tangent-cover twist normalizations: PASS")
-print("quartic-to-Weierstrass maps and inverse scalings: PASS")
-print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
 
 
 # Exact tangent-ratio square identities.
@@ -209,3 +203,10 @@ assert lhs_plus==rhs_plus
 lhs_minus=p_mul([F(0),F(0),F(2)],p_mul([F(-2),F(1)],[F(-2),F(1)]))
 rhs_minus=[-x for x in p_mul([F(-8),F(8),F(-2)],[F(0),F(0),F(1)])]
 assert lhs_minus==rhs_minus
+
+print("imaginary split algebra and Stoll coefficients: PASS")
+print("two quartics, common I,J/discriminant, and twists: PASS")
+print("four basepoints and rational Stoll parameter x=a/H: PASS")
+print("explicit tangent-cover twist normalizations: PASS")
+print("quartic-to-Weierstrass maps and inverse scalings: PASS")
+print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
