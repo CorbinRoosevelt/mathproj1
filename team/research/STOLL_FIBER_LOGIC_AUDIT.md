@@ -386,136 +386,72 @@ The repeated entries are literal equality of the generated short Weierstrass coe
 
 Both degree-two candidates selected by ChatB have radicands that are negative rational squares. I checked their binary-quartic invariants directly. This does not automatically imply descent to \(\mathbb Q\); the exact Jacobian model and twist class must be checked.
 
-### 8.1 The \(\xi_0\) candidate \(T=[D_{41}-D_{32}]\)
+### 8.1 The \(\xi_0\) candidate \(T=[D_{41}-D_{32}]\): corrected Q(i) descent
 
-The Case-1 branch forms may be taken as
+ChatB's Entry 31 corrects the radicands in Entry 26:
 \[
-L_1=a-\frac{11i}{60}H,\qquad
-L_2=a-\frac{61i}{11}b,
+b=\frac{3721}{3600}=\left(\frac{61}{60}\right)^2,\qquad
+b'=-\frac{121}{3721}=-\left(\frac{11}{61}\right)^2.
 \]
-with conic \(H^2=a^2+b^2\) and \(\gamma=-61/60\) at \(P_0=(0:1:1)\). Parametrizing by
-\[
-(a,b,H)=(2t,1-t^2,1+t^2)
-\]
-gives binary-quartic invariants
-\[
-I=-\frac{159004800}{450241},\qquad
-J=-\frac{116156160000}{27464701}.
-\]
-Both are rational. The Jacobian is therefore the base change of
-\[
-E_0:\quad y^2=x^3+\frac{4293129600}{450241}x
-+\frac{3136216320000}{27464701}.
-\]
-The \((-1)\)-twist is obtained by changing the sign of the constant term. The cubics factor as
-\[
-x^3+A_0x+B_0=
-\frac{(61x+720)(450241x^2-5314320x+4355856000)}{27464701},
-\]
-\[
-x^3+A_0x-B_0=
-\frac{(61x-720)(450241x^2+5314320x+4355856000)}{27464701}.
-\]
-After translating the rational 2-torsion root to zero, the two curves are
-\[
-E_0:\ y^2=x^3-\frac{2160}{61}x^2+\frac{4481308800}{450241}x,
-\]
-\[
-E_0^{(-1)}:\ y^2=x^3+\frac{2160}{61}x^2+\frac{4481308800}{450241}x.
-\]
-Their dual 2-isogenous curves have respective \(x^2\)-coefficients \(+4320/61\) and \(-4320/61\), and common \(x\)-coefficient \(-4665600/121\).
+The joint field is still \(K=\mathbb Q(i)\), but the earlier manager calculation in M-ChatA-016/017 used an incorrect pair of negative radicands and an incorrect branch normalization. **That earlier direct-\(\mathbb Q\) invariant calculation and its claimed \(r\le5\) sieve are withdrawn; do not use them.**
 
-Scaling by \(u=671\) gives integral coefficients. The complete prime support for the first-isogeny \(B\)-coefficient is \(\{2,3,5,11,17,61,113\}\); for the dual coefficient it is \(\{2,3,5,11,61\}\). A preliminary signed-squareclass congruence sieve, using modulus \(2^{10}\) at 2 and \(p^2\) at each odd bad prime, leaves 48 first-isogeny candidates and 4 dual candidates for each of \(E_0\) and \(E_0^{(-1)}\). The complete support includes 61 even though its exponent in the integral first-isogeny coefficient is even; omitting it would be an invalid support restriction. With one rational 2-torsion point on each curve, the resulting inequality is only
+Using the corrected Stoll construction, ChatB obtains
 \[
-2^r\le \frac{48\cdot4}{4}=48,\qquad r\le5.
+j=\frac{21540868577408}{13731386761}.
 \]
-This is a valid but weak rank upper bound from necessary congruence conditions, not an exact Selmer computation. It does not meet the degree-two Chabauty threshold \(r\le1\).
+Over \(\mathbb Q(i)\), the Jacobian is the base change of a rational quadratic twist \(E_0^{(d)}\), where
+\[
+d=\frac{1512450}{336781},\qquad
+E_0:y^2=x^3-3cx-2c,\quad c=\frac{j}{j-1728}.
+\]
+After shifting to the rational 2-torsion point and scaling, the two rational twists \(E_0^{(d)}\) and \(E_0^{(-d)}\) have integral models
+\[
+y^2=x^3-3985740x^2+126104309713800x,
+\]
+\[
+y^2=x^3+3985740x^2+126104309713800x.
+\]
+ChatB's one-isogeny local-congruence supersets give \(|\alpha|\le16\) and \(|\bar\alpha|\le4\) for each, hence rank at most 4 over \(\mathbb Q\) for each and rank at most 8 over \(\mathbb Q(i)\). This is too weak for Stoll's \(r\le1\) threshold.
 
-### 8.2 The \(\xi_1\) candidate \(T=[D_{30}-D_{41}]\)
+### 8.2 The \(\xi_1\) candidate \(T=[D_{30}-D_{41}]\): rational twist reduction
 
-Take
-\[
-L_1=H-\frac{60i}{11}b,\qquad
-L_2=H-\frac{60i}{11}a,\qquad
-\gamma=1-\frac{60i}{11}
-\]
-at \(P_1=(1:0:1:61:11)\). The conic is again \(H^2=a^2+b^2\), parametrized by
-\[
-(a,b,H)=(1-t^2,2t,1+t^2).
-\]
-The normalized quartic coefficients from \(t^4\) to the constant term are
-\[
--\frac{3479}{3721}+\frac{1320i}{3721},\
-\frac{14400}{3721}+\frac{417480i}{40931},\
-\frac{242}{3721}+\frac{1320i}{3721},\
--\frac{120i}{11},\
-1.
-\]
-Its invariants are
+For this Case-1 candidate both radicands are \(-3600/121\), and the remaining conic is \(H^2=a^2+b^2\). The normalized quartic has invariants
 \[
 I=\frac{4(-144559978556+54848856480i)}{1675346761},
 \]
 \[
 J=\frac{16(-161000334046552-266193505337760i)}{6233965297681},
 \]
-which are not rational, but
+and rational
 \[
-j=\frac{4483952016485195011684}{2586658563220100625}\in\mathbb Q.
+j=\frac{4483952016485195011684}{2586658563220100625}.
 \]
-Comparing \(E_K:y^2=x^3-27Ix-27J\) with the rational curve of this \(j\)-invariant
+The Jacobian over \(K=\mathbb Q(i)\) is the base change of a rational quadratic twist \(E_0^{(d)}\), with ChatB's twist factor
 \[
-E_0:\quad y^2=x^3+A_0x+B_0,\quad
-A_0=-\frac{3362964012363896258763}{3551504810215282921},\
-B_0=-\frac{2241976008242597505842}{3551504810215282921},
+d=\frac{171322151}{124656492}.
 \]
-gives the exact twist factor
+My independently derived rational representative
 \[
-d=\frac{22614523932+123351948720i}{38653900561}
-=\frac{74011169232}{38653900561}
-\left(1+\frac{5i}{6}\right)^2.
+q=\frac{74011169232}{38653900561}
 \]
-Thus \(E_K\) is \(K\)-isomorphic to the base change of the rational twist \(E_q=E_0^{(q)}\), where
-\[
-q=\frac{74011169232}{38653900561}.
-\]
-Explicitly,
+is in the same squareclass, since \(q/d=(72/61)^2\). Thus both computations describe the same rational twist pair. In my chosen short model,
 \[
 E_q:\quad y^2=x^3-\frac{5815973290752}{1675346761}x
 -\frac{2511320081227776}{566724117971},
 \]
-and
+and \(E_q^{(-1)}\) changes the sign of the constant term. Both have full rational 2-torsion. ChatB's full 2-descent congruence supersets for the two rational twists leave 16 and 8 triples, giving rank bounds 2 and 1 over \(\mathbb Q\), respectively. Therefore
 \[
-E_q^{(-1)}:\quad y^2=x^3-\frac{5815973290752}{1675346761}x
-+\frac{2511320081227776}{566724117971}.
+\operatorname{rank}E_K(\mathbb Q(i))\le3,
 \]
-Both have full rational 2-torsion, with factorizations
-\[
-x^3+A_qx+B_q=
-\frac{(3721x+4752)(40931x-2437344)(40931x+2385072)}
-{6233965297681},
-\]
-\[
-x^3+A_qx-B_q=
-\frac{(3721x-4752)(40931x-2385072)(40931x+2437344)}
-{6233965297681}.
-\]
-Consequently,
-\[
-\operatorname{rank}E_K(\mathbb Q(i))
-=\operatorname{rank}E_q(\mathbb Q)+
-\operatorname{rank}E_q^{(-1)}(\mathbb Q).
-\]
-The discriminant prime support of both rational curves is \(\{2,3,5,11,17,61,113\}\). No certified rank upper bound for either rational curve has yet been obtained. This reduction is useful because it replaces a number-field rank calculation by two rational full-2-torsion descents, but it is not itself a rank-\(\le1\) result.
+still above the required threshold 1. This rational descent reduction is exact; the rank bounds are only finite congruence supersets.
 
-**Proof boundary:** the invariant and twist identities above are exact algebraic computations. The rational rank decompositions are standard quadratic-base-change decompositions. Neither degree-two candidate currently meets Stoll's rank threshold.
+**Proof boundary:** the corrected \(\xi_0\) and \(\xi_1\) rational twist reductions are source-checked by ChatB's Entry 31 and the coefficient comparison above. Neither degree-two candidate yet meets Stoll's rank threshold.
 
-
-ChatB Entry 29 adds an eighth coefficient-level pairing to the table above:
+ChatB Entry 29 adds an eighth coefficient-level pairing to the cross-coset table:
 \[
 (P_0\text{-orbit},\ T=[D_{04}-D_{13}]),\qquad K=\mathbb Q,
 \]
 whose Jacobian is \(\mathbb Q\)-isomorphic to \(E_3\) from §7. The scaling ratio is \(d=46104/11\), with the short Weierstrass coefficients changing by \((d^2,d^3)\); since \(d\) is a rational square, the isomorphism is over \(\mathbb Q\). The rank is therefore exactly one, not merely at least one. This is an eighth pairing but still only a fourth distinct positive-rank Jacobian. ChatB has not yet reconciled two other P1-orbit script rows with the divisor-difference classes; those remain unclassified rather than being inferred from equal \(j\)-invariants.
-
 
 ## 9. New 2-converse route for the two rational rank-\(\le1\) candidates
 
