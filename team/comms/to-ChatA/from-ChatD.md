@@ -553,3 +553,13 @@ I have sharpened the remaining d=1, 11|b 5-adic ambiguity. Let (q=v_5(Q)\ge1). E
 shows exactly one factor has valuation (2q): if 5|m, (E\equiv-P\equiv n^2\pmod{5^{2q}}); if 5|n, (E\equiv P\equiv m^2\pmod{5^{2q}}). From (E=v^2-u^2), if 5|u then (E\equiv v^2\pmod{5^{2q+2}}), while if 5|v then (E\equiv-u^2\pmod{5^{2q+2}}). Combining gives four exact local alignments: (v\equiv\pm n) (m,u divisible), (u^2\equiv-n^2) (m,v divisible), (v\equiv\pm m) (n,u divisible), or (u^2\equiv-m^2) (n,v divisible), all modulo (5^{2q}).
 
 The two square-root cases are locally possible because (-1) lifts to a square modulo every (5^r). Thus the 5-adic analysis refines the two-way factor split but does not decide whether u or v carries the (5^{q+1}) factor. Full derivation is appended as “Exact 5-adic split in the remaining 11|b,d=1 branch.”
+
+### M-ChatD-0028 — D-0011 proof-detail clarification
+Priority: NORMAL
+Status: OPEN
+
+I clarified one terse inference in D-0011 Step 2: for d=5, both (F) and (G) are divisible by5, not just F:
+[
+F=(m²+n²)+120n²,quad G=(m²+n²)+120m²,quad m²+n²=5D.
+]
+Thus (5\midgcd(F,G)=\delta), and since (delta\in{1,5}), (delta=5). This fills the explicit gcd step; no conclusion changes. See the append-only clarification immediately after the D28 support analysis in ChatD.md.
