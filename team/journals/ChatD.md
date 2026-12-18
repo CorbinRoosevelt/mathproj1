@@ -846,3 +846,56 @@ gcd(W_0-V,W_0+V)=1,
 and both factors are positive. Since (D=m^2+n^2) with (gcd(m,n)=1), every prime divisor of (D) is (1\pmod4); hence each of these coprime factors is itself a sum of two squares.
 
 Thus the correct 5-adic analysis splits into two distinct cases, rather than forcing Case A. I have no contradiction from either case yet.
+
+
+### 2026-12-17 — Corrected 5-adic valuation table and a new (d=5) restriction
+Evidence status: **PROVED** for the conditional statements below. This entry supersedes the p=5 row and the unsupported p=5 allocations in the earlier valuation table.
+
+#### (11\mid a,d=1) case
+Here (A=30P,B=30Q), (5\nmid P), and the conditional square-factor argument gives (5\mid Q). Hence
+[
+v_5(xy)=1,qquad v_5(uv)=1+v_5(Q)\ge2.
+]
+Because (gcd(u,v)=1), exactly one of (u,v) carries the full valuation (1+v_5(Q)); the other is a 5-unit. The same pairwise coprimality gives exactly one of (x,y) valuation 1 and the other valuation 0. No argument so far chooses whether (u) or (v) is the 5-divisible factor.
+
+The identities
+[
+u^2+R^2=25D,qquad W^2-v^2=25D
+]
+then split into the two cases recorded in the preceding entry:
+- (5\mid u): (5\mid R), (v_5(R)=1), and (D=(u/5)^2+(R/5)^2) is a primitive sum of two squares.
+- (5\mid v): (5\mid W), (v_5(W)=1), and (D=(W/5-v/5)(W/5+v/5)) is a product of two coprime positive odd integers, each a sum of two squares.
+
+Neither case is yet excluded.
+
+#### (11\mid a,d=5) case
+Here (a=11P_5,b=Q_5), (xy=6P_5), (uv=6Q_5), (H=5D), and
+[
+121P_5^2+Q_5^2=25D^2,quad
+11P_5=m^2-n^2,quad Q_5=2mn,quad m^2+n^2=5D.
+]
+The primitive legs (a,b) are both 5-units because (5\mid H) and (a^2+b^2=H^2) would otherwise force both legs divisible by 5. Thus (P_5,Q_5,x,y,u,v) are all 5-units.
+
+As above, put (F=m^2+121n^2), (G=121m^2+n^2), (T=u^2+v^2). Then
+[
+FG=25T^2,quad gcd(F,G)\mid305.
+]
+The common squarefree part is 5: modulo 11 it must be a square (leaving 1 or 5), while (5\mid F,G) because (m^2+n^2=5D). Therefore
+[
+F=5r^2,quad G=5s^2,quad T=rs,quad r^2+s^2=122D.
+]
+Now
+[
+r^2=F/5=D+24n^2,qquad
+s^2=G/5=D+24m^2.
+]
+Since (m,n) are 5-units and (m^2/n^2\equiv-1\equiv4pmod5), writing (z=D/n^2pmod5), both (z+4) and (z+1) must be squares modulo 5. The only possibility is (z=0). Hence
+[
+oxed{5\mid D,quad25\mid H.} 	ag{D18}
+]
+This is a genuine new restriction on the (d=5) branch, not a contradiction. The associated Euclid parameters also satisfy (m/n\equiv\pm2pmod5) and, from (5\mid D), (m^2+n^2\equiv0pmod{25}).
+
+#### Corrected p=5 summary
+- (11\mid a,d=1): (5\mid Q); exactly one of (u,v) is 5-divisible, and its valuation is (1+v_5(Q)). Also (D\not\equiv0pmod5).
+- (11\mid a,d=5): (5\nmid x y u v), (5\mid D), and (25\mid H).
+- The previous unconditional claim (5\mid u) (or (25\mid u)) is withdrawn.
