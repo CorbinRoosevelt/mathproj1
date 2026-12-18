@@ -314,3 +314,52 @@ For every prime \(\ell\), two listed primes different from \(\ell\) can be chose
 \]
 This rules out this particular rational-field representation for the \(P_1\)-orbit coset under the rank-zero Chabauty criterion. It does not rule out other \(T\)'s or degree-two representations.
 
+
+
+### Fourth candidate-specific rank obstruction: \(T=[D_{02}-D_{14}]\), \(P_0\)-orbit
+
+A further exact small-height search on the rational-field models found
+\[
+T=[D_{02}-D_{14}],\qquad (i,j,k,l,m)=(0,2,1,4,3),
+\]
+with both field radicands squares: \(3721/121=(61/11)^2\) and \(121=11^2\), so \(K=\mathbb Q\). The conics are \(Q_{02}\) and \(Q_{14}\), and rational tangent forms can be chosen as
+\[
+\ell_{02}=M-\frac{61}{11}N,\qquad \ell_{14}=M-11H.
+\]
+At \(P'_0=(0:1:-1:11:-61)\in A\cdot P_0\), the product is
+\[
+\ell_{02}(P'_0)\ell_{14}(P'_0)=7684.
+\]
+Thus a singular Stoll model is
+\[
+C,\qquad 7684w^2=
+\left(M-\frac{61}{11}N\right)(M-11H).
+\]
+The genus-one quotient is
+\[
+F:\quad M^2+N^2=3842H^2,\qquad
+7684w^2=\left(M-\frac{61}{11}N\right)(M-11H),
+\]
+with \(D\to F\) generically degree four.
+
+Its Jacobian is
+\[
+E_4:\quad y^2=x^3-\frac{304668}{121}x+\frac{1801872}{121}.
+\]
+The point \(P=(-3,1647/11)\) lies on \(E_4\), and
+\[
+2P=\left(\frac{36393}{484},\frac{5331339}{10648}\right).
+\]
+The discriminant is
+\[
+\Delta_4=\frac{1640210932131840000}{1771561},
+\]
+so 7, 13, 17, 19, 23, and 29 are good primes. Exact counts are
+\[
+(\#E_4(\mathbb F_7),\#E_4(\mathbb F_{13}),\#E_4(\mathbb F_{17}),
+\#E_4(\mathbb F_{19}),\#E_4(\mathbb F_{23}),\#E_4(\mathbb F_{29}))
+=(12,16,20,16,28,24).
+\]
+For every \(\ell\), a pair of listed primes different from \(\ell\) with gcd 4 can be chosen: for \(\ell=7\), use 13 and 17; for \(\ell=13\), use 7 and 17; for \(\ell=17\), use 7 and 13; for \(\ell=19,23,29\), use 7 and 17; for any other \(\ell\), use 7 and 13. Hence the rational torsion order divides 4. As both \(P\) and \(2P\) have nonzero \(y\)-coordinate, \(P\) is non-torsion and \(\operatorname{rank}E_4(\mathbb Q)\ge1\).
+
+This excludes only this particular \(K=\mathbb Q\) representation for the \(P_0\)-orbit rank-zero Chabauty route. It does not rule out other \(T\)'s or degree-two representations.
