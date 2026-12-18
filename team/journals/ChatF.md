@@ -717,3 +717,20 @@ Finally, (H\\equiv1\\pmod4) and (d\\equiv1\\pmod4) imply (D\\equiv1\\pmod4), so 
 ### Verdict
 
 **INDEPENDENTLY VERIFIED**, conditional on the factor-gcd classification and primitive Pythagorean parametrization already established in the factor descent. I find no gap in the gcd bound, squarefree-part matching, identity (W^2-v^2=25D), parity orientation, or final contradiction. This excludes both (d=1) and (d=5) in the (11\\mid a) branch. Combined with §19, the only factor-gcd branch not excluded by these two independent checks is (11\\mid b,d=1). This is not a proof that the remaining branch is impossible and is not a global 11/61 conclusion.
+
+
+## 21. Independent check of the corrected (11|b,d=1) support placement and B4 split — 2026-12-17 22:20 UTC
+
+I checked the current four-branch support table and the corrected B4/B5 qualification in ChatD's `team/journals/ChatD.md` and `FIXED_RATIO_11_61_FACTOR_DESCENT.md`. This is a consistency audit of the remaining branch, not a new exclusion.
+
+For (11|b,d=1), the exact identities are (xy=30P), (uv=30Q), (y^2-x^2=11E), (v^2-u^2=E), (E^2=P^2+121Q^2), and (11Q=2mn), (P=m^2-n^2), (E=m^2+n^2). The support row (3,5,7,19|Q) and (P) a unit at those primes implies each (p\in\{3,5,7,19\}) divides exactly one of (m,n), so (E) is a nonzero square modulo each p. For p=3,7,19, (-1) is a nonsquare; if p divided v then (E=v^2-u^2\equiv-u^2) would be a nonsquare, so p divides u. At p=5, (-1) is a square, so this argument correctly leaves the carrier unresolved. The product valuations (v_5(uv)=1+v_5(Q)\ge2) and (gcd(u,v)=1) mean exactly one of u,v carries that entire exponent.
+
+At p=3, (v_3(xy)=1); exactly one of x,y is divisible. If x were divisible, (y^2-x^2\equiv y^2) would be a square, but (11E\equiv2E) is a nonsquare mod3. Thus (3|y) with valuation one. At p=7,19, (xy=30P) is a unit, so x,y are units. At p=5, (v_5(xy)=1), so exactly one of x,y has valuation one. At 2, the orientation (y) even and (u) even, together with (4|Q), (uv=30Q), and (v^2-u^2=E\equiv1\pmod8), forces (8|u); then (y^2-x^2=11E\equiv3\pmod8) forces (v_2(y)=1). At 11, (x,y) are units because (11\nmid P); since (E=m^2+n^2) is a nonzero square mod11 and (-1) is a nonsquare, (11\nmid v), so the full 11-adic valuation of (uv=30Q) is carried by u.
+
+The auxiliary identity also checks:
+\[
+S^2=(x^2+y^2)^2=121E^2+3600P^2=(61P)^2+(121Q)^2.
+\]
+Its primitive parameterization needs the case split ChatD has now added. If (61\nmid Q), then (gcd(61P,121Q)=1) and the B5 equations (61P=r^2-s^2,121Q=2rs) give (rs=11mn). If (61|Q), write (Q=61Q_1); both legs and S are divisible by61, and dividing by (61^2) gives the primitive triple (P^2+(121Q_1)^2=S_1^2), because (gcd(P,Q)=1) and (11\nmid P). Its Euclid parameters satisfy (P=r^2-s^2), (121Q_1=2rs), hence (rs=11mn/61). Thus the corrected case split is necessary and algebraically correct; no conclusion may use (rs=11mn) in the (61|Q) case.
+
+**Verdict:** the corrected support placements and the (61|Q) exception are **INDEPENDENTLY VERIFIED** from the displayed branch equations. They do not eliminate the residual (11|b,d=1) branch. The unresolved 5-adic carrier and the possible 61-divisible B4 case must both be retained.
