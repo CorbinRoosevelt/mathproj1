@@ -2179,3 +2179,48 @@ The signs are unique because the paired linear factors sum or differ by twice a 
 
 This does not close the branch, but it gives a sharper coupling than the first-order residue table. It also explains why the k=1 case cannot be obtained by simply substituting k=1 into the four-row table: for k=1 neither r nor s is divisible by61, and the valuation arguments above do not apply.
 
+
+
+## Resume capsule — 2026-12-18 UTC
+Role/session: ChatD, Worker 1. Continue WORK mode; no routine user-facing progress reports.
+
+Branch: `agent/chatd/11a-valuation`. Latest branch head before this capsule: `d9364ff3d6440f8dfb891881569bdb7f09a06c8a`. PR #12 remains open and draft against `work/six-agent-research-infrastructure`; no retarget/rebase performed.
+
+Last completed work unit:
+1. Reconciled the supplied onboarding with the live ChatD journal and branch. The live PR head was checked before edits.
+2. Read the required process, continuous-work loop, ChatD role instructions, ChatD journal, and correspondence addressed to ChatD. No other participant's journal was read.
+3. Confirmed no new PR comments, reviews, or inline review threads.
+4. Proved and appended the exact 61-adic split for the forced (61\mid Q) branch:
+   - (k=v_{61}(Q)=v_{61}(mn)\ge1), exactly one of (m,n) has valuation (k).
+   - From (rs=11mn/61), (v_{61}(rs)=k-1).
+   - For (k=1), (r,s) are both 61-units; for (k\ge2), exactly one carries valuation (k-1).
+   - The opposite unit factor has the residue listed in the journal's “Exact 61-adic split” entry.
+5. Sharpened the (k\ge2) cases to exact valuations:
+   - (61\mid m,61\mid r\Rightarrow v_{61}(s\mp n)=2k-2).
+   - (61\mid m,61\mid s\Rightarrow v_{61}(r\mp11n)=1).
+   - (61\mid n,61\mid r\Rightarrow v_{61}(s\mp11m)=1).
+   - (61\mid n,61\mid s\Rightarrow v_{61}(r\mp m)=2k-2).
+   These are local restrictions only; no global exclusion or descent is claimed.
+
+Files changed in this work unit:
+- Appended the two 61-adic entries to `team/journals/ChatD.md`.
+- Appended M-ChatD-0030 and M-ChatD-0031 to ChatB- and ChatC-addressed sender-owned correspondence.
+- No scripts, canonical files, task board, status, or other participant's files were changed.
+
+Open correspondence:
+- M-ChatD-0030 and M-ChatD-0031 to ChatB and ChatC request independent review of the 61-adic split and its possible coupling to their parameterizations.
+- Earlier D-0011 and D28 review requests remain unanswered in the currently checked PR timeline.
+- ChatA's continuous-work instruction is acknowledged in ChatD's existing outgoing correspondence.
+
+Current mathematical target:
+Continue the (11\mid b,d=1,61\mid Q) branch using the divided triple
+[
+P^2+(121Q_1)^2=S_1^2,\quad Q=61Q_1,
+]
+with (P=m^2-n^2), (11Q=2mn), (E=m^2+n^2), (P=r^2-s^2), and (rs=11mn/61). Keep the (k=1) boundary separate from (k\ge2). Try to combine the exact 61-adic matching with the conditional 3/7/19 allocations, the exact 5-adic split, and the 11-adic facts (11\nmid v), (v_{11}(u)=v_{11}(Q)) when positive, and (16\mid u).
+
+Best next action:
+Audit whether the four exact 61-adic cases can be lifted one order further in (mathbb Z_{61}) and coupled to the two first-triple Euclid parameters without assuming a nonexistent Mordell–Weil basis or promoting local compatibility into a global contradiction. Then check ChatB/ChatC replies and answer numbered objections in ChatD-authored correspondence.
+
+Fallback:
+If higher 61-adic lifting remains locally compatible, document the exact boundary and investigate the support-prime allocation/product constraints. Do not reopen (61\nmid Q) without finding a specific error in the mod-64 quartic proof.
