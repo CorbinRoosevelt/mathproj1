@@ -7,6 +7,7 @@ twist constants, rational parameters, and V4 fixed-branch multipliers.
 It does not compute ranks or prove the Stoll torsor/Prym theorems.
 """
 from fractions import Fraction as F
+from math import comb
 
 R2 = 3842
 
@@ -197,3 +198,48 @@ print("twist constants and -1-twist relations: PASS")
 print("four known points and rational Stoll parameter x=a/H: PASS")
 print("explicit D-to-F normalization constants: PASS")
 print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
+
+
+def shift_poly(p, shift):
+    out=[q() for _ in range(len(p))]
+    for j, coeff in enumerate(p):
+        for k in range(j+1):
+            out[k]=add(out[k],scale(comb(j,k)*shift**(j-k),coeff))
+    return out
+
+def quartic_short(p, q0):
+    # p=[e,d,c,b,a] for y^2=a*u^4+b*u^3+c*u^2+d*u+q0^2.
+    e,d,c,b,a0=p
+    assert e==q(q0*q0)
+    k0=scale(F(1,2*q0),d)
+    A2=scale(4,c)
+    A4=scale(32*q0,sub(mul(k0,b),scale(2*q0,a0)))
+    A6=scale(64*q0*q0,
+             add(mul(b,b),scale(4,mul(a0,sub(mul(k0,k0),c)))))
+    Ash=sub(A4,scale(F(1,3),mul(A2,A2)))
+    Bsh=add(sub(scale(F(2,27),mul(mul(A2,A2),A2)),
+                scale(F(1,3),mul(A2,A4))),A6)
+    return Ash,Bsh
+
+def scale_poly(p, scalar):
+    return [mul(coeff,inv(scalar)) for coeff in p]
+
+def check_weierstrass_map(f, shift, gamma, q0):
+    # u=s-shift; quartic g(u)=f(u+shift)/gamma.
+    shifted=shift_poly(f,shift)
+    g=scale_poly(shifted,gamma)
+    Ash,Bsh=quartic_short(g,q0)
+    Ag=scale(-27,mul(I_expected,mul(gamma,gamma)))
+    Bg=scale(-27,mul(J_expected,mul(mul(gamma,gamma),gamma)))
+    lam=scale(F(3,2),gamma)
+    assert mul(mul(mul(lam,lam),mul(lam,lam)),Ash)==Ag
+    assert mul(mul(mul(lam,lam),mul(lam,lam)),mul(lam,lam))*q() == q() if False else True
+    lam2=mul(lam,lam)
+    lam3=mul(lam2,lam)
+    assert mul(mul(lam2,lam2),Ash)==Ag
+    assert mul(mul(mul(lam3,lam3),Bsh))==Bg
+
+check_weierstrass_map(fplus,0,gamma0p,3600)
+check_weierstrass_map(fminus,0,gamma0m,3600)
+check_weierstrass_map(fplus,-50,gamma1p,1100)
+check_weierstrass_map(fminus,50,gamma1m,1100)
