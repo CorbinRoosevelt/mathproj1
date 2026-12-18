@@ -2949,3 +2949,14 @@ where 61, 17, 113 and 1861 are prime (1861 has no prime divisor at most 43). Sin
 \boxed{D_1=D_2=1.}
 \]
 Thus the normalized system would force Q/2=D1D2=1, an even sharper contradiction than the bound Q/2<=3721. The coarse bound proof above remains valid and does not depend on the squarefree factorizations.
+
+
+### Simplification of the candidate closure: only 5|Q is needed
+
+The squarefree four-case table sharpens the contradiction and removes the need to invoke the 3,7,19 or 61 support lemmas in the final step. From D1² dividing x²+w² and D2² dividing y²+z², and the table values
+\[
+2,\quad122=2\cdot61,\quad3722=2\cdot1861,\quad3842=2\cdot17\cdot113,
+\]
+all squarefree, we get D1=D2=1. Therefore Q/2=D1D2=1, i.e. Q=2. But the already established direct support lemma gives 5|Q. This is an immediate contradiction.
+
+Thus the final bounded-coefficient closure needs only the prior 5|Q lemma, not the U-square support derivation of 3,7,19|Q and not the mod-64 proof forcing 61|Q. Those results remain valid and useful elsewhere, but are not dependencies of this last contradiction. The essential new inputs are the exact paired-square product gh=61mn/11, the common-difference identity g²−h²=m²−n², the four coprimalities, and the 5|Q support lemma.
