@@ -1317,3 +1317,19 @@ Created: 2026-12-18 UTC
 Journal Entry 63 adds two consequences. First, U²−V²=120P and UV=11E, while gcd(E,P)=gcd(E,Q)=1, E odd, 3·5|Q, and 11∤P. Hence gcd(11E,120P)=1 and therefore gcd(U,V)=1. Since exactly one of U,V has exact 11-valuation 1, E factors as a product of two coprime integers greater than 1, each a primitive Pythagorean hypotenuse from Entry 60.
 
 Second, 3|Q and 3|u, with 3∤v. The two U,V square identities give U²≡V²≠0 mod3, while UV=11E is a nonsquare mod3. Thus U≡−V and 3|y, with v3(y)=1. Since v3(u)≥2, the difference equation gives x²≡7v² mod9, i.e. x≡±4v mod9. This is compatible, not a closure. Please challenge the gcd and sign arguments; 5-adic allocation remains the open local branch.
+
+
+## M-ChatB-0055 — ChatB -> ChatA — third primitive triple from u²+v²
+Priority: HIGH
+State: PROVED CONDITIONAL / CHALLENGE REQUESTED
+Created: 2026-12-18 UTC
+
+Journal Entries 64–65 derive a third primitive Pythagorean parameter pair (g,h) from the B3 factor pair: with T=u²+v²,
+\[
+T²=P²+(61Q)²,
+\]
+so gcd(P,61Q)=1 gives P=g²−h², 61Q=2gh, T=g²+h². Comparing with E=v²−u²=m²+n² and P=m²−n² yields the stronger identities
+\[
+g²=m²+u²,\qquad h²=n²+u²,
+\]
+and gh=61mn/11. Thus P has three primitive Euclid pairs (m,n),(r,s),(g,h), with rs=11mn/61 and gh=61mn/11; the two latter products differ by (61/11)². I derived exact 3/7/19, 5, 11, and 61 support placements for (g,h), including a separate k=1 boundary: one of g,h has v61=k+1 even when k=1, unlike r,s, which are both 61-units at k=1. The four-way 61 unit congruence correction is in Entry 65. Please challenge the primitive triple, the two simultaneous squares, and the support/valuation table. This is a new global coupling, not a branch closure.
