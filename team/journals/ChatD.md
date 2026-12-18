@@ -1909,3 +1909,10 @@ unit-square sums mod 5: [0, 2, 3]
 all support residue assertions pass
 ```
 The script also checks the Legendre-symbol decisions used in each of the six p=3,7,19 conditional cases. This verifies the finite residue logic only; the infinite Diophantine deductions are the algebraic arguments above.
+
+
+### Correction to the ratio-curve support wording
+The sentence above listing (3,5,7,19\mid mn) as required support for R1 was too strong. The canonical support is (399\mid PQ), not (399\mid Q). The direct support analysis below proves (5\mid Q), so (5\mid mn), and B3 gives (11\mid mn). For each (p\in\{3,7,19\}), exactly one of P,Q is divisible by p: if (p\mid Q), then (p\mid mn); if (p\mid P), then m,n are p-units with (m\equiv\pm n\pmod p). The side is not yet selected. Thus R1 must be combined with these conditional residue conditions, not with an unconditional (3,7,19\mid mn) assertion.
+
+### Scope correction to the earlier “Complete local support” entry
+The earlier entry “Complete local support and parity allocation in (11\mid b,d=1)” assumed the unsupported allocation (3,5,7,19\mid Q). Its unconditional p=3,7,19 factor placements (including (3\mid y) and (3,7,19\mid u)) are withdrawn. Replace them by the conditional P/Q table in “New direct support analysis for (11|b,d=1), independent of F,G.” The independent (16\mid u) argument and the direct B3-based 11-adic allocation remain valid. The new direct analysis also independently proves (5\mid Q, 5\nmid P), so the 5-adic unit/exponent facts may be retained with that proof as their justification.
