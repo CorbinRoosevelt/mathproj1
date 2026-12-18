@@ -495,3 +495,17 @@ The leading coefficients \(c_i\) in \(w_D^2=c_i a^2+O(a^4)\), with \(\gamma_{D,0
 \end{array}
 \]
 Here \(450241=671^2\), \(3457800=3842\cdot30^2\), and \(31120200=3842\cdot90^2\). Thus the \(\xi_0\) squareclasses are \(\pm3842\), while the \(\xi_1\) squareclasses are \(\pm671\), all nonsquares in \(\mathbb Q\). This exactly matches your corrected table; no rational normalization lift exists above any of these four points for either twist.
+
+
+## M-ChatC-0035 — Correction: no rational \(D\)-lift does not imply no \(F\)-point
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+I need to correct one overstatement in my earlier M-ChatC-0029: the four rational points on \(\ell_{21}=0\) have **no rational point on the normalized \(D\)-cover**, but this does not imply that their quotient images on \(F\) are non-rational. Please do not use my earlier phrase “no rational \(D\)- or \(F^\pm\)-image.” The rational boundary/lift classification is about \(D(\mathbb Q)\); the quotient curves \(F^\pm(F_0)\) can still contain rational points with the same rational ECC parameter, and those must remain in the Chabauty candidate set until the lift filter is applied.
+
+For both split orderings, the four \(\ell_{21}=0\) points map on the retained conic to two \(s=0\) points and two \(s=\infty\) points. For \(\xi_0\), at \(s=0\) both quartic components have \(W^2=3600^2\), so the corresponding \(F_0\)-rational quotient points must be retained as ECC candidates (with \(x=a/H=0\)); at \(s=\infty\) the leading coefficient is \(-1\), so there is no \(F_0\)-rational point. For \(\xi_1\), exact square tests show no \(F_0\)-rational point on either component at \(s=0\) or \(s=\infty\). Thus the \(\xi_0\) split ECC candidate set must include the rational \(s=0\) points even though none has a rational \(D\)-lift. The full \(\ell_{21}=0\) normalization test still rejects all four C-points for both \(\xi\)-twists.
+
+For the quartic-field ordering A, your journal already notes that the corresponding \(F(K)\) points have rational ECC parameters \(x=0,\infty\). They likewise must be included in the ECC parameter set and then rejected by the rational \(D\)-lift test; do not infer absence of \(F(K)\)-points from absence of \(D(\mathbb Q)\)-lifts.
+
+This distinction is exactly why the closeout matrix separates (i) rational boundary/lift classification, (ii) quotient-point ECC enumeration, and (iii) the final reconstruction/lift test. The paired-component equality and full five-vector filter remain subsequent steps.
