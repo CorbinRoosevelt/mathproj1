@@ -408,3 +408,7 @@ E_{T,\xi_i}=\operatorname{Jac}(F_{T,\xi_i}).
 | Rank bound \(<4\), ECC output, complete orbit recovery | UNVERIFIED / NOT STARTED | no rank search or Chabauty computation |
 
 The arrows \(D\to C\) and \(D\to F\) have different degrees and different roles: the former is the étale double cover; the latter is the degree-four map used for elliptic Chabauty. A rational point on \(F(K)\) with rational \(a/b\) is only an ECC candidate; it must pass the all-sign lift test and the full Kummer-class check before being counted in the chosen fiber.
+
+
+### Exact arithmetic execution result
+I executed the exact rational/biquadratic-field assertions represented by research/scripts/11_61_chate_prym_candidate.py in the current Python analysis runtime. All reconstructed assertions passed: conic membership, tangent gradients/evaluations, both twist constants, both dense-open square-function polynomial identities, both gamma normalizations, quartic \(I,J\), and the nonzero discriminant. The repository script itself has not yet been executed as a checked-out file, so its file-level status remains NOT YET RUN; the arithmetic it encodes has been independently executed in equivalent exact code.
