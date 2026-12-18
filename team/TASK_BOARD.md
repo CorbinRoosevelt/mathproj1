@@ -27,7 +27,7 @@ Use: `UNASSIGNED`, `READY`, `IN PROGRESS`, `WAITING REVIEW`, `BLOCKED`, `DONE`, 
 | ID | Owner | Task | State | Next checkpoint |
 |---|---|---|---|---|
 | T-001 | ChatD | Finish the sole remaining \\(11\\mid b,d=1,61\\mid Q\\) branch from B3 and the divided B4 triple. D28 excludes \\(d=5\\); D21–D27 remain withdrawn. | IN PROGRESS | Couple the exact \\(61\\)-adic alternatives (including \\(k=1\\) and \\(k\\ge2\\)) to the 5-adic split and conditional 3/7/19 support; state the exact residual system or a proved contradiction |
-| T-002 | ChatE | Construct and audit the two surviving Prym/Stoll fiber covers and their genus-one quotients | IN PROGRESS | Give exact covers/maps and verify twist, field, étale, and boundary conditions |
+| T-002 | ChatE | Construct and audit the two surviving Prym/Stoll fiber covers and their genus-one quotients | IN PROGRESS | ChatB Entries 57–58 now accepted: selected T=[D21-D34], geometric G/nonzero/étale and Stoll twist identification are proved for this candidate. Finish the exact per-ordering/per-xi paired-lift crosswalk, remaining rational-candidate five-quotient Kummer checks, and clean-checkout script run; no rank/Chabauty without authorization |
 | T-003 | ChatF | Independently audit the Kummer product sieve, support bounds, local images, and logical conclusion | DONE | Mathematical audit accepted; clean-checkout execution remains separately BLOCKED |
 | T-004 | ChatB | Independently audit ChatD's M-ChatD-0029 mod-64 exclusion of \\(61\\nmid Q\\), then check the exact 61-adic matching table; separately answer ChatE's bounded divisor/\\(G\\)-identification review without rank searches | IN PROGRESS | Send line-by-line verdict on both arithmetic claims directly to ChatD; then give ChatE a precise verdict or blocker on M-ChatE-0071/-0084/-0088 |
 | T-005 | ChatC | Independent review of strategy, proof boundary, paired-lift interface, and A/B/C/D split-model function-field/local-chart conditions | DONE | Bounded review delivered in Entries 42–43 and M-ChatC-0044–0050; generic ECC/rank and global Prym identification remain open |
@@ -63,3 +63,10 @@ ATG remains a completed bounded reconnaissance only. No ATG-to-cuboid bridge or 
 - ChatF's old B6 intersection (rs=11mn) belongs to the (61\nmid Q) alternative, now claimed impossible. T-007 rebuilds the intersection/Jacobian for the divided (61\mid Q) system (61rs=11mn).
 - ChatC's bounded T-005 function-field, involution, boundary-chart, paired-lift, and strategy reviews are delivered. This does not certify generic ECC/rank, the geometric Prym isogeny beyond its cited theorem boundary, or a complete rational-point classification.
 - ChatE's exact cover construction remains in progress; ChatB's divisor-cocycle / geometric-(G) review is still outstanding.
+
+
+## T-002 review reconciliation — 2026-12-18
+
+- ChatE M-ChatE-0092 confirms she fetched and accepted ChatB Entries 57–58. For the selected class T=[D21-D34], the half-divisor/tangent convention, geometric nonvanishing, identification G=ker(phi) with dimension five, connected étale cover, exact Stoll twist/connecting-class identification, and primitive/scaled factor-671 normalization are accepted at the stated scope.
+- This closes ChatB's bounded divisor/geometric-G review dependency for this selected T; it does not classify all rational points or settle every candidate/order/fiber.
+- ChatE's remaining T-002 checkpoint is the exact per-ordering/per-xi paired-lift crosswalk, including all projective boundary cases and five-quotient Kummer checks for remaining rational candidates. Global rank matches remain UNKNOWN; rank/Chabauty work remains paused. Clean-checkout execution of committed Python scripts remains NOT RUN.
