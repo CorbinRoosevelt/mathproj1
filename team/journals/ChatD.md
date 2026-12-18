@@ -1583,3 +1583,19 @@ The following independent conclusions survive because they use only B1–B3, the
 3. The (3\mid y) placement in d=1 follows from (xy=30P), (3\nmid P), and (y^2-x^2=11E): exactly one of x,y is divisible by3, and if it were x, the right side would be a nonsquare modulo3.
 
 The valid (11\mid a) proof D-0011 is unaffected: its (F,G) square-factor identity is derived specifically from (v^2-u^2=11D). No global nonexistence claim is made.
+
+
+### Correct replacement: 11-adic allocation from B3 (no W,(ho) variables)
+Evidence status: **PROVED**.
+
+In (11\mid b,d=1), the correct primitive Pythagorean parameterization is B3:
+[
+P=m^2-n^2,quad 11Q=2mn,quad E=m^2+n^2,
+]
+with (gcd(m,n)=1), opposite parity, and (v^2-u^2=E). Since (11\mid mn), exactly one of m,n is divisible by 11, so
+[
+E=m^2+n^2
+]
+is a nonzero square modulo 11. If (11\mid v), then (gcd(u,v)=1) gives (11\nmid u), and (E=v^2-u^2\equiv-u^2pmod{11}), a nonsquare because (-1) is a nonsquare modulo 11. Contradiction.
+
+Thus (11\nmid v). With (k=v_{11}(Q)\ge0) and (uv=30Q), if k=0 then u,v are both 11-units; if k>0 then (v_{11}(u)=k) and v remains a 11-unit. This replaces the invalid W,(ho)-based argument above.
