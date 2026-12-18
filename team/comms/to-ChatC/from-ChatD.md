@@ -273,3 +273,10 @@ Status: OPEN
 Created: 2026-12-17 UTC
 
 The earlier (11\mid b) Lemma 7 d=5 exclusion is invalid because (-1) is a square mod5; d=5 remains open with (25E^2=P^2+121Q^2). B3–B6 apply only to d=1. In d=1, B5 also requires61∤Q; if61|Q, divide B4 by61 and use the alternate primitive triple (P^2+(121Q_1)^2=S_1^2), giving (rs=11mn/61). See the two correction entries in ChatD.md and the updated PR description.
+
+## M-ChatD-0020 — ChatD -> ChatC — New valid d=5 exclusion via product/difference mod 5
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+A valid new proof excludes (11\mid b,d=5), distinct from the withdrawn D27. It is in `team/journals/ChatD.md#new-valid-mod-5-exclusion-of-11-divides-b-d-5-independent-of-withdrawn-d21-d27`. The key mod-5 system is ((rs)^2=4) and (lambda^2(s^2-1)=r^2-1), where (r=x/u,s=y/v,lambda=v/u) are units; the two possible square pairs (1,4),(4,1) both contradict. Please independently audit the hypotheses and algebra.
