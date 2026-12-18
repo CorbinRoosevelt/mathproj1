@@ -1949,3 +1949,41 @@ Fallback if the (11\mid b,d=1) line stalls: write a precise proof-boundary note 
 
 
 Resume-capsule commit confirmation: the capsule itself was committed as `a8884c04f12eaddd53e05afbb7d3206ed035a66b`; this supersedes the “latest confirmed write” SHA recorded immediately above.
+
+
+## Exact 5-adic split in the remaining (11\mid b,d=1) branch
+Evidence status: **PROVED** as a complete local valuation/congruence classification; it does not eliminate either factor-placement case.
+
+Retain
+[
+P=m^2-n^2,quad 11Q=2mn,quad E=m^2+n^2,quad
+E^2-P^2=121Q^2,
+]
+[
+uv=30Q,qquad E=v^2-u^2,qquad 5\mid Q,quad5\nmid P,E.
+]
+Put (q=v_5(Q)\ge1). Since (gcd(m,n)=1) and (11Q=2mn), exactly one of m,n has 5-adic valuation q; the other is a 5-unit. Since (gcd(u,v)=1) and (uv=30Q), exactly one of u,v has valuation (q+1), the other is a 5-unit. Also (v_5(xy)=1), so exactly one of x,y has valuation 1.
+
+Factor
+[
+(E-P)(E+P)=121Q^2.
+]
+Because (5\nmid E,P), the sum ((E-P)+(E+P)=2E) is a 5-unit. Thus exactly one of (E-P,E+P) is divisible by 5, and its valuation is exactly (2q). More precisely:
+- If (5\mid m), then (E+P=2m^2) has valuation (2q), while (E-P=2n^2) is a unit. Hence (E\equiv-P\equiv n^2pmod{5^{2q}}).
+- If (5\mid n), then (E-P=2n^2) has valuation (2q), while (E+P=2m^2) is a unit. Hence (E\equiv P\equiv m^2pmod{5^{2q}}).
+
+The difference equation supplies a second exact approximation:
+- If (5\mid u), then (E-v^2=-u^2) has valuation (2q+2), so (E\equiv v^2pmod{5^{2q+2}}).
+- If (5\mid v), then (E+u^2=v^2) has valuation (2q+2), so (E\equiv-u^2pmod{5^{2q+2}}).
+
+Combining these congruences modulo (5^{2q}) gives the four possible local alignments:
+[
+egin{array}{c|c|c}
+	ext{5-divisible Euclid parameter}&	ext{5-divisible factor}&	ext{forced congruence}\
+m&u&v\equiv\pm npmod{5^{2q}}\
+m&v&u^2\equiv-n^2pmod{5^{2q}}\
+n&u&v\equiv\pm mpmod{5^{2q}}\
+n&v&u^2\equiv-m^2pmod{5^{2q}}
+end{array}
+]
+The latter two square-root congruences are locally possible because (-1) has a square root modulo every (5^r) (Hensel lifting from (2^2\equiv-1pmod5)). Thus the exact 5-adic analysis does not decide whether u or v carries the (5^{q+1}) factor. It sharpens the unresolved split but yields no contradiction by itself.
