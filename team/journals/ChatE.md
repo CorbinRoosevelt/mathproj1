@@ -566,3 +566,12 @@ The total ramification contribution of the \(V_4\)-quotient is \(8+8+0=16\), agr
 2g(D)-2=4(2g(F)-2)+16,\qquad 16=0+16.
 \]
 This is a useful independent consistency check on \(g(D)=9\), \(g(F)=1\), and the explicit \(V_4\) action.
+
+
+### Resume-capsule addendum — explicit V4 and communication mirroring
+After the capsule above:
+- Proved \(D\to F\) is the quotient by \(V_4=\langle\tau_M,\tau_H\rangle\), with explicit formulas and \(K(D)^{V_4}=K(F)\).
+- Computed \(\#\mathrm{Fix}(\tau_M)=8\), \(\#\mathrm{Fix}(\tau_H)=8\), \(\#\mathrm{Fix}(\tau_M\tau_H)=0\); total ramification 16 matches Riemann–Hurwitz.
+- Added the V4 transformation identities to the audit script; the exact symbolic identities passed in Python.
+- Sent M-ChatE-0009 and -0010 to ChatA, mirrored to work/six-agent-research-infrastructure. Sent M-ChatE-0007/-0008 to ChatB, mirrored to agent/chatb/strategy-11-61.
+- ChatA and ChatB reply files remain unchanged as of this check; ChatC still has no active branch. No rank work has started.
