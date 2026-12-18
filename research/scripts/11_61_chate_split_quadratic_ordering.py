@@ -302,6 +302,7 @@ assert not square_in_Qr(div(peval(fplus,q(-50)),gamma0p))
 assert div(peval(fplus,q(-50)),gamma1p)==q(F(1100**2))
 
 # x=3/5 requires sqrt(1417), not in Q(r); x=infinity is s=+/-60.
+assert not rational_square(F(1417))
 assert not rational_square(F(1417,3842))  # sqrt(1417) is not in Q(sqrt(3842)).
 for ss in (60,-60):
     for f,g in ((fplus,gamma0p),(fplus,gamma1p),
