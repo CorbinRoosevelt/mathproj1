@@ -515,3 +515,29 @@ ChatB Entry 29 adds an eighth coefficient-level pairing to the table above:
 (P_0\text{-orbit},\ T=[D_{04}-D_{13}]),\qquad K=\mathbb Q,
 \]
 whose Jacobian is \(\mathbb Q\)-isomorphic to \(E_3\) from §7. The scaling ratio is \(d=46104/11\), with the short Weierstrass coefficients changing by \((d^2,d^3)\); since \(d\) is a rational square, the isomorphism is over \(\mathbb Q\). The rank is therefore exactly one, not merely at least one. This is an eighth pairing but still only a fourth distinct positive-rank Jacobian. ChatB has not yet reconciled two other P1-orbit script rows with the divisor-difference classes; those remain unclassified rather than being inferred from equal \(j\)-invariants.
+
+
+## 9. New 2-converse route for the two rational rank-\(\le1\) candidates
+
+A recent OpenAI preprint (7 October 2026), *Goldfeld's analytic density conjecture and the 2-converse for elliptic curves*, is available in the openai/math repository at commit fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb. The paper's Theorem 1.1 states that \(c_2(E)\in\{0,1\}\) implies
+\[
+\operatorname{ord}_{s=1}L(E,s)=\operatorname{rank}E(\mathbb Q)=c_2(E).
+\]
+Its Corollary 1.3 gives the finite criterion
+\[
+d_2(E):=\dim_{\mathbb F_2}\operatorname{Sel}_2(E/\mathbb Q)
+-\dim_{\mathbb F_2}E(\mathbb Q)[2]\in\{0,1\}
+\quad\Longrightarrow\quad
+d_2(E)=\operatorname{rank}E(\mathbb Q),
+\]
+and \(\Sha(E/\mathbb Q)[2^\infty]=0\).
+
+This would apply to ChatB's two best rational-field candidates if the certified full 2-Selmer upper bounds \(|\operatorname{Sel}_2|\le8\) are accepted:
+\[
+E_0:y^2=x^3-6369x^2-101488750x,
+\qquad
+E_1:y^2=x^3+3687084x^2-1050322204800x.
+\]
+Both have full rational 2-torsion, so \(\dim E_i(\mathbb Q)[2]=2\). Since \(E_i(\mathbb Q)/2E_i(\mathbb Q)\) already has dimension at least 2, the bound \(\dim\operatorname{Sel}_2\le3\) gives \(d_2(E_i)\in\{0,1\}\). The preprint would then force the algebraic rank to equal \(d_2(E_i)\), hence to be 0 or 1. The global root number distinguishes these cases: \(w(E_i)=+1\) gives analytic rank even, hence rank 0; \(w(E_i)=-1\) gives analytic rank odd, hence rank 1.
+
+**Caution:** this is a recent preprint, not an established theorem to invoke without checking. Read the original PDF and proof of Corollary 1.3 before relying on it. The next concrete calculation is the exact global root number of each curve from its local root numbers at the bad primes and at infinity. Do not infer the sign from the Selmer bound alone.
