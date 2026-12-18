@@ -1741,3 +1741,57 @@ j_I=\frac{4758586568000}{1675346761}.
 - Rank/ECC/Chabauty threshold for any split component: UNKNOWN; no rank work by ChatE.
 
 **Next actions:** (1) reply to ChatA with the table and corrected invariants; (2) continue the complete projective chart analysis and rational boundary-list script; (3) ask ChatB to answer the exact divisor/twist review; (4) identify a genuine clean-checkout execution route before claiming the committed audit script has been run; (5) no rank searches until the map/cover audit is independently checked.
+
+
+### Correction: tangent-divisor normalization squareclasses for both \(\xi\)-twists
+A careful comparison of the two twist constants shows that the local squareclass at \(\ell_{21}=0\) is different for the two covers. In the chart \(b=1\), \(a\) is a local parameter and
+\[
+\ell_{21}=
+\begin{cases}
++(6915600/671)a^2+O(a^4),&(M,N)=(11,-61),\\
+-(6915600/671)a^2+O(a^4),&(M,N)=(-11,61).
+\end{cases}
+\]
+For \(\ell_{34}=4-5H\) and \(\gamma_{D,0}=-1342,\gamma_{D,1}=-7684\), the four leading coefficients in \(w_D^2=c_i a^2+O(a^4)\) are
+\[
+\begin{array}{c|c|c|c}
+(M,N)&H&c_0&c_1\\\hline
+(11,-61)&1&+3842(30/671)^2&+671(30/671)^2\\
+(11,-61)&-1&-3842(90/671)^2&-671(90/671)^2\\
+(-11,61)&1&-3842(30/671)^2&-671(30/671)^2\\
+(-11,61)&-1&+3842(90/671)^2&+671(90/671)^2
+\end{array}
+\]
+Thus the \(\xi_0\) normalization fibers have squareclasses \(\pm3842\), while the \(\xi_1\) normalization fibers have squareclasses \(\pm671\). All four are nonsquares in \(\mathbb Q\), so neither twist has a rational point above any of the four rational \(\ell_{21}=0\) points. The previous general wording that assigned \(\pm3842\) to both twists was too broad; it is now corrected. The exact audit script now asserts both tables.
+
+The other tangent-zero locus is \(\ell_{34}=0\), which forces \((a:b:H)=(3:4:5)\). Then \(M^2=35425=25\cdot1417\) and \(N^2=60625=625\cdot97\), so there are no rational points of \(C\) on \(\ell_{34}=0\). Therefore the complete rational boundary list for either twist is precisely the four points
+\[
+(0:1:\pm1:11:-61),\quad (0:1:\pm1:-11:61),
+\]
+where the two signs in \(H\) are independent of the displayed fixed \((M,N)\) pair.
+
+### Split-ordering boundary limits at \(P_0^*,P_1^*\)
+For the real split ordering, use
+\[
+t_1=\frac{60ra}{61M+11N},\quad h_1=t_1-1,\quad
+t_2^+=\frac b{H+a},\quad h_2^+=\frac{t_2^+}{1-2t_2^+},
+\]
+\[
+t_2^-=\frac b{H-a},\quad h_2^-=\frac{t_2^-}{t_2^--2},\quad h^\pm=h_1h_2^\pm.
+\]
+At \(P_0=(0:1:1:11:61)\), \(h^+(P_0)=h^-(P_0)=1\), \(w_D=1\). At
+\(P_0^*=(0:1:-1:-11:-61)\), \(t_1=0\), \(h_1=-1\), \(t_2^+=-1\), \(h_2^+=-1/3\), \(t_2^-=-1\), \(h_2^-=1/3\). Hence
+\[
+h^+(P_0^*)=1/3,\qquad h^-(P_0^*)=-1/3.
+\]
+Since \(w_D(P_0^*)=\pm3\) on the \(\xi_0\)-cover, the normalized map gives \(w_+=\pm1\) on \(F^+_{\xi_0}\) and \(w_-=\mp1\) on \(F^-_{\xi_0}\).
+
+At \(P_1=(1:0:1:61:11)\), \(t_2^+\to0\) and \(h^+\to0\), so its image on \(F^+_{\xi_1}\) has \(w_+=0\); \(h^-(P_1)=(60-r)/r\) is the normalizing value and \(w_-=1\). At
+\(P_1^*=(1:0:-1:-61:-11)\),
+\[
+t_1=-60/r,\quad h_1=-(r+60)/r,\quad
+t_2^+\to\infty,\quad h_2^+\to-1/2,
+\]
+so \(h^+(P_1^*)=(r+60)/(2r)\), the normalizing value for \(F^+_{\xi_1}\), and \(w_+=\pm1\) for \(w_D=\pm2\). Meanwhile \(t_2^-\to0\), \(h_2^-\to0\), and hence \(w_-=0\) on \(F^-_{\xi_1}\). These limits agree with the two genus-one equations and are computed in the projective \(b\)-chart at \(P_1^*\); the values \(t_2^+=\infty\) and \(t_2^-=0\) are handled by their reciprocal/regular charts.
+
+For completeness, the real-split map has the following local chart coverage: \(t_1=0\) is regular unless \(\ell_{21}=0\), where \(t_1\) has a simple pole in \(a\) and \(w_D\) has a simple zero, so \(h_1w_D\) has a finite limit; \(t_2^+=\infty\) at \(b=0,H=-a\) gives \(h_2^+\to-1/2\); \(t_2^-=\infty\) at \(b=0,H=a\) gives \(h_2^-\to1\); and the poles \(1-2t_2^+=0\) or \(t_2^--2=0\) occur on \(\ell_{34}=0\), where the simple zero of \(w_D\) cancels the simple pole of \(h_2^\pm\). The zeros \(h_1=0\) and \(h_2^\pm=0\) map to the finite branch points \(w_\pm=0\). Together with the unique extension theorem for a rational map from a smooth projective curve to a proper curve, these charts cover the denominator loci of the displayed real-split map. This is a chart argument for extension; it does not make \(D\to F^\pm\) étale.
