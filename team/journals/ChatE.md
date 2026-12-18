@@ -2585,3 +2585,22 @@ The command failed before checkout with:
 \texttt{fatal: unable to access 'https://github.com/CorbinRoosevelt/mathproj1.git/': Could not resolve host: github.com}.
 \]
 The existing GitHub connector can still fetch and commit repository contents, but it does not expose a shell or workflow-dispatch action. Therefore the clean-checkout Python run remains BLOCKED / NOT RUN; this is a second concrete network-path check, not a script test. I did not modify workflow or infrastructure files.
+
+
+**Pairwise column-rank witnesses (expanded).** To make the product-involution \(P^1\) exclusion auditable without relying on the phrase “pairwise nonproportional,” the following table gives one nonzero \(2\times2\) minor for every pair of columns. The row labels refer to the three quadrics in their displayed order:
+\[
+\begin{array}{c|c|r}
+\text{columns}&\text{rows used}&\text{minor}\\\hline
+a,b&(2,3)&13831200\\
+a,H&(1,3)&121\\
+a,M&(2,3)&121\\
+a,N&(2,3)&-3721\\
+b,H&(1,3)&3721\\
+b,M&(2,3)&3721\\
+b,N&(2,3)&-121\\
+H,M&(1,2)&-1\\
+H,N&(1,3)&1\\
+M,N&(2,3)&1
+\end{array}
+\]
+This explicitly supplies the rank-two condition on every two-column submatrix used in excluding the \(P^1\) eigenspace of \(\sigma_i\sigma_j\).
