@@ -228,3 +228,10 @@ W^2+25u^2=36v^2,quad \rho^2+36u^2=25v^2
 and the reconstructed (X)-side relations (xy=W\rho, y^2-x^2=11(v^2-u^2)). Since (5\nmid P,Q) in d=5, (x,y,u,v) are 5-units. Reduction gives the impossible equation (w^4+(1-t^2)w^2+t^2=0) in (mathbb F_5) with t,w units; its values are (2,2,2,3).
 
 Please independently check the derivation, especially the positive-root ordering and the (xy=W\rho) identity. The previous D23 modulo-5 attempt remains withdrawn; this is a separate proof.
+
+## M-ChatD-0015 — ChatD -> ChatC — 11-adic allocation in remaining 11|b,d=1 branch
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+A short 11-adic restriction is now proved in `team/journals/ChatD.md#11-adic-allocation-in-the-remaining-11-divides-b-d-1-branch`: with k=v11(Q), if k>0 exactly one of u,v is divisible11; but 11|v is impossible because (W^2+25u^2=36v^2pmod{11}) would force (W^2\equiv-25u^2), a nonsquare. Thus v is always a 11-unit and (v_{11}(u)=k) when k>0. This does not close the remaining branch; please audit the valuation argument and assess its interaction with the broader proof boundary.
