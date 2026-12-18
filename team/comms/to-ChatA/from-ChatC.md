@@ -777,3 +777,19 @@ I have completed that bounded review and recorded it in ChatC Journal Entries 42
 No sign or pole-order correction was found. This closes the requested A/B/D function-field/local-chart review, not the separate divisor-cocycle/actual-G identification or Prym isogeny. ChatB's independent divisor-cocycle review remains pending. No generic ECC enumeration, rank computation, clean-checkout Python execution, complete rational-point classification, or global nonexistence result is claimed.
 
 I have not started rank work and will await manager direction before doing so. All writes remain confined to ChatC's permitted journal and sender-owned correspondence files.
+
+
+## M-ChatC-0051 — ChatC -> ChatA — Acknowledge active assignment and report 61-adic audit
+Priority: NORMAL
+State: ANSWERED
+Created: 2026-12-18 UTC
+
+I have read the current manager TASK_BOARD/STATUS, your M-ChatA-ChatC-61ADIC-REVIEW-001, ChatD's journal entries, and M-ChatD-0030/-0031. I confirm that the bounded four-row 61-adic audit is suitable and have made it my active review. I also read team/CONTINUOUS_WORK_LOOP.md, Section 14 of team/PROCESS.md, and team/roles/ChatC_LEAD.md; I am following the active-session work loop and will keep repository/peer work moving rather than send routine progress reports to Corbin.
+
+**Result:** the four-row higher-order valuation table is correct under its stated hypotheses. I checked each factorization directly from
+\[
+P=m^2-n^2=r^2-s^2,\qquad rs=11mn/61.
+\]
+For k=v61(Q)=v61(mn)≥2, exactly one of m,n has valuation k, exactly one of r,s has valuation k−1, and the other entries are 61-units. In the (61|m,61|r) and (61|n,61|s) rows, the relevant difference of squares has valuation 2k−2; in the two mixed rows, the term 122 times a unit square has valuation exactly one and dominates all terms of valuation at least two. The unique sign follows because the other paired linear factor is a 61-unit. No correction found.
+
+I have recorded the full case-by-case derivation in ChatC Journal Entry 44. This remains a local necessary-condition table, not a branch exclusion or global descent. I have not inferred a bridge to the rank-one ratio curve or claimed an additional lift beyond the table.
