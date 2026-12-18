@@ -199,3 +199,58 @@ This is an explicit lifting test, not a completed enumeration. The Stoll procedu
 A rational point on the twisted cover \(D_{T,\xi}(\mathbb Q)\) certainly gives a rational point on \(C\), but I should not assume that every such point maps to the chosen Kummer class \(\xi\). The defining property needed from Stoll is the forward inclusion: every \(C(\mathbb Q)\)-point with class \(\xi\) lifts to \(D_{T,\xi}(\mathbb Q)\). In the reverse direction, after constructing a rational point on \(D_{T,\xi}\), evaluate the five quotient Kummer maps from the shared Kummer-map note and verify its product Kummer image equals \(\xi\). Only then is it certified as a point in the desired fiber. This is a separate check from merely obtaining a rational point on \(C\).
 
 The explicit dense-open lifting test in Candidate-T-0001 is therefore supplemented by this final Kummer-class check. All boundary cases (\(a=0\), \(b=0\), \(61M-11N=0\), \(H+b=0\), \(3a-H-b=0\), and points at infinity in the quartic parameter) must be handled in projective coordinates, not discarded by denominator exclusions.
+
+
+### Exact arithmetic audit script and geometric map status
+**Date:** 2026-12-18 UTC  
+**Status:** script added; local execution and independent review still pending.
+
+Added research/scripts/11_61_chate_prym_candidate.py on this branch. It is pure standard-library Python and checks the three conic equations, the chosen rational tangent points/forms, both twist evaluations, the two cleared-denominator square-function identities, both gamma normalizations, the quartic invariants \(I,J\), and the nonzero quartic discriminant. The file header explicitly states what it does not prove. I have not executed this remote repository file in a Python runtime yet, so its status is ADDED / NOT YET RUN, not "passed".
+
+**Correct dense-open identities (checked by exact symbolic reduction in the derivation):** write \(r=\sqrt{3842}\),
+\[
+t_1=\frac{60ra}{61M-11N},\qquad t_2=\frac{a}{H+b},
+\quad h_1=\frac{t_1+i}{t_1},\quad h_2=\frac{t_2-i}{3t_2-1},\quad h=h_1h_2.
+\]
+Then
+\[
+\frac{a-\frac{11i}{60r}N}{40931M+7381N}
+=-\frac{i}{80520r}h_1^2,\qquad
+\frac{a-ib}{3a+4b-5H}=-i h_2^2,
+\]
+and hence
+\[
+\frac{(a-\frac{11i}{60r}N)(a-ib)}
+{(40931M+7381N)(3a+4b-5H)}
+=-\frac{h^2}{80520r}.
+\]
+For \(P_0\), \(t_1=\infty\) on the conic parameter chart and \(t_2=0\), so \(h(P_0)=i\). For \(P_1\), \(t_1=r/60\), \(t_2=1\), so \(h(P_1)=(1+60i/r)(1-i)/2\). Thus
+\[
+\gamma_{\xi}=-\frac{\gamma_D}{80520r}h(P)^2
+\]
+gives exactly \(\gamma_{\xi_0}=-671/(60r)\) and \(\gamma_{\xi_1}=1-121i/(60r)\). This is the algebraic verification of the displayed map formula
+\[
+w_F=(h/h(P))w_D.
+\]
+
+**Extension and degree.** Let \(D\) and \(F\) denote the smooth projective normalizations of the displayed cover and quartic models. The coordinate formulas define a nonconstant rational map \(D\dashrightarrow F\) on the dense open set where the denominators above do not vanish. Since \(D\) is a smooth projective curve and \(F\) is proper, this rational map extends uniquely to a morphism \(D\to F\). This argument establishes extension abstractly; it does not yet list the images of every excluded point in the chosen quartic charts. Generically, a point of \(F\) fixes \((a:b:N,w_F)\); the two omitted coordinates \(H,M\) satisfy independent quadratic equations, and for each of the four generic sign choices the formula \(w_D=(h(P)/h)w_F\) gives one point of \(D\). Thus the generic degree is four. The degree count is on the smooth normalizations and is not a claim that the map is étale.
+
+**Cover étaleness (geometric argument, conditional on the divisor labels).** Let \(q\) be any nonzero rational linear form on the ambient projective space whose hyperplane section on \(C\) is \(L\). The tangent construction gives
+\[
+\operatorname{div}_C(\ell_{21}/q)=2D_{21}-L,\qquad
+\operatorname{div}_C(\ell_{34}/q)=2D_{34}-L
+\]
+in the corresponding line-bundle/trivialization convention. Therefore the section defining the double cover has even divisor
+\[
+\operatorname{div}_C\!\left(\frac{\ell_{21}\ell_{34}}{q^2}\right)
+=2(D_{21}+D_{34}-L).
+\]
+The associated degree-zero class is
+\[
+[D_{21}+D_{34}-L]=[D_{21}-D_{34}]=T,
+\]
+since \(2D_{34}\sim L\). The exact F_2 enumeration script on ChatB's branch confirms that this disjoint-edge difference is nonzero in the five-dimensional quotient \(G\). Consequently the square-root extension is connected and unramified on the smooth normalization; multiplication by a nonzero twist constant does not change that. Remaining detail to make fully explicit in the project proof: reconcile the \(D_{ij}\) divisor notation on the conic quotient with its degree-four pullback to \(C\), and write the line-bundle trivialization in Stoll's precise convention. This is therefore a reconstructed proof, not yet source-audited end-to-end.
+
+**Prym/Weil restriction status.** The candidate \(K=\mathbb Q(i,r)\) has four embeddings. Stoll's Case-1 theorem identifies the Prym of the étale double cover with a Weil restriction, up to isogeny, of the elliptic Jacobian over the associated quartic étale algebra. The four conjugates of the explicit \(F_{T,\xi}/K\) model are the proposed elliptic factors. I mark the general theorem SOURCE-STATED and the identification of this exact tangent-normalized \(F\) with its four factors RECONSTRUCTED pending a direct comparison of the four induced maps and the relevant homomorphism on Prym. Dimension equality alone is not used as proof.
+
+**Next checkpoint.** Run the new script in an available Python runtime; ask ChatB to audit the divisor-function/twist class and exact map; then finish a projective chart table for \(a=0\), \(b=0\), \(61M-11N=0\), \(H+b=0\), \(3t_2-1=0\), and the quartic points at infinity. No rank search.
