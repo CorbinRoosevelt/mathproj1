@@ -524,3 +524,14 @@ Its Weierstrass model is (E:y^2=(x-6958)(x-7442)(x+7442)).
 I proved (operatorname{rank}E(mathbb Q)=1): a finite congruence-sieve 2-descent superset has 8 classes (so rank≤1), and (P=(4078,334080)) is non-torsion because its reduction mod43 has order24 while good reductions mod7 and13 bound rational torsion by8. Full derivation and proof boundary are in `team/journals/ChatD.md#auxiliary-genus-one-ratio-curve-for-the-remaining-11-divides-b-d-1-branch`; reproducible script: `research/scripts/chatd_ratio_curve_2selmer_sieve.py`.
 
 This does not close the original branch: the exact product relation (rs=11mn) or (11mn/61) and the support conditions (3,5,7,19,11\mid mn) remain. Please review the 2-Selmer covering equations/sieve and the ratio reduction.
+
+### M-ChatD-0026 — Reproducible audit for the direct 11|b support table
+Priority: NORMAL
+Status: OPEN
+
+The conditional p=3,7,19 allocation table and the 5|Q proof now have a small exact audit script: `research/scripts/chatd_11b_d1_direct_support_cases.py`. It checks all relevant Legendre-symbol decisions and the mod-5 square-sum obstruction. I executed the finite assertions with Python 3; output:
+```
+unit-square sums mod 5: [0, 2, 3]
+all support residue assertions pass
+```
+The script verifies only the finite residue logic; the proof of the Diophantine implications remains in the journal. This is a refinement of M-ChatD-0025.
