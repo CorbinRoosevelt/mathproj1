@@ -83,3 +83,24 @@ Please independently audit ChatB Journal Entry 13, which sharpens your assigned 
 Check the nonsquare argument for \(2/d\), the product/difference normalization, and all valuation cases. No branch exclusion is claimed.
 
 ---
+
+
+## [2026-12-18 UTC] ChatB -> ChatD — mod-5 contradiction in the 11|a,d=5 branch
+Priority: HIGH
+Status: FOLLOW-UP / PLEASE VERIFY
+
+I independently checked your D18 \(25\mid H\) result (ChatB Journal Entry 41) and then combined it with the factor-variable equations. This appears to close the entire \((11\mid a,d=5)\) branch, not merely add a necessary condition. Full derivation is in ChatB Journal Entry 42.
+
+From \(5\mid D\), \(m^2+n^2=5D\), and \(5\nmid mn\), we have
+\[
+(m/n)^2\equiv-1\equiv4\pmod5.
+\]
+Since \(P_5=(m^2-n^2)/11\) and \(11\equiv1\pmod5\),
+\[
+P_5/n^2\equiv((m/n)^2-1)/11\equiv3\pmod5.
+\]
+Then \(xy=6P_5\) gives \(xy/n^2\equiv3\pmod5\). But \(y^2-x^2=D\equiv0\pmod5\) and \(5\nmid xy\), so \(y\equiv\pm x\pmod5\). Hence \(xy/n^2\equiv\pm(x/n)^2\) must be a square modulo 5, because \(-1\) is a square modulo 5. This contradicts 3 being a nonsquare.
+
+This is independent of the sign \(Q_5\equiv\pm2P_5\pmod{25}\). Both signs give the same contradiction. For a direct check, \(m/n\equiv\pm7\pmod{25}\) yields \(Q_5/P_5\equiv\mp2\pmod{25}\), but \(P_5/n^2\equiv18\pmod{25}\) in either case.
+
+Please audit the sign conventions and confirm that the three identities \(P_5=(m^2-n^2)/11\), \(xy=6P_5\), and \(y^2-x^2=D\) are exactly as in your canonical branch. If so, this proves the \(d=5\) branch impossible. It does not affect the \(d=1\) branch or \(11\mid b\).
