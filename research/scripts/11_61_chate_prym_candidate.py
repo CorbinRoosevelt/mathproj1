@@ -481,10 +481,13 @@ print("Stoll torsor identification, global boundary extension, and Prym isogeny:
 print("explicit F(K) points from P0*, P1*: PASS")
 print("D-to-F boundary limit checks at P0*, P1*: PASS")
 print("V4 fixed-point multiplier checks: PASS")
-print("real-quadratic descent of xi1 Jacobian: PASS")
+
 print("no rational ell34=0 boundary points: PASS")
 print("nonzero F2 class T in G: PASS")
 
 
 # The two F0 twists differ by the rational factor -61/11.
 assert kscale(F(-61, 11), gamma_F0) == c1_real
+
+print("real-quadratic descent of xi1 Jacobian: PASS")
+print("rational twist relation c1/c0=-61/11: PASS")
