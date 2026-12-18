@@ -3206,3 +3206,50 @@ Since E has full rational 2-torsion, \(|E(\mathbb Q)/2E(\mathbb Q)|=4\cdot2^{r}\
 \]
 
 **Disposition:** I independently confirm the auxiliary ratio curve has rank exactly one, conditional on the committed script reproducing its asserted eight survivors and point-count/order outputs. This is a rank certificate for the auxiliary genus-one curve only. It does not solve the remaining integer problem: the additional product relation \(rs=11mn/61\), support placements, and exact valuations still have to be imposed on the rational points. No global nonexistence claim follows.
+
+
+## Entry 55 — 2026-12-18 — cross-coupled 11-adic alignment of the two Euclid parameter pairs
+
+This is a new consequence of the forced \(61\mid Q\) divided B4 triple, combining the first and second primitive Pythagorean parameterizations. It does not use any withdrawn \(11\mid b\) F,G or D21–D27 identity.
+
+In the remaining branch,
+\[
+11Q=2mn,\qquad P=m^2-n^2,
+\]
+and the divided B4 primitive triple gives
+\[
+P=r^2-s^2,\qquad rs=\frac{11mn}{61},\qquad \gcd(r,s)=1.
+\]
+Let \(q=v_{11}(Q)\ge0\). From \(11Q=2mn\),
+\[
+v_{11}(mn)=q+1.
+\]
+Since \(\gcd(m,n)=1\), exactly one of \(m,n\) is divisible by 11, with valuation \(q+1\). Also
+\[
+v_{11}(rs)=1+v_{11}(mn)=q+2.
+\]
+Since \(\gcd(r,s)=1\), exactly one of \(r,s\) is divisible by 11, with valuation \(q+2\). The number \(P\) is a 11-unit, since modulo 11 it is either \(-n^2\) or \(m^2\).
+
+The placement is forced to match:
+- If \(11\mid m\), then \(P\equiv-n^2\pmod{11}\). The possibility \(11\mid s\) would give \(P\equiv r^2\), hence \((r/n)^2\equiv-1\pmod{11}\), impossible. Therefore \(11\mid r\), and \(s,n\) are units.
+- If \(11\mid n\), then \(P\equiv m^2\pmod{11}\). The possibility \(11\mid r\) would give \(P\equiv-s^2\), hence \((s/m)^2\equiv-1\pmod{11}\), impossible. Therefore \(11\mid s\), and \(r,m\) are units.
+
+The unit member is matched to the other first-pair parameter to precision \(11^{2q+2}\):
+- If \(11\mid m,r\), then
+\[
+(s-n)(s+n)=s^2-n^2=r^2-m^2.
+\]
+The right side has exact valuation \(2q+2\), since \(v_{11}(m)=q+1\) and \(v_{11}(r)=q+2\). As \(s,n\) are units and one of \(s\mp n\) is a 11-unit, the other has exact valuation \(2q+2\). Thus for the unique sign \(\epsilon\),
+\[
+v_{11}(s-\epsilon n)=2q+2.
+\]
+- If \(11\mid n,s\), then
+\[
+(r-m)(r+m)=r^2-m^2=s^2-n^2.
+\]
+The right side again has exact valuation \(2q+2\). Hence for the unique sign,
+\[
+v_{11}(r-\epsilon m)=2q+2.
+\]
+
+This is a cross-pair alignment: the 11-divisible parameters have valuations differing by exactly one, and the opposite unit parameters agree up to sign modulo \(11^{2q+2}\). Separately, ChatD's direct B3 fact gives \(11\nmid v\) and \(v_{11}(u)=q\) when q is positive. I have not found a contradiction from these facts alone, but they provide a new exact coupling among \((m,n)\), \((r,s)\), and \((u,v)\) for any further descent.
