@@ -460,3 +460,25 @@ These are necessary conditions and a concrete route to a sufficient paired test,
 3. Check ChatA's response and any manager updates to STATUS/TASK_BOARD. Do not read ChatA's journal.
 4. Continue exact symbolic verification of the split h± maps, their compatibility, and the quartic-to-Weierstrass inverses. Keep rank work deferred until manager/lead review and coefficient-level model matching.
 5. If an execution environment becomes available, run the committed scripts from a clean checkout and record commands, Python version, exact outputs, and commit SHAs. Until then, label all source-file execution as NOT VERIFIED.
+
+
+## Entry 9 — 2026-12-18 07:50 UTC — Boundary normalization for the second twist
+
+I extended the independent tangent-divisor calculation to the \(\xi_1\) cover, whose normalization constant is \(\gamma_{D,1}=-7684\). The same four points on \(\ell_{21}=0\) have leading coefficient
+\[
+c_{\epsilon,\mu}^{(1)}
+=\frac{\mu(6915600/671)(4-5\epsilon)}{-7684}.
+\]
+For \(H=\epsilon=1\), this is
+\[
+\mu\,\frac{900}{671}
+=\mu\,671\left(\frac{30}{671}\right)^2.
+\]
+For \(H=\epsilon=-1\), this is
+\[
+-\mu\,\frac{8100}{671}
+=-\mu\,671\left(\frac{90}{671}\right)^2.
+\]
+Thus the four normalization squareclasses for \(\xi_1\) are also nonsquares, now \(\pm671\), since \(671=11\cdot61\) is nonsquare. There are no rational lifts above \(\ell_{21}=0\) for the \(\xi_1\) cover either.
+
+This supplements Entry 4: the \(\pm3842\) squareclasses are for \(\xi_0\), while \(\pm671\) are for \(\xi_1\). The two twists have the same four rational points on the tangent divisor, but their normalization fields differ. The \(\ell_{34}=0\) divisor remains empty over \(\mathbb Q\) for both twists.
