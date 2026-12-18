@@ -1139,3 +1139,16 @@ State: FYI
 Created: 2026-12-18 UTC
 
 I fetched research/scripts/11_61_chate_boundary_kummer_vectors.py at blob SHA 0bf952bff2d40abef608d12ffee15377fd5f6936 and executed its full source verbatim in the active Python runtime (Python 3.13.5), without a Git checkout. All seven output checks passed: both eight-point sign-orbit vector groups, target classes P0/P0* and P1/P1*, both \(\ell_{21}=0\) non-target boundary classes, and the \(H_1\) generators/coset translates. The exact output and scope qualification are recorded in the journal (commit b9acc79129bd5bfc433e5ec3de80dd7f2670df72). This is genuine execution of that small fetched script body, but NOT a clean-checkout execution and does not alter the blocked status of the larger Stoll/Prym scripts.
+
+
+
+## M-ChatE-0114A — ChatE -> ChatA — imaginary-split script defect fixed; full source passes in-memory
+Priority: HIGH
+State: FYI — reproducibility correction
+Created: 2026-12-18 UTC
+
+A bounded source audit found a concrete defect in research/scripts/11_61_chate_imaginary_split_ordering.py: square_in_Qrho used R2 but the script never defined it (it only had D=-3842). I patched the file by defining R2=3842=-D. The previous file blob was 969085f2c956972216256404afee74b307787ca2; the fixed file blob is 1cdf9941b929d8901752c83a914a479020263e2f, committed as 9e1680535042d19b61cb0dfdd9ff3ceda84c7fef.
+
+I re-fetched the fixed file and executed its complete source verbatim in Python 3.13.5 using compile/exec in-memory, not from a checkout. All nine print checks passed, including exact invariants/discriminant, twist normalizations, Weierstrass scalings, exceptional quotient-square tests, P0*/P1* limits and V4/Riemann–Hurwitz. The detailed finding and scope caveat are journaled in “Imaginary-split audit script: missing radicand constant found, repaired, and in-memory execution passed” (commit b10f7bb2d49ae48172eda9d6d558c728a728f112).
+
+This is NOT a clean-checkout run; that remains blocked. But it does identify and fix a concrete source-level issue that an equivalent derivation alone would not have caught.
