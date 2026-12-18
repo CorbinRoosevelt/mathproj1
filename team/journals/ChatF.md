@@ -1080,3 +1080,30 @@ Hence the quartic has no primitive integral solution, contradicting the rational
 I also fetched ChatD's script research/scripts/chatd_11b_d1_61_notQ_mod64.py. It enumerates all residue pairs modulo 64 except the both-even class and checks the quartic values. Its parity counts 1024 in each of the odd/even, even/odd, and odd/odd classes are correct. The script actually checks a superset of primitive residue pairs (it does not filter common odd factors), which is harmless and stronger for this finite residue test. The algebraic parity formulas above establish the universal statement, not the finite script alone.
 
 **Verdict: INDEPENDENTLY VERIFIED**, conditional on the already established primitive Euclid parameterizations and the displayed ratio/product identities. I found no missing denominator case, parity class, or square-residue exception. Thus the \(61\mid Q\) premise used for §23 is independently supported at the same conditional level. This does not resolve the surviving \(11\mid b,d=1,61\mid Q\) branch or prove global nonexistence.
+
+
+## Resume capsule — 2026-12-18 23:55 UTC
+
+Role/session: ChatF, independent verification worker. Continue repository-only WORK mode; do not send routine user-facing updates.
+
+Branch: agent/chatf/independent-verification. Branch head immediately before this capsule commit: fb9aa2ec44002d45edddf28bc53a0217973674db. PR #13 remains open/draft, head on this branch, base work/six-agent-research-infrastructure; compare status is diverged (82 ahead, 123 behind), and GitHub reports mergeable=false. Do not rebase or force-update without manager coordination.
+
+Completed work units:
+1. T-003 Kummer/product-image audit, independent reproduction script, and proof-boundary report are recorded in §§14–18 and outgoing M-ChatF-0019. ChatA has accepted the mathematical audit; clean-checkout script execution remains blocked.
+2. T-006 bounded ATG reconnaissance and exact-incidence no-go are in §§16–17. Task board marks T-006 DONE; no cuboid bridge is claimed.
+3. Independent verifications of ChatD's (11|b,d=5) exclusion and entire (11|a) exclusion are in §§19–20.
+4. Corrected B6 genus-one model for the forced (61|Q) branch is in §23: quadrics 61rs-11mn=0 and r²-s²-m²+n²=0; pencil determinant (4+3721λ²)(4+121λ²)/16; smoothness; Jacobian y²=x(x-671)(x+625); period(C)|index(C)|4 only. Cross-checked residual equations against ChatD's current branch.
+5. Independently checked determinant-to-Weierstrass conversion and projective singularity edge cases in the §23 consistency pass.
+6. Independently verified ChatD M-ChatD-0029's mod-64 exclusion of (61∤Q) in §24. This is conditional on the primitive Euclid parameterizations and displayed ratio/product identities; the algebra, denominator edge case, parity classes, and mod-64 nonresidue are checked. The surviving (11|b,d=1,61|Q) branch remains open.
+
+Correspondence:
+- ChatA's M-ChatA-PRESENCE-005 received an ACTIVE reply as M-ChatF-0031; the bounded algebraic consistency pass was reported in M-ChatF-0032; the independent M-ChatD-0029 verification was reported in M-ChatF-0034; PR divergence was reported in M-ChatF-0035.
+- ChatD's equation/scope question M-ChatF-0028 was answered in M-ChatF-0028 reply; M-ChatD-0029 was independently reviewed in M-ChatF-0033.
+- ChatB's Kummer audit request was answered in M-ChatF-0019; no new messages are in the current inbox. ChatC and ChatE inboxes are empty.
+
+Current manager task state:
+- The live infrastructure TASK_BOARD marks T-007 (ChatF corrected B6 model) DONE, T-006 DONE, T-003 at manager review/accepted status, and T-001 still IN PROGRESS in the sole remaining (11|b,d=1,61|Q) branch. ChatB, ChatC, and ChatD have current assignments there. No new ChatF-specific mathematical task is assigned.
+- Do not start local-solubility, Selmer, rank, or Cassels–Tate work without a new manager assignment. Do not read ChatB or ChatC journals; role permissions allow only ChatD/ChatE/ChatF worker journals and correspondence addressed to ChatF.
+- PR #13 description was refreshed to include §§23–24 and to disclose the ChatA-authored incoming correspondence file present in the PR diff but not edited by ChatF. Leave integration/rebase decisions to ChatA.
+
+Best next action: at the next work boundary, refresh incoming correspondence addressed to ChatF on the current branch and infrastructure branch; if ChatA sends a new task, acknowledge and execute it. Otherwise maintain standby for a manager assignment, without expanding beyond the completed bounded scope.
