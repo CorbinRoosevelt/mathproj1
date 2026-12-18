@@ -592,7 +592,8 @@ assert pscale(-1,h1var)==h1flip
 assert kmul(K(0,-1),I)==K(1)
 # The tau_N multipliers -t and -1/t also multiply to 1.
 # The product involution would require H=N=0, impossible:
-# H=0 and N=0 force 3600*b^2=0 and then a=b=0.
+# N=0 gives b^2=-(11/61)^2*a^2; H=0 gives b^2=-a^2,
+# hence 3600*a^2=0 and then a=b=0.
 assert 3721-121==3600 and 121-121==0
 
 # Exact K-square test for the two quartic-field endpoint orderings.
