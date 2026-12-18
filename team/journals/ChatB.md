@@ -3749,11 +3749,11 @@ Multiplying the local relations over prime powers \(p^e\Vert P\) gives a clean g
 \]
 Using the second ratio \(gh/mn=61/11\) in the same way gives
 \[
-\boxed{\left(\frac{671}{P}\right)=\left(\frac{-1}{B}\right)\left(\frac{-1}{H}\right),}
+\boxed{\left(\frac{671}{P}\right)=\left(\frac{-1}{B}\right)\left(\frac{-1}{K}\right),}
 \]
 so
 \[
-\boxed{D\equiv H\pmod4.}
+\boxed{D\equiv K\pmod4.}
 \]
 Thus the odd members of the (r,s) and (g,h) factor pairs have the same mod-4 residue: if m is even, s≡h mod4; if n is even, r≡g mod4. This fixes the relative sign left undetermined by the ± congruences in Entry 56.
 
@@ -3777,7 +3777,7 @@ Equivalently, B and D are congruent mod4 in the first case and opposite mod4 in 
 
 ## Entry 68 — 2026-12-18 — Jacobi invariant fixes the 2-adic sign and raises the congruence depth
 
-Entry 67 proves D=r+s≡H=g+h (mod 4). Combining this with Entry 56's exact parity/valuation information gives a stronger signed 2-adic alignment between the two P-pairs.
+Entry 67 proves D=r+s≡K=g+h (mod 4). Combining this with Entry 56's exact parity/valuation information gives a stronger signed 2-adic alignment between the two P-pairs.
 
 Let e=v2(mn)≥2. If m is even, then r,g are even with v2(r)=v2(g)=e, while s,h are odd. Since D≡H mod4, we get s≡h mod4, hence v2(h+s)=1. Also
 \[
@@ -3825,19 +3825,19 @@ therefore satisfy the strict chain
 \[
 \boxed{J<A<C<D<B<K.}
 \]
-For the first inequality, g²−m²=h²−n²=u² and g+m>h+n imply g−m<h−n, hence G<A. For A<C, use m²−r²=n²−s² and m+r>n+s to get m−r<n−s. The middle C<D is immediate; D<B follows from r<m,s<n; B<K follows from g>m,h>n.
+For the first inequality, g²−m²=h²−n²=u² and g+m>h+n imply g−m<h−n, hence J<A. For A<C, use m²−r²=n²−s² and m+r>n+s to get m−r<n−s. The middle C<D is immediate; D<B follows from r<m,s<n; B<K follows from g>m,h>n.
 
 At the same time,
 \[
 JK=AB=CD=P,
 \]
-and each of the three pairs is coprime: gcd(G,H)=gcd(g-h,g+h)=1, and similarly for (A,B),(C,D), because the corresponding Euclid parameters are coprime and opposite parity. Thus P has at least three distinct unordered coprime factor-pair decompositions. A number with at most two distinct prime divisors has at most two such decompositions (the trivial pair (1,P) and, if there are two primes, the unique split into their full prime-power blocks). Therefore
+and each of the three pairs is coprime: gcd(J,K)=gcd(g-h,g+h)=1, and similarly for (A,B),(C,D), because the corresponding Euclid parameters are coprime and opposite parity. Thus P has at least three distinct unordered coprime factor-pair decompositions. A number with at most two distinct prime divisors has at most two such decompositions (the trivial pair (1,P) and, if there are two primes, the unique split into their full prime-power blocks). Therefore
 \[
 \boxed{\omega(P)\ge3.}
 \]
 Moreover P is coprime to 3·5·7·11·19·61: 3,5,7,19,61 divide Q and gcd(P,Q)=1; 11 divides mn and hence cannot divide m²−n². So P has at least three distinct prime divisors outside this six-prime support set.
 
-This is the exact divisor-level residual shape: three distinct coprime factorizations of the same P, strictly interleaved as G<A<C<D<B<H, with the parameter products in geometric progression rs·gh=(mn)² and the exact coefficients 11/61 and 61/11. The ordering and omega(P) bound do not by themselves contradict existence; the prime allocations among the three pairs remain open. No descent is claimed.
+This is the exact divisor-level residual shape: three distinct coprime factorizations of the same P, strictly interleaved as J<A<C<D<B<K, with the parameter products in geometric progression rs·gh=(mn)² and the exact coefficients 11/61 and 61/11. The ordering and omega(P) bound do not by themselves contradict existence; the prime allocations among the three pairs remain open. No descent is claimed.
 
 
 ## Entry 70 — 2026-12-18 — exact 61-adic matching between (r,s) and (g,h)
