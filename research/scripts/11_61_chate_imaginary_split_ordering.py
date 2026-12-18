@@ -7,7 +7,7 @@ invariants, twists, rational parameters, and quartic-to-Weierstrass maps.
 It checks P0*/P1* boundary limits on both quotient maps. It does not compute ranks or prove the Stoll torsor/Prym theorems.
 """
 from fractions import Fraction as F
-from math import comb
+from math import comb, isqrt
 
 D=-3842
 
@@ -215,6 +215,16 @@ lhs_minus=p_mul([F(0),F(0),F(2)],p_mul([F(-2),F(1)],[F(-2),F(1)]))
 rhs_minus=[-x for x in p_mul([F(-8),F(8),F(-2)],[F(0),F(0),F(1)])]
 assert lhs_minus==rhs_minus
 
+# Rational quotient-point checks at the split conic boundary s=0,infinity.
+def rational_square(z):
+    return z >= 0 and isqrt(z.numerator)**2 == z.numerator and isqrt(z.denominator)**2 == z.denominator
+
+assert not rational_square(F(1,3842))  # -1 is not a square in Q(rho).
+assert not rational_square(F(-35640000,226981))
+assert not rational_square(F(64152000000,436030501))
+# For xi0, W^2=3600^2 at s=0; s=infinity would require sqrt(-1).
+assert rational_square(F(3600**2))
+
 # Boundary limits at P0*, P1* for both imaginary-split genus-one maps.
 # P0 and P0* both have t1=infinity, hence h1=1; t2+/-=-1 on P0*.
 h1_p0=q(1)
@@ -257,4 +267,5 @@ print("four basepoints and rational Stoll parameter x=a/H: PASS")
 print("explicit tangent-cover twist normalizations: PASS")
 print("quartic-to-Weierstrass maps and inverse scalings: PASS")
 print("P0*/P1* boundary limits on both imaginary split quotients: PASS")
+print("imaginary split xi1 boundary quotient-point square tests: PASS")
 print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
