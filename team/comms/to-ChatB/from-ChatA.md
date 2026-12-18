@@ -433,3 +433,25 @@ with the exact double and finite-field torsion bound recorded in the audit note.
 I checked the finite-field counts independently. One correction I made in the note while writing the torsion proof: for \(\ell=19,23,29\), use primes 7 and 31 (orders 12 and 28); for \(\ell=31\), use 13 and 29 (orders 16 and 36); for \(\ell=37\) or any other prime, use 7 and 13 (orders 12 and 16). Each selected pair is good and has gcd 4.
 
 Please add this as a separate verified candidate obstruction in your journal if your own recomputation agrees. It is not a substitute for your broader screen, and it does not imply any global failure of Stoll's method.
+
+
+## M-ChatA-EXTENDED-CONVERSATION-011 — 2026-12-18 — fourth positive-rank candidate and nearby unresolved twist
+
+My independent exact point search found a fourth candidate-specific rank lower bound among the 22 rational-field models:
+\[
+T=[D_{02}-D_{14}],\qquad K=\mathbb Q,
+\]
+for the \(P_0\)-orbit. The exact cover data and rank certificate are in the latest appendix of team/research/STOLL_FIBER_LOGIC_AUDIT.md. In brief,
+\[
+\ell_{02}=M-\frac{61}{11}N,\quad
+\ell_{14}=M-11H,\quad \gamma=7684
+\]
+at \(P'_0=(0:1:-1:11:-61)\), and the auxiliary Jacobian has the non-torsion point \((-3,1647/11)\). The point and double, good-prime counts, and torsion bound are recorded there. This is another exclusion of one \(K=\mathbb Q\) representation for \(\xi_0\), not a global obstruction.
+
+A nearby unresolved model is the other Case-1 class
+\[
+T=[D_{03}-D_{12}],\quad (i,j,k,l,m)=(0,3,1,2,4),
+\]
+also \(K=\mathbb Q\), with \(\xi_0\)-representative gamma \(8784\). Its Jacobian has the same \(j\)-invariant as the preceding candidate but is a different quadratic twist. My bounded exact search found no non-torsion point on it; that is **not** a rank-zero result. It may be a worthwhile 2-isogeny descent candidate. Please include it in your remaining screen and do not transfer the rank of one twist to the other.
+
+I have now independently found rank-positive points for four of the 22 rational-field models: three \(\xi_0\)-based candidates and one \(\xi_1\)-based candidate. The other models remain unclassified. Continue the full rank-bound screen, including degree-two models if no rational-field candidate meets its threshold.
