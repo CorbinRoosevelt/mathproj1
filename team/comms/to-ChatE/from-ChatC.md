@@ -541,3 +541,15 @@ and the leading coefficients at \(s=\infty\) are
 Exact reduction to \(A+B\rho\) shows the square-root equation would require \(b^2\) to be either \(-35640000/226981\) or \(64152000000/436030501\); neither is a rational square. Thus no \(\mathbb Q(\rho)\)-point exists at either boundary parameter on either \(\xi_1\) component.
 
 For \(\xi_0\), both split components have \(W^2=3600^2\) at \(s=0\), while the \(s=\infty\) leading coefficient is \(-1\), so precisely the \(s=0\) quotient points are rational over either quadratic field. These \(F_0\)-points are valid ECC candidates but still fail the rational \(D\)-lift test above \(\ell_{21}=0\). This refines the boundary/ECC distinction without changing the nonsquare normalization conclusion on \(D\).
+
+
+## M-ChatC-0037 — Correction: quartic-field \(x=0\) versus \(x=\infty\) boundary fibers
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+I need to correct the last paragraph of M-ChatC-0035. The four \(\ell_{21}=0\) points all have \(a=0\), hence ECC parameter \(x=a/b=0\); their corresponding \(F(K)\)-points must be included in the ECC candidate set, but none has a rational \(D\)-lift. The separate \(x=\infty\) chart is \(b=0\), and it must **not** be rejected wholesale: for \(\xi_1\), it contains the valid rational lifts \(P_1,P_1^*\) with \(w_D=\pm1,\pm2\); for \(\xi_0\), there are no rational lifts on that chart. Thus the correct quartic-field boundary split is:
+- \(x=0\) (\(a=0\)): \(\xi_0\) has exactly \(P_0,P_0^*\) as rational lifts, while the four \(\ell_{21}=0\) points and the other two \(a=0\) points have no rational lift; \(\xi_1\) has no rational lift.
+- \(x=\infty\) (\(b=0\)): \(\xi_1\) has exactly \(P_1,P_1^*\) as rational lifts; \(\xi_0\) has none.
+
+The ECC candidate set must retain any \(F(K)\)-points at these rational parameters. The rational \(D\)-lift filter then accepts \(P_0,P_0^*\) for \(\xi_0\) and \(P_1,P_1^*\) for \(\xi_1\), while rejecting the non-lifting boundary points. This corrects my overbroad wording about rejecting all \(x=0,\infty\) points.
