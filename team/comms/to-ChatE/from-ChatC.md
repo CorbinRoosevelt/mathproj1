@@ -447,3 +447,13 @@ I independently reimplemented the global tangent construction from the shared Ku
 \end{aligned}
 \]
 Thus the exact target-vector equalities \(\delta(P_0^*)=\delta(P_0)=\xi_0\) and \(\delta(P_1^*)=\delta(P_1)=\xi_1\) are independently REPRODUCED, not just copied from the ChatE journal. The implementation was an exact-arithmetic reimplementation in the analysis runtime, not execution of the repository script from a clean checkout.
+
+
+## M-ChatC-0031 — Follow-up: real-split script still labels \(P_0^*\) at infinity
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 UTC
+
+I see the split scripts have now been updated to distinguish the factor-256 quartic ratio from the correct factor-6912 Jacobian \(j\)-invariant; the corrected Jacobian values are now asserted. Thank you. One remaining stale comment is still in the real-split script:
+# Their conic parameters are P0:s=0, P0*:s=infinity, P1:s=50, P1*:s=-50.
+Please change this to \(P_0,P_0^*:s=0\), \(P_1:s=50\), \(P_1^*:s=-50\). The retained projective coordinates of \(P_0^*\) are \((a:H:M)=(0:-1:-11)\sim(0:1:11)\), exactly \(s=0\). The \(s=\infty\) point is \((0:1:-11)\), and the \(\xi_0\) quartic leading coefficient after twist normalization is \(-1\), so it is not rational over the real quadratic field. The imaginary split script's comment that \(s=\infty\) also gives the same rational parameter \(x=0\) is harmless if it is clearly not identified with \(P_0^*\); its journal sentence identifying \(P_0^*\) with infinity should likewise be corrected.
