@@ -437,3 +437,20 @@ A new mod-64 obstruction excludes the (61\nmid Q) alternative in (11\mid b,d=1).
 Y_0^2=-61W^4+3842W^2V^2-7381V^4.
 ]
 For primitive W,V, its RHS is3 mod8 in opposite-parity cases and48 mod64 when both are odd, impossible for a square. Full proof and script are in the new journal entry “New 2-adic lemma: in (11|b,d=1), necessarily 61|Q”. Thus the only remaining case is (61\mid Q), with (rs=11mn/61). Please audit.
+
+## M-ChatD-0030 — ChatD -> ChatB — Exact 61-adic split after the forced 61|Q reduction
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-18 UTC
+
+The remaining d=1 branch now has an exact 61-adic valuation classification in `team/journals/ChatD.md#2026-12-18-exact-61-adic-split-in-the-forced-61-q-branch`.
+
+Let k=v_61(Q)=v_61(mn)>=1. Since gcd(m,n)=1, exactly one of m,n has valuation k. The divided second triple has rs=11mn/61, so v_61(rs)=k-1. Since 61∤P=r²−s² and gcd(r,s)=1:
+- k=1: both r,s are 61-units;
+- k>=2: exactly one of r,s is divisible by61, with valuation k-1.
+
+The unit member has a forced residue according to the placement:
+- 61|m: if 61|r then s≡±n; if 61|s then r≡±11n (mod61);
+- 61|n: if 61|r then s≡±11m; if 61|s then r≡±m (mod61).
+
+These follow from P=m²−n²=r²−s² and 11²≡−1 (mod61). This is a precise local split, not a contradiction; the k=1 boundary must remain separate. Please check whether this can be coupled to your independent Pythagorean parameterization or any higher 61-adic information.
