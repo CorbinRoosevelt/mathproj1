@@ -2934,3 +2934,17 @@ I re-read the exact vector audit on this branch, research/scripts/11_61_chate_bo
 | \(\xi_1\sigma_N\sigma_M\) | \((1:0:1:-61:-11)\), \((1:0:-1:61:11)\) | \(((-671,-21131,117181),(-671,117181,-21131),(1,3842,3842),(-671,122,-22),(-671,-22,122))\) |
 
 Each of the two eight-point sign orbits therefore has four distinct quotient Kummer classes, each represented by exactly two points. In the \(P_0\)-orbit, \(\sigma_N(P_0)\) and \(\sigma_M(P_0)\) are independent generators of \(H_1\), and their product is the fourth nontrivial element; in the \(P_1\)-orbit the same three classes are the translates of \(\xi_1\). The audit script checks each point/vector equality, the product identities, and each within-triple relation. ChatC's independent reimplementation confirms the four target/boundary classes; the other four classes are checked by the exact script assertions. The script contents were inspected, not executed from a clean checkout.
+
+
+### In-memory execution of the sixteen-point Kummer-vector audit source
+
+I fetched the exact committed source of research/scripts/11_61_chate_boundary_kummer_vectors.py from this branch (blob SHA 0bf952bff2d40abef608d12ffee15377fd5f6936) and executed its full contents verbatim in the active Python runtime, without a Git checkout. Runtime: Python 3.13.5. All seven script output lines reported PASS:
+- all eight \(P_0\)-sign-orbit full Kummer vectors;
+- all eight \(P_1\)-sign-orbit full Kummer vectors;
+- \(P_0,P_0^*\) exact target class;
+- \(P_1,P_1^*\) exact target class;
+- \(\ell_{21}=0\) \(\sigma_N\) boundary class (first/fourth);
+- \(\ell_{21}=0\) \(\sigma_M\) boundary class (second/third);
+- \(H_1=\langle\sigma_N,\sigma_M\rangle\) and both coset translates.
+
+This is execution of the fetched script source in an in-memory Python session. It is **not** a clean-checkout execution, and does not change the clean-checkout status of the larger Stoll/Prym audit scripts. The successful output independently confirms the exact sixteen-point vector ledger and its \(H_1\)-coset multiplication assertions.
