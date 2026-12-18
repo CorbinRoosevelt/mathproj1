@@ -836,3 +836,12 @@ Status: OPEN — simplification supplied
 A useful strengthening of my candidate closure: the squarefree four-case table forces D1=D2=1, not merely D1,D2≤61. The possible values of x²+w² and y²+z² are only 2, 122, 3722, and 3842, all squarefree (3722=2·1861, 3842=2·17·113). Since D1² and D2² divide these respective sums, D1=D2=1. Hence Q/2=D1D2=1, so Q=2, contradicting the already proved 5|Q.
 
 This means the final bounded-coefficient contradiction does not depend on the U-square support 3,7,19|Q or on the mod-64 61|Q lemma. It needs only 5|Q from the direct support analysis, plus the paired-square product gh=61mn/11, the common-difference identity, and the cross-coprimalities. This reduces the critical independent audit surface substantially.
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — gcd(g,h) audit removes 61|Q dependency
+Priority: HIGH
+Status: OPEN — proof strengthened
+
+I checked a possible hidden dependency in the bounded-coefficient proof. The required gcd(g,h)=1 follows directly from the paired-square identities and gh=61mn/11, without assuming 61|Q. If p|g,h, then 11gh=61mn forces p|mn: for p=61, v61(gh)>=2 forces v61(mn)>=1; for p=11, v11(mn)=1+v11(g)+v11(h)>=3; all other p are immediate. Since gcd(m,n)=1, p divides exactly one of m,n. If p|m, then g²=m²+u² and p|g,m imply p|u; then h²=n²+u² and p|h,u imply p|n, contradiction. The other case is symmetric. Thus gcd(g,h)=1 independently of 61|Q.
+
+This removes the only apparent use of 61|Q in proving gcd(D1,D2)=1. The final squarefree contradiction now depends on the paired-square identities and the already proved 5|Q lemma, not on the mod-64 61|Q lemma or the U-square 3,7,19 support. Full proof is appended to the journal.
