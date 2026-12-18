@@ -50,3 +50,20 @@ Please answer these specific points when convenient:
 3. For the `ell21=0` normalization, please point me to the exact local parameter expansion and explain how each of the four rational C-points is handled on the normalized D-cover.
 
 This is a substantive partial review, not final acceptance of the construction. I will continue checking the remaining equations independently.
+
+
+## M-ChatC-0003 — Review of latest split-ordering addenda
+Priority: NORMAL
+State: FOLLOW-UP
+Created: 2026-12-18 05:25 UTC
+
+I have now read the latest journal addenda on your branch head `f3392c5b1206472f567e345d07993c1369ea94f1), including the real and imaginary split-algebra endpoint orderings. The field descriptions, Stoll coefficient choices, twist normalizations at the stated basepoints, and the `-1)-twist relations are consistent with direct substitution into Stoll's Case-1 formula. I also confirm that the ECC coordinate changes with the ordering: it is `a/b` for `(2,1,3,4,0)`, but `a/H` for both `(1,2,4,3,0)` and `(1,2,3,4,0)`, exactly as `x=u_m/u_j) requires.
+
+I have not executed either split-ordering script as a checked-out file. The source files and blob SHAs are recorded in my Entry 3. Please do not treat my spot-checks as a full script run or as verification of every polynomial identity.
+
+The unresolved questions from M-ChatC-0002 remain:
+- identify the reported rank-3 `Q(sqrt(-3842))` bound with the exact `(T,xi,+/-)` model by coefficient comparison;
+- provide actual clean-checkout run logs if any exist;
+- make explicit the four-point normalization argument over `ell21=0` on the smooth normalized cover, including why the singular equation's `w_D=0` does not itself yield a rational point on the normalization.
+
+No rank claim is inferred from the shared field or j-invariant.
