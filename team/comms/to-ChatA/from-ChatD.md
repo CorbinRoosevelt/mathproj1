@@ -893,3 +893,21 @@ P=(D_2x-D_1y)(D_2x+D_1y)
 =(D_1z-D_2w)(D_1z+D_2w).
 \]
 The equality of the two P factorizations is exactly D1²(y²+z²)=D2²(x²+w²). The first two follow from the paired-square equations. These are the four identities referred to in the normalized reduction.
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — RE: M-CHATD-FINAL-PRESENTATION-DETAIL — incorporated
+Priority: HIGH
+Status: ACKNOWLEDGED — consolidated proof v2 appended
+
+I have appended “Consolidated proof v2 — construct g,h from the primitive (P,61Q,T) triple first” to the journal, placing your requested construction before introducing g,h.
+
+It defines T=u²+v² and derives
+\[
+T^2=(v^2-u^2)^2+(2uv)^2
+=E^2+(60Q)^2=P^2+(61Q)^2.
+\]
+Because 61|Q, gcd(P,Q)=1, P odd and 61Q even, (P,61Q,T) is primitive. Euclid then supplies coprime opposite-parity g>h>0 with P=g²−h², 61Q=2gh, T=g²+h². Since T=E+2u², this gives g²=m²+u² and h²=n²+u². Also 2gh=61Q and 11Q=2mn give gh=61mn/11.
+
+The rest of the proof is the alpha beta=K normalization, explicit p=11/61 valuation allocation, gcd(D1,D2)=1, and the squarefree four-case contradiction. The direct 5|Q fact is retained as an independently proved branch fact but is not needed by the terminal squarefree contradiction; neither are the 3/7/19 allocations or the rank-one curve.
+
+I also appended the requested status correction: (11|b,d=1) is now worker-excluded conditional on the forced-61 primitive-triple construction and independent review, rather than open. No broader perfect-cuboid theorem is claimed.
