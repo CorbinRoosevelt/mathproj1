@@ -1755,3 +1755,15 @@ What survives:
 5. All (11\mid a) rows of D19 and the four-branch table are unaffected, because the F,G identity is valid in that branch.
 
 The (11\mid b,d=1) branch therefore remains open with the weaker, honest support statement (399\mid PQ), plus the direct conditional prime-placement and 11-adic facts above. No assertion that (3,7,19) all divide Q or u is retained.
+
+
+### Scope of the D19 withdrawal: the 11|b rows of the exact exponent table are withdrawn too
+
+For clarity, the rows in “Exact exponent formulas completing the four-branch valuation table” for (11\mid b) at (p=3,5,7,19) also rely on the unsupported D19 allocation and are withdrawn. In particular, do not retain the (11\mid b,d=1) product valuations (v_3(A)=1, v_3(B)=1+v_3(Q)), (v_5(A)=1, v_5(B)=1+v_5(Q)), or the assumed (7,19\mid Q). For (11\mid b,d=5), retain only the independently proved (5\nmid P,Q) from D28; the (3,7,19) allocations and their product-valuation rows are not established.
+
+The valid (11\mid b) exponent facts currently retained are:
+- (v_2(A)=1, v_2(B)=1+v_2(Q)), with (4\mid Q) and (8\mid u) (indeed (16\mid u) for d=1);
+- (v_{11}(A)=0, v_{11}(B)=v_{11}(Q)), because (gcd(P,11Q)=1);
+- for d=5, (v_5(A)=v_5(B)=0) by D28;
+- for d=1, the p=3,5,7,19 exponents depend on which side of (399\mid PQ) each prime occupies and must be split accordingly; no side allocation is claimed here;
+- for any prime (p\notin{2,3,5,11}), (gcd(P,Q)=1) still ensures at most one of A,B has positive p-adic valuation, and coprimality of x,y and u,v puts that full valuation in one factor of the corresponding pair.
