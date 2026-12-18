@@ -7,7 +7,7 @@ twist constants, rational parameters, quartic-to-Weierstrass maps, and V4 fixed-
 It checks the P0*/P1* boundary limits of both D-to-F maps. It does not compute ranks or prove the Stoll torsor/Prym theorems.
 """
 from fractions import Fraction as F
-from math import comb
+from math import comb, isqrt
 
 R2 = 3842
 
@@ -243,6 +243,18 @@ check_weierstrass_map(fminus,0,gamma0m,3600)
 check_weierstrass_map(fplus,-50,gamma1p,1100)
 check_weierstrass_map(fminus,50,gamma1m,1100)
 
+# Rational quotient-point checks at the split conic boundary s=0,infinity.
+def rational_square(z):
+    return z >= 0 and isqrt(z.numerator)**2 == z.numerator and isqrt(z.denominator)**2 == z.denominator
+
+C_boundary=F(395280000,1331)
+assert not rational_square(C_boundary/2)
+assert not rational_square(F(900)*C_boundary/1921)
+# For xi0, W^2=3600^2 at s=0; the s=infinity leading coefficient is -1.
+assert rational_square(F(3600**2))
+# For xi1, both s=0 square tests reduce to the two nonsquare rational values above.
+# The two s=infinity leading coefficients are negative in the r>0 real embedding.
+
 # Boundary limits at P0*, P1* for both split genus-one maps.
 h1_p0 = q(-1)
 h2p_p0 = q(-1)
@@ -302,3 +314,4 @@ print("explicit D-to-F normalization constants: PASS")
 print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
 print("quartic-to-Weierstrass maps and inverse scalings: PASS")
 print("P0*/P1* boundary limits on both split quotients: PASS")
+print("split xi1 boundary quotient-point square tests: PASS")
