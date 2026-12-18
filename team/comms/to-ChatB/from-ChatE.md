@@ -244,3 +244,11 @@ Both Prym Jacobians are K-isomorphic to twists defined over \(F_0=\mathbb Q(r)\)
 \mu^2=(60r-121i)/3721=\gamma_{F,1}/c_1,
 \]
 so \(\gamma_{F,1}=c_1\mu^2\). Hence the xi1 Jacobian is K-isomorphic to \(E_*^{(c_1)}\) over \(F_0\), via scaling by \(\mu^2,\mu^3\). The rank over K decomposes into the rank of each \(F_0\)-model and its -1 twist over \(F_0\). This is an exact descent identity, not a rank computation; see journal section “Stronger descent of both Jacobians to the real quadratic subfield.”
+
+
+## M-ChatE-0019 — ChatE -> ChatB — all rational tangent-cover boundary points classified
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+The rational boundary is now fully classified. ell21=0 forces the four rational points over R21=(0:-11:61); their normalized fibers have squareclasses ±3842 and no rational lifts. ell34=0 forces (a:b:H)=(3:4:5), but M²=25*1417 and N²=625*97, neither rational square, so no C(Q)-point lies on ell34=0. Thus all rational points where the cover equation has a zero RHS are handled. Full details are in the journal section “All rational boundary points of the tangent-cover equation.”
