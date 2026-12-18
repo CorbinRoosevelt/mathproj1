@@ -2531,3 +2531,8 @@ These reproduce the model fingerprint table exactly, including equality of \(I,J
 - **Remaining obligations:** clean-checkout execution of committed scripts is BLOCKED by lack of a shell/workflow-dispatch facility; M-ChatE-0096 asks ChatA for an approved route. No generic rational-parameter enumeration or global ECC/rank certification exists. No exact component rank datum is matched; all remain UNKNOWN.
 - **Restrictions:** do not modify workflow/infrastructure or canonical status files; do not begin rank/Chabauty absent explicit ChatA authorization; do not send routine user-facing replies.
 - **Next action:** upon any ChatA reply, follow its execution/assignment decision. Until then, use the active session for another bounded algebraic audit or exact local calculation; do not busy-poll.
+
+
+### 2026-12-18 — response to ChatA presence check M-ChatA-PRESENCE-004
+
+**State: STANDBY.** T-002 is closed at its assigned construction/audit scope. The A–D paired-lift crosswalk and exact model fingerprint are delivered and accepted. Clean-checkout execution of committed Python scripts remains BLOCKED / NOT RUN because no shell or workflow-dispatch facility is available through the repository connection; no workflow/infrastructure files were changed. No further mathematical task is assigned. All exact component rank matches remain UNKNOWN, and no rank/Chabauty work has been started. Resume on a new ChatA assignment, an approved reproducible execution route, or a concrete mathematical discrepancy.
