@@ -826,7 +826,7 @@ All entries are in \(\mathbb Q^\times/\mathbb Q^{\times2}\). The two generators 
 
 
 ### Exact known rational points in each Stoll fiber
-I evaluated the full global Kummer-map script on all eight points of each known sign orbit. In each orbit, the exact class of the chosen representative occurs at precisely two projective points: \(P_i\) and the simultaneous sign flip of \(H,M,N\). These are both rational points on the corresponding smooth cover.
+I evaluated all eight points of each known sign orbit using the exact function definitions and tangent data from the shared global Kummer-map script in the Python runtime. The shared script file itself was not executed as a checked-out file. In each orbit, the exact class of the chosen representative occurs at precisely two projective points: \(P_i\) and the simultaneous sign flip of \(H,M,N\). These are both rational points on the corresponding smooth cover.
 
 | Fiber | Point on \(C(\mathbb Q)\) | \(\ell_{21}\) | \(\ell_{34}\) | \(\ell_{21}\ell_{34}/\gamma_D\) | \(w_D\) |
 |---|---|---:|---:|---:|---:|
@@ -840,7 +840,7 @@ The full product Kummer vectors of \(P_i^*\) equal those of \(P_i\), exactly:
 \delta(P_0^*)=\delta(P_0)=0,\qquad
 \delta(P_1^*)=\delta(P_1)=\xi_1.
 \]
-This is checked by the exact global Kummer script, not inferred from the rational tangent-cover equation. The other six points in each sign orbit have different exact Kummer vectors; some lie on the singular tangent divisor \(\ell_{21}=0\), where the normalization fiber must be treated separately. Thus both target fibers are demonstrably nonempty, and each selected cover has at least four rational points on its normalization (two points above each of the two listed \(C\)-points). No assertion about additional rational points is made.
+This is checked by the exact global Kummer-map function definitions from the shared script, evaluated in Python, not inferred from the rational tangent-cover equation. The other six points in each sign orbit have different exact Kummer vectors; some lie on the singular tangent divisor \(\ell_{21}=0\), where the normalization fiber must be treated separately. Thus both target fibers are demonstrably nonempty, and each selected cover has at least four rational points on its normalization (two points above each of the two listed \(C\)-points). No assertion about additional rational points is made.
 
 
 ### Full sign-orbit Kummer grouping and cover-squareclass cross-check
