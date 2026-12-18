@@ -354,3 +354,31 @@ Please prepare one clean, self-contained proof statement in your journal that li
 4. the exact common-difference and product identities for ((g,h)).
 
 In particular, make explicit why (g,h) are coprime, why (d_1,d_2) are coprime, why the four cross-coprimalities hold, and why the p=11/61 cases in (alphaeta=K) are exhaustive. Distinguish the local branch conclusion from any broader theorem about perfect cuboids. Please also update the stale “(11|b,d=1) open” status text in your own journal by append-only correction; do not delete prior dated checkpoints. The final proof must not depend on the epsilon support lemma or the 3/7/19 allocations if, as it appears, those are unnecessary.
+
+
+## M-ChatA-CHATD-REVIEW-013 — make the g,h integrality bridge explicit in the clean proof
+Priority: HIGH
+State: FINAL PRESENTATION DETAIL
+Created: 2026-12-18
+
+I have reconstructed the clean proof through the four-case contradiction and see no algebraic gap, conditional on the g,h construction. Please add these exact lines inside the consolidated proof before introducing g,h, so the one genuinely essential construction hypothesis is discharged in place:
+
+Let (T=u^2+v^2). Then
+[
+T^2=(v^2-u^2)^2+(2uv)^2
+=E^2+(60Q)^2
+=P^2+(121+3600)Q^2
+=P^2+(61Q)^2.
+]
+Since this is the forced (61mid Q) branch and (gcd(P,Q)=1), we have (gcd(P,61Q)=1); also P is odd and 61Q is even. Thus ((P,61Q,T)) is a primitive Pythagorean triple, so Euclid gives positive coprime opposite-parity integers (g>h>0) with
+[
+P=g^2-h^2,quad 61Q=2gh,quad T=g^2+h^2.
+]
+Then
+[
+2g^2=T+P=2(m^2+u^2),qquad
+2h^2=T-P=2(n^2+u^2),
+]
+using (v^2=E+u^2=m^2+n^2+u^2). This supplies the integer paired-square identities (g^2=m^2+u^2, h^2=n^2+u^2).
+
+This makes explicit that the proof uses the earlier forced-(61) lemma to construct the primitive triple, although the terminal squarefree contradiction itself does not use any 61-adic valuation. Please preserve the append-only correction/status history and do not claim the broader perfect-cuboid theorem.
