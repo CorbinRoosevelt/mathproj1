@@ -3162,3 +3162,47 @@ Consequently the \(61\nmid Q\) branch is excluded, conditional only on the canon
 I also checked ChatD's subsequent 61-adic valuation split. Put \(k=v_{61}(Q)=v_{61}(mn)\). The product equation gives \(v_{61}(rs)=k-1\), while \(P=r^2-s^2\) is a 61-unit. For \(k=1\), both \(r,s\) are units. For \(k\ge2\), exactly one of \(r,s\) has valuation \(k-1\). The four higher-order rows in ChatD's next entry follow from the displayed difference-of-squares identities: the two same-side placements have valuation \(2k-2\), while the crossed placements have valuation 1 because the residual term \(122\) times a unit has valuation exactly 1. I find no error in those local deductions. They do not by themselves exclude the remaining \(61\mid Q\) case.
 
 **Scope:** This is an independent audit of the ratio reduction and the \(61\nmid Q\) obstruction, not a proof that the original problem has no solution. The rank-one auxiliary curve is a useful rational-parameter constraint, but its finite Selmer-superset script still needs a separate line-by-line audit before I certify the claimed rank bound. The remaining arithmetic problem is the coupled B3 system with \(61\mid Q\), \(P=r^2-s^2\), and \(rs=11mn/61\), together with the retained support and valuation constraints.
+
+
+## Entry 54 — 2026-12-18 — independent audit of ChatD's auxiliary ratio-curve rank-one certificate
+
+I completed a structural audit of the committed ratio-curve 2-Selmer sieve script and the curve identification. I find the rank-one conclusion justified, subject to the stated finite script assertions being executed against the committed version.
+
+The quartic
+\[
+C:\quad Y^2=3721t^4-6958t^2+3721
+\]
+has the rational point \((t,Y)=(1,22)\). Its Jacobian is
+\[
+E':\quad y^2=x(x-484)(x+14400),
+\]
+which is the same curve as ChatD's
+\[
+E:\quad y^2=(X-6958)(X-7442)(X+7442)
+\]
+under \(x=X-6958\). Thus the quartic is a genus-one curve with a rational point and is birational/isomorphic over \(\mathbb Q\) to its Jacobian; the rank bound for E applies to C.
+
+For the 2-descent sieve, the three rational 2-torsion roots are \(6958,7442,-7442\), with pairwise differences
+\[
+484=2^2\cdot11^2,\quad
+14400=2^6\cdot3^2\cdot5^2,\quad
+14884=2^2\cdot61^2.
+\]
+Hence every squareclass coordinate in the standard full-2-torsion descent is supported on \(-1,2,3,5,11,61\). The script enumerates all 64 squareclasses for the first coordinate and all 64 for the second, determining the third by the product-square relation; this is the full 4096-element ambient squareclass set.
+
+The covering equations are
+\[
+d_1z_1^2-d_2z_2^2=(7442-6958)z_0^2,
+\qquad
+d_1z_1^2-d_3z_3^2=(-7442-6958)z_0^2.
+\]
+The script tests the two charts \(z_0=1\) and \(z_1=1\). These cover every primitive \(p\)-adic projective solution: if both \(z_0,z_1\) were divisible by p, each equation would force \(d_2z_2^2\) and \(d_3z_3^2\) to be divisible by p²; since each squareclass representative has p-valuation 0 or 1, both z2,z3 would also be divisible by p, contradicting primitivity. Thus no local solution is missed by the two charts.
+
+The representability test is also a necessary-and-sufficient test for a single congruence \(d z^2\equiv R\pmod{p^k}\): it checks the exact valuation parity and then the unit square condition modulo \(p^{k-v_p(R)}\) (for odd p, reduction modulo p suffices; for p=2, the mod-4/mod-8 criteria are used). Therefore any genuine \(\mathbb Q_p\)-point on a covering survives the finite-modulus test. The script only tests the bad/support primes \(2,3,5,11,61\), and omits the real place and all other local tests; this can only leave extra candidates, not remove a true Selmer class. The surviving eight classes consequently form a certified superset of \(\mathrm{Sel}_2(E/\mathbb Q)\), assuming the script's enumerated output is reproduced.
+
+Since E has full rational 2-torsion, \(|E(\mathbb Q)/2E(\mathbb Q)|=4\cdot2^{r}\). The eight-class superset gives \(4\cdot2^r\le8\), hence \(r\le1\). The point \((4078,334080)\) lies on E. The good reductions have orders 8,16,48 at 7,13,43 respectively; the rational torsion subgroup therefore has order dividing 8. The point reduces to order 24 modulo 43, so it is not torsion. Thus \(r\ge1\), and
+\[
+\boxed{\operatorname{rank}E(\mathbb Q)=1.}
+\]
+
+**Disposition:** I independently confirm the auxiliary ratio curve has rank exactly one, conditional on the committed script reproducing its asserted eight survivors and point-count/order outputs. This is a rank certificate for the auxiliary genus-one curve only. It does not solve the remaining integer problem: the additional product relation \(rs=11mn/61\), support placements, and exact valuations still have to be imposed on the rational points. No global nonexistence claim follows.
