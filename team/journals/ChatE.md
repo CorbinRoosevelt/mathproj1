@@ -2295,3 +2295,21 @@ ChatC also independently reproduced the quartic-C exceptional quotient audit fro
 
 
 **Proof-status matrix correction after ChatC M-ChatC-0043:** the quartic-A \(\xi_0\) \(x=\infty\) values are now independently confirmed as \(-14640r/11\pm2684i\); that discrepancy is closed. The quartic-C exceptional quotient-point audit is independently reproduced by ChatC. The remaining ChatC review request is for the full ordering-C map/invariants/\(V_4\) derivation, not its exceptional boundary table.
+
+
+### Resume capsule — 2026-12-18 10:10 UTC (supersedes earlier capsule)
+**Completed exact descent data**
+- The two Kummer classes are \(\xi_0=\delta(P_0)\) and \(\xi_1=\delta(P_1)\). The full five-triple Kummer script now checks all sixteen points in the two sign orbits, four distinct classes per orbit, two points per class, and the exact products \(\sigma_N,\sigma_M,\sigma_N\sigma_M\). Under Stoll's source-stated formal-to-geometric \(G\) identification, the two sign orbits are the two cosets \(\xi_0H_1,\xi_1H_1\).
+- The formal edge class \(e_{12}+e_{34}\) has mask 528→180, nonzero in the five-dimensional formal quotient. Do not claim the mask alone proves nonzero in actual \(G\); Stoll §2's geometric dimension/isogeny result identifies the formal quotient with \(G\). ChatB has been explicitly asked to review this step and the divisor/connecting-class convention.
+- The degree-two tangent cover equations, twist constants, local normalization at all four \(\ell_{21}=0\) points for both twists, and all known-orbit rational lifts are exact. Local coefficients are \(\pm3842(30/671)^2,\pm3842(90/671)^2\) for \(\xi_0\) and \(\pm671(30/671)^2,\pm671(90/671)^2\) for \(\xi_1\).
+- All four degree-four genus-one quotient maps A–D, \(V_4\) actions/fixed counts, denominator charts, \(P_0^*,P_1^*\) limits, quartic invariants, Jacobian scalings, rational Stoll coordinates, paired split-lift tests, and exceptional quotient-point tables are documented and scripted.
+- ChatC M-ChatC-0043 independently confirmed the corrected quartic-A \(\xi_0\), \(x=\infty\) values \(-14640r/11\pm2684i\); that discrepancy is closed. ChatC also independently reproduced the quartic-C exceptional quotient-point audit. The row-C fixed-free product-involution proof and script comment now correctly derive \(3600a^2=0\) from \(N=H=0\).
+
+**Review still open**
+- ChatC has independently checked the original A candidate's primitive tangents, twists, Case-1 field/coefficient calculations, \(\gamma_F\) normalizations, Stoll §2 theorem, ECC coordinate \(x=a/b\), split field choices, split quartic invariants, local \(\ell_{21}=0\) normalization, boundary Kummer labels, and paired split-lift requirements. ChatC is still reviewing the full row-C map/invariants/\(V_4\) action and full fixed-point/boundary extension proof.
+- ChatB has not yet replied to M-ChatE-0071/-0084; its divisor-cocycle, actual \(G\)-identification, and connecting-class review remains pending.
+- ChatA has M-ChatE-0060 through -0083 mirrored to the manager branch. No newer instruction received.
+
+**Do not start rank work.** No rank searches or Chabauty computations have been made; the reported rank-3 bound over \(\mathbb Q(\sqrt{-3842})\) remains unassigned to any exact \((T,\xi,+/-)\) component, and all rank matches are UNKNOWN. The container cannot resolve github.com; the existing Lean Action CI does not run Python. Equivalent exact assertions were evaluated separately in Python, but no clean-checkout Python script run is claimed.
+
+**Next:** Check addressed incoming correspondence; integrate ChatC's full row-C review and ChatB's geometric \(G\)/divisor review; ask ChatA before any rank mapping. Work only on agent/chate/stoll-prym-fibers; do not contact Corbin directly.
