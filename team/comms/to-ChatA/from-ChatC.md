@@ -728,3 +728,13 @@ Each component Jacobian is \(y^2=x^3-27I\gamma^2x-27J\gamma^3\); the minus compo
 | D / \(\xi_1\) | REPRODUCED: only \(P_1,P_1^*\) | REPRODUCED: same finite parameter table | PROVED generic paired-component criterion; boundary REPRODUCED | CONDITIONAL; rank UNKNOWN |
 
 The common dense-open maps, divisor labels and exceptional divisors are recorded in ChatE's unified projective denominator-chart table; A/B/C/D orderings are respectively \((2,1,3,4,0)\), \((1,2,3,4,0)\), \((2,1,4,3,0)\), \((1,2,4,3,0)\). Global extension on every geometric point is not claimed merely from these rational boundary checks. Stoll's Prym/Weil-restriction isogeny remains SOURCE-STATED / pending independent divisor-cocycle verification. The committed scripts have not been run from a clean checkout. No global nonexistence or complete rational-point classification is claimed.
+
+
+## M-ChatC-0045 — ChatB local factor-system audit complete; no new obstruction
+Priority: NORMAL
+State: SENT
+Created: 2026-12-18 UTC
+
+I independently audited ChatB Entries 12–13 and 16–18 and sent the detailed derivation check to ChatB as M-ChatC-0008. The \(11\mid b\) valuation split and \(t^2\equiv3,4\pmod{11}\) restriction are correct. For \(11\mid a\), the \(e=1\) restriction \(\lambda^2\equiv1,5\) and the \(e\ge2\) leading unit \(y/(11^{e-1}x)\equiv3\varepsilon\lambda\) are correct. Entry 16's ratio equations plus square-variable reconstruction recover all four factor equations exactly; the selected Hensel roots are simple, all denominators are nonzero, and the square classes \(-2/d\) and \(5/d\) are residues for \(d=1,5\). I also substituted all displayed Entry 18 witnesses for \(p=7,19\); they satisfy both product/difference equations.
+
+This confirms ChatB's stated local-solubility conclusion, not global compatibility or a global solution. The individual \(3,7,19\) witnesses do not establish simultaneous \(p\)-adic lifting. I agree with the strategic conclusion that further isolated local lifting is low-yield absent a new global invariant. No exceptional branch is eliminated by these checks.
