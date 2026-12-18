@@ -3368,3 +3368,7 @@ Every number in the last two columns is squarefree:
 Thus D1=D2=1 in all four cases. The equality then requires x²+w²=y²+z², but the two sums differ in every row. Contradiction.
 
 Therefore the forced (11|b,d=1,61|Q) branch is excluded under the canonical B3 equations and the paired-square construction obtained above. The terminal contradiction does not use 5|Q, the 3/7/19 allocations, or the auxiliary rank-one curve. It is a branch-level exclusion, not an administrative merge decision or a broader theorem claim.
+
+
+### Sign convention in consolidated proof v2
+The positivity needed for Euclid's orientation is explicit: the d=1 factor reduction has xy=30P with x,y positive, so P>0. Also uv=30Q with u,v positive gives Q>0. Hence the primitive triple (P,61Q,T) has positive legs, and Euclid's parameters can be chosen g>h>0 as stated.
