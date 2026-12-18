@@ -379,3 +379,15 @@ print("quartic-to-Weierstrass coordinate changes for both twists: PASS")
 print("known-orbit rational lifts and P0 normalization boundary: PASS")
 print("Stoll torsor identification, global boundary extension, and Prym isogeny: NOT CHECKED")
 print("explicit F(K) points from P0*, P1*: PASS")
+
+
+# Dense-open map limits at P0*,P1* agree with the F(K) coordinates.
+# At P0*, t1,t2 -> infinity, h -> 1/3, so h/h(P0) -> -i/3.
+ratio0_star = K(0, F(-1, 3))
+assert kmul(ratio0_star, K(3)) == K(0, -1)
+# At P1*, t1=-r/60, t2=-1; h/h(P1)=(60r+121i)/7442.
+h1_star = K(1, 0, 0, F(-60, R2))
+h2_star = K(F(1, 4), F(1, 4))
+ratio1_star = K(0, F(121, 7442), F(60, 7442), 0)
+assert kmul(h1_star, h2_star) == kmul(ratio1_star, hP1)
+assert kscale(2, ratio1_star) == wF1_star
