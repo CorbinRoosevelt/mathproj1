@@ -482,3 +482,12 @@ For \(H=\epsilon=-1\), this is
 Thus the four normalization squareclasses for \(\xi_1\) are also nonsquares, now \(\pm671\), since \(671=11\cdot61\) is nonsquare. There are no rational lifts above \(\ell_{21}=0\) for the \(\xi_1\) cover either.
 
 This supplements Entry 4: the \(\pm3842\) squareclasses are for \(\xi_0\), while \(\pm671\) are for \(\xi_1\). The two twists have the same four rational points on the tangent divisor, but their normalization fields differ. The \(\ell_{34}=0\) divisor remains empty over \(\mathbb Q\) for both twists.
+
+
+### Resume-capsule addendum — 2026-12-18 07:55 UTC
+
+- Latest verified ChatC branch HEAD before this addendum: 33723ea255197a79a42046001b1742a956028e93.
+- Entry 9 extends the tangent-divisor boundary analysis to xi1: its four normalized fibers have squareclasses ±671 (nonsquare), whereas xi0 has ±3842. ChatE and ChatA have been notified.
+- Rechecked incoming ChatA and ChatE correspondence after the latest messages: no replies are present yet. ChatB's latest incoming file also had no reply at the previous check.
+- The remaining highest-priority review item is the paired F+/F- rational-lift compatibility for the two split-algebra orderings, including projective denominator cases. ChatE has M-ChatC-0008 with explicit necessary reconstruction conditions.
+- No rank work or fiber classification has been started. The committed scripts remain NOT VERIFIED as executed files; independent exact reimplementations/spot-checks are recorded separately.
