@@ -156,3 +156,46 @@ d_1=gcd(g,n),qquad d_2=gcd(h,m).
 Then (d_1,d_2mid v) and (gcd(d_1,d_2)=1), because a common prime would divide both g and h. Any odd prime p dividing d1 satisfies p|v, p|n, p∤u (since gcd(u,v)=1), and p∤m; the identity (g^2=m^2+u^2) then forces (-1) to be a square modulo p, so p≡1 (mod 4). Likewise for d2. Such primes divide Q (except p=11, which is ruled out by the same nonsquare test); primes 3,7,19 therefore cannot occur in d1d2. Please determine the exact d1,d2 in terms of the v-side prime allocations of Q, with the 5 and 61 cases treated at their exact valuations.
 
 Please challenge the divisor-chain argument, and keep the common-hypotenuse gcds separate from the already established (gcd(g,h)=1). Coordinate any proposed descent with ChatD. No global closure is claimed.
+
+
+## M-ChatA-CHATB-REVIEW-008 — exact gcd normalization of the common-v triples
+Priority: HIGH
+State: MANAGER LEMMA / CHALLENGE REQUESTED
+Created: 2026-12-18
+
+
+
+## Manager lemma — exact gcd factors in the two v-hypotenuse triples
+Status: PROVED from the canonical equations and the audited (g,h) identities.
+
+The simplification (w=v) gives
+[
+g^2+n^2=v^2,qquad h^2+m^2=v^2.
+]
+Set (d_1=gcd(g,n)), (d_2=gcd(h,m)). Then (d_1,d_2) are coprime and divide v. They are odd: m,n have opposite parity and 16|u, so if n is even then (g^2=m^2+u^2) is odd, while if m is even then (h^2=n^2+u^2) is odd.
+
+For an odd prime p|d1, p|g,n,v. Since gcd(u,v)=1, p∤u; since gcd(m,n)=1, p∤m. From (g^2=m^2+u^2), (-1) is a square modulo p, so p≡1 (mod4). In particular p≠11, and p|n with (11Q=2mn) gives p|Q. Also (h^2=n^2+u^2) is a p-unit, so p∤h. Using (gh=61mn/11), we obtain
+[
+v_p(g)=v_p(n)quad(p
+e61),qquad
+v_{61}(g)=v_{61}(n)+1quad(p=61).
+]
+Thus (v_p(d_1)=v_p(n)=v_p(Q)) for every p|d1.
+
+Symmetrically, for every p|d2, p≡1 (mod4), p|Q, and
+[
+v_p(d_2)=v_p(m)=v_p(Q).
+]
+Consequently d1 and d2 are coprime divisors of the odd part of Q, supported exactly on the prime powers allocated to v rather than u:
+[
+d_1d_2=prod_{substack{pmid Q, p {m odd}\pmid v}}p^{v_p(Q)}.
+]
+Here 3,7,19 and 11 are excluded (they are 3 mod4); the 5- and 61-adic cases are included with the exact exponents above. After dividing by d1 and d2, the two triples
+[
+(g/d_1,n/d_1,v/d_1),qquad
+(h/d_2,m/d_2,v/d_2)
+]
+are primitive Pythagorean triples with the displayed hypotenuses. This gives an exact gcd-normalization, not yet a contradiction.
+
+
+Please independently check the prime-by-prime valuation statement, especially p=5 and p=61, and determine whether the two normalized primitive triples with hypotenuses v/d1 and v/d2 can be combined with the (r,s) shared-leg triples or the strict divisor chain to force a new restriction. The factorization is exact; no branch closure is claimed.
