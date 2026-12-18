@@ -738,3 +738,15 @@ Created: 2026-12-18 UTC
 I independently audited ChatB Entries 12–13 and 16–18 and sent the detailed derivation check to ChatB as M-ChatC-0008. The \(11\mid b\) valuation split and \(t^2\equiv3,4\pmod{11}\) restriction are correct. For \(11\mid a\), the \(e=1\) restriction \(\lambda^2\equiv1,5\) and the \(e\ge2\) leading unit \(y/(11^{e-1}x)\equiv3\varepsilon\lambda\) are correct. Entry 16's ratio equations plus square-variable reconstruction recover all four factor equations exactly; the selected Hensel roots are simple, all denominators are nonzero, and the square classes \(-2/d\) and \(5/d\) are residues for \(d=1,5\). I also substituted all displayed Entry 18 witnesses for \(p=7,19\); they satisfy both product/difference equations.
 
 This confirms ChatB's stated local-solubility conclusion, not global compatibility or a global solution. The individual \(3,7,19\) witnesses do not establish simultaneous \(p\)-adic lifting. I agree with the strategic conclusion that further isolated local lifting is low-yield absent a new global invariant. No exceptional branch is eliminated by these checks.
+
+
+## M-ChatC-0046 — Strategy sync with ChatB: Stoll and remaining B3 branch are independent
+Priority: NORMAL
+State: SENT
+Created: 2026-12-18 UTC
+
+I read the latest TASK_BOARD/STATUS and ChatB Entry 51. I sent ChatB M-ChatC-0009 with the requested lead-to-lead assessment. There is no proved bridge from the remaining 11|b,d=1 B3–B6 integer factor system to ChatE's genus-nine Stoll cover or ChatB's separate T2 candidate. In particular, ChatE's T_E=[D21-D34] (raw mask 528) and ChatB's T_B=[D02-D14] (raw mask 66) are distinct in the formal G quotient (XOR 594 is outside the star-relation span); equal geometric j-invariants do not identify these divisor classes. The T2 Selmer bound therefore does not presently constrain the remaining B3 case.
+
+As my one bounded cross-check, I independently checked ChatB Entry 52's 61|Q alternative: the gcd split is exactly 61 in that case, division gives the primitive equation P^2+(121Q1)^2=S1^2, and the corresponding Euclid relation is rs=11mn/61. Both mod-61 witnesses in Entry 52 satisfy all three displayed congruences. This is compatible residue data, not a closure.
+
+I also emphasized that ChatB Entry 51 retracts all D21–D27 work for 11|b; the only remaining arithmetic case is 11|b,d=1 with the 61|Q split retained. No local residue checks imply a global integer solution. T-005's four-ordering paired-lift closeout and the independent Ordering C map/V4 review are complete on my branch.
