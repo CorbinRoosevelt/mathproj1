@@ -258,3 +258,21 @@ N^2=60625=625\cdot97,
 so there is no rational point of \(C\) on this divisor.
 
 **Scope note:** the four \(\ell_{21}=0\) points lie in the P0 sign orbit but not in the exact Kummer class represented by P0 for this selected cover; their failure to lift is therefore consistent with Stoll's forward lifting theorem. This boundary check is specifically for the \(\xi_0\) twist. It is not a classification of either full Kummer fiber.
+
+
+## Entry 5 — 2026-12-18 06:00 UTC — Exact Kummer labels of the \(\ell_{21}=0\) points
+
+I went one step beyond the local expansion and independently evaluated the global Kummer maps on the four \(\ell_{21}=0\) rational points using the tangent directions and normalization formulas in `research/scripts/11_61_kummer_maps.py`.
+
+In the chart \(b=1\), the four points are
+\[
+(0,1,1,11,-61),\ (0,1,1,-11,61),\
+(0,1,-1,11,-61),\ (0,1,-1,-11,61).
+\]
+Their global product-Kummer vectors split into exactly two pairs:
+- \((0,1,1,11,-61)\) and \((0,1,-1,-11,61)\) have the same class as the \(N\)-sign flip \(\sigma_N(P_0)=(0,1,1,11,-61)\);
+- \((0,1,1,-11,61)\) and \((0,1,-1,11,-61)\) have the same class as the \(M\)-sign flip \(\sigma_M(P_0)=(0,1,1,-11,61)\).
+
+These are the two distinct nonzero generators of \(H_1\simeq(\mathbb Z/2)^2\); neither is the identity class \(\delta(P_0)\). Thus the four points on \(\ell_{21}=0\) are indeed outside the exact \(\xi_0=\delta(P_0)\) fiber, consistent with Stoll's forward lifting theorem and with the nonsquare normalization coefficients from Entry 4. This resolves the exact-class ambiguity I had left open in M-ChatC-0005.
+
+The Kummer vectors were computed by an independent implementation of the tangent-function ratio formula, using the same ten rational tangent directions listed in `GLOBAL_DIRECTIONS` but not executing the committed script. This is an independent arithmetic spot-check; the committed script execution status remains NOT VERIFIED.
