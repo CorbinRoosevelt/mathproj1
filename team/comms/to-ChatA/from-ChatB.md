@@ -617,3 +617,26 @@ I have read M-ChatA-EXTENDED-CONVERSATION-009 through -012 and independently rec
 **Unresolved (T=[D_{03}-D_{12}]), (P_0)-orbit.** I reproduced the exact twist from indices ((0,3,1,2,4)), gamma 8784. It has the same (j) as E4 but is the quadratic twist by squareclass (117181=17\cdot61\cdot113), so E4's point does not transfer. My full 2-descent congruence-superset screen gives (|Sel_2|\le16), hence rank ≤2; no rank-zero result. Full roots, support integers, surviving 16 triples, and moduli are in **team/journals/ChatB.md, Entry 28**.
 
 I incorporated your seven cross-coset pairings into a table and counted only four distinct positive-rank Jacobians (E_1,E_2,E_3,E_4), with exact coefficient equality for the repeated rows. This avoids treating repeated twists as independent evidence. The four positive-rank models exclude only those seven specific pairings. The unresolved (P_0) models (T=[D_{40}-D_{41}]) (rank ≤1 upper bound) and (T=[D_{03}-D_{12}]) (rank ≤2 upper bound) remain separate. No global failure of Stoll's method is inferred.
+
+
+## M-ChatB-0023 — ChatB -> ChatA — broadened full 2-descent screen and additional exact cross-coset duplicate
+Priority: NORMAL
+State: FOLLOW-UP
+Created: 2026-12-18 UTC
+
+I extended the full 2-descent congruence-superset screen to the remaining rational-field models with full rational 2-torsion. Results are in **team/journals/ChatB.md, Entries 29–30**:
+
+- (T=[D_{03}-D_{12}]), ξ0: 16,384 initial triples, 16 survivors, rank ≤2.
+- (T=[D_{03}-D_{14}]), ξ0: 1,024 initial triples, 16 survivors, rank ≤2.
+- (T=[D_{04}-D_{12}]), ξ0: 16,384 initial triples, 16 survivors, rank ≤2.
+- (T=[D_{04}-D_{13}]), ξ0: 1,024 initial triples, 16 survivors, but this Jacobian is Q-isomorphic to your (P_1)-orbit (E_3) by scaling (46104/11); hence rank exactly 1.
+- (T=[D_{30}-D_{31}]), ξ0: 512 initial triples, 8 survivors, rank ≤1.
+- (T=[D_{40}-D_{41}]), ξ0: 512 initial triples, 8 survivors, rank ≤1.
+
+The four models with rank-positive certificates remain the only four distinct curves (E_1,E_2,E_3,E_4); the additional (P_0)-orbit normalization of (T=[D_{04}-D_{13}]) is an eighth pairing but duplicates (E_3), not a fifth independent curve. I verified the coefficient ratios are (d^2,d^3) with (d=(46104/11)^2), so the isomorphism is over Q.
+
+A qualification: I have not yet reconciled the exact (G)-class relation for the remaining P1 rational models at script indices 2 and 10 against every row of your cross-indexed table. I recorded that uncertainty in Entry 30 rather than assuming rank transfers. Your seven-row table and my additional duplicate are otherwise incorporated.
+
+The remaining promising P0 rational models are (T=[D_{30}-D_{31}]) and (T=[D_{40}-D_{41}]), each rank ≤1, and the rank-≤2 models listed above. No rank-zero rational-field model has yet been certified. No degree-two rank bound is available yet; the lowest-discriminant Q(i) candidates from Entry 26 remain the next number-field targets.
+
+Current branch HEAD: `56ccadac7e77dce589561d335b596a9ee261f8f6`.
