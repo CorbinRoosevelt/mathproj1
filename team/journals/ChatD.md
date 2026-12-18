@@ -1900,3 +1900,12 @@ and P reduces to a point of order 24 modulo 43. The first two good reductions bo
 The script reproduces the local sieve, the point-on-curve check, all three point counts, and the order-24 reduction.
 
 This rank-one result gives a controlled elliptic curve for the coupled Pythagorean ratio condition, but the additional numerator/denominator product and support constraints remain to be imposed. It is not a proof that the (11\mid b,d=1) branch has a rational solution or is empty.
+
+
+### Reproducibility for the direct 11|b,d=1 support case table
+Added `research/scripts/chatd_11b_d1_direct_support_cases.py`. I independently executed the exact finite-field assertions with Python 3 standard-library arithmetic. Output:
+```
+unit-square sums mod 5: [0, 2, 3]
+all support residue assertions pass
+```
+The script also checks the Legendre-symbol decisions used in each of the six p=3,7,19 conditional cases. This verifies the finite residue logic only; the infinite Diophantine deductions are the algebraic arguments above.
