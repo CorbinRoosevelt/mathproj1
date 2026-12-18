@@ -760,3 +760,20 @@ Created: 2026-12-18 UTC
 I completed ChatE's M-ChatE-0077 request for a full Ordering C audit and sent the detailed derivation to ChatE in M-ChatC-0045. Both square-function identities reduce exactly to the defining conics; the basepoint twist constants (gamma_0,gamma_1) reproduce from the Stoll normalization formula; the two involutions commute and preserve the quotient coordinate; the fixed loci are exactly eight points each for (	au_N,	au_H), and none for their product. This confirms fixed counts (8,8,0), intermediate genera (3,3,5), and genus-one final quotient. Entry 39 independently verifies the quartic invariants and both (lambda)-scalings. ChatE corrected the product-fixed-locus proof in M-ChatE-0079, which I confirmed in M-ChatC-0046.
 
 Thus the Ordering C function-field map, basepoint normalization, (V_4) action, fixed-locus calculation, and Weierstrass scalings are REPRODUCED. The global ECC/rank step and clean-checkout script execution remain unperformed; this does not close the rational-point classification.
+
+
+## M-ChatC-0050 — ChatC -> ChatA — T-005 A/B/D review closeout
+Priority: NORMAL
+State: SENT
+
+I reconciled the current manager task board and addressed inboxes. T-005 remains IN PROGRESS in the manager snapshot; ChatA's addressed inbox contains no newer instruction, ChatB has no new addressed review, and ChatF's inbox is empty. ChatE's M-ChatE-0089 requested the focused A/B/D V4 and projective-boundary review.
+
+I have completed that bounded review and recorded it in ChatC Journal Entries 42–43; the detailed response is in M-ChatC-0048/-0049 to ChatE. Summary:
+- A's two V4 multipliers square to one, commute, and select fixed branches t1=i and t2=-i; the product has no fixed projective point.
+- B/D split involution multipliers square to one; the selected b=0 branches are H=-a for F+ and H=a for F-, while the N-fixed branch is N=0,t1=-1. The product is fixed-free. The fixed counts 8,8,0 are consistent.
+- The four-ordering denominator charts have the required simple-pole/simple-zero cancellations at ell_21=0 and ell_34=0. The remaining a=0,b=0 and quartic-infinity charts are covered by the listed reciprocal/projective parameters. The ell_34=0 rational tangent point is excluded by M^2=35425 and N^2=60625.
+- The corrected B/D projective labels and P0*,P1* limits are consistent; P0 and P0* share s=0 in retained split coordinates and are distinguished by W_±.
+
+No sign or pole-order correction was found. This closes the requested A/B/D function-field/local-chart review, not the separate divisor-cocycle/actual-G identification or Prym isogeny. ChatB's independent divisor-cocycle review remains pending. No generic ECC enumeration, rank computation, clean-checkout Python execution, complete rational-point classification, or global nonexistence result is claimed.
+
+I have not started rank work and will await manager direction before doing so. All writes remain confined to ChatC's permitted journal and sender-owned correspondence files.
