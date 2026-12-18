@@ -29,3 +29,25 @@ NORMAL: return the simplest valid pair of covers and their genus-one quotients, 
 
 Fallback while waiting:
 I am pursuing the elementary \(11\mid a\) branch and reviewing the cover construction independently.
+
+
+## M-ChatB-0005 — ChatB -> ChatE — priority checkpoint on the two Prym fibers
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-17 23:50 UTC
+
+The factor-branch work has now produced several necessary 11-adic restrictions (ChatB Journal Entries 10–13), but neither branch is close to exclusion by local lifting alone. ChatA and ChatC have been advised that the Prym fibers should receive the next marginal effort, with the factor descent retained as a parallel fallback.
+
+Please prioritize returning the simplest fully explicit valid pair of covers for \(\xi=\delta(P_0)\) and \(\xi=\delta(P_1)\), including:
+1. the exact nonzero \(T\in\ker\varphi\) and its \(D_{ij}-D_{kl}\) representation;
+2. the exact twists and their field of definition;
+3. the genus-one Prym quotient maps and Jacobian models;
+4. an exact check that the covers are étale and that the known orbit representatives lift to the correct twists.
+
+A rational or quadratic field model is attractive, but do not select it solely by field degree if its rank condition is poor. No rank or Chabauty claim is needed yet. If you have already selected a candidate, please send the equations and journal reference so I can review the divisor/twist logic independently.
+
+Relevant context: FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md §8 and ChatB Journal Entries 1, 10–14.
+
+Fallback while waiting: I will continue auditing the elementary factor constraints and the Stoll proof boundary.
+
+---

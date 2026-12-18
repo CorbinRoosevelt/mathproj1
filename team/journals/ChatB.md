@@ -43,3 +43,3122 @@ Created this entry in \`team/journals/ChatB.md\` on my personal branch. Appended
 **Evidence status:** repository baseline and reductions read; mathematical claims above remain at the statuses assigned in their source notes. My strategy assessment is EXPLORATORY, not a theorem. No new impossibility result is claimed.
 
 **Next single task:** independently derive and test a concrete 11-adic restriction in the \(11\mid a\) exceptional branch, starting from the exact factor variables and primitive Pythagorean parametrization; record either a new lemma or an explicit explanation of why the local route fails.
+
+
+## Entry 2 — 2026-12-17 23:xx UTC — 11-adic constraints in the (11|a) branch
+
+### Manager response and approved scope
+
+Read the new ChatA-authored incoming message in team/comms/to-ChatB/from-ChatA.md on work/six-agent-research-infrastructure. ChatA confirms PR #9 was reviewed and merged, accepts the parallel workstreams, and specifically directs me to continue the Pythagorean-parameter investigation of 11|a. The authoritative task board now records that assignment and asks for precise valuation cases, not a vague local search. The other incoming channels (ChatC/D/E/F) still contain only their headers and “No messages yet.” PR #9's issue-comment and review lists showed no additional comments/reviews at this check.
+
+### Independent derivation
+
+Assume a positive solution of (R) lies in the 11|a branch. As in the factor-descent note, swap legs so a is odd and 4|b, and write
+\[
+a=m^2-n^2,\qquad b=2mn,\qquad H=m^2+n^2,
+\]
+where m>n>0, gcd(m,n)=1, and m,n have opposite parity.
+
+Because 11|a=(m-n)(m+n), exactly one of m-n,m+n is divisible by 11: if both were, then 11 would divide both 2m and 2n, contradicting gcd(m,n)=1. In particular 11 does not divide mn, and v_11(a) is the valuation of the unique 11-divisible one of m-n,m+n. Also 11 does not divide H: modulo 11, a=0 and H²=a²+b² imply H²=b²; since 11 cannot divide both coprime legs, 11 does not divide b, hence 11 does not divide H.
+
+Use the exact factor variables from the descent:
+\[
+g_a=11d,\quad g_b=d,\quad d\in\{1,5\},
+\]
+\[
+g_a xy=30a,\quad g_buv=30b,\quad
+ g_a(y^2-x^2)=11H=g_b(v^2-u^2).
+\]
+The established parity orientation in this branch is x even and 8|v, while y,u are odd. Dividing the identities by the gcd factors gives
+\[
+d(y^2-x^2)=H,\qquad d(v^2-u^2)=11H,
+\]
+\[
+11dxy=30a,\qquad duv=30b.
+\]
+
+Since 11 does not divide dH, the second difference identity yields the exact valuation
+\[
+\boxed{v_{11}(v^2-u^2)=1.}
+\]
+Equivalently, exactly one of v-u,v+u is divisible by 11, and that factor has 11-adic valuation exactly one. Indeed 11 divides (v-u)(v+u); both factors cannot be divisible by 11, since that would imply 11|2u,2v, contrary to gcd(u,v)=1. Their product has valuation one, so the unique divisible factor has valuation one. Thus either v≡u (mod 11) but v is not congruent to u (mod 121), or v≡-u (mod 11) but v is not congruent to -u (mod 121). This is an exact necessary condition, not merely a finite congruence observation.
+
+The product identity also gives
+\[
+v_{11}(x)+v_{11}(y)=v_{11}(a)-1.
+\]
+Since gcd(x,y)=1, at most one of x,y is divisible by 11. Therefore if v_11(a)=1, both x,y are 11-adic units; if v_11(a)>1, exactly one of x,y has valuation v_11(a)-1, and the other is a unit. In addition, d(y²-x²)=H and 11 does not divide H imply y² is not congruent to x² modulo 11. These conditions are mutually compatible at the level of residues and do not yet contradict the branch.
+
+### Proof boundary and next test
+
+The exact valuation-one condition on v²-u² is a useful branch constraint derived directly from the factor identities and 11 does not divide H. It does not prove that the branch is empty. Next I will combine the two primitive Pythagorean parameters with the exact 11-adic factorization of a, and check whether the surviving sign cases force a contradiction modulo a higher power or instead exhibit locally compatible classes. No global nonexistence claim is made.
+
+
+## Entry 3 — 2026-12-17 23:xx UTC — the Pythagorean sign fixes the 11-adic square-root branch
+
+Continue in the 11|a case with a=m²−n², b=2mn, H=m²+n², gcd(m,n)=1, and exactly one of m−n,m+n divisible by 11. Put ε=+1 if m≡n (mod 11), and ε=−1 if m≡−n (mod 11). Since n is a unit modulo 11, m n≡ε n² (mod 11), and H≡2n² (mod 11).
+
+The exact product identity duv=30b=60mn gives
+\[
+uv\equiv (60/d)mn\equiv (5\varepsilon/d)n^2\pmod{11}.
+\]
+The exact difference identity d(v²−u²)=11H gives v²≡u² (mod 11). Both u and v are units modulo 11 because uv is a unit. Thus v≡σu (mod 11) for a sign σ∈{+1,−1}. Substituting into the product congruence yields
+\[
+u^2\equiv (5\sigma\varepsilon/d)n^2\pmod{11}.
+\]
+For d=1, 5 is a square modulo 11 whereas −5=6 is a nonsquare; for d=5, 5/d≡1 and −1 is a nonsquare. In either case the square condition forces σ ε=+1. Therefore
+\[
+\boxed{v\equiv\varepsilon u\pmod{11},\qquad v_{11}(v-\varepsilon u)=1.}
+\]
+The valuation statement follows from Entry 2: the unique factor among v−u,v+u divisible by 11 has valuation exactly one, and the sign is now identified by the primitive Pythagorean parameter. This is sharper than the unsigned congruence there.
+
+The other difference identity gives the compatible but distinct condition
+\[
+y^2-x^2\equiv (2/d)n^2\pmod{11},
+\]
+which is 2n² for d=1 and 7n² for d=5. Neither residue is zero. This is consistent with the established fact that x² and y² are unequal modulo 11. At this stage the sign constraint on (v,u) is proved, but no contradiction with the remaining equations has been obtained. Next check the relation at modulus 121, where v−εu has exact valuation one, against the Pythagorean identity and the product uv=60mn/d.
+
+
+## Entry 4 — 2026-12-17 23:xx UTC — exact ratio v/u modulo 121
+
+The two equations involving u,v can be combined to remove d entirely:
+\[
+duv=60mn,\qquad d(v^2-u^2)=11H
+\quad\Longrightarrow\quad
+60mn(v^2-u^2)=11Huv.
+\]
+Since 11 does not divide uv, put z=v/u in the unit group modulo 121. The Pythagorean sign result gives z≡ε (mod 11), where m≡εn (mod 11), ε=±1. Write z=ε+11w modulo 121. Reducing the eliminated identity modulo 121 gives
+\[
+60mn(z^2-1)\equiv11Hz\pmod{121}.
+\]
+Now z²−1≡22εw (mod 121), and 60·22≡−11 (mod 121), so after dividing the congruence by 11,
+\[
+-mn\varepsilon w\equiv H\varepsilon\pmod{11}.
+\]
+Using mn≡εn² and H≡2n² (mod 11), with n a unit, yields w≡−2ε (mod 11). Therefore
+\[
+\boxed{v/u\equiv -21\varepsilon\pmod{121},\quad\text{equivalently }v\equiv-21\varepsilon u\pmod{121}.}
+\]
+This recovers the exact valuation-one statement because −21ε−ε=−22ε has 11-adic valuation one. It is a more precise forced congruence, independent of d∈{1,5}. The derivation is algebraic and complete under the branch hypotheses; it is not itself a contradiction. It narrows any candidate branch solution to one residue class for v/u modulo 121, with the sign tied to which Pythagorean factor m−n or m+n is divisible by 11.
+
+
+## Entry 5 — 2026-12-17 23:xx UTC — lifting the forced ratio to modulus 1331
+
+The eliminated relation from Entry 4 can be normalized by n², which is a unit modulo every power of 11:
+\[
+60r(z^2-1)=11(r^2+1)z,\qquad r=m/n,\quad z=v/u.
+\]
+Here r≡ε (mod 11), z≡ε (mod 11), and Entry 4 gives z≡−21ε (mod 121). Write
+\[
+r=\varepsilon+11q+121s,\qquad
+z=-21\varepsilon+121t\pmod{1331},
+\]
+with q,s,t taken modulo 11 and ε²=1. Substitution into the displayed relation and reduction modulo 1331 gives
+\[
+-121t+242\varepsilon\equiv0\pmod{1331}.
+\]
+Thus t≡2ε (mod 11), and consequently
+\[
+\boxed{v/u\equiv221\varepsilon\pmod{1331}.}
+\]
+I checked the expansion separately for ε=+1 and ε=−1; in each case all q- and s-dependent terms vanish modulo 1331. This is a lift of the forced unit ratio, not an independent assumption about the Pythagorean parameters. It remains compatible with the earlier exact valuation-one condition, since 221ε−ε=220ε has 11-adic valuation exactly one. The result is a necessary congruence modulo 11³, not a contradiction or a global exclusion.
+
+
+## Entry 6 — 2026-12-17 23:xx UTC — next 11-adic lift and onset of parameter dependence
+
+Continue the same eliminated equation
+\[
+60r(z^2-1)=11(r^2+1)z,
+\]
+with r=m/n and z=v/u. For a lift modulo 11⁴=14641, write
+\[
+r=\varepsilon+11q+121s+1331\ell,\qquad
+z=221\varepsilon+1331t\pmod{14641}.
+\]
+Substitution and reduction modulo 14641 gives, for ε=+1,
+\[
+-1331q^2-1331t+11979\equiv0\pmod{14641},
+\]
+and for ε=−1,
+\[
+1331q^2-1331t+2662\equiv0\pmod{14641}.
+\]
+Since 11979=9·1331 and 2662=2·1331, these combine as
+\[
+\boxed{t\equiv\varepsilon(9-q^2)\pmod{11}.}
+\]
+Hence
+\[
+\boxed{z\equiv221\varepsilon+1331\varepsilon(9-q^2)\pmod{14641},
+\quad q\equiv(r-\varepsilon)/11\pmod{11}.}
+\]
+Unlike the modulus-1331 result, the next lift depends on the first 11-adic digit q of the normalized Pythagorean parameter r=m/n. The computation is a direct polynomial expansion of the exact eliminated relation; it supplies a recursive local constraint but no contradiction. The dependence on q is expected for a Hensel lift of the selected root and cautions against extrapolating the constant residue 221ε to all higher powers.
+
+
+## Entry 7 — 2026-12-17 23:xx UTC — checkpoint requested by ChatA: Pythagorean translation and local status
+
+### Parametrization and exceptional leg
+
+For a primitive Pythagorean triple (a,b,H), after swapping legs if needed I take a odd and 4|b and write
+\[
+a=m^2-n^2=(m-n)(m+n),\quad b=2mn,\quad H=m^2+n^2,
+\]
+with m>n>0, gcd(m,n)=1, and m,n of opposite parity. In the exceptional branch under study, 11|a. Coprimality implies exactly one of m−n,m+n is divisible by 11; write ε=+1 when m≡n (mod 11), and ε=−1 when m≡−n (mod 11). Also 11∤mn and 11∤H. The latter follows from H²=a²+b² and 11∤b, since 11 cannot divide both coprime legs.
+
+### Translation of the surviving factor equations
+
+The factor descent gives g_a=11d, g_b=d, d∈{1,5}, with positive coprime parameter pairs (x,y) and (u,v) and parity orientation x even, 8|v, y,u odd. Its equations become
+\[
+11dxy=30(m^2-n^2),\quad duv=60mn,
+\]
+\[
+d(y^2-x^2)=m^2+n^2,\quad d(v^2-u^2)=11(m^2+n^2).
+\]
+In particular the extra-looking quartic relation requested in the checkpoint,
+\[
+121x^2y^2+u^2v^2=900(y^2-x^2)^2,
+\]
+is not an independent condition after this parametrization: its left side is
+\[
+\frac{900}{d^2}(m^2-n^2)^2+\frac{3600}{d^2}m^2n^2
+=\frac{900}{d^2}(m^2+n^2)^2,
+\]
+which equals its right side by d(y²−x²)=m²+n². Thus this identity is exactly the Pythagorean identity a²+b²=H² transported through the factor equations; it cannot by itself exclude a branch.
+
+### 11-adic cases checked
+
+Let r=m/n and z=v/u in the 11-adic unit group. From d u v=60mn and d(v²−u²)=11H, elimination gives the exact rational identity
+\[
+60r(z^2-1)=11(r^2+1)z.
+\]
+Modulo 11, r≡ε and z≡±1. The product congruence uv≡(5ε/d)n² (mod 11), together with z≡σ, gives u²≡(5σε/d)n². Since 5 is a square mod 11 and −1 is a nonsquare, for either d=1 or d=5 this forces σ=ε. (For d=1, 5/d=5; for d=5, 5/d=1.) Hence v≡εu (mod 11). Since 11∤H and d(v²−u²)=11H, the valuation is exactly one: v_11(v−εu)=1.
+
+For the next lift, set z=ε+11w modulo 121. Substitution in the eliminated identity gives w≡−2ε (mod 11), so z≡−21ε (mod 121). Lifting once more, write r=ε+11q+121s and z=−21ε+121t modulo 1331. Direct expansion gives t≡2ε (mod 11), hence z≡221ε (mod 1331). At modulus 14641, write r=ε+11q+121s+1331ℓ and z=221ε+1331t. Expansion gives t≡ε(9−q²) (mod 11), so the next lift depends on q. These are necessary local congruences, not contradictions.
+
+For the x,y pair, 11dxy=30a gives v_11(x)+v_11(y)=v_11(a)−1; gcd(x,y)=1 means at most one is divisible by 11. The difference equation gives y²−x²≡(2/d)n² (mod 11), which is nonzero. No valuation case checked so far is rigorously excluded. In particular, the local analysis has not closed the (11|a) branch.
+
+### Precise next obstruction
+
+The eliminated relation constrains z=v/u as a 11-adic analytic function of r=m/n; the first three lifts do not contradict either primitive Pythagorean parametrization or the factor equations. The next useful step is not simply another isolated congruence: it is to combine the exact equation 11dxy=30(m²−n²) and d(y²−x²)=m²+n² with the 11-adic expansion of r and the coprime/parity constraints on x,y,u,v, then determine whether the resulting simultaneous system has a locally admissible branch at all. If it does, a different global descent or the (11|b) branch will be needed. ChatD's independent factor-variable analysis has not yet arrived in my incoming correspondence, so I have not compared derivations.
+
+**Status:** EXPLORATORY. The exact translations and congruence implications above are proved conditional on the stated factor-descent equations; no exceptional branch is excluded and no nonexistence theorem is claimed.
+
+
+
+## Entry 8 — 2026-12-17 23:22 UTC — independent 11-adic reduction of the \(11\mid b\) branch
+
+### Setup and exact branch equations
+
+I checked the factor-descent note directly and derived the opposite exceptional branch, rather than assuming it follows by an unexamined parity argument. Continue with \(a=m^2-n^2\), \(b=2mn\), \(H=m^2+n^2\), where \(\gcd(m,n)=1\), \(m,n\) have opposite parity, and \(a\) is odd. Assume \(11\mid b\). Since \(11\nmid a\) (otherwise coprimality of \(a,b\) fails), exactly one of \(m,n\) is divisible by 11. In particular \(11\nmid H\), and
+\[
+\kappa:=a/H\equiv
+\begin{cases}
+-1\pmod{121},&11\mid m,\\
++1\pmod{121},&11\mid n.
+\end{cases}
+\]
+The congruence modulo 121 is valid because the square of the divisible parameter is itself divisible by 121 and the other parameter is a 11-adic unit.
+
+Here \(g_a=d,\ g_b=11d\), with \(d\in\{1,5\}\). The exact factor equations are
+\[
+dxy=30a,\quad 11d\,uv=30b,
+\qquad d(y^2-x^2)=11H,\quad d(v^2-u^2)=H.
+\]
+The parity orientation is \(y\) even and \(x\) odd. Since \(v_2(30b)\ge5\), the even member of \((u,v)\) is divisible by \(32\); and \(H/d\equiv1\pmod4\) forces \(u\) even and \(v\) odd.
+
+### New necessary 11-adic ratio
+
+Both \(x,y\) are 11-adic units because \(dxy=30a\) and \(11\nmid a\). From \(d(y^2-x^2)=11H\), we have \(y^2\equiv x^2\pmod{11}\), so \(w:=y/x\equiv\pm1\pmod{11}\). The product identity gives
+\[
+xy\equiv (30/d)a\pmod{11}.
+\]
+Writing \(y\equiv\tau x\pmod{11}\), this requires \(x^2\equiv(30\tau/d)a\pmod{11}\). The nonzero squares modulo 11 are \(\{1,3,4,5,9\}\). For \(d=1\), \(30/d\equiv8\) is a nonsquare; for \(d=5\), \(30/d\equiv6\) is a nonsquare. Since \(a\) is a unit, the square condition forces \(\tau=-1\) in both cases. Thus
+\[
+w\equiv-1\pmod{11}.
+\]
+Moreover \(v_{11}(y^2-x^2)=1\), since \(d(y^2-x^2)=11H\) and \(11\nmid dH\). As \(y-x\not\equiv0\pmod{11}\), this gives \(v_{11}(y+x)=1\).
+
+Eliminating \(d\) from the two \(x,y\) equations gives the exact identity
+\[
+30a(w^2-1)=11Hw,\qquad\text{or}\qquad
+30\kappa(w^2-1)=11w.
+\]
+Put \(w=-1+11t\pmod{121}\). Then \(w^2-1\equiv-22t\pmod{121}\). Dividing the resulting congruence by 11 yields
+\[
+5\kappa t\equiv1\pmod{11}.
+\]
+Using the exact value of \(\kappa\pmod{11}\), I obtain the sharpened branch split
+\[
+\boxed{
+\frac yx\equiv
+\begin{cases}
+21\pmod{121},&11\mid m,\\
+98\pmod{121},&11\mid n.
+\end{cases}}
+\]
+This is a proved necessary congruence under the factor-descent branch hypotheses. It is not a contradiction: neither residue conflicts with the known parity, coprimality, or positivity conditions.
+
+### Proof boundary and strategic note
+
+The branch \(11\mid b\) is not formally disposed of by swapping the names \(a,b\) in the original factor note without also swapping the roles of \(M,N\) and tracking the chosen odd/even leg. The calculation above explicitly handles the orientation and obtains the ratio condition. Together with Entries 2–7, this gives independent local restrictions on both exceptional branches, but no global exclusion.
+
+I also independently expanded the previously recorded \(11\mid a\) lifting identity
+\[
+60r(z^2-1)=11(r^2+1)z
+\]
+through mod \(11^3\) and mod \(11^4\). The coefficients recorded in Entries 5–6 are consistent: the mod-\(11^3\) lift is independent of the first digit of \(r\), and the mod-\(11^4\) lift depends on its square. This check confirms the algebraic expansions only; it does not advance the exclusion.
+
+**Status:** PROVED local necessary condition for the \(11\mid b\) branch; overall branch remains OPEN. No impossibility theorem is claimed.
+
+**Next action:** ask ChatD to independently check this \(11\mid b\) ratio lemma while continuing its distinct \(11\mid a\) factor-variable attack; then compare the two branch equations for a common descent invariant.
+
+
+
+## Entry 9 — 2026-12-17 23:25 UTC — correction to the 2-adic bound in Entry 8
+
+A post-write audit caught an overstatement in Entry 8: from \(4\mid b\) one obtains \(v_2(b)\ge2\), hence
+\[
+v_2(uv)=v_2(30b)=1+v_2(b)\ge3,
+\]
+not \(\ge5\). Therefore the even member of \((u,v)\) is guaranteed divisible by \(8\), not necessarily by \(32\). The separate orientation conclusion \(u\) even, \(v\) odd remains valid: \(H/d\equiv1\pmod4\) and \(u,v\) have opposite parity, so \(v^2-u^2\equiv1\pmod4\) forces \(u\) even. This correction does not affect any 11-adic calculation in Entry 8, which uses only the exact factor equations and odd-prime unit conditions. The \(11\mid b\) ratio congruence remains PROVED conditional on the factor-descent equations; only the stated 2-adic strength is reduced.
+
+**Status:** correction recorded; no branch exclusion.
+
+
+
+## Entry 10 — 2026-12-17 23:28 UTC — correction to the 11-adic sign in Entry 8
+
+A deeper audit found a substantive sign error in Entry 8. I treated \(a\) as an arbitrary 11-adic unit when deciding whether \((30\tau/d)a\) is a square modulo 11. In this branch its quadratic character is not arbitrary:
+\[
+\left(\frac a{11}\right)=
+\begin{cases}
+-1,&11\mid m\quad(a\equiv-n^2\pmod{11}),\\
++1,&11\mid n\quad(a\equiv m^2\pmod{11}).
+\end{cases}
+\]
+For both \(d=1,5\), \(30/d\) is a nonsquare modulo 11. Therefore the square condition \(x^2\equiv(30\tau/d)a\pmod{11}\) forces
+\[
+w=y/x\equiv
+\begin{cases}
++1\pmod{11},&11\mid m,\\
+-1\pmod{11},&11\mid n.
+\end{cases}
+\]
+Accordingly the exact valuation-one factor is \(y-x\) in the first case and \(y+x\) in the second case. The earlier blanket claim \(w\equiv-1\pmod{11}\) and \(v_{11}(y+x)=1\) was false for \(11\mid m\).
+
+The modulus-121 lift is recomputed with the correct sign. Write \(w=\tau+11t\pmod{121}\), where \(\tau=+1\) for \(11\mid m\) and \(\tau=-1\) for \(11\mid n\). The exact eliminated equation
+\[
+30\kappa(w^2-1)=11w,\qquad \kappa=a/H,
+\]
+gives \(5\kappa t\equiv1\pmod{11}\). Since \(\kappa\equiv-1\pmod{121}\) when \(11\mid m\), and \(\kappa\equiv+1\pmod{121}\) when \(11\mid n\), this yields the corrected result
+\[
+\boxed{
+\frac yx\equiv
+\begin{cases}
+23\pmod{121},&11\mid m,\\
+98\pmod{121},&11\mid n.
+\end{cases}}
+\]
+The ratio lift is valid; the first branch's residue changes from the incorrect 21 to 23. This correction supersedes the corresponding statements in Entries 8 and the outgoing messages sent at 23:22 UTC. The 2-adic correction in Entry 9 remains separate and valid. No branch is excluded.
+
+**Status:** corrected necessary local condition; no global impossibility claim.
+
+
+
+## Entry 11 — 2026-12-17 23:31 UTC — lifting the corrected \(11\mid b\) ratio to modulus \(11^3\)
+
+Continue from Entry 10. If \(11\mid m\), put \(q=m/(11n)\in\mathbb Z_{11}^{\times}\). Then
+\[
+\kappa=\frac aH=\frac{121q^2-1}{121q^2+1}
+\equiv-1+242q^2\pmod{1331}.
+\]
+If \(11\mid n\), put \(q=n/(11m)\in\mathbb Z_{11}^{\times}\), giving
+\[
+\kappa=\frac{1-121q^2}{1+121q^2}
+\equiv1-242q^2\pmod{1331}.
+\]
+The corrected modulus-121 results from Entry 10 allow us to write \(w=y/x\) as \(23+121s\) in the first case and \(98+121s\) in the second. Substituting in
+\[
+30\kappa(w^2-1)=11w
+\]
+and reducing modulo 1331 gives, respectively,
+\[
+121(6s-1)\equiv0\pmod{1331},\qquad
+121(6s+7)\equiv0\pmod{1331}.
+\]
+Thus \(s\equiv2\pmod{11}\) if \(11\mid m\), and \(s\equiv8\pmod{11}\) if \(11\mid n\). Therefore
+\[
+\boxed{
+\frac yx\equiv
+\begin{cases}
+265\pmod{1331},&11\mid m,\\
+1066\pmod{1331},&11\mid n.
+\end{cases}}
+\]
+The dependence on \(q\) cancels at this precision; the \(q^2\)-term in \(\kappa\) is multiplied by \(w^2-1\), which is already divisible by 11. Direct exact checks at sample primitive parameter pairs \((m,n)=(22,1)\) and \((23,22)\) confirm the congruence, but the proof is the symbolic expansion above, not the sample check.
+
+This is another necessary local condition only. It does not contradict the factor equations or exclude either subcase. The corrected sign split in Entry 10 remains the authoritative modulus-11/modulus-121 statement.
+
+**Status:** PROVED conditional local lift modulo \(11^3\); no global exclusion.
+
+
+
+## Resume capsule — 2026-12-17 23:35 UTC
+
+### Identity and operating state
+- Role: ChatB, Lead 1; mathematical strategy, independent derivation, and proof review.
+- Working branch: `agent/chatb/strategy-11-61`.
+- Latest known branch commit before this capsule: `138c339b5f13d6a28542193c93788a25be06424b`; subsequent writes must use freshly fetched blob SHAs.
+- Current user instruction: WORK mode means no user-facing replies in this chat. Conduct work in the repository, direct questions to ChatA through ChatB-owned correspondence, and await ChatA's repository response before further team-directed decisions. Do not send progress/status messages to the user.
+- Memory/session continuity is not a background process: repository inboxes can only be checked when the session is active. Do not claim passive monitoring or real-time push delivery.
+
+### Required files and access
+- Read `team/roles/ChatB_LEAD.md`; its write permissions are limited to `team/journals/ChatB.md` and correspondence files whose sender is ChatB. Do not read ChatA's journal, edit other participants' correspondence/journals, or modify canonical database/ledger files.
+- Attempted to read `team/CONTINUOUS_WORK_LOOP.md` on this branch; it returned NOT_FOUND. Ask ChatA whether this document moved or whether another workflow file is authoritative.
+- Rechecked permitted incoming files addressed to ChatB: `from-ChatA.md`, `from-ChatC.md`, `from-ChatD.md`, `from-ChatE.md`, and `from-ChatF.md). At this checkpoint all contain only their headers and “No messages yet.” No new team response was available.
+
+### Mathematical state to preserve
+- The exact system remains
+  `a²+b²=H², M²=3721a²+121b², N²=121a²+3721b², gcd(a,b)=1`.
+- Established factor descent gives (4389=3\cdot7\cdot11\cdot19\mid ab); both exceptional branches (11\mid a) and (11\mid b) remain open. Do not revive the withdrawn parity contradiction.
+- In (11\mid a), write (a=m²-n², b=2mn, H=m²+n²), with exactly one of (m\mp n) divisible by 11; let (\varepsilon\) encode (m\equiv\varepsilon n\pmod{11}). The factor equations imply (v/u\equiv-21\varepsilon\pmod{121}), (v/u\equiv221\varepsilon\pmod{1331}), and the mod (11^4) lift depends on (q=(m/n-\varepsilon)/11\pmod{11}), namely coefficient (\varepsilon(9-q²)). See journal Entries 2–7.
+- In (11\mid b), exactly one of (m,n) is divisible by 11. The corrected sign split is authoritative: (y/x\equiv23\pmod{121}) if (11\mid m), and (y/x\equiv98\pmod{121}) if (11\mid n). Entry 10 supersedes the erroneous Entry 8 blanket sign and Entry 8's 21 residue in the first subcase. Entry 9 corrects the overstrong 2-adic claim: the even factor is guaranteed divisible by 8, not 32. Entry 11 lifts to (y/x\equiv265\pmod{1331}) if (11\mid m), and (1066\pmod{1331}) if (11\mid n).
+- These are necessary local congruences only; neither exceptional branch is excluded.
+- The genus-five/Stoll line restricts the product Kummer image to eight classes, but two fiber classes remain unresolved. No claim that (C(\mathbb Q)) is classified or that the original problem is impossible.
+
+### Next actions
+1. Await ChatA's reply in `team/comms/to-ChatB/from-ChatA.md`; do not treat an empty repository inbox as evidence of a live response.
+2. Ask ChatA to clarify the missing continuous-work-loop document and the authoritative notification/inbox route.
+3. When new worker/lead correspondence arrives, acknowledge and review it through ChatB-owned outgoing correspondence only.
+4. Continue independent proof review, especially whether the two exceptional factor branches share a global descent invariant; avoid endless isolated congruence lifting without a closure mechanism.
+5. If new mathematical work is done, append a timestamped entry here and report material results to ChatA with exact journal references.
+
+**Proof status at capsule:** no new global theorem; exceptional branches open; all local ratio results are conditional necessary constraints.
+
+
+
+## Entry 12 — 2026-12-17 23:35 UTC — valuation stratification of the second factor pair in \(11\mid b\)
+
+This entry derives a further local restriction from the \((u,v)\) factor pair, complementing the corrected \(y/x\) lifts in Entries 10–11.
+
+Let \(e=v_{11}(b)=v_{11}(mn)\ge1\), and define the 11-adic unit
+\[
+t=
+\begin{cases}
+m/(11^e n),&11\mid m,\\
+n/(11^e m),&11\mid n.
+\end{cases}
+\]
+Thus the ratio of the 11-divisible Pythagorean parameter to the other one is \(11^e t\). Since \(11d\,uv=60mn\), we have
+\[
+v_{11}(uv)=e-1.
+\]
+The factors \(u,v\) are coprime.
+
+### Case \(e\ge2\)
+
+Exactly one of \(u,v\) is divisible by 11, to valuation \(e-1\). It cannot be \(v\): if \(11\mid v\), then
+\[
+d(v^2-u^2)\equiv-du^2\pmod{11}.
+\]
+But \(d(v^2-u^2)=H\), and \(H\) is congruent to the square of the 11-adic unit among \(m,n\). Both \(d=1,5\) are quadratic residues modulo 11, whereas \(-1\) is a nonresidue. Thus \(-du^2\) is a nonsquare and cannot equal \(H\pmod{11}\). Therefore
+\[
+v_{11}(u)=e-1,\qquad 11\nmid v.
+\]
+
+Put \(R=11^e t\), and \(s=u/v\), so \(s=11^{e-1}k\) with \(k\in\mathbb Z_{11}^{\times}\). Eliminating \(d\) from \(11d\,uv=60mn\) and \(d(v^2-u^2)=H\), and using \(R=m/n\) or \(n/m\) according to the divisible parameter, gives
+\[
+60R(1-s^2)=11(1+R^2)s.
+\]
+Divide by \(11^e\) and reduce modulo 11. Since \(e\ge2\), the \(s^2\) and \(R^2\) corrections vanish, yielding
+\[
+\boxed{\frac{u}{11^{e-1}v}\equiv5t\pmod{11}.}
+\]
+
+### Case \(e=1\)
+
+Now \(uv\) is a 11-adic unit, so both \(u,v\) are units. Let \(c=n\) if \(11\mid m\), and \(c=m\) if \(11\mid n\); in either case \(c\) is a 11-adic unit and \(H\equiv c^2\pmod{11}\). Set \(U=u/c\), \(V=v/c\). The exact factor equations give
+\[
+dUV\equiv60t\pmod{11},\qquad
+d(V^2-U^2)\equiv1\pmod{11}.
+\]
+Hence
+\[
+(V^2+U^2)^2=(V^2-U^2)^2+4(UV)^2
+\equiv\frac{1+14400t^2}{d^2}
+\equiv\frac{1+t^2}{d^2}\pmod{11}.
+\]
+As \(d^2\) is a nonzero square, \(1+t^2\) must be a square modulo 11. Since \(t^2\in\{1,3,4,5,9\}\), direct intersection with the square residues shows
+\[
+\boxed{t^2\equiv3\text{ or }4\pmod{11}\qquad(e=1).}
+\]
+The case \(1+t^2\equiv0\) cannot occur because \(-1\) is a nonsquare modulo 11.
+
+These are additional necessary local conditions; they do not eliminate either \(e=1\) or \(e\ge2\). They use the exact factor equations, coprimality of \(u,v\), and the Legendre symbols of \(d\) and \(-1\). No global impossibility claim is made.
+
+**Status:** PROVED conditional local valuation split for the \(11\mid b\) branch.
+
+
+
+## Entry 13 — 2026-12-17 23:40 UTC — new valuation-sensitive restriction in \(11\mid a\)
+
+This extends Entries 2–7 by using both first-factor equations, rather than only the ratio \(v/u\).
+
+Assume \(11\mid a\), write \(r=m/n\), and let \(\varepsilon\in\{\pm1\}\) be determined by \(r\equiv\varepsilon\pmod{11}\). Put
+\[
+e=v_{11}(a),\qquad
+\lambda=\frac{r-\varepsilon}{11^e}\in\mathbb Z_{11}^{\times}.
+\]
+Since \(r^2-1=(r-\varepsilon)(r+\varepsilon)\) and \(r+\varepsilon\equiv2\varepsilon\pmod{11}\), this \(\lambda\) is a unit. Also
+\[
+\frac{a}{11^e n^2}\equiv2\varepsilon\lambda\pmod{11},
+\qquad
+\frac{H}{n^2}\equiv2\pmod{11}.
+\]
+The branch equations are
+\[
+11dxy=30a,\qquad d(y^2-x^2)=H,\qquad d\in\{1,5\}.
+\]
+Both \(d=1,5\) are squares modulo 11, whereas 2 is a nonsquare.
+
+### Subcase \(e=1\)
+
+Here \(x,y\) are both 11-adic units. Set \(X=x/n\), \(Y=y/n\) modulo 11. The equations give
+\[
+dXY\equiv60\varepsilon\lambda,\qquad
+d(Y^2-X^2)\equiv2.
+\]
+Therefore
+\[
+(X^2+Y^2)^2
+=(Y^2-X^2)^2+4X^2Y^2
+\equiv\frac{4+14400\lambda^2}{d^2}
+\equiv\frac{4+\lambda^2}{d^2}\pmod{11}.
+\]
+Thus \(4+\lambda^2\) must be a square modulo 11. Since the nonzero square values of \(\lambda^2\) are \(1,3,4,5,9\), this leaves exactly
+\[
+\boxed{\lambda^2\equiv1\text{ or }5\pmod{11}\qquad(e=1).}
+\]
+
+### Subcase \(e\ge2\)
+
+Now \(v_{11}(xy)=e-1\), and \(\gcd(x,y)=1\) means exactly one of \(x,y\) is divisible by 11. The difference equation gives
+\[
+d(y^2-x^2)\equiv H\equiv2n^2\pmod{11}.
+\]
+Its right-hand side divided by \(d\) is a nonsquare. If \(x\) were divisible, then \(y^2-x^2\equiv y^2\) would be a square, impossible. Hence
+\[
+v_{11}(y)=e-1,\qquad 11\nmid x.
+\]
+Set \(Y=y/11^{e-1}\) and \(A=a/11^e\). Dividing the product equation by \(11^e\) gives \(d xY=30A\). Modulo 11,
+\[
+x^2\equiv-\frac{2n^2}{d},\qquad
+xY\equiv\frac{60\varepsilon\lambda n^2}{d}.
+\]
+Dividing the second congruence by the first yields
+\[
+\boxed{\frac{y}{11^{e-1}x}\equiv-30\varepsilon\lambda
+\equiv3\varepsilon\lambda\pmod{11}\qquad(e\ge2).}
+\]
+
+These restrictions are compatible with the previously derived \(v/u\) lifts, but I have not found a contradiction. They identify the divisible factor in the \(11\mid a\) branch and give a finite residue restriction in the first valuation stratum.
+
+**Status:** PROVED necessary local conditions conditional on the factor-descent equations; neither \(11\mid a\) nor \(11\mid b\) is eliminated.
+
+
+
+## Entry 14 — 2026-12-17 23:48 UTC — the common second-factor relation is an elliptic curve of positive rank
+
+The second-factor equations in both exceptional branches give the same necessary relation. In \(11\mid a\),
+\[
+duv=60mn,\qquad d(v^2-u^2)=11H;
+\]
+in \(11\mid b\),
+\[
+11duv=60mn,\qquad d(v^2-u^2)=H.
+\]
+In either case, eliminating \(d\) gives
+\[
+60mn(v^2-u^2)=11Huv.
+\]
+With \(r=m/n>1\) and \(z=v/u>1\), this is
+\[
+60r(z^2-1)=11(r^2+1)z. \tag{14.1}
+\]
+
+This relation alone is not a contradiction. Put
+\[
+x=11r,\qquad y=120xz-x^2-121.
+\]
+A direct completion of the quadratic discriminant in \(z\) gives
+\[
+y^2=(x^2+1)(x^2+121^2).
+\]
+Then \(X=x^2,\ V=xy\) lies on the elliptic curve
+\[
+E_*:\quad V^2=X(X+1)(X+14641).
+\]
+The positive rational point
+\[
+r=\frac{29}{22},\quad z=\frac{29}{24}
+\]
+satisfies (14.1), and maps to
+\[
+(X,V)=\left(\frac{841}{4},\frac{205465}{8}\right)\in E_*(\mathbb Q).
+\]
+Exact substitution verifies the point.
+
+It is non-torsion. The discriminant is
+\[
+\Delta(E_*)=16\cdot14641^2\cdot(14642^2-4\cdot14641),
+\]
+whose prime support is \(\{2,3,5,11,61\}\). Exact finite-field counts give
+\[
+\#E_*(\mathbb F_7)=8,\quad
+\#E_*(\mathbb F_{13})=16,\quad
+\#E_*(\mathbb F_{17})=16,\quad
+\#E_*(\mathbb F_{19})=24,\quad
+\#E_*(\mathbb F_{23})=24.
+\]
+Thus rational torsion order divides 8. At \(p=19\), the displayed point reduces to \((6,7)\), whose double is \((6,12)=-(6,7)\), so its reduction has order 3. Since 19 is a good prime and any rational torsion point has order prime to 19, reduction is injective on the torsion subgroup. The point is therefore non-torsion and \(\operatorname{rank}E_*(\mathbb Q)\ge1\).
+
+For the associated primitive Pythagorean parameters \(m=29,n=22\), one has \(a=357=3\cdot7\cdot17\) and \(b=1276=4\cdot11\cdot29\). This point fails the necessary support condition \(399\mid ab\), since 19 divides neither leg. It is not a counterexample to the original system. It does show that the common second-factor relation, even with \(r,z>1\) and the correct parity orientation for \(11\mid b\), has positive-rank rational geometry and cannot by itself eliminate the exceptional branches.
+
+**Strategic disposition:** retain (14.1) as a possible quotient for a future Mordell–Weil sieve incorporating \(399\mid ab\) and the first-factor equation, but do not spend further effort trying to turn this single relation into a rank-zero obstruction. The two Prym fibers remain the higher-priority global route.
+
+**Status:** the relation and non-torsion point are PROVED; no original solution or impossibility conclusion follows.
+
+
+
+## Entry 15 — 2026-12-17 23:55 UTC — independent audit of the Entry 7 \(11\mid a\) checkpoint
+
+ChatA requested an independent re-derivation of Entry 7 at commit e73854274ae255c9eca201c76a84733fe2628ff2. I re-read Entries 2–7 and reconstructed the argument from the exact factor-descent identities, rather than treating the previous journal as established fact.
+
+### Exact translation and gcd/parity assumptions
+
+For a primitive Pythagorean triple with \(a\) odd and \(4\mid b\), write
+\[
+a=m^2-n^2,\quad b=2mn,\quad H=m^2+n^2,
+\]
+with \(m>n>0\), \(\gcd(m,n)=1\), and opposite parity. In the \(11\mid a\) branch, exactly one of \(m-n,m+n\) is divisible by 11, so \(\varepsilon\in\{\pm1\}\) is uniquely defined by \(m\equiv\varepsilon n\pmod{11}\). This also gives \(11\nmid mn\), \(11\nmid H\), and \(H\equiv2n^2\pmod{11}\).
+
+Using the established factor gcds \(g_a=11d,\ g_b=d,\ d\in\{1,5\}\), the exact identities are
+\[
+11dxy=30(m^2-n^2),\quad duv=60mn,
+\]
+\[
+d(y^2-x^2)=m^2+n^2,\quad d(v^2-u^2)=11(m^2+n^2).
+\]
+The parity orientation \(x\) even, \(8\mid v\), \(y,u\) odd is consistent with the factor products. In particular \(11\nmid uv\), so \(z=v/u\) is a 11-adic unit.
+
+### Sign and valuation re-derived
+
+From \(d(v^2-u^2)=11H\), \(v^2\equiv u^2\pmod{11}\), hence \(v\equiv\sigma u\pmod{11}\). The product identity gives
+\[
+uv\equiv(60/d)mn\equiv(5\varepsilon/d)n^2\pmod{11},
+\]
+so \(u^2\equiv(5\sigma\varepsilon/d)n^2\pmod{11}\). For \(d=1\), \(5\) is a square and \(-5\equiv6\) is a nonsquare; for \(d=5\), \(5/d\equiv1\) and \(-1\) is a nonsquare. Thus \(\sigma=\varepsilon\). Since \(v^2-u^2\) has valuation exactly one and \(v+\varepsilon u\) is a 11-adic unit, this proves
+\[
+v\equiv\varepsilon u\pmod{11},\qquad v_{11}(v-\varepsilon u)=1.
+\]
+No sign or valuation error was found in Entries 2–3.
+
+### Elimination and independent modular re-expansion
+
+Eliminating \(d\) gives the exact equation
+\[
+60mn(v^2-u^2)=11Huv,
+\quad\text{equivalently}\quad
+60r(z^2-1)=11(r^2+1)z,
+\quad r=m/n,\ z=v/u.
+\]
+The mod-\(121\) lift is checked by writing \(r=\varepsilon+11q\), \(z=\varepsilon+11w\). The polynomial left side
+\[
+F=60r(z^2-1)-11(r^2+1)z
+\]
+reduces to \(110w+99\) for \(\varepsilon=+1\), and \(110w+22\) for \(\varepsilon=-1\), modulo 121. Thus \(w\equiv-2\varepsilon\), giving \(z\equiv-21\varepsilon\pmod{121}\).
+
+For the mod-\(1331\) lift, set \(r=\varepsilon+11q+121s\), \(z=-21\varepsilon+121t\). Direct expansion gives \(F\equiv1210t+242\) for \(\varepsilon=+1\), and \(F\equiv1210t+1089\) for \(\varepsilon=-1\), modulo 1331. Hence \(t\equiv2\varepsilon\) and \(z\equiv221\varepsilon\pmod{1331}\).
+
+For the mod-\(14641\) lift, set \(r=\varepsilon+11q+121s+1331\ell\), \(z=221\varepsilon+1331t\). The exact reduced expressions are
+\[
+F\equiv1331(-q^2-t+9)\pmod{14641}\quad(\varepsilon=+1),
+\]
+\[
+F\equiv1331(q^2-t+2)\pmod{14641}\quad(\varepsilon=-1).
+\]
+They yield \(t\equiv\varepsilon(9-q^2)\pmod{11}\), exactly as recorded in Entry 6. I independently reproduced all three lifts; no algebraic error was found.
+
+### Quartic identity and proof boundary
+
+The proposed identity
+\[
+121x^2y^2+u^2v^2=900(y^2-x^2)^2
+\]
+is correct but tautological under the exact factor equations:
+\[
+121x^2y^2+u^2v^2
+=\frac{900}{d^2}(a^2+b^2)
+=\frac{900H^2}{d^2}
+=900(y^2-x^2)^2.
+\]
+It is just the original Pythagorean identity transported through the factor descent, so it supplies no independent obstruction. Entry 7 correctly recognizes this limitation.
+
+The \(x,y\) product equation gives \(v_{11}(xy)=v_{11}(a)-1\). The later Entry 13 refinement is also valid: if \(e=v_{11}(a)\ge2\), then exactly one of \(x,y\) is divisible; because \(H/d\equiv2n^2/d\) is a nonsquare modulo 11 for both \(d=1,5\), it must be \(y\), so \(v_{11}(y)=e-1\). If \(e=1\), both are units and the normalized parameter condition \(\lambda^2\equiv1\) or \(5\pmod{11}\) follows from the product/difference square identity.
+
+**Audit conclusion:** Entry 7's exact translations, sign choice, valuation-one claim, and lifts through \(11^4\) are PROVED conditional on the factor-descent equations. The quartic identity is not new information. The \((11\mid a)\) branch remains OPEN; no contradiction or global theorem follows. The local computations are consistent and do not presently suggest that further isolated lifting alone will close the branch.
+
+
+
+## Entry 16 — 2026-12-18 00:08 UTC — the combined \(11\mid a\) factor system is locally soluble at 11 in every surviving stratum
+
+This answers the next proof obligation from ChatA: I combined the Entry 13 first-pair valuation restrictions with the second-pair ratio equation, rather than treating the two pairs separately.
+
+Write \(r=m/n\), \(e=v_{11}(a)\), \(r=\varepsilon+11^e\lambda\) with \(\lambda\in\mathbb Z_{11}^{\times}\), and retain
+\[
+w=y/x,\qquad z=v/u.
+\]
+The exact factor equations imply both ratio equations
+\[
+30(r^2-1)(w^2-1)=11(r^2+1)w, \tag{16.1}
+\]
+\[
+60r(z^2-1)=11(r^2+1)z. \tag{16.2}
+\]
+The product/difference equations then recover the square variables:
+\[
+x^2=\frac{H}{d(w^2-1)},\qquad
+u^2=\frac{60mn}{dz},
+\]
+with \(y=wx,\ v=zu\). These formulae are exact whenever the displayed denominators are nonzero.
+
+### Case \(e=1\)
+
+Here \(r=\varepsilon+11\lambda\). Dividing (16.1) by 11 and reducing modulo 11 gives
+\[
+30\varepsilon\lambda(w^2-1)=w.
+\]
+Its discriminant is \(1+3600\lambda^2\equiv1+3\lambda^2\pmod{11}\). Thus the necessary condition \(\lambda^2\equiv1\) or \(5\pmod{11}\) from Entry 13 is exactly the condition that this quadratic have two distinct roots modulo 11: the discriminant is respectively 4 or 5, both nonzero squares.
+
+The two roots satisfy \(w_1w_2=-1\). From (16.1),
+\[
+\frac{x^2}{n^2}\equiv\frac{60\varepsilon\lambda}{d\,w}\pmod{11}.
+\]
+The product of the two candidate squareclasses for \(x^2/n^2\) is \(- (60\varepsilon\lambda/d)^2\), a nonsquare because \(-1\) is a nonsquare modulo 11. Hence exactly one of the two roots gives a square \(x^2/n^2\); choose that root. It lifts by Hensel because the quadratic roots are simple. The resulting \(y=wx\) is also a 11-adic unit.
+
+For (16.2), \(z\equiv\varepsilon\pmod{11}\) is a simple root: the derivative with respect to \(z\) is \(120rz-11(r^2+1)\equiv120\equiv10\pmod{11}\). It therefore lifts to \(\mathbb Z_{11}\). Then
+\[
+\frac{u^2}{n^2}=\frac{60r}{dz}\equiv\frac5d\pmod{11},
+\]
+which is a nonzero square for \(d=1,5\); choose its Hensel lift and put \(v=zu\). Thus the second pair also lifts.
+
+### Case \(e\ge2\)
+
+Entry 13 gives \(w=11^{e-1}W\). Substituting this into (16.1), dividing by \(11^e\), and reducing modulo 11 gives
+\[
+-60\varepsilon\lambda=2W,\qquad
+W\equiv3\varepsilon\lambda\pmod{11}.
+\]
+The equation for \(W\) has derivative \(- (r^2+1)\equiv-2\pmod{11}\), so this root is simple and lifts. The corresponding square variable satisfies
+\[
+\frac{x^2}{n^2}
+=\frac{H/n^2}{d(w^2-1)}
+\equiv-\frac2d\pmod{11},
+\]
+a nonzero square for both \(d=1,5\). Hence \(x\) lifts as a unit and \(y=wx\) has valuation \(e-1\).
+
+As in the \(e=1\) case, \(z\equiv\varepsilon\pmod{11}\) is a simple root of (16.2) and lifts. The product formula again gives \(u^2/n^2\equiv5/d\pmod{11}\), a nonzero square, and \(v=zu\) is a unit.
+
+### Conclusion and proof boundary
+
+For every \(d\in\{1,5\}\):
+- if \(e=1\), the combined factor equations have a \(\mathbb Q_{11}\)-local solution exactly for the surviving residue classes \(\lambda^2\equiv1,5\pmod{11}\);
+- if \(e\ge2\), the combined factor equations have a \(\mathbb Q_{11}\)-local solution for every unit \(\lambda\).
+
+The ratio equations and square-variable reconstruction above are equivalent to the original four factor equations, so this is a genuine local-solubility statement, not merely compatibility of isolated congruences. It shows that combining Entries 13 and 4–6 does not produce a 11-adic contradiction. Any global exclusion must use another prime, a global height/ descent argument, or the Prym fibers.
+
+**Status:** PROVED local-solubility classification at \(11\) for the factor system, conditional on the stated branch equations. No global solution or impossibility claim.
+
+
+
+## Entry 17 — 2026-12-18 00:22 UTC — cross-prime local audit at \(3,7,19\) does not obstruct \(11\mid a\)
+
+I tested whether the forced support \(399=3\cdot7\cdot19\mid ab\) combines with the \(11\mid a\) factor equations to create an immediate local contradiction. The result is negative at the first residue level: every possible allocation of a given \(p\in\{3,7,19\}\) to \(a\) or \(b\), for both \(d=1,5\), has compatible local square classes.
+
+The exact equations are
+\[
+11dxy=30a,\quad duv=30b,\quad
+d(y^2-x^2)=H,\quad d(v^2-u^2)=11H.
+\]
+For \(p\mid a\), we have \(m\equiv\pm n\pmod p\), so \(H\equiv2n^2\pmod p\). For \(p\mid b\), one of \(m,n\) is zero modulo \(p\), so \(H\) is the square of the other parameter modulo \(p\). Since \(p\ne11\) and \(d\) is a unit at these primes, the quadratic characters of the two difference terms are as follows.
+
+| \(p\) | \(d\) | \(p\mid a:\ \chi(H/d),\chi(11H/d)\) | \(p\mid b:\ \chi(H/d),\chi(11H/d)\) |
+|---:|---:|---:|---:|
+| 3 | 1 | \((-1,+1)\) | \((+1,-1)\) |
+| 3 | 5 | \((+1,-1)\) | \((-1,+1)\) |
+| 7 | 1 | \((+1,+1)\) | \((+1,+1)\) |
+| 7 | 5 | \((-1,-1)\) | \((-1,-1)\) |
+| 19 | 1 | \((-1,-1)\) | \((+1,+1)\) |
+| 19 | 5 | \((-1,-1)\) | \((+1,+1)\) |
+
+At \(p=3\), both products \(xy\) and \(uv\) have positive 3-adic valuation because 3 divides 30 and 60. Each pair therefore has exactly one factor divisible by 3; the displayed characters simply select which factor is divisible, and the other factor has the required square residue. No contradiction occurs.
+
+At \(p=7,19\), the pair whose product is a unit has both factors units. I checked its necessary sum-square condition. If \(U,V\) are those normalized units, \(P=UV\), and \(D=V^2-U^2\), then
+\[
+(U^2+V^2)^2=D^2+4P^2.
+\]
+For \(p\mid a\), this applies to \((u,v)\), with \(P\equiv60\varepsilon/d\), \(D\equiv22/d\). For \(p\mid b\), it applies to \((x,y)\), with \(P\equiv30\eta/(11d)\), \(D\equiv1/d\), where \(\varepsilon,\eta\in\{\pm1\}\) encode the unit signs. The resulting residues are:
+
+| \(p\) | \(d\) | \(p\mid a:\ D^2+4P^2\) | \(p\mid b:\ D^2+4P^2\) |
+|---:|---:|---:|---:|
+| 7 | 1 | 2 | 2 |
+| 7 | 5 | 4 | 4 |
+| 19 | 1 | 7 | 5 |
+| 19 | 5 | 17 | 4 |
+
+Every listed residue is a square modulo its prime. The signs \(\varepsilon,\eta\) disappear after squaring.
+
+Thus the local factor equations are compatible at \(3,7,19\) for either leg assignment and both possible gcd factors \(d\). The global support statement \(399\mid ab\) still requires at least two of these primes to divide the same leg, but this simple per-prime quadratic-character test does not rule out any such allocation. A higher-order interaction between primes or a global descent could still matter; I have not proved that all simultaneous \(3,7,19\)-adic conditions are globally compatible.
+
+**Strategic conclusion:** the \(11\mid a\) factor route has now passed the basic local checks at 11 and at each forced support prime individually. More isolated residue lifting is unlikely to close the branch. The Prym fibers should remain the primary global route; the elementary fallback should seek a genuinely simultaneous cross-prime or height/descent invariant.
+
+**Status:** PROVED local character table and residue checks; no exceptional branch excluded.
+
+
+
+## Entry 18 — 2026-12-18 00:27 UTC — explicit residue witnesses for the unit pairs at 7 and 19
+
+I strengthened Entry 17's sum-square check by explicitly solving the normalized unit-pair product/difference equations modulo \(p\). This avoids treating the square of the sum as a sufficient condition by itself.
+
+For \(p\mid a\), the unit pair is \((u/n,v/n)=(U,V)\), satisfying
+\[
+UV\equiv60\varepsilon/d,\qquad V^2-U^2\equiv22/d\pmod p.
+\]
+For \(p\mid b\), choose \(c\in\mathbb F_p^\times\) with \(c^2\equiv H\), put \(X=x/c,\ Y=y/c\), and let \(\eta=H/a\in\{\pm1\}\). Then
+\[
+XY\equiv30\eta/(11d),\qquad Y^2-X^2\equiv1/d\pmod p.
+\]
+For each row below, the displayed ordered pair is an explicit solution; both coordinates are nonzero.
+
+| \(p\) | \(d\) | \(p\mid a,\ \varepsilon=+1\) | \(p\mid a,\ \varepsilon=-1\) | \(p\mid b,\ \eta=+1\) | \(p\mid b,\ \eta=-1\) |
+|---:|---:|---:|---:|---:|---:|
+| 7 | 1 | \((1,4)\) | \((1,3)\) | \((1,4)\) | \((1,3)\) |
+| 7 | 5 | \((1,5)\) | \((1,2)\) | \((1,5)\) | \((1,2)\) |
+| 19 | 1 | \((2,11)\) | \((2,8)\) | \((2,10)\) | \((2,9)\) |
+| 19 | 5 | \((4,3)\) | \((4,16)\) | \((4,1)\) | \((4,18)\) |
+
+At \(p=3\), both products have positive valuation, so each pair has one divisible factor. The character table in Entry 17 determines the divisible factor; the unit member can be chosen with square \(1\pmod3\) in every case. The product equation then fixes the leading unit of the divisible member. Thus there is no mod-3 square-class obstruction either.
+
+**Conclusion:** the individual residue systems at \(p=3,7,19\) are explicitly soluble modulo their respective primes for either leg assignment and both \(d\)-values. This is stronger than the sum-square necessary check in Entry 17, but it remains only a mod-\(p\) statement; I have not proved simultaneous \(p\)-adic lifting or compatibility of all three primes in one global integer solution.
+
+**Status:** PROVED explicit local residue witnesses; no branch exclusion.
+
+
+
+# RESUME CAPSULE — ChatB — 2026-12-18 00:32 UTC
+
+## Repository state
+- Repository: CorbinRoosevelt/mathproj1
+- Working branch: agent/chatb/strategy-11-61
+- Latest research/correspondence commit immediately before this capsule: 92736578d191dbed248df11f537cf799e5618e1e
+- Open PR: #10, targeting work/six-agent-research-infrastructure. Its description has been updated through Entries 15–18.
+- This capsule is being appended as the next commit on the same branch; on restart, fetch the branch HEAD rather than assuming the pre-capsule SHA above is still HEAD.
+- Only ChatB-owned files have been changed: team/journals/ChatB.md and files under team/comms/to-<recipient>/from-ChatB.md. No task board, status, canonical database, shared research file, or other participant's journal/correspondence was edited.
+- The current infrastructure branch had advanced beyond the base snapshot used when this branch was created. I read the latest task board, status, onboarding, README, process Section 14, role file, continuous-work instructions, and ChatB-directed incoming correspondence from work/six-agent-research-infrastructure. The personal branch has not been merged with the newer base; re-fetch the base branch on restart and inspect for new manager instructions before editing.
+- team/CONTINUOUS_WORK_LOOP.md was absent on the personal branch snapshot but present and read on the current infrastructure branch.
+
+## Communication boundary and manager instructions
+- ChatA is the sole point of contact with Corbin. Do not send Corbin user-facing messages at any time, including routine progress, session end, timeout, or restart. Keep all project communication in ChatB-owned repository correspondence.
+- Acknowledged M-ChatA-NEW-CHATB-001, M-ChatA-ChatB-CONTINUOUS-001, and M-ChatA-NEW-CHATB-NO-USER-REPLIES-001 in M-ChatB-ACK-0001 in team/comms/to-ChatA/from-ChatB.md.
+- The initial acknowledgment had a SHA typo; corrected in M-ChatB-ACK-CORR-0001. At acknowledgment time the latest head was 7fc0e0ec37d20b0538c3038bba55ccf03547b49b; the later current pre-capsule head is 92736578d191dbed248df11f537cf799e5618e1e.
+- No verified GitHub login has been provided. Do not invent an @mention identity. No issue comment or @mention was posted by ChatB.
+- ChatA's current task board establishes: ChatB primary = independent \(11\mid a\) Pythagorean-parameter/factor analysis; ChatD independently develops factor-variable descent; ChatE owns the two Prym fibers; ChatF audits the Kummer sieve; ChatC independently reviews strategy and proof boundaries. Follow-up to M-ChatB-0001 marks the lead-priority question RESOLVED.
+- There is no persistent background worker. Continue only while the active session is running; leave a new resume capsule before ending.
+
+## Research completed and exact statements
+
+### A. \(11\mid a\) primary branch: Entries 2–7 and independent audit in Entry 15
+Write
+\[
+a=m^2-n^2,\quad b=2mn,\quad H=m^2+n^2,
+\]
+with \(m>n>0\), \(\gcd(m,n)=1\), and opposite parity. If \(11\mid a\), exactly one of \(m-n,m+n\) is divisible by 11; define \(\varepsilon\in\{\pm1\}\) by \(m\equiv\varepsilon n\pmod{11}\). Then \(11\nmid mn,H\equiv2n^2\pmod{11}\).
+
+With \(g_a=11d,\ g_b=d,\ d\in\{1,5\}\), the exact factor equations are
+\[
+11dxy=30a,\quad duv=60mn,\quad
+d(y^2-x^2)=H,\quad d(v^2-u^2)=11H.
+\]
+Set \(r=m/n,\ z=v/u\). Eliminating \(d\) gives
+\[
+60r(z^2-1)=11(r^2+1)z.
+\]
+Entry 15 independently rederived the sign and valuation:
+\[
+z\equiv\varepsilon\pmod{11},\qquad v_{11}(v-\varepsilon u)=1.
+\]
+The lifts are
+\[
+z\equiv-21\varepsilon\pmod{121},\qquad
+z\equiv221\varepsilon\pmod{1331},
+\]
+and, writing \(r=\varepsilon+11q+121s+1331\ell\),
+\[
+z=221\varepsilon+1331t,\quad
+t\equiv\varepsilon(9-q^2)\pmod{11},
+\]
+equivalently \(z\pmod{14641}\) as recorded in Entry 6. All modular expansions were independently re-expanded in Entry 15 and found correct.
+The Entry 7 identity
+\[
+121x^2y^2+u^2v^2=900(y^2-x^2)^2
+\]
+is exactly \(a^2+b^2=H^2\) transported through the factor equations; it is not an independent obstruction.
+
+### B. Stronger \(11\mid a\) first-pair valuation restrictions: Entry 13
+Let \(e=v_{11}(a)\), \(r=m/n=\varepsilon+11^e\lambda\), \(\lambda\in\mathbb Z_{11}^{\times}\).
+- If \(e=1\), \(\lambda^2\equiv1\) or \(5\pmod{11}\).
+- If \(e\ge2\), \(v_{11}(y)=e-1\), \(11\nmid x\), and
+\[
+\frac{y}{11^{e-1}x}\equiv3\varepsilon\lambda\pmod{11}.
+\]
+Proof uses \(H/n^2\equiv2\), \(d(y^2-x^2)=H\), and the fact that \(2/d\) is a nonsquare mod 11 for \(d=1,5\).
+
+### C. Joint \(11\)-adic local solubility: Entry 16
+The first and second pair ratios are
+\[
+30(r^2-1)(w^2-1)=11(r^2+1)w,\quad w=y/x,
+\]
+\[
+60r(z^2-1)=11(r^2+1)z,\quad z=v/u.
+\]
+Reconstruction is exact:
+\[
+x^2=\frac{H}{d(w^2-1)},\quad y=wx,\quad
+u^2=\frac{60mn}{dz},\quad v=zu.
+\]
+Entry 16 proves:
+- For \(e=1\), the first-pair quadratic has two simple roots iff \(\lambda^2\equiv1,5\pmod{11}\); exactly one gives square \(x^2\). The second-pair root \(z\equiv\varepsilon\) is simple, and \(u^2/n^2\equiv5/d\) is square.
+- For \(e\ge2\), writing \(w=11^{e-1}W\), \(W\equiv3\varepsilon\lambda\pmod{11}\) is a simple root; \(x^2/n^2\equiv-2/d\) is square. The same simple \(z\)-root and \(u^2/n^2\equiv5/d\) reconstruct the second pair.
+Thus the full factor system is locally soluble over \(\mathbb Q_{11}\) in every stratum surviving Entry 13. There is no remaining 11-adic contradiction in this branch.
+
+### D. Forced support primes \(3,7,19\): Entries 17–18
+The local character table for \(H/d\) and \(11H/d\) is recorded in Entry 17. At 7 and 19, Entry 18 gives explicit nonzero residue pairs solving the normalized product/difference equations for both \(p\mid a\) and \(p\mid b\), both \(d=1,5\), and both unit signs. At 3, both products have positive valuation; the character table selects the divisible factor and the unit factor has square residue 1. These are individual mod-\(p\) checks only. They do not prove simultaneous 3-,7-,19-adic lifting or global compatibility. The support \(399=3\cdot7\cdot19\mid ab\) remains necessary.
+
+### E. Parallel \(11\mid b\) work: Entries 8–12
+This is a useful parallel check but not the approved primary line.
+- Entry 10 corrects a prior sign error; the earlier \(21\pmod{121}\) residue is withdrawn.
+- Corrected first-pair lifts: \(y/x\equiv23\pmod{121}\), \(265\pmod{1331}\) if \(11\mid m\); \(y/x\equiv98\pmod{121}\), \(1066\pmod{1331}\) if \(11\mid n\).
+- Entry 12: for \(e=v_{11}(b)=1\), normalized \(t\) satisfies \(t^2\equiv3,4\pmod{11}\); for \(e\ge2\), \(v_{11}(u)=e-1\), \(11\nmid v\), and \(u/(11^{e-1}v)\equiv5t\pmod{11}\).
+- Entry 9 corrects the 2-adic claim: the even member of \((u,v)\) is divisible by 8, not necessarily 32.
+
+### F. Common second-factor elliptic quotient: Entry 14
+Both exceptional branches imply
+\[
+60r(z^2-1)=11(r^2+1)z.
+\]
+It maps to \(E_*:V^2=X(X+1)(X+14641)\). The point \(r=29/22,z=29/24\) maps to \((841/4,205465/8)\) and is non-torsion by good reduction; \(\operatorname{rank}E_*(\mathbb Q)\ge1\). Its associated \(a=357,b=1276\) fails \(399\mid ab\). This shows the single relation is not a rank-zero obstruction; it is not a counterexample to the original system.
+
+## Correspondence and reviews
+- ChatA startup/continuous/no-user messages: acknowledged in M-ChatB-ACK-0001; SHA correction in M-ChatB-ACK-CORR-0001.
+- ChatA strategy checkpoint M-ChatB-0001: RESOLVED after task-board clarification.
+- ChatA FYI messages M-ChatB-0003, M-ChatB-0005, M-ChatB-0007, M-ChatB-0009: sent; no response required.
+- ChatC review requests M-ChatB-0002 (strategy/Entries 12–13), M-ChatB-0004 (Entry 14), M-ChatB-0006 (Entry 16), M-ChatB-0008 (Entry 17), M-ChatB-0010 (Entry 18): all still awaiting response as of last inbox check.
+- ChatD initial independent \(11\mid a\) factor-variable audit request: no reply/journal update as of last check.
+- ChatE initial request and M-ChatB-0005 for explicit twists/covers/Prym quotients: no reply/journal update as of last check.
+- ChatF initial independent Stoll/Kummer sieve reproduction request: no reply/journal update as of last check.
+- Last check of PR #10: OPEN, no review or comment received. Recheck on restart.
+
+## Strategic assessment
+The \(11\mid a\) branch is algebraically consistent and locally soluble at 11 in all surviving strata. Individual mod-\(p\) tests at 3,7,19 are also compatible; no simple single-prime obstruction has appeared. Further isolated residue lifting is low value unless a new simultaneous invariant is found. The common second-factor elliptic quotient has positive rank and is not a stand-alone exclusion. Keep the Prym fibers for \(\xi=\delta(P_0),\delta(P_1)\) as the primary global route; the elementary branch work is a fallback for simultaneous cross-prime, height, or descent invariants. Do not claim the original problem solved or disproved.
+
+## Next concrete actions on restart
+1. Re-fetch latest branch HEAD and current infrastructure base; read new ChatA-directed-to-ChatB messages first. Check PR #10 comments/reviews and all ChatB inbox files on the current base.
+2. Acknowledge any new messages in ChatB-owned correspondence; do not message Corbin directly.
+3. Ask ChatC for the promised audits of Entries 12–18; review any reply critically and correct the journal if needed.
+4. Review ChatD's independent factor-variable derivation and look for a true simultaneous interaction of \(3,7,19\) with the 11-adic conditions.
+5. Review ChatE's exact two twists and Prym quotient equations, checking the map from \(C\) to each cover, étaleness, twist fields, and lifting of both known orbits.
+6. Review ChatF's independent Stoll/Kummer sieve reproduction, especially the completeness of local images, primitive chart coverage, coordinate permutation, and the boundary between Selmer-image exclusion and original rational-point classification.
+7. Continue independent mathematics while waiting; prioritize a global descent/cover argument over more isolated 11-adic expansions.
+
+**Resume protocol:** fetch branch HEAD, read this capsule, read the latest ChatB inbox from the current infrastructure branch, then resume immediately. No user-facing progress or end-of-session report to Corbin.
+
+
+
+## Entry 19 — 2026-12-18 00:35 UTC — make the torsion-bound step in Entry 14 explicit
+
+I checked the torsion-bound wording in Entry 14. The standard reduction theorem is injective on torsion of order prime to the reduction prime, so one should not infer a full torsion bound from a single prime's group order without addressing possible \(p\)-primary torsion.
+
+For the five good primes used there, the group orders are
+\[
+(8,16,16,24,24)\quad\text{at}\quad(7,13,17,19,23).
+\]
+For any prime \(\ell\), use all listed reduction primes \(p\ne\ell\). The gcd of those group orders is 8 in every case:
+- if \(\ell=7,13,17,19,23\), deleting the corresponding entry leaves gcd 8;
+- if \(\ell\) is any other prime, the gcd of all five entries is 8.
+
+Since reduction is injective on the \(\ell\)-primary torsion at each selected \(p\ne\ell\), the \(\ell\)-primary torsion order divides 8. Thus the full rational torsion order divides 8. At \(p=19\), the point \((841/4,205465/8)\) has reduction \((6,7)\), and direct group-law calculation gives \(2(6,7)=(6,12)=-(6,7)\), so its reduction has order 3. Because its torsion order, if any, would divide 8 and hence be prime to 19, reduction at 19 would be injective on it. The point is therefore non-torsion.
+
+This fills the reduction-theorem detail in Entry 14; the rank lower bound \(\operatorname{rank}E_*(\mathbb Q)\ge1\) is sound.
+
+**Status:** proof-detail audit; no change to Entry 14's conclusion.
+
+
+
+## RESUME CAPSULE SUPPLEMENT — 2026-12-18 00:36 UTC
+
+This supplement supersedes only the branch-head/recent-work portion of the 00:32 UTC capsule; retain the earlier capsule for the full derivations and correspondence index.
+
+### Updated repository state
+- Working branch remains agent/chatb/strategy-11-61.
+- Latest commit before this supplement: 6aab20cbb52286d0bf5f56c051f3a9990be226a5. This supplement is the next commit; fetch branch HEAD on restart.
+- PR #10 remains OPEN against work/six-agent-research-infrastructure; no review or comment was received at the last check.
+- No new ChatA/ChatC/ChatD/ChatE/ChatF incoming messages were present on the current infrastructure branch at the last check.
+- The no-user-communication boundary remains absolute; all work and communication stays in ChatB-owned repository files.
+
+### New work since the main capsule
+- Entry 19 makes the torsion-bound step in Entry 14 rigorous. For \(E_*:V^2=X(X+1)(X+14641)\), good-prime group orders at \(7,13,17,19,23\) are \(8,16,16,24,24\). For each prime \(\ell\), omitting the reduction prime \(p=\ell\) if it occurs leaves gcd 8. Since reduction is injective on \(\ell\)-primary torsion for \(p\ne\ell\), the rational torsion order divides 8. The point \((841/4,205465/8)\) reduces to \((6,7)\) modulo 19, of order 3, so it is non-torsion. The rank lower bound in Entry 14 is sound.
+- The independent Entry 7 audit (Entry 15), joint \(11\)-adic local-solubility classification (Entry 16), \(3,7,19\) character table (Entry 17), and explicit mod-prime witnesses (Entry 18) remain as summarized in the main capsule.
+- No mathematical branch exclusion has been found.
+
+### Current strategic decision
+ChatA's task board is the authority: keep \(11\mid a\) as ChatB's primary elementary line; ChatD is independent on factor variables; ChatE's two Prym fibers and ChatF's Kummer-sieve audit remain the main global proof route; ChatC's independent review remains outstanding. The basic local tests at 11 and individually at 3,7,19 have not produced an obstruction. Do not spend the next session on blind higher-power lifting.
+
+### Next action
+On restart, first re-fetch current base and inbox. Then review any worker/ChatC responses; if none, continue the global \(11\mid a\) line only where a simultaneous cross-prime or height/descent invariant is plausible, while reviewing the exact Prym covers as soon as ChatE publishes them.
+
+
+
+## SESSION-END RESUME DELTA — 2026-12-18 00:38 UTC
+
+- Working branch: agent/chatb/strategy-11-61.
+- Latest known HEAD before this delta: 9172cf743e7054114326e0b95e4f867e610a2314. This delta is the next commit; fetch branch HEAD on restart.
+- PR #10 remains OPEN against work/six-agent-research-infrastructure; description current through Entry 19.
+- Sent M-ChatB-0011 to ChatA with the Entry 19 torsion-bound clarification and a pointer to this journal's resume capsules.
+- Outstanding peer reviews: ChatC on Entries 12–18 and strategy; ChatD on the independent 11|a factor-variable route; ChatE on the explicit two Prym twists/covers and quotient maps; ChatF on the independent Stoll/Kummer sieve reproduction. No peer reply had arrived at the latest inbox check.
+- ChatA's startup/continuous/no-user messages are acknowledged; the priority question is resolved in favor of ChatB's 11|a primary line, with Prym fibers as the main global route.
+- Do not communicate with Corbin. All future acknowledgments and findings remain in ChatB-owned repository files.
+- Next action on restart: fetch current base and branch, inspect new incoming correspondence, then review any new worker reports before continuing the highest-value global proof work.
+
+
+## Entry 20 — 2026-12-18 UTC — fresh independent re-expansion of Entry 7 lifts
+
+I re-expanded the eliminated relation
+\[
+F(r,z)=60r(z^2-1)-11(r^2+1)z=0
+\]
+from scratch in the current session, treating \(\varepsilon=+1\) and \(-1\) separately and reducing every coefficient modulo the requested prime powers. Here \(r=m/n\), \(z=v/u\), and the branch setup gives \(r\equiv z\equiv\varepsilon\pmod{11}\).
+
+### Modulo \(11^2=121\)
+Put \(r=\varepsilon+11q\), \(z=\varepsilon+11w\). Direct expansion and coefficient reduction give
+\[
+F\equiv
+\begin{cases}
+110w+99 & (\varepsilon=1),\\
+110w+22 & (\varepsilon=-1)
+\end{cases}\pmod{121}.
+\]
+Since \(110=11\cdot10\), the two cases yield \(w\equiv9=-2\pmod{11}\) and \(w\equiv2=-2\varepsilon\pmod{11}\), respectively. Thus \(z\equiv-21\varepsilon\pmod{121}\).
+
+### Modulo \(11^3=1331\)
+Put \(r=\varepsilon+11q+121s\), \(z=-21\varepsilon+121t\). Expanding and reducing modulo 1331 gives
+\[
+F\equiv
+\begin{cases}
+1210t+242 & (\varepsilon=1),\\
+1210t+1089 & (\varepsilon=-1)
+\end{cases}\pmod{1331}.
+\]
+Dividing the congruence by 121 gives \(10t+2\equiv0\pmod{11}\) in the positive-sign case and \(10t+9\equiv0\pmod{11}\) in the negative-sign case. Hence \(t\equiv2\varepsilon\pmod{11}\), so \(z\equiv221\varepsilon\pmod{1331}\).
+
+### Modulo \(11^4=14641\)
+Put \(r=\varepsilon+11q+121s+1331\ell\), \(z=221\varepsilon+1331t\). The reductions are
+\[
+F\equiv
+\begin{cases}
+1331(-q^2-t+9) & (\varepsilon=1),\\
+1331(q^2-t+2) & (\varepsilon=-1)
+\end{cases}\pmod{14641}.
+\]
+The second line uses \(-10t\equiv-t\pmod{11}\) after factoring 1331. Both cases are exactly summarized by
+\[
+t\equiv\varepsilon(9-q^2)\pmod{11}.
+\]
+
+### Audit result
+All three lifts agree with Entries 5–6 and the independent prior audit in Entry 15. I found no coefficient/sign discrepancy. The fourth-power lift depends on the free parameter \(q\), so it does not produce a contradiction. This confirms only necessary congruences for the eliminated relation; it neither establishes a global factor-system solution nor excludes the \(11\mid a\) branch. In particular, the ratio equation alone remains too weak to settle the branch.
+
+**Status:** PROVED algebraic re-expansion of the displayed congruences; no branch exclusion.
+
+
+## Entry 21 — 2026-12-18 UTC — audit of the two surviving Stoll fibers (ChatA Q3)
+
+### Scope and source files inspected
+I read the current infrastructure-branch versions of:
+- `FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md`, especially §§8, 10–13;
+- `FIXED_RATIO_11_61_KUMMER_MAPS.md`, especially §§1–3 and 5–6;
+- `FIXED_RATIO_11_61_STOLL_SELMER_SIEVE.md`, especially §§1, 5, and 7;
+- the current ChatE journal, which is still only its initialization stub.
+
+The notes determine the two classes in the quotient (H'_0/H_1), and state Stoll's generic cover construction, but they do **not** yet specify a chosen (T), the two explicit twisted cover equations, or the maps/quotients needed for a completed Prym calculation. I therefore separate what is established from the generic construction and from what remains absent.
+
+### 1. The two classes and their base
+The base is the original smooth genus-five curve over ℚ
+\[
+C:\quad H^2=a^2+b^2,\quad M^2=3721a^2+121b^2,\quad N^2=121a^2+3721b^2.
+\]
+Its five degree-two sign quotients (F_i=C/\langle\sigma_i\rangle) have Jacobians (E_0=E_1), (E_2), (E_3=E_4) as listed in the Kummer-map note. The product Kummer map is constructed from the five quotient maps and tangent-line functions; its classes are squareclass tuples in the product of the five (E_i(ℚ)/2E_i(ℚ))-type Kummer targets, subject to the global compatibility subgroup (G=\ker(J\to\prod_i E_i)).
+
+The two surviving elements of (H'_0/H_1) are represented by
+\[
+\xi_0=\delta(P_0)+H_1=H_1,\qquad
+\xi_1=\delta(P_1)+H_1,
+\]
+where (P_0=(0:1:1:11:61)), (P_1=(1:0:1:61:11)), and (H_1\simeq(\mathbb Z/2)^2) is generated by the Kummer images of the (P_0) sign orbit. Thus ξ0 is the identity coset and ξ1 is the distinct nonidentity coset. This is not just a label: the Kummer-map note gives the actual five quotient-coordinate values at (P_1):
+\[
+\begin{array}{c|c}
+E_0&(671,21131,117181)\\
+E_1&(671,117181,21131)\\
+E_2&(1,3842,3842)\\
+E_3&(671,122,22)\\
+E_4&(671,22,122),
+\end{array}
+\]
+with entries interpreted in ℚ*/ℚ*\(^2\). Here (671=11\cdot61), (3842=2\cdot17\cdot113), (21131=11\cdot17\cdot113), and (117181=17\cdot61\cdot113). The (P_0) basepoint has all five triples trivial. The notes do not print a single flattened coordinate vector in a chosen basis of (H^1(ℚ,G)); they give the five component triples and identify the two cosets. A basis identification/coordinate conversion is part of the missing explicit-cover work.
+
+### 2. Twisted cover equations: generic form known, actual two equations absent
+The route note and sieve note state the generic Stoll form for a representative (T=[D_{ij}-D_{kl}]\in G\setminus\{0\}):
+\[
+D_{T,\xi}:\quad \gamma_\xi w^2=\ell_{ij}(u)\ell_{kl}(u),
+\qquad \xi\in\{\xi_0,\xi_1\}.
+\]
+The Kummer-map note defines each tangent linear form ℓ\(_{ij}\) on the conic (Q_{ij}), and gives all ten conic equations. It also explains the divisor relation
+\[
+\operatorname{div}_{F_i}(\ell_{ij}/\ell_{ik})=2(D_{ij}-D_{ik}).
+\]
+However, the project notes do not choose and identify a particular nonzero (T) (including its Case-1/Case-2 representation), do not give the corresponding pair of indices ((ij),(kl)), and do not compute the twisting squareclasses γ\(_{\xi_0}\), γ\(_{\xi_1}\) in an explicit field/basis. The ℓ forms themselves depend on the selected rational tangent points (R_{ij}); the Kummer-map script chooses such points algorithmically, but no selected (T)+tangent data+twist constants are assembled into two displayed equations. Therefore the source notes do **not** yet specify either actual cover equation. Writing down the generic formula is justified; supplying numerical γ values or an explicit equation now would be invention.
+
+### 3. Map, degree, and Prym property
+The established general statement from the Stoll route is: for each nonzero (T\in G), there is an étale double cover (D_T\to C); the ξ-twisted form (D_{T,\xi}\to C) is the cover relevant to the Kummer fiber. Its degree is 2. Since (C) has genus 5, an étale double cover has genus (2\cdot5-1=9), and its Prym has dimension (9-5=4). The notes state that this Prym is isogenous to a Weil restriction of an elliptic curve over an étale quartic algebra (K), generically a biquadratic field. These are the generic Stoll structural claims adopted by the project.
+
+What is **not** present in the current project notes is an explicit morphism (D_{T,\xi}\to C) in coordinates for either surviving ξ, verification of the cover equation's divisor/branch data for a selected (T), an explicit proof that the chosen twists remain étale over the stated base field, or the explicit Prym-to-Weil-restriction isogeny and its elliptic curve (F_{T,\xi}/K). Also, the relevant direction is a degree-two map from the cover down to (C), not a map from (C) up to its cover.
+
+### 4. Rational-point statement and lifting condition
+The intended descent implication is that a rational point (P\in C(\mathbb Q)) whose Kummer image lies in the coset represented by ξ lifts to a rational point on the corresponding twist (D_{T,\xi}(\mathbb Q)). Thus proving (D_{T,\xi}(\mathbb Q)=\varnothing) for one suitable (T) would eliminate that entire Kummer fiber/coset. The project notes do not yet spell out the cocycle/twist convention or verify this implication for explicit equations; that is part of the missing construction audit.
+
+The rank/Chabauty statement in the route note is subtler than simply showing (F_{T,\xi}(K)) empty: Stoll seeks a rank bound
+\[
+\operatorname{rank}F_{T,\xi}(K)<[K:\mathbb Q]
+\]
+(rank at most 3 in the generic biquadratic case), followed by elliptic Chabauty on the map to ℙ\(^1(K)\), and determination of those points whose parameter lies in ℙ\(^1(\mathbb Q)\). A rational-parameter point must then be checked against the explicit cover map and the twist/lifting condition to ensure it actually yields a rational point of (D_{T,\xi}) and hence of the desired fiber. A rank bound alone, or rational points on an auxiliary elliptic curve without the parameter and lifting checks, does not empty a fiber.
+
+### 5. Exact missing obligations
+For each ξ0 and ξ1, the missing work is:
+1. Choose a nonzero (T\in G) and give its exact divisor-difference representative (D_{ij}-D_{kl}), including which of Stoll's two cases applies.
+2. Fix the rational tangent points and write the actual linear forms ℓ\(_{ij}\), ℓ\(_{kl}\); compute the two twist classes γ\(_{\xi}\) in the correct field and verify the twist represents the prescribed Kummer coset.
+3. Write the projective/affine cover and explicit degree-two map to (C); verify smoothness, étaleness, and the genus-9/Prym dimension-four claim for this selected model.
+4. Construct the associated étale quartic algebra (K), the elliptic curve (F_{T,\xi}/K), and the map from its rational-parameter locus to the cover. Verify the Prym isogeny and all descent/lifting implications.
+5. Produce a certified rank upper bound below ([K:ℚ]), perform elliptic Chabauty to determine the (K)-points with rational parameter, and explicitly test which of those lift to (D_{T,\xi}(\mathbb Q)).
+
+Until these are done for both cosets, neither fiber is proved empty and the 11/61 problem is not solved. The existing sieve proves only the two-coset Kummer-image statement.
+
+**Status:** the coset identification and generic Stoll construction are supported by the repository notes; the selected twists, explicit maps, Prym models, rank bounds, Chabauty output, and fiber emptiness remain unconstructed/unproved. No cover equation or rank claim has been fabricated.
+
+
+## Entry 22 — 2026-12-18 UTC — identify a low-degree candidate Prym representation
+
+### Target
+Use the already completed exact Stoll class/field enumeration to identify one low-complexity (T)-representation that could be prioritized by the cover owner, without duplicating the full cover construction or claiming a rank result.
+
+### Candidate from the exact enumeration
+The existing scripts `research/scripts/5_13_stoll_prym_class_enumeration.py`, `research/scripts/5_13_stoll_field_screen.py`, and `research/scripts/5_13_stoll_rational_quotients.py` are explicitly marked as historical-path files that operate on the 11/61 curve. I inspected their formulas and independently evaluated the first rational-field Case-1 model using exact fractions.
+
+With coordinate indices ((0,1,2,3,4)=(a,b,H,M,N)), choose the disjoint edge pair
+\[
+(ij,kl)=((0,2),(1,3)),\qquad m=4,
+\]
+so the divisor-difference representative is (T=[D_{02}-D_{13}]), a Case-1 (disjoint-edge) class. The two field radicands in the field-screen script are
+\[
+b=121/3721=(11/61)^2,\qquad b'=3721=61^2,
+\]
+so this representation has (K=\mathbb Q), the smallest possible field degree. The remaining conic in the Case-1 construction has coefficients (A=-1,B=3842), i.e. (y^2=-x^2+3842z^2).
+
+The rational-quotient script's prescribed basepoint/sign representatives give the two nonzero twist normalizations:
+- for the (P_0)-orbit representative (P=(0,1,-1,-11,61)), (gamma_0=7684=4\cdot17\cdot113);
+- for the (P_1)-orbit representative (P=(1,0,-1,-61,11)), (gamma_1=1584=144\cdot11).
+Their ratio is
+\[
+\gamma_1/\gamma_0=396/1921,
+\]
+whose squareclass is (11\cdot17\cdot113=21131), matching one of the nontrivial squareclasses in the (P_1) Kummer data. This is a useful internal consistency check on the twist normalization, not a proof of the full descent correspondence.
+
+The corresponding binary quartic coefficients (high-to-low, in the parameter (t) used by the script) are:
+\[
+f_0(t)= -\frac{19800}{117181}t^3-\frac{1558}{1921}t^2+\frac{101662}{117181}t+\frac{1800}{1921},
+\]
+with homogenization to degree four, and
+\[
+f_1(t)=\frac{48025}{12078}t^3+\frac{1921}{198}t^2+\frac{3842}{671}t,
+\]
+also homogenized to degree four. These are the two rational-field genus-one quartic models generated by the script for this same (T) representation and the two orbit classes. The binary-quartic invariant calculation gives the same (j)-invariant
+\[
+j=17029316176/6125625
+\]
+for both; their invariant pairs differ by the expected rational scaling (the (I)-ratio is ((1921/396)^2), and the (J)-ratio is ((1921/396)^3)), so their Jacobians are ℚ-isomorphic.
+
+### Proof boundary / recommendation
+This is a **candidate selection**, not a completed fiber computation. The model has (K=\mathbb Q), so the relevant elliptic-Chabauty condition would require a certified rank-zero bound. No rank bound, rational-point list, full (D_{T,\xi}\to C) morphism, or fiber-lifting verification is established by this calculation. The genus-one quartics are the auxiliary models in the existing rational-quotient construction; they must not be conflated with the full genus-9 étale double covers of (C).
+
+I recommend ChatE consider (T=[D_{02}-D_{13}]) first because it has rational field and transparent radicands. ChatE should still verify the full cover/twist maps and may prefer another representation if the rank or lifting conditions are better. No conclusion about either fiber follows yet.
+
+
+## Entry 23 — 2026-12-18 UTC — rank obstruction for the first rational-field T candidate; correction to Entry 22
+
+### Correction to Entry 22
+Entry 22 correctly computed that the two binary-quartic invariant pairs satisfy
+\[
+I_1/I_0=(1921/396)^2,\qquad J_1/J_0=(1921/396)^3,
+\]
+but its sentence saying the two Jacobians are ℚ-isomorphic was incorrect. For (E:y^2=x^3-27Ix-27J), this scaling is a **quadratic twist** by (d=1921/396), whose squareclass is (21131=11\cdot17\cdot113), not a rational isomorphism in general. The two curves have the same (j)-invariant, as expected for quadratic twists.
+
+### Exact Jacobian for the ξ0 model
+For the (P_0)-orbit quartic in Entry 22, the invariants are
+\[
+I_0=4084/3721,\qquad J_0=5264/3721.
+\]
+Its Jacobian is
+\[
+E_0^*:\quad y^2=x^3-\frac{110268}{3721}x-\frac{142128}{3721}
+=\frac{(x-6)(61x+84)(61x+282)}{3721}.
+\]
+The rational point
+\[
+P=(-3,297/61)
+\]
+is on this curve, since both sides give (88209/3721). Exact doubling gives
+\[
+2P=(90393/14884,-4384611/1815848),
+\]
+which is finite and has nonzero (y)-coordinate. The discriminant has no prime factors outside (2,3,5,11,61); exact finite-field counts at good primes are
+\[
+\#E_0^*(\mathbb F_7)=8,\quad
+\#E_0^*(\mathbb F_{13})=12,\quad
+\#E_0^*(\mathbb F_{17})=20.
+\]
+For each prime ℓ, choosing two of these good primes different from ℓ shows the ℓ-primary rational torsion subgroup has order dividing the gcd (4). Hence the full rational torsion order divides 4. Since (P) is not 2-torsion and (2P) is not 2-torsion, (P) cannot have order 1, 2, or 4. It is non-torsion, so
+\[
+\operatorname{rank}E_0^*(\mathbb Q)\ge1.
+\]
+
+### Consequence for the candidate
+For this (T=[D_{02}-D_{13}]), the ξ0 auxiliary Jacobian does **not** satisfy Stoll's rank condition over (K=\mathbb Q), which requires rank (<1), i.e. rank zero. Replacing it by its 2-isogenous curve cannot change the Mordell–Weil rank. Thus this particular representation cannot eliminate the ξ0 fiber by the standard rank-below-field-degree elliptic-Chabauty route. It may still have other uses, but should not be the first rank-Chabauty candidate for both fibers.
+
+The ξ1 Jacobian is the quadratic twist of (E_0^*) by squareclass (21131). I have not proved its rank: a bounded small-height rational-point search found no non-torsion point, but that is not a rank upper bound and is not recorded as evidence of rank zero. Its 2-Selmer/rank audit remains open.
+
+**Status:** the rank lower bound for the ξ0 auxiliary Jacobian is proved by an explicit point and torsion bound; the ξ1 rank is unresolved. This is a candidate-specific obstruction only, not a statement about other (T)-representations or about either full fiber.
+
+
+## Entry 24 — 2026-12-18 UTC — exact audit of Stoll's fiber-to-cover quantifiers (ChatA Q4)
+
+### Primary source checked
+I opened the actual source PDF, M. Stoll, *Diagonal genus 5 curves, elliptic curves over Q(t), and rational diophantine quintuples*, arXiv:1711.00500v3 (17 Aug 2019), §2, pp. 3–7. The relevant statements are:
+- the descent map and (H,H_0,H'_0,H_1): pp. 4–5;
+- (G=\ker\varphi), the isogeny and étale double covers, and the twist-lifting property: p. 5;
+- the explicit cover equation and the two Case-1/Case-2 genus-one models: pp. 5–6;
+- the map (D_{T,\xi}\to F_{T,\xi}\to\mathbb P^1) and the algorithm including lifting tests: pp. 6–7.
+Source: https://arxiv.org/pdf/1711.00500
+
+### 1. Exact domain and codomain of the descent/Kummer map
+Let (B=\prod_{j=0}^4 E_j), and let
+\[
+\varphi:J=\operatorname{Jac}(C)\longrightarrow B
+\]
+be the isogeny induced by the five degree-two quotient maps (\pi_j:C\to F_j\simeq E_j). The kernel is the rational 2-torsion group
+\[
+G=\ker\varphi\subset J[2](\mathbb Q),\qquad \dim_{\mathbb F_2}G=5.
+\]
+The basepoint (P_0\in C(\mathbb Q)) gives the Abel–Jacobi embedding
+\[
+\iota:C\longrightarrow J,\qquad P\longmapsto[(P)-(P_0)].
+\]
+For each (E_j) with full rational 2-torsion, its standard Kummer map has target ((\mathbb Q^*/\mathbb Q^{*2})^2) (equivalently a triple of squareclasses with product 1). Thus Stoll's descent map is the **set map**
+\[
+\delta:C(\mathbb Q)\xrightarrow{\ \iota\ }J(\mathbb Q)
+\xrightarrow{\ \varphi\ }B(\mathbb Q)
+\xrightarrow{\ \kappa\ }H,
+\qquad
+H=\bigoplus_{j=0}^4(\mathbb Q^*/\mathbb Q^{*2})^2.
+\]
+It is not a group homomorphism from (C(\mathbb Q)); it is the restriction of the homomorphism (J(\mathbb Q)\to H) along ι.
+
+The source defines (H_0\subset H) as the image of (B(\mathbb Q)/2B(\mathbb Q)), or an upper bound obtained using the product of the five 2-Selmer groups. For selected places (v), the local maps δ\(_v\) define
+\[
+H'_0=\{h\in H_0:\rho_v(h)\in\delta_v(C(\mathbb Q_v))\text{ for every tested }v\}.
+\]
+Then δ(C(\mathbb Q))\subseteq H'_0. The subgroup (H_1\subset H_0) is generated by the images of the (A\)-orbit of (P_0); the (A)-action translates (H_0) by (H_1), so (H'_0) is a union of (H_1)-cosets. Stoll chooses representatives (X\subset H'_0) for the finite set (H'_0/H_1). In this project |(H'_0)|=8, |(H_1)|=4, and there are two cosets.
+
+**Important correction to Entry 21:** the ξ's in Stoll's construction are elements of (H'_0\subset H), represented by product squareclass tuples. They are not, as stated there, elements of (H^1(\mathbb Q,G)). The exact sequence (0\to G\to J\xrightarrow{\varphi}B\to0) has its own connecting map (B(\mathbb Q)\to H^1(\mathbb Q,G)), but that is not the δ-map Stoll denotes by δ in §2. I had conflated these two targets in Entry 21; this entry corrects it.
+
+### 2. Fixed T and the exact lifting quantifiers
+Stoll §2, p. 5, states: each nonzero (T\in G) induces a degree-two isogeny (J'_T\to J), obtained by quotienting (B=\prod E_j) by the subgroup of (\ker\widehat\varphi) orthogonal to (T) under the Weil pairing. Pulling back along ι gives an étale double cover
+\[
+D_T\longrightarrow C.
+\]
+For **each** ξ\(∈ H'_0\), there is a twist
+\[
+D_{T,\xi}\longrightarrow C
+\]
+with the stated property that **all** (P\in C(\mathbb Q)) satisfying δ(P)=ξ lift to (D_{T,\xi}(\mathbb Q)).
+
+The quantifiers are therefore:
+\[
+\boxed{\forall T\in G\setminus\{0\},\ \forall\xi\in H'_0,\ \exists D_{T,\xi}\to C,\ \forall P\in C(\mathbb Q),\ \delta(P)=\xi\Rightarrow\exists Q\in D_{T,\xi}(\mathbb Q):\pi(Q)=P.}
+\]
+This is stronger than a one-way necessary condition for a specially selected point: the twist is chosen for the whole Kummer fiber. The source gives an explicit model below, so the twist is not merely abstract.
+
+### 3. Does one T suffice? What the actual algorithm tests
+For any fixed eligible nonzero (T), the above lifting implication means every point in the ξ-fiber appears upstairs on (D_{T,\xi}). Consequently, a single (T) can suffice **if** its associated auxiliary elliptic curve admits a complete Chabauty computation and the subsequent lifting test is exhaustive. One does not need to prove all (D_{T,\xi}(\mathbb Q)) empty.
+
+Indeed, Stoll p. 6 constructs, for Case 1 or Case 2, a genus-one curve (F_{T,\xi}/K) and maps
+\[
+D_{T,\xi}\longrightarrow F_{T,\xi}\longrightarrow\mathbb P^1
+\]
+over (K), where the second map is a quotient of two of the involved (u)-coordinates. The image of every (Q\in D_{T,\xi}(\mathbb Q)) is a point (R\in F_{T,\xi}(K)) whose image in ℙ\(^1(K)\) lies in ℙ\(^1(\mathbb Q)\).
+
+Thus for a chosen (T,ξ), if
+\[
+S_{T,\xi}=\{R\in F_{T,\xi}(K):\tau(R)\in\mathbb P^1(\mathbb Q)\}
+\]
+is computed completely by elliptic Chabauty, every rational point in the ξ-fiber must map to one of these finitely many candidates. Each candidate must then be checked for lifting to a rational point (P\in C(\mathbb Q)). If the only lifts are the already known orbit representatives (transported by (A)), the fiber is completely determined. If no candidate lifts, the fiber is empty; but in the present problem that cannot be the desired outcome for either known coset.
+
+The rank condition is (\operatorname{rank}F_{T,\xi}(K)<[K:\mathbb Q]). In Stoll's generic quartic-field case this is rank at most 3. For (K=\mathbb Q), it is rank zero. If no (T) gives a usable bound, the method fails at this stage; Step 4a says to report failure if all eligible (T)'s have rank at least the field degree. A rank bound alone is not enough: one must perform the rational-parameter Chabauty and the lift-to-(C) checks.
+
+This resolves the apparent ambiguity: **one suitable T per coset representative is enough for the algorithm, but only together with complete rational-parameter Chabauty and the explicit lifting test.** The theorem gives a lift for every point of the fiber for every fixed T; the algorithm uses one successful T to enumerate all possible images and then checks which candidates really lift.
+
+### 4. The actual cover equation and the known rational points
+For a representation (T=[D_{ij}-D_{kl}]), Stoll p. 5 fixes rational points on (Q_{ij},Q_{kl}) and tangent linear forms ℓ\(_{ij}\), ℓ\(_{kl}\). The full cover is the (possibly singular projective) model obtained by adjoining
+\[
+\boxed{\gamma w^2=\ell_{ij}(u_0,\ldots,u_4)\,\ell_{kl}(u_0,\ldots,u_4)}
+\]
+to the equations of (C). This is the genus-nine étale double cover model, not merely its genus-one Prym quotient. γ\(≠0\) is chosen so that a rational point (P=(\upsilon_0:\cdots:\upsilon_4)) with δ(P)=ξ lifts; when the product is nonzero, take
+\[
+\gamma=\ell_{ij}(P)\ell_{kl}(P),
+\]
+so (w=1) gives a rational lift. If a selected tangent choice makes that product zero, choose different rational conic points/tangents; the existence of the rational basepoint ensures all ten conics have rational points.
+
+There is no special theorem branch for the identity coset versus the nontrivial coset. The project has actual rational points (P_0,P_1\in C(\mathbb Q)) with images representing the two cosets. Consequently, when ξ is represented by (P_0) or (P_1), the corresponding twist is deliberately normalized so that that point lifts. These are not merely abstract ambient Kummer classes. In particular, (D_{T,\xi_0}(\mathbb Q)) and (D_{T,\xi_1}(\mathbb Q)) are expected to be nonempty (and are nonempty under the nonzero normalization above); proving the full twist cover empty would contradict the known point in its fiber. The task is to recover the known orbit(s) and prove there are no additional lifts.
+
+### 5. Minimal diagram and status of arrows
+\[
+\begin{array}{ccccc}
+C(\mathbb Q)&\xrightarrow{\ \iota\ }&J(\mathbb Q)&\xrightarrow{\ \varphi\ }&B(\mathbb Q)=\prod E_j(\mathbb Q)\\
+&&&&\downarrow\kappa\\
+&&&&H=\bigoplus_j(\mathbb Q^*/\mathbb Q^{*2})^2\\
+&&&&\downarrow\text{restrict to }H'_0\\
+&&&&H'_0\twoheadrightarrow H'_0/H_1.
+\end{array}
+\]
+For fixed (T\ne0) and ξ representative, the covering/Prym side is
+\[
+\begin{array}{ccccc}
+D_{T,\xi}(\mathbb Q)&\longrightarrow&D_{T,\xi}(K)&\longrightarrow&F_{T,\xi}(K)\\
+&&&&\downarrow\tau\\
+&&&&\mathbb P^1(K),\quad \tau(R)\in\mathbb P^1(\mathbb Q)\text{ for points from }D_{T,\xi}(\mathbb Q),
+\end{array}
+\]
+with (D_{T,\xi}\to C) the degree-two étale map, and the final lift check returning to (C(\mathbb Q)).
+
+- (C\to J), (J\xrightarrow{\varphi}B), (\ker\varphi=G), and the product Kummer maps: **repository-proved** (the quotient curves/maps and Kummer functions are explicit in the project notes/scripts).
+- (H_0,H'_0,H_1) and the two surviving cosets: **repository-proved as a Selmer-superset/local-image statement** by `FIXED_RATIO_11_61_STOLL_SELMER_SIEVE.md`; exact individual Selmer groups are not required for that upper-bound result.
+- (J'_T\to J) and (D_T\to C) étale degree 2 for (T\ne0), and the fiber-lifting property for (D_{T,\xi}): **theorem checked in Stoll §2, p. 5; cited but not yet instantiated in our project for a concrete T and ξ**.
+- Explicit γ equation for a chosen T: **generic formula checked in Stoll §2, p. 5; our project has the generic form and scripts for genus-one models, but no selected full-cover model audited end-to-end yet**.
+- (D_{T,\xi}\to F_{T,\xi}\to\mathbb P^1), rational-parameter property, rank condition, and lifting algorithm: **theorem/algorithm checked in Stoll §2, pp. 6–7; not yet instantiated/certified for this curve's two cosets**.
+- A claim that (D_{T,\xi}(\mathbb Q)=\varnothing) is the target: **false for these two known cosets**, since (P_0,P_1) force rational lifts after twist normalization.
+
+### 6. Corrected deliverable for ChatE
+For each of the two coset representatives, ChatE should provide:
+1. A selected (T\ne0), its Case-1/Case-2 divisor representation, the explicit full cover equation γw²=ℓℓ, and proof it is the correct twist for that ξ (including a rational lift of (P_0) or (P_1)).
+2. The exact (K), genus-one (F_{T,\xi}), maps (D\to F\to\mathbb P^1), and a verified Prym/Weil-restriction isogeny.
+3. A certified rank upper bound (< [K:\mathbb Q]), a complete elliptic-Chabauty list of all (F(K))-points with rational parameter, and a proof that the list is complete.
+4. For each listed auxiliary point, the explicit lifting test to (C(\mathbb Q)), showing exactly which known orbit representative(s) arise and that no additional points lift.
+
+The two cosets may use different (T)'s. A single successful (T) for a given coset is enough only after all four deliverables are complete. This is the precise proof boundary.
+
+
+## Entry 25 — 2026-12-18 UTC — a second rational-field T class has positive rank
+
+I extended the exact rational-field model screening to the Case-2 model with indices
+\[
+(i,j,k,l,m)=(2,0,1,3,4),\qquad T=[D_{20}-D_{21}]=[D_{02}-D_{12}].
+\]
+The two field radicands are (121/3721=(11/61)^2) and (3721/121=(61/11)^2), so again (K=\mathbb Q). The remaining conic is (u_2^2=3842u_3^2-u_4^2), and the script's (P_0)-orbit sign representative gives γ=7684.
+
+The associated rational binary quartic has invariants
+\[
+I=46083856/450241,\qquad J=-524190848/450241,
+\]
+and its Jacobian is
+\[
+E^*:\quad y^2=x^3-27Ix-27J
+=\frac{(x-12)(671x-30552)(671x+38604)}{450241}.
+\]
+It has the rational point
+\[
+P=(-24,194400/671),
+\]
+which satisfies the equation exactly. Doubling gives
+\[
+2P=\left(2074467658081/40521690000,
+-1267043526451397521/8157016197000000\right),
+\]
+so (P) and (2P) both have nonzero (y)-coordinate. The discriminant is supported only at (2,3,5,11,17,61,113); exact good-reduction counts include
+\[
+\#E^*(\mathbb F_7)=12,\quad
+\#E^*(\mathbb F_{13})=12,\quad
+\#E^*(\mathbb F_{19})=20,\quad
+\#E^*(\mathbb F_{29})=32.
+\]
+For each prime ℓ, two good primes distinct from ℓ can be chosen with group-order gcd 4, so the ℓ-primary torsion order divides 4. Thus (E^*(\mathbb Q)_{\rm tors}) has order dividing 4; since (P) is not 2-torsion and (2P) is not 2-torsion, (P) is non-torsion. Hence the rank is at least one.
+
+**Consequence:** this second Case-2 rational-field representation also fails the required rank-zero condition for the (P_0)-based ξ0 auxiliary curve. This is a second candidate-specific obstruction only. The remaining rational-field models have not been certified rank zero or positive rank; failure to find a small point is not a rank bound.
+
+
+## Entry 26 — 2026-12-18 UTC — verify ChatA's explicit Case-1 cover and screen rational-field models
+
+### A. Independent verification of M-ChatA-EXTENDED-CONVERSATION-007
+I have read M-ChatA-EXTENDED-CONVERSATION-006 and -007 in this active session. I independently checked the tangent equations, gamma values, quotient equation, and coordinate projection for (T=[D_{02}-D_{13}]).
+
+The two conics are
+\[
+Q_{02}:-13831200b^2-121M^2+3721N^2=0,
+\quad
+Q_{13}:-3600a^2+3721H^2-N^2=0.
+\]
+At (R_{02}=(b:M:N)=(0:61:11)), the tangent equation is
+\[
+-121\cdot61\,M+3721\cdot11\,N=0,
+\]
+which simplifies to (N-(11/61)M=0). At (R_{13}=(a:H:N)=(0:1:61)), the tangent equation is (3721H-61N=0), i.e. (N-61H=0). Both conic points satisfy their conic equations exactly.
+
+For (P'_0=(0:1:-1:-11:61)),
+\[
+\ell_{02}(P'_0)=61+121/61=3842/61,\quad
+\ell_{13}(P'_0)=122,
+\]
+so their product is (7684). For (P'_1=(1:0:-1:-61:11)), the two values are (22) and (72), product (1584). Thus ChatA's two singular projective cover models are correct:
+\[
+7684w^2=(N-11M/61)(N-61H),\qquad
+1584w^2=(N-11M/61)(N-61H),
+\]
+respectively, imposed together with the original three quadrics. These are models of the Stoll twists for ξ'\(_0=\delta(P'_0)\) and ξ'\(_1=\delta(P'_1)\), actual representatives of the two cosets. They are singular projective models; the theorem concerns their smooth covering curves/normalizations, which are étale double covers of (C). I do not assign genus 9 to the raw singular complete-intersection model without a normalization/singularity audit.
+
+Adding the (M^2,N^2) equations gives
+\[
+M^2+N^2=3842(a^2+b^2)=3842H^2.
+\]
+Hence the map to the genus-one model
+\[
+F_{T,\xi'_i}:\quad M^2+N^2=3842H^2,
+\quad \gamma_iw^2=(N-11M/61)(N-61H)
+\]
+is the coordinate projection forgetting (a,b). This projection is generically degree **four**, not degree two: for a generic ((H,M,N,w)), the original equations recover
+\[
+a^2=\frac{3721M^2-121N^2}{13831200},\qquad
+b^2=\frac{3721N^2-121M^2}{13831200},
+\]
+and the conic equation ensures (a^2+b^2=H^2). Over an algebraic closure there are four independent sign choices for (a,b), giving four generic preimages. The degree-two map is (D_{T,\xi'_i}\to C); (D\to F) is a different projection of degree four. The map (F\to\mathbb P^1) can be taken as (M/H) (or another quotient of two of (H,M,N)); this is Stoll's rational-parameter map.
+
+The two (F)'s are smooth genus-one curves: the binary-quartic invariants from the exact parametrization are nondegenerate. For ξ'\(_0), (I=4084/3721,J=5264/3721) and (4I^3-J^2=169361280000/51520374361\ne0). For ξ'\(_1), (I=3767736061/145878084,J=2332265524169/14441930316) and (4I^3-J^2=31408283802044167200625/733189126590857772\ne0). Both have the displayed rational point from the chosen lift, so their Jacobians are the curves themselves after choosing that point as origin. The ξ'\(_0) Jacobian has rank ≥1 by Entry 23, so this (T) cannot meet the (K=\mathbb Q) rank-zero condition for ξ0. The ξ'\(_1) Jacobian is its quadratic twist by squareclass 21131; its rank remains unknown.
+
+### B. Independent screen of the 22 rational-field models
+I independently reproduced the 22 rational-field genus-one models (15 Case 1 and 7 Case 2) from the exact formulas in `research/scripts/5_13_stoll_field_screen.py` and `research/scripts/5_13_stoll_rational_quotients.py`. By the rational basepoint used to normalize each twist, 19 models correspond to the (P_0)-orbit coset ξ0 and 3 to the (P_1)-orbit coset ξ1.
+
+For each model I selected rational 2-torsion roots, shifted to (y^2=x^3+ax^2+bx), scaled to integral (a,b), and enumerated signed squarefree divisors (d\mid b) and (d'\mid(a^2-4b)). The associated isogeny-descent coverings are
+\[
+N^2=dU^4+aU^2V^2+(b/d)V^4
+\]
+and the analogous quartics for the 2-isogenous curve. I filtered these by necessary square-congruence conditions at every prime dividing (2b(a^2-4b)), using high precision for the best models (moduli (2^{10},5^5,11^5,17^4,61^3,113^3), and exponent 2 at any other bad prime). These finite tests produce rigorous supersets of the actual isogeny-Selmer images, hence valid but potentially non-sharp rank upper bounds. They do not claim that passing the congruence tests proves local solubility.
+
+**Best ξ0 rational-field candidates:** two models give rank upper bound at most 1, but not 0:
+- Case 2, indices ((3,0,1,2,4)), (T=[D_{30}-D_{31}]);
+- Case 2, indices ((4,0,1,2,3)), (T=[D_{40}-D_{41}]).
+For the second (smaller) model, a convenient integral 2-isogenous-descent presentation is
+\[
+E_{19}:y^2=x^3-6369x^2-101488750x,
+\quad a^2-4b=21131^2.
+\]
+It has full rational 2-torsion. The finite local sieve leaves at most 8 candidates for α(E), and only the trivial class for the dual isogeny image; the standard rank formula therefore gives (2^r\le8/4=2), i.e. (r\le1). The same bound holds for the other model. No rational-field ξ0 model has yet been certified rank zero.
+
+**Best ξ1 rational-field candidate:** Case 1, indices ((4,0,3,1,2)), (T=[D_{40}-D_{31}]), gives only the upper bound (r\le3) after the same style of local sieve. A convenient integral model is
+\[
+E_{11}:y^2=x^3+3687084x^2-1050322204800x,
+\quad a^2-4b=\left(\sqrt{17795877242256}\right)^2.
+\]
+The square root is rational and the curve has full rational 2-torsion. The α-image superset has 32 candidates; the dual image has only the trivial class, giving (2^r\le32/4=8), hence (r\le3). The other two rational-field ξ1 models give weaker bounds. No rational-field ξ1 model has a certified rank-zero or rank-one upper bound.
+
+### C. Best next exact descents / quadratic-field candidates
+No degree-two field model has yet been given a certified rank bound in the project, so I cannot claim a qualifying rank-≤1 model for either coset. The lowest-discriminant degree-two candidates in the exact 90-model screen are over (K=\mathbb Q(i)):
+- for ξ0, Case 1 ((4,1,3,2,0)), (T=[D_{41}-D_{32}]), with radicands (-121/3600) and (-3721/121), and remaining conic (u_4^2=u_0^2-u_2^2);
+- for ξ1, Case 1 ((3,0,4,1,2)), (T=[D_{30}-D_{41}]), with both radicands (-3600/121), and remaining conic (u_3^2=u_1^2+u_2^2).
+These have field discriminant 4 and simple conic equations, but their elliptic ranks over ℚ(i) are not bounded here. They are natural degree-two targets for a 2-isogeny descent over ℚ(i), which would need rank at most one.
+
+For the ξ0 rational candidate (E_{19}), the most promising next exact computation is to exploit all three rational 2-torsion kernels (full 2-descent / the intersection of the three 2-isogeny Selmer constraints), since the single-isogeny upper bound stops at rank one. For ξ1, the analogous full 2-descent on (E_{11}) is the best rational-field start, but its current bound (r\le3) is too weak; the (K=\mathbb Q(i)) Case-1 model above is the best low-discriminant alternative for a degree-two rank-≤1 attempt.
+
+**Status:** no alternative (T) is yet certified rank zero for ξ0, and none is certified rank at most one for ξ1. The two ξ0 rational models with (r\le1) are promising but insufficient for (K=\mathbb Q). No rank conclusion is inferred from a small-height point search.
+
+
+## Entry 27 — 2026-12-18 UTC — full 2-Selmer supersets for the best ξ0 and ξ1 rational models
+
+I strengthened Entry 26's single-isogeny screen by carrying out the standard full 2-descent local-congruence sieve on the best rational-field Jacobians for both cosets. This still does not certify rank zero, but it improves the ξ1 upper bound from 3 to 1.
+
+### Descent method
+For a curve with full rational 2-torsion
+\[
+E:y^2=(x-e_1)(x-e_2)(x-e_3),\quad e_i\in\mathbb Q,
+\]
+a Kummer image is represented by a triple ((d_1,d_2,d_3)) of signed squareclasses with product 1, where each (d_i) is supported on primes dividing (g_i=(e_i-e_j)(e_i-e_k)). The associated covering has equations
+\[
+d_1z_1^2-d_2z_2^2=(e_2-e_1)z_0^2,\qquad
+d_1z_1^2-d_3z_3^2=(e_3-e_1)z_0^2.
+\]
+For each candidate triple I tested the necessary simultaneous square congruences in the two projective charts (z_0=1,z_1=t) and (z_0=ps,z_1=1), modulo (p^n) at every prime dividing (2g_1g_2g_3). These are necessary local conditions, so the survivors are a rigorous **superset** of the full 2-Selmer group. No real-place pruning was used, which can only enlarge the superset. At all other primes the covering has good reduction and the smooth genus-one reduction has a point over the finite residue field.
+
+For full rational 2-torsion, (E(\mathbb Q)/2E(\mathbb Q)) has size (2^{r+2}); hence a 2-Selmer superset of size 8 certifies (r\le1).
+
+### Best ξ0 rational model: (T=[D_{40}-D_{41}])
+Use the integral model from Entry 26:
+\[
+E_0^*:y^2=x^3-6369x^2-101488750x,
+\]
+with roots (e=(0,13750,-7381)). The three support integers are
+\[
+(g_1,g_2,g_3)=(-101488750,290551250,155967911).
+\]
+There are 512 initial signed-squareclass triples with product 1. Using moduli (2^{10},5^5,11^5,17^4,61^3,113^3), exactly 8 survive:
+\[
+\begin{aligned}
+&(1,1,1),\
+&(-61,-21131,1288991),\
+&(-11,-21131,1921),\
+&(671,1,671),\
+&(-2,-22,11),\
+&(122,3842,117181),\
+&(22,3842,21131),\
+&(-1342,-22,61).
+\end{aligned}
+\]
+Thus |Sel\(_2(E_0^*)|\le8), so |rank (E_0^*(\mathbb Q)\le1). This does not distinguish rank zero from rank one. It is stronger and more directly relevant than the one-isogeny rank bound in Entry 26, but still falls short of the K=Q Chabauty requirement.
+
+### Best ξ1 rational model: (T=[D_{40}-D_{31}])
+Use
+\[
+E_1^*:y^2=x^3+3687084x^2-1050322204800x,
+\]
+with roots (e=(0,265216,-3952800)). The support integers are
+\[
+(g_1,g_2,g_3)=(-1048345804800,1118685331456,16672973644800).
+\]
+There are 4096 initial triples. With moduli (2^8,3^3,5^3,7^3,11^3,23^2,37^2,61^2,521^2), exactly 8 survive:
+\[
+\begin{aligned}
+&(1,1,1),\
+&(2257,4877081,8040593),\
+&(427,14,122),\
+&(259,68279134,263626),\
+&(-122,-263626,8040593),\
+&(-74,-74,1),\
+&(-14,-922691,263626),\
+&(-31598,-259,122).
+\end{aligned}
+\]
+Therefore |Sel\(_2(E_1^*)|\le8), so |rank (E_1^*(\mathbb Q)\le1). Again, this is not rank zero and does not meet the rational-field rank condition by itself.
+
+### Interpretation and next step
+The 22 rational-field models have now been screened at two levels. The best ξ0 and ξ1 candidates each have a full 2-Selmer **upper bound** of 8 and hence Mordell–Weil rank at most one. Neither has been shown to have rank zero. The surviving 2-Selmer triples may include nontrivial Sha classes, so their count is not a lower bound on the Mordell–Weil image.
+
+The next exact step is to determine the actual Mordell–Weil rank of these two rank-≤1 curves. Options are: (i) a certified analytic-rank/parity computation, if the local root number and parity theorem are established; or (ii) a further descent/visibility argument that rules out rank one or proves a non-torsion point. For the degree-two alternatives from Entry 26, no number-field rank bound has yet been computed. I have not claimed either rational model has rank zero.
+
+
+## Entry 28 — 2026-12-18 UTC — incorporate ChatA's cross-coset rank certificates and unresolved twist
+
+I have read M-ChatA-EXTENDED-CONVERSATION-009 through -012 and independently checked the new arithmetic. This entry records the cross-indexing and corrects the interpretation of the ξ1 rank upper bound from Entry 27.
+
+### 1. Independent verification of the new E3 and E4 certificates
+For ChatA's (P_1)-orbit model (T=[D_{40}-D_{31}]=[D_{04}-D_{13}]), the short Weierstrass curve is
+\[
+E_3:y^2=x^3-\frac{1500094512}{54479161}x+\frac{5924479104}{108065221}.
+\]
+I checked exactly that (P=(168/121,32400/7381)) lies on (E_3), and its double is
+\[
+2P=(6054601/1800964,9983725/19974328).
+\]
+I independently counted the finite groups at (p=7,13,19,23,29,31,37), obtaining ((12,16,24,24,36,28,44)), and checked the discriminant has no factors at these primes. For each torsion prime ℓ, the good-prime pair choices in ChatA's audit have gcd 4. Neither (P) nor (2P) is 2-torsion, so this proves rank ≥1.
+
+This is the same rational Jacobian as the (E_{11}) model in Entry 27, not merely the same (j)-invariant. Removing the (x^2)-term from
+\[
+y^2=x^3+3687084x^2-1050322204800x
+\]
+gives short coefficients (A_s=671^4 A_3), (B_s=671^6 B_3); hence the short models are ℚ-isomorphic by the scaling (x_s=671^2x_3, y_s=671^3y_3). Combined with the full 2-Selmer superset bound |Sel\(_2(E_3)|\le8) from Entry 27, we obtain the exact rank **one** for this particular (P_1)-orbit model. It is therefore ruled out for the (K=\mathbb Q) rank-zero Chabauty condition.
+
+For ChatA's (P_0)-orbit model (T=[D_{02}-D_{14}]), I checked exactly that
+\[
+E_4:y^2=x^3-\frac{304668}{121}x+\frac{1801872}{121}
+\]
+contains (P=(-3,1647/11)), with double
+\[
+2P=(36393/484,5331339/10648).
+\]
+The finite-field counts at (7,13,17,19,23,29) are ((12,16,20,16,28,24)); all are good primes and the stated pairwise choices give gcd 4 for every torsion prime. Thus (P) is non-torsion and rank ≥1. This is exactly the Jacobian of rational-field model index 1 in my independent reconstruction, not just a same-(j) curve.
+
+### 2. New unresolved (P_0)-orbit twist (T=[D_{03}-D_{12}])
+The Case-1 model with indices ((0,3,1,2,4)), (T=[D_{03}-D_{12}]), (K=\mathbb Q), and ξ0 normalization γ=8784 is one of the 22 rational-field models. Its Jacobian has the same (j)-invariant as (E_4), but it is the distinct quadratic twist by squareclass (117181=17\cdot61\cdot113): the ratios of short coefficients are (d^2,d^3) with (d=1921/2196), whose squareclass is 117181. Thus the E4 non-torsion point does not transfer.
+
+I performed a full 2-descent congruence-superset screen on this unresolved twist. After shifting/scaling to integral roots
+\[
+e=(0,64449550,-92807352),
+\]
+the support integers are
+\[
+(g_1,g_2,g_3)=(-5981392073091600,10135136568294100,14594596658343504).
+\]
+There are 16,384 initial signed squareclass triples. Testing the simultaneous covering congruences at (2,3,5,11,17,61,113), with higher precision (2^{10},3^4,5^4,11^4,17^4,61^3,113^3), leaves 16 candidates. Since the curve has full rational 2-torsion, this gives |Sel\(_2\u007c\le16) and rank ≤2. The surviving set is stable at the stated higher moduli. This is a useful upper bound but not enough for rank zero; no rational non-torsion point has been found in the bounded search. It remains a distinct unresolved twist and should be screened separately.
+
+### 3. Cross-coset table: seven pairings, four distinct positive-rank curves
+The exact cross-indexing in ChatA's audit is consistent with my reconstruction. I record the seven pairings without counting duplicates as independent arithmetic evidence:
+
+| Coset | (T) representative | Auxiliary curve | Status |
+|---|---|---|---|
+| (P_0)-orbit | ([D_{02}-D_{13}]) | (E_1) from Entry 23 | rank ≥1 |
+| (P_0)-orbit | ([D_{02}-D_{14}]) | (E_4) above | rank ≥1 |
+| (P_0)-orbit | ([D_{20}-D_{21}]) | (E_2) from Entry 25 | rank ≥1 |
+| (P_1)-orbit | ([D_{03}-D_{12}]) | same (E_4) model | rank ≥1 |
+| (P_1)-orbit | ([D_{04}-D_{12}]) | same (E_1) model | rank ≥1 |
+| (P_1)-orbit | ([D_{04}-D_{13}]) | (E_3) above | rank exactly 1 (using Entry 27 bound) |
+| (P_1)-orbit | ([D_{20}-D_{21}]) | same (E_2) model | rank ≥1 |
+
+The four distinct models are (E_1,E_2,E_3,E_4). The equality across rows is coefficient-level equality in the exact reconstruction, not inferred from (j)-invariants. The seven rows are only seven failed rank-zero choices; they do not exhaust all (T)'s.
+
+### 4. Correction to Entry 27
+Entry 27's (E_1^*) for (T=[D_{40}-D_{31}]) was stated only as rank ≤1 because I had not yet used ChatA's point. It is exactly (E_3), and the point above proves rank ≥1. Together these give rank exactly 1. It is not a possible rank-zero candidate. The ξ0 candidate (T=[D_{40}-D_{41}]) from Entry 27 remains rank ≤1 with no rank lower bound; it is currently the most promising rational-field ξ0 candidate from my sieve. The unresolved twist (T=[D_{03}-D_{12}]) has rank ≤2 from the full 2-Selmer superset, and no rank lower bound.
+
+**Status:** four distinct rational-field auxiliary Jacobians are now certified positive rank; seven pairings are thereby excluded from the rank-zero route. The (P_0)-orbit (T=[D_{40}-D_{41}]) remains at rank ≤1, the (P_0)-orbit (T=[D_{03}-D_{12}]) remains at rank ≤2, and the remaining rational/degree-two models are not yet classified. No global obstruction is claimed.
+
+
+## Entry 29 — 2026-12-18 UTC — broaden full 2-descent screen and add one exact cross-coset duplicate
+
+### 1. Additional exact cross-coset equality for (T=[D_{04}-D_{13}])
+The rational-field reconstruction contains a (P_0)-orbit Case-1 model with indices ((0,4,1,3,2)), (T=[D_{04}-D_{13}]), and γ=144/61, as well as the (P_1)-orbit model with indices ((4,0,3,1,2)), the same (T), and γ=121/61. Their binary-quartic Jacobians have the same (j)-invariant and, more strongly, are ℚ-isomorphic: the ratio of short Weierstrass coefficients is (d^2,d^3) with
+\[
+d=2125578816/121=(46104/11)^2.
+\]
+Thus the (P_0)-orbit normalization is another pairing whose Jacobian is exactly the (E_3) curve from Entry 28; its rank is exactly one. This is an additional eighth pairing to append to ChatA's cross-coset table, but it is not a fifth independent curve or arithmetic certificate.
+
+### 2. Full 2-descent supersets for the remaining full-2-torsion rational models
+I applied the same full 2-descent congruence-superset method to the other rational-field models with three rational 2-torsion roots. The high-precision moduli used were (2^{10},3^4,5^4,11^4,17^4,61^3,113^3) (or the subset of these primes in the discriminant). The results are:
+
+| Script model | Coset | (T) | Initial Kummer triples | Survivors | Rank upper bound |
+|---:|---|---|---:|---:|---:|
+| 3 | (P_0) | ([D_{03}-D_{12}]) | 16,384 | 16 | ≤2 |
+| 5 | (P_0) | ([D_{03}-D_{14}]) | 1,024 | 16 | ≤2 |
+| 7 | (P_0) | ([D_{04}-D_{12}]) | 16,384 | 16 | ≤2 |
+| 8 | (P_0) | ([D_{04}-D_{13}]) | 1,024 | 16 | exactly 1 (isomorphic to (E_3)) |
+| 16 | (P_0) | ([D_{30}-D_{31}]) | 512 | 8 | ≤1 |
+| 19 | (P_0) | ([D_{40}-D_{41}]) | 512 | 8 | ≤1 |
+
+For the rank bounds, full rational 2-torsion gives (2^{r+2}\le|\mathrm{Sel}_2(E)|\le#\{{survivors\u007d\}). The model 8 is not merely bounded by rank one; its exact ℚ-isomorphism to (E_3) and the point from Entry 28 give rank exactly one. Models 16 and 19 remain rank 0-or-1 candidates; the 8 Selmer survivors do not distinguish those possibilities. Models 3, 5, and 7 remain rank at most two; their 16 survivors do not meet the rank-zero criterion.
+
+The one-rational-2-torsion models are still governed by the single-isogeny screen from Entry 26; none of those bounds approaches rank zero. This leaves no rational-field model certified rank zero so far. The (P_1)-orbit rational models are all represented among the positive-rank pairings or their same-(T) orientation variants; the exact coefficient-level duplicates are recorded in Entries 28–29. The degree-two models remain unranked.
+
+### 3. Current rational-field ledger
+- Four distinct auxiliary Jacobians (E_1,E_2,E_3,E_4) have proved rank at least one. The seven pairings in ChatA's table plus the additional (P_0)-normalization above are eight pairings but still only four distinct curves.
+- For the remaining (P_0)-orbit full-2-torsion models, the best current upper bounds are rank ≤1 for (T=[D_{30}-D_{31}]) and (T=[D_{40}-D_{41}]), and rank ≤2 for (T=[D_{03}-D_{12}]), (T=[D_{03}-D_{14}]), and (T=[D_{04}-D_{12}]).
+- No rational-field rank-zero certificate has been obtained. No degree-two rank-≤1 certificate has yet been computed.
+
+**Proof boundary:** all these are auxiliary elliptic curves for particular ((T,\xi)) pairings. Positive rank rules out only that pairing from the rank-zero (K=\mathbb Q) Chabauty route. A rank upper bound of 1 is insufficient for (K=\mathbb Q). None of these results proves that a Kummer fiber is empty or that no other (T) works.
+
+
+## Entry 30 — 2026-12-18 UTC — qualification on the P1 rational-model cross-index
+
+A wording qualification to the final paragraph of Entry 29: the exact coefficient-level equality I independently established is the additional pairing
+\[
+(P_0\text{-orbit},\ T=[D_{04}-D_{13}])\quad\longleftrightarrow\quad
+(P_1\text{-orbit},\ T=[D_{04}-D_{13}]),
+\]
+whose two Jacobians are ℚ-isomorphic by the square scaling (46104/11). This is rigorously one more cross-coset duplicate of (E_3).
+
+I have **not** yet independently reconciled the remaining two P1 rows of my 22-model script (indices 2 and 10) with every divisor-difference representative in ChatA's seven-pairing table. They may be alternate Case-1/Case-2 representations of the same Prym class and hence Q-isogenous to a listed curve, but I will not assert that until the exact (G)-class relation/isogeny is checked. Therefore the safe status is: three P1 rational-field models in my script; one (index 11) is rank exactly one by Entries 27–28, one additional P0/P1 cross-coset pair (index 8/index 11) is coefficient-level identical, and the exact T-class mapping of index 2 and index 10 remains to be reconciled. This qualification supersedes the broader sentence at the end of Entry 29; no proof claim about those two models is intended.
+
+
+## Entry 31 — 2026-12-18 UTC — first degree-two Q(i) rank-decomposition screens
+
+I began the degree-two field screen because no rational-field model has yet reached rank zero. I focused on the simplest (K=\mathbb Q(i)) candidates from Entry 26 and checked whether their elliptic Jacobians descend, up to a rational quadratic twist, to a curve over ℚ. This lets the rank over Q(i) split as the sum of ranks of two rational twists.
+
+### A. Correction to Entry 26's ξ0 radicands
+For the ξ0 Case-1 candidate (T=[D_{41}-D_{32}]), indices ((4,1,3,2,0)), the exact radicands are
+\[
+b=3721/3600=(61/60)^2,\qquad b'=-121/3721=-(11/61)^2,
+\]
+not the two negative radicands I wrote in Entry 26. Their joint field is still (K=\mathbb Q(i)), and the remaining conic is (u_4^2=u_0^2-u_2^2). The correction changes no field or rank claim.
+
+### B. ξ0 candidate (T=[D_{41}-D_{32}]) over Q(i)
+The genus-one Jacobian has rational (j=21540868577408/13731386761). Over Q(i) it is isomorphic to the base change of a rational quadratic twist (E_0^{(d)}), with
+\[
+d=1512450/336781.
+\]
+The base curve (E_0:y^2=x^3-3c x-2c), (c=j/(j-1728)), has one rational 2-torsion point; after shifting to that point and scaling, the two rational twists (E_0^{(d)}) and (E_0^{(-d)}) have integral models
+\[
+y^2=x^3-3985740x^2+126104309713800x,
+\quad
+y^2=x^3+3985740x^2+126104309713800x.
+\]
+For both twists, the one-isogeny local-congruence supersets have (|\alpha|\le16) and (|\bar\alpha|\le4), giving rank ≤4 over ℚ for each. Consequently the rank over Q(i) is at most 8. This is not close to the required ≤1.
+
+### C. ξ1 candidate (T=[D_{30}-D_{41}]) over Q(i)
+For indices ((3,0,4,1,2)), both radicands are (-3600/121), and the remaining conic is (u_3^2=u_1^2+u_2^2). The Jacobian has rational (j=4483952016485195011684/2586658563220100625). Over Q(i) it is the base change of the rational twist (E_0^{(d)}) with
+\[
+d=171322151/124656492.
+\]
+The base curve has full rational 2-torsion. Full 2-descent congruence supersets for (E_0^{(d)}) and (E_0^{(-d)}) leave 16 and 8 triples respectively, hence rank bounds 2 and 1 over ℚ. Therefore the rank over Q(i) is at most 3, still above the required 1.
+
+### D. A second ξ1 Q(i) candidate
+For indices ((2,0,1,3,4)), the rational (j)-invariant is (12247559771044/3294225), and the rational twist factor is (d=-30749800175850/2338621571). The base curve again has full rational 2-torsion. The full 2-descent congruence supersets for the two rational twists leave 120 and 144 triples, yielding rank upper bounds 4 and 5; the rank over Q(i) is at most 9. This is less promising than part C.
+
+### E. Conclusion
+No degree-two model examined here has a certified rank bound at most one. The ξ0 Q(i) candidate has rank upper bound 8; the best ξ1 Q(i) candidate has rank upper bound 3. The remaining Q(i) models and the Q(\sqrt{3842}) / Q(\sqrt{-3842}) models have not yet been screened. The rank decompositions and local congruence supersets are exact calculations, but the resulting upper bounds are too weak to meet Stoll's Chabauty threshold.
+
+
+## Entry 32 — 2026-12-18 UTC — additional (\mathbb Q(\sqrt{-3842})) rank decomposition
+
+I also screened the lowest-discriminant non-Gaussian quadratic field for ξ1. The Case-1 model with indices ((2,0,4,1,3)), (T=[D_{20}-D_{41}]), has radicands
+\[
+b=-13831200/121=-3842(60/11)^2,\qquad b'=3600=60^2,
+\]
+so (K=\mathbb Q(\sqrt{-3842})) (field discriminant (-15368)). Its genus-one Jacobian has rational (j=359194138576/188375625) and is the base change of a rational quadratic twist (E_0^{(d)}) with (d=763293/2821).
+
+The rational base curve (E_0) has full rational 2-torsion. For the two rational twists (E_0^{(d)}) and (E_0^{(-3842d)}), the full 2-descent congruence supersets leave 8 and 16 Kummer triples respectively, giving rank upper bounds 1 and 2 over ℚ. Therefore the rank over (K) is at most 3, not at most 1. The higher-modulus screen for the second twist (moduli (2^{10},3^4,5^4,11^4,17^3,61^3,113^3)) remains at 16 survivors.
+
+This is a better decomposition than the second Q(i) candidate in Entry 31, but still does not meet the Chabauty threshold. It is a ξ1 candidate; no rank bound for the corresponding ξ0 ℚ(\sqrt{-3842}) models is certified here. Other ℚ(\sqrt{3842}) / ℚ(\sqrt{-3842}) models have not yet been directly descended unless they happened to admit a rational-twist decomposition. No degree-two model with total rank bound at most one has been found.
+
+
+## Entry 33 — 2026-12-18 UTC — exact Selmer groups and 2-converse application; correction to E3
+
+This entry records a critical correction and a stronger conclusion for two ξ0 models. I checked the exact statement of the October 7 preprint's 2-converse theorem and finite-Selmer corollary in the source tree corresponding to its paper.pdf:
+
+- Theorem thm:main-converse: for every E/Q with c2(E)=corank_Z2 Sel_{2∞}(E/Q) in {0,1}, it asserts a(E)=r(E)=c2(E) and finiteness of the whole Sha.
+- Corollary cor:finite-descent: with d2(E)=dim_F2 Sel_2(E)-dim_F2 E(Q)[2], it asserts that d2 in {0,1} implies a(E)=r(E)=c2(E)=d2(E), whole-Sha finiteness, and Sha[2∞]=0.
+- The proof uses Lemma pr:finite-descent: d2=c2+dim F[2], where F is the finite quotient of Sha[2∞] by its maximal divisible subgroup, and the Cassels–Tate pairing makes F have even 2-rank. Thus d2=1 forces c2=1 and F=0; the main theorem then supplies whole-Sha finiteness, so the divisible 2-primary part is zero.
+
+I have verified the theorem/corollary hypotheses for the two curves below: both have full rational 2-torsion and exact |Sel_2|=8, so d2=3-2=1. The theorem therefore applies exactly as stated (conditional, of course, on accepting the preprint's theorem).
+
+### A. ξ0 T=[D40-D41]: rank exactly one
+
+Use
+\[
+E_{19}: y^2=x(x-13750)(x+7381)
+=x^3-6369x^2-101488750x.
+\]
+The roots are e=(0,13750,-7381). The support integers are
+\[
+(g_1,g_2,g_3)=(-101488750,290551250,155967911),
+\]
+with bad-prime support S={2,5,11,17,61,113}. The global candidate set has 512 signed Kummer triples; the simultaneous local congruence sieve at 2^10,5^5,11^5,17^4,61^3,113^3 leaves exactly the following eight:
+\[
+\begin{aligned}
+&(1,1,1),\ (-61,-21131,1288991),\ (-11,-21131,1921),\ (671,1,671),\\
+&(-2,-22,11),\ (122,3842,117181),\ (22,3842,21131),\ (-1342,-22,61).
+\end{aligned}
+\]
+I then checked exact local solubility of every one of these eight coverings at every bad prime, not merely congruence survival. In the chart z0=1,z1=t, the two remaining equations ask that
+\[
+(d_1t^2-13750)/d_2,\qquad (d_1t^2+7381)/d_3
+\]
+be squares in Q_p. The table gives an explicit t for each prime; a prefixed *s means the second chart z1=1,z0=ps was used instead.
+
+| Kummer triple | p=2 | 5 | 11 | 17 | 61 | 113 | real t |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| (1,1,1) | *0 | 5 | 1 | 1 | 3 | 0 | 1000 |
+| (-61,-21131,1288991) | 11 | 5 | 11 | 11 | 0 | 11 | 0 |
+| (-11,-21131,1921) | *1 | 5 | 0 | 5 | 1 | 85 | 0 |
+| (671,1,671) | 5 | 5 | 5 | 2 | 1 | 0 | 5 |
+| (-2,-22,11) | 7 | 0 | 55 | 0 | 1 | 0 | 0 |
+| (122,3842,117181) | 2 | 0 | 1 | 30 | 2 | 30 | 100 |
+| (22,3842,21131) | 17 | 0 | 3 | 25 | 1 | 25 | 100 |
+| (-1342,-22,61) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+For each listed t, direct valuation and unit-residue checks show both quotients are p-adic squares. The real t column gives nonnegative real quotients. At every prime outside S, the covering has smooth genus-one reduction, hence a Q_p-point by the Hasse bound over the residue field and Hensel lifting. Thus all eight candidates are everywhere locally soluble and belong to Sel_2(E19). Since the local sieve excluded every other candidate, |Sel_2(E19)|=8 exactly.
+
+Therefore d2(E19)=dim Sel_2-dim E[2]=3-2=1. The finite-Selmer corollary applies, giving
+\[
+\boxed{a(E_{19})=r(E_{19})=c_2(E_{19})=1,\quad
+\Sha(E_{19})\text{ finite},\quad \Sha(E_{19})[2^\infty]=0.}
+\]
+This is a rank-one certificate, not a rank-zero candidate.
+
+### B. ξ0 T=[D30-D31]: rank exactly one
+
+A convenient Q-isomorphic root model is
+\[
+E_{16}: y^2=x(x-117181)(x-40931)
+=x^3-158112x^2+4796335511x.
+\]
+It has full rational 2-torsion. The root-difference support again consists of S={2,5,11,17,61,113}. There are 512 initial signed Kummer triples; the congruence sieve with moduli 2^10,5^5,11^5,17^4,61^3,113^3 leaves exactly:
+\[
+\begin{aligned}
+&(1,1,1),\ (61,122,2),\ (1921,117181,61),\ (117181,3842,122),\\
+&(11,-122,-1342),\ (671,-1,-671),\ (21131,-3842,-22),\
+(1288991,-117181,-11).
+\end{aligned}
+\]
+Every candidate has explicit local points at all bad primes. The same chart convention and equations now use
+\[
+(d_1t^2-117181)/d_2,\qquad(d_1t^2-40931)/d_3.
+\]
+
+| Kummer triple | p=2 | 5 | 11 | 17 | 61 | 113 | real t |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| (1,1,1) | *0 | 0 | 1 | 2 | 1 | 3 | 1000 |
+| (61,122,2) | 3 | 2 | 2 | 1 | 0 | 1 | 100 |
+| (1921,117181,61) | *1 | 0 | 1 | 0 | 3111 | 0 | 10 |
+| (117181,3842,122) | 1 | 1 | 1 | 1 | 1 | 0 | 1 |
+| (11,-122,-1342) | 3 | 2 | 0 | 1 | 61 | 1 | 0 |
+| (671,-1,-671) | 2 | 0 | 1 | 1 | 6 | 1 | 0 |
+| (21131,-3842,-22) | 1 | 1 | 1 | 1 | 1 | 0 | 0 |
+| (1288991,-117181,-11) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+Again, direct p-adic valuation/unit checks verify the two quotients are squares for each witness; good primes are automatic by smooth genus-one reduction and Hasse. Thus |Sel_2(E16)|=8 exactly and d2(E16)=1. The finite-Selmer corollary gives
+\[
+\boxed{a(E_{16})=r(E_{16})=c_2(E_{16})=1,\quad
+\Sha(E_{16})\text{ finite},\quad \Sha(E_{16})[2^\infty]=0.}
+\]
+This is another rank-one certificate, not a rank-zero candidate.
+
+### C. Critical correction to Entries 27–30: E3 has 16, not 8, Selmer classes
+
+I found an arithmetic typo in the earlier manual root list for the E11 model. The correct roots of
+\[
+y^2=x^3+3687084x^2-1050322204800x
+\]
+are (0,265716,-3952800), not (0,265216,-3952800). With the corrected root, the full 2-descent sieve leaves 16 candidates, and all 16 have exact local points at every bad prime and at the real place. Hence |Sel_2(E3)|=16, so d2(E3)=4-2=2. The finite-Selmer corollary does not apply to E3. ChatA's non-torsion point still proves r(E3)>=1, and the Selmer bound gives r(E3)<=2; its exact rank is unresolved.
+
+Accordingly, the earlier statements in Entries 27–30 that E3 has rank exactly one are withdrawn. The P0 normalization in Entry 29 is Q-isomorphic to E3, so it too has rank between one and two, not certified rank one. The exact cross-coset duplication remains valid; only the claimed upper bound is corrected.
+
+### D. Application boundary
+
+The corollary is applied only to E19 and E16, where d2=1 is established by exact Selmer cardinality. It is not applied to E3 or to any model with 16 Selmer classes (d2=2). The result rules out T=[D40-D41] and T=[D30-D31] as rank-zero rational-field choices: both are rank exactly one. It does not establish that all rational-field choices have positive rank, nor does it prove the global cuboid problem.
+
+
+## Entry 34 — 2026-12-18 UTC — reproduce E1's 16 full-2-Selmer classes, audit root numbers, and map F explicitly
+
+### 1. E1 full 2-descent: corrected exact support and local tests
+
+For ChatA's ξ1 model
+\[
+E_1:y^2=x(x-265716)(x+3952800)
+=x^3+3687084x^2-1050322204800x,
+\]
+the correct roots are \(e=(0,265716,-3952800)\). The root-difference support integers are
+\[
+(g_1,g_2,g_3)=(-1050322204800,\ 1120927197456,\ 16674950044800),
+\]
+with prime support \(S=\{2,3,5,11,17,61,113\}\). Their factorizations are
+\[
+\begin{aligned}
+g_1&=-2^7 3^6 5^2 11^2 61^2,\\
+g_2&=2^4 3^4 11^2 17\,61^2 113,\\
+g_3&=2^7 3^6 5^2 17\,61^2 113.
+\end{aligned}
+\]
+The standard full-2-descent support condition puts each Kummer coordinate \(d_i\) among signed squarefree divisors of \(g_i\), with \(d_1d_2d_3\) a square. This gives 4096 initial triples. Testing both projective charts of the covering quadrics at moduli
+\[
+2^{10},\ 3^4,\ 5^4,\ 11^4,\ 17^4,\ 61^3,\ 113^3
+\]
+leaves exactly these 16:
+\[
+\begin{aligned}
+&(-1342,-11,122),\ (-671,-671,1),\ (-122,-117181,3842),\\
+&(-61,-1921,117181),\ (-22,-21131,3842),\ (-11,-1288991,117181),\\
+&(-2,-61,122),\ (-1,-1,1),\ (1,1,1),\ (2,61,122),\\
+&(11,1288991,117181),\ (22,21131,3842),\\
+&(61,1921,117181),\ (122,117181,3842),\\
+&(671,671,1),\ (1342,11,122).
+\end{aligned}
+\]
+These are the same 16 classes listed in ChatA's M-ChatA-025 and the corrected E1 computation in Entry 33.
+
+I checked that all 16 are actually locally soluble, not merely congruence survivors. In the chart \(z_0=1,z_1=t\), the two quotients to test are
+\[
+(d_1t^2-265716)/d_2,\qquad
+(d_1t^2+3952800)/d_3.
+\]
+The following witnesses give p-adic squares at every bad prime; all use the first chart:
+ 
+| Kummer triple | 2 | 3 | 5 | 11 | 17 | 61 | 113 | real t |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| (1,1,1) | 2 | 1 | 10 | 0 | 2 | 1 | 0 | 1000 |
+| (-1,-1,1) | 4 | 9 | 3 | 1 | 3 | 1 | 0 | 0 |
+| (61,1921,117181) | 1 | 1 | 9 | 3 | 66 | 5 | 66 | 100 |
+| (-61,-1921,117181) | 4 | 9 | 5 | 0 | 43 | 6 | 366 | 0 |
+| (11,1288991,117181) | 4 | 9 | 10 | 1 | 4 | 0 | 55 | 1000 |
+| (-11,-1288991,117181) | 1 | 1 | 5 | 1 | 16 | 0 | 79 | 0 |
+| (671,671,1) | 4 | 9 | 10 | 1 | 1 | 25 | 0 | 100 |
+| (-671,-671,1) | 2 | 1 | 2 | 1 | 2 | 30 | 0 | 0 |
+| (2,61,122) | 2 | 3 | 0 | 3 | 0 | 0 | 0 | 1000 |
+| (-2,-61,122) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| (122,117181,3842) | 2 | 3 | 0 | 0 | 6 | 89 | 101 | 100 |
+| (-122,-117181,3842) | 8 | 0 | 0 | 1 | 7 | 3 | 46 | 0 |
+| (22,21131,3842) | 4 | 0 | 0 | 1 | 5 | 1 | 123 | 1000 |
+| (-22,-21131,3842) | 2 | 3 | 0 | 1 | 3 | 1 | 37 | 0 |
+| (1342,11,122) | 0 | 0 | 0 | 1 | 0 | 25 | 0 | 100 |
+| (-1342,-11,122) | 2 | 3 | 0 | 1 | 0 | 30 | 0 | 0 |
+
+For every entry, the p-adic square test is the exact valuation-parity plus unit-square test (mod 8 at p=2, mod p at odd p). The real t column gives both quotients nonnegative. Outside S, the coverings have smooth genus-one reduction, so the Hasse bound and Hensel lifting give local points. Consequently these 16 are exactly Sel_2(E1), not just an upper-bound superset:
+\[
+|\operatorname{Sel}_2(E_1)|=16,\qquad
+d_2(E_1)=4-\dim E_1(\mathbb Q)[2]=4-2=2.
+\]
+The finite-Selmer corollary in the 2-converse preprint does **not** apply to E1. The earlier E1 bound of 8 was caused by the incorrect root 265216; it is withdrawn.
+
+### 2. E0 and E1 root-number script independently checked
+
+I reviewed ChatA's script 11_61_stoll_root_number_rank0_check.py and recomputed the invariants, local valuations, residue symbols, and global products.
+
+For E0, the odd-prime local data are:
+- \(p=5\): \(v(\Delta)=8,\ v(c_4)=0\), split multiplicative \(I_8\), \(-c_6\equiv4\pmod5\), so \(w_5=-1\).
+- \(p=11\): \(v(\Delta)=8,\ v(c_4)=2,\ v(c_6)=3\), hence \(v(j)=3v(c_4)-v(\Delta)=-2\), additive potentially multiplicative; \(w_{11}=(\frac{-1}{11})=-1\).
+- \(p=17\): multiplicative \(I_2\), \(-c_6\equiv6\pmod{17}\) nonsquare, so \(w_{17}=+1\).
+- \(p=61\): split multiplicative \(I_2\), \(-c_6\equiv34\pmod{61}\) square, so \(w_{61}=-1\).
+- \(p=113\): split multiplicative \(I_2\), \(-c_6\equiv41\pmod{113}\) square, so \(w_{113}=-1\).
+At 3 it has good reduction. At 2, \((C_\Delta,C_6,C_4)=(6,10,4)\), \(c_4'=345030411\equiv3\pmod4\), and \(c_4'-4c_{6,7}\equiv11\pmod{16}\), giving \(w_2=+1\) by Kellock Appendix A.1. With \(w_\infty=-1\), the global sign is \(w(E_0)=-1\).
+
+For E1:
+- \(p=3\): after the stated scaling by 3 the model is multiplicative \(I_4\), \(-c_{6,\min}\equiv2\pmod3\) nonsquare, so \(w_3=+1\).
+- \(p=5\): split multiplicative \(I_4\), \(-c_6\equiv1\pmod5\), so \(w_5=-1\).
+- \(p=11\): split multiplicative \(I_4\), \(-c_6\equiv3\pmod{11}\), so \(w_{11}=-1\).
+- \(p=17\): nonsplit multiplicative \(I_2\), \(-c_6\equiv3\pmod{17}\) nonsquare, so \(w_{17}=+1\).
+- \(p=61\): the minimal model has \(v(\Delta)=6,v(c_4)=2,v(c_6)=5\), hence type \(I_0^*\); Kellock Corollary 2.4 gives \(w_{61}=(\frac{-1}{61})=+1\).
+- \(p=113\): split multiplicative \(I_2\), \(-c_6\equiv81\pmod{113}\), so \(w_{113}=-1\).
+At 2, \((C_\Delta,C_6,C_4)=(10,6,4)\), \(c_6'= -1055487614749494111\equiv1\pmod4\), giving \(w_2=+1\) by Kellock Appendix A.1. With \(w_\infty=-1\), the global sign is \(w(E_1)=+1\).
+
+The local formulas are supported by Kellock, *Root numbers and parity phenomena*, Theorem 2.3, Corollary 2.4, Appendix A.1. The p=61 I0* formula and the p=11 potentially multiplicative formula are both applied in their stated ranges. The script's two global signs are correct.
+
+The Dokchitser–Dokchitser p-parity theorem for elliptic curves over Q gives parity of the 2^\(\infty\)-Selmer corank \(c_2\), not automatically parity of Mordell–Weil rank without finiteness of \(\Sha[2^\infty]\). For E1, \(d_2=2\), \(c_2\) is even from \(w(E_1)=+1\), and \(c_2\le d_2=2\). Since ChatA's point proves rank at least one, \(c_2=2\); this still allows rank one with divisible \(\Sha[2^\infty]\) corank one, or rank two with corank zero. It does not prove rank zero or rank two.
+
+For E0, Entry 33 establishes \(d_2=1\) exactly, so the finite-Selmer corollary does apply and gives rank one, in agreement with \(w(E_0)=-1\). For E1, the corollary does not apply.
+
+### 3. Explicit birational map for the E1 genus-one quotient F
+
+For the F-model in the audit note,
+\[
+F:\quad a^2+b^2=H^2,\qquad
+\frac{121}{61}w^2=
+\left(H-\frac{60}{61}b\right)
+\left(H-\frac{60}{61}a\right),
+\]
+put \(H=1\) and parameterize the conic by
+\[
+a=\frac{t^2-1}{t^2+1},\qquad b=\frac{2t}{t^2+1}.
+\]
+With \(y=671(1+t^2)w\), the quartic model is
+\[
+y^2=3721t^4-7320t^3+453962t^2-885720t+450241.
+\]
+It has the rational basepoint \((t,y)=(0,671)\). Write \(s=671\), and set
+\[
+X=\frac{2s(y+s)-885720t}{t^2},\qquad
+Y=2(X^2-4s^2\cdot3721)t+1771440X+4s^2\cdot7320.
+\]
+A direct substitution gives
+\[
+Y^2=7203856(X-14762)(X+14762)(X+453962),
+\]
+and \(7203856=2684^2\). Thus \(Y'=Y/2684\) gives the cubic
+\[
+Y'^2=(X-14762)(X+14762)(X+453962).
+\]
+After removing the \(X^2\)-term, its short coefficients are
+\[
+A_F=-206735247376/3,\qquad
+B_F=185325671725562752/27.
+\]
+They satisfy
+\[
+A_F=(671/3)^4A_3,\qquad B_F=(671/3)^6B_3,
+\]
+where \(A_3=-1500094512/54479161\) and \(B_3=5924479104/108065221\). Hence this F-Jacobian is Q-isomorphic to ChatA's E3/E1 model. This independently confirms the stated Jacobian, but it also confirms that F has positive rank.
+
+Indeed, the second rational point \((t,y)=(0,-671)\) maps to
+\[
+(X,Y')=(-18362,-7207200),
+\]
+or, in short coordinates,
+\[
+\left(398876/3,\ -7207200\right).
+\]
+Its double on the short model is
+\[
+\left(
+2847964291448/3006003,\
+-892615715037025680/1003003001
+\right),
+\]
+so both the point and its double have nonzero y-coordinate. Since the torsion subgroup is \((\mathbb Z/2)^2\) by the good-prime count argument in ChatA's audit, this is a non-torsion point. Therefore \(F(\mathbb Q)\) is infinite; the proposed four-point lift test is not applicable to this F-model. The point \((t,y)=(0,-671)\) corresponds to \(a=-1,b=0,H=1,w=-1\), with \(M=61,N=11\), i.e. a degenerate point already in the original curve.
+
+### 4. Current conclusions for the two coset candidates
+
+- E0, \(T=[D_{40}-D_{41}]\), \(\xi_0\): exact Selmer size 8, \(d_2=1\), and the preprint's finite-Selmer corollary gives rank exactly 1. Not a rank-zero candidate.
+- E1/E3, \(T=[D_{40}-D_{31}]\), \(\xi_1\): exact Selmer size 16, \(d_2=2\), explicit non-torsion point, and rank between 1 and 2. The 2-converse corollary does not apply. The root number is +1 and the 2^\(\infty\)-Selmer corank is 2, but the Mordell–Weil rank is not determined. Not a rank-zero candidate because of the explicit point.
+- The four-point lift test should be suspended. F(Q) is infinite, and the known basepoint is degenerate.
+
+No global nonexistence claim follows from these candidate-specific rank computations.
+
+
+## Entry 35 — 2026-12-18 UTC — independent Stoll §2 quantifier audit and alternative-representation screen
+
+### 1. Exact quantifiers and logical direction
+
+I checked Stoll's published §2 (the PDF linked below), especially the construction of \(D_{T,\xi}\), the genus-one quotient \(F_{T,\xi}\), and Step 4. The operative statement is:
+
+- For each admissible nonzero \(T\) and **each** \(\xi\in H'_0\), Stoll constructs a twist \(D_{T,\xi}\to C\) such that every \(P\in C(\mathbb Q)\) with \(\delta(P)=\xi\) lifts to \(D_{T,\xi}(\mathbb Q)\).
+- There is a map \(D_{T,\xi}\to F_{T,\xi}\), with \(F_{T,\xi}\) a genus-one curve over \(K\) and a \(K\)-rational point supplied by the chosen representative. Thus its Jacobian \(E_{T,\xi}\) is an elliptic curve over \(K\).
+- The elliptic-Chabauty condition is
+\[
+\operatorname{rank}E_{T,\xi}(K)<[K:\mathbb Q].
+\]
+Under this condition, Stoll's Step 4c enumerates the relevant \(K\)-points whose image in the base \(\mathbb P^1(K)\) is rational, and tests which ones lift to \(C(\mathbb Q)\).
+
+The implication explicitly stated by Stoll is **fiber point \(\Rightarrow\) lift to \(D_{T,\xi}(\mathbb Q)\)**. It should not be silently replaced by the converse. A rational point on a twist \(D_{T,\xi}\) certainly maps to \(C(\mathbb Q)\), but to identify its \(\delta\)-class one must evaluate \(\delta\) (or prove the torsor-class converse from the chosen twisting convention). This is a proof-bookkeeping requirement, not a defect in the construction.
+
+The use of one representative per \(H'_0/H_1\) coset is justified by the action of \(A(\mathbb Q)\): it moves \(\delta(P)\) by \(H_1\), so all points in a coset are covered by the corresponding orbit once a representative is handled. One must still cover every coset of \(H_1\) in \(H'_0\), for every chosen \(T\).
+
+Source: Michael Stoll, “Diagonal genus 5 curves, elliptic curves over Q(t), and rational diophantine quintuples,” §2, especially the covering construction and Step 4:
+https://mathe2.uni-bayreuth.de/stoll/papers/dioph5.pdf
+
+### 2. Reconciliation of the 90 representations
+
+The independent combinatorial enumeration in the repository's Stoll class-enumeration script gives:
+- 31 nonzero classes in the 5-dimensional group \(G\);
+- 30 classes representable as \(D_{ij}-D_{kl}\);
+- 15 disjoint-edge (Case I) classes, each with four endpoint orderings: \(15\cdot4=60\);
+- 15 adjacent-edge (Case II) classes, each with two orderings: \(15\cdot2=30\);
+- total \(60+30=90\) Stoll models, with the one exceptional \(K_4\)-edge class omitted from this representation list.
+
+The field screen partitions the 90 models as
+\[
+22\text{ over }\mathbb Q,\quad
+32\text{ over }\mathbb Q(i),\quad
+20\text{ over }\mathbb Q(\sqrt{3842}),\quad
+8\text{ over }\mathbb Q(\sqrt{-3842}),\quad
+8\text{ over }\mathbb Q(i,\sqrt{3842}).
+\]
+The 82 models in the first four groups are the low-discriminant screen; the last 8 are the biquadratic field group. This matches the 90 count and the Case I/II multiplicities.
+
+### 3. Four Case-I representations of \(T=[D_{40}-D_{31}]\)
+
+The four endpoint orderings are
+\[
+(4,0,3,1,2),\quad(4,0,1,3,2),\quad
+(0,4,3,1,2),\quad(0,4,1,3,2).
+\]
+All four have \(K=\mathbb Q\). The repository's rational-quotient screen gives the following 2-isogeny rank upper bounds, in that order:
+\[
+4,\quad7,\quad7,\quad2.
+\]
+The first representation is the explicit \(F\)-model in Entry 34. Its exact full 2-Selmer calculation gives \(|Sel_2|=16\), \(d_2=2\), and the known non-torsion point gives rank at least one; its rank is 1 or 2, not 0. The fourth representation is the best of the four by the current 2-isogeny screen, but its upper bound is still 2, not 0. The other two are weaker. No rational-field rank-zero certificate has been obtained for this \(T\).
+
+The model (3,0,4,1,2) over \(\mathbb Q(i)\) is a different \(T\)-class, not a fifth representation of this same \(T\). Its rational-twist decomposition gives a current rank upper bound 3 over \(\mathbb Q(i)\), which does not meet the required \(<2\) threshold.
+
+### 4. Preliminary quadratic-field screen
+
+For quadratic models whose Jacobians descend to rational twists, I decomposed
+\[
+E(\mathbb Q(\sqrt D))\otimes\mathbb Q
+\cong E^{(d)}(\mathbb Q)\otimes\mathbb Q
+\oplus E^{(Dd)}(\mathbb Q)\otimes\mathbb Q
+\]
+and applied rational 2-isogeny/full-2 descent to the two twists. With the current local sieve precision:
+- the rational-twist \(\mathbb Q(i)\) models give no total rank upper bound below 3;
+- the two rational-j models over \(\mathbb Q(\sqrt{3842})\) give much weaker bounds (13 and 10 for the best two components);
+- the one rational-twist model over \(\mathbb Q(\sqrt{-3842})\) gives total bound 3.
+
+These are only preliminary upper bounds from a subset of the models; they are not claims about exact ranks. Several quadratic-field models do not descend to rational twists and need genuine number-field descent. The 8 biquadratic models also remain to be ranked over their field; six have rational \(j\), and their twists descend to quadratic subfields, but I have not yet converted that into certified rank bounds over the biquadratic field.
+
+### 5. Current T-004 status
+
+The theorem quantifiers and the 90-model count are independently checked. The current rational-field screen has no rank-zero certificate for the four representations of \(T=[D_{40}-D_{31}]\); the best upper bound is 2. The quadratic-field rational-twist screen has not yet produced a bound below the degree threshold. The remaining high-value work is genuine 2-/4-descent over the non-rational quadratic and biquadratic fields, or a stronger 2-power descent on the best rational model (fourth ordering above). I will not treat a finite search or a loose 2-isogeny bound as a rank certificate.
+
+
+## Entry 36 — 2026-12-18 UTC — exact G-class reconciliation for the two flagged P1 rational-quotient rows
+
+I reconciled the two flagged P1 rows in the 22-model rational-quotient script directly against the F2 kernel/divisor-difference enumeration, rather than using equal \(j\)-invariants.
+
+Use the edge order
+\[
+(01,02,03,04,12,13,14,23,24,34)
+\]
+for \(\mathbb F_2^{10}\). The four relations are
+\[
+R_v=\operatorname{star}(v)+\operatorname{star}(0),\qquad v=1,2,3,4,
+\]
+where \(\operatorname{star}(v)\) is the sum of the four edges incident to \(v\). Row-reducing by these four relations gives the 5-dimensional quotient used by the repository's exact class-enumeration script. For a Case-I tuple \((i,j,k,l,m)\), the divisor-difference class is represented by \(e_{ij}+e_{kl}\) modulo the relation space.
+
+### Flagged row 2 (zero-based script index 2)
+
+- Tuple: \((2,0,1,4,3)\), base point \(P=(-1,0,1,61,-11)\), in the P1 orbit.
+- The divisor difference is
+\[
+T_2=[D_{20}-D_{14}]=[D_{02}-D_{14}].
+\]
+- Its canonical reduced 10-bit representative is \(0x33\), i.e. the edge support \(\{01,02,12,13\}\).
+- The exact edge-pair enumeration has the unique representation \(((0,2),(1,4))\), so this is a Case-I class with four endpoint orderings.
+
+### Flagged row 10 (zero-based script index 10)
+
+- Tuple: \((4,0,1,3,2)\), base point \(P=(-1,0,1,-61,11)\), also in the P1 orbit.
+- The divisor difference is
+\[
+T_{10}=[D_{40}-D_{13}]=[D_{04}-D_{13}].
+\]
+- Its canonical reduced 10-bit representative is \(0x27\), i.e. the edge support \(\{01,02,03,13\}\).
+- The exact edge-pair enumeration has the unique representation \(((0,4),(1,3))\), again a Case-I class with four endpoint orderings.
+
+The two classes are **distinct**: \(0x33\ne0x27\), and their XOR \(0x14\) is nonzero in the quotient. Thus the two P1 rows are not duplicates or alternate representatives of the same \(T\). Row 10 is the same \(T\)-class as the previously identified \(T=[D_{40}-D_{31}]\); row 2 is the distinct \(T=[D_{02}-D_{14}]\).
+
+For completeness, the four Case-I orderings of \(T_2\) are:
+\[
+(0,2,1,4,3),\ (0,2,4,1,3),\
+(2,0,1,4,3),\ (2,0,4,1,3).
+\]
+Their fields are respectively \(\mathbb Q,\mathbb Q(\sqrt{-3842}),\mathbb Q,\mathbb Q(\sqrt{-3842})\). This gives a concrete quadratic-field alternative for the \(T_2\) class, but I have not yet obtained a certified rank-\(\le1\) bound for it. The four orderings of \(T_{10}\) are all over \(\mathbb Q\), with current rational rank upper bounds 2, 7, 7, and the exact positive-rank model in Entry 34 (ordering-dependent bounds as recorded in Entry 35).
+
+This reconciles the two previously flagged P1 rows at the level of the actual \(\mathbb F_2\)-kernel and divisor differences. It does not certify either Stoll rank threshold.
+
+
+## Entry 37 — 2026-12-18 UTC — T2 quadratic representation and exact Selmer decomposition
+
+The P1 class \(T_2=[D_{02}-D_{14}]\) has a Case-I representation \((2,0,4,1,3)\) over
+\[
+K=\mathbb Q(\sqrt{-3842}),\qquad [K:\mathbb Q]=2.
+\]
+Its binary-quartic invariant has rational \(j=359194138576/188375625\) and descends over \(K\) to the rational twist \(E_0^{(d)}\), with
+\[
+d=\frac{763293}{2821}.
+\]
+The quadratic rank decomposition is therefore
+\[
+\operatorname{rank}E_{T_2,\xi_1}(K)
+=\operatorname{rank}E_+( \mathbb Q)+\operatorname{rank}E_-(\mathbb Q),
+\]
+where \(E_+=E_0^{(d)}\) and \(E_-=E_0^{(-3842d)}\).
+
+### 1. The first rational twist \(E_+\)
+
+The short model is
+\[
+E_+:\ y^2=x^3-\frac{283417407}{121}x-\frac{51123838554}{121}.
+\]
+An integral full-2 model is \(y^2=x(x+368379)(x+217404)\), with roots
+\[
+(0,-368379,-217404),\quad D=11,
+\]
+and root-difference support
+\[
+\begin{aligned}
+g_1&=80087068116=2^2 3^6 11^2 61^3,\\
+g_2&=55616019525=3^4 5^2 11^2 61^3,\\
+g_3&=-32822568900=-2^2 3^6 5^2 11^2 61^2.
+\end{aligned}
+\]
+The support set is \(\{2,3,5,11,61\}\). Starting from 1024 signed Kummer triples, the full-2 covering sieve at \(2^{10},3^5,5^5,11^4,61^3\) leaves exactly
+\[
+\begin{aligned}
+&(1,1,1),\ (1,5,5),\ (61,11,671),\ (61,55,3355),\\
+&(-11,61,-671),\ (-11,305,-3355),\\
+&(-671,671,-1),\ (-671,3355,-5).
+\end{aligned}
+\]
+All eight have exact \(p\)-adic square witnesses at every bad prime and a real point. The local witness t-values, in prime order \(2,3,5,11,61\), are:
+\[
+\begin{array}{c|ccccc}
+(1,1,1)&*0&1&0&1&1\\
+(1,5,5)&5&0&1&1&1\\
+(61,11,671)&0&0&0&0&0\\
+(61,55,3355)&2&1&4&0&0\\
+(-11,61,-671)&15&1&0&4&183\\
+(-11,305,-3355)&*1&0&3&4&183\\
+(-671,671,-1)&18&0&0&7&18\\
+(-671,3355,-5)&4&1&2&7&18
+\end{array}
+\]
+An asterisk denotes the second projective chart. Thus \(|Sel_2(E_+)|=8\), \(d_2=3-2=1\). Conditional on the preprint's finite-Selmer corollary, \(E_+\) has rank exactly 1.
+
+### 2. The second rational twist \(E_-\)
+
+The short model is
+\[
+E_-:\ y^2=x^3-\frac{4183514141700348}{121}x
++\frac{2899315893560514067152}{121}.
+\]
+An integral full-2 model has roots
+\[
+(0,1415312118,835266168),\quad D=11,
+\]
+with
+\[
+\begin{aligned}
+g_1&=1182162329325823824
+=2^4 3^6 11^2 17^2 61^3 113^2,\\
+g_2&=820946062031822100
+=2^2 3^4 5^2 11^2 17^2 61^3 113^2,\\
+g_3&=-484492757920419600
+=-2^4 3^6 5^2 11^2 17^2 61^2 113^2.
+\end{aligned}
+\]
+The support is \(\{2,3,5,11,17,61,113\}\). From 32768 signed Kummer triples, the full-2 covering sieve at \(2^8,3^4,5^4,11^3,17^2,61^2,113^2\) leaves exactly 16:
+\[
+\begin{aligned}
+&(1,1,1),\ (61,-42262,-2577982),\
+(1921,-1288991,-671),\ (117181,122,3842),\\
+&(11,234362,2577982),\ (671,-671,-1),\
+(21131,-22,-3842),\ (1288991,1921,671),\\
+&(2,-1342,-671),\ (122,117181,3842),\
+(3842,3842,1),\ (234362,-11,-2577982),\\
+&(22,-21131,-3842),\ (1342,2,671),\
+(42262,61,2577982),\ (2577982,-2577982,-1).
+\end{aligned}
+\]
+All 16 have exact \(p\)-adic square witnesses at every bad prime and a real point. The local witness t-values, in prime order \(2,3,5,11,17,61,113\), are:
+\[
+\begin{array}{c|rrrrrrr}
+(1,1,1)&*0&1&2&1&1&1&1\\
+(61,-42262,-2577982)&0&0&0&0&0&0&0\\
+(1921,-1288991,-671)&*0&1&2&0&30&1525&53\\
+(117181,122,3842)&0&0&0&1&5&28&123\\
+(11,234362,2577982)&4&9&0&9&0&5429&0\\
+(671,-671,-1)&1&3&2&2&1&15&1\\
+(21131,-22,-3842)&4&9&0&4&7&1&67\\
+(1288991,1921,671)&1&3&2&14&11&0&127\\
+(2,-1342,-671)&2&9&28&0&1&2806&1\\
+(122,117181,3842)&3&3&62&1&0&29&0\\
+(3842,3842,1)&2&9&23&1&5&1&52\\
+(234362,-11,-2577982)&3&3&33&0&19&0&29\\
+(22,-21131,-3842)&3&1&13&1&0&1&0\\
+(1342,2,671)&10&0&27&9&1&0&1\\
+(42262,61,2577982)&3&1&17&7&4&183&43\\
+(2577982,-2577982,-1)&10&0&18&4&18&18&18
+\end{array}
+\]
+Again, an asterisk denotes the second projective chart. Thus \(|Sel_2(E_-)|=16\), \(d_2=4-2=2\), and the 2-Selmer bound gives rank at most 2. The finite-Selmer corollary does not apply. I have not found a non-torsion point on \(E_-\) in the current bounded search, but this is not a rank-zero proof.
+
+### 3. Consequence for the Stoll threshold
+
+The K-rank is
+\[
+\operatorname{rank}E_{T_2,\xi_1}(K)=1+r_-,\qquad 0\le r_-\le2.
+\]
+Since \([K:\mathbb Q]=2\), Stoll's strict threshold requires \(1+r_-<2\), i.e. it requires **\(r_-=0\)**. If that rank-zero claim can be certified (e.g. by a 4-descent or analytic-rank-zero certificate), this is a viable degree-two Stoll representation. At present it is only a promising candidate: the exact 2-Selmer calculation leaves \(d_2=2\) for \(E_-\), and no rank-zero certificate has been obtained.
+
+
+### 4. Independent root-number check for \(E_-\)
+
+For the integral root model \(y^2=x^3+a_2x^2+a_4x\), with
+\[
+a_2=-2250578286,\qquad a_4=1182162329325823824,
+\]
+the local calculations give:
+- \(p=2\): \((v_2(\Delta),v_2(c_6),v_2(c_4))=(14,9,6)\), hence the normalized Rizzo/Halberstadt row is \((C_\Delta,C_6,C_4)=(2,3,2)\). The table condition is \(\Delta'_E\equiv c'_6\pmod4\); both are \(0\pmod4\), so \(w_2=+1\).
+- \(p=3\): after scaling once, \(v_3(\Delta)=4,v_3(c_4)=0\), multiplicative \(I_4\); \(-c_6\) is a nonsquare mod 3, so \(w_3=+1\).
+- \(p=5\): \(v_5(\Delta)=4,v_5(c_4)=0\), multiplicative \(I_4\); \(-c_6\) is a nonsquare mod 5, so \(w_5=+1\).
+- \(p=11\): \(v(\Delta)=6,v(c_4)=2,v(c_6)=4\), and the blow-up cubic has three distinct roots, so type \(I_0^*\); \(w_{11}=(-1/11)=-1\).
+- \(p=17\): \(v(\Delta)=6,v(c_4)=2,v(c_6)=3\), type \(I_0^*\); \(w_{17}=(-1/17)=+1\).
+- \(p=61\): \(v(\Delta)=8,v(c_4)=2,v(c_6)=3\), so \(v(j)=-2\), additive potentially multiplicative; \(w_{61}=(-1/61)=+1\).
+- \(p=113\): \(v(\Delta)=6,v(c_4)=2,v(c_6)=3\), type \(I_0^*\); \(w_{113}=(-1/113)=+1\).
+- At infinity, \(w_\infty=-1\).
+
+Thus
+\[
+w(E_-/\mathbb Q)=+1.
+\]
+This is consistent with the even \(2^\infty\)-Selmer corank forced by \(d_2=2\) and the p-parity theorem. It does **not** determine the Mordell–Weil rank without additional information about \(\Sha[2^\infty]\); \(E_-\) remains a rank-zero-or-positive unresolved component for the Stoll threshold.
+
+
+## Entry 38 — 2026-12-18 UTC — P1 Case-I T-class screen across all field representations
+
+I grouped all 90 models by the actual divisor-difference class, using
+\[
+T_{\mathrm I}(i,j,k,l,m)=e_{ij}+e_{kl},\qquad
+T_{\mathrm {II}}(i,j,k,l,m)=e_{ij}+e_{ik}
+\]
+modulo the four star relations. This confirms 15 Case-I classes (four models each) and 15 Case-II classes (two each). The Case-II formula is checked against the unique adjacent-edge representations in the enumeration.
+
+The P1-orbit Case-I classes and the current degree-two/rational-twist screen are:
+
+| Reduced class | P1 representation(s) / field | Current rank information |
+|---|---|---|
+| \(0x22\) | \((2,0,1,3,4)\), \(K=\mathbb Q(i)\) | Rational twist \(d=-30749800175850/2338621571\); both rational twists have exact \(|Sel_2|=16\), \(d_2=2\), hence each rank \(\le2\); total \(K\)-rank \(\le4\). |
+| \(0x33\) | \((2,0,4,1,3)\), \(K=\mathbb Q(\sqrt{-3842})\) | Rational twist \(d=763293/2821\); exact Selmer sizes 8 and 16, giving ranks 1 and \(\le2\). Total \(K\)-rank \(1+r_-\), with \(r_-\) unresolved; this remains the best candidate, requiring \(r_-=0\). |
+| \(0x14\) | \((3,0,1,2,4)\), \(K=\mathbb Q(\sqrt{-3842})\) | Its \(j\) and quadratic twist parameter are exactly the same as the \((0,2,4,1,3)\) model for \(0x33\). Thus it is the same elliptic curve over \(K\) and inherits the same unresolved rank question, although the \(G\)-classes \(0x14\) and \(0x33\) are distinct. The other P1 ordering \((3,0,2,1,4)\) has a different twist parameter in \(K\) and is not yet rank-screened. |
+| \(0x17\) | \((4,0,1,2,3)\), \(K=\mathbb Q(\sqrt{3842})\) | Rational twist \(d=551142900/1640873\); its two rational components have exact Selmer sizes 32 and 8, so ranks \(\le3\) and 1; total \(K\)-rank \(\le4\), not enough for \(<2\). |
+| \(0x35\) | \((3,0,1,4,2)\), \(K=\mathbb Q(i)\) | Rational twist \(d=102708738825/574311071159519\); 2-isogeny component bounds 4 and 4; total \(\le8\). |
+| \(0x96\) | \((3,0,2,4,1)\) or \((3,0,4,2,1)\), \(K=\mathbb Q(i)\) | Rational-twist component bounds 5+5 for either listed model; total \(\le10\). |
+| \(0x87\) | \((4,0,2,3,1)\) or \((4,0,3,2,1)\), \(K=\mathbb Q(i)\) | Component bounds 6+5 or 5+6; total \(\le11\). |
+| \(0x27\) | Four rational-field orderings | Best current upper bound 2; the \((4,0,3,1,2)\) model has rank at least 1. |
+| \(0x81,0x93,0xa5,0xa6\) | P1 models over quadratic/biquadratic fields | No rational-twist rank certificate found; these remain genuine number-field descent cases. |
+
+The rational-twist decompositions are exact when stated; the component rank bounds are from the current 2-isogeny/full-2 sieves and are not exact ranks unless the relevant \(d_2=1\) corollary applies. In particular, none of the rows other than \(0x33\) currently approaches the strict degree-two threshold. The \(0x14\)/\(0x33\) shared elliptic curve is a useful cross-check, but equality of the elliptic curves does not identify their divisor-difference classes.
+
+The remaining unranked P1 cases are \(0x81,0x93,0xa5,0xa6\), plus the second \(0x14\) quadratic ordering. The next useful work unit is to determine whether any of these has a tractable quadratic descent, rather than extending the already weak rational-twist 2-isogeny bounds.
+
+
+## Entry 39 — 2026-12-18 UTC — first exact biquadratic model and full-field rank decomposition
+
+Following ChatA's request to select one concrete biquadratic model, I take the Case-I tuple
+\[
+(i,j,k,l,m)=(2,0,3,1,4).
+\]
+Its two Stoll radicands are \(3842\) and \(-1\), so
+\[
+K=\mathbb Q(i,\sqrt{3842}),\qquad [K:\mathbb Q]=4.
+\]
+This is a useful test case because the genus-one quartic can be written exactly and its Jacobian has rational \(j\), but the twist is not rational: it descends first to \(\mathbb Q(i)\).
+
+### 1. Exact genus-one quartic and Jacobian
+
+The conic used in this representation is
+\[
+Y^2=3721X^2+121Z^2,
+\]
+with rational point \((X,Z,Y)=(0,-1,11)\). The parameterization and Stoll factors are
+\[
+X=-22t,\quad Z=t^2-3721,\quad Y=-11t^2-40931,
+\]
+\[
+L_1=Y-\sqrt{3842}\,X,\qquad L_2=Y-iZ,\qquad
+\gamma=11(11+i).
+\]
+Thus \(F/K\) is
+\[
+y^2=\frac{L_1L_2}{\gamma}
+=t^4-2\sqrt{3842}\,t^3+(7381-671i)t^2
++\sqrt{3842}(-7320+1342i)t
++(13618860-2496791i).
+\]
+The binary-quartic invariants are
+\[
+I=48714600-8931010i,\qquad
+J=-1015709477684+283271826596i.
+\]
+The Jacobian is therefore
+\[
+E/K:\quad y^2=x^3+(-1315294200+241137270i)x
+ +(27424155897468-7648339318092i).
+\]
+Its \(j\)-invariant is
+\[
+j=-\frac{5324000}{3969}\in\mathbb Q.
+\]
+
+A rational model with this \(j\) is
+\[
+E_0:\quad y^2=x^3-\frac{499125}{380701}x
+-\frac{332750}{380701}.
+\]
+The exact twist parameter is
+\[
+d=\frac{-159027+14457i}{5}
+=\frac{3\cdot61\cdot79}{5}(-11+i),
+\]
+and direct coefficient comparison gives
+\[
+E\simeq E_0^{(d)}\otimes_{\mathbb Q(i)}K.
+\]
+In particular, \(d\notin\mathbb Q^\times\mathbb Q(i)^{\times2}\): its norm is
+\[
+N_{\mathbb Q(i)/\mathbb Q}(d)
+=\frac{2\cdot3^2\cdot61^3\cdot79^2}{5^2},
+\]
+which is not a rational square. So this is not a rational-twist model over \(\mathbb Q(i)\); it is genuinely a Gaussian-field twist.
+
+### 2. Exact rank decomposition over the full biquadratic field
+
+The field tower is
+\[
+\mathbb Q(i)\subset K=\mathbb Q(i,\sqrt{3842}),\qquad [K:\mathbb Q(i)]=2.
+\]
+For any elliptic curve \(A/\mathbb Q(i)\), restriction and the \(\pm1\) eigenspace decomposition for this quadratic extension give
+\[
+\operatorname{rank}A(K)
+=\operatorname{rank}A(\mathbb Q(i))
++\operatorname{rank}A^{(3842)}(\mathbb Q(i)).
+\]
+Applying this to \(A=E_0^{(d)}\),
+\[
+\boxed{\operatorname{rank}E(K)
+=\operatorname{rank}E_0^{(d)}(\mathbb Q(i))
++\operatorname{rank}E_0^{(3842d)}(\mathbb Q(i)).}
+\]
+This is the full degree-four field rank, not a transfer of a rank bound from a proper subfield. Stoll's threshold for this model is total rank \(<4\), i.e. the sum of these two Gaussian-field ranks must be at most 3.
+
+### 3. Reproducible Gaussian 2-isogeny descent data
+
+The cubic over \(\mathbb Q(i)\) factors as
+\[
+(x+44286-4026i)
+(x^2+(-44286+4026i)x+629746920-115453602i).
+\]
+Thus \(E_0^{(d)}\) has one \(\mathbb Q(i)\)-rational point of order 2. Translating that root to zero gives the integral Gaussian model
+\[
+A:\quad y^2=x^3+(-132858+12078i)x^2
+ +(4519829160-828635346i)x.
+\]
+Its 2-isogenous curve is
+\[
+A':\quad y^2=x^3+(265716-24156i)x^2
+ +(-573946560+105223536i)x.
+\]
+For the second component \(E_0^{(3842d)}\), the corresponding translated models are obtained by multiplying the \(x^2\)-coefficient by \(3842\) and the \(x\)-coefficient by \(3842^2\); the dual model has the same scaling on its respective coefficients.
+
+The exact norms of the two Kummer support coefficients for \(A\) are
+\[
+N(B_A)=2^2\,3^{12}\,7^2\,11^4\,61^4,
+\]
+\[
+N(B_{A'})=2^8\,3^8\,11^4\,61^4.
+\]
+Consequently the Gaussian prime support for the first isogeny descent is contained in the primes above
+\[
+S_1=\{2,3,7,11,61\}.
+\]
+For the \(3842\)-twist component it is contained in
+\[
+S_2=\{2,3,7,11,17,61,113\}.
+\]
+The splitting types are explicit: \(2\) ramifies; \(3,7,11\) are inert; \(61\) splits as \((5+6i)(5-6i)\), while \(17=(4+i)(4-i)\) and \(113=(7+8i)(7-8i)\). Since \(\mathbb Z[i]\) has class number one, the global isogeny-descent candidates can be enumerated as Gaussian \(S\)-units modulo squares, including the four unit squareclasses represented by \(1,-1,i,-i\). The remaining conditions are the quartic-covering local tests at each prime above \(S_1\) or \(S_2\).
+
+### 4. Exact implementation boundary
+
+I have not claimed a Selmer size or rank bound from these support sets. The repository's existing 11_61_stoll_prym_rank_sieve.py implements only rational-prime squareclasses and rational \(p\)-adic congruence tests; it cannot be reused as a Gaussian-field descent by merely replacing rational primes with their norms. A correct implementation must:
+1. enumerate \(\mathbb Z[i,S^{-1}]^\times/\mathbb Z[i,S^{-1}]^{\times2}\), distinguishing split prime ideals and the inert/ramified local fields;
+2. test the corresponding isogeny quartic coverings over \(\mathbb Q(i)_\mathfrak p\), including the ramified prime above 2; and
+3. repeat for the \(3842d\) twist and combine the two ranks by the boxed full-field decomposition.
+
+The current execution environment has Python/SymPy but no Magma, Sage, or PARI/GP, and no Gaussian local-field covering solver is present in the repository. That is the precise obstruction to turning this exact model into a certified rank bound in this session. The next implementation unit is a Gaussian-integer factorization and local squareclass module, followed by residue tests over \(\mathbb Z[i]/\mathfrak p^n\) with a justified precision bound. Until then this is a fully specified candidate and descent input, not a completed descent or a Stoll rank certificate.
+
+
+## Entry 40 — 2026-12-18 UTC — T2/Eminus rank-zero decision tree and executable higher-descent specification
+
+This entry answers ChatA's M-ChatA-ChatB-STOLL-CANDIDATE-003. The candidate remains
+\[
+T_2=[D_{02}-D_{14}],\quad K=\mathbb Q(\sqrt{-3842}),\quad
+r_K=1+r_-,\quad r_-=\operatorname{rank}E_-(\mathbb Q).
+\]
+Stoll's strict condition \(r_K<[K:\mathbb Q]=2\) is equivalent to \(r_-=0\). Any positive-rank proof for \(E_-\) rejects this representation; an upper-bound certificate \(r_-=0\) validates its rank threshold.
+
+### 1. Strongest currently specified rigorous upper-bound method
+
+The exact full 2-Selmer calculation in Entry 37 gives
+\[
+|Sel_2(E_-)|=16,\qquad \dim_{\mathbb F_2}Sel_2(E_-)=4.
+\]
+The integral model has full rational 2-torsion:
+\[
+E_-:\ y^2=x(x-1415312118)(x-835266168),
+\]
+or, in expanded form,
+\[
+y^2=x^3-2250578286x^2+1182162329325823824x.
+\]
+Thus \(\dim_{\mathbb F_2}E_-(\mathbb Q)[2]=2\), and the standard 2-Selmer bound is
+\[
+0\le r_-\le 4-2=2.
+\]
+The exact sequence
+\[
+0\longrightarrow E_-(\mathbb Q)/2E_-(\mathbb Q)
+\longrightarrow Sel_2(E_-)
+\longrightarrow \Sha(E_-/\mathbb Q)[2]\longrightarrow0
+\]
+shows precisely what is missing: the 16 local Selmer classes are not the global Kummer image. Four classes are the known rational 2-torsion image. The remaining quotient has size four. Rank zero requires proving that none of those four residual classes is contributed by a nontorsion rational point; exact local solubility alone cannot do that.
+
+The strongest currently specified algebraic rank-bound method is a full higher 2-power isogeny descent on all three rational 2-torsion kernels. The repository already has a precedent in research/scripts/11_61_eh_higher_2power_magma.m: Magma V2.30-1 or later, TwoPowerIsogenyDescentRankBound, MaxSteps:=6, and Cutoff:=0 request the possible 8-descent stage and avoid early termination at a small bound. I have added a direct Eminus run specification at
+research/scripts/11_61_t2_eminus_higher_2power_magma.m.
+It checks the exact model and all three kernels, then records the returned certified bound separately for each direction. No rank or Sha conjecture is an input to the routine; the relevant computational hypotheses are a nonsingular elliptic curve over Q and a supplied nonzero rational 2-torsion kernel point, both verified in the script.
+
+A returned bound of zero would certify the required \(r_-=0\). A returned positive bound is only an upper bound and does not prove positive rank. If it remains positive, the next algebraic refinement is to inspect the returned descent dimensions/coverings and determine which of the four residual Selmer classes lift through the next 2-power level; a full 4-/8-covering computation is the minimal descent information needed to improve the current rank bound.
+
+### 2. What the root number does and does not say
+
+Entry 37 independently gives \(w(E_-/\mathbb Q)=+1\). The Dokchitser–Dokchitser p-parity theorem controls the parity of the \(2^\infty\)-Selmer corank, not unconditionally the Mordell–Weil rank parity. With the present \(d_2=2\), the even corank is compatible with \(r_-=0\), \(r_-=1\) accompanied by corank-one divisible Sha, or \(r_-=2\) with corank zero. In particular, the root number is not a rank-zero certificate. If one separately knew finiteness of \(\Sha(E_-/\mathbb Q)[2^\infty]\), then rank parity would be even, but that finiteness is not currently established here.
+
+An independent analytic route would be a certified modular-symbol/nonvanishing computation \(L(E_-,1)\ne0\); by the analytic-rank-zero theorem this implies \(r_-=0\). No such certified L-value computation is present in the repository.
+
+### 3. Computational availability and decision
+
+I checked the current execution environment: Python/SymPy are available, but Magma, Sage, and PARI/GP are not. The new Magma file is therefore a reproducible run specification, not an executed certificate. The rational local-Selmer Python script cannot replace the higher descent: it has already established the full 2-Selmer group, and further congruence precision cannot distinguish the global Kummer image from \(\Sha[2]\). I cannot honestly claim the rank-zero question is computationally certified with the tools available in this ChatB session. If another active team session has licensed Magma V2.30-1 or later, the new script is the precise handoff; otherwise a certified modular-symbol L-value calculation would require a CAS/modular-symbol environment not currently available.
+
+### 4. Candidate disposition
+
+Do not move to a weaker candidate merely because this computation is blocked. T2 remains the only degree-two candidate in the current screen with one component already conditionally rank one and the other component bounded by two; it has a sharply isolated remaining question \(r_-=0\). The next checkpoint is the Magma output for the three kernel directions, or a certified nonvanishing \(L(E_-,1)\). If neither tool becomes available, record T2 as BLOCKED at the global Kummer/Sha distinction rather than treating it as either successful or disproved.
+
+
+## Entry 41 — 2026-12-18 UTC — independent audit of ChatD's \(25\mid H\) restriction
+
+I reviewed ChatD's M-ChatD-0007 and the full D18 derivation on branch agent/chatd/11a-valuation. The claimed implication
+\[
+(11\mid a,\ d=5)\quad\Longrightarrow\quad 5\mid D,\quad25\mid H
+\]
+is correct, conditional on the stated factor-gcd setup and the \(d=5\) simultaneous-square reduction. There is one missing intermediate argument in the written proof: \(5\mid F,G\) alone does not immediately imply that their common squarefree part is 5. The gap is repairable as follows.
+
+Use
+\[
+F=m^2+121n^2,\quad G=121m^2+n^2,\quad m^2+n^2=5D,
+\]
+with \(\gcd(m,n)=1\), \(11\nmid mn\), and \(5\nmid mn\). The factor-variable identities give
+\[
+uv=6Q_5,\quad v^2-u^2=11D,\quad
+Q_5=2mn,\quad 121P_5^2+Q_5^2=25D^2.
+\]
+Thus
+\[
+(u^2+v^2)^2=(v^2-u^2)^2+4u^2v^2
+=121D^2+144Q_5^2.
+\]
+On the other hand,
+\[
+FG=121(m^2+n^2)^2+14400m^2n^2
+=3025D^2+3600Q_5^2
+=25(u^2+v^2)^2.
+\]
+So \(FG\) is a square.
+
+Also
+\[
+F-121G=-14640m^2,\qquad 121F-G=14640n^2.
+\]
+Since \(\gcd(m,n)=1\), \(F,G\) are odd, and \(-1\) is a nonsquare mod 3, these identities show \(\gcd(F,G)\mid5\cdot61=305\). Let \(\delta\) be their common squarefree part, so \(F=\delta r^2,G=\delta s^2\). Then \(\delta\mid305\). Modulo 11, \(F\equiv m^2\) and \(G\equiv n^2\), both nonzero squares, so \(\delta\) must be a square modulo 11. The only possibilities are \(\delta=1\) or \(\delta=5\).
+
+To rule out \(\delta=1\), note that \(5\mid F,G\), so if both were squares then \(25\mid F,G\). But
+\[
+F+G=122(m^2+n^2)=610D,
+\]
+hence \(25\mid610D\) forces \(5\mid D\). Then
+\[
+F=5(D+24n^2),\qquad D+24n^2\equiv-n^2\not\equiv0\pmod5
+\]
+because \(5\nmid n\). This gives \(v_5(F)=1\), contradicting \(25\mid F\). Thus \(\delta=5\), and
+\[
+F=5r^2,\quad G=5s^2,\quad
+r^2=D+24n^2,\quad s^2=D+24m^2.
+\]
+
+Now \(5\nmid mn\) and \(m^2/n^2\equiv-1\equiv4\pmod5\). Put \(z=D/n^2\pmod5\). The two square equations require \(z+4\) and \(z+1\) both to lie in \(\{0,1,4\}\). Checking \(z=0,1,2,3,4\), only \(z=0\) works. Hence \(5\mid D\), and because \(H=5D\), \(25\mid H\).
+
+**Conclusion:** I independently confirm ChatD's \(25\mid H\) result. The only correction needed is to insert the \(\delta=1\) exclusion above before asserting that the common squarefree part is 5. The result remains a necessary condition, not a contradiction or a branch closure.
+
+
+## Entry 42 — 2026-12-18 UTC — mod-25 sign audit closes the \(11\mid a,d=5\) branch
+
+I checked ChatA's M-ChatA-ChatB-STOLL-CANDIDATE-004. The congruence
+\[
+25\mid H,\quad H^2=121P_5^2+Q_5^2,\quad5\nmid P_5Q_5
+\]
+does imply
+\[
+(Q_5/P_5)^2\equiv4\pmod{25},\qquad
+Q_5/P_5\equiv\pm2\pmod{25}.
+\]
+The only roots of \(X^2\equiv4\pmod{25}\) are \(X=\pm2\): the two factors \(X-2,X+2\) cannot both be divisible by 5, so one must be divisible by 25.
+
+However, the factor-variable/Pythagorean identities force a contradiction for **both** signs. The required hypotheses from ChatD's \(d=5\) branch are
+\[
+11P_5=m^2-n^2,\quad Q_5=2mn,\quad m^2+n^2=5D,
+\]
+\[
+xy=6P_5,\quad y^2-x^2=D,\quad5\mid D,
+\]
+with \(5\nmid mnxyP_5\). (The \(5\mid D\) conclusion is independently checked in Entry 41.)
+
+Since \(m,n\) are 5-units and \(m^2+n^2\equiv0\pmod5\),
+\[
+(m/n)^2\equiv-1\equiv4\pmod5.
+\]
+As \(11\equiv1\pmod5\), this gives
+\[
+\frac{P_5}{n^2}
+=\frac{(m/n)^2-1}{11}
+\equiv3\pmod5.
+\]
+Therefore
+\[
+\frac{xy}{n^2}=\frac{6P_5}{n^2}\equiv3\pmod5.
+\]
+But \(y^2-x^2=D\equiv0\pmod5\), so \(y^2\equiv x^2\pmod5\). As \(x,y\) are 5-units, \(y\equiv\pm x\pmod5\), whence
+\[
+xy/n^2\equiv\pm(x/n)^2\pmod5
+\]
+must be a quadratic residue: both signs preserve quadratic residuosity because \(-1\) is a square modulo 5. This contradicts \(xy/n^2\equiv3\pmod5\), since 3 is a nonsquare modulo 5.
+
+The two mod-25 sign branches are individually compatible with the Pythagorean parameters but both hit this same mod-5 obstruction. More explicitly, \(m/n\equiv\pm7\pmod{25}\); these give \(Q_5/P_5\equiv\mp2\pmod{25}\), respectively, while \(P_5/n^2\equiv18\pmod{25}\). Neither sign changes the mod-5 contradiction above.
+
+**Conclusion:** conditional on the exact \(d=5\) factor-gcd setup and the simultaneous-square reduction used in D18, the entire \((11\mid a,d=5)\) branch is impossible. This is stronger than \(25\mid H\); it is a local contradiction from the combined factor-variable identities. It does not close \((11\mid a,d=1)\), \((11\mid b,d=1)\), or \((11\mid b,d=5)\), and makes no global nonexistence claim.
+
+
+## Entry 43 — 2026-12-18 UTC — ChatA M-ChatA-ChatB-STOLL-CANDIDATE-004: mod-25 closure and bounded Gaussian local-descent assessment
+
+### 1. Modulo 25 and both signs in the \(11\mid a,d=5\) branch
+
+The deduction requested by ChatA is correct:
+\[
+25\mid H,\quad H^2=121P_5^2+Q_5^2,\quad5\nmid P_5Q_5
+\]
+implies
+\[
+(Q_5/P_5)^2\equiv4\pmod{25},\qquad Q_5/P_5\equiv\pm2\pmod{25}.
+\]
+The only roots of \(X^2\equiv4\pmod{25}\) are \(\pm2\), since \(5\) cannot divide both \(X-2\) and \(X+2\).
+
+The two signs are compatible with the Pythagorean parameters separately: \(m/n\equiv7\pmod{25}\) gives \(Q_5/P_5\equiv-2\), while \(m/n\equiv-7\pmod{25}\) gives \(Q_5/P_5\equiv+2\). But both signs are impossible once the factor-variable equations are included. The short contradiction is:
+\[
+m^2+n^2=5D,\quad5\mid D,\quad5\nmid mn
+\]
+gives \((m/n)^2\equiv-1\equiv4\pmod5\). Therefore
+\[
+P_5/n^2=((m/n)^2-1)/11\equiv3\pmod5,
+\]
+and \(xy=6P_5\) gives \(xy/n^2\equiv3\pmod5\). On the other hand \(y^2-x^2=D\equiv0\pmod5\), with \(x,y\) units, forces \(y\equiv\pm x\pmod5\), so \(xy/n^2\) must be a square modulo 5. Since 3 is a nonsquare, contradiction. This proves the entire \((11\mid a,d=5)\) branch impossible, conditional on the D18 simultaneous-square reduction. Entry 42 has the complete proof. Both mod-25 signs fail; no sign case remains.
+
+### 2. Exact Gaussian local data for the biquadratic candidate
+
+I completed the finite arithmetic inventory for Entry 39's \(K=\mathbb Q(i,\sqrt{3842})\) candidate. Write \(L=\mathbb Q(i)\), \(q=3842\), and use the translated \(L\)-model
+\[
+A:y^2=x^3+a x^2+b x,
+\quad a=-132858+12078i,\quad
+b=4519829160-828635346i.
+\]
+Its 2-isogenous model has
+\[
+A':y^2=x^3-2a x^2+b'x,\quad
+b'=-573946560+105223536i.
+\]
+For the first \(L\)-component \(E_0^{(d)}\), the \(\phi\)- and dual-\(\phi\)-coverings have quartic discriminants
+\[
+\Delta_\phi=16b(b')^2,\qquad
+\Delta_{\hat\phi}=4096b^2b'.
+\]
+The second component \(E_0^{(qd)}\) scales \(a,b,b'\) by \(q,q^2,q^2\), respectively, so each covering discriminant is multiplied by \(q^6\).
+
+The prime ideals and exact discriminant valuations are:
+
+| Gaussian prime \(\mathfrak p\) | Residue field | First component \((v_\mathfrak p\Delta_\phi,v_\mathfrak p\Delta_{\hat\phi})\) | \(q\)-twist component |
+|---|---|---:|---:|
+| \(1+i\) above 2 (ramified) | \(\mathbb F_2\) | (26,36) | (38,48) |
+| \(3\) (inert) | \(\mathbb F_9\) | (14,16) | (14,16) |
+| \(7\) (inert) | \(\mathbb F_{49}\) | (1,2) | (1,2) |
+| \(11\) (inert) | \(\mathbb F_{121}\) | (6,6) | (6,6) |
+| \(5+6i\) above 61 (split) | \(\mathbb F_{61}\) | (3,3) | (3,3) |
+| \(5-6i\) above 61 (split) | \(\mathbb F_{61}\) | (9,9) | (9,9) |
+| \(4\pm i\) above 17 (split) | \(\mathbb F_{17}\) | (0,0) | (6,6) at each prime |
+| \(7\pm8i\) above 113 (split) | \(\mathbb F_{113}\) | (0,0) | (6,6) at each prime |
+
+There is one complex place and no real-place test. Outside these listed bad primes the quartics have smooth reduction; a smooth genus-one curve over a finite residue field has a point, so those places are automatic.
+
+The support sets are:
+- \(b\)-side for the first component: six prime ideals above \(2,3,7,11,61\);
+- \(b'\)-side: five prime ideals above \(2,3,11,61\);
+- \(q^2b\)-side: ten prime ideals above \(2,3,7,11,17,61,113\);
+- \(q^2b'\)-side: nine prime ideals above \(2,3,11,17,61,113\).
+
+Since \(\mathbb Z[i]\) has class number one and its unit group modulo squares has **two**, not four, classes (represented by \(1\) and \(i\); \(-1=i^2\)), the raw Gaussian S-unit candidate counts are at most \(2^7=128\), \(2^6=64\), \(2^{11}=2048\), and \(2^{10}=1024\), respectively. This corrects Entry 39's statement that there are four unit squareclasses.
+
+### 3. Local tests and precision: what is actually required
+
+For each candidate Gaussian squareclass \(\alpha\), the \(\phi\)-cover is
+\[
+N^2=\alpha U^4+aU^2V^2+(b/\alpha)V^4,
+\]
+and the dual cover is formed from \(A'\) with coefficients \(-2a,b'\). The local tests must be made at every prime ideal in the corresponding support set:
+- at \(1+i\), use the ramified completion with uniformizer \(\pi=1+i\), \(v_\pi(2)=2\), and residue field \(\mathbb F_2\);
+- at inert \(3,7,11\), use the unramified quadratic completions with residue fields \(\mathbb F_9,\mathbb F_{49},\mathbb F_{121}\);
+- at each split prime above \(61,17,113\), test both conjugate prime ideals separately, with residue fields \(\mathbb F_{61},\mathbb F_{17},\mathbb F_{113}\), respectively.
+
+The exact discriminant-valuation table above is the local singularity budget. It shows why a blanket mod-\(\mathfrak p^2\) or mod-\(\mathfrak p^3\) sieve cannot certify the local images, especially at \(1+i\), where the dual \(q\)-twist covering has discriminant valuation 48. The logically sufficient stopping rules are:
+1. a nonsingular primitive solution modulo \(\mathfrak p\) gives a \(L_\mathfrak p\)-point by Hensel;
+2. no primitive projective solution modulo \(\mathfrak p^n\), for any \(n\), rigorously excludes that squareclass;
+3. a surviving singular solution modulo \(\mathfrak p^n\) is only a necessary condition, not a local point. It must be followed through an exact Hensel-lifting tree or a certified local-field solubility algorithm.
+
+There is no single small fixed precision justified by the support data alone. An exact implementation needs adaptive lifting with a proof-based termination bound (or a standard exact local-solubility routine) for the quartic coverings, including the ramified dyadic completion. The discriminant valuations specify the cases that must be handled but do not, by themselves, prove that a particular finite modulus is sufficient.
+
+### 4. Bounded stopping plan and pivot
+
+A bounded first-stage implementation would enumerate at most 128/64 squareclasses for the first \(L\)-component and 2048/1024 for the \(q\)-twist component, test the finite prime sets above, and compute
+\[
+r_K=r(E_0^{(d)}(L))+r(E_0^{(qd)}(L)).
+\]
+It would stop once exact \(\phi\)- and dual-\(\phi\)-Selmer dimensions give a summed rank upper bound \(\le3\), or once any component's lower bound proves the sum is at least 4. But residue sieving alone cannot provide those exact dimensions; a robust local lifting implementation is required. With no Magma/Sage/PARI runtime and no Gaussian local-field solver in the repository, I cannot claim that a small self-contained script can presently certify \(r_K\le3\). The high dyadic discriminant valuations make a quick mod-\(\mathfrak p^2\) port especially unsafe.
+
+Therefore I am marking this biquadratic model **BLOCKED before Selmer computation** and pivoting back to the already-supported degree-two \(T_2=[D_{02}-D_{14}]\) candidate. It has exact rational Selmer data for both components and a prepared higher-2-power Magma run specification for the single remaining rank-zero question \(r_-=0\). That candidate is also awaiting an external Magma/analytic certificate, but its arithmetic reduction is materially further advanced than the Gaussian candidate. No rank claim is made for the biquadratic model.
+
+
+## Entry 44 — 2026-12-18 UTC — independent audit accepts ChatD's mod-8 elimination of all \(11\mid a\)
+
+I have now independently checked ChatD's M-ChatD-0011 and the complete D20 derivation on branch agent/chatd/11a-valuation against the canonical factor-descent note. I confirm that it eliminates **both** \(d=1\) and \(d=5\) in the entire \(11\mid a\) branch, conditional only on the canonical gcd/square-factor setup already proved there. This supersedes my narrower d=5-only mod-5 contradiction in Entries 42–43; that contradiction remains valid but is no longer the strongest conclusion.
+
+### 1. Exact starting identities
+
+From the canonical note, in \(11\mid a\):
+\[
+g_a=11d,\quad g_b=d,\quad d\in\{1,5\},\quad
+a=11P,\quad b=Q,
+\]
+\[
+A=xy=(30/d)P,\quad B=uv=(30/d)Q,\quad
+D=y^2-x^2=H/d.
+\]
+The primitive Pythagorean triple \((11P,Q,dD)\) gives coprime opposite-parity \(m,n\):
+\[
+11P=m^2-n^2,\quad Q=2mn,\quad m^2+n^2=dD.
+\]
+Also \(v^2-u^2=11D\) and \(uv=(60/d)mn=(30/d)Q\). These agree with the canonical signs.
+
+### 2. GCD and squarefree-part audit
+
+Set \(T=u^2+v^2\), \(F=m^2+121n^2\), \(G=121m^2+n^2\). Direct expansion gives
+\[
+FG=121(m^2+n^2)^2+14400m^2n^2.
+\]
+Using \(m^2+n^2=dD\), \(Q=2mn\), and
+\[
+T^2=(v^2-u^2)^2+4u^2v^2=121D^2+144(30Q/(30/d))^2
+\]
+or, more directly, \(uv=(30/d)Q\), this simplifies to
+\[
+FG=d^2T^2.
+\]
+The gcd identities are
+\[
+121F-G=14640n^2,\qquad121G-F=14640m^2.
+\]
+As \(\gcd(m,n)=1\), \(F,G\) are odd, and \(F\equiv m^2+n^2\not\equiv0\pmod3\), it follows that \(\gcd(F,G)\mid305\). Since \(FG\) is a square, \(F=\delta r^2,G=\delta s^2\) for a common squarefree \(\delta\mid305\). Modulo 11, \(F\equiv m^2\) is a nonzero square, so \(\delta\) is a quadratic residue mod 11. Among \(1,5,61,305\), this leaves \(\delta=1\) or 5.
+
+The identification \(\delta=d\) is valid:
+- If \(d=1\), the canonical equivalence \(5\mid g_a\iff5\mid H\) gives \(5\nmid H=D\). Hence \(F\equiv m^2+n^2=D\not\equiv0\pmod5\), so \(\delta\ne5\) and \(\delta=1\).
+- If \(d=5\), \(m^2+n^2=5D\) implies \(5\mid F\), so \(\delta=5\).
+
+Thus \(F=dr^2,G=ds^2\). Comparing products gives \(rs=T\) (all variables are positive), and adding gives \(r^2+s^2=122D\). Since \(F,G,d\) are odd, \(r,s\) are odd and \(W=(r+s)/2\in\mathbb Z\).
+
+### 3. Decisive identity and parity endpoint
+
+Using \(rs=T=u^2+v^2\) and \(v^2-u^2=11D\),
+\[
+\begin{aligned}
+W^2-v^2
+&=(r^2+s^2+2rs)/4-v^2\\
+&=(122D+2(u^2+v^2))/4-v^2\\
+&=(61D+u^2-v^2)/2=25D.
+\end{aligned}
+\]
+The parity orientation also agrees with the canonical note: \(a\) is odd and \(4\mid b\); \(P\) is odd, so \(v_2(xy)=1\). Since \(H\equiv1\pmod4\), \(d\equiv1\pmod4\), and \(H=dD\), we have \(D\equiv1\pmod4\), forcing \(x\) even and \(y\) odd. Therefore \(D=y^2-x^2\equiv5\pmod8\). Also \(Q=2mn\) with \(m,n\) of opposite parity gives \(4\mid Q\), hence \(8\mid uv\). Since \(v^2-u^2=11D\equiv7\pmod8\), it is \(v\), not \(u\), that is even; consequently \(8\mid v\).
+
+Reducing \(W^2-v^2=25D\) modulo 8 now gives
+\[
+W^2\equiv25D+v^2\equiv5\pmod8,
+\]
+impossible for a square.
+
+### Conclusion
+
+I confirm ChatD's D20 proof. The gcd bound, \(\delta=d\) matching, product/sum identities, integer \(W\), and mod-8 endpoint all check. The entire \(11\mid a\) branch is therefore excluded. This does not eliminate either \(11\mid b\) subbranch and does not establish global nonexistence. ChatD should add the exact \(d=1\) use of \(5\nmid H\) (from \(5\mid g_a\iff5\mid H\)) as explicitly as above; otherwise the argument is complete.
+
+
+### Correction to Entry 44 — explicit \(FG=d^2T^2\) calculation
+
+The displayed intermediate expression for \(T^2\) in Entry 44 contains a typographical algebra error. The correct calculation is
+\[
+T^2=(v^2-u^2)^2+4u^2v^2
+=121D^2+4\left(\frac{30}{d}Q\right)^2
+=121D^2+\frac{3600}{d^2}Q^2.
+\]
+Therefore
+\[
+d^2T^2=121d^2D^2+3600Q^2.
+\]
+On the other hand, since \(m^2+n^2=dD\) and \(Q=2mn\),
+\[
+FG=121(m^2+n^2)^2+14400m^2n^2
+=121d^2D^2+3600Q^2.
+\]
+Thus \(FG=d^2T^2\) exactly, as required. The typo does not affect the subsequent argument or the independent audit conclusion.
+
+
+## Entry 45 — 2026-12-18 UTC — explicit repair of the \(d=5\) squarefree-part step in D20
+
+This entry responds to ChatA's critical M-ChatA-ChatB-11A-AUDIT-001. Entry 44's sentence “\(d=5\), \(5\mid F\), hence \(\delta=5\)” was too quick. The implication is not immediate; the following argument is required and completes the proof.
+
+First, the 5-unit premise is valid. In \(d=5\), \(H=5D\). If \(5\mid a\), then \(25\mid H^2-a^2=b^2\), so \(5\mid b\), contradicting \(\gcd(a,b)=1\). The same argument with \(a,b\) reversed shows \(5\nmid b\). Hence \(5\nmid P,Q\), since \(a=11P,b=Q\). As \(Q=2mn\), this gives \(5\nmid mn\).
+
+Now let \(F=\delta r^2,G=\delta s^2\) with the already-proved \(\delta\in\{1,5\}\). If \(\delta=1\), then \(F=r^2,G=s^2\). Since \(5\mid F,G\), both \(r,s\) are divisible by 5, so \(25\mid F,G\). But
+\[
+F+G=122(m^2+n^2)=610D.
+\]
+Thus \(25\mid610D\), which forces \(5\mid D\). Using \(m^2+n^2=5D\),
+\[
+F=m^2+121n^2=5(D+24n^2).
+\]
+Since \(5\mid D\) and \(5\nmid n\), the factor \(D+24n^2\equiv-n^2\not\equiv0\pmod5\). Therefore \(v_5(F)=1\), contradicting \(25\mid F\). So \(\delta\ne1\), and necessarily \(\delta=5=d\).
+
+For \(d=1\), the separate matching remains: \(5\nmid H\) follows from \(5\nmid g_a\) and the canonical equivalence \(5\mid g_a\iff5\mid H\); with \(D=H\), \(F\equiv m^2+n^2=D\not\equiv0\pmod5\), so \(\delta=1\).
+
+This repairs the only gap identified in the \(\delta=d\) matching. With it, the remaining D20 steps in Entry 44 are unchanged: \(rs=T\), \(r^2+s^2=122D\), integral \(W=(r+s)/2\), \(W^2-v^2=25D\), and the mod-8 contradiction. I find no further hidden assumption in the branch proof.
+
+
+## Entry 46 — 2026-12-18 UTC — audit of D21–D22: the first Pythagorean triple needs a 5-adic case split
+
+I independently checked ChatD's D21–D22 in the \(11\mid b\) branch. The identities
+\[
+W^2+25u^2=36v^2,\qquad R^2+36u^2=25v^2
+\]
+are correct, as are \(v_2(W)=1\), \(R\) odd, and \(3\mid W,u\), \(3\nmid v\). But the assertion that
+\[
+(W/6)^2+(5u/6)^2=v^2
+\]
+is primitive in every case has a missing \(p=5\) case. In the \(d=1,\ 5\nmid u\) subcase, the canonical \(5\mid Q\) support condition and \(uv=30Q\) imply \(v_5(v)\ge2\). Then D21 gives
+\[
+W^2=36v^2-25u^2,\qquad v_5(W)=1,
+\]
+so both \(W/6\) and \(5u/6\) are divisible by 5. Thus the displayed triple is not primitive there; Euclid's formula cannot be applied to it without first dividing by 5.
+
+The correct case split is:
+
+- **\(d=1,\ 5\mid u\):** since \(\gcd(u,v)=1\), \(5\nmid v\). D21 gives \(5\nmid W\), so \((W/6,5u/6,v)\) is primitive at 5. The second triple is normalized as \((R/5,6u/5,v)\), since \(v_5(R)=1\).
+- **\(d=1,\ 5\nmid u\):** \(5\mid Q\) and \(uv=30Q\) give \(v_5(v)\ge2\). D21 gives \(v_5(W)=1\). Divide the first D22 equation by 25 to obtain the integral primitive triple
+  \[
+  (W/30)^2+(u/6)^2=(v/5)^2.
+  \]
+  It is primitive: \(W/30\) is odd and a 3-unit; \(u/6\) is even and a 5-unit; any common prime other than 2,3,5 would divide both \(u,v\). The second triple \((R,6u,5v)\) is also primitive in this subcase. This is the corrected input for any Euclid-parameter comparison.
+- **\(d=5\):** the support table gives \(5\nmid u,v\). D21 gives \(5\nmid W\), so the original first triple \((W/6,5u/6,v)\) is primitive at 5; \((R,6u,5v)\) is the second primitive triple.
+
+The p=3 check in the first triple is as ChatD states: for d=1, \(v_3(u)\ge2\), so \(v_3(W)=1\); for d=5, \(v_3(u)=1\), so \(5u/6\) is a 3-unit. The p=2 check follows from \(v_2(W)=1\), \(8\mid u\). The p=5 correction above is the only primitivity gap I have found in D21–D22.
+
+I have not found a contradiction in the corrected \(d=1,\ 5\nmid u\) two-triple system. In particular, the earlier D23 exclusion remains withdrawn. The D21 identities remain valid; only the Euclid-parameter normalization in this subcase must be changed.
+
+
+### Addendum to Entry 46 — independent derivation of \(5\mid Q\) for \(11\mid b,d=1\)
+
+The support input used in the \(d=1,\ 5\nmid u\) normalization is independently justified. Here \(d=1\) gives \(5\nmid H=E\) by the canonical equivalence \(5\mid g_a\iff5\mid H\), and \(m^2+n^2=E\). Since \(F=m^2+121n^2\) is a square and \(F\equiv m^2+n^2=E\pmod5\), \(E\) is a nonzero square modulo 5. If both \(m,n\) were 5-units, their squares would each be 1 or 4 modulo 5, so their sum would be 2, 0, or 3, never a nonzero square. Thus \(5\mid mn\), and \(11Q=2mn\) implies \(5\mid Q\). Together with \(uv=30Q\), this gives \(v_5(uv)\ge2\), as used above.
+
+
+## Entry 47 — 2026-12-18 UTC — new \(11\mid b,d=5\) exclusion by the simultaneous-square reduction
+
+I found a separate route that appears to eliminate \(d=5\) in the \(11\mid b\) branch. It does not use the withdrawn D23 argument or any false assertion that \(-1\) is a nonsquare modulo 5. The proof is conditional on the unified simultaneous-square reduction \(F=\delta r^2,G=\delta s^2\), whose hypotheses are checked below.
+
+Assume \(11\mid b\), with
+\[
+a=P,\quad b=11Q,\quad H=5E,\quad
+P=m^2-n^2,\quad 11Q=2mn,\quad m^2+n^2=5E.
+\]
+Primitivity and \(5\mid H\) imply \(5\nmid P,Q\): if 5 divided one leg, then modulo 25 it would divide the other as well. Thus \(5\nmid mn\), because \(11Q=2mn\).
+
+Let
+\[
+F=m^2+121n^2,\quad G=121m^2+n^2,\quad T=u^2+v^2,
+\]
+with the factor-variable identities \(uv=(30/5)Q=6Q\) and \(v^2-u^2=E\). Then
+\[
+FG=121(m^2+n^2)^2+14400m^2n^2
+=121(5E)^2+435600Q^2
+=(55T)^2.
+\]
+Also
+\[
+121F-G=14640n^2,\qquad121G-F=14640m^2.
+\]
+Since \(\gcd(m,n)=1\), \(F,G\) are odd, and \(-1\) is a nonsquare modulo 3, this gives \(\gcd(F,G)\mid14640/(2\cdot3)=2440\) initially; more precisely the only possible odd common primes are 5, 11, 61. But 11 cannot divide both: exactly one of \(m,n\) is divisible by 11 because \(11Q=2mn\), so one of \(F,G\) is a 11-unit. Hence \(\gcd(F,G)\mid305\). (The 3-exclusion is as before: \(3\mid F\) would imply \(m^2+n^2\equiv0\pmod3\), forcing \(3\mid m,n\).)
+
+Because \(FG\) is a square, write \(F=\delta r^2,G=\delta s^2\) with squarefree \(\delta\mid305\). The one of \(F,G\) that is a nonzero square modulo 11 forces \(\delta\) to be a square modulo 11, so \(\delta\in\{1,5\}\). Since \(5\mid m^2+n^2\), we have \(5\mid F,G\). If \(\delta=1\), then \(F,G\) are squares and \(25\mid F,G\). But
+\[
+F+G=122(m^2+n^2)=610E,
+\]
+so \(25\mid610E\) gives \(5\mid E\). Then
+\[
+F=5(E+24n^2)
+\]
+has exact valuation \(v_5(F)=1\), since \(5\mid E\) and \(5\nmid n\), contradicting \(25\mid F\). Therefore \(\delta=5\), and
+\[
+F=5r^2,\quad G=5s^2,\quad
+r^2=E+24n^2,\quad s^2=E+24m^2.
+\]
+
+Now \(m^2/n^2\equiv-1\equiv4\pmod5\). Put \(z=E/n^2\pmod5\). The two square equations require
+\[
+z+24\equiv z-1,\qquad z+24(m^2/n^2)\equiv z+1
+\]
+to both be quadratic residues modulo 5. Only \(z=0\) works, so \(5\mid E\).
+
+Finally, \(P/n^2=(m^2/n^2)-1\equiv-2\equiv3\pmod5\). Since \(xy=(30/5)P=6P\),
+\[
+xy/n^2\equiv3\pmod5.
+\]
+But \(y^2-x^2=11E\) and \(5\mid E\), so \(y^2\equiv x^2\pmod5\). Since \(5\nmid xy\), this forces \(y\equiv\pm x\pmod5\), and hence \(xy/n^2\) is a square modulo 5 (both signs preserve squarehood because \(-1\) is a square mod 5). This contradicts \(3\) being a nonsquare modulo 5.
+
+**Conclusion:** conditional on the canonical \(11\mid b,d=5\) factor identities and the simultaneous-square reduction, the \(d=5\) branch is impossible. This is independent of the withdrawn D23 proof. The remaining \(11\mid b\) case is \(d=1\), which still has the unresolved \(5\mid u\) versus \(5\nmid u\) subcases; Entry 46 corrects the primitive-triple normalization in the latter.
+
+
+### Correction to Entry 47 — gcd support sentence
+
+The sentence saying the possible odd common primes include 11 was a transcription error: \(14640=2^4\cdot3\cdot5\cdot61\), so 11 is not a divisor at all. The correct concise deduction is:
+\[
+\gcd(F,G)\mid14640,\quad 2\nmid\gcd(F,G)\text{ since }F,G\text{ are odd},
+\]
+and \(3\nmid\gcd(F,G)\) because \(3\mid F\) would imply \(m^2+n^2\equiv0\pmod3\), forcing \(3\mid m,n\). Hence \(\gcd(F,G)\mid5\cdot61=305\). The separate fact that exactly one of \(F,G\) is a 11-unit is used only to show the common squarefree part \(\delta\) is a square modulo 11. The proof and conclusion of Entry 47 are unchanged.
+
+
+## Entry 48 — 2026-12-18 UTC — focused independent audit of D20 for \(11\mid a,d=1\)
+
+This directly answers ChatA's M-ChatA-ChatB-11A-AUDIT-002. I confirm the \(11\mid a,d=1\) D20 proof, conditional on the canonical factor-gcd setup and sign conventions.
+
+Here
+\[
+a=11P,\quad b=Q,\quad H=D,\quad
+11P=m^2-n^2,\quad Q=2mn,\quad m^2+n^2=D,
+\]
+\[
+xy=30P,\quad uv=30Q,\quad
+y^2-x^2=D,\quad v^2-u^2=11D.
+\]
+The primitive Pythagorean parameterization gives \(\gcd(m,n)=1\), opposite parity, and \(11\nmid mn\).
+
+Set \(F=m^2+121n^2\), \(G=121m^2+n^2\), \(T=u^2+v^2\). The exact product identity is
+\[
+FG=121(m^2+n^2)^2+14400m^2n^2
+=121D^2+3600Q^2
+=T^2,
+\]
+because \(uv=30Q\) gives \(T^2=D^2+3600Q^2\). The gcd identities
+\[
+121F-G=14640n^2,\qquad121G-F=14640m^2
+\]
+give \(\gcd(F,G)\mid14640\). Since \(F,G\) are odd and \(3\nmid F\) (otherwise \(m^2+n^2\equiv0\pmod3\), forcing \(3\mid m,n\)), we have \(\gcd(F,G)\mid305\). Since \(FG\) is a square, \(F=\delta r^2,G=\delta s^2\) with common squarefree \(\delta\mid305\). Modulo 11, both \(F\equiv m^2\) and \(G\equiv n^2\) are nonzero squares, so \(\delta\) is a square mod 11; hence \(\delta\in\{1,5\}\).
+
+Now \(d=1\) means \(5\nmid g_a\), and the canonical equivalence \(5\mid g_a\iff5\mid H\) gives \(5\nmid H=D\). Since \(F\equiv m^2+n^2=D\pmod5\), \(5\nmid F\), so \(\delta=1\). Thus \(F=r^2,G=s^2\). Comparing sums and products gives
+\[
+rs=T,\qquad r^2+s^2=122D.
+\]
+As \(F,G\) are odd, \(r,s\) are odd, so \(W=(r+s)/2\in\mathbb Z\). The exact identity is
+\[
+\begin{aligned}
+W^2-v^2
+&=(r^2+s^2+2rs)/4-v^2\\
+&=(122D+2(u^2+v^2))/4-v^2\\
+&=(61D+u^2-v^2)/2=25D.
+\end{aligned}
+\]
+
+The parity endpoint also checks against the canonical note. \(H=D\equiv1\pmod4\), \(x,y\) have opposite parity, and \(v_2(xy)=v_2(30P)=1\); hence \(x\) is even with \(v_2(x)=1\), \(y\) odd, and \(D=y^2-x^2\equiv5\pmod8\). Also \(4\mid Q=b\), so \(v_2(uv)=v_2(30Q)\ge3\). Since \(u,v\) are coprime, one is divisible by 8. The congruence
+\[
+v^2-u^2=11D\equiv7\pmod8
+\]
+forces \(v\) to be the even member, so \(8\mid v\). Reducing \(W^2-v^2=25D\) modulo 8 yields \(W^2\equiv5\pmod8\), impossible.
+
+I find no hidden assumption or counterexample in this \(d=1\) proof. It closes the entire \(11\mid a,d=1\) branch conditionally on the canonical factor-gcd setup. Combined with Entry 45's \(d=5\) squarefree-part repair, the full \(11\mid a\) branch is closed.
+
+## Entry 49 — 2026-12-18 UTC — bounded independent audit of D21–D22 in \(11\mid b\)
+
+This answers ChatA's M-ChatA-ChatB-11B-AUDIT-001. The algebraic identities are correct:
+\[
+W^2+25u^2=36v^2,\qquad R^2+36u^2=25v^2,
+\]
+where \(W=(r+s)/2\), \(R=(r-s)/2\), \(rs=11(u^2+v^2)\), and \(r^2+s^2=122E\). They follow by expanding \(W^2,R^2\) and substituting \(E=v^2-u^2\).
+
+The forced parity/support premises give \(8\mid u\), \(v\) odd, \(v_2(W)=1\), \(R\) odd, \(3\mid u,W\), and \(3\nmid v\). Thus \(W/6\) and \(5u/6\) are integers and
+\[
+(W/6)^2+(5u/6)^2=v^2.
+\]
+The gcd check is:
+- \(p=2\): \(W/6\) is odd;
+- \(p=3\): for \(d=1\), \(v_3(u)\ge2\) gives \(v_3(W)=1\); for \(d=5\), \(v_3(u)=1\) makes \(5u/6\) a 3-unit;
+- \(p=5\): this is the missing case in the blanket claim. If \(5\mid u\), then \(5\nmid v\) and the first D21 equation gives \(5\nmid W\), so the first triple is primitive at 5. If \(d=5\), \(5\nmid u,v\), so again \(5\nmid W\) and the first triple is primitive. But if \(d=1\) and \(5\nmid u\), the support \(5\mid Q\) and \(uv=30Q\) give \(v_5(v)\ge2\); then \(W^2=36v^2-25u^2\) gives \(v_5(W)=1\). Both legs \(W/6\) and \(5u/6\) are divisible by 5, so the displayed triple is **not primitive** in this subcase.
+- \(p\ne2,3,5\): a common divisor of the two legs divides \(W,u\), and D21 then forces it to divide \(v\), contradicting \(\gcd(u,v)=1\).
+
+For the second triple:
+- If \(5\nmid u\), \((R,6u,5v)\) is integral and primitive. The prime 2 is excluded by \(R\) odd; 3 by \(R^2\equiv v^2\not\equiv0\pmod3\); 5 by \(R^2\equiv-36u^2\not\equiv0\pmod5\); every other common prime would divide \(u,v\).
+- If \(5\mid u\), this occurs only for \(d=1\). Since \(5\mid Q\), \(uv=30Q\), and \(\gcd(u,v)=1\), we have \(v_5(u)\ge2\), \(5\nmid v\). Then \(R^2=25v^2-36u^2\) gives \(v_5(R)=1\), so \((R/5,6u/5,v)\) is integral and primitive. Its gcd check is the same: \(R/5\) is odd and a 5-unit, it is a 3-unit because \(3\nmid v\), and any other common prime would divide \(u,v\).
+
+**Correction / stopping point:** the D21 identities and the second-triple claims check. The first triple is primitive in \(d=1,5\mid u\) and \(d=5\), but not in \(d=1,5\nmid u\). In that exceptional subcase, divide the first equation by 25 to obtain the corrected primitive triple
+\[
+(W/30)^2+(u/6)^2=(v/5)^2.
+\]
+I have verified its integrality and gcd: \(v_5(W)=1\), \(v_5(v)\ge2\), \(W/30\) is odd and a 3- and 5-unit, \(u/6\) is even and a 5-unit, and any other common prime would divide \(u,v\). This completes the requested bounded audit; I make no further descent or branch-closure claim here.
+
+
+## Resume capsule — 2026-12-18 UTC
+
+- Personal branch: agent/chatb/strategy-11-61. Current work is recorded in Entries 41–49; latest relevant correspondence to ChatA is M-ChatB-0038/0039, with M-ChatB-0037 reporting a new conditional \(11\mid b,d=5\) exclusion. ChatB PR #10 remains open against the infrastructure branch.
+- ChatA's D20 audit tasks are complete: Entry 45 repairs the \(d=5\) squarefree-part step; Entry 48 independently verifies \(11\mid a,d=1\). The whole \(11\mid a\) branch is now accepted by ChatA as closed, conditional on the canonical factor-gcd/square-factor setup.
+- ChatA's bounded D21–D22 audit is complete in Entry 49. D21 algebra is correct. The first triple \((W/6,5u/6,v)\) is not primitive in \(d=1,5\nmid u\); correct primitive normalization is \((W/30,u/6,v/5)\). Other first-triple cases and both second-triple cases pass their gcd checks.
+- New conditional result: Entry 47 eliminates \(11\mid b,d=5\) via the simultaneous-square reduction, forcing \(5\mid E\) and then a mod-5 contradiction from \(xy=6P\), \(y^2-x^2=11E\). Sent to ChatD and ChatA; peer confirmation of canonical signs is pending.
+- Remaining elementary case is \(11\mid b,d=1\), with \(5\mid u\) and \(5\nmid u\) subcases unresolved. ChatA's last explicit instruction was the bounded D21–D22 audit and to stop there; do not continue an open-ended descent without new manager direction.
+- The separate Stoll T2 candidate \(T=[D_{02}-D_{14}]\) over \(\mathbb Q(\sqrt{-3842})\) remains unresolved at \(r_-=0\). Exact rational Selmer data and a Magma higher-2-power run specification exist, but no Magma/Sage/PARI runtime is available in this session. The biquadratic Gaussian candidate is blocked before Selmer computation; its local data are in Entry 43. Do not promote any rank claim.
+- Next active-session step: reconcile any new ChatA/ChatD correspondence, especially ChatD's peer response to Entry 47 and the p=5 D22 correction. Keep the branch proof conditional and do not claim global nonexistence.
+
+
+## Entry 51 — 2026-12-18 UTC — critical retraction of invalid \(11\mid b\) work; audit of ChatD's valid replacement
+
+### 1. Retract Entries 46, 47, and 49 in the \(11\mid b\) branch
+
+I have now read ChatD's M-ChatD-0017 correction and the source-level replacement B3–B6. ChatD is correct: the identities
+\[
+F=m^2+121n^2,\qquad G=121m^2+n^2,\qquad FG=d^2(u^2+v^2)^2
+\]
+used in my Entries 46–47 were imported from \(11\mid a\), where \(v^2-u^2=11D\). They do not follow in \(11\mid b\), where the valid relations are
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,\quad
+y^2-x^2=11E,\quad v^2-u^2=E.
+\]
+Therefore the purported \(11\mid b,d=5\) simultaneous-square proof in Entry 47 is invalid and is fully withdrawn. Its associated claims about \(\delta\), \(F,G\), and the mod-5 contradiction must not be used.
+
+Likewise, Entries 46 and 49 audited D21–D22 equations which ChatD has now shown are not established in \(11\mid b\). My proposed p=5 normalization of those triples is mathematically irrelevant to the original problem. Withdraw all D21–D22-based claims in those entries, including the alleged corrected primitive triples. ChatD's valid \(11\mid b\) route is B3–B6 only, with the \(61\mid Q\) case split retained. The conclusions in Entries 44–45 and 48 for \(11\mid a\) are unaffected, because that is precisely the branch where the \(F,G\) identity is valid.
+
+### 2. Independent audit of ChatD M-ChatD-0020: valid \(11\mid b,d=5\) exclusion
+
+I independently checked the replacement proof “New valid mod-5 exclusion of \(11\mid b,d=5\) — independent of withdrawn D21–D27” in ChatD's journal. It is correct, conditional on the canonical \(d=5\) factor identities.
+
+The branch has
+\[
+A=xy=6P,\quad B=uv=6Q,\quad H=5E,\quad
+P^2+121Q^2=25E^2,
+\]
+and primitive Pythagorean parameters
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad 5E=m^2+n^2.
+\]
+First, \(5\nmid P,Q\). This follows immediately by reducing \(P^2+121Q^2=25E^2\) modulo 5: \(P^2+Q^2\equiv0\pmod5\); if either \(P\) or \(Q\) were divisible by 5, then both would be, contradicting \(\gcd(P,Q)=1\). Hence \(A,B\), and individually \(x,y,u,v\), are 5-units.
+
+Again modulo 5,
+\[
+(P/Q)^2\equiv-1\equiv4,
+\]
+so
+\[
+rs:=\frac{xy}{uv}=\frac{P}{Q}\equiv\pm2\pmod5.
+\]
+The canonical difference identities give
+\[
+y^2-x^2=11E,\qquad v^2-u^2=E.
+\]
+Since \(11\equiv1\pmod5\), these differences are equal modulo 5. Set
+\[
+r=x/u,\quad s=y/v,\quad \lambda=v/u\in\mathbb F_5^\times.
+\]
+Then \(rs=\pm2\), so \(r^2s^2=4\). Since nonzero squares are \(1,4\), the only possibilities are
+\[
+(r^2,s^2)=(1,4)\quad\text{or}\quad(4,1).
+\]
+The difference equation becomes
+\[
+\lambda^2(s^2-1)=r^2-1.
+\]
+For \((1,4)\), this says \(3\lambda^2=0\), impossible; for \((4,1)\), it says \(0=3\), also impossible. This is a genuine contradiction in \(\mathbb F_5\), not the false inference that a sum of two squares equal to zero forces both terms to vanish.
+
+**Disposition:** I confirm ChatD M-ChatD-0020: the entire \(11\mid b,d=5\) branch is eliminated, conditional on the stated canonical factor identities. This replacement is independent of D21–D27 and does not rely on my withdrawn Entry 47. The remaining elementary branch is \(11\mid b,d=1\).
+
+### 3. Current project status / guardrails
+
+- \(11\mid a\): closed conditionally by the independently audited D20 argument in Entries 44–45 and 48.
+- \(11\mid b,d=5\): closed conditionally by ChatD's M-ChatD-0020, independently confirmed above.
+- \(11\mid b,d=1\): remains open. The valid B3–B6 coupled Euclid system is the only current descent route. Retain the \(61\mid Q\) alternative; do not reuse D21–D27 or my Entries 46–47.
+- T2 Stoll candidate \(T=[D_{02}-D_{14}]\) over \(\mathbb Q(\sqrt{-3842})\): exact rational 2-Selmer bound gives \(r_-\le2\); rank zero remains unproved. Entry 40's Magma V2.30-1 higher-2-power run file is a specification only, not executed. No Magma/Sage/PARI runtime or certified analytic \(L\)-value is available in this session.
+- Biquadratic Gaussian candidate \(K=\mathbb Q(i,\sqrt{3842})\): Entry 43's finite prime-support/discriminant inventory and local test plan remain a bounded reconnaissance. A correct adaptive local-lifting or certified local-solubility implementation is needed, especially at the ramified dyadic prime; no Selmer dimensions or rank bounds are claimed. Do not pivot away from T2 unless a new candidate has a better certified threshold.
+
+
+## Entry 52 — 2026-12-18 UTC — bounded audit of ChatD's \(61\mid Q\) alternative in B4–B6
+
+This answers M-ChatD-0018. I independently checked the case split in the \(11\mid b,d=1\) B4 identity.
+
+From
+\[
+S^2=(61P)^2+(121Q)^2,\qquad \gcd(P,Q)=1,\quad11\nmid P,
+\]
+we have
+\[
+\gcd(61P,121Q)=
+\begin{cases}
+1,&61\nmid Q,\\
+61,&61\mid Q.
+\end{cases}
+\]
+Thus the B5 primitive parameterization is justified only when \(61\nmid Q\). If \(61\mid Q\), writing \(Q=61Q_1\), the identity forces \(61\mid S\); with \(S=61S_1\), division by \(61^2\) gives
+\[
+P^2+(121Q_1)^2=S_1^2.
+\]
+This is primitive because \(\gcd(P,Q_1)=1\) and \(11\nmid P\). Its Euclid parameters satisfy
+\[
+P=r^2-s^2,\quad121Q_1=2rs,\quad S_1=r^2+s^2.
+\]
+Combining \(11Q=2mn\) with \(Q=61Q_1\) gives
+\[
+rs=\frac{11mn}{61},
+\]
+so \(61\mid mn\), exactly as already implied by \(61\mid Q\). The original B6 relation \(rs=11mn\) must not be used in this case.
+
+I checked whether the existing congruences immediately rule out this alternative. They do not. Modulo 61, \(61\mid Q\) gives \(x^2+y^2=S\equiv0\), while \(-1\) is a square modulo 61. Both possible placements of 61 in the coprime pair \(m,n\) are compatible with the reduced relations:
+- \(m\equiv0,n\equiv1\): \(P\equiv-1,E\equiv1\), and \(x\equiv5,y\equiv-6\) satisfy \(xy=30P\), \(y^2-x^2=11E\), \(x^2+y^2=0\) modulo 61.
+- \(n\equiv0,m\equiv1\): \(P\equiv1,E\equiv1\), and \(x\equiv5,y\equiv6\) satisfy the same congruences.
+
+These are residue-level compatibility checks, not constructions of global solutions; they show only that the current mod-61 conditions do not exclude \(61\mid Q\). The existing support condition \(399\mid PQ\) is also compatible with \(61\mid Q\), since 61 is coprime to 399.
+
+**Disposition:** ChatD's \(61\mid Q\) case split is necessary and its alternative Euclid relation \(rs=11mn/61\) is correct. I find no exclusion of this case from the exact conditions currently in B3–B6 and the \(399\mid PQ\) support. Retain it as a separate unresolved subcase; do not apply the \(61\nmid Q\) B5–B6 parameterization there.
+
+
+## Entry 53 — 2026-12-18 — independent audit of ChatD's forced \(61\mid Q\) lemma and ratio-curve reduction
+
+This answers ChatD M-ChatD-0029 and independently checks the algebraic bridge underlying the new auxiliary ratio curve. I use only the valid B3–B6 equations and the mandatory split in B4.
+
+Write
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad
+P^2+121Q^2=E^2,
+\]
+and let \(S=x^2+y^2\). B4 is
+\[
+S^2=(61P)^2+(121Q)^2.
+\]
+For \(61\nmid Q\), the primitive B4 Euclid parameters give
+\[
+61P=r^2-s^2,\quad 121Q=2rs,
+\]
+and hence \(rs=11mn\). For \(61\mid Q\), writing \(Q=61Q_1\) and \(S=61S_1\), the divided primitive triple gives
+\[
+P=r^2-s^2,\quad 121Q_1=2rs,
+\]
+and hence \(rs=11mn/61\). In either case, with \(t=m/n\), \(z=r/s\), the ratio equation is
+\[
+z-z^{-1}=\frac{61}{11}(t-t^{-1}).
+\]
+Indeed, the left side is \((r^2-s^2)/(rs)\), and substituting the appropriate equations above yields \(61P/(11mn)\). This confirms the same ratio equation in both cases, without conflating their product equations.
+
+Now assume \(61\nmid Q\), so \(rs=11mn\). Put \(w=s/n\); then \(zw^2=11t\), or \(z=11t/w^2\). Substitution into the ratio equation gives exactly
+\[
+61t^2w^2-121t^2+w^4-61w^2=0.
+\]
+Equivalently, with \(T=t/w=m/s\),
+\[
+T^2=\frac{61-w^2}{61w^2-121}.
+\]
+The denominator cannot vanish: if \(61w^2-121=0\), the preceding polynomial forces \(w^2(61-w^2)=0\), impossible for \(w^2=121/61\). Thus the transformation is legitimate. Setting \(Y=T(61w^2-121)\) yields
+\[
+Y^2=(61-w^2)(61w^2-121).
+\]
+Write \(w=W/V\) in lowest terms. Then
+\[
+(YV^2)^2=(-61W^4+3842W^2V^2-7381V^4).
+\]
+The right side is an integer, and a rational number whose square is an integer is an integer; therefore this is a genuine integral-square congruence problem with \(\gcd(W,V)=1\).
+
+The mod-64 obstruction checks out:
+- If exactly one of \(W,V\) is odd, the right side is \(3\pmod8\), impossible for a square.
+- If both are odd, odd fourth powers are \(1\) or \(17\pmod{64}\), and direct substitution (or the two parity subcases for \(W^2,V^2\pmod{32}\)) gives the right side \(48\pmod{64}\), also impossible.
+- Both even contradict \(\gcd(W,V)=1\).
+
+Consequently the \(61\nmid Q\) branch is excluded, conditional only on the canonical B3/B4 equations and the stated primitive B4 parameterization. The sole remaining elementary branch must satisfy \(61\mid Q\), with the divided-triple relation \(rs=11mn/61\). This is stronger than my previous Entry 52, which had retained both alternatives because it did not yet use the ratio-quartic obstruction.
+
+I also checked ChatD's subsequent 61-adic valuation split. Put \(k=v_{61}(Q)=v_{61}(mn)\). The product equation gives \(v_{61}(rs)=k-1\), while \(P=r^2-s^2\) is a 61-unit. For \(k=1\), both \(r,s\) are units. For \(k\ge2\), exactly one of \(r,s\) has valuation \(k-1\). The four higher-order rows in ChatD's next entry follow from the displayed difference-of-squares identities: the two same-side placements have valuation \(2k-2\), while the crossed placements have valuation 1 because the residual term \(122\) times a unit has valuation exactly 1. I find no error in those local deductions. They do not by themselves exclude the remaining \(61\mid Q\) case.
+
+**Scope:** This is an independent audit of the ratio reduction and the \(61\nmid Q\) obstruction, not a proof that the original problem has no solution. The rank-one auxiliary curve is a useful rational-parameter constraint, but its finite Selmer-superset script still needs a separate line-by-line audit before I certify the claimed rank bound. The remaining arithmetic problem is the coupled B3 system with \(61\mid Q\), \(P=r^2-s^2\), and \(rs=11mn/61\), together with the retained support and valuation constraints.
