@@ -489,6 +489,38 @@ assert kscale(F(-61, 11), gamma_F0) == c1_real
 assert 40931 == 671*61 and 7381 == 671*11
 assert 900482 == 671*1342 and 5155964 == 671*7684
 
+# Fourth endpoint ordering C=(2,1,4,3,0): F retains (a,b,M).
+# f_C(t)=(22t-40931(1+t^2)/(60r))*(22t-61i(1-t^2)).
+A_C = K(0,0,0,F(-2496791,60*R2))
+B_C = K(0,1342,F(-900482,60*R2),0)
+C_C = K(484)
+D_C = K(0,-1342,F(-900482,60*R2),0)
+E_C = K(0,0,0,F(2496791,60*R2))
+I_C = kadd(ksub(kscale(12,kmul(A_C,E_C)),
+                 kscale(3,kmul(B_C,D_C))),kmul(C_C,C_C))
+J_C = ksub(
+    ksub(kadd(kscale(72,kmul(kmul(A_C,C_C),E_C)),
+              kscale(9,kmul(kmul(B_C,C_C),D_C))),
+         kscale(27,kmul(A_C,kmul(D_C,D_C)))),
+    kadd(kscale(27,kmul(kmul(B_C,B_C),E_C)),
+         kscale(2,kmul(kmul(C_C,C_C),C_C))))
+I_C_expected=K(F(123130810,1921))
+J_C_expected=K(F(39016859464,1921))
+assert I_C==I_C_expected and J_C==J_C_expected
+disc_C=F(4542873824652493090188384,7088952961)
+assert 4*I_C_expected[0]**3-J_C_expected[0]**2==disc_C
+assert F(6912)*I_C_expected[0]**3/disc_C==F(4758586568000,1675346761)
+
+# Exact tangent-to-F_C square-function normalizations.
+# h=(t1-1)*(t2-i)/(3*t2-1), t1=60*r*a/(61M+11N), t2=a/(H+b).
+c_map=K(0,0,0,F(1,120*R2))  # i/(120r)
+hP0_C=K(0,-1)
+hP1_C=kmul(K(-1,0,F(60,R2),0),K(F(1,2),F(-1,2)))
+gamma0_C=kmul(kscale(-1342,kmul(c_map,kmul(hP0_C,hP0_C))),ONE)
+gamma1_C=kscale(-7684,kmul(c_map,kmul(hP1_C,hP1_C)))
+assert gamma0_C==K(0,0,0,F(671,60*R2))
+assert gamma1_C==K(1,0,F(-3721,60*R2),0)
+
 print("conics, rational tangent points, and tangent forms: PASS")
 print("twist constants at P0/P1: -1342, -7684: PASS")
 print("dense-open tangent square-function identities: PASS")
