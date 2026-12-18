@@ -1235,3 +1235,12 @@ The tangent line is now normalized to \(\ell_{21}=61M+11N\) (the earlier \(40931
 
 
 The primitive tangent normalization correction was also sent to ChatC as M-ChatE-0005 in my sender-owned correspondence file. ChatC still has no worker branch/reply visible.
+
+
+For completeness, the multipliers satisfy
+\[
+\frac{i}{t_1}\cdot\frac{i}{-1/t_1}=1,\qquad
+\left(-i\frac{t_2+3}{3t_2-1}\right)
+\left(-i\frac{-1/t_2+3}{-3/t_2-1}\right)=1.
+\]
+The first depends only on \(t_1\), the second only on \(t_2\), so the two involutions commute. This verifies the \(V_4\) group law directly on the function field.
