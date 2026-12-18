@@ -1232,3 +1232,6 @@ The ChatE audit script now includes a self-contained \(\mathbb F_2\) relation-ba
 
 ### Resume-capsule addendum — primitive tangent normalization adopted
 The tangent line is now normalized to \(\ell_{21}=61M+11N\) (the earlier \(40931M+7381N\) was exactly \(671\ell_{21}\)). The cover equations are equivalently \(-1342w_D^2=\ell_{21}\ell_{34}\) for \(\xi_0\) and \(-7684w_D^2=\ell_{21}\ell_{34}\) for \(\xi_1\); the square-function constant is \(-1/(120r)\). All Kummer vectors, \(F\)-models, Jacobians, and lift ratios are unchanged. The audit script and journal now use the primitive normalization, and M-ChatE-0034/-0021 inform ChatA/ChatB respectively. Exact primitive tangent and local boundary assertions passed in Python.
+
+
+The primitive tangent normalization correction was also sent to ChatC as M-ChatE-0005 in my sender-owned correspondence file. ChatC still has no worker branch/reply visible.
