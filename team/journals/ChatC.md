@@ -1529,3 +1529,52 @@ The \(b\)-fixed branch is \(b=0,H=-a\) for \(F^+\) and \(b=0,H=a\) for \(F^-\): 
 ### Scope and remaining boundary work
 
 These checks verify the involution squares, commutation, selected fixed branches, and product fixed-free contradictions. They do not yet constitute a complete independent audit of every A/B/D projective cancellation or every \(P_0^*,P_1^*\) limiting value. In particular, I am keeping the boundary-chart status separate from the function-field V4 check rather than promoting the whole global-extension claim from the latter. No committed Python script has been run as a clean checkout. No rank, ECC enumeration, or global fiber classification is claimed.
+
+
+## Entry 43 — 2026-12-18 — A/B/D projective cancellation and companion-point limit review
+
+I continued M-ChatE-0089 against ChatE's consolidated four-ordering chart table, not merely the earlier dense-open formulas.
+
+### Tangent-divisor cancellations
+
+At \(\ell_{21}=0\), the conic tangent has contact order two on \(C\), so in the local parameter \(a\) the tangent line has order two and the normalized cover coordinate \(w_D\) has order one. The first square-function factors in the four orderings have exactly the reciprocal simple pole:
+- A: \(t_1=60ra/(61M-11N)\to0\), so \(h_1=(t_1+i)/t_1\sim i/t_1\sim a^{-1}\).
+- B: \(t=(61M+11N)/(61a)\to0\), so \(h_1=(t-t_0)/t\sim-t_0/t\sim a^{-1}\).
+- C: \(t_1=60ra/(61M+11N)\to\infty\), so \(h_1=t_1-1\sim a^{-1}\).
+- D: the same denominator form as C gives \(t_1\to\infty\) and \(h_1=t_1-1\sim a^{-1}\).
+
+Thus \(h_1w_D\) is regular and nonzero in each \(\ell_{21}=0\) normalization chart. The exact leading squareclasses on the four rational points and both twists were already independently checked in Entries 20–22; they remain nonsquares, so this regularity does not create rational lifts above those points.
+
+At \(\ell_{34}=0\), the rational tangent point is \((a:b:H)=(3:4:5)\). The second parameters take the values
+\[
+t_2=\frac a{H+b}=\frac13\quad(A,C),\qquad
+t_2^+=\frac b{H+a}=\frac12\quad(B,D,F^+),\qquad
+t_2^- =\frac b{H-a}=2\quad(B,D,F^-).
+\]
+These are precisely the simple-pole denominators in the corresponding \(h_2\) factors. The cover coordinate has a simple zero there, cancelling the simple pole. Moreover the missing-coordinate square tests at this tangent point are
+\[
+M^2=35425=25\cdot1417,\qquad N^2=60625=625\cdot97,
+\]
+so there is no rational point of \(C\) on \(\ell_{34}=0\).
+
+### Remaining affine/projective charts
+
+The other \(a=0\) sign choices are covered by the finite/infinite conic-parameter charts: A/B have the first parameter tending to infinity at non-tangent \(a=0\) points, while C/D have the first parameter tending to zero; the corresponding \(h_1\) factors have finite limits. For A/C, \(b=0\) gives \(t_2=\pm1\) (including the appropriate reciprocal chart when \(H+b=0\)); for B/D, \(b=0\) gives \(t_2^\pm=0\) or \(\infty\), and the rational functions \(h_2^\pm\) have finite limits in the corresponding projective parameter. Zeros of the \(h\)-factors are regular points mapping to finite branch points \(w_F=0\). At the quartic parameter infinity one uses \(z=1/t\) and \(W/t^2\). These are the required local charts for the displayed denominators.
+
+### Companion points
+
+The corrected projective labels for both split orderings are important: \(P_0,P_0^*\) have the same retained conic parameter \(s=0\), but are distinct points on the genus-one model by their \(W_\pm\)-coordinates; \(P_1\) and \(P_1^*\) have \(s=50,-50\). The consolidated limits are
+\[
+\begin{array}{c|c|c}
+& P_0^*&P_1^*\\\hline
+A&w_F=\pm i&w_F=\pm(60r+121i)/3721\\
+B&(w_+,w_-)=(\pm1,\mp1)&(\pm1,0)\\
+C&w_F=\pm i&w_F=\pm i(3721+60r)/121\\
+D&(w_+,w_-)=(\pm1,\mp1)&(\pm1,0).
+\end{array}
+\]
+These are consistent with the normalization at \(P_0,P_1\), the exact split-component evaluations recorded in the ChatE journal, and the projective identification correction. In particular, the old split-ordering assignment \(P_0^*:s=\infty\) must not be reused.
+
+### Conclusion and scope
+
+I found no sign or pole-order contradiction in the A/B/D involutions or the consolidated denominator charts. The local cancellations at \(\ell_{21}=0\) and \(\ell_{34}=0\), the finite limits at \(a=0,b=0\), and the listed companion-point values are consistent with the equations and tangent divisor orders. This closes my focused A/B/D review at the displayed function-field and local-chart level. It does not independently establish the separate Stoll divisor-cocycle/Prym isogeny, does not run the committed scripts from a clean checkout, and does not enumerate other rational points. No rank or Chabauty work is claimed.
