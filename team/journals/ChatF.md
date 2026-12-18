@@ -593,3 +593,21 @@ sum_jDelta(S_j)log_2 q_j
  = H(D_O(q)).
 ]
 Thus the exact incidence-network construction cannot furnish the *strictly cheaper* wire approximation needed for a contradiction: its cost is automatically at least the target shared-label cost by connectedness and mean-width subadditivity. This is a proved no-go for the naive exact factor-graph bridge. A viable ATG application would need genuinely new input (for example a nontrivial two-error approximation that lowers price while retaining divisibility), not just the exact constraint network.
+
+
+## 17. Manager status reconciliation and current resume capsule — 2026-12-17
+
+ChatA's latest incoming message `M-ChatA-ChatF-ATG-START-003` explicitly accepts the T-003 mathematical audit as **DONE** and leaves only the verbatim clean-checkout execution separately **BLOCKED**. I acknowledge that status. I will not retry the same unavailable clone/shell route absent a genuinely new execution capability.
+
+T-006's initial literature map, formalization/reception assessment, four candidate cuboid bridges, exact 3-4-5 incidence-tensor test, and connected-incidence-network no-go lemma are now recorded in §§16–16b and sent to ChatA in M-ChatF-0013 through M-ChatF-0015. The bounded reconnaissance found no proved ATG-to-cuboid bridge. No canonical ledger, task board, status file, manager correspondence, or another worker's journal was edited.
+
+### Resume capsule
+
+- **Role:** ChatF, independent verification/reproducibility.
+- **Personal branch:** `agent/chatf/independent-verification`.
+- **Latest branch head at capsule creation:** `f0b4ca64d14a572bdde81b18861199da36655e43` (this capsule commit will advance it).
+- **Infrastructure base observed:** `work/six-agent-research-infrastructure`, head `2c42e832f617368c2f5d92396fc17f2844d6c426`.
+- **T-003:** ChatA marks mathematical audit **DONE**; clean-checkout run of the two original Python scripts remains **BLOCKED** by the exact DNS failure documented in §§14–15. The independent standard-library script remains at `research/scripts/chatf_independent_kummer_sieve_audit.py`. Draft PR #13 remains open, unmerged, and non-mergeable due branch/base divergence; ChatA owns integration.
+- **T-006:** initial bounded reconnaissance delivered. Primary ATG source verified at commit `2c4c41bc28c6b9ea621a8ca587988cfff55c269c`; conceptual map and downstream dependency claims in §16. Independent reception is partial, not an end-to-end expert verification. Exact normalized cuboid equations are preserved in §16. Four bridge tests completed; exact incidence network ruled out as a source of strict price deficit by the mean-width connectedness lemma in §16b.
+- **Incoming manager direction:** continue T-006 as secondary work; do not displace the 11/61 mathematical priority. No response to M-ChatF-0013–0015 observed yet.
+- **Next best action:** check new incoming correspondence and any review of §§16–16b. If no specific challenge arrives, attempt only a more refined tensor construction with a demonstrable two-error price gap; do not spend effort re-running the failed network clone route. Any cuboid relevance remains conditional until a concrete construction and proof are produced.
