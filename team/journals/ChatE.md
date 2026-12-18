@@ -1548,3 +1548,122 @@ The split-ordering audit script now checks all four quartic-to-Weierstrass coord
 ### Resume-capsule addendum — split-ordering Weierstrass maps complete
 - For all four split-ordering twists, the quartic-to-Weierstrass map/inverse is now explicit. After shifting the chosen rational point to \(u=0\), the short-model coefficients scale to \(E^\pm_{T,\xi}\) by \(\lambda=3\gamma^\pm_\xi/2\). All four exact coefficient identities passed in Python and are asserted in the split-ordering audit script.
 - The proof-status matrix now marks the split-ordering Weierstrass coordinate changes as proved by explicit birational maps. ChatA M-ChatE-0043 reports this completion.
+
+
+## Second split Case-1 ordering: imaginary quadratic algebra \(\mathbb Q(\sqrt{-3842})\times\mathbb Q(\sqrt{-3842})\)
+
+The other degree-changing endpoint ordering is
+\[
+(i,j,k,l,m)=(1,2,3,4,0).
+\]
+Its Stoll coefficients are
+\[
+a_1=\frac{3721}{13831200},\quad b_1=-\frac{121}{13831200},\quad
+a_2=-1,\quad b_2=1,\quad
+a_3=-\frac1{3600},\quad b_3=\frac{3721}{3600}.
+\]
+Put \(\rho=\sqrt{-3842}=ir\). Then
+\[
+\sqrt{b_1}=\frac{11i}{60r}=-\frac{11}{60\rho},\qquad \sqrt{b_2}=\pm1,
+\]
+so the degree-four étale algebra is
+\[
+K_{\mathrm{et}}=\mathbb Q(\rho)\times\mathbb Q(\rho).
+\]
+The two components are
+\[
+F^\pm_{T,\xi}:\quad N^2=3721H^2-3600a^2,\qquad
+\gamma^\pm_\xi w_\pm^2=(a-\alpha N)(a\mp H),
+\quad \alpha=-\frac{11}{60\rho}.
+\]
+Their twists, normalized at \(P_0,P_1^*,P_1\), are
+\[
+\gamma^+_0=-\frac{671}{60\rho},\quad
+\gamma^+_1=2\left(1-\frac{121}{60\rho}\right),
+\]
+\[
+\gamma^-_0=\frac{671}{60\rho},\quad
+\gamma^-_1=2\left(1+\frac{121}{60\rho}\right).
+\]
+For \(F^+\), use \(P_0\) for \(\xi_0\) and \(P_1^*\) for \(\xi_1\); for \(F^-\), use \(P_0\) and \(P_1\).
+
+### Explicit maps and V4 branch data
+On \(Q_{21}\), define
+\[
+t=\frac{61M+11N}{61a},\qquad t_0=-\frac{60\rho}{61},\qquad
+h_1=\frac{t-t_0}{t}.
+\]
+Then
+\[
+\frac{a-\alpha N}{61M+11N}=\frac{h_1^2}{120\rho}.
+\]
+For \(F^+\), use \(t_2^+=b/(H+a)\) and \(h_2^+=t_2^+/(1-2t_2^+)\); then
+\[
+\frac{a-H}{3a+4b-5H}=(h_2^+)^2.
+\]
+For \(F^-\), use \(t_2^-=b/(H-a)\) and \(h_2^-=t_2^-/(t_2^--2)\); then
+\[
+\frac{a+H}{3a+4b-5H}=-(h_2^-)^2.
+\]
+Thus the product square-function constants are \(+1/(120\rho)\) for \(F^+\) and \(-1/(120\rho)\) for \(F^-\). With \(h^\pm=h_1h_2^\pm\), the maps are
+\[
+w_\pm=\frac{h^\pm}{h^\pm(P)w_D(P)}w_D,
+\]
+and the twist constants satisfy
+\[
+\gamma^+_\xi=\frac{\gamma_D}{120\rho}h^+(P)^2w_D(P)^2,\qquad
+\gamma^-_\xi=-\frac{\gamma_D}{120\rho}h^-(P)^2w_D(P)^2.
+\]
+At \(P_0\), \(h_1=1\), \(h_2^+=h_2^-=-1\), and \(w_D=1\). At \(P_1^*\), \(h^+=-\tfrac12(1+60/\rho)\), \(w_D=2\); at \(P_1\), \(h^-=1-60/\rho\), \(w_D=1\). These evaluations give the four \(\gamma^\pm_{\xi_i}\) above.
+
+The map forgets \(b,M\) and has degree four. The involution changing \(M\) is
+\[
+\tau_M:\quad M\mapsto-M,\quad t\mapsto t_0^2/t,\quad
+w_D\mapsto-\frac{t_0}{t}w_D.
+\]
+It fixes the eight points above \(M=0,t=-t_0\). The \(b\)-involution is the same \(\tau_b^+\) or \(\tau_b^-\) as in the real split ordering, with fixed branch \(b=0,H=-a\) for \(F^+\), and \(b=0,H=a\) for \(F^-\); each has eight fixed lifts. Their product would require \(M=b=0\), impossible on \(C\). Hence the quotient has genus one by Riemann–Hurwitz (fixed-point counts \(8+8+0\)); the intermediate quotient genera are \(3,3,5\).
+
+### Quartics, Jacobians, and ECC parameter
+The conic parameterization is
+\[
+(a:H:N)=(122s:3600+s^2:61(3600-s^2)),\qquad
+x=\frac{a}{H}=\frac{122s}{3600+s^2}.
+\]
+The four known points have \(s=0,\infty,50,-50\), hence rational \(x=0,0,1,-1\). The quartics are
+\[
+f_+(s)=\left(122s+\frac{671}{60\rho}(3600-s^2)\right)
+(122s-3600-s^2),
+\]
+\[
+f_-(s)=\left(122s+\frac{671}{60\rho}(3600-s^2)\right)
+(122s+3600+s^2).
+\]
+Both have
+\[
+I=\frac{116443522810}{1921},\quad
+J=\frac{1134684724926664}{1921},\quad
+4I^3-J^2=\frac{3842169082548307102478753753714784}{7088952961}\ne0,
+\]
+and
+\[
+j=\frac{4758586568000}{45234362547}.
+\]
+The Jacobians are
+\[
+E^\pm_{T,\xi}:\quad y^2=x^3-27I(\gamma^\pm_\xi)^2x-27J(\gamma^\pm_\xi)^3.
+\]
+For \(\xi_0\), \(\gamma^-_0=-\gamma^+_0\); for \(\xi_1\),
+\[
+\frac{\gamma^-_1}{\gamma^+_1}
+=-\left(\frac{60\rho+121}{3721}\right)^2.
+\]
+Thus \(E^-_{T,\xi_i}\) is the \(-1\)-twist of \(E^+_{T,\xi_i}\) for both classes. By Stoll's split-algebra Picard-functoriality, the Prym is isogenous over \(\mathbb Q\) to
+\[
+\operatorname{Res}_{\mathbb Q(\rho)/\mathbb Q}
+(E^+_{T,\xi}\times E^-_{T,\xi}),
+\]
+again dimension four. The ECC condition is rank at most one over \(\mathbb Q(\rho)\).
+
+For the quartic-to-Weierstrass maps, use \(g_0^\pm(u)=f_\pm(u)/\gamma_0^\pm\), \(g_1^+(u)=f_+(u-50)/\gamma_1^+\), and \(g_1^-(u)=f_-(u+50)/\gamma_1^-\), with \(q=3600\) for \(\xi_0\) and \(q=6100\) for \(\xi_1\). The same quartic transformation and inverse recorded in the preceding split-ordering section apply. In all four cases the scaling to the Jacobian model is \(\lambda=3\gamma^\pm_\xi/2\); exact coefficient identities have been checked in Python.
+
+This imaginary split ordering has a smaller field than the quartic ordering but a stricter ECC rank threshold. The shared audit's reported rank bound 3 over \(\mathbb Q(\sqrt{-3842})\) may correspond to this model, but that identification is not yet confirmed by ChatA.
