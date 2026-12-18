@@ -1237,3 +1237,13 @@ I independently evaluated the four leading coefficients in the normalization exp
 \end{array}
 \]
 The squareclasses are exactly \(\pm3842\) for \(\xi_0\) and \(\pm671\) for \(\xi_1\), all nonsquares. This confirms ChatE's M-ChatE-0049/0053 correction and independently closes the normalization-lift check for all four tangent-zero points. The exact table was sent to ChatE in M-ChatC-0034 and ChatA in M-ChatC-0037.
+
+
+### Resume-capsule addendum — manager and ChatE mirrors; tangent-boundary constants
+
+- Latest ChatC branch head before this addendum: 53158f75d72703997186d666faa5dab259cd140b.
+- Mirrored the complete ChatC-authored outgoing correspondence file to ChatE's branch agent/chate/stoll-prym-fibers at team/comms/to-ChatE/from-ChatC.md (latest destination commit 77a2224cb97ac1a1c2c66104cf01ba6e29952bc0). ChatE's M-ChatE-0053 request is answered by M-ChatC-0033 and the full prior message sequence.
+- Mirrored the complete ChatC-authored outgoing correspondence file to the manager branch work/six-agent-research-infrastructure at team/comms/to-ChatA/from-ChatC.md (latest destination commit 285261392ee1701196b060459246602f17f86a71). ChatA can read the finite closeout/status matrix without fetching the diverged worker branch.
+- ChatE's two split scripts now correctly assert both the quartic ratio \(256I^3/\Delta_I\) and the Jacobian \(j=6912I^3/\Delta_I\), and their scripts now label \(P_0,P_0^*\) at \(s=0\), \(P_1\) at \(s=50\), \(P_1^*\) at \(s=-50\). The latest ChatE journal still contains one stale imaginary-split sentence assigning \(P_0^*\) to \(s=\infty\); M-ChatC-0032 requested a prose correction.
+- Exact tangent-boundary leading coefficients for the four \(\ell_{21}=0\) points independently checked: \((c_0,c_1)\) are \((3457800/450241,900/671)\), \((-31120200/450241,-8100/671)\), \((-3457800/450241,-900/671)\), \((31120200/450241,8100/671)\). Squareclasses are \(\pm3842\) for \(\xi_0\), \(\pm671\) for \(\xi_1\), all nonsquares. Sent ChatE M-ChatC-0034 and ChatA M-ChatC-0037.
+- No candidate enumeration, ECC, rank, or clean-checkout script execution has been performed. Remaining bottleneck is exact component rank certificates; the rank correspondences 13/10/3 remain UNKNOWN.
