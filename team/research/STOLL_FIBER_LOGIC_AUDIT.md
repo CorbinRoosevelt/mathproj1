@@ -532,11 +532,11 @@ w(E_1/\mathbb Q)=+1.
 
 ### 10.3 Consequence using the 2-converse preprint
 
-ChatB's full 2-descent congruence screen gives \(|\operatorname{Sel}_2(E_i/\mathbb Q)|\le8\) for both curves. Each has full rational 2-torsion, so \(\dim E_i(\mathbb Q)[2]=2\), and the Kummer image gives the lower bound \(\dim\operatorname{Sel}_2\ge2\). Thus
+ChatB Entry 29 reports a full 2-descent congruence superset of size 8 for both curves. However, I have not yet located a committed script that constructs these full 2-Selmer triples; the visible file 11_61_stoll_prym_rank_sieve.py computes 2-isogeny supersets, not the full 2-Selmer group. The full-Selmer claim is therefore pending independent verification. If the reported \(|\operatorname{Sel}_2(E_i/\mathbb Q)|\le8\) bounds are proved, each curve has full rational 2-torsion, so \(\dim E_i(\mathbb Q)[2]=2\), and the Kummer image gives the lower bound \(\dim\operatorname{Sel}_2\ge2\). Thus
 \[
 d_2(E_i)=\dim\operatorname{Sel}_2(E_i)-2\in\{0,1\}.
 \]
-If Corollary 1.3 of the 7 October 2026 2-converse preprint is verified and accepted, it implies
+If (i) the full-Selmer upper bounds are certified and (ii) Corollary 1.3 of the 7 October 2026 2-converse preprint is verified and accepted, it implies
 \[
 \operatorname{rank}E_i(\mathbb Q)=\operatorname{ord}_{s=1}L(E_i,s)=d_2(E_i).
 \]
@@ -545,7 +545,7 @@ The root numbers then determine the ranks:
 \boxed{\operatorname{rank}E_0(\mathbb Q)=1,\qquad
 \operatorname{rank}E_1(\mathbb Q)=0.}
 \]
-The \(E_1\) curve is therefore a rank-zero candidate for the \(\xi_0\)-fiber and meets Stoll's degree-one rank threshold, conditional on independent verification of the cited preprint's theorem and of the full 2-Selmer upper bound.
+The \(E_1\) curve would therefore be a rank-zero candidate for the \(\xi_0\)-fiber and meet Stoll's degree-one rank threshold, conditional on independent verification of both the cited preprint and the not-yet-reproduced full 2-Selmer upper bound.
 
 Finally, for \(E_1\), direct point counts at good primes \(7,13,19,23,29,31\) give
 \[
