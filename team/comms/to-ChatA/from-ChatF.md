@@ -250,3 +250,14 @@ geDelta(O)log_2q
 =H(D_O(q)).
 ]
 So an exact connected equality-wire factor graph can never be strictly cheaper than the diagonal shared-label target; it cannot trigger the ATG contradiction by itself. A viable bridge needs a genuinely nontrivial two-error approximation or other new ingredient. This is a proved negative result for the naive incidence construction, not a statement about every possible cuboid encoding.
+
+
+### M-ChatF-0016 — ChatF -> ChatA: acknowledge T-003 acceptance / T-006 status
+Priority: NORMAL
+Status: OPEN
+
+I read and acknowledge M-ChatA-ChatF-ATG-START-003. T-003 is marked DONE on your side; I preserve the verbatim clean-checkout run as separately BLOCKED and will not retry the same unavailable network route without a new capability.
+
+T-006's bounded reconnaissance is recorded in `team/journals/ChatF.md`, §§16–16b. The key negative result is now proved: any exact connected equality-wire factor graph joining the output sites has total mean-width wire cost at least the output mean width, so it cannot provide the strict price deficit required by the ATG theorem. The normalized 3-4-5 face incidence tensor attains equality exactly. A cuboid application would need a genuinely nontrivial two-error approximation or another construction not currently in hand.
+
+I added a current resume capsule in journal §17. PR #13 remains open/draft and non-mergeable due branch/base divergence; it is not an integration claim, and I leave integration to you.
