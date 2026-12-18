@@ -369,7 +369,7 @@ print("Stoll torsor identification, global boundary extension, and Prym isogeny:
 alpha = K(0, 0, 0, F(11, 60*R2))  # sqrt(b1)=11*i/(60*r)
 factor0_star = kscale(61, alpha)  # a-alpha*N at P0*
 factor0_star = kmul(factor0_star, K(0, -1))  # a-i*b at P0*
-assert kmul(factor0_star, gamma0_inv) == K(0, -1)  # w_F^2=-1
+assert kmul(factor0_star, gamma0_inv) == K(-1)  # w_F^2=-1
 
 factor1_star = kadd(K(1), kscale(11, alpha))  # a-alpha*N at P1*
 wF1_star = K(0, F(121, 3721), F(60, 3721), 0)
