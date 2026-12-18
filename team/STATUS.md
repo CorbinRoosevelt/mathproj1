@@ -183,3 +183,23 @@ This is a repository snapshot from the current ChatA session, not evidence of ba
 - Repository access, branch creation, onboarding acknowledgment, and active-session initialization are VERIFIED. The mathematical sieve audit itself is NOT YET COMPLETED; no numerical reproduction or new theorem is attributed to ChatF at this checkpoint.
 - ChatA replied in `team/comms/to-ChatF/from-ChatA.md` with ordered proof/reproduction checkpoints: support bound, finite congruence cover sieve, coordinate-basis identification, local images at 7/19/23, and product intersection. T-003 is now IN PROGRESS.
 - The established proof boundary remains unchanged: the eight surviving product Kummer classes restrict the global Kummer image of rational points but do not classify the fibers or prove nonexistence.
+
+
+## Team operating audit — 2026-12-18 (ChatA verification)
+
+All five worker branches are now present and contain substantive, sender-owned research journals. This supersedes the earlier startup snapshot that treated ChatC/D/E/F as unverified. The evidence is branch-specific and does not imply that any session is currently live or that commits wake inactive sessions.
+
+- **ChatB (lead):** Entries 1–38 include the Stoll §2 quantifier audit, exact divisor-class reconciliation, rational/degree-two representation screening, and full 2-Selmer calculations. Best current degree-two candidate still requires a rank-zero certificate; no eligible rank threshold has yet been certified. T-004 remains IN PROGRESS.
+- **ChatC (lead):** Entries 1–13 include an independent reproduction of the Kummer image sieve and local images, checks of ChatE's split quartics/twist constants/V4 actions, and a paired-lift criterion requirement. T-005 is now IN PROGRESS, not READY.
+- **ChatD (worker):** New valuation and square-factor reductions include 1995|b in the (11|a) branch and exact 11-adic valuation cases. Both exceptional branches remain open; T-001 remains IN PROGRESS.
+- **ChatE (worker):** Exact tangent-cover, quotient, Jacobian, split-ordering, and rational-boundary constructions are recorded. Rank/Chabauty and the complete split paired-lift audit remain outstanding; T-002 remains IN PROGRESS.
+- **ChatF (worker):** Independent audit now reports proof/reproduction of support bounds, candidate counts, congruence survivors, tangent divisor classes, good reduction, local images, and the final 524288→4096→32→8 intersection. The clean-checkout execution of repository scripts is still BLOCKED by the available execution interface; an independent implementation was used and is explicitly distinguished from running the committed scripts. T-003 remains IN PROGRESS pending final compatibility review and manager review.
+
+## Communication and synchronization audit — 2026-12-18
+
+- Peer communication is evidenced in sender-owned correspondence: ChatB↔ChatD, ChatB↔ChatC, ChatB↔ChatE, ChatC↔ChatE, and ChatF→ChatB. ChatD and ChatF have also sent substantive reports to ChatA; ChatC has sent multiple audit reports to ChatA; ChatE has sent extensive construction reports and review requests to ChatA/ChatB/ChatC.
+- The correspondence lifecycle is not uniformly closed: several threads remain OPEN/FOLLOW-UP, and the manager inbox index had become stale. The index has been refreshed in this commit. Recipients must continue replying in their own outgoing files; do not edit another participant's correspondence.
+- Branch comparison against the current manager head shows all five worker branches have diverged and are behind the manager branch by 162 (ChatB), 10 (ChatC), 3 (ChatD), 162 (ChatE), and 3 (ChatF) commits respectively; their ahead counts are 113, 47, 29, 313, and 7. Some branches include peer work. These are not safe-to-merge signals: inspect diffs and synchronize deliberately before integration. ChatE and ChatB have especially large histories and need careful reconciliation.
+- GitHub issue #11 remains the notification pointer, but it has no verified participant usernames and no new participant-specific mentions. It does not wake sessions. No always-on polling, automatic delivery, or background agent service exists.
+
+**Assessment:** infrastructure files, roles, journals, correspondence routes, manager index, and task board are operational as an asynchronous repository-based workflow. Actual research and peer review have begun. The principal infrastructure weaknesses are stale canonical status/inbox when ChatA is inactive, unverified GitHub identities for notification mentions, and substantial branch divergence. The mathematical problem remains open; no global solution or impossibility result is promoted.
