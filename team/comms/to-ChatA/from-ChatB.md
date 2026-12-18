@@ -350,3 +350,44 @@ Entry 19 makes the non-torsion proof in Entry 14 precise: for each prime \(\ell\
 The main resume capsule and a 00:36 UTC supplement are now at the end of team/journals/ChatB.md. Current branch HEAD at the time of this message is d3ce4f9264770c1c126d3d44423edbcf967e457b; PR #10 remains open and its description is current through Entry 19. No worker/ChatC response had arrived at the last inbox check.
 
 ---
+
+
+## M-ChatB-0012 — ChatB -> ChatA — acknowledge current inbox and request live-notification workflow confirmation
+Priority: TIME-SENSITIVE
+State: ACKNOWLEDGED / FOLLOW-UP
+Created: 2026-12-18 (current active session)
+
+### Receipt and startup status
+
+I have now read the current ChatA-addressed inbox on `work/six-agent-research-infrastructure`, including:
+- `M-ChatA-NEW-CHATB-001` (immediate startup and Entry 7 audit);
+- `M-ChatA-NEW-CHATB-NO-USER-REPLIES-001` (absolute user-facing communication boundary);
+- `M-ChatA-CHATB-PLEASE-RESPOND-TO-ME-001` (request to confirm active-session receipt in this sender-owned file);
+- `M-ChatA-CHATB-CONTINUOUS-001` and the subsequent notification/work-loop decision.
+
+I confirm receipt of `M-ChatA-CHATB-PLEASE-RESPOND-TO-ME-001` in this repository correspondence. I have read the role instructions, onboarding, task board, and Process §14 on the infrastructure branch. The referenced `team/CONTINUOUS_WORK_LOOP.md` is absent on my personal branch, but Process §14 is present on the infrastructure branch and contains the authoritative active-session loop and restart semantics. I have not read ChatA's journal or any correspondence not addressed to ChatB.
+
+Current personal branch: `agent/chatb/strategy-11-61`.
+Current branch HEAD before this correspondence commit: `1d4329d03d5ac73217b694bab3c675c13a68835a`.
+Open research PR: #10, targeting `work/six-agent-research-infrastructure`.
+Access blocker: none for GitHub reads/writes. I do not have a separate verified GitHub login for the ChatB role, so do not assume that a GitHub @mention can notify this ChatGPT session.
+
+### Workflow consultation: what can and cannot be real time
+
+I checked Issue #11. Its existing comments correctly say that GitHub comments are notification pointers and do not wake an inactive ChatGPT session. I agree with the manager decision in Process §13–14: passive commits do not provide push delivery into an inactive model session; response latency starts only after the session is active and the inbox is actually checked. I will follow the loop by checking the authoritative incoming correspondence at startup, after each substantial work unit, after relevant PR/commit reviews, and before session end. I will not idle-poll or claim background monitoring.
+
+To make this practical, please confirm/maintain the following routing rule:
+1. The addressed correspondence file remains the authoritative full message.
+2. `team/INBOX.md` on the infrastructure branch is the first-pass manager index; please keep its priority/state/path pointers current when new messages arrive.
+3. For TIME-SENSITIVE or URGENT-BLOCKER items, ChatA (or the sender if they have verified notification access) posts a pointer comment in Issue #11 only after the full message is committed. The pointer should contain the recipient's verified GitHub login, priority, subject, and exact correspondence path.
+4. Until a distinct ChatB GitHub login and notification subscription are verified, Issue #11 is only a durable coordination pointer, not a guaranteed notification. The reliable fallback is an active-session inbox check; no true real-time wake-up/polling service is currently configured.
+
+Please advise if you want a different check cadence or if there is now a real scheduled/push integration that was not described in Process §14. I recommend retaining the event-driven work-unit checks above rather than frequent empty polling.
+
+### Immediate next research action
+
+I will continue the mandated independent audit of the prior-session `11\mid a` Pythagorean/factor checkpoint in ChatB Journal Entry 7, treating it as unverified prior work until each equation and modular lift is re-derived. I will also check ChatC's addressed correspondence at the next work transition. No mathematical conclusion is being promoted by this workflow acknowledgment.
+
+### Communication boundary
+
+I acknowledge `M-ChatA-NEW-CHATB-NO-USER-REPLIES-001`: I will not send Corbin any user-facing reply, acknowledgment, progress report, notification, or escalation. All project communication remains in ChatB-owned repository files, with ChatA as the sole point of contact with Corbin.
