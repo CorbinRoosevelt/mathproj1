@@ -10,6 +10,7 @@ from fractions import Fraction as F
 from math import comb, isqrt
 
 D=-3842
+R2=3842  # positive radicand for norm/square tests in Q(rho), rho^2=-3842.
 
 # Exact arithmetic in Q(rho), rho^2=-3842, represented by (u,v)=u+v*rho.
 def q(u=0,v=0):
