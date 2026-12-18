@@ -3577,3 +3577,46 @@ Consequently
 \boxed{3\cdot7\cdot19=399\mid u.}
 \]
 Together with Entry 56's exact \(v_2(u)=e+2\ge4\), this gives \(3192\mid u\). This is an independent proof of the ChatD B3 checkpoint, conditional on the canonical \(\gcd(u,v)=1\) and factor equations; it does not determine the 5-adic allocation or close the branch.
+
+
+## Entry 63 — 2026-12-18 — coprime hypotenuse factors and the forced 3-adic placement in (x,y)
+
+Two further consequences of Entries 60–62 are available.
+
+### 1. The two odd factors U,V are coprime
+We have
+\[
+UV=11E,\qquad U^2-V^2=4xy=120P.
+\]
+Thus \(\gcd(U,V)\) divides \(\gcd(11E,120P)\). First, \(\gcd(E,P)=1\): a prime dividing both would divide \(E^2-P^2=(11Q)^2\), and hence divide both P and Q (or divide 11 and P), contradicting \(\gcd(P,Q)=1\) and \(11\nmid P\). Also \(\gcd(E,Q)=1\) by the same identity. Since E is odd and the established d=1 branch has \(3\cdot5\mid Q\), we have \(\gcd(E,120)=1\). Finally \(\gcd(11,120P)=1\). Hence
+\[
+\boxed{\gcd(U,V)=1.}
+\]
+Combined with the exact one-sided valuation \(v_{11}(U,V)=(0,1)\) if 11|r and \((1,0)\) if 11|s, this shows that E factors as a product of two coprime integers greater than 1, namely \(U(V/11)\) or \((U/11)V\). Each factor is the hypotenuse of one of the two primitive triples in Entry 60. This is a nontrivial factorization constraint on the original primitive hypotenuse E, not a contradiction by itself.
+
+### 2. The factor 3 must lie in y, not x
+Entry 61 gives 3|Q and Entry 62 gives 3|u. Thus 3|mn, 3|rs, 3|uv, and \(3\nmid v\). From the matched placements in Entry 61, either 3|r (with 3∤s) or 3|s (with 3∤r). In the first case
+\[
+U^2\equiv s^2,\quad V^2\equiv121s^2\equiv s^2\pmod3;
+\]
+in the second case
+\[
+U^2\equiv121r^2\equiv r^2,\quad V^2\equiv r^2\pmod3.
+\]
+So in either case U²≡V² is a nonzero square modulo 3. But \(UV=11E\), and \(E=v^2-u^2\equiv v^2\) is a nonzero square mod 3, while 11≡−1 mod 3. Therefore UV is a nonsquare modulo 3, forcing U≡−V (not U≡V). Since U+V=2y, this gives
+\[
+\boxed{3\mid y,\quad 3\nmid x.}
+\]
+As \(xy=30P\) and 3∤P, the valuation is exact: \(v_3(y)=1\). Also \(v_3(u)=v_3(Q)+1\ge2\), because 3∤v and \(uv=30Q\).
+
+A further mod-9 consequence is available: since 9|u², \(E=v²-u²\equiv v²\pmod9\), and since 9|y²,
+\[
+x^2\equiv-11v^2\equiv7v^2\pmod9.
+\]
+The square roots of 7 modulo 9 are ±4, so
+\[
+\boxed{x\equiv\pm4v\pmod9.}
+\]
+This is compatible with the existing local conditions; I have not derived a contradiction from it.
+
+**Disposition:** \(\gcd(U,V)=1\), the coprime factorization of E, \(v_3(y)=1\), and \(x\equiv\pm4v\pmod9\) are proved conditional on the canonical B3/B4 equations and support facts. The 5-adic split and the full branch remain open.
