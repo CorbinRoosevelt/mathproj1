@@ -2096,3 +2096,42 @@ no primitive (W,V) modulo 64 gives a square right-hand side
 parity cases checked: {'odd-even': 1024, 'even-odd': 1024, 'odd-odd': 1024}
 ```
 The script is a finite audit of the mod-64 proof, not a substitute for the parity argument.
+
+
+### 2026-12-18 — Exact 61-adic split in the forced 61|Q branch
+Evidence status: **PROVED** as a valuation and residue classification; it does not eliminate the remaining branch.
+
+Retain the remaining (11|b,d=1) equations
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,
+\]
+\[
+P^2+121Q^2=E^2,
+\qquad
+P=r^2-s^2,\quad 121(Q/61)=2rs,
+\]
+where the last two equations are the primitive parameterization of the divided second triple, valid because 61|Q. Put
+\[
+k=v_{61}(Q)=v_{61}(mn)\ge1.
+\]
+Since gcd(m,n)=1, exactly one of m,n is divisible by 61, and its valuation is exactly k. Since
+\[
+rs=\frac{11mn}{61},
+\]
+we have the exact product valuation
+\[
+\boxed{v_{61}(rs)=k-1.}
+\]
+
+Also 61 does not divide P: gcd(P,Q)=1 and 61|Q. Since P=r^2-s^2 is a 61-unit and gcd(r,s)=1, the factor placement is therefore completely determined up to which of r,s carries the 61-part:
+- If k=1, then 61 does not divide rs, so both r and s are 61-units.
+- If k>=2, exactly one of r,s is divisible by 61, and that factor has valuation exactly k-1; the other is a 61-unit.
+
+The residue of the unit parameter is synchronized with the side carrying 61 in the first Euclid pair. Use 11^2≡-1 (mod 61):
+- If 61|m, then P≡-n^2 (mod 61). For k>=2, if 61|r then P≡-s^2, hence s≡±n (mod 61); if 61|s then P≡r^2, hence r≡±11n (mod 61).
+- If 61|n, then P≡m^2 (mod 61). For k>=2, if 61|r then P≡-s^2, hence s≡±11m (mod 61); if 61|s then P≡r^2, hence r≡±m (mod 61).
+
+These are necessary exact local alternatives, not a descent: all four unit congruences are compatible with the fact that -1 is a square modulo 61. In particular, the valuation k=1 boundary must be kept separate from k>=2; it is not valid to infer that one of r,s is 61-divisible in every 61|Q solution.
+
+The new restriction is useful for any further coupling of the two Euclid parameterizations: it transfers the excess 61-adic valuation from the divisible member of (m,n) to exactly one of (r,s), with a prescribed residue for the opposite member. It does not determine which of r,s is divisible, and it does not resolve the branch.
+
