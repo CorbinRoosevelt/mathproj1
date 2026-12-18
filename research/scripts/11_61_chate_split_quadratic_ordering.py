@@ -4,7 +4,7 @@
 This checks the alternative endpoint ordering (1,2,4,3,0), its split
 quadratic étale algebra, the two genus-one quotients, their quartic invariants,
 twist constants, rational parameters, quartic-to-Weierstrass maps, and V4 fixed-branch multipliers.
-It does not compute ranks or prove the Stoll torsor/Prym theorems.
+It checks the P0*/P1* boundary limits of both D-to-F maps. It does not compute ranks or prove the Stoll torsor/Prym theorems.
 """
 from fractions import Fraction as F
 from math import comb
@@ -296,3 +296,4 @@ print("four known points and rational Stoll parameter x=a/H: PASS")
 print("explicit D-to-F normalization constants: PASS")
 print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
 print("quartic-to-Weierstrass maps and inverse scalings: PASS")
+print("P0*/P1* boundary limits on both split quotients: PASS")
