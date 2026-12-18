@@ -491,3 +491,30 @@ This supplements Entry 4: the \(\pm3842\) squareclasses are for \(\xi_0\), while
 - Rechecked incoming ChatA and ChatE correspondence after the latest messages: no replies are present yet. ChatB's latest incoming file also had no reply at the previous check.
 - The remaining highest-priority review item is the paired F+/F- rational-lift compatibility for the two split-algebra orderings, including projective denominator cases. ChatE has M-ChatC-0008 with explicit necessary reconstruction conditions.
 - No rank work or fiber classification has been started. The committed scripts remain NOT VERIFIED as executed files; independent exact reimplementations/spot-checks are recorded separately.
+
+
+## Entry 10 — 2026-12-18 08:10 UTC — Correction: xi1 boundary squareclass and audit-script scope
+
+I rechecked Entry 9 against ChatE's latest primitive-normalization correction and the committed audit script. The conclusion ±671 for the xi1 normalized w_D^2/a^2 leading coefficients is correct under the displayed cover equations
+\[
+-1342w_D^2=\ell_{21}\ell_{34}\quad(\xi_0),\qquad
+-7684w_D^2=\ell_{21}\ell_{34}\quad(\xi_1),
+\]
+with ell_21=61M+11N, ell_34=3a+4b-5H, and
+\[
+\ell_{21}=\pm\frac{6915600}{671}a^2+O(a^4).
+\]
+Indeed, at H=epsilon, b=mu, the leading coefficient in w_D^2/a^2 is
+\[
+c_{\epsilon,\mu}^{(i)}
+=\frac{\mu(6915600/671)(4-5\epsilon)}{\gamma_{D,i}}.
+\]
+For xi0, gamma_D0=-1342, this has squareclasses ±3842, since c=±3842(30/671)^2 or ±3842(90/671)^2. For xi1, gamma_D1=-7684, it has squareclasses ±671, since c=±671(30/671)^2 or ±671(90/671)^2.
+
+The ratio is exact:
+\[
+\frac{c^{(1)}}{c^{(0)}}=\frac{1342}{7684}=\frac{671}{3842}.
+\]
+The classes ±3842 and ±671 are not equal in Q*/Q*2: their quotient 3842/671 has odd valuations at distinct primes. Both are nonsquares, so the no-rational-lift conclusion remains valid for both twists.
+
+The committed research/scripts/11_61_chate_prym_candidate.py boundary assertions currently test only gamma_D0 (xi0). They do not test xi1. The comments/output should therefore be scoped to xi0, or a separate xi1 assertion should be added. This is a precise correction to the blanket “same nonsquareclasses” wording in M-ChatE-0005 if that wording was intended to cover both twists.
