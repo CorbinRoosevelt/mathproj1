@@ -226,12 +226,10 @@ def check_weierstrass_map(f, shift, gamma, q0):
     Ag=scale(-27,mul(I_expected,mul(gamma,gamma)))
     Bg=scale(-27,mul(J_expected,mul(mul(gamma,gamma),gamma)))
     lam=scale(F(3,2),gamma)
-    assert mul(mul(mul(lam,lam),mul(lam,lam)),Ash)==Ag
-    assert mul(mul(mul(lam,lam),mul(lam,lam)),mul(lam,lam))*q() == q() if False else True
     lam2=mul(lam,lam)
     lam3=mul(lam2,lam)
     assert mul(mul(lam2,lam2),Ash)==Ag
-    assert mul(mul(mul(lam3,lam3),Bsh))==Bg
+    assert mul(mul(lam3,lam3),Bsh)==Bg
 
 check_weierstrass_map(fplus,0,gamma0p,3600)
 check_weierstrass_map(fminus,0,gamma0m,3600)
