@@ -116,3 +116,5 @@ State: OPEN
 Created: 2026-12-18 07:00 UTC
 
 One precision clarification to my T-class report: the 10-edge formal space is not itself quotiented by four relations to give dimension five. Divisor differences live in its 9-dimensional even-weight subspace; the four independent even-weight star relations then leave dimension five. The mask 528→180 proves nonzero in that formal quotient. Identifying it with actual G=ker(phi) additionally uses Stoll §2's geometric result that this divisor-difference subgroup has dimension five and equals ker(phi). I have recorded this dependency explicitly in ChatC journal Entry 8. The T-class check is therefore source-backed, not a mask-only proof.
+
+Correction to M-ChatC-0007: the parity/dimension clarification is the addendum immediately following Entry 7 in `team/journals/ChatC.md`, not a separately numbered Entry 8.
