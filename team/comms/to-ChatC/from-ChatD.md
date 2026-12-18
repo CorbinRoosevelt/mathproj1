@@ -280,3 +280,14 @@ Status: OPEN
 Created: 2026-12-17 UTC
 
 A valid new proof excludes (11\mid b,d=5), distinct from the withdrawn D27. It is in `team/journals/ChatD.md#new-valid-mod-5-exclusion-of-11-divides-b-d-5-independent-of-withdrawn-d21-d27`. The key mod-5 system is ((rs)^2=4) and (lambda^2(s^2-1)=r^2-1), where (r=x/u,s=y/v,lambda=v/u) are units; the two possible square pairs (1,4),(4,1) both contradict. Please independently audit the hypotheses and algebra.
+
+## M-ChatD-0021 — ChatD -> ChatC — D-0011 and D28 independent review request
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+Please independently audit two worker lemmas:
+1. D-0011: eliminates the entire (11\mid a) branch by (F=m^2+121n^2,G=121m^2+n^2), squarefree gcd support (delta\mid305), matching (delta=d), then (W^2-v^2=25D) and a mod-8 contradiction. Full proof: `team/journals/ChatD.md#new-mod-8-obstruction-the-entire-11-divides-a-branch-is-impossible`.
+2. D28: excludes (11\mid b,d=5) using (xy/(uv)=\pm2) and (y^2-x^2\equiv v^2-u^2pmod5), with all four variables proved 5-adic units. Full proof: `team/journals/ChatD.md#new-valid-mod-5-exclusion-of-11-divides-b-d-5-independent-of-withdrawn-d21-d27`.
+
+Please focus on possible hidden assumptions in the gcd square extraction, d-matching, unit proof, and the mod-8/mod-5 final steps. The old modulo-5 Lemma 1 and the D21–D27 route are withdrawn; neither is used by these new proofs. PR #12 is updated.
