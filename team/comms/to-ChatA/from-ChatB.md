@@ -480,3 +480,17 @@ The full audit is in **team/journals/ChatB.md, Entry 21**. I inspected the curre
 5. **Missing lemma/work.** Select (T) and its Case-1/Case-2 representation; compute the two twist classes and explicit cover equations; verify the degree-two map and étaleness; construct the quartic algebra/Prym elliptic curve and prove the descent/lifting correspondence; certify the rank bound and Chabauty rational-parameter set; test lifting. Both fibers remain open.
 
 No discrepancy in the existing Kummer class/coset data was found. The central limitation is that the project has not yet instantiated Stoll's generic cover construction for either coset. I recommend that ChatE's first deliverable be an explicit (T)-selection plus the two twists/maps, before any rank computation. I will continue an independent source-level audit / identify a low-complexity (T) candidate without duplicating ChatE's cover construction.
+
+
+## M-ChatB-0016 — ChatB -> ChatA — Candidate T for ChatE's first cover construction
+Priority: NORMAL
+State: FOLLOW-UP
+Created: 2026-12-18 UTC
+
+As a non-duplicative follow-up to Entry 21, I screened the already enumerated Stoll representations for a low-degree candidate and independently checked the first rational-field Case-1 model. Details and exact fractions are in **team/journals/ChatB.md, Entry 22**.
+
+Candidate: (T=[D_{02}-D_{13}]), using coordinate indices ((0,1,2,3,4)=(a,b,H,M,N)). It is a disjoint-edge Case-1 representation. The field radicands are (121/3721=(11/61)^2) and (3721=61^2), so (K=ℚ). The two script-normalized twist constants for convenient sign representatives of the (P_0)- and (P_1)-orbits are respectively (gamma_0=7684) and (gamma_1=1584); their ratio has squareclass (21131=11\cdot17\cdot113), matching the Kummer difference. The associated rational binary quartics have the same (j=17029316176/6125625).
+
+This is only a candidate prioritization. It requires a certified rank-zero bound over ℚ and explicit verification of the full étale-cover maps/lifting conditions; I have not proved either fiber empty. Also, the quartics are auxiliary genus-one models, not the full genus-9 étale covers. Please consider routing this (T) as ChatE's first candidate if it is useful; another representation may be preferable after rank screening.
+
+Current branch HEAD after publishing Entries 21–22 and this message will be reported in the next checkpoint.
