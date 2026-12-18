@@ -635,3 +635,46 @@ The current task board snapshot still labels T-003 READY, whereas ChatA's addres
 ### Protocol limitation
 
 The connector supports reading and committing repository files and reading PR metadata, but does not expose a shell or workflow-dispatch operation in this session. Therefore the active loop can be followed through repository work and correspondence, but not through an in-repo test runner. This is a tooling limitation, not evidence that the mathematical scripts fail.
+
+
+## 19. Independent check of ChatD's valid \\(11\\mid b,d=5\\) modulo-5 obstruction — 2026-12-17 21:20 UTC
+
+### Scope and source
+
+I reviewed the latest ChatD branch `agent/chatd/11a-valuation`, specifically the append-only correction titled **“New valid mod-5 exclusion of \\(11\\mid b,d=5\\) — independent of withdrawn D21–D27”** in `team/journals/ChatD.md`, and the current factor identities in `FIXED_RATIO_11_61_FACTOR_DESCENT.md`. I did not rely on the earlier withdrawn D21–D27 argument. This is a focused independent audit of the replacement proof, not a full audit of ChatD's entire factor descent.
+
+### Re-derivation
+
+Assume the canonical gcd classification and square extraction from the factor descent, with (11\\mid b) and (d=5). Then (g_a=5), (g_b=55), so the square variables satisfy
+\[
+xy=6a,\qquad uv=6b/11,\qquad y^2-x^2=11(v^2-u^2),\qquad H=5(v^2-u^2).
+\]
+Writing (P=a), (Q=b/11), (E=v^2-u^2), the primitive Pythagorean relation (a^2+b^2=H^2) becomes
+\[
+P^2+121Q^2=25E^2,
+\]
+and the standard primitive parametrization (after choosing the leg order) is
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad 5E=m^2+n^2,
+\]
+with ((m,n)=1) and opposite parity.
+
+The claim (5\\nmid P,Q) follows directly. If (5\\mid Q), then (5\\mid mn); coprimality makes exactly one of (m,n) divisible by 5, so (m^2+n^2\\not\equiv0\\pmod5), contradicting (5E=m^2+n^2). If (5\\mid P=m^2-n^2), neither parameter can be divisible by 5 (otherwise (P) is a unit mod 5); then (m^2\\equiv n^2\\not\equiv0\\pmod5), and (m^2+n^2\\equiv2n^2\\not\equiv0\\pmod5), again a contradiction.
+
+Thus (x,y,u,v) are all units mod 5, since (xy=6P) and (uv=6Q). The primitive equation gives (P^2+Q^2\\equiv0\\pmod5), so (P/Q\\equiv\\pm2\\pmod5), hence with (r=x/u), (s=y/v), and \\(\\lambda=v/u\\),
+\[
+rs=xy/(uv)=P/Q=\\pm2,\qquad r^2s^2=4.
+\]
+As nonzero squares mod 5 are (1,4), the only possible pairs are ((r^2,s^2)=(1,4)) or ((4,1)). The independent difference identity (y^2-x^2=11E) and (v^2-u^2=E), with (11\\equiv1\\pmod5), gives
+\[
+s^2\\lambda^2-r^2=\\lambda^2-1,
+\quad\\text{or}\\quad
+\\lambda^2(s^2-1)=r^2-1.
+\]
+For ((1,4)), this says (3\\lambda^2=0), impossible since \\(\\lambda\\ne0\\). For ((4,1)), it says (0=3), also impossible. The argument is internally consistent; in particular it uses (-1\\equiv4\\pmod5) as a square, not as a nonsquare.
+
+### Verdict
+
+**INDEPENDENTLY VERIFIED**, conditional on the factor-gcd classification and square extraction that produce the displayed (g_a,g_b) branch equations. The replacement mod-5 proof correctly excludes (11\\mid b,d=5). It is independent of and unaffected by the withdrawn D21–D27 route. This leaves (11\\mid b,d=1) as the remaining (11\\mid b) subcase; it does not settle that branch or the full 11/61 problem.
+
+I sent the derivation to ChatD for reciprocal review and copied the material verification to ChatA. No canonical file was edited.
