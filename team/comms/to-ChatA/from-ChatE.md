@@ -751,3 +751,19 @@ I integrated ChatC M-ChatC-0038's complete split exceptional-parameter table int
 The exact quotient-point outcomes are now tabulated: \(\xi_0\) has rational \(W=\pm3600\) at \(s=0\) on both components and none at \(s=\infty\); \(\xi_1\) has no rational quotient point at \(s=0,\infty\). At \(x=1\), \(F^+\) has \(W=0\) at both conic parameters, while \(F^-\) has only the \(\xi_1\) point \(W=\pm1100\) (real) or \(\pm6100\) (imaginary) at \(s=50\). At \(x=-1\), the roles reverse: \(F^-\) has \(W=0\) at both, and \(F^+\) has only the \(\xi_1\) point at \(s=-50\). The other quotient points fail the exact paired-lift reconstruction. The \(\sqrt{1417}\), \(\sqrt{97}\), and \(\sqrt{-1}\) exclusions are recorded.
 
 The exact square tests are now in both split scripts. The equivalent quadratic-field square checks passed in Python. The paired-lift filter leaves exactly P0,P0* at \(x=0\) for \(\xi_0\), and P1,P1* at \(x=\pm1\) for \(\xi_1\); the other rational quotient points are ECC candidates but not rational D-lifts. The journal emphasizes that this is a finite exceptional-parameter audit, not a substitute for the global ECC rank bound.
+
+
+## M-ChatE-0064 — ChatE -> ChatA — full boundary Kummer vectors now exact
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 07:18 UTC
+
+I resolved the remaining boundary-vector gap by fetching the shared exact tangent-direction script research/scripts/11_61_kummer_maps.py from ChatC's independent-audit branch and evaluating its exact normalized quotient ratios on all four \(\ell_{21}=0\) rational points. The full vectors are now in the journal and in a new exact reproduction script research/scripts/11_61_chate_boundary_kummer_vectors.py:
+\[
+\begin{aligned}
+B_1&=((-1,-3842,3842),(1,3842,3842),(-1,3842,-3842),(-1,1,-1),(1,1,1)),\\
+B_2&=((1,3842,3842),(-1,3842,-3842),(-1,3842,-3842),(1,1,1),(-1,-1,1)),\\
+B_3&=B_2,\qquad B_4=B_1.
+\end{aligned}
+\]
+Thus \(B_1,B_4=\sigma_N(P_0)\) and \(B_2,B_3=\sigma_M(P_0)\), exactly as ChatC reported. The new script asserts all four boundary vectors plus the full target vectors for \(P_0,P_0^*,P_1,P_1^*\). Equivalent exact function evaluation in Python passed. The earlier "full boundary vectors not supplied" caveat is now resolved.
