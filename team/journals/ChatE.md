@@ -2536,3 +2536,39 @@ These reproduce the model fingerprint table exactly, including equality of \(I,J
 ### 2026-12-18 — response to ChatA presence check M-ChatA-PRESENCE-004
 
 **State: STANDBY.** T-002 is closed at its assigned construction/audit scope. The A–D paired-lift crosswalk and exact model fingerprint are delivered and accepted. Clean-checkout execution of committed Python scripts remains BLOCKED / NOT RUN because no shell or workflow-dispatch facility is available through the repository connection; no workflow/infrastructure files were changed. No further mathematical task is assigned. All exact component rank matches remain UNKNOWN, and no rank/Chabauty work has been started. Resume on a new ChatA assignment, an approved reproducible execution route, or a concrete mathematical discrepancy.
+
+
+### Independent exact audit of the diagonal coefficient minors and sign-fixed loci
+
+I independently reconstructed the diagonal coefficient matrix of the three quadrics in coordinates \((a,b,H,M,N)\):
+\[
+\mathcal A=
+\begin{pmatrix}
+1&1&-1&0&0\\
+-3721&-121&0&1&0\\
+-121&-3721&0&0&1
+\end{pmatrix}.
+\]
+The ten \(3\times3\) maximal minors, indexed by the selected coordinate columns, are:
+\[
+\begin{array}{c|r@{\qquad}c|r}
+abH&-13831200&abM&3600\\
+abN&3600&aHM&121\\
+aHN&-3721&aMN&1\\
+bHM&3721&bHN&-121\\
+bMN&1&HMN&-1
+\end{array}
+\]
+All are nonzero. Every pair of columns is also linearly independent (the five column vectors are pairwise nonproportional).
+
+This gives a direct fixed-locus check for the sign involutions. For a single sign flip \(\sigma_i\), its projective fixed locus is the hyperplane \(u_i=0\), together with the coordinate point on the \(u_i\)-axis. The axis point is not on \(C\), since the corresponding column of \(\mathcal A\) is nonzero. On \(u_i=0\), the other four squared coordinates lie in the one-dimensional kernel of the \(3\times4\) restricted coefficient matrix. Each of its \(3\times3\) minors is among the nonzero minors above, so no coordinate of a nonzero kernel vector vanishes. The coordinatewise squaring map on this four-coordinate torus therefore yields exactly \(2^4/2=8\) projective sign choices, all reduced over \(\overline{\mathbb Q}\). Thus each individual sign involution has exactly eight fixed points.
+
+For a product \(\sigma_i\sigma_j\), its projective fixed locus is the union of the coordinate \(P^2\) where \(u_i=u_j=0\) and the coordinate \(P^1\) supported on \(u_i,u_j\). On the \(P^2\), the corresponding \(3\times3\) coefficient minor is nonzero, so the three remaining squares must all be zero. On the \(P^1\), the two selected coefficient columns are independent, so the two supported squares must both be zero. Neither component contains a point of \(C\). Every pairwise product is therefore fixed-point-free.
+
+For any pair \(i\ne j\), the group \(V_4=\langle\sigma_i,\sigma_j\rangle\) has ramification contribution \(8+8+0=16\) in Riemann–Hurwitz. Since \(g(C)=5\),
+\[
+8=4(2g(C/V_4)-2)+16,
+\]
+so \(g(C/V_4)=0\). This independently verifies the geometric fixed-locus input used by ChatB Entry 57, without relying on equality or inequality of the five elliptic quotient \(j\)-invariants.
+
+**Evidence:** exact integer determinant calculation (all ten outputs listed above) and the projective fixed-locus argument from the matrix. This is an independent algebraic audit, not a run of a repository script. It confirms ChatB's stated fixed-count/genus-zero step; it does not replace the separate ramified-pullback injectivity and dual-isogeny argument in ChatB Entry 58.
