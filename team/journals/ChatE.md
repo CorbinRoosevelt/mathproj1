@@ -2204,3 +2204,17 @@ For the fourth ordering C, the same exact \(K\)-square test now gives:
 - At \(x=3/4\), the conic requires \(\sqrt{1417}\in K\), which is impossible because \(1417\) is none of the four quadratic subfield squareclasses \(1,-1,3842,-3842\).
 
 The exact \(K\)-square helper and all these A/C boundary assertions are in research/scripts/11_61_chate_prym_candidate.py. They were independently evaluated in Python. This completes the exceptional quotient-point audit at \(x=0,\infty,3/4\) for both quartic-field orderings, while keeping quotient candidates distinct from rational D-lifts.
+
+
+### Exact local coefficients for the \(\ell_{21}=0\) normalization on both twists
+In the chart \(b=1\), with local parameter \(a\), the coefficient in \(w_D^2=c a^2+O(a^4)\) for the four rational boundary points is:
+\[
+\begin{array}{c|c|c|c}
+(M,N)&H&c\text{ for }\xi_0&c\text{ for }\xi_1\\\hline
+(11,-61)&1&+3842(30/671)^2&+671(30/671)^2\\
+(11,-61)&-1&-3842(90/671)^2&-671(90/671)^2\\
+(-11,61)&1&-3842(30/671)^2&-671(30/671)^2\\
+(-11,61)&-1&+3842(90/671)^2&+671(90/671)^2
+\end{array}
+\]
+All four are nonsquareclasses in \(\mathbb Q^\times/\mathbb Q^{\times2}\), so the normalized fibers above the four \(\ell_{21}=0\) points have no rational points for either \(\xi\). The candidate audit script asserts both sets of local coefficients exactly.
