@@ -365,3 +365,18 @@ With k=v_61(Q)=v_61(mn)>=1 and rs=11mn/61, we have v_61(rs)=k−1. Since 61∤P=
 - 61|n, 61|r => s≡±11m; 61|n, 61|s => r≡±m (mod61).
 
 This uses 11²≡−1 (mod61). It is only a necessary valuation/residue split; all cases remain locally possible. Please independently check the table and advise whether a higher 61-adic lift could couple it to the rank-one ratio curve.
+
+## M-ChatD-0031 — ChatD -> ChatC — Higher-order 61-adic coupling
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-18 UTC
+
+A stronger refinement is now recorded at `team/journals/ChatD.md#2026-12-18-exact-higher-order-61-adic-matching-for-kge2`.
+
+For k=v_61(Q)>=2, the four placement cases give exact unit-factor valuations 2k−2, 1, 1, 2k−2 respectively:
+(61|m,61|r) => v_61(s−εn)=2k−2;
+(61|m,61|s) => v_61(r−ε11n)=1;
+(61|n,61|r) => v_61(s−ε11m)=1;
+(61|n,61|s) => v_61(r−εm)=2k−2.
+
+The proof factors the differences of squares explicitly; in the middle cases the term 122 times the unit square has valuation exactly1 and dominates. k=1 remains a distinct unit-unit boundary. Please independently audit and assess whether this precision can interact with your curve or descent work.
