@@ -883,3 +883,39 @@ P_1\text{-orbit class }3&
 \end{array}
 \]
 The third squareclass in each quotient is the product of the displayed pair. Each row occurs at exactly the two points listed in the preceding orbit grouping.
+
+
+### Local normalization over the four \(P_0\)-orbit points with \(\ell_{21}=0\)
+The four zero-ratio cases in the \(P_0\)-orbit can be resolved exactly; they do not yield rational points on the smooth normalization. Work in the affine chart \(b=1\), with local parameter \(a\) at each point. Along \(C\),
+\[
+M=\varepsilon_M\sqrt{121+3721a^2},\quad
+N=\varepsilon_N\sqrt{3721+121a^2},\quad
+H=\varepsilon_H\sqrt{1+a^2}.
+\]
+At \(\ell_{21}=0\), the two possible sign pairs are \((M,N)=(11,-61)\) and \((-11,61)\). Expanding at \(a=0\) gives
+\[
+\ell_{21}=
+\begin{cases}
+6915600\,a^2+O(a^4),&(M,N)=(11,-61),\\
+-6915600\,a^2+O(a^4),&(M,N)=(-11,61).
+\end{cases}
+\]
+Since \(\ell_{34}=4-5H\), the leading coefficient \(c\) in
+\(w_D^2=c\,a^2+O(a^4)\), for \(\gamma_{D,0}=-900482\), is:
+\[
+\begin{array}{c|c|c}
+(M,N)&H&c\\\hline
+(11,-61)&1&3842(30/671)^2\\
+(11,-61)&-1&-3842(90/671)^2\\
+(-11,61)&1&-3842(30/671)^2\\
+(-11,61)&-1&3842(90/671)^2
+\end{array}
+\]
+Thus the two normalized points above each such \(P\) are defined over \(\mathbb Q(\sqrt{3842})\) or \(\mathbb Q(\sqrt{-3842})\), not over \(\mathbb Q\). There are no rational lifts above these four boundary points. Combined with the nonsquare \(-1,-9\) cases and the two target-class lifts, this proves that within the entire \(P_0\)-sign orbit exactly \(P_0,P_0^*\) have rational lifts to \(D_{T,\xi_0}\).
+
+For the \(P_1\)-orbit, all six non-target ratios reduce to nonsquareclasses:
+\[
+1800/1921=3842(30/1921)^2,\quad
+7200/1921=3842(60/1921)^2,
+\]
+their negatives have class \(-3842\), and \(-1,-4\) have class \(-1\). Thus exactly \(P_1,P_1^*\) in that sign orbit lift to \(D_{T,\xi_1}(\mathbb Q)\). This completes the exact rational-lift audit on both known sign orbits, without making any claim about other \(C(\mathbb Q)\)-points.
