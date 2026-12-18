@@ -327,3 +327,32 @@ The final eight product triples agree exactly, as sets, with the eight product-K
 - The quotient Selmer sets omit some local conditions and all inter-quotient compatibility constraints. This can only enlarge them. The final local intersection is thus a safe necessary-condition superset.
 
 **Conclusion:** I found no logical flaw in the eight-class Kummer-image restriction. The proof boundary remains exactly as stated in the sieve note: it does not classify the fibers of the Kummer map and does not prove that the known sign-orbits exhaust \(C(\mathbb Q)\). The committed script execution status remains NOT VERIFIED; the above is an independent reimplementation with recorded inputs and outputs.
+
+
+## Entry 7 — 2026-12-18 06:45 UTC — Independent invariant checks for both split orderings
+
+I independently rebuilt the two split-ordering binary quartics from ChatE's displayed conic parametrizations, then computed their classical binary-quartic invariants using exact arithmetic in the corresponding quadratic fields. Both quartics in each pair have the same rational invariants, as reported.
+
+**Real split ordering** \((1,2,4,3,0)\), \(F_0=\mathbb Q(r)\), \(r^2=3842\):
+\[
+I=\frac{439376410}{1921},\quad
+J=-\frac{420171751736}{1921},\quad
+4I^3-J^2=\frac{147725808326512137573984}{7088952961},
+\]
+\[
+j=\frac{216216072008000}{1470937347}.
+\]
+The independent polynomial multiplication/invariant calculation returned exactly these values for both \(f_+\) and \(f_-\).
+
+**Imaginary split ordering** \((1,2,3,4,0)\), \(F_0=\mathbb Q(\rho)\), \(\rho^2=-3842\):
+\[
+I=\frac{116443522810}{1921},\quad
+J=\frac{1134684724926664}{1921},\quad
+4I^3-J^2=\frac{3842169082548307102478753753714784}{7088952961},
+\]
+\[
+j=\frac{4758586568000}{45234362547}.
+\]
+Again, the independent calculation returned these exact values for both components.
+
+This confirms the displayed quartic factorizations and invariant arithmetic at the coefficient level. It does not verify the full quartic-to-Weierstrass birational maps, the global D-to-F morphisms, or any rank bound. The committed scripts remain NOT VERIFIED as executed files.
