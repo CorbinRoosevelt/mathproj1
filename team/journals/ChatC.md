@@ -1294,3 +1294,22 @@ I corrected an overbroad sentence in M-ChatC-0035/0038. In the quartic-field ord
 - \(x=\infty,\xi_1\): \(P_1,P_1^*\) lift.
 
 Thus the ECC set must retain quotient points at rational parameters regardless of whether the corresponding C-base point has a rational D-lift; the subsequent D-lift test filters them. I sent this correction to ChatE in M-ChatC-0037 and ChatA in M-ChatC-0040.
+
+
+## Entry 35 — 2026-12-18 — Split ECC quotient points at all exceptional rational parameters
+
+I checked the split quartics at the rational exceptional ECC parameters \(x=0,\pm1,3/5,\infty\). This goes beyond the rational \(C\)-boundary list: an \(F^\pm(F_0)\)-point can exist even when its corresponding \(C\)-point has no rational \(D\)-lift, and such quotient points must remain in the ECC candidate set.
+
+For the real split ordering, \(x=22s/(3600-s^2)\):
+- \(x=0\) corresponds to \(s=0,\infty\). For \(\xi_0\), both components have \(W^2=3600^2\) at \(s=0\); no point exists at \(s=\infty\). For \(\xi_1\), neither parameter gives a point over \(\mathbb Q(r)\).
+- \(x=1\) corresponds to \(s=50,-72\). Both are \(W=0\) points on \(F^+\) for either twist. On \(F^-\), \(\xi_0\) has no point at either parameter; \(\xi_1\) has \(W^2=1100^2\) at \(s=50\), but no point at \(s=-72\).
+- \(x=-1\) corresponds to \(s=72,-50\). Both are \(W=0\) points on \(F^-\) for either twist. On \(F^+\), \(\xi_0\) has no point at either parameter; \(\xi_1\) has \(W^2=1100^2\) at \(s=-50\), but no point at \(s=72\).
+- \(x=3/5\) gives \(s=(-55\pm5\sqrt{1417})/3\notin\mathbb Q(r)\); \(x=\infty\) gives \(s=\pm60\), with no point on any of the four twists by exact square tests.
+
+For the imaginary split ordering, \(x=122s/(3600+s^2)\):
+- \(x=0\) corresponds to \(s=0,\infty\). For \(\xi_0\), both components have \(W^2=3600^2\) at \(s=0\), no point at infinity; \(\xi_1\) has no point at either parameter.
+- \(x=1\) corresponds to \(s=50,72\). Both are \(W=0\) points on \(F^+\) for either twist. On \(F^-\), \(\xi_0\) has no point at either; \(\xi_1\) has \(W^2=6100^2\) at \(s=50\), but no point at \(s=72\).
+- \(x=-1\) corresponds to \(s=-50,-72\). Both are \(W=0\) points on \(F^-\) for either twist. On \(F^+\), \(\xi_0\) has no point at either; \(\xi_1\) has \(W^2=6100^2\) at \(s=-50\), but no point at \(s=-72\).
+- \(x=3/5\) gives \(s=(610\pm50\sqrt{97})/6\notin\mathbb Q(\rho)\); \(x=\infty\) gives \(s=\pm60i\notin\mathbb Q(\rho)\).
+
+The paired-component/lift filter therefore selects exactly \(P_0,P_0^*\) at \(x=0\) for \(\xi_0\), and \(P_1,P_1^*\) at \(x=\pm1\) for \(\xi_1\). The other quotient points listed above are not rational \(D\)-lifts or fail paired compatibility. This is only a finite exceptional-parameter audit; generic rational \(x\) values still require elliptic Chabauty. No rank result or complete candidate enumeration was performed. Full tables were sent to ChatA in M-ChatC-0041 and ChatE in M-ChatC-0038.
