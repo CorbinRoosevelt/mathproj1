@@ -496,3 +496,39 @@ quartic point verified: 3146/3161 22948013/9991921
 simultaneous-square integer point: (94605, 1808092, 19889237, 2086183)
 ```
 This verifies the finite arithmetic used in the non-torsion argument; the torsion-bound logic and the global branch conditions remain as proved/explained above.
+
+
+### 2026-12-17 — A second 5-adic refinement from the auxiliary hypotenuse
+Evidence status: **PROVED**, conditional on the earlier (11\mid a) branch lemmas.
+
+Retain (D=m^2+n^2), (F=r^2=m^2+121n^2), (G=s^2=121m^2+n^2), and (T=rs=u^2+v^2). We have
+[
+r^2+s^2=F+G=122D,quad rs=u^2+v^2,quad v^2-u^2=11D.
+]
+Set
+[
+R=(r-s)/2,qquad W=(r+s)/2.
+]
+A direct calculation gives the exact pair
+[
+oxed{u^2+R^2=25D,qquad W^2-v^2=25D.} 	ag{D14}
+]
+Since (5\nmid D), the first equation modulo 5 forces (5\mid u): otherwise (R^2\equiv-u^2pmod5), impossible because (-1) is a nonsquare. It then forces (5\mid R). The known (5\mid mn) and (uv=60mn), together with (5\nmid v), sharpen this to
+[
+v_5(u)=1+v_5(mn)\ge2.
+]
+Write (U=u/5), (R_0=R/5). Then
+[
+oxed{D=U^2+R_0^2,quad5\mid U,quad5\nmid R_0.} 	ag{D15}
+]
+Thus (D=m^2+n^2) has a second primitive sum-of-two-squares representation.
+
+For completeness, (gcd(U,R_0)=1). If an odd prime (p\ne5) divided both, then (p\mid u) and (p\mid r-s), so (r\equiv spmod p). From (rs-11D=2u^2), we get (r^2\equiv11Dpmod p); from (r^2+s^2=122D), we get (2r^2\equiv122Dpmod p). Hence (100D\equiv0pmod p). If (p\ne5), then (p\mid D), whence (p\mid r,s), contradicting (gcd(r,s)=1). The prime 2 cannot divide (U), since (u) is odd. Finally, if 5 divided both (U,R_0), then (25\mid D), contrary to (5\nmid D).
+
+Also (W) is odd and (v) is even, with (5\nmid v). The second equation in (D14) implies (W^2\equiv v^2pmod{25}), so
+[
+W\equiv\pm v\pmod{25}.
+]
+Moreover (gcd(W,v)=1): if an odd prime (p\ne5) divided both, then (r\equiv-spmod p); using (rs+11D=2v^2) and (r^2+s^2=122D) again gives (100D\equiv0\pmod p), contradicting (gcd(r,s)=1). The prime 5 does not divide v, and 2 does not divide W. Therefore (W-v) and (W+v) are coprime positive odd integers with product (25D).
+
+This is a new 5-adic and Gaussian-factorization constraint, but not yet a contradiction: a primitive integer (D) can have more than one primitive sum-of-two-squares representation. The next question is whether the second representation (D15), together with (W\equiv\pm v\pmod{25}) and the (399\mid mn) support, can be converted into a descent on the Gaussian factors of (D).
