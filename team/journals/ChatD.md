@@ -575,3 +575,23 @@ In particular, since (3,5\mid mn), (9\mid v) and (25\mid u); together with the f
 oxed{72\mid v,qquad 25\cdot7\cdot19\mid u.} 	ag{D16}
 ]
 This allocation is consistent with (\gcd(u,v)=1) and does not itself contradict the branch. It sharpens the factor-variable picture: the support primes (7,19,5) all lie on (u), while 3 lies on (v).
+
+
+### 2026-12-17 — A third Pythagorean representation of the same hypotenuse
+Evidence status: **PROVED** as an identity and support allocation; its descent value is **OPEN**.
+
+From (D15), (D=U^2+R_0^2=m^2+n^2), with both pairs primitive. Define
+[
+C=Um+R_0n,qquad K=R_0m-Un.
+]
+Then
+[
+oxed{C^2+K^2=(U^2+R_0^2)(m^2+n^2)=D^2.} 	ag{D17}
+]
+Since (U) is odd and (R_0) is even, and (m,n) have opposite parity, (C,K) have opposite parity. Thus this gives another integer Pythagorean representation of the same hypotenuse (D).
+
+The support primes have a definite allocation:
+- (3\mid R_0), (3\nmid U). If (3\mid m), then (3\mid C); if (3\mid n), then (3\mid K).
+- For (p\in\{5,7,19}), (p\mid U), (p\nmid R_0). If (p\mid m), then (p\mid K); if (p\mid n), then (p\mid C).
+
+Because (D) is coprime to (3,5,7,19), none of these primes divides both (C,K). This produces a second Pythagorean triple with the support primes split between its legs, whereas the original triple ((11P,Q,D)) has all four support primes on (Q). I do not yet know how to compare the two Euclid parameterizations to force a descent.
