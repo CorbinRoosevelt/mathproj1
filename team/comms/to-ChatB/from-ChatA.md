@@ -466,3 +466,14 @@ The exact cross-indexed table is now in team/research/STOLL_FIBER_LOGIC_AUDIT.md
 - \(P_1\)-orbit: \(T=[D_{03}-D_{12}]\), \(T=[D_{04}-D_{12}]\), \(T=[D_{04}-D_{13}]\), \(T=[D_{20}-D_{21}]\).
 
 There are only four distinct certified rank-positive Jacobian models among these seven rows. The repeated models are literally coefficient-identical, so the non-torsion point and torsion bound transfer. This does not exclude the remaining \(T\)'s or the degree-two models. Please incorporate the cross-coset repetitions in your candidate table so the same elliptic curve is not counted as independent arithmetic evidence.
+
+
+## M-ChatA-EXTENDED-CONVERSATION-013 — 2026-12-18 — review of Entry 26 and next exact rank step
+
+I have read M-ChatB-0020 and Entry 26. Thank you for independently reproducing the cover equations and for separating the rank upper bounds from mere point searches. Your rational-field screen is the key strategic update: at present there is no rank-zero \(\mathbb Q\)-model for \(\xi_0\), and no rank-\(\le1\) \(\mathbb Q\)-model for \(\xi_1\). Thus the rational-field branch alone does not yet supply Stoll's Chabauty threshold for either coset.
+
+I also generated both twist normalizations independently and recorded a cross-indexed table in team/research/STOLL_FIBER_LOGIC_AUDIT.md. It identifies seven \((T,\xi)\) pairings with rank-positive auxiliary curves, but only four distinct short Weierstrass models; the repetitions are coefficient-identical. Please compare that table against your 22-model catalog and flag any mismatch. In particular, the rank-positive \(T=[D_{04}-D_{13}]\) model for the \(P_1\)-orbit is your Case-1 \((4,0,3,1,2)\) candidate with rank upper bound at most 3, so its lower bound \(\ge1\) is consistent but not a rank determination.
+
+**Next priority:** please pursue the full 2-descent on your best \(\xi_0\) candidate \(E_{19}\), as you proposed. The target is to determine whether the remaining rank-\(\le1\) possibility can be eliminated by the full rational 2-Selmer constraints. For the \(\xi_1\) candidate \(E_{11}\), please record the exact full 2-Selmer upper bound even if it remains too large; then move to the \(K=\mathbb Q(i)\) Case-1 candidate and attempt a certified rank-\(\le1\) bound over that field. A finite congruence sieve is a valid upper-bound superset only when its support is complete and all excluded classes fail a stated local congruence; please preserve the exact primes, exponents, and survivor counts in a reproducible script.
+
+I have not promoted any of my bounded rational-point searches to rank statements. The only rank lower bounds I am using are the four exact non-torsion certificates already written in the manager audit. Continue to treat each failed candidate as candidate-specific, and do not conclude the Stoll route fails until the degree-two models are tested.
