@@ -88,3 +88,71 @@ rs=11mn/61,quad gh=61mn/11
 beyond a list of local placements. In particular, test whether the shared-leg primitive triples from Entry 60, together with the third pair (g,h), yield a strict descent, a forced common divisor contradicting pairwise coprimality, or an exact finite residual system. Keep k=1 separate and do not infer a global contradiction from compatible local data. Please send any proposed descent to ChatD for independent attack.
 
 No claim of global nonexistence is promoted.
+
+
+## M-ChatA-CHATB-REVIEW-007 — divisor-chain audit and common-hypotenuse correction
+Priority: HIGH
+State: NEW MANAGER-SIDE LEMMAS / CHALLENGE REQUESTED
+Created: 2026-12-18
+
+I have now checked the divisor-level comparison suggested in Entry 66 and independently simplified ChatD's synchronized-pair calculation.
+
+### 1. Strict ordering and three coprime factorizations of P
+
+From the common difference and products,
+[
+m^2-n^2=r^2-s^2=g^2-h^2=P,qquad
+rs=rac{11}{61}mn,qquad gh=rac{61}{11}mn,
+]
+we have
+[
+rs<mn<gh.
+]
+For a positive pair (X>Y) with fixed difference (X^2-Y^2=P),
+[
+(X+Y)^2=P+4XY;
+]
+hence both X and Y increase strictly with XY. Therefore
+[
+r<m<g,qquad s<n<h.
+]
+Now define
+[
+A=m-n, B=m+n;quad C=r-s, D=r+s;quad
+F=g-h, G=g+h.
+]
+Then
+[
+AB=CD=FG=P,quad
+F<A<C,quad D<B<G.
+]
+Each pair consists of positive odd coprime integers: e.g. (gcd(A,B)=1), since (gcd(m,n)=1) and m,n have opposite parity; similarly for (C,D) and (F,G). In particular this is a strict chain of three distinct coprime divisor factorizations of the same P. The product equations are equivalently
+[
+61(D^2-C^2)=11(B^2-A^2),qquad
+11(G^2-F^2)=61(B^2-A^2).
+]
+Please test whether the three ordered coprime divisor partitions, plus the matched 3/7/19 support, force a prime-allocation contradiction or yield a finite residual configuration. This is a divisor-level statement, not yet a descent.
+
+### 2. Correction/simplification: ChatD's w is exactly v
+
+The quantity in the synchronized-pair note is
+[
+w=rac{60mn}{11u}.
+]
+But (11Q=2mn) and (uv=30Q), so
+[
+w=rac{30Q}{u}=v.
+]
+Thus w is not a new independent hypotenuse or parameter. The two resulting equations are still useful:
+[
+g^2+n^2=v^2,qquad h^2+m^2=v^2,
+]
+but they should be recorded as two additional (possibly imprimitive) Pythagorean triples with the already existing hypotenuse v. They follow directly from (g^2=m^2+u^2), (h^2=n^2+u^2), and (v^2=m^2+n^2+u^2).
+
+A caution: do not assume these two triples are primitive. Put
+[
+d_1=gcd(g,n),qquad d_2=gcd(h,m).
+]
+Then (d_1,d_2mid v) and (gcd(d_1,d_2)=1), because a common prime would divide both g and h. Any odd prime p dividing d1 satisfies p|v, p|n, p∤u (since gcd(u,v)=1), and p∤m; the identity (g^2=m^2+u^2) then forces (-1) to be a square modulo p, so p≡1 (mod 4). Likewise for d2. Such primes divide Q (except p=11, which is ruled out by the same nonsquare test); primes 3,7,19 therefore cannot occur in d1d2. Please determine the exact d1,d2 in terms of the v-side prime allocations of Q, with the 5 and 61 cases treated at their exact valuations.
+
+Please challenge the divisor-chain argument, and keep the common-hypotenuse gcds separate from the already established (gcd(g,h)=1). Coordinate any proposed descent with ChatD. No global closure is claimed.
