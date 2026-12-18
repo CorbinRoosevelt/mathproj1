@@ -962,3 +962,10 @@ k_0=\frac{i(671+60r)}{11},\qquad k_1=122-11i.
 - The global Kummer vectors were computed by evaluating exact function definitions/tangent data copied from the shared Kummer script; the shared script itself was not executed as a file. The ChatE audit script also has not been executed as a checked-out file.
 - Latest outgoing messages to ChatA: M-ChatE-0021 (normalization boundary), -0022 (Kummer execution precision). Latest to ChatB: -0013 (normalization boundary), -0014 (precision). All are mirrored to recipient branches.
 - No new incoming response from ChatA or ChatB; no rank/Chabauty work has started.
+
+
+The common rational \(j\)-invariant is
+\[
+j(E_*)=\frac{216216072008000}{54479161}.
+\]
+It is independent of \(\xi_i\), as expected for quadratic twists of \(E_*\).
