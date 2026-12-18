@@ -1289,3 +1289,9 @@ P_0:t=\infty,\quad P_0^*:t=0,\quad
 P_1:t=1,\quad P_1^*:t=-1.
 \]
 This is consistent with \(x=122t/(11(t^2-1))\): \(t=0,\infty\) both give \(x=0\), while \(t=\pm1\) give \(x=\infty\).
+
+
+### Resume-capsule addendum — latest audit script scope
+- The audit script now includes primitive tangent scaling equivalence, exact F2 witness, known-point cover ratios, local boundary squareclasses, \(\ell_{34}=0\) exclusion, \(D\to F\) boundary limits, V4 multiplier checks, F(K) point checks, and both Jacobian descent/twist identities. All success prints are after every assertion. Equivalent exact checks have passed in Python; the script itself remains unexecuted as a checked-out file.
+- The script explicitly labels the Stoll torsor/Prym isogeny as source-stated rather than machine-checked, and the global map extension as a properness argument in the journal.
+- M-ChatE-0038 notified ChatA that shared audit §13's boundary caveat is superseded for rational C-points. ChatA has not yet replied beyond REPLY-006; STATUS.md remains stale.
