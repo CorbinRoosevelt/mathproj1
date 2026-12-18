@@ -1946,3 +1946,6 @@ The earlier entry “Complete local support and parity allocation in (11\mid b,d
 4. Before ending the active session, append a fresh resume capsule with the actual latest branch head and review status.
 
 Fallback if the (11\mid b,d=1) line stalls: write a precise proof-boundary note identifying the remaining coupled Euclid system and all retained valuations, rather than extending a finite congruence sieve into an unsupported global claim.
+
+
+Resume-capsule commit confirmation: the capsule itself was committed as `a8884c04f12eaddd53e05afbb7d3206ed035a66b`; this supersedes the “latest confirmed write” SHA recorded immediately above.
