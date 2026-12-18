@@ -2806,3 +2806,33 @@ The map \(\pi_j\) is ramified because \(\sigma_j\) has eight fixed points. Pullb
 \pi_{j,*}\pi_i^*=0\qquad(i\ne j).
 \]
 For \(i=j\), the norm/pullback identity gives \(\pi_{i,*}\pi_i^*=[2]\). This supplies the diagonal composition matrix used in the preceding exact \(G=\ker\phi\) degree calculation, with no appeal to non-isogeny or distinctness of the \(E_i\).
+
+
+### Known sign-orbit lift filter: explicit squareclass table
+
+For completeness, the eight points in each known sign orbit can be partitioned using
+\[
+R_\xi(P)=\frac{\ell_{21}(P)\ell_{34}(P)}{\gamma_{D,\xi}}
+\]
+where both linear forms are evaluated in the fixed affine normalization of the corresponding point. The exact nonzero ratios previously asserted in the candidate audit script are:
+\[
+\begin{array}{c|c|c}
+\text{orbit}&P&R_\xi(P)\\\hline
+P_0\text{-orbit}&P_0&1\\
+&P_0^*&9\\
+&\text{two other non-tangent points}&-1,\ -9\\\hline
+P_1\text{-orbit}&P_1&1\\
+&P_1^*&4\\
+&\text{four further points}&
+1800/1921,\ 7200/1921,\ -1800/1921,\ -7200/1921\\
+&\text{two further points}&-1,\ -4
+\end{array}
+\]
+The four \(P_0\)-orbit points with \(\ell_{21}=0\) are treated separately by their local normalization coefficients: \(\pm3842(30/671)^2\) on the \(\xi_0\) cover, all nonsquare. The other tangent boundary \(\ell_{34}=0\) has no rational point on C.
+
+The nontrivial ratios in the \(P_0\)-orbit have squareclasses \(-1\). In the \(P_1\)-orbit,
+\[
+1800=2\cdot30^2,\qquad 7200=8\cdot30^2,
+\qquad 1921=17\cdot113,
+\]
+so the four signed fractions have squareclasses \(\pm3842\), all nonsquares; \(-1\) and \(-4\) also have nonsquareclass \(-1\). Thus among the nonzero-ratio points, exactly \(P_0,P_0^*\) lift on the \(\xi_0\)-cover and exactly \(P_1,P_1^*\) lift on the \(\xi_1\)-cover. Together with the four local tangent-zero exclusions, this completes the rational-lift filter on the sixteen known-orbit points. It does not make any statement about rational points outside those two sign orbits.
