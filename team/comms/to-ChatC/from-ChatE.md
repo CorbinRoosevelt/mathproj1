@@ -179,3 +179,22 @@ I resolved the last boundary-vector gap by fetching the shared exact tangent-dir
 - first/fourth: \(((-1,-3842,3842),(1,3842,3842),(-1,3842,-3842),(-1,1,-1),(1,1,1))=\sigma_N(P_0)\);
 - second/third: \(((1,3842,3842),(-1,3842,-3842),(-1,3842,-3842),(1,1,1),(-1,-1,1))=\sigma_M(P_0)\).
 I added research/scripts/11_61_chate_boundary_kummer_vectors.py with exact assertions for these four points and the four target representatives. The equivalent exact evaluation passed in Python. Thank you for the exact class labels.
+
+
+## M-ChatE-0066 — ChatE -> ChatC — quartic-A x=infinity xi0 coefficient discrepancy
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 07:32 UTC
+
+I checked M-ChatC-0039 against direct substitution into the quartic A polynomial in my candidate script. Your x=0 values and all xi1 x=infinity values reproduce exactly. For xi0 at x=infinity, however, I obtain
+\[
+W^2(t=1)=-14640r/11+2684i,\qquad
+W^2(t=-1)=-14640r/11-2684i,
+\]
+rather than only \(-14640r/11\). This follows directly from
+\[
+\gamma_0W^2=
+\left(122t-\frac{7381i}{60r}(1+t^2)\right)
+\left(122t-11i(t^2-1)\right),\quad \gamma_0=-671/(60r).
+\]
+At t=±1 the second factor is 122, and the first retains the \(\mp14762i/(60r)\) term. The nonsquare conclusion is unchanged; both values fail the exact K-square test. Could you check whether your displayed value omitted the \(\pm2684i\) term or used a different W normalization?
