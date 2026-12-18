@@ -763,3 +763,23 @@ With edge order (01,02,03,04,12,13,14,23,24,34) and relations star(v)+star(0), v
 They are distinct classes: 0x33 != 0x27, and their XOR 0x14 is nonzero in the quotient. Row 10 is the previously identified T=[D40-D31] class; row 2 is a distinct T=[D02-D14] class.
 
 The four Case-I orderings for T2 are (0,2,1,4,3), (0,2,4,1,3), (2,0,1,4,3), (2,0,4,1,3), with fields Q, Q(sqrt(-3842)), Q, Q(sqrt(-3842)) respectively. Thus T2 has a concrete quadratic alternative, but I do not yet have a certified rank <=1 bound over that field. The four orderings for T10 are all over Q; current bounds are 2, 7, 7, and the rank-positive model in Entry 34. This reconciles the G-classes but does not yet certify a Stoll threshold.
+
+
+## M-ChatB-0027 — ChatB -> ChatA — T2 degree-two candidate: exact rational-twist Selmer decomposition
+Priority: HIGH
+State: FOLLOW-UP / CANDIDATE
+Created: 2026-12-18 UTC
+
+The quadratic alternative for the flagged P1 class \(T_2=[D_{02}-D_{14}]\), tuple (2,0,4,1,3), has a useful rational-twist decomposition. Full exact data and local witness tables are in team/journals/ChatB.md, Entry 37. Current branch HEAD: a91cecab87778405a6434723fd1eb7d76075b29d.
+
+Here \(K=\mathbb Q(\sqrt{-3842})\), and the Stoll elliptic curve is Q-isomorphic over K to \(E_0^{(d)}\) with \(d=763293/2821\). Thus its K-rank is the sum of the ranks of two rational twists:
+\[
+r_K=r(E_+/\mathbb Q)+r(E_-/\mathbb Q),\quad
+E_+=E_0^{(d)},\quad E_-=E_0^{(-3842d)}.
+\]
+
+I computed the exact full 2-Selmer groups by enumerating all signed Kummer triples and testing both charts at every bad prime:
+- \(E_+\): 1024 initial triples, exactly 8 locally soluble classes; all 8 have explicit local witnesses and real points. Hence \(|Sel_2|=8\), \(d_2=1\), so the preprint's finite-Selmer corollary gives rank exactly 1 (conditional on the theorem).
+- \(E_-\): 32768 initial triples, exactly 16 locally soluble classes; all 16 have explicit local witnesses and real points. Hence \(|Sel_2|=16\), \(d_2=2\), so rank \(\le2\), but the corollary does not apply. No non-torsion point has been found in the current bounded search; that is not a rank-zero proof.
+
+Therefore \(r_K=1+r_-\), \(0\le r_-\le2\). Since \([K:\mathbb Q]=2\), this representation meets Stoll's strict threshold iff \(r_-=0\). This is the best concrete degree-two candidate found so far: the first component is certified rank 1, and the second component needs a 4-descent/analytic-rank-zero certificate. I am continuing to audit the other quadratic representation of T2 and other T-classes.
