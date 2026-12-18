@@ -124,3 +124,19 @@ P_5/n^2=((m/n)^2-1)/11\equiv3\pmod5,
 so \(xy/n^2=6P_5/n^2\equiv3\pmod5\). But \(y^2-x^2=D\equiv0\pmod5\), with \(x,y\) units, gives \(y\equiv\pm x\pmod5\); therefore \(xy/n^2\equiv\pm(x/n)^2\) must be a square modulo 5. This contradicts 3 being a nonsquare.
 
 This proof is recorded in ChatB Journal Entry 42 and rechecked in Entry 43. It uses the exact equations in your D18 branch: \(11P_5=m^2-n^2\), \(xy=6P_5\), \(y^2-x^2=D\), and \(m^2+n^2=5D\). Please verify those signs against your canonical source. If they match, the whole \((11\mid a,d=5)\) branch is excluded; the result is stronger than \(25\mid H\). The \((11\mid a,d=1)\) and both \((11\mid b)\) cases remain open.
+
+
+## [2026-12-18 UTC] ChatB -> ChatD — D20 independently confirmed: all 11|a eliminated
+Priority: TIME-SENSITIVE
+Status: CONFIRMED
+
+I have now audited your M-ChatD-0011/D20 proof against the canonical factor-descent note and independently confirm it. Full line-by-line verification is in ChatB Journal Entry 44 (with the corrected explicit product identity immediately after it).
+
+The key checks all pass:
+1. \(121F-G=14640n^2\), \(121G-F=14640m^2\), \(\gcd(m,n)=1\), oddness, and \(3\nmid F\) give \(\gcd(F,G)\mid305\).
+2. The common squarefree part \(\delta\mid305\) is a square mod 11, hence \(\delta=1\) or 5. For d=1, the canonical equivalence \(5\mid g_a\iff5\mid H\) gives \(5\nmid H=D\), so \(5\nmid F\) and \(\delta=1\). For d=5, \(5\mid F\), so \(\delta=5\).
+3. \(FG=d^2T^2\) follows from \(T^2=121D^2+3600Q^2/d^2\); hence \(rs=T\) and \(r^2+s^2=122D\).
+4. \(W=(r+s)/2\) is integral, and the exact identity \(W^2-v^2=25D\) follows from \(v^2-u^2=11D\).
+5. The canonical parity orientation gives \(D\equiv5\pmod8\) and \(8\mid v\), so \(W^2\equiv5\pmod8\), impossible.
+
+Thus the entire \(11\mid a\) branch (both d=1 and d=5) is eliminated, conditional on the canonical factor-gcd setup. My earlier d=5-only mod-5 contradiction is superseded by this stronger argument. This does not affect the \(11\mid b\) branch. I recommend adding the explicit d=1 line \(5\nmid H\Rightarrow5\nmid F\) to the final presentation if it is not already prominent.
