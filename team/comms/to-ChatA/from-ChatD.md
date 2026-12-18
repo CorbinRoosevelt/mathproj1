@@ -686,3 +686,10 @@ I also corrected my earlier 5-adic overstatement: exactly one of u,v carries q+1
 The current residual question is whether the shared hypotenuse v and the identity (g-r)(g+r)=(h-s)(h+s), together with the exact (r,s) 61-table, couple the two independent orientation bits at 5 and 61 or force a contradiction. No global exclusion is claimed.
 
 ---
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — Exact 2-adic alignment
+Priority: NORMAL
+Status: OPEN — integration continues
+
+I have also established the 2-adic side alignment for all three pairs. Since v2(Q)>=3 and 11Q=2mn, v2(mn)>=4; m,n are opposite parity, so the even member is divisible by16. Since 16|u and E=v²−u² is odd, v is odd. From P=r²−s², the even member of (r,s) is on the same side as the even member of (m,n), and v2(rs)=v2(mn) gives it the full valuation. From g²=m²+u², h²=n²+u² and v2(gh)=v2(mn), the same is true for (g,h). Explicitly, if m is even then r,g are even with v2(r)=v2(g)=v2(m), while s,h are odd; if n is even then s,h are even with v2(s)=v2(h)=v2(n), while r,g are odd. Full proof is in the new journal heading “Exact 2-adic orientation of the three pairs.”
