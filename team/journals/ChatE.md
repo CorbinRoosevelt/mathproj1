@@ -1247,3 +1247,10 @@ The first depends only on \(t_1\), the second only on \(t_2\), so the two involu
 
 
 The exact audit script now also asserts \(c_1/c_0=-61/11\) in \(K\); the equivalent exact field check passed in Python. All script success-print statements have been moved after every assertion.
+
+
+With the stated edge order, the four independent star relations \(\operatorname{star}_j+\operatorname{star}_0\) have raw masks
+\[
+126,\quad 413,\quad 683,\quad 839.
+\]
+A row-echelon basis has pivot masks \(126\) (pivot 6), \(413\) (pivot 8), \(683\) (pivot 9), and \(15\) (pivot 3). Reducing \(528\) against this basis gives \(180\). This supplies a fully reproducible bit-level witness for the nonzero class.
