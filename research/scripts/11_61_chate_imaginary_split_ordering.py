@@ -185,3 +185,27 @@ print("four basepoints and rational Stoll parameter x=a/H: PASS")
 print("explicit tangent-cover twist normalizations: PASS")
 print("quartic-to-Weierstrass maps and inverse scalings: PASS")
 print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
+
+
+# Exact tangent-ratio square identities.
+# Q21: with t=(61M+11N)/(61a), N/a=(3721*t^2-13831200)/(1342*t),
+# t0=-60*rho/61, and alpha=-11/(60*rho), cross multiplication gives
+# 3721*t^2+7320*rho*t-13831200 = 3721*(t-t0)^2.
+t0=q(0,F(-60,61))
+lhs_q21=[q(-13831200),q(0,7320),q(3721)]
+rhs_q21=[scale(3721,mul(t0,t0)),scale(-7442,t0),q(3721)]
+assert lhs_q21==rhs_q21
+assert mul(t0,t0)==q(F(-13831200,3721))
+# Q34 plus: (a-H)(1-2t)^2 == ell34*t^2.
+def p_mul(p,t):
+    out=[F(0) for _ in range(len(p)+len(t)-1)]
+    for i,x in enumerate(p):
+        for j,y in enumerate(t): out[i+j]+=x*y
+    return out
+lhs_plus=p_mul([F(0),F(0),F(-2)],p_mul([F(1),F(-2)],[F(1),F(-2)]))
+rhs_plus=p_mul([F(-2),F(8),F(-8)],[F(0),F(0),F(1)])
+assert lhs_plus==rhs_plus
+# Q34 minus: (a+H)(t-2)^2 == -ell34*t^2.
+lhs_minus=p_mul([F(0),F(0),F(2)],p_mul([F(-2),F(1)],[F(-2),F(1)]))
+rhs_minus=[-x for x in p_mul([F(-8),F(8),F(-2)],[F(0),F(0),F(1)])]
+assert lhs_minus==rhs_minus
