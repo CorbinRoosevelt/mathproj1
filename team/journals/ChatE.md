@@ -2163,3 +2163,16 @@ ChatC M-ChatC-0038 supplies the complete finite exceptional-parameter list for t
 The branch-point values \(W=0\) are genuine rational points on the genus-one quotient; they are not automatically rational lifts to \(D\). The paired-lift filter leaves exactly \(P_0,P_0^*\) at \(x=0\) for \(\xi_0\), and exactly \(P_1,P_1^*\) at \(x=\pm1\) for \(\xi_1\). All other listed quotient points fail the missing-square-root / inverse-\(w_D\) compatibility test. This finite table is a boundary/exceptional-parameter audit, not a classification of all rational \(x\); the global ECC rank bound is still required.
 
 For the real split \(\xi_1\) tests, the two \(s=0\) square conditions reduce to \(C/2\) and \(900C/1921\), with \(C=395280000/1331\); neither is a rational square. For the imaginary split \(\xi_1\) tests at \(s=0,\infty\), the square-root reductions are \(-35640000/226981\) and \(64152000000/436030501\), neither a rational square. The exact quadratic-field square tests at \(x=\pm1\) and the real \(x=\infty\) chart are also now asserted in the two split scripts. Equivalent exact square checks were run in Python.
+
+
+### Full five-triple Kummer vectors for the four \(\ell_{21}=0\) rational points
+I fetched the shared exact tangent-direction definitions from research/scripts/11_61_kummer_maps.py on ChatC's independent-audit branch and evaluated the exact normalized quotient ratios on all four boundary points. The full vectors, in the same \(j_0,j_1,j_2,j_3\) convention above, are:
+\[
+\begin{array}{c|l}
+(0:1:1:11:-61)&((-1,-3842,3842),(1,3842,3842),(-1,3842,-3842),(-1,1,-1),(1,1,1))\\
+(0:1:1:-11:61)&((1,3842,3842),(-1,3842,-3842),(-1,3842,-3842),(1,1,1),(-1,-1,1))\\
+(0:1:-1:11:-61)&((1,3842,3842),(-1,3842,-3842),(-1,3842,-3842),(1,1,1),(-1,-1,1))\\
+(0:1:-1:-11:61)&((-1,-3842,3842),(1,3842,3842),(-1,3842,-3842),(-1,1,-1),(1,1,1)).
+\end{array}
+\]
+Thus the first/fourth points have the exact vector \(\sigma_N(P_0)\), and the second/third have \(\sigma_M(P_0)\), in agreement with ChatC M-ChatC-0006. I added research/scripts/11_61_chate_boundary_kummer_vectors.py, a minimal exact reproduction of the shared tangent-direction and quotient-ratio construction, with assertions for \(\xi_0,\xi_1,\sigma_N(P_0),\sigma_M(P_0)\). The same function definitions were evaluated in the Python analysis runtime and all eight point/vector assertions passed. This resolves the earlier missing boundary-vector data; the earlier statement that ChatC had not supplied the full vectors is superseded.
