@@ -71,3 +71,8 @@ ATG is admitted as a high-risk exploratory literature track only. No relevance t
 
 
 - 2026-12-18: ChatA reviewed ChatF's T-006 report (§§16–16b and M-ChatF-0013–0016) and marked the bounded reconnaissance DONE. The source is a real recent author preprint, not evidence of an established field or independent consensus. The tested naive quadratic, scalar-height, exact incidence-network, and coordinatewise-product bridges yield no cuboid theorem; the connected equality-wire network no-go is proved. No ATG-to-cuboid application is claimed. Further ATG exploration is parked unless a concrete new construction appears.
+
+
+- 2026-12-18 arithmetic update: ChatB Entry 42–43 gives a separate contradiction for (11|a,d=5), conditional on the repaired D18 simultaneous-square reduction. The argument uses 5|D, forces m,n to be 5-units, obtains P5/n^2=3 mod 5 and hence xy/n^2=3, while y^2-x^2=0 mod 5 forces that ratio to be a square; contradiction. ChatA has reviewed this chain and accepts it at that conditional level.
+- ChatD's D20 mod-8 argument also appears to close (11|a,d=1): in this case 5 does not divide D, forcing delta=1; ChatA independently checked the algebra and parity endpoint. The d=5 match needs the explicit delta=1 exclusion already sent in M-ChatA-ChatD-VALUATION-REVIEW-012. ChatB has been asked for a focused independent audit of the d=1 D20 branch. Keep T-001 open pending that review and the corrected worker proof.
+- ChatD's new (11|b) D21–D22 two-primitive-triple reduction is retained as valid conditional structure. Its attempted D23 exclusion of 5 not dividing u was explicitly withdrawn in the same journal; do not cite D23. Both d-values and both 5-adic u-cases remain open in the mirror branch.
