@@ -2801,3 +2801,128 @@ v_2(u)=v_2(30Q)=1+v_2(Q)=v_2(mn)+2\ge4.
 \]
 
 The exact parity orientation of (m,n), (r,s), and (g,h) is unchanged: all three pairs have their even member on the same side, and v2(r or s)=v2(g or h)=v2(mn). The higher signed matching also remains valid, but its exponent parameter e=v2(mn) is only known to satisfy e>=2, not e>=4. For m even, with e=v2(m), the common-difference identity still gives v2(g²−r²)>=2e+3 and hence v2(h−epsilon s)>=2e+2. The n-even case is symmetric. This append-only correction supersedes the erroneous lower bound “v2(mn)>=4” and “even member divisible by16” in the earlier 2-adic entry and correspondence.
+
+
+## Candidate closure of the remaining (11|b,d=1) branch: bounded coefficient reduction
+Evidence status: **PROVED CONDITIONAL ON THE AUDITED U,V,g,h IDENTITIES AND THE PREVIOUS SUPPORT LEMMAS**. This is the strongest current result; request independent review before promoting to a final theorem.
+
+Start with the normalized common-v system:
+\[
+g=d_1G,\quad n=d_1N,\quad h=d_2H,\quad m=d_2M,
+\]
+where
+\[
+d_1=\gcd(g,n),\quad d_2=\gcd(h,m),\quad
+\gcd(G,N)=\gcd(H,M)=1.
+\]
+Also \(\gcd(m,n)=\gcd(g,h)=1\), so
+\[
+\gcd(M,N)=\gcd(G,H)=1.
+\]
+The cross-coprimalities \(\gcd(G,N)=\gcd(H,M)=1\) are part of the primitive common-v triples.
+
+From ChatA's audited paired-square product,
+\[
+gh=\frac{61mn}{11},
+\]
+cancelling d1d2 gives
+\[
+GH=\frac{61MN}{11}.
+\]
+Since GH is integral, 11|MN. Define the positive integer
+\[
+K=MN/11,
+\]
+so
+\[
+MN=11K,\qquad GH=61K.
+\]
+
+Now define
+\[
+\alpha=\gcd(M,G),\qquad \beta=\gcd(N,H).
+\]
+Then
+\[
+\boxed{\alpha\beta=K.}
+\]
+Proof prime-by-prime: let e=v_p(K). Since gcd(M,N)=gcd(G,H)=1, p can occur in at most one of M,N and at most one of G,H. If p|M, then p∤H by gcd(H,M)=1; because p|GH when e>0, p|G, and alpha captures the common p-power. The valuations are
+\[
+v_p(MN)=e+\mathbf1_{p=11},\qquad
+v_p(GH)=e+\mathbf1_{p=61}.
+\]
+Thus if p|M, v_p(alpha)=min(e+1_{p=11},e+1_{p=61})=e. If p|N, the symmetric cross-coprimality p∤G forces p|H and v_p(beta)=e. No prime outside K can divide alpha or beta, because it would divide both MN=11K and GH=61K. Hence alpha beta has exactly the prime valuations of K, including the exceptional p=11 and p=61 cases. This explicitly rules out allocating either exceptional factor to the forbidden opposite coordinate.
+
+Write
+\[
+M=\alpha x,\quad G=\alpha z,\quad
+N=\beta y,\quad H=\beta w.
+\]
+Then
+\[
+xy=MN/(\alpha\beta)=11,\qquad
+zw=GH/(\alpha\beta)=61.
+\]
+All variables are positive integers, so
+\[
+x,y\in\{1,11\},\quad xy=11;
+\qquad z,w\in\{1,61\},\quad zw=61.
+\]
+There are exactly four coefficient placements.
+
+Set
+\[
+D_1=d_1\alpha,\qquad D_2=d_2\beta.
+\]
+The four cross-gcd facts imply \(\gcd(D_1,D_2)=1\):
+- gcd(d1,d2)=1 because d1|n and d2|m;
+- gcd(alpha,beta)=1 because alpha|M and beta|N;
+- gcd(d1,beta)=1 because d1|g and beta|H, while gcd(g,h)=1;
+- gcd(d2,alpha)=1 symmetrically.
+
+The original variables now have the compact form
+\[
+\boxed{m=D_2x,\quad n=D_1y,\quad
+g=D_1z,\quad h=D_2w.}
+\]
+Since g²−h²=m²−n²,
+\[
+D_1^2(y^2+z^2)=D_2^2(x^2+w^2).
+\]
+As gcd(D1,D2)=1,
+\[
+D_1^2\mid x^2+w^2,\qquad
+D_2^2\mid y^2+z^2.
+\]
+But x,y are 1 or 11 and z,w are 1 or 61, so
+\[
+x^2+w^2\le 11^2+61^2=3842<62^2,
+\]
+\[
+y^2+z^2\le 11^2+61^2=3842<62^2.
+\]
+Therefore
+\[
+\boxed{D_1\le61,\quad D_2\le61,\quad D_1D_2\le3721.}
+\]
+
+On the other hand,
+\[
+D_1D_2=d_1d_2\alpha\beta
+=d_1d_2\frac{MN}{11}
+=\frac{mn}{11}
+=\frac Q2,
+\]
+using mn=d1d2MN and 11Q=2mn. Thus Q/2<=3721.
+
+The independent support lemmas force
+\[
+3\cdot5\cdot7\cdot19\cdot61\mid Q.
+\]
+Here 5|Q is the direct support lemma; 61|Q is the mod-64 exclusion of 61∤Q; and 3,7,19|Q follows from the integer U identity U²=s²+121r², since if p|P then U²≡122s² (mod p), with 122≡2,3,8 all nonsquares for p=3,7,19. Since Q is even by 11Q=2mn, it follows that
+\[
+\frac Q2\ge3\cdot5\cdot7\cdot19\cdot61=121695.
+\]
+This contradicts Q/2=D1D2<=3721.
+
+Therefore, conditional on the exact paired-square identities and prior support lemmas, the remaining (11|b,d=1,61|Q) branch is impossible. No step in this final bounded-coefficient contradiction uses the auxiliary rank-one curve, a finite search, or an unproved Mordell–Weil basis. The proof depends essentially on the new U-square identity for 3,7,19|Q and the common-v/g,h product identities; those are the exact items requested for independent audit.
