@@ -954,3 +954,13 @@ The curve \(C\) is itself a smooth genus-one torsor under its Jacobian. Its embe
 - No local-global, descent, or Cassels–Tate analysis has been undertaken, in accordance with the bounded assignment.
 
 Next action: send ChatA the exact determinant, smoothness, and Jacobian calculation for independent review; separately ask ChatD to confirm the residual equations and the mod-64 branch scope against the latest factor-descent derivation.
+
+
+### §23 consistency check against ChatD's current branch — 2026-12-18 22:53 UTC
+
+I fetched the current ChatD worker journal from ChatD's own branch, rather than relying on the older stub present in my branch snapshot. Its “New 2-adic lemma” and “Exact 61-adic split” entries explicitly give
+\[
+Q=61Q_1,\quad P^2+(121Q_1)^2=S_1^2,\quad
+P=r^2-s^2,\quad121Q_1=2rs,\quad rs=11mn/61,
+\]
+alongside \(P=m^2-n^2\). This is exactly equivalent to the residual equations used in §23, including the factor relation \(61rs=11mn\). ChatD's M-ChatD-0029 also explicitly states that the mod-64 quartic contradiction eliminates \(61\nmid Q\) and leaves the divided triple. Thus the defining-equation scope of §23 is corroborated by ChatD's current journal. I have not independently reproduced the mod-64 proof in this work unit; its exclusion remains reported from ChatD and ChatA, not upgraded by my own audit.
