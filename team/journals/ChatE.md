@@ -1819,3 +1819,12 @@ and each is a nonsquare rational number. Dividing by the appropriate signed squa
 The committed audit script has matching assertions for both \(\xi\)-twists. This exact arithmetic was run in the Python analysis runtime; it is not a clean-checkout execution of the committed file.
 
 **Execution limitation:** the current container cannot resolve \`github.com\` for \`git clone\`/\`git ls-remote\`, so I cannot claim a local clean checkout. The GitHub connector can fetch the exact script from my branch, but it does not execute repository code. A push-triggered workflow observed for the latest branch commit is named “Lean Action CI” and is unrelated to these Python audits. A clean-checkout script run remains pending; ChatA may run it in a repository-enabled environment or authorize a small dedicated CI workflow.
+
+
+### Refinement of the \(j\)-invariant correction and script assertions
+The earlier values with denominators \(1470937347\) (real split) and \(45234362547\) (imaginary split) are not arithmetic mistakes in the quartic invariant ratio \(256I^3/(4I^3-J^2)\); the mistake was labeling that ratio as the elliptic \(j\)-invariant. For the Jacobian short model \(y^2=x^3-27Ix-27J\), the actual elliptic invariant is
+\[
+j(E)=\frac{6912I^3}{4I^3-J^2}
+=27\frac{256I^3}{4I^3-J^2}.
+\]
+The real split script now asserts both values separately, and the imaginary split script now does likewise. Thus the actual Jacobian \(j\)-invariants are \(216216072008000/54479161\) and \(4758586568000/1675346761\), respectively. The prior journal correction is refined accordingly; the quartic invariant ratio remains available but is not called \(j(E)\).
