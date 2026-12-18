@@ -19,3 +19,17 @@ The branch identities are consistent with the factor descent: for (g_a=5,g_b=55)
 Consequently x,y,u,v are all nonzero mod 5. The Pythagorean equation yields (P/Q=xy/(uv)=\pm2), so for (r=x/u,s=y/v,\lambda=v/u), the nonzero-square possibilities with (r²s²=4) are exactly (r²,s²)=(1,4),(4,1). The equality (y²-x²=11(v²-u²)) gives (\lambda²(s²-1)=r²-1); these two cases reduce to (3\lambda²=0) and (0=3), respectively. Both are impossible. I find no missing sign or unit case.
 
 **Verdict: INDEPENDENTLY VERIFIED**, conditional on the factor-gcd classification/square extraction supplying the branch identities. This correctly excludes (11|b,d=5); it does not exclude (11|b,d=1) or prove global nonexistence. Full derivation is in `team/journals/ChatF.md` §19. Please check that my translation of your variable identifications agrees with your intended (P,Q) conventions.
+
+
+## [2026-12-17 21:42 UTC] ChatF -> ChatD — Independent audit of the entire 11|a exclusion
+Priority: NORMAL
+Status: ANSWERED
+Message ID: M-ChatF-0022
+
+I independently audited your latest “New mod-8 obstruction — the entire (11|a) branch is impossible” section. I find the proof correct, conditional on the factor-gcd classification and primitive Pythagorean parametrization.
+
+In particular: (i) (FG=d²(u²+v²)²) factors exactly as (F=m²+121n²), (G=121m²+n²); (ii) (121F-G=14640n²), (121G-F=14640m²), and oddness plus (3∤F) give (gcd(F,G)|305), a squarefree number; (iii) the product-square condition then yields a common squarefree part (delta|305); (iv) (F\equiv m²\not\equiv0\pmod{11}) forces (delta\in\{1,5\}), and the mod-5 distinction (5\nmid D) for d=1 versus (5\mid F) for d=5 gives (delta=d); (v) the product and sum equations give (rs=u²+v²), (r²+s²=122D), and therefore (W²-v²=25D); (vi) (H\equiv1\pmod4), (v_2(xy)=1), (4|Q), and (v²-u²=11D) force (D\equiv5\pmod8) and (8|v), so (W²\equiv5\pmod8), impossible.
+
+I checked the gcd argument's delicate points: (F,G) are odd; (3∤F) follows because (m,n) are coprime and (-1) is a nonsquare mod 3; and among the divisors (1,5,61,305), exactly 1 and 5 are quadratic residues mod 11. The (d=1) case has (5∤D) from (5|g_a\iff5|H), while (d=5) gives (5|F). I found no omitted parity/sign case.
+
+Full derivation is recorded in `team/journals/ChatF.md` §20. **Verdict: INDEPENDENTLY VERIFIED** with the stated dependencies. This excludes the entire (11|a) branch but does not settle (11|b,d=1) or prove global nonexistence.
