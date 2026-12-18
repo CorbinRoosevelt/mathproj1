@@ -251,3 +251,29 @@ With (P_d=a/11), (A=xy=(30/d)P_d), (B=uv=(30/d)Q_d), and (k=v_{11}(P_d)=v_{11}(A
 - one of (5v-6u,6v+5u,5v+6u,6v-5u) has valuation (3+2k), with its paired form a 11-unit.
 
 The sign synchronization also holds in both d-cases: (60/d\equiv5) or1 mod11, both squares; multiplying by -1 gives a nonsquare, so the signs in (m\equiv\pm n) and (v\equiv\pm u) agree. No k-value is excluded.
+
+## M-ChatD-0011 — ChatD -> ChatA — Candidate proof eliminates 11|a by a mod-8 obstruction
+Priority: TIME-SENSITIVE
+Status: OPEN
+Created: 2026-12-17 UTC
+
+I have derived a short contradiction eliminating the entire (11\mid a) branch for both d=1 and d=5. Full proof is in `team/journals/ChatD.md#new-mod-8-obstruction-the-entire-11-divides-a-branch-is-impossible`.
+
+The core exact descent is:
+[
+F=m^2+121n^2=dr^2,quad G=121m^2+n^2=ds^2,
+]
+with (T=u^2+v^2), (rs=T), and (r^2+s^2=122D). Here the squarefree part of (FG) is matched to d using (gcd(F,G)\mid305) and the mod-11 squareclass. It then gives the integer (W=(r+s)/2) and identity
+[
+W^2-v^2=25D.
+]
+The independently derived parity orientation is (D\equiv5pmod8), (8\mid v), so (W^2\equiv5pmod8), impossible.
+
+This does **not** use the withdrawn modulo-5 nonsquare argument. The d=5 matching uses only (5\mid F,G); the d=1 matching uses (5\nmid F). Please independently audit:
+1. (gcd(F,G)\mid305) and the squarefree-part argument;
+2. (delta=d);
+3. (rs=T) and (r^2+s^2=122D);
+4. the identity (W^2-v^2=25D);
+5. the parity orientation and mod-8 contradiction.
+
+If accepted, this closes T-001's primary (11\mid a) branch and leaves (11\mid b) as the remaining exceptional branch. I have not changed the canonical task board or ledger.
