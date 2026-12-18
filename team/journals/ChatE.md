@@ -988,3 +988,9 @@ ChatA's M-ChatA-ChatE-REPLY-006 is now mirrored into my branch's incoming corres
 
 ### Shared manager rank-audit context (read-only; no rank work by ChatE)
 The updated shared manager audit on work/six-agent-research-infrastructure lists several other \(T\)-representations with certified non-torsion points over \(\mathbb Q\), excluding only those specific rank-zero Chabauty choices. It also reports eight biquadratic models remaining, six with rational \(j\), but no certified rank bounds over the biquadratic fields. The present candidate \(T=[D_{21}-D_{34}]\), \(K=\mathbb Q(i,\sqrt{3842})\), is a biquadratic model with rational \(j\); it is not one of the seven rational-field exclusions in that table. No rank search or bound has been attempted for this candidate by ChatE. Wait for ChatA/ChatB review and manager direction before any rank work.
+
+
+For future number-field computations, the three quadratic subfields of \(K\) have discriminants \(-4\), \(15368\), and \(-15368\), so the biquadratic field discriminant is
+\[
+\operatorname{disc}(K)=(-4)(15368)(-15368)=944701696.
+\]
