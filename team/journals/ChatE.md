@@ -618,3 +618,18 @@ Thus, for the quadratic extension \(K/\mathbb Q(r)\) obtained by adjoining \(i\)
 +\operatorname{rank}E_{T,\xi_0}^{(-1)}(\mathbb Q(r)),
 \]
 where \(E^{(-1)}\) is the quadratic twist by \(-1\). This is a potential rank-bound simplification for the \(\xi_0\) candidate, not a rank computation. It does not change the Stoll field \(K\) in the Case-1 construction or the requirement \(\operatorname{rank}E(K)<4\).
+
+
+### Common rational elliptic curve and twist interpretation
+Because the binary-quartic invariants \(I,J\) are rational, define
+\[
+E_*:\quad y^2=x^3-27Ix-27J
+=x^3-\frac{11218869587070}{1921}x
++\frac{329923700355002472}{1921}
+\]
+over \(\mathbb Q\). For either representative,
+\[
+E_{T,\xi_i}:\quad y^2=x^3-27I\gamma_{F,i}^{\,2}x
+-27J\gamma_{F,i}^{\,3}
+\]
+is exactly the quadratic twist of \(E_*\) by \(\gamma_{F,i}\) over \(K\). This follows from the standard twist model \(y^2=x^3+d^2Ax+d^3B\). In particular the \(j\)-invariant is the same rational number for both Jacobians. For \(\xi_0\), the twist parameter \(\gamma_{F,0}\) is in \(\mathbb Q(r)\), giving the quadratic-extension rank decomposition recorded above. This is a structural observation only; no rank calculation has been made.
