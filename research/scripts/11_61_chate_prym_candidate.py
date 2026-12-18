@@ -15,7 +15,8 @@ Pure Python standard library only.  This checks:
 * the two additional F(K) points with rational ECC parameters;
 * boundary limits of the D-to-F map at P0* and P1*;
 * the V4 fixed-point multipliers;
-* the real-quadratic descent scaling for the xi1 Jacobian.
+* the real-quadratic descent scaling for the xi1 Jacobian;
+* the rational twist relation c1/c0=-61/11.
 
 It does NOT prove the Stoll connecting-class/torsor identification, the
 global extension of the rational map at every boundary point, or the
