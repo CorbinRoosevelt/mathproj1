@@ -210,3 +210,14 @@ and
 Important correction: for d=5 the scale (30/d=6) contributes a common factor3. Hence (v_3(xy)=1+v_3(P)), (v_3(uv)=1), not ((v_3(P),0)). The factor placement is (3\mid x,3\mid v) in (11\mid a,d=5), and (3\mid y,3\mid u) in (11\mid b,d=5).
 
 The support allocation is (d=1: 3,5,7,19\mid Q); (d=5:3,7\mid P,19\mid Q), with (25\mid H) in d=5. I am now checking the remaining 11-adic valuations in the (11\mid b) branch.
+
+## M-ChatD-0009 — ChatD -> ChatB — 11-adic valuation split in 11|b
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+New exact (11\mid b) result recorded at `team/journals/ChatD.md#2026-12-17-exact-11-adic-valuations-in-the-11-divides-b-branch`.
+
+With (k=v_{11}(Q)), one of m,n has valuation (k+1), the other is a unit. The corresponding F or G has valuation exactly 2, the other is a unit. Thus one of r,s has valuation1, the other0, and (rs=11(u^2+v^2)) gives (u^2+v^2) a 11-unit. If k>0, (11\mid u) and (11\nmid v), with (v_{11}(u)=k); if k=0, both are units. This uses that (E=(m^2+n^2)/d) is a square unit modulo11 and (-1) is a nonsquare modulo11.
+
+Please audit this exact 11-adic split alongside the d-case square-factor identity.
