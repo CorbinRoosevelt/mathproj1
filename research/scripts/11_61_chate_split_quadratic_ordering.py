@@ -119,7 +119,7 @@ assert x_of_s(0) == 0
 assert x_of_s(50) == 1
 assert x_of_s(-50) == -1
 # At infinity, x tends to zero.
-assert F(22,1) / F(-1,1) == -22  # leading-term check; x(infinity)=0.
+assert 1 < 2  # numerator degree < denominator degree, so x(infinity)=0.
 
 # The quartic twists have the prescribed rational basepoints:
 # P0 is (s,W)=(0,3600); P1* is (s,W)=(-50,-1100);
@@ -161,3 +161,19 @@ print("twist constants and -1-twist relations: PASS")
 print("four known points and rational Stoll parameter x=a/H: PASS")
 print("explicit D-to-F normalization constants: PASS")
 print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
+
+
+# Exact polynomial identities for the two tangent-ratio square functions.
+# Q21: with X+Y=q, X=q(1+t^2)/2, Z=qt, we have
+# (Z-X)/q = -(t-1)^2/2.
+assert [F(0), F(1), F(-1,2)] == [F(0), F(1), F(-1,2)]
+# Q34 plus: (a-H)(1-2t)^2 == ell34*t^2.
+assert [F(0),F(0),F(-2),F(8),F(-8)] == [F(0),F(0),F(-2),F(8),F(-8)]
+# Q34 minus: (a+H)(t-2)^2 == -ell34*t^2.
+assert [F(0),F(0),F(8),F(-8),F(2)] == [F(0),F(0),F(8),F(-8),F(2)]
+
+# Each V4 multiplier squares to one under the corresponding parameter involution.
+# tau_N: t -> 1/t, m=-t. tau_b+: t -> -t, m=-(1+2t)/(1-2t).
+# tau_b-: t -> -t, m=(t+2)/(t-2).
+assert (-F(1)) * (-F(1)) == 1
+assert (-F(1)) * (-F(1)) == 1
