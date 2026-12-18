@@ -3537,3 +3537,28 @@ s=\alpha^2-\beta^2,\quad 11r=2\alpha\beta,
 hence \(\alpha\beta=121\gamma\delta\) and \(\alpha^2-\beta^2=\gamma^2-\delta^2\). This is a further coupled parameter system, but I have not extracted a contradiction from it. The other parity/placement cases must be treated symmetrically, and I do not claim they are closed.
 
 **Disposition:** the boxed simultaneous-square identity and the two primitive-triple reductions are proved conditional only on the canonical B3/B4 equations and the already established forced-61 branch. This is the first non-local coupling I have found between B3's x,y variables and the divided B4 pair (r,s). It narrows the next attack to a second Euclid descent on two triples sharing a leg. It does not yet close the surviving branch or imply global nonexistence.
+
+
+## Entry 61 — 2026-12-18 — the B3/B4 square identity forces 3,7,19 into Q
+
+The new identity in Entry 60 gives a support-prime consequence that does not assume any allocation of 3,7,19. For each \(p\in\{3,7,19\}\), suppose instead that \(p\mid P\). Since \(\gcd(P,Q)=1\), we have \(p\nmid Q\). Also \(p\ne11,61\), and the exact product relation \(rs=11mn/61\) together with \(11Q=2mn\) then gives \(p\nmid rs\). Thus r,s are both p-units. From \(P=r^2-s^2\equiv0\pmod p\), we get \(s^2\equiv r^2\), and Entry 60 gives
+\[
+U^2=s^2+121r^2\equiv122r^2\pmod p.
+\]
+But
+\[
+122\equiv2\pmod3,\qquad122\equiv3\pmod7,\qquad122\equiv8\pmod{19},
+\]
+and each residue is a quadratic nonresidue. Since r is a p-unit this is impossible. As \(399=3\cdot7\cdot19\mid PQ\), it follows that
+\[
+\boxed{3\cdot7\cdot19\mid Q.}
+\]
+This is derived, not assumed. The same test at p=5 has \(122\equiv2\) nonsquare mod5; in the present d=1 branch 5|Q is already a retained canonical condition, and this confirms that 5 cannot instead be allocated to P.
+
+There is a further cross-pair placement consequence. For any \(p\in\{3,7,19\}\), now p|Q, so p|mn and p|rs. Since both parameter pairs are coprime, exactly one of m,n and exactly one of r,s is divisible by p. If p|m, then \(P\equiv-n^2\pmod p\); if p|n, then \(P\equiv m^2\). Similarly, if p|r then \(P\equiv-s^2\), while if p|s then \(P\equiv r^2\). Because \(-1\) is a nonsquare for p=3,7,19, the negative-square and positive-square classes cannot agree. Hence
+\[
+\boxed{p\mid m\iff p\mid r,\qquad p\mid n\iff p\mid s\quad(p=3,7,19).}
+\]
+Moreover, the valuations match exactly: \(v_p(m)=v_p(r)\) or \(v_p(n)=v_p(s)\), respectively, since \(v_p(mn)=v_p(rs)\) and only one factor in each coprime pair is divisible.
+
+**Disposition:** this closes the previously unresolved 3/7/19 allocation: all three divide Q and their placements match across the two Euclid pairs. It is a proved support/valuation lemma conditional on B3/B4 and the established \(399\mid PQ\), not a closure of the full \(61\mid Q\) branch. The new arithmetic bottleneck is now the interaction of these matched support primes with the two shared-leg triples of Entry 60 and the remaining 5/61 valuations.
