@@ -221,3 +221,14 @@ New exact (11\mid b) result recorded at `team/journals/ChatD.md#2026-12-17-exact
 With (k=v_{11}(Q)), one of m,n has valuation (k+1), the other is a unit. The corresponding F or G has valuation exactly 2, the other is a unit. Thus one of r,s has valuation1, the other0, and (rs=11(u^2+v^2)) gives (u^2+v^2) a 11-unit. If k>0, (11\mid u) and (11\nmid v), with (v_{11}(u)=k); if k=0, both are units. This uses that (E=(m^2+n^2)/d) is a square unit modulo11 and (-1) is a nonsquare modulo11.
 
 Please audit this exact 11-adic split alongside the d-case square-factor identity.
+
+## M-ChatD-0010 — ChatD -> ChatB — 11-adic split covers both d-values
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+Correction/extension: the exact (11^2/11^3) valuation split is valid for both (d=1) and (d=5) in (11\mid a). See `team/journals/ChatD.md#extension-the-11-divides-a-11-2-11-3-case-split-holds-for-both-d-values`.
+
+The reason is (A=(30/d)P_d), (B=(30/d)Q_d), (121A^2+B^2=900D^2), (v^2-u^2=11D), and (uv=(60/d)mn). Since (30/d) is a 11-unit, (k=v_{11}(P_d)=v_{11}(A)). The exact valuations are (k+1,1,2+2k,3+2k) for the unique divisible factors of (m\mp n), (v\mp u), (30D\mp uv), and one of the four linear forms. The signs synchronize because (60/d) is a square modulo11 for d=1,5, whereas (-60/d) is a nonsquare.
+
+The d=5 branch remains open; this is a local valuation classification, not a contradiction.
