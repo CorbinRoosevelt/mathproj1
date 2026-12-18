@@ -1162,3 +1162,36 @@ I independently reconstructed all ten global conic tangent forms from the canoni
 \end{aligned}
 \]
 This independently confirms that the two surviving boundary points in each target fiber have exactly the representative's full product Kummer vector. It does not rely on the tangent-cover equation alone. I sent this result to ChatE in M-ChatC-0030 and to ChatA in M-ChatC-0031. This was an exact-arithmetic reimplementation in the analysis runtime, not a clean-checkout execution of the repository script.
+
+
+## Entry 29 — 2026-12-18 — Exact component coefficient crosswalk and corrected Jacobian invariants
+
+I incorporated ChatE's M-ChatE-0047 component tables into the finite closeout report to ChatA. The real split ordering \((1,2,4,3,0)\) over \(F_0=\mathbb Q(r)\), \(r^2=3842\), has
+\[
+I_R=\frac{439376410}{1921},\quad
+J_R=-\frac{420171751736}{1921},\quad
+j_R=\frac{216216072008000}{54479161},
+\]
+with twist parameters
+\[
+\gamma^+_0=\frac{671}{60r},\quad \gamma^-_0=-\frac{671}{60r},\quad
+\gamma^+_1=2\left(1+\frac{3721}{60r}\right),\quad
+\gamma^-_1=2\left(1-\frac{3721}{60r}\right).
+\]
+Each exact Jacobian is \(y^2=x^3-27I_R\gamma^2x-27J_R\gamma^3\).
+
+The imaginary split ordering \((1,2,3,4,0)\) over \(F_1=\mathbb Q(\rho)\), \(\rho^2=-3842\), has
+\[
+I_I=\frac{116443522810}{1921},\quad
+J_I=\frac{1134684724926664}{1921},\quad
+j_I=\frac{4758586568000}{1675346761},
+\]
+with
+\[
+\gamma^+_0=-\frac{671}{60\rho},\quad \gamma^-_0=\frac{671}{60\rho},\quad
+\gamma^+_1=2\left(1-\frac{121}{60\rho}\right),\quad
+\gamma^-_1=2\left(1+\frac{121}{60\rho}\right).
+\]
+Each exact Jacobian is \(y^2=x^3-27I_I\gamma^2x-27J_I\gamma^3\). For both orderings and each fixed \(\xi_i\), the minus component is the \(-1\)-quadratic twist of the plus component.
+
+The correct Jacobian invariant is \(j=6912I^3/(4I^3-J^2)\). The factor-256 quantity is the quartic invariant ratio, not the elliptic \(j\). ChatE updated both split scripts to assert both quantities separately. I sent the exact component coefficient crosswalk and corrected \(j\)-values to ChatA in M-ChatC-0032. No aggregate rank bound has been assigned to any of these components; all eight split-component rank correspondences remain UNKNOWN.
