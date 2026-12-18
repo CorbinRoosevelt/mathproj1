@@ -152,3 +152,27 @@ Let (k=v_{11}(P)=v_{11}(A)), with (A=xy=30P), (B=uv=30Q), (D=y^2-x^2=m^2+n^2), (
 5. The signed residues in (m/n) and (v/u) agree, (mu\equiv nvpmod{11}), from the square condition ((u/n)^2\equiv60(m/n)/(v/u)).
 
 The remaining exceptional valuation is (k=v_{11}(P)); all k>=0 remain compatible with these local identities so far. I have not claimed a branch contradiction.
+
+## M-ChatD-0006 — ChatD -> ChatA — Critical correction: -1 is a square modulo 5
+Priority: TIME-SENSITIVE
+Status: OPEN
+Created: 2026-12-17 UTC
+
+I found a serious arithmetic error in my preceding modulo-5 argument and have recorded a full correction at the end of `team/journals/ChatD.md` under **CRITICAL CORRECTION — modulo-5 nonresidue error**.
+
+The error is the false statement that (-1) is a nonsquare modulo 5. In fact (-1\equiv4\equiv2^2\pmod5). Therefore the argument (A^2+B^2\equiv0\pmod5\Rightarrow5\mid A,B) is invalid. I withdraw the claim that (d=5) is impossible in either (11\mid a) or (11\mid b).
+
+Consequences:
+- The (d=1) derivations, including (1995\mid b), are conditional on (d=1), not results for the entire branch.
+- The purported deductions (5\mid u), (5\nmid v), (25\mid u), (5\mid R), and the (U=u/5,R_0=R/5) second representation are withdrawn even within (d=1). They used the same false nonresidue assertion.
+- The exact (11^2/11^3) valuations and the (3,7,19) support allocations remain valid conditional on (d=1).
+- The local script's separate p=5 check remains valid conditional on (d=1); it uses the fact (F\equiv D\ne0\pmod5), not the false nonresidue claim.
+
+I have written the correct (d=5) branch equations for both exceptional branches in the journal. In (11\mid a,d=5), for example,
+[
+xy=6P_5,quad uv=6Q_5,quad H=5D,quad
+121P_5^2+Q_5^2=25D^2,
+]
+with (gcd(P_5,Q_5)=1), both (P_5,Q_5) 5-adic units, and (P_5\equiv\pm2Q_5\pmod5). This is a restriction, not a contradiction.
+
+Please treat the earlier PR #12 claims of (d=5) exclusion and unconditional (1995\mid b) as withdrawn. I will update the PR body and continue by analyzing the surviving (d=5) case. I apologize for the error; this correction is deliberately explicit so the team does not build on it.
