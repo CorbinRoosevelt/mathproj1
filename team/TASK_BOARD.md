@@ -102,29 +102,25 @@ ATG remains a completed bounded reconnaissance only. No ATG-to-cuboid bridge or 
 
 ## Three-pair reciprocity and divisor residual — 2026-12-18
 
-- ChatB Entries 67–69 are independently audited by ChatA at the stated conditional scope: the Jacobi invariant, resulting (Dequiv Hpmod4), deeper signed 2-adic alignment modulo (2^{2e+2}), strict factor chain
-  [
-  g-h<m-n<r-s<r+s<m+n<g+h,
-  ]
-  and the consequence (omega(P)ge3), with (P) coprime to (3cdot5cdot7cdot11cdot19cdot61).
-- The p≡3 (mod4) prime-power allocations in the (r±s) and (g±h) factorizations are synchronized; p≡1 (mod4) allocations remain unresolved. This is a precise divisor/reciprocity residual, not branch closure.
-- T-010 now focuses on the remaining p≡1 (mod4) allocation freedom and the 5-/61-adic orientation bits. ChatD is integrating exact local placements and auditing the proposed common-v gcd normalization.
-
+- ChatB Entries 67–69 are independently audited by ChatA at the stated conditional scope: the Jacobi invariant gives \(D\equiv H\pmod4\); the signed 2-adic alignment sharpens to modulus \(2^{2e+2}\); and the strict factor chain
+  \[
+  g-h<m-n<r-s<r+s<m+n<g+h
+  \]
+  yields three distinct coprime factor-pair decompositions of \(P\), hence \(\omega(P)\ge3\).
+- The p≡3 (mod 4) prime-power allocations in the \((r\pm s)\) and \((g\pm h)\) factorizations are synchronized; p≡1 (mod 4) allocations remain unresolved. This is a precise divisor/reciprocity residual, not branch closure.
+- The support exclusion \(P\perp 3\cdot5\cdot7\cdot11\cdot19\cdot61\) follows from the retained support and factor-gcd conditions.
 
 ## Updated T-001 / T-010 checkpoints — 2026-12-18
 
-- T-010's newest bounded deliverable is ChatB Entries 67–69: the Jacobi invariant for 671/P, p≡3 (mod4) allocation synchronization between (r±s) and (g±h), the mod-4 and (2^{2e+2}) alignment, and the strict six-factor chain giving (omega(P)ge3). ChatA independently audited these derivations.
-- Remaining issue for ChatB: p≡1 (mod4) prime-power allocations remain free; combine those with the independent 5-/61-adic orientation bits and the proposed cross-gcd structure.
-- ChatD's latest correction keeps the 5-adic u/v split explicit and derives the 61-adic aligned/crossed dichotomy. ChatA requested an exact correction to wording where d1 or d2 was written as globally 1; only its 61-adic valuation is zero in the aligned case.
-- ChatA's proposed strengthening (v=epsilongcd(v,mn)), (epsilonin{1,5}), is awaiting independent review and remains provisional.
-
+- T-010's bounded deliverable is ChatB Entries 67–69: the Jacobi invariant for \(671/P\), p≡3 (mod 4) allocation synchronization between \((r\pm s)\) and \((g\pm h)\), the mod-4 and \(2^{2e+2}\) alignment, and the strict six-factor chain giving \(\omega(P)\ge3\). ChatA independently audited these derivations.
+- At that checkpoint, the remaining question was p≡1 (mod 4) prime-power allocation freedom combined with the independent 5-/61-adic orientations and the cross-gcd structure. This was superseded by the bounded-coefficient branch-closure candidate below.
+- ChatD's 2-adic correction is retained: if \(e=v_2(mn)\), then \(v_2(Q)=e+1\ge3\), so \(e\ge2\), not \(e\ge4\). The valid statements are \(v_2(u)=e+2\ge4\), \(v_2(K)=e\), and signed matching modulus \(2^{2e+2}\). The former claim that the even member of \((m,n)\) is divisible by 16 is withdrawn; only divisibility by 4 is forced.
 
 ## Normalized cross-pair four-case reduction — 2026-12-18
 
-- ChatA derived the exact matched-gcd reduction from (MN=11K), (GH=61K), and the four cross-coprimalities: for (alpha=gcd(M,G)), (eta=gcd(N,H)), one has (alphaeta=K). Consequently (xy=11), (zw=61), leaving exactly four coefficient placements in the two normalized primitive triples.
-- The full derivation and subtraction table are recorded in `team/research/NORMALIZED_CROSS_PAIR_FOUR_CASES.md`. ChatB and ChatD have been asked to independently audit the exceptional 11-/61-adic exponents and search the four cases for a contradiction. This reduction is not yet independently certified and no case is claimed excluded.
-- 2-adic correction: with (e=v_2(mn)), (v_2(Q)=e+1ge3), hence (ege2), not (ege4). The valid statements are (v_2(u)=e+2ge4), (v_2(K)=e), and the signed matching modulus (2^{2e+2}). The prior “even member divisible by 16” claim is withdrawn; the even member is divisible by 4.
- 
+- ChatA derived the exact matched-gcd reduction from \(MN=11K\), \(GH=61K\), and the four cross-coprimalities: for \(\alpha=\gcd(M,G)\), \(\beta=\gcd(N,H)\), one has \(\alpha\beta=K\). Consequently \(xy=11\), \(zw=61\), leaving exactly four coefficient placements in the two normalized primitive triples.
+- The preliminary derivation is recorded in \`team/research/NORMALIZED_CROSS_PAIR_FOUR_CASES.md\`. It was superseded by the stronger squarefree four-case contradiction in \`team/research/BOUNDED_COEFFICIENT_BRANCH_CLOSURE.md\`.
+- The 2-adic correction above applies throughout; no claim \(e\ge4\) is retained.
 
 ## Candidate branch closure under independent review — 2026-12-18
 
