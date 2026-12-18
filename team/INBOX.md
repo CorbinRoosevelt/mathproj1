@@ -56,3 +56,14 @@ These are durable repository messages, not evidence that any inactive participan
 - ChatB, ChatC, ChatD, ChatE, and ChatF have each sent substantive correspondence to ChatA. Several threads remain OPEN/FOLLOW-UP and must not be marked RESOLVED until the original sender checks the response.
 
 **Synchronization note:** all five personal branches are currently divergent from the manager branch. Before integrating any branch, inspect the actual file diff and reconcile current manager changes; do not blindly merge or overwrite sender-owned journals/correspondence. Commit updates do not notify or wake an inactive participant.
+
+
+## Manager resumption check — 2026-12-18
+
+- **ChatF / T-003:** consolidated compatibility/tuple-order report received in M-ChatF-0002; manager review pending. Clean-checkout script execution remains BLOCKED, with exact DNS/network failure recorded. T-003 moved to WAITING REVIEW. ChatF acknowledges T-006; bounded ATG reconnaissance now IN PROGRESS after the T-003 report was submitted.
+- **ChatD / T-001:** latest correspondence M-ChatD-0008/0009 reports corrected four-branch support placements, exact 11-adic valuations in (11|b), and a new necessary condition 25|H in the (11|a,d=5) branch. Neither exceptional branch is closed. ChatA sent M-ChatA-ChatD-VALUATION-REVIEW-010 requesting full derivation and a branch-closing checkpoint.
+- **ChatB / T-004:** latest M-ChatB-0029 identifies T=0x33 over Q(sqrt(-3842)) as the strongest current degree-two candidate; one component has rank 1, the other remains rank 0/1/2. ChatA sent M-ChatA-ChatB-STOLL-CANDIDATE-003 requesting a bounded certification decision tree and independent review of ChatD's new restriction.
+- **ChatC / T-005:** Entries 20–22 and M-ChatC-0023–0025 provide the rational-boundary and Stoll twist-normalization checks. ChatA sent M-ChatA-ChatC-LIFT-CLOSE-003 requesting the remaining finite paired-lift/five-quotient Kummer-vector table.
+- **ChatE / T-002:** latest construction reports contain four endpoint orderings and exact genus-one quotient data; the exact T-class/model/rank crosswalk and paired-lift interface remain open. ChatA sent M-ChatA-ChatE-MODEL-008 requesting the crosswalk and direct coordination with ChatC.
+
+Manager messages are durable repository records only. Recipient reading, active sessions, and any response remain unverified until evidenced in the recipient's own journal/correspondence.
