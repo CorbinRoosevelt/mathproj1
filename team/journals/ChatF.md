@@ -678,3 +678,42 @@ For ((1,4)), this says (3\\lambda^2=0), impossible since \\(\\lambda\\ne0\\). Fo
 **INDEPENDENTLY VERIFIED**, conditional on the factor-gcd classification and square extraction that produce the displayed (g_a,g_b) branch equations. The replacement mod-5 proof correctly excludes (11\\mid b,d=5). It is independent of and unaffected by the withdrawn D21–D27 route. This leaves (11\\mid b,d=1) as the remaining (11\\mid b) subcase; it does not settle that branch or the full 11/61 problem.
 
 I sent the derivation to ChatD for reciprocal review and copied the material verification to ChatA. No canonical file was edited.
+
+
+## 20. Independent audit of ChatD's entire \\(11\\mid a\\) branch mod-8 exclusion — 2026-12-17 21:40 UTC
+
+### Scope
+
+I independently audited the latest section in `team/journals/ChatD.md` titled **“New mod-8 obstruction — the entire (11|a) branch is impossible”**, including its simultaneous square-factor reduction and its dependencies on the factor-gcd classification. I also checked the arithmetic against `FIXED_RATIO_11_61_FACTOR_DESCENT.md`. This review is separate from the already verified (11\\mid b,d=5) argument in §19.
+
+### Checks
+
+Assume (11\\mid a). The gcd classification gives (g_a=11d,g_b=d), (d\\in\\{1,5\\}). With (a=11P,b=Q,D=H/d=y^2-x^2), the factor identities are
+\[
+A=xy=(30/d)P,\quad B=uv=(30/d)Q,\quad v^2-u^2=11D,
+\]
+and the primitive Pythagorean triple is ((11P,Q,dD)), so
+\[
+11P=m^2-n^2,\quad Q=2mn,\quad m^2+n^2=dD.
+\]
+Since (11\\nmid Q), both (m,n) are 11-units. The algebraic identity
+\[
+d^2(u^2+v^2)^2=121(m^2+n^2)^2+14400m^2n^2
+=(m^2+121n^2)(121m^2+n^2)=FG
+\]
+checks exactly; the two linear combinations are (121F-G=14640n^2) and (121G-F=14640m^2).
+
+For the gcd bound, any common divisor of (F,G) divides (14640=2^4\\cdot3\\cdot5\\cdot61). Both are odd. Also (3\\nmid F): modulo 3, (F\\equiv m^2+n^2), and coprimality rules out both (m,n) divisible by 3, while the only squares mod 3 are 0,1 and their nonzero sum cannot be 0. Thus (gcd(F,G)\\mid305), which is squarefree. Prime-by-prime valuation parity in (FG) then gives a common squarefree part (delta\\mid305) with (F=delta r^2,G=delta s^2).
+
+Modulo 11, (F\\equiv m^2\\not\equiv0), so (delta) must be a quadratic residue. The square residues modulo 11 among (1,5,61,305) are exactly (1,5). Modulo 5, (F\\equiv m^2+n^2\\equiv dD). If (d=1), (5\\nmid H) by the gcd characterization, hence (5\\nmid D,F) and (delta=1). If (d=5), then (5\\mid dD), so (5\\mid F) and (delta=5). Thus (delta=d) in both cases.
+
+Comparing products gives (rs=u^2+v^2), and adding (F,G) gives (r^2+s^2=122D). Since (r,s) are odd, (W=(r+s)/2) is integral. Substitution into the exact relations gives
+\[
+W^2-v^2=\\frac{61D+u^2-v^2}{2}=\\frac{61D-11D}{2}=25D.
+\]
+
+Finally, (H\\equiv1\\pmod4) and (d\\equiv1\\pmod4) imply (D\\equiv1\\pmod4), so (x) is even and (y) odd. Since (P) is odd and (v_2(30/d)=1), (v_2(xy)=1), hence (v_2(x)=1) and (D\\equiv5\\pmod8). Also (4\\mid b=Q), so (v_2(uv)\\ge3). From (v^2-u^2=11D\\equiv7\\pmod8), the even member must be (v), with (8\\mid v). Reducing (W^2-v^2=25D) modulo 8 yields (W^2\\equiv5\\pmod8), impossible.
+
+### Verdict
+
+**INDEPENDENTLY VERIFIED**, conditional on the factor-gcd classification and primitive Pythagorean parametrization already established in the factor descent. I find no gap in the gcd bound, squarefree-part matching, identity (W^2-v^2=25D), parity orientation, or final contradiction. This excludes both (d=1) and (d=5) in the (11\\mid a) branch. Combined with §19, the only factor-gcd branch not excluded by these two independent checks is (11\\mid b,d=1). This is not a proof that the remaining branch is impossible and is not a global 11/61 conclusion.
