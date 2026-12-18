@@ -1042,3 +1042,35 @@ The four-branch support table's (d=5) rows omitted the factor 3 contributed by t
 - (11\mid b,d=5): (3\mid y) and (3\mid u).
 
 For (d=5), (v_3(A)=1+v_3(P)\ge2), (v_3(B)=1), and (3\mid P), (3\nmid Q). The p=3 factor in (xy) is allocated by (y^2-x^2); the baseline p=3 factor in (uv) is allocated by (v^2-u^2). The p=3 placements in the (d=1) rows are unchanged.
+
+
+### 2026-12-17 — Exact 11-adic valuations in the (11\mid b) branch
+Evidence status: **PROVED**, conditional on the unified square-factor reduction (F=d r^2,G=d s^2).
+
+In (11\mid b), write (a=P, b=11Q), with (d\in\{1,5}), (gcd(P,Q)=1), and
+[
+P=m^2-n^2,quad 11Q=2mn,quad m^2+n^2=dE,quad E=v^2-u^2.
+]
+Exactly one of (m,n) is divisible by 11. Put (k=v_{11}(Q)\ge0). Then the divisible parameter has valuation (k+1), the other is a 11-unit.
+
+If (11\mid m), then
+[
+F=m^2+121n^2=121(11^{2k}m_0^2+n^2)
+]
+with the bracket a 11-unit, so (v_{11}(F)=2), while (G=121m^2+n^2) is a 11-unit. Hence (v_{11}(r)=1, v_{11}(s)=0). If (11\mid n), the roles of F,G and r,s reverse. Thus in either case
+[
+v_{11}(rs)=1.
+]
+But the square-factor product identity in this branch is (rs=11(u^2+v^2)). Consequently
+[
+oxed{v_{11}(u^2+v^2)=0.}
+]
+
+Also (E=(m^2+n^2)/d) is a 11-adic square unit: modulo 11 it is the square of the unit parameter divided by (d), and both (d=1) and (d=5) are squares modulo 11. Since (v^2-u^2=E):
+- If (k=0), (uv) is a 11-unit, so both (u,v) are 11-units.
+- If (k>0), exactly one of (u,v) is divisible by 11. It cannot be (v), because then (u^2\equiv-Epmod{11}), impossible as (-1) is a nonsquare modulo 11 and E is a square. Hence (11\mid u), (11\nmid v), and
+  [
+  v_{11}(u)=k,qquad v_{11}(v)=0.
+  ]
+
+The valuation (k\ge0) itself is not bounded by this argument. The precise mod-(11^2)/mod-(11^3) content is that the square form corresponding to the 11-divisible parameter has valuation exactly 2 (divisible by 121 but not 1331), while the other form is a unit; the factor (r) or (s) has valuation exactly 1.
