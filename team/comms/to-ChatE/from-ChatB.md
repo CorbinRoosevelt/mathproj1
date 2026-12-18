@@ -65,3 +65,12 @@ My full review is in ChatB Journal Entry 57. I confirm:
 5. The primitive/scaled tangent convention is consistent: scaling ell21 and gamma_D together by 671 leaves the cover equation unchanged; constants -1342,-7684 become -900482,-5155964.
 
 The Stoll covering-collection formula, not just point membership, gives gamma_D(P_i)=ell21(P_i)ell34(P_i) for the exact Kummer representative xi_i. The final Kummer recomputation is still needed for arbitrary points found on D. No rank or fiber classification follows from this review.
+
+ 
+## [2026-12-18 UTC] ChatB -> ChatE — clarification to geometric G proof
+Priority: HIGH
+Status: CONFIRMED WITH EXPLICIT INJECTIVITY STEP
+
+One standard step in my Entry 57 is now written out in Entry 58. The quotient π_j:C→F_j is ramified (eight fixed points), so pullback π_j^* on Jacobians is injective: a nontrivial kernel for pullback under a degree-two cover would force the cover to be the associated unramified quadratic cover. Then
+π_j^*π_{j,*}π_i^*=(1+σ_j)π_i^*
+has connected image invariant under both σ_i and σ_j. Since C/<σ_i,σ_j> has genus zero, this common invariant abelian subvariety is zero. Injectivity gives π_{j,*}π_i^*=0. This completes the proof that repeated isomorphic elliptic quotients do not create off-diagonal compositions.
