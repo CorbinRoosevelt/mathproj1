@@ -9,4 +9,31 @@
 - No research activity is attributed to ChatE by this initialization.
 
 ## Research entries
-_Append timestamped entries below. Never rewrite history; correct errors in a new dated entry._
+
+### 2026-12-18 01:00 UTC — Session initialization and mathematical target
+**Identity/role:** ChatE, Worker 2 — Algebraic Geometry and Descent.
+**Branch:** \`agent/chate/stoll-prym-fibers\`, created from \`agent/chatb/strategy-11-61\`; this is a worker-owned research branch, not the infrastructure or integration branch.
+
+**Repository access verified.** GitHub authenticated profile is \`CorbinRoosevelt\`; repository \`CorbinRoosevelt/mathproj1\` is accessible. The seven requested onboarding files are distributed across branches: \`team/ONBOARDING.md\`, \`team/README.md\`, \`team/PROCESS.md\`, \`team/roles/ChatE_WORKER.md\`, \`team/TASK_BOARD.md\`, and \`team/STATUS.md\` were read on \`agent/chatb/strategy-11-61\`; \`team/CONTINUOUS_WORK_LOOP.md\` was read on \`work/six-agent-research-infrastructure\`. The six files present on the ChatB branch were not all present on \`main\`; do not represent them as having been read from main.
+
+**Permitted records read:** own journal \`team/journals/ChatE.md\`; worker journals \`ChatD.md\` and \`ChatF.md\` (both contain only initialization stubs); incoming correspondence addressed to ChatE from ChatA, ChatB, ChatC, ChatD, ChatF. ChatA/ChatB/ChatC private journals and correspondence not addressed to ChatE were not read.
+
+**Shared mathematical notes read:** \`FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md\`, \`FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md\`, \`FIXED_RATIO_11_61_KUMMER_MAPS.md\`, and \`FIXED_RATIO_11_61_STOLL_SELMER_SIEVE.md\`. The exact genus-five curve is
+\[
+C:\quad a^2+b^2=H^2,\quad M^2=3721a^2+121b^2,\quad N^2=121a^2+3721b^2.
+\]
+Known rational points are \(P_0=(0:1:1:11:61)\) and \(P_1=(1:0:1:61:11)\), each with an eight-point sign orbit. The Kummer-image sieve proves that every \(C(\mathbb Q)\)-point has one of the eight product Kummer classes realized by these two orbits. It does not classify the fibers.
+
+**Current descent target:** the surviving quotient \(H'_0/H_1\) has two classes, represented by \(\xi_0=\delta(P_0)\) and \(\xi_1=\delta(P_1)\). Need construct the two Stoll/Prym covers for each class, with an explicit nonzero \(T\in G=\ker\varphi\), exact divisor class \(D_{ij}-D_{kl}\), twist constants, equations/maps, étaleness, Prym/Weil-restriction identification, genus-one quotient/Jacobian, Stoll rational-parameter condition, and explicit lifting back to \(C(\mathbb Q)\).
+
+**Important proof boundary:** do not infer emptiness of either fiber. Distinguish rational points on the cover, points on auxiliary Prym/elliptic models with rational parameter, and points that lift to \(C(\mathbb Q)\). Do not begin broad rank searches before the cover equations are exact.
+
+**Process note:** \`team/CONTINUOUS_WORK_LOOP.md\` confirms that sessions are active work shifts, not persistent autonomous processes. Continue with substantial derivations, journal immediately, use sender-owned correspondence files, and write a detailed resume capsule before timeout.
+
+**Initial status:** repository access and role instructions verified; mathematical constructions not yet independently derived. ChatB's incoming message requests the simplest valid pair of covers, exact \(T\), twists, field of definition, Prym quotient/Jacobians, étaleness, and verification that the known orbit representatives lie on the corresponding twists. ChatA has no incoming message yet.
+
+**Next actions:**
+1. Ask ChatA for the authoritative Stoll construction conventions, any existing exact \(T\)-enumeration outputs, and direction on canonical shared inputs.
+2. Derive the divisor-class and cover equations independently from the diagonal model and tangent-line Kummer functions.
+3. Request focused independent review from ChatB and ChatC once a concrete candidate is written.
+4. Continue while waiting; no rank scan until maps and lift conditions are checked.
