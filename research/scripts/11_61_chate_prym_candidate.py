@@ -595,6 +595,105 @@ assert kmul(K(0,-1),I)==K(1)
 # H=0 and N=0 force 3600*b^2=0 and then a=b=0.
 assert 3721-121==3600 and 121-121==0
 
+# Exact K-square test for the two quartic-field endpoint orderings.
+def rational_sqrt_K(z):
+    if z < 0:
+        return None
+    n,d=isqrt(z.numerator),isqrt(z.denominator)
+    return F(n,d) if n*n==z.numerator and d*d==z.denominator else None
+
+def qr_add_K(x,y):
+    return (x[0]+y[0],x[1]+y[1])
+
+def qr_neg_K(x):
+    return (-x[0],-x[1])
+
+def qr_sub_K(x,y):
+    return qr_add_K(x,qr_neg_K(y))
+
+def qr_mul_K(x,y):
+    return (x[0]*y[0]+R2*x[1]*y[1],x[0]*y[1]+x[1]*y[0])
+
+def qr_sqrt_K(z):
+    A,B=z
+    d=rational_sqrt_K(A*A-R2*B*B)
+    if d is None:
+        return None
+    for e in (d,-d):
+        u2=(A+e)/2
+        v2=(A-e)/(2*R2)
+        u=rational_sqrt_K(u2)
+        v=rational_sqrt_K(v2)
+        if u is None or v is None:
+            continue
+        if B!=0 and 2*u*v!=B:
+            v=-v
+        if u*u+R2*v*v==A and 2*u*v==B:
+            return (u,v)
+    return None
+
+def square_in_K(z):
+    A=(z[0],z[2])
+    B=(z[1],z[3])
+    S=qr_sqrt_K(qr_add_K(qr_mul_K(A,A),qr_mul_K(B,B)))
+    if S is None:
+        return False
+    for ss in (S,qr_neg_K(S)):
+        u2=qr_scale_K(F(1,2),qr_add_K(A,ss))
+        v2=qr_scale_K(F(1,2),qr_sub_K(ss,A))
+        if qr_sqrt_K(u2) is not None and qr_sqrt_K(v2) is not None:
+            return True
+    return False
+
+def qr_scale_K(c,x):
+    return (F(c)*x[0],F(c)*x[1])
+
+def poly_eval_K(poly,x):
+    out=ZERO
+    for coeff in reversed(poly):
+        out=kadd(kmul(out,K(x)),coeff)
+    return out
+
+# Quartic-field A exceptional parameters: x=0 (t=0,infinity), x=infinity (t=+/-1).
+A_x0_xi0_t0=kmul(quartic[0],gamma0_inv)
+A_x0_xi0_tinf=kmul(quartic[4],gamma0_inv)
+assert A_x0_xi0_t0==K(-121) and A_x0_xi0_tinf==K(121)
+A_x0_xi1_t0=kmul(quartic[0],gamma1_inv)
+A_x0_xi1_tinf=kmul(quartic[4],gamma1_inv)
+assert not square_in_K(A_x0_xi1_t0) and not square_in_K(A_x0_xi1_tinf)
+A_xinf_xi0_t1=kmul(poly_eval_K(quartic,1),gamma0_inv)
+A_xinf_xi0_tm1=kmul(poly_eval_K(quartic,-1),gamma0_inv)
+assert A_xinf_xi0_t1==K(0,2684,F(-14640,11),0)
+assert A_xinf_xi0_tm1==K(0,-2684,F(-14640,11),0)
+assert not square_in_K(A_xinf_xi0_t1) and not square_in_K(A_xinf_xi0_tm1)
+A_xinf_xi1_t1=kmul(poly_eval_K(quartic,1),gamma1_inv)
+A_xinf_xi1_tm1=kmul(poly_eval_K(quartic,-1),gamma1_inv)
+wA_xinf_xi1_tm1=K(0,F(242,61),F(120,61),0)
+assert A_xinf_xi1_t1==K(122**2)
+assert A_xinf_xi1_tm1==kmul(wA_xinf_xi1_tm1,wA_xinf_xi1_tm1)
+
+# Quartic-field C exceptional parameters: x=0 (t=0,infinity), x=infinity (t=+/-1).
+C_x0_xi0_t0=kmul(fC[0],gamma0C_inv)
+C_x0_xi0_tinf=kmul(fC[4],gamma0C_inv)
+assert C_x0_xi0_t0==K(3721) and C_x0_xi0_tinf==K(-3721)
+C_x0_xi1_t0=kmul(fC[0],gamma1C_inv)
+C_x0_xi1_tinf=kmul(fC[4],gamma1C_inv)
+assert not square_in_K(C_x0_xi1_t0) and not square_in_K(C_x0_xi1_tinf)
+C_xinf_xi0_t1=kmul(poly_eval_K(fC,1),gamma0C_inv)
+C_xinf_xi0_tm1=kmul(poly_eval_K(fC,-1),gamma0C_inv)
+assert C_xinf_xi0_t1==K(0,2684,0,F(-2640,61))
+assert C_xinf_xi0_tm1==K(0,-2684,0,F(-2640,61))
+assert not square_in_K(C_xinf_xi0_t1) and not square_in_K(C_xinf_xi0_tm1)
+C_xinf_xi1_t1=kmul(poly_eval_K(fC,1),gamma1C_inv)
+assert C_xinf_xi1_t1==K(484)
+assert kmul(poly_eval_K(fC,-1),gamma1C_inv)==kmul(wF1s_C,wF1s_C)
+
+# The x=3/4 retained conics require sqrt(97) in A and sqrt(1417) in C;
+# neither lies in K=Q(i,sqrt(3842)).
+for d0 in (F(97),F(-97),F(97,R2),F(-97,R2),
+           F(1417),F(-1417),F(1417,R2),F(-1417,R2)):
+    assert not rational_sqrt_K(d0)
+
 print("conics, rational tangent points, and tangent forms: PASS")
 print("twist constants at P0/P1: -1342, -7684: PASS")
 print("dense-open tangent square-function identities: PASS")
@@ -618,4 +717,5 @@ print("fourth endpoint ordering C quartic invariants and twists: PASS")
 print("fourth endpoint ordering C quartic-to-Weierstrass maps: PASS")
 print("fourth endpoint ordering C P0*/P1* boundary limits: PASS")
 print("fourth endpoint ordering C V4 deck invariance: PASS")
+print("quartic A/C exceptional K-rational quotient points: PASS")
 print("both xi normalization boundary squareclasses: PASS")
