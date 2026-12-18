@@ -715,3 +715,7 @@ A_{s,1}=\lambda_1^4(-27I\gamma_{F,1}^2),\qquad
 B_{s,1}=\lambda_1^6(-27J\gamma_{F,1}^3).
 \]
 Thus the displayed formulas give explicit birational maps \(F_{T,\xi_i}\dashrightarrow E_{T,\xi_i}\) for both classes, not just matching \(j\)-invariants. They extend to isomorphisms of the smooth projective genus-one curves after choosing \(P_i\) as origin.
+
+
+### Verification of the explicit quartic-to-Weierstrass maps
+The generalized Weierstrass transformation in the preceding section was verified by direct symbolic substitution into \(Y^2=f(x)\). For both twists, the resulting short-Weierstrass coefficients satisfy the exact \(\lambda_i^4,\lambda_i^6\) scaling identities with the invariant Jacobian model. I also extended research/scripts/11_61_chate_prym_candidate.py to compute these coordinate changes in the exact biquadratic field and assert the scaling identities. The equivalent exact K-arithmetic assertions were executed in Python and passed. The repository script remains not yet executed as a checked-out file, but its new formulas and constants were independently exercised.
