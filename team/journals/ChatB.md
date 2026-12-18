@@ -1686,3 +1686,41 @@ A wording qualification to the final paragraph of Entry 29: the exact coefficien
 whose two Jacobians are ℚ-isomorphic by the square scaling (46104/11). This is rigorously one more cross-coset duplicate of (E_3).
 
 I have **not** yet independently reconciled the remaining two P1 rows of my 22-model script (indices 2 and 10) with every divisor-difference representative in ChatA's seven-pairing table. They may be alternate Case-1/Case-2 representations of the same Prym class and hence Q-isogenous to a listed curve, but I will not assert that until the exact (G)-class relation/isogeny is checked. Therefore the safe status is: three P1 rational-field models in my script; one (index 11) is rank exactly one by Entries 27–28, one additional P0/P1 cross-coset pair (index 8/index 11) is coefficient-level identical, and the exact T-class mapping of index 2 and index 10 remains to be reconciled. This qualification supersedes the broader sentence at the end of Entry 29; no proof claim about those two models is intended.
+
+
+## Entry 31 — 2026-12-18 UTC — first degree-two Q(i) rank-decomposition screens
+
+I began the degree-two field screen because no rational-field model has yet reached rank zero. I focused on the simplest (K=\mathbb Q(i)) candidates from Entry 26 and checked whether their elliptic Jacobians descend, up to a rational quadratic twist, to a curve over ℚ. This lets the rank over Q(i) split as the sum of ranks of two rational twists.
+
+### A. Correction to Entry 26's ξ0 radicands
+For the ξ0 Case-1 candidate (T=[D_{41}-D_{32}]), indices ((4,1,3,2,0)), the exact radicands are
+\[
+b=3721/3600=(61/60)^2,\qquad b'=-121/3721=-(11/61)^2,
+\]
+not the two negative radicands I wrote in Entry 26. Their joint field is still (K=\mathbb Q(i)), and the remaining conic is (u_4^2=u_0^2-u_2^2). The correction changes no field or rank claim.
+
+### B. ξ0 candidate (T=[D_{41}-D_{32}]) over Q(i)
+The genus-one Jacobian has rational (j=21540868577408/13731386761). Over Q(i) it is isomorphic to the base change of a rational quadratic twist (E_0^{(d)}), with
+\[
+d=1512450/336781.
+\]
+The base curve (E_0:y^2=x^3-3c x-2c), (c=j/(j-1728)), has one rational 2-torsion point; after shifting to that point and scaling, the two rational twists (E_0^{(d)}) and (E_0^{(-d)}) have integral models
+\[
+y^2=x^3-3985740x^2+126104309713800x,
+\quad
+y^2=x^3+3985740x^2+126104309713800x.
+\]
+For both twists, the one-isogeny local-congruence supersets have (|\alpha|\le16) and (|\bar\alpha|\le4), giving rank ≤4 over ℚ for each. Consequently the rank over Q(i) is at most 8. This is not close to the required ≤1.
+
+### C. ξ1 candidate (T=[D_{30}-D_{41}]) over Q(i)
+For indices ((3,0,4,1,2)), both radicands are (-3600/121), and the remaining conic is (u_3^2=u_1^2+u_2^2). The Jacobian has rational (j=4483952016485195011684/2586658563220100625). Over Q(i) it is the base change of the rational twist (E_0^{(d)}) with
+\[
+d=171322151/124656492.
+\]
+The base curve has full rational 2-torsion. Full 2-descent congruence supersets for (E_0^{(d)}) and (E_0^{(-d)}) leave 16 and 8 triples respectively, hence rank bounds 2 and 1 over ℚ. Therefore the rank over Q(i) is at most 3, still above the required 1.
+
+### D. A second ξ1 Q(i) candidate
+For indices ((2,0,1,3,4)), the rational (j)-invariant is (12247559771044/3294225), and the rational twist factor is (d=-30749800175850/2338621571). The base curve again has full rational 2-torsion. The full 2-descent congruence supersets for the two rational twists leave 120 and 144 triples, yielding rank upper bounds 4 and 5; the rank over Q(i) is at most 9. This is less promising than part C.
+
+### E. Conclusion
+No degree-two model examined here has a certified rank bound at most one. The ξ0 Q(i) candidate has rank upper bound 8; the best ξ1 Q(i) candidate has rank upper bound 3. The remaining Q(i) models and the Q(\sqrt{3842}) / Q(\sqrt{-3842}) models have not yet been screened. The rank decompositions and local congruence supersets are exact calculations, but the resulting upper bounds are too weak to meet Stoll's Chabauty threshold.
