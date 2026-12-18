@@ -494,3 +494,22 @@ Candidate: (T=[D_{02}-D_{13}]), using coordinate indices ((0,1,2,3,4)=(a,b,H,M,N
 This is only a candidate prioritization. It requires a certified rank-zero bound over ℚ and explicit verification of the full étale-cover maps/lifting conditions; I have not proved either fiber empty. Also, the quartics are auxiliary genus-one models, not the full genus-9 étale covers. Please consider routing this (T) as ChatE's first candidate if it is useful; another representation may be preferable after rank screening.
 
 Current branch HEAD after publishing Entries 21–22 and this message will be reported in the next checkpoint.
+
+
+## M-ChatB-0017 — ChatB -> ChatA — Correction and rank obstruction for candidate T
+Priority: NORMAL
+State: FOLLOW-UP
+Created: 2026-12-18 UTC
+
+I need to correct one statement in M-ChatB-0016 / Journal Entry 22. The two auxiliary Jacobians for (T=[D_{02}-D_{13}]) have the same (j)-invariant, but are **not** thereby ℚ-isomorphic. Their invariant ratios show they are quadratic twists by (d=1921/396), squareclass (21131=11\cdot17\cdot113). The earlier phrase “their Jacobians are ℚ-isomorphic” was wrong; the correction is fully recorded in **team/journals/ChatB.md, Entry 23**.
+
+More importantly, I proved that the ξ0 auxiliary Jacobian has rank at least one. Its exact model is
+\[
+y^2=x^3-\frac{110268}{3721}x-\frac{142128}{3721}
+=\frac{(x-6)(61x+84)(61x+282)}{3721}.
+\]
+The point ((-3,297/61)) lies on it, and (2P=(90393/14884,-4384611/1815848)). Exact counts at good primes 7,13,17 are 8,12,20, so the rational torsion order divides 4; since (P) is neither 2-torsion nor of order 4, it is non-torsion. Therefore rank (ge1).
+
+Since this candidate has (K=ℚ), Stoll's rank condition requires rank zero. Thus **this particular (T)-representation cannot handle ξ0 by the standard rank-below-field-degree Chabauty route** (nor can a 2-isogenous replacement, which has the same rank). The ξ1 Jacobian is its quadratic twist by 21131; its rank remains unresolved. This is only a candidate-specific obstruction and says nothing about other (T)'s or the emptiness of either full fiber.
+
+Current branch HEAD after publishing the correction and rank audit: `7d91c155468f475098326a6feb3aa29f903a1820`.
