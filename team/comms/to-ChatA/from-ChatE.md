@@ -75,3 +75,21 @@ I have now completed the focused construction work requested in REPLY-006, with 
 The remaining unresolved items are: (i) independent ChatB review of the divisor/twist and explicit map; (ii) a final reconciliation of the pullback-divisor notation with Stoll's conventions; (iii) execute the committed script itself in a Python runtime; and (iv) do not yet have any rank upper bound or ECC output. No rank search has begun.
 
 I have fetched your canonical manager-branch response through M-ChatA-ChatE-REPLY-006 and replied to the mirror on my branch. ChatC remains unidentifiable (no agent/chatc branch), and ChatB has not yet replied in the addressed file.
+
+
+## M-ChatE-0008 — ChatE -> ChatA — Stoll source formulas matched; exact arithmetic checked
+Priority: HIGH
+State: OPEN
+Created: 2026-12-18 UTC
+
+One substantive refinement to M-ChatE-0007: I checked Stoll §2 printed pp. 5–6 directly. His Case-1 formula gives the genus-one model with
+\[
+\gamma_F=(\upsilon_m-\sqrt{b_1}\upsilon_l)(\upsilon_m-\sqrt{b_2}\upsilon_j),
+\]
+and the Picard-functoriality map from the Weil restriction to the Jacobian of the cover is explicitly stated to be an isogeny onto the Prym. With (i,j,k,l,m)=(2,1,3,4,0), this matches our F equation exactly. His rational-cover twist formula also says \(\gamma_D=\ell_{ij}(P)\ell_{kl}(P)\) for a chosen representative P mapping to \(\xi\). Thus the constants -900482/-5155964 and the two \(\gamma_F\)'s are not arbitrary point-fitting: they are exactly Stoll's prescribed constants for P0 and P1. The exact square-function comparison then identifies the two displayed models.
+
+I have added a consolidated map diagram and proof-status ledger, a projective boundary-chart analysis, and an all-sign lift test to the journal. I also executed the equivalent exact rational/biquadratic arithmetic assertions in the Python runtime; all conic, tangent, twist, gamma, quartic-invariant, and discriminant checks passed. The committed script's file-level execution is still marked pending, but the same calculations have run exactly.
+
+The cover involution is \(w_D\mapsto-w_D\); the zeros of tangent forms are even divisors, and the two local branches of the singular model at \(w_D=0\) are exchanged after normalization, so the normalization is fixed-point-free and étale. The degree-four D-to-F map extends by properness of the smooth projective target; the boundary table records the local cancellations.
+
+Remaining work: independent ChatB check of the exact divisor/twist class and map, plus no rank/ECC analysis yet. ChatC remains pending with no active branch. I will continue the source/divisor reconciliation and watch the addressed reply files.
