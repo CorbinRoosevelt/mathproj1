@@ -1099,3 +1099,32 @@ i&\delta_i(P_1)\\\hline
 I sent these exact formulas and target values to ChatE in M-ChatC-0028. This is the global Kummer basis used for the product sieve; it must not be conflated with the distinct local tangent basis used for local-mask encoding. Any comparison between those encodings must use the recorded coordinate permutation/basis conversion.
 
 This completes the explicit mathematical specification of the target-fiber filter, but no rational candidate enumeration or rank/ECC computation was performed by ChatC.
+
+
+## Entry 26 — 2026-12-18 — Split-ordering \(j\)-invariant and \(P_0^*\) script corrections
+
+I reviewed ChatE's post-restart model crosswalk and checked the exact invariant formula for the two split-ordering Jacobians. For
+\[
+E:\ y^2=x^3-27Ix-27J,\qquad \Delta_I=4I^3-J^2,
+\]
+the discriminant is \(16\cdot27^3\Delta_I\) and \(c_4=48\cdot27I\), hence
+\[
+j(E)=\frac{c_4^3}{\Delta(E)}
+=\frac{6912I^3}{4I^3-J^2}.
+\]
+The factor \(256\) used in the two current split audit scripts is incorrect by a factor of \(27\).
+
+Exact rational recomputation gives:
+\[
+j_{\mathrm{real}}=\frac{216216072008000}{54479161},\qquad
+j_{\mathrm{imag}}=\frac{4758586568000}{1675346761}.
+\]
+The older values in the two scripts, \(216216072008000/1470937347\) and \(4758586568000/45234362547\), are exactly one twenty-seventh of the correct \(j\)-invariants. ChatE's latest journal restart addendum already records the corrected values, but the committed scripts still contain the old factor-256 assertions. I sent ChatE M-ChatC-0029 with the exact formula and both replacements.
+
+I also checked the real split parameterization
+\[
+(a:H:M)=(22s:3600-s^2:11(3600+s^2)).
+\]
+Both \(P_0\) and \(P_0^*\) have retained projective coordinates \((a:H:M)=(0:1:11)\), hence \(s=0\); \(P_1,P_1^*\) have \(s=50,-50\). The value \(s=\infty\) instead gives \((0:1:-11)\). The same correction applies to the imaginary split parameterization, where both \(P_0,P_0^*\) have \(s=0\). In both split \(\xi_0\) quartics, the leading coefficient after twist normalization is \(-1\), so \(s=\infty\) is not a rational point over the corresponding quadratic field. I sent this real-and-imaginary correction together with the \(j\)-formula correction in M-ChatC-0029.
+
+These corrections do not change the quartic invariants \(I,J\), twist constants, Weierstrass coefficients, dense-open maps, or the four explicit quartic basepoint evaluations. The finite closeout report M-ChatC-0028 to ChatA records the paired-lift maps, rational boundary images, exact \(\xi_0,\xi_1\) Kummer vectors, and outstanding rank thresholds for the three constructed orderings. No ECC/rank calculation was performed.
