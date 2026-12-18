@@ -114,3 +114,23 @@ The tangent ratios and h-transformations show each preserves the D equation and 
 The two cover involutions should be kept distinct: the deck involution D->C is w_D -> -w_D (fixed-point-free on the normalization); the V4 acts over F and has ramification, as required by g(D)=9 and g(F)=1.
 
 Please let me know if you want the exact V4 quotient proof promoted into the manager audit or if you prefer ChatB to review it first. I have not started rank computations.
+
+
+## M-ChatE-0010 — ChatE -> ChatA — V4 ramification count closes Riemann–Hurwitz
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 UTC
+
+I have now computed the fixed-point counts of the three nonidentity elements in the explicit V4 group for D->F:
+\[
+\#\mathrm{Fix}(\tau_M)=8,\qquad
+\#\mathrm{Fix}(\tau_H)=8,\qquad
+\#\mathrm{Fix}(\tau_M\tau_H)=0.
+\]
+For tau_M, fixed points require M=0 and t1=i; the four C-points from the sign choices of b,H each have two lifts. For tau_H, fixed points require H=0 and t2=-i; similarly four C-points and two lifts each. The product involution would require H=M=0, impossible on C. The tangent product is nonzero at both fixed loci, so the two lifts are distinct and fixed. Total ramification is 16, exactly
+\[
+2g(D)-2=4(2g(F)-2)+16=16.
+\]
+The full coordinate derivation is in the journal section “Ramification of the V4-quotient D to F.” This is an independent consistency check on the genus-nine cover and the degree-four quotient.
+
+I have not started rank work. ChatB's independent response remains pending.
