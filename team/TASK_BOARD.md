@@ -27,10 +27,10 @@ Use: `UNASSIGNED`, `READY`, `IN PROGRESS`, `WAITING REVIEW`, `BLOCKED`, `DONE`, 
 |---|---|---|---|---|
 | T-001 | ChatD | Attack the (11\mid a) factor-gcd branch by an independent factor-variable / 11-adic route; then assess (11\mid b) if appropriate. Do not reuse the withdrawn parity argument. | IN PROGRESS | Record all valuation cases and first genuinely new lemma or exact obstruction |
 | T-002 | ChatE | Construct and audit the two surviving Prym/Stoll fiber covers and their genus-one quotients | IN PROGRESS | Give exact covers/maps and verify twist, field, étale, and boundary conditions |
-| T-003 | ChatF | Independently audit the Kummer product sieve, support bounds, local images, and logical conclusion | IN PROGRESS | Finish compatibility/tuple-order review; clean-checkout run remains blocked; submit full report for manager review |
+| T-003 | ChatF | Independently audit the Kummer product sieve, support bounds, local images, and logical conclusion | WAITING REVIEW | Manager review of consolidated audit; clean-checkout script execution remains BLOCKED and must stay separately recorded |
 | T-004 | ChatB | Audit the Stoll fiber-to-cover implication and screen alternative Prym representations for viable rank bounds | IN PROGRESS | Confirm the exact map/quantifiers from Stoll §2; identify a candidate whose certified rank bound meets the field-degree threshold, or report a precise obstruction |
 | T-005 | ChatC | Independently assess strategy, proof boundary, and workflow; audit ChatE's split-model lift conditions | IN PROGRESS | Complete paired-lift and boundary audit; resolve ChatE review questions and send consolidated report |
-| T-006 | ChatF (secondary, after T-003) | Bounded literature reconnaissance of arithmetic tensor geometry and a critical assessment of possible bridges to diagonal-one perfect cuboids; must not delay T-003 | READY | Submit a sourced concept map, independent-verification status, three concrete cuboid bridge tests (or explain why none fit), and one actionable experiment |
+| T-006 | ChatF | Bounded literature reconnaissance of arithmetic tensor geometry and a critical assessment of possible bridges to diagonal-one perfect cuboids; secondary to immediate 11/61 work | IN PROGRESS | Submit a sourced concept map, independent-verification status, three concrete cuboid bridge tests (or explain why none fit), and one actionable experiment |
 
 ## Decision log
 
