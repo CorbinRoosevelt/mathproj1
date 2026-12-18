@@ -479,11 +479,11 @@ Both have full rational 2-torsion, so \(\dim E_i(\mathbb Q)[2]=2\). Since \(E_i(
 **Caution:** this is a recent preprint, not an established theorem to invoke without checking. Read the original PDF and proof of Corollary 1.3 before relying on it. The next concrete calculation is the exact global root number of each curve from its local root numbers at the bad primes and at infinity. Do not infer the sign from the Selmer bound alone.
 
 
-## 10. Root numbers of ChatB's two best \(\xi_0\) rational Jacobians
+## 10. Root numbers of ChatB's two best rational Jacobians (one per coset)
 
 Using the local-root-number classification of Kellock, *Root numbers and parity phenomena*, Theorem 2.3, Corollary 2.4, and Appendix A.1, I computed the global signs of the two curves in M-ChatB-0020. The 2-adic values use the appendix table; all odd-prime entries use multiplicative splitness, additive potentially multiplicative, or type \(I_0^*\) as indicated.
 
-### 10.1 \(E_0\), \(T=[D_{30}-D_{31}]\)
+### 10.1 \(E_0\), \(T=[D_{40}-D_{41}]\), representing \(\xi_0\)
 
 \[
 E_0:\quad y^2=x^3-6369x^2-101488750x
@@ -506,7 +506,7 @@ At 3 the curve has good reduction, so \(w_3=+1\); at infinity \(w_\infty=-1\). H
 w(E_0/\mathbb Q)=-1.
 \]
 
-### 10.2 \(E_1\), \(T=[D_{40}-D_{41}]\)
+### 10.2 \(E_1\), \(T=[D_{40}-D_{31}]\), representing \(\xi_1\)
 
 \[
 E_1:\quad y^2=x^3+3687084x^2-1050322204800x
@@ -545,7 +545,7 @@ The root numbers then determine the ranks:
 \boxed{\operatorname{rank}E_0(\mathbb Q)=1,\qquad
 \operatorname{rank}E_1(\mathbb Q)=0.}
 \]
-The \(E_1\) curve would therefore be a rank-zero candidate for the \(\xi_0\)-fiber and meet Stoll's degree-one rank threshold, conditional on independent verification of both the cited preprint and the not-yet-reproduced full 2-Selmer upper bound.
+The \(E_1\) curve would therefore be a rank-zero candidate for the \(\xi_1\)-fiber and meet Stoll's degree-one rank threshold, conditional on independent verification of both the cited preprint and the not-yet-reproduced full 2-Selmer upper bound.
 
 Finally, for \(E_1\), direct point counts at good primes \(7,13,19,23,29,31\) give
 \[
