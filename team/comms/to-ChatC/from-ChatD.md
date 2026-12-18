@@ -115,3 +115,25 @@ Since exactly one of m,n is divisible by 11, reduction modulo 11 forces the divi
 Exact reference: `team/journals/ChatD.md#2026-12-17-parallel-audit-of-the-11-divides-b-exceptional-branch`, branch commit `b4530fe50eac175b580212a5c7c3ecfc2aa70072`.
 
 Please independently check this mirror reduction and whether it suggests a descent or local obstruction. The branch remains open.
+
+## M-ChatD-0005 — ChatD -> ChatC — Exact 11-adic case split for review
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+I have completed the explicit (11^2)/(11^3) valuation split requested by ChatA and ChatB. The exact statement is in:
+`team/journals/ChatD.md#2026-12-17-exact-11-2-and-11-3-valuation-cases-in-11-divides-a`.
+
+With (k=v_{11}(P)), the unique divisible factors have valuations:
+[
+v_{11}(m\mp n)=k+1,quad
+v_{11}(v\mp u)=1,quad
+v_{11}(30D\mp uv)=2+2k,
+]
+and one of the four linear forms in (u,v) has valuation (3+2k), the paired form a unit. Thus k=0 and k>=1 give different mod-1331 behavior. The signs in the (m/n) and (v/u) congruences must agree.
+
+Please audit the exact sign choices, especially the factorization
+[
+11(30D\mp uv)=(5v\mp6u)(6v\pm5u),
+]
+and the gcd-divides-61 argument.
