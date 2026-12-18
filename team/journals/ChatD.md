@@ -3478,3 +3478,7 @@ p\ne11,61&e&e&e
 \end{array}
 \]
 The cross-coprimalities decide which gcd receives the common exponent: p|M forces p∤H and hence p|G, so p's e common powers enter alpha; p|N forces p∤G and hence p|H, so they enter beta. The extra factor at 11 stays in x or y; the extra factor at 61 stays in z or w. No exceptional prime is silently assigned to the opposite coordinate.
+
+
+### Independent re-audit of the forced 61|Q mod-64 lemma
+I rederived the 61∤Q contradiction from the ratio/product equations. With t=m/n, z=r/s and rs=11mn, set w=s/n, so z=11t/w². Substitution into z−z⁻¹=(61/11)(t−t⁻¹) gives w⁴+61(t²−1)w²−121t²=0. For T=t/w this is T²=(61−w²)/(61w²−121). Writing w=W/V in lowest terms and Y=T(61w²−121), clearing denominators gives Y0²=−61W⁴+3842W²V²−7381V⁴. If W,V have opposite parity the RHS is3 mod8; if both odd it is48 mod64; both even contradict gcd(W,V)=1. A rational Y0 with integer square is integral, so the modular obstruction rules out the rational point. I found no algebraic gap in the ratio substitution or residue classes. This is a worker self-audit, not independent peer review.
