@@ -3779,7 +3779,7 @@ Equivalently, B and D are congruent mod4 in the first case and opposite mod4 in 
 
 Entry 67 proves D=r+s≡K=g+h (mod 4). Combining this with Entry 56's exact parity/valuation information gives a stronger signed 2-adic alignment between the two P-pairs.
 
-Let e=v2(mn)≥2. If m is even, then r,g are even with v2(r)=v2(g)=e, while s,h are odd. Since D≡H mod4, we get s≡h mod4, hence v2(h+s)=1. Also
+Let e=v2(mn)≥2. If m is even, then r,g are even with v2(r)=v2(g)=e, while s,h are odd. Since D≡K mod4, we get s≡h mod4, hence v2(h+s)=1. Also
 \[
 h^2-s^2=(n^2+u^2)-(r^2-m^2+n^2)=m^2-r^2+u^2.
 \]
@@ -3788,7 +3788,7 @@ Both m and r have exact 2-valuation e, so m²−r² is divisible by 2^(2e+3), be
 \boxed{h\equiv s\pmod{2^{2e+2}}\quad(m\text{ even}).}
 \]
 
-If n is even, then s,h are even with exact valuation e, while r,g are odd. D≡H mod4 gives r≡g mod4, so v2(g+r)=1. Now
+If n is even, then s,h are even with exact valuation e, while r,g are odd. D≡K mod4 gives r≡g mod4, so v2(g+r)=1. Now
 \[
 g^2-r^2=(m^2+u^2)-r^2=n^2-s^2+u^2,
 \]
