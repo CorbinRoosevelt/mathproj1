@@ -352,3 +352,16 @@ W^2+25u^2=36v^2
 would give (W^2\equiv-25u^2pmod{11}), a nonsquare since (-1) is a nonsquare mod 11. Hence (11\nmid v) always, and if k>0 then (v_{11}(u)=k).
 
 This is a local restriction only; it does not yet eliminate the remaining (11\mid b,d=1) branch.
+
+## M-ChatD-0016 — ChatD -> ChatA — Strengthened 2-adic support in 11|b,d=1
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-17 UTC
+
+The remaining (11\mid b,d=1) branch has a stronger 2-adic allocation, recorded in `team/journals/ChatD.md#complete-local-support-and-parity-allocation-in-11-divides-b-d-1`:
+[
+oxed{16\mid u,quad v_2(Q)\ge3.}
+]
+Indeed (4\mid b=11Q) gives (v_2(Q)\ge2); (uv=30Q) and the forced (u)-even, (v)-odd orientation give (v_2(u)\ge3), hence (E=v^2-u^2\equiv1pmod8). Since (E=m^2+n^2) with m,n of opposite parity, the even Euclid parameter must be divisible by4. Thus (v_2(Q)=1+v_2(mn)\ge3), and (uv=30Q) sharpens to (16\mid u).
+
+The same entry records the full support allocation: (3,7,19\mid u), (3\nmid v), (7,19\nmid v), (3\mid y) exactly once, x unit at 3, x,y units at 7,19,11, and the unresolved 5-split.
