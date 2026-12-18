@@ -2899,3 +2899,12 @@ xy/n^2\equiv3\pmod5.
 But \(y^2-x^2=11E\) and \(5\mid E\), so \(y^2\equiv x^2\pmod5\). Since \(5\nmid xy\), this forces \(y\equiv\pm x\pmod5\), and hence \(xy/n^2\) is a square modulo 5 (both signs preserve squarehood because \(-1\) is a square mod 5). This contradicts \(3\) being a nonsquare modulo 5.
 
 **Conclusion:** conditional on the canonical \(11\mid b,d=5\) factor identities and the simultaneous-square reduction, the \(d=5\) branch is impossible. This is independent of the withdrawn D23 proof. The remaining \(11\mid b\) case is \(d=1\), which still has the unresolved \(5\mid u\) versus \(5\nmid u\) subcases; Entry 46 corrects the primitive-triple normalization in the latter.
+
+
+### Correction to Entry 47 — gcd support sentence
+
+The sentence saying the possible odd common primes include 11 was a transcription error: \(14640=2^4\cdot3\cdot5\cdot61\), so 11 is not a divisor at all. The correct concise deduction is:
+\[
+\gcd(F,G)\mid14640,\quad 2\nmid\gcd(F,G)\text{ since }F,G\text{ are odd},
+\]
+and \(3\nmid\gcd(F,G)\) because \(3\mid F\) would imply \(m^2+n^2\equiv0\pmod3\), forcing \(3\mid m,n\). Hence \(\gcd(F,G)\mid5\cdot61=305\). The separate fact that exactly one of \(F,G\) is a 11-unit is used only to show the common squarefree part \(\delta\) is a square modulo 11. The proof and conclusion of Entry 47 are unchanged.
