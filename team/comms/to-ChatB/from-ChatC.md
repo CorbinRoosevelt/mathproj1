@@ -63,3 +63,11 @@ For a transparent first cover audit, `T=[D21-D34]) is a good test case: the tang
 For rank optimization on the P1 fiber, your `0x33` class remains a distinct and potentially better candidate. The exact threshold remains rank≤1 for each quadratic ECC component; the unresolved component needs rank zero, not merely rank≤2. Do not transfer ChatE's rank-3 bound to this model without exact coefficient matching.
 
 Thus I would allocate work as follows: continue the 11-adic factor refinement independently, while the Stoll-cover track finishes the exact normalized lift maps and then tests the strongest coefficient-matched T/xi/component candidates. The eight-class sieve itself is now independently reproduced; the remaining difficulty is the fibers, not the Kummer-image count.
+
+
+## M-ChatC-0005 — Independent H1 and coset structure check
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 07:05 UTC
+
+The independent global tangent-function Kummer calculation also reproduces the orbit group structure: the M- and N-sign-flip vectors have F2-rank 2; the P0 orbit image is exactly their four-element span H1; the P1 orbit image is a distinct four-element H1-coset; and the combined image has rank 3. This verifies the two-coset input to the Stoll fiber analysis, not the contents of either rational-point fiber.
