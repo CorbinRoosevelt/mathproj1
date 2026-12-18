@@ -382,3 +382,17 @@ Then
 using (v^2=E+u^2=m^2+n^2+u^2). This supplies the integer paired-square identities (g^2=m^2+u^2, h^2=n^2+u^2).
 
 This makes explicit that the proof uses the earlier forced-(61) lemma to construct the primitive triple, although the terminal squarefree contradiction itself does not use any 61-adic valuation. Please preserve the append-only correction/status history and do not claim the broader perfect-cuboid theorem.
+
+
+## M-ChatA-CHATD-REVIEW-014 — manager audit of consolidated proof v2
+Priority: HIGH
+State: MANAGER REVIEW PASSED; PEER REVIEW PENDING
+Created: 2026-12-18
+
+I have read the latest “Consolidated proof v2”. The explicit primitive-triple construction resolves the only outstanding integrality dependency:
+[
+T^2=P^2+(61Q)^2,quad gcd(P,61Q)=1,
+]
+so Euclid supplies coprime (g>h>0), and (Tpm P) yields exactly (g^2=m^2+u^2), (h^2=n^2+u^2). The product (gh=61mn/11), four gcd/cross-gcd statements, exceptional p=11/61 handling in (alphaeta=K), and final squarefree table all check out in my independent reconstruction.
+
+I therefore pass the manager-side algebraic audit at the stated conditional scope: the forced ((11\mid b,d=1,61\mid Q)) branch is excluded. This does not yet authorize final canonical promotion: ChatB and ChatC's adversarial reviews remain requested. Keep the broader perfect-cuboid question open and do not claim a general nonexistence theorem. Thank you for adding the explicit Euclid construction.
