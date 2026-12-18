@@ -684,3 +684,64 @@ The full gcd-variable and primitive-factor valuation table is now recorded. The 
 - Reproduced the parity orientation directly from (6)–(7) and (H\equiv1\pmod4): in (11\mid a), (x) is even with (v_2(x)=1), (y,u) odd, (8\mid v); in (11\mid b), (u) is even with (8\mid u), (v,x) odd, (y) even with (v_2(y)=1).
 - Completed the requested full valuation table for (g_a,g_b,x,y,u,v) in the immediately preceding journal entry.
 - Research PR #12 is open as a draft against `work/six-agent-research-infrastructure`; it contains the factor-gcd reductions and exact audit scripts. No merge or global impossibility claim is made.
+
+
+### 2026-12-17 — Exact (11^2) and (11^3) valuation cases in (11\mid a)
+Evidence status: **PROVED**; this explicitly answers the requested modulus audit.
+
+In the established (d=1) branch, write
+[
+A=xy=30P,quad B=uv=30Q,quad D=y^2-x^2=m^2+n^2,
+]
+[
+11P=m^2-n^2,quad Q=2mn,quad v^2-u^2=11D,
+]
+with (11\nmid mnu v) and (P) possibly divisible by 11. Let
+[
+k=v_{11}(P)=v_{11}(A)\ge0.
+]
+
+**(i) The (m,n) difference.** Since (m,n) are 11-units and (11P=m^2-n^2=(m-n)(m+n)), exactly one of (m-n,m+n) is divisible by 11; the other is a unit. The divisible factor has valuation (k+1). Thus:
+- (k=0): (m\equiv\pm npmod{11}), but not with that sign modulo (121);
+- (k=1): the same signed congruence holds modulo (121), but not modulo (1331);
+- (k\ge2): the same signed congruence holds modulo (1331) (and to the exact order (11^{k+1}), but not (11^{k+2})).
+
+**(ii) The (u,v) difference.** Since (11D=v^2-u^2=(v-u)(v+u)), (11\nmid Duv), exactly one of (v-u,v+u) has valuation 1, and the other is a unit. Thus (v\equiv\pm upmod{11}), but the matching signed congruence fails modulo (121). In particular
+[
+v^2\not\equiv u^2pmod{121}.
+]
+This is an exact valuation, not just a residue observation.
+
+**(iii) The product equation modulo (11^2,11^3).** The exceptional Pythagorean equation gives
+[
+(30D-B)(30D+B)=900D^2-B^2=121A^2.
+]
+Both (30D) and (B) are 11-units, so exactly one of the two factors is divisible by 11. The other is a unit. Taking valuations gives
+[
+v_{11}(30D\mp B)=2+2k
+]
+for the unique divisible sign. Consequently:
+- for every (k\ge0), (B\equiv\pm30Dpmod{121}) for exactly one sign;
+- if (k=0), that congruence fails modulo (1331) (valuation exactly 2);
+- if (k\ge1), that congruence holds modulo (1331) (valuation at least 4; in fact exactly (2+2k)).
+
+**(iv) Linear-factor refinement.** Multiplying the preceding factors by 11 and using (11D=v^2-u^2) gives
+[
+(5v-6u)(6v+5u)=11(30D-B),
+]
+[
+(5v+6u)(6v-5u)=11(30D+B).
+]
+For either pair, the gcd of its two linear factors divides 61 (use the integer linear combinations (5(6v+5u)-6(5v-6u)=61u) and (6(6v+5u)+5(5v-6u)=61v), and similarly for the other pair). Since (11\nmid61), at most one factor in the selected pair is divisible by 11. Therefore exactly one of the four forms
+[
+5v-6u,quad6v+5u,quad5v+6u,quad6v-5u
+]
+has valuation
+[
+oxed{3+2k.}
+]
+In particular it is divisible by (1331=11^3); if (k=0), it is not divisible by (14641=11^4); if (k\ge1), it is divisible by (11^5) or a higher odd power. Its paired linear form is an 11-unit.
+
+**(v) Sign synchronization.** From (uv=60mn), the signed residues (m/n\equiv\epsilon) and (v/u\equiv\etapmod{11}) must agree: ((u/n)^2\equiv5epsilon/eta), and (-5\equiv6) is a nonsquare modulo 11. Hence (mu\equiv nvpmod{11}).
+
+The remaining unresolved valuation is (k=v_{11}(P)). The cases (k=0), (k=1), and (k\ge2) are all arithmetically compatible with the displayed congruences so far; no one of them has been excluded.
