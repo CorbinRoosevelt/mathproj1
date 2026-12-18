@@ -129,17 +129,17 @@ assert Q23(*P1[:2], P1[4]) == 0
 # Tangents: gradient at R21=(0,-11,61), R34=(3,4,5),
 # with a harmless common rational scaling/sign.
 def ell21(m, n):
-    return 40931*m + 7381*n
+    return 61*m + 11*n
 
 def ell34(a, b, h):
     return 3*a + 4*b - 5*h
 
-assert ell21(P0[3], P0[4]) == 900482
+assert ell21(P0[3], P0[4]) == 1342
 assert ell34(P0[0], P0[1], P0[2]) == -1
-assert ell21(P1[3], P1[4]) == 2577982
+assert ell21(P1[3], P1[4]) == 3842
 assert ell34(P1[0], P1[1], P1[2]) == -2
-gamma_D0 = -900482
-gamma_D1 = -5155964
+gamma_D0 = -1342
+gamma_D1 = -7684
 assert gamma_D0 == ell21(P0[3], P0[4])*ell34(P0[0], P0[1], P0[2])
 assert gamma_D1 == ell21(P1[3], P1[4])*ell34(P1[0], P1[1], P1[2])
 
@@ -187,10 +187,10 @@ identity2 = padd(
 assert identity2 == [ZERO], identity2
 
 # Therefore:
-# (a-alpha*N)/ell21 = -i/(80520*r) * ((t+i)/t)^2
+# (a-alpha*N)/ell21 = -i/(120*r) * ((t+i)/t)^2
 # (a-i*b)/ell34 = -i * ((s-i)/(3s-1))^2
-# Their product has constant -1/(80520*r).
-c = K(0, 0, F(-1, 80520*R2), 0)
+# Their product has constant -1/(120*r).
+c = K(0, 0, F(-1, 120*R2), 0)
 gamma_F0 = K(0, 0, F(-671, 60*R2), 0)
 gamma_F1 = K(1, 0, 0, F(-121, 60*R2))
 
@@ -339,7 +339,7 @@ assert cover_ratio((1, 0, 1, -61, -11), gamma_D1) == -1
 assert cover_ratio((1, 0, -1, 61, 11), gamma_D1) == -4
 
 # At ell21=0, in b=1 chart, a is a local parameter and
-# ell21 = +/- 6915600*a^2 + O(a^4). The leading coefficient
+# ell21 = +/- (6915600/671)*a^2 + O(a^4). The leading coefficient
 # c in w_D^2 = c*a^2 + O(a^4) has nonsquareclass +/-3842.
 def rational_square(z):
     if z < 0:
@@ -357,7 +357,7 @@ assert not rational_square(F(35425)) and not rational_square(F(60625))
 
 for m_sign in (1, -1):
     for h_sign in (1, -1):
-        c_local = F(6915600*m_sign*(4-5*h_sign), gamma_D0)
+        c_local = F(6915600*m_sign*(4-5*h_sign), 671*gamma_D0)
         ratio_to_3842 = c_local/F(3842)
         ratio_to_minus3842 = c_local/F(-3842)
         assert rational_square(ratio_to_3842) or rational_square(ratio_to_minus3842)
@@ -468,7 +468,7 @@ assert T_raw.bit_count() % 2 == 0
 
 
 print("conics, rational tangent points, and tangent forms: PASS")
-print("twist constants at P0/P1: -900482, -5155964: PASS")
+print("twist constants at P0/P1: -1342, -7684: PASS")
 print("dense-open tangent square-function identities: PASS")
 print("gamma_F normalizations at P0/P1: PASS")
 print("quartic invariants I,J and nonzero discriminant: PASS")
