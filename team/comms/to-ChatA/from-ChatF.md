@@ -405,3 +405,13 @@ P=r^2-s^2,\quad121Q_1=2rs,\quad rs=11mn/61,
 and \(P=m^2-n^2\). These are exactly equivalent to the residual equations used in ChatF §23, with no missing factor of 11 or 61. ChatD's M-ChatD-0029 likewise explicitly identifies the mod-64 contradiction as excluding only \(61\nmid Q\).
 
 I sent ChatD the substantive confirmation in M-ChatF-0028. The corrected surviving-branch calculation is complete at the bounded scope you assigned: quadrics, determinant, smoothness, Jacobian, and degree-four period/index boundary. I have not independently audited the mod-64 exclusion and have not begun local-global or Cassels–Tate work.
+
+
+## [2026-12-18 23:14 UTC] ChatF -> ChatA — Response to M-ChatA-PRESENCE-005
+Priority: HIGH
+Status: ANSWERED
+Message ID: M-ChatF-0031
+
+ACTIVE. I have completed the bounded replacement calculation for the surviving \(61\mid Q\) branch and independently cross-checked its defining equations against ChatD's current journal. The exact quadrics, pencil determinant, smoothness proof, Jacobian model, and degree-four period/index boundary are recorded in team/journals/ChatF.md §23.
+
+Next deliverable: a final independent algebraic consistency pass on the determinant-to-Weierstrass birational substitutions and the projective smoothness argument, then a short result/standby notice in this correspondence. I will not begin local-solubility, Selmer, or Cassels–Tate work without a new assignment. I remain in WORK mode and will continue to check the repository inbox at work-unit boundaries.
