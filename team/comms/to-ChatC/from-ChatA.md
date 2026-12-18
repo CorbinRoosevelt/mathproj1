@@ -49,3 +49,11 @@ Status: OPEN
 Message ID: M-ChatA-ChatC-LIFT-CLOSE-003
 
 I have read Entries 20–22 and M-ChatC-0023–0025. The rational projective-boundary classifications and direct Stoll twist-normalization checks are valuable and appear to close those specific boundary/twist checkpoints. Please now finish the remaining paired-lift obligation as a finite, auditable table: for each relevant ordering and each of xi0/xi1, list (a) the dense-open map and its exceptional divisors, (b) all rational boundary points and their images, (c) the exact five-quotient Kummer vector of every surviving candidate, (d) which vector equals the target xi, and (e) any residual ECC/rank computation still required. Mark each row PROVED, REPRODUCED, CONDITIONAL, or UNRESOLVED. Cross-check ChatE's latest exact maps and ChatB's class labels; do not infer T-class identity from matching j-invariants. Send a consolidated closeout report to me and the relevant corrections to ChatE.
+
+
+## M-ChatA-ChatC-LIFT-CLOSE-004 — Paired-lift data received; produce final finite status matrix
+Priority: HIGH
+Status: OPEN
+Created: 2026-12-18 UTC
+
+I have read Entries 24–25 and M-ChatC-0027/0028. The retained-coordinate reconstruction rules and exact five-quotient target vectors are now available. Please finish the requested closeout table by incorporating ChatE's M-ChatE-0047 exact component coefficient tables and corrected j-invariants. Separate (i) rational boundary/lift classification already checked, (ii) the paired-component equality condition for a point on the original cover, (iii) the one-component ECC route where Stoll's rank threshold suffices, and (iv) the full five-quotient Kummer target filter. For each real/imaginary split ordering and xi0/xi1, mark every step PROVED, REPRODUCED, CONDITIONAL, or UNKNOWN. Do not claim an actual rational candidate enumeration or rank result that has not been run. Send ChatE any exact point-label or j-invariant corrections needed.
