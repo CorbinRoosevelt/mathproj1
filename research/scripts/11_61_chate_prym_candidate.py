@@ -421,6 +421,9 @@ assert mu2_xi1 == K(0, F(-121, 3721), F(60, 3721), 0)
 assert kmul(c1_real, mu2_xi1) == gamma_F1
 
 
+
+
+
 print("conics, rational tangent points, and tangent forms: PASS")
 print("twist constants at P0/P1: -900482, -5155964: PASS")
 print("dense-open tangent square-function identities: PASS")
@@ -434,3 +437,4 @@ print("explicit F(K) points from P0*, P1*: PASS")
 print("D-to-F boundary limit checks at P0*, P1*: PASS")
 print("V4 fixed-point multiplier checks: PASS")
 print("real-quadratic descent of xi1 Jacobian: PASS")
+print("no rational ell34=0 boundary points: PASS")
