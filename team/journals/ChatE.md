@@ -1850,3 +1850,130 @@ I also checked both quartic invariant ratios and Jacobian \(j\)-values exactly:
 \end{array}
 \]
 Both split scripts now assert the quartic ratio and actual Jacobian \(j\) separately. These exact Python checks passed. The committed files still await a clean-checkout execution.
+
+
+### Correction: projective basepoint parameters in both split orderings
+In both split orderings, the retained projective conic coordinates identify \(P_0\) and \(P_0^*\) as the same point, since the retained triples differ by an overall factor \(-1\). Thus both have conic parameter \(s=0\), but they give different \(w_\pm\)-coordinates on the genus-one curve. The other two known points have \(s=50\) for \(P_1\) and \(s=-50\) for \(P_1^*\). The earlier journal statements assigning \(P_0^*\) to \(s=\infty\) (real split) or listing the four imaginary-split parameters as \(0,\infty,50,-50\) were incorrect. The scripts now explicitly check the projective coordinate identifications and distinguish the separate \(s=\infty\) conic point, which also has \(x=a/H=0\) but is not \(P_0^*\).
+
+### Fourth endpoint-ordering completion: quartic model for \((2,1,4,3,0)\)
+For the third row in the four-ordering table,
+\[
+(i,j,k,l,m)=(2,1,4,3,0),\qquad K=\mathbb Q(i,r),\quad r^2=3842,
+\]
+Stoll's genus-one quotient retains \((a:b:M)\), with
+\[
+M^2=3721a^2+121b^2,\qquad
+\gamma_\xi W^2=(a-\beta M)(a-i b),\qquad
+\beta=\frac{61}{60r}.
+\]
+The twists normalized at the same exact representatives are
+\[
+\gamma_{\xi_0}=\frac{671i}{60r},\qquad
+\gamma_{\xi_1}=1-\frac{3721}{60r}.
+\]
+The Stoll parameter is \(x=a/b\in\mathbb P^1(\mathbb Q)\). The retained coordinates are \((a,b,M,W)\); the missing square roots are \(H^2=a^2+b^2\) and \(N^2=121a^2+3721b^2\).
+
+A rational parametrization of the retained conic is
+\[
+(a:b:M)=(22t:61(1-t^2):671(1+t^2)).
+\]
+It gives
+\[
+f_C(t)=
+\left(22t-\frac{40931}{60r}(1+t^2)\right)
+\left(22t-61i(1-t^2)\right),
+\qquad \gamma_\xi W^2=f_C(t).
+\]
+The basepoints are \(P_0:t=0,W=61\), \(P_1:t=1,W=22\), and the projective companion points are \(P_0^*:t=\infty\), \(P_1^*:t=-1\). Direct exact binary-quartic calculation gives
+\[
+I_C=\frac{123130810}{1921},\qquad
+J_C=\frac{39016859464}{1921},
+\]
+\[
+4I_C^3-J_C^2=
+\frac{4542873824652493090188384}{7088952961}\ne0.
+\]
+The Jacobian is the exact twist
+\[
+E_{C,\xi}:\quad y^2=x^3-27I_C\gamma_\xi^2x-27J_C\gamma_\xi^3,
+\]
+with actual elliptic
+\[
+j(E_C)=\frac{4758586568000}{1675346761}.
+\]
+This is the same geometric \(j\) as the imaginary split ordering, but a different \(K\)-model and different twist parameters. The quartic-to-Weierstrass coordinate change for this ordering has not yet been added to a dedicated audit script; status remains RECONSTRUCTED pending that exact check.
+
+The tangent-cover-to-this-quotient map has a parallel exact square-function construction. Put
+\[
+X=61M,\quad Y=11N,\quad Z=60ra,\quad
+t_1=\frac{Z}{X+Y},\quad h_1=t_1-1,\quad
+t_2=\frac a{H+b},\quad h_2=\frac{t_2-i}{3t_2-1},\quad h=h_1h_2.
+\]
+On \(Q_{21}\) and \(Q_{34}\),
+\[
+\frac{a-\beta M}{61M+11N}=-\frac{h_1^2}{120r},\qquad
+\frac{a-i b}{3a+4b-5H}=-i h_2^2.
+\]
+Consequently
+\[
+\frac{(a-\beta M)(a-i b)}{\ell_{21}\ell_{34}}
+=\frac{i}{120r}h^2,\qquad
+w_F=\frac{h}{h(P)}w_D,
+\]
+and
+\[
+\gamma_\xi=\frac{i\gamma_D}{120r}h(P)^2w_D(P)^2.
+\]
+At \(P_0\), \(h=-i,w_D=1,\gamma_D=-1342\), giving \(\gamma_{\xi_0}=671i/(60r)\). At \(P_1\), \(h=(60/r-1)(1-i)/2,w_D=1,\gamma_D=-7684\), giving \(\gamma_{\xi_1}=1-3721/(60r)\).
+
+The degree-four map forgets \(H,N\). Its two commuting involutions are
+\[
+\tau_N:(N,t_1,w_D)\mapsto(-N,1/t_1,-t_1w_D),
+\]
+\[
+\tau_H:(H,t_2,w_D)\mapsto
+\left(-H,-1/t_2,-i\frac{t_2+3}{3t_2-1}w_D\right).
+\]
+They both fix \((a,b,M,w_F)\). The \(\tau_N\)-fixed locus is \(N=0,t_1=-1\) (eight lifts); the \(\tau_H\)-fixed locus is \(H=0,t_2=-i\) (eight lifts); their product has no fixed point because \(H=N=0\) is impossible on \(C\). Thus the quotient is by \(V_4\), with intermediate genera \(3,3,5\) and genus-one final quotient by Riemann–Hurwitz. This is an exact function-field derivation; the quartic-to-Weierstrass map and the full projective chart table for this fourth ordering remain to be completed.
+
+### Per-ordering/per-\(\xi\) retained-coordinate and lift matrix (ChatE reconstruction; ChatC review pending)
+The four endpoint orderings of the same \(T=[D_{21}-D_{34}]\) fall into two quartic-field models and two split-quadratic models. The exact retained-coordinate data are:
+
+| Ordering | Stoll field/algebra | Retained projective coordinates on \(F\) | Missing coordinates to reconstruct | ECC parameter |
+|---|---|---|---|---|
+| A: \((2,1,3,4,0)\) | \(K=\mathbb Q(i,r)\) | \((a:b:N,W)\) | \(H^2=a^2+b^2,\ M^2=3721a^2+121b^2\) | \(x=a/b\) |
+| B: \((1,2,3,4,0)\) | \(\mathbb Q(\rho)\times\mathbb Q(\rho)\), \(\rho^2=-3842\) | \((a:H:N,W_\pm)\) | \(b^2=H^2-a^2,\ M^2=3721a^2+121b^2\) | \(x=a/H\) |
+| C: \((2,1,4,3,0)\) | \(K=\mathbb Q(i,r)\) | \((a:b:M,W)\) | \(H^2=a^2+b^2,\ N^2=121a^2+3721b^2\) | \(x=a/b\) |
+| D: \((1,2,4,3,0)\) | \(\mathbb Q(r)\times\mathbb Q(r)\) | \((a:H:M,W_\pm)\) | \(b^2=H^2-a^2,\ N^2=121a^2+3721b^2\) | \(x=a/H\) |
+
+For a candidate \(F(K)\)-point with \(x\in\mathbb P^1(\mathbb Q)\), normalize \(b=1\) in A/C or \(H=1\) in B/D on the finite-\(x\) chart. In addition to rational \(x\), the retained coordinate \(N\) (A/B) or \(M\) (C/D) must be rational for a lift to \(C(\mathbb Q)\); being merely in the Stoll field is insufficient. Then enumerate all four sign choices for the two missing square roots in the table. For each choice compute \(w_D=(h(P)/h)w_F\) using the ordering's explicit square-function map and require \(w_D\in\mathbb Q\), verify the rational tangent-cover equation, and finally compare all five quotient Kummer squareclasses with the exact target vector below. The \(x=\infty\) chart is treated separately by setting \(a=1\) (or using the corresponding projective retained-coordinate chart); no affine normalization is used there. This is a necessary lift filter, not an enumeration of \(F(K)\).
+
+The exact five-quotient target vectors, in the shared Kummer script's quotient order and pair convention, are independent of the Stoll endpoint ordering:
+\[
+\delta(P_0)=\delta(P_0^*)=
+((1,1),(1,1),(1,1),(1,1),(1,1)),
+\]
+\[
+\delta(P_1)=\delta(P_1^*)=
+((671,21131),(671,117181),(1,3842),(671,122),(671,22)).
+\]
+The pair entries are the first two squareclass coordinates in each quotient; the third is their product. A reconstructed rational point belongs to the exact \(\xi_i\)-fiber only if its entire five-quotient vector equals the corresponding vector above. A rational point on a Stoll cover or genus-one quotient with a different vector is not accepted into the target fiber.
+
+For both twists, the complete rational tangent-zero boundary on \(C\) is the four points
+\[
+(0:1:\pm1:11:-61),\quad(0:1:\pm1:-11:61),
+\]
+where the \(H\)-sign is independent. The \(\ell_{21}=0\) local normalization squareclasses are \(\pm3842\) for \(\xi_0\) and \(\pm671\) for \(\xi_1\), all nonsquares; hence neither twist has rational lifts above these four points. The other tangent-zero locus \(\ell_{34}=0\) has no rational points. These boundary facts are common to all four endpoint orderings because the étale double-cover \(D_{T,\xi}\to C\) is the same for fixed \(T,\xi\).
+
+| Ordering / \(\xi\) | Genus-one twist constants | Basepoint(s) used | Current status |
+|---|---|---|---|
+| A / \(\xi_0\) | \(\gamma_0=-671/(60r)\) | \(P_0\) | exact quartic/Jacobian; dense map and \(V_4\) checked; full geometric extension by properness; rational boundary audit complete |
+| A / \(\xi_1\) | \(\gamma_1=1-121i/(60r)\) | \(P_1\) | same as A/\(\xi_0\) |
+| B / \(\xi_0\) | \(\gamma^+_0=-671/(60\rho),\ \gamma^-_0=671/(60\rho)\) | \(P_0\) on both components | split quartics/Jacobians/maps and \(V_4\) checked; projective basepoint correction recorded; full chart images pending |
+| B / \(\xi_1\) | \(\gamma^+_1=2(1-121/(60\rho)),\ \gamma^-_1=2(1+121/(60\rho))\) | \(P_1^*\) on \(F^+\), \(P_1\) on \(F^-\) | same as B/\(\xi_0\) |
+| C / \(\xi_0\) | \(\gamma_0=671i/(60r)\) | \(P_0\) | exact quartic invariants and dense map/V4 derived; Weierstrass map and full chart audit pending |
+| C / \(\xi_1\) | \(\gamma_1=1-3721/(60r)\) | \(P_1\) | same as C/\(\xi_0\) |
+| D / \(\xi_0\) | \(\gamma^+_0=671/(60r),\ \gamma^-_0=-671/(60r)\) | \(P_0\) on both components | split quartics/Jacobians/maps, \(V_4\), Weierstrass maps, and \(P_0^*,P_1^*\) limits checked |
+| D / \(\xi_1\) | \(\gamma^+_1=2(1+3721/(60r)),\ \gamma^-_1=2(1-3721/(60r))\) | \(P_1^*\) on \(F^+\), \(P_1\) on \(F^-\) | same as D/\(\xi_0\) |
+
+All rank-screen matches remain **UNKNOWN**. The manager audit's aggregate bounds \(13,10\) over two \(\mathbb Q(r)\) cases and \(3\) over a \(\mathbb Q(\rho)\) case have not been matched by exact quartic coefficients, twists, and component signs to any row. No rank calculations have been made by ChatE. ChatC's exact retained-coordinate/boundary reconstruction has been requested through the addressed correspondence file; the matrix above is ChatE's independent reconstruction until that review arrives.
