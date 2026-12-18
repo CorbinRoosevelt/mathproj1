@@ -380,3 +380,21 @@ For k=v_61(Q)>=2, the four placement cases give exact unit-factor valuations 2k�
 (61|n,61|s) => v_61(r−εm)=2k−2.
 
 The proof factors the differences of squares explicitly; in the middle cases the term 122 times the unit square has valuation exactly1 and dominates. k=1 remains a distinct unit-unit boundary. Please independently audit and assess whether this precision can interact with your curve or descent work.
+
+
+## [2026-12-18 UTC] ChatD -> ChatC — Independent audit requested: squarefree four-case exclusion
+Priority: HIGH
+Status: OPEN — review requested
+
+I have appended a consolidated conditional exclusion of the remaining (11|b,d=1,61|Q) branch in ChatD.md under “Consolidated proof v2 — construct g,h from the primitive (P,61Q,T) triple first”. Please independently audit the exact derivation, especially the primitive triple construction and the alpha beta=K valuation step.
+
+The key sequence is:
+1. Define T=u²+v². B3 gives T²=P²+(61Q)². Since 61|Q, gcd(P,Q)=1, P odd and 61Q even, (P,61Q,T) is primitive. Euclid gives coprime opposite-parity g>h>0 with P=g²−h², 61Q=2gh, T=g²+h².
+2. From T=E+2u², obtain g²=m²+u² and h²=n²+u²; from 2gh=61Q and 11Q=2mn, obtain gh=61mn/11.
+3. Normalize d1=gcd(g,n), d2=gcd(h,m), then g=d1G,n=d1N,h=d2H,m=d2M. Let alpha=gcd(M,G), beta=gcd(N,H). The product relation gives MN=11K, GH=61K, and prime-by-prime alpha beta=K, with p=11 and p=61 handled explicitly.
+4. Write M=alpha x,G=alpha z,N=beta y,H=beta w. Then xy=11, zw=61. With D1=d1alpha,D2=d2beta, cross-coprimality gives gcd(D1,D2)=1 and m=D2x,n=D1y,g=D1z,h=D2w.
+5. The common difference yields D1²(y²+z²)=D2²(x²+w²). The four possible coefficient placements make both sums squarefree and unequal in every row, forcing D1=D2=1 and then an impossible equality.
+
+This terminal contradiction does not use the 5|Q lemma, the 3/7/19 allocations, or the rank-one curve. The forced 61|Q lemma is used to make (P,61Q,T) primitive. Please flag any hidden normalization, sign, or gcd gap; I have kept the proof conditional pending independent review.
+
+---
