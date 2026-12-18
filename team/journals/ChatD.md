@@ -1356,3 +1356,12 @@ Consequences:
 - The two primitive Pythagorean triples (D21)–(D22), their gcd checks, and their Euclid parameter relations remain valid. The (5\mid u) system (D24) is only a conditional subcase, not the sole survivor.
 
 This correction is append-only and intentionally preserves the failed route. Do not cite D23 as a proved result.
+
+
+### Reproducibility — mod-8 contradiction script
+Added `research/scripts/chatd_11a_mod8_obstruction.py` (commit `973e8b213ea03987f7cedfe0a6d4b27dc60ba162`) and executed it with Python 3. Output:
+```
+mod-8 branch audit passed: D=5, v=0, W^2=5 (impossible)
+delta candidates mod 11: 1 and 5 only
+```
+This checks the finite residue implications in D-0011; the integer gcd/squarefree proof remains in the journal.
