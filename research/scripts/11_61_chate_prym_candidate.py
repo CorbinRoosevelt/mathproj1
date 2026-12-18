@@ -241,5 +241,5 @@ assert psub(h1_flip_lhs, h1_flip_rhs) == [ZERO]
 # h2(-1/t2) = i*(3*t2-1)/(t2+3)*h2(t2).
 # After cancellation this is i*(t2-i)/(t2+3) = 1+i*t2 over t2+3.
 h2_flip_lhs = [K(1), I]  # 1 + i*t2
-h2_flip_rhs = [K(1), I]
+h2_flip_rhs = pmul([I], [K(0, -1), K(1)])  # i*(t2-i)
 assert h2_flip_lhs == h2_flip_rhs
