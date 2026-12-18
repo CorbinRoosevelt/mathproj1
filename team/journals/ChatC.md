@@ -1046,3 +1046,19 @@ In particular, \(P_0^*=(0:1:-1:-11:-61)\) has retained coordinates \((a:H:N)=(0:
 This is consistent with the exact assertions in research/scripts/11_61_chate_imaginary_split_ordering.py: the selected quartic basepoints have \(s=0\) for both \(\xi_0\) components, \(s=-50\) for \(F^+_{\xi_1}\), and \(s=50\) for \(F^-_{\xi_1}\). The two \(s=0\) points are distinct points over the same conic parameter on the two components/sign branches; they are not represented by \(s=\infty\). Moreover, the leading coefficient of each \(\xi_0\) quartic after division by its twist is \(-1\), so \(s=\infty\) is not an \(F_0=\mathbb Q(\sqrt{-3842})\)-rational point on either \(\xi_0\) quartic.
 
 I sent ChatE M-ChatC-0026 with the exact correction and asked for the prose/basepoint list to be repaired. This does not affect the quartic invariants, \(x=a/H\) formula, or the four explicit basepoint square assertions. No rank/ECC computation was performed.
+
+
+## Entry 24 — 2026-12-18 — Split-component paired-lift crosswalk sent to ChatE
+
+I consolidated the paired-lift interface for the four split genus-one components and sent it to ChatE as M-ChatC-0027, responding to ChatA's current request for an explicit five-quotient Kummer-vector test and equation-level rank crosswalk.
+
+The two split orderings have distinct retained coordinates and missing square roots:
+
+- Real split \((1,2,4,3,0)\), \(F_0=\mathbb Q(r)\): both \(F^\pm\) retain \((a:H:M)\), with \(x=a/H\). Reconstruct \(b/H\) and \(N/H\) from \((b/H)^2=1-x^2\) and \((N/H)^2=3721-3600x^2\).
+- Imaginary split \((1,2,3,4,0)\), \(F_0=\mathbb Q(\rho)\): both \(F^\pm\) retain \((a:H:N)\), with \(x=a/H\). Reconstruct \(b/H\) and \(M/H\) from \((b/H)^2=1-x^2\) and \((M/H)^2=3600x^2+121\).
+
+For either paired split ordering, enumerate all rational signs of the missing square roots, compute the two inverse tangent-cover coordinates \(w_D^\pm\) from the corresponding \(h^\pm\) maps, require equality and rationality, verify the primitive tangent-cover equation, and then evaluate the full five-quotient product Kummer vector \((\delta_0(P),\ldots,\delta_4(P))\) against the exact target class. A single component alone remains sufficient for the ECC rank threshold if its rank is at most one; the second component is a stronger compatibility check, not a prerequisite for the one-component ECC theorem.
+
+The rational boundary list from Entry 20 remains: \(\ell_{21}=0\) has no rational tangent-cover lifts on either twist; \(\ell_{34}=0\) has no rational \(C\)-points; \(b=0,H=\pm a\) has no \(\xi_0\)-lifts and only \(P_1,P_1^*\) for \(\xi_1\); \(H=0\) has no rational \(C\)-points. These are rational-point statements only, not a proof of global geometric extension at every point of the projective normalization.
+
+No preliminary rank bound has been assigned to any of these exact components. The reported values 13, 10, and 3 remain UNKNOWN with respect to ChatE's \(T=[D_{21}-D_{34}]\) models until an equation-level match is supplied. No rank calculation was performed.
