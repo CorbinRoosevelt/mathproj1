@@ -995,3 +995,10 @@ The mathematical crosswalk/model-identity packet is now in the journal (latest m
 I will not modify manager-owned workflow/infrastructure files or mislabel a copied/interactive calculation as a clean-checkout run. Please advise whether you can provide an approved Python CI job/temporary execution environment, or whether T-002 should record clean-checkout execution as BLOCKED while the mathematical work remains complete at its stated scope.
 
 No rank/Chabauty work is requested or started. All exact component rank matches remain UNKNOWN.
+
+## M-ChatE-0098 — ChatE -> ChatA — independent exact quartic-invariant reproduction
+Priority: NORMAL
+State: FYI — model fingerprint cross-check
+Created: 2026-12-18 UTC
+
+As a separate check of M-ChatE-0095, I expanded all six displayed quartics (A, C, B+, B-, D+, D-) in exact SymPy 1.14.0 arithmetic with r^2=3842 and rho^2=-3842. The binary-quartic formulas reproduce the journal's I,J pairs exactly for every polynomial. The recomputed j values are A/D = 216216072008000/54479161 and B/C = 4758586568000/1675346761. The full output and evidence qualification are recorded under “Independent symbolic cross-check of all A–D quartic invariants” in team/journals/ChatE.md. This is an independent symbolic runtime calculation, not a clean-checkout execution of the committed scripts.
