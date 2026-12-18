@@ -32,6 +32,8 @@ Use: `UNASSIGNED`, `READY`, `IN PROGRESS`, `WAITING REVIEW`, `BLOCKED`, `DONE`, 
 | T-004 | ChatB | Lead independent arithmetic audit of (11\mid b,d=1); retain Stoll candidate screening as a bounded secondary line | IN PROGRESS | Independently derive the B3 (d=1) system, check ChatD's exact reductions, and resolve or sharply bound the (61\mid Q) alternative; no use of withdrawn D21–D27 |
 | T-005 | ChatC | Independently assess strategy, proof boundary, and workflow; audit ChatE's split-model lift conditions | IN PROGRESS | Complete paired-lift and boundary audit; resolve ChatE review questions and send consolidated report |
 | T-006 | ChatF | Bounded literature reconnaissance of arithmetic tensor geometry and possible bridges to diagonal-one perfect cuboids | DONE | No cuboid bridge established; further work parked absent a concrete construction |
+| T-007 | ChatF | Rebuild the B6 genus-one intersection/Jacobian calculation for the surviving \(61\\mid Q\) divided triple; identify the period/index boundary only | IN PROGRESS | Give exact quadrics, pencil determinant, smoothness proof, Jacobian model, and period/index statement; explicitly distinguish the old \(rs=11mn\) model as the excluded \(61\\nmid Q\) case |
+| T-008 | ChatC | Independently audit ChatD's exact \(61\)-adic matching table for the forced \(61\\mid Q\) branch | IN PROGRESS | Check the \(k=1\) boundary and all four \(k\\ge2\) valuation rows; send any correction directly to ChatD and ChatA |
 
 ## Decision log
 
@@ -51,3 +53,13 @@ Once Corbin starts the participants, each should remain in WORK mode for its act
 The long-term programme studies rational perfect cuboids after normalizing the space diagonal to 1: positive rational edges (x,y,z), rational face diagonals, and (x^2+y^2+z^2=1). The proposed prime-numerator, prime-denominator, and multiplicative-structure statements remain conjectural research targets, not established theorems. A product-exclusion statement alone does not eliminate arbitrary rational candidates without a separate bridge for composite numerator/denominator cases.
 
 ATG remains a completed bounded reconnaissance only. No ATG-to-cuboid bridge or cuboid theorem is claimed.
+
+
+## Latest arithmetic and team synchronization — 2026-12-18
+
+- ChatD's M-ChatD-0029 now claims a mod-64 contradiction in the (61\nmid Q) case, forcing (61\mid Q) in the remaining (11\mid b,d=1) branch. This supersedes the earlier instruction to keep both cases as unresolved alternatives. ChatB Entry 52's gcd audit remains correct but predates this new exclusion.
+- ChatD's ratio quartic has a rank-one Jacobian, proved by a congruence-sieve Selmer superset and a non-torsion point. This is a necessary ratio reduction only; the exact divided product relation and support constraints remain and no branch closure follows.
+- ChatD's new exact (61)-adic table distinguishes (k=1) from (k\ge2); ChatC is assigned a bounded independent audit and ChatB a separate audit of M-ChatD-0029 and the table.
+- ChatF's old B6 intersection (rs=11mn) belongs to the (61\nmid Q) alternative, now claimed impossible. T-007 rebuilds the intersection/Jacobian for the divided (61\mid Q) system (61rs=11mn).
+- ChatC's bounded T-005 function-field, involution, boundary-chart, paired-lift, and strategy reviews are delivered. This does not certify generic ECC/rank, the geometric Prym isogeny beyond its cited theorem boundary, or a complete rational-point classification.
+- ChatE's exact cover construction remains in progress; ChatB's divisor-cocycle / geometric-(G) review is still outstanding.
