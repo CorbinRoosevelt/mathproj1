@@ -595,3 +595,83 @@ The support primes have a definite allocation:
 - For (p\in\{5,7,19}), (p\mid U), (p\nmid R_0). If (p\mid m), then (p\mid K); if (p\mid n), then (p\mid C).
 
 Because (D) is coprime to (3,5,7,19), none of these primes divides both (C,K). This produces a second Pythagorean triple with the support primes split between its legs, whereas the original triple ((11P,Q,D)) has all four support primes on (Q). I do not yet know how to compare the two Euclid parameterizations to force a descent.
+
+
+### 2026-12-17 — Canonical-source reconciliation and complete (11\mid a) valuation table
+Evidence status: **PROVED**, conditional on the exact reduction (R) and the factor identities (1)–(7) in the canonical factor-descent note.
+
+I have now read the canonical files on the manager branch:
+- `FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md);
+- `FIXED_RATIO_11_61_FACTOR_DESCENT.md);
+- `FIXED_RATIO_LEDGER.md);
+- the relevant 11/61 sections of `research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md) (Entries 64–67 and the current factor/Kummer status).
+
+This reconciles the sign convention: (X_+-X_-=Y_+-Y_-=11H), with (X_-=g_ax^2,X_+=g_ay^2) and (Y_-=g_bu^2,Y_+=g_bv^2). Therefore (g_a(y^2-x^2)=11H=g_b(v^2-u^2)), exactly as used in this journal.
+
+#### Gcd-variable valuation table
+
+The canonical gcd classification says every prime divisor of either (g_a,g_b) is 5 or 11, with
+[
+(v_5(g_a),v_5(g_b))=(\epsilon,\epsilon),quad \epsilon\in\{0,1\},
+]
+and
+[
+(v_{11}(g_a),v_{11}(g_b))\in\{(0,0),(1,0),(0,1)}.
+]
+No other prime occurs. The 5-parts agree because both are equivalent to (5\mid H); at most one 11-part occurs because (11\mid g_a\iff11\mid a), (11\mid g_b\iff11\mid b), and (gcd(a,b)=1).
+
+In the (11\mid a) branch, (g_a=11d,g_b=d), (d\in\{1,5}). The mod-5 argument in Lemma 1 proves (d=1). Thus the exact gcd valuation table is
+[
+egin{array}{c|rrrr}
+p&2&3&5&11\hline
+v_p(g_a)&0&0&0&1\
+v_p(g_b)&0&0&0&0
+end{array}
+]
+and all other (v_p(g_a),v_p(g_b)) are zero.
+
+#### Primitive factor variables and cross-gcds
+
+Put (A=xy), (B=uv), (D=y^2-x^2). With (d=1),
+[
+A=30P,quad B=30Q,quad a=11P,quad b=Q,quad H=D,
+]
+[
+gcd(P,Q)=1,quad gcd(x,y)=gcd(u,v)=1,quad gcd(A,B)=30.
+]
+The last equality follows from (gcd(11A,B)=30) and (11\nmid B). The exact difference/product system is
+[
+11P=m^2-n^2,quad Q=2mn,quad D=m^2+n^2,quad
+v^2-u^2=11D,quad uv=60mn,
+]
+where (gcd(m,n)=1), (m,n) have opposite parity, and (11\nmid mn).
+
+The complete valuation allocation for (x,y,u,v) is:
+
+| Prime (p) | (v_p(xy)) | (v_p(uv)) | Allocation inside the factors |
+|---|---:|---:|---|
+| (2) | (1) | (1+v_2(Q)\ge3) | (v_2(x)=1, v_2(y)=0; v_2(u)=0, v_2(v)\ge3) |
+| (3) | (1) | (1+v_3(Q)\ge2) | (3\nmid u, v_3(v)=1+v_3(Q)); exactly one of (x,y) has valuation 1 |
+| (5) | (1) | (1+v_5(Q)\ge2) | (5\nmid v, v_5(u)=1+v_5(Q)); exactly one of (x,y) has valuation 1 |
+| (7) | (0) | (v_7(Q)\ge1) | (7\mid u, 7\nmid v; x,y) are 7-units |
+| (11) | (v_{11}(P)\ge0) | (0) | (u,v) are 11-units; if (v_{11}(P)>0), exactly one of (x,y) carries it |
+| (19) | (0) | (v_{19}(Q)\ge1) | (19\mid u, 19\nmid v; x,y) are 19-units |
+| (p\notin\{2,3,5,7,11,19}) | (v_p(P)) | (v_p(Q)) | At most one product has positive valuation; any positive exponent is carried by exactly one member of its coprime pair |
+
+Justification of the table:
+- (v_2(xy)=v_2(30a)=1), while (8\mid v) and (u) is odd by the canonical parity orientation.
+- The square-factor descent proved (1995\mid Q=2mn) and (gcd(P,Q)=1), so (P) is coprime to (3,5,7,19), while each of these primes divides (Q).
+- The support allocation lemma (D16) proves (3\mid v), (7\mid u), (19\mid u); the 5-adic lemma (D14) proves (5\mid u) and (5\nmid v). Combining these with (uv=30Q) gives the exact exponents in the table.
+- Since (A=30P), (B=30Q), and (gcd(P,Q)=1), (gcd(A,B)=30); the pairwise coprimality of (x,y) and (u,v) then assigns every prime power to at most one member of each pair.
+
+The table makes explicit that the 11-adic valuation of (P) is not assumed to be zero: (v_{11}(xy)=v_{11}(P)=v_{11}(m^2-n^2)-1) may be positive. This is the exceptional valuation still feeding the exact high-order linear-form condition (D6).
+
+#### Parity orientation independently reproduced
+
+For (11\mid a), (H=dD), (d\equiv1pmod4), and (H\equiv1pmod4). Since (x,y) have opposite parity, this forces (x) even and (y) odd. Also (v_2(xy)=1), so (v_2(x)=1) and (y^2-x^2\equiv1-4\equiv5pmod8). Hence (v^2-u^2\equiv11\cdot5\equiv7pmod8). Since (v_2(uv)\ge3), the even member of (u,v) is divisible by 8; the residue 7 forces that member to be (v). Thus (u) is odd and (8\mid v). This matches the canonical note exactly.
+
+The corresponding (11\mid b) orientation is (u) even, (8\mid u), (v) odd, (y) even, (v_2(y)=1), (x) odd; the proof is the symmetric modulo-4/modulo-8 argument in the canonical note and is also reproduced in the parallel branch entry above.
+
+#### Status
+
+The full gcd-variable and primitive-factor valuation table is now recorded. The new results (d=1), (1995\mid b), (72\mid v), and (25\cdot7\cdot19\mid u) are all compatible with the remaining branch. The next target is to exploit the 11-adic valuation (v_{11}(P)) and the coupled Gaussian/Pythagorean representations, not to repeat the already-established parity orientation.
