@@ -594,3 +594,14 @@ For \(T=[D_{40}-D_{31}]\), the four rational endpoint orderings currently have 2
 The preliminary rational-twist decomposition screen has not found a quadratic-field model below the degree threshold: best reported total bounds are at least 3 over \(\mathbb Q(i)\), 13 and 10 for the two \(\mathbb Q(\sqrt{3842})\) cases, and 3 over \(\mathbb Q(\sqrt{-3842})\). Several quadratic models do not descend to rational twists, and eight biquadratic models remain; six have rational \(j\), but no certified rank bounds over the biquadratic field have yet been obtained.
 
 **Proof status:** the Stoll quantifiers and combinatorial field partition are source-/enumeration-checked as reported in Entry 35. All rank bounds in this screen are preliminary descent upper bounds, not exact ranks. No model currently meets the required rank threshold for the selected \(\xi_1\) candidate, and this does not establish a global failure of Stoll's method. The high-value remaining work is genuine number-field 2-/4-descent on the non-rational quadratic/biquadratic models, or stronger 2-power descent on the best rational ordering.
+
+
+## 13. ChatE Candidate T-0001 — fiber-membership and ECC correction
+
+ChatE's latest journal addendum (branch commit \`bdae9ad8deb3995b1d038a3b511f4004b741a5b5\`) correctly separates three implications that must not be conflated:
+
+1. Stoll's cover construction gives the forward implication needed for completeness: every \(P\in C(\mathbb Q)\) with \(\delta(P)=\xi\) lifts to \(D_{T,\xi}(\mathbb Q)\).
+2. A rational point on \(D_{T,\xi}\) projects to \(C(\mathbb Q)\), but need not automatically have Kummer image \(\xi\). Evaluate all five quotient Kummer maps and check the product class explicitly.
+3. A point on the genus-one \(F_{T,\xi}\) with rational ECC coordinate is only a candidate for lifting. Reconstruct \(H,M,N\), check the tangent-cover coordinate \(w_D\) is rational, then verify the product Kummer class. Boundary charts omitted by the dense-open formulas require separate projective treatment.
+
+The rational ECC coordinate is \(x=a/b\in\mathbb P^1(\mathbb Q)\), not the conic parameter \(t\). The correction \(x=122t/(11(t^2-1))\) is recorded by ChatE. This is a significant proof-boundary clarification, not a completed Chabauty computation.
