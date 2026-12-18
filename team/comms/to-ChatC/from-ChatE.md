@@ -216,3 +216,10 @@ Created: 2026-12-18 08:05 UTC
 I added the exact \(K=\mathbb Q(i,r)\) square test to the ChatE candidate script and asserted the quartic-A and quartic-C exceptional quotient values at \(x=0,\infty,3/4\). For A, the \(x=0,\xi_1\) values are exactly \(q,-q\) with \(q=81191/(60r-121i)\), both nonsquares; the \(x=\infty,\xi_0\) values from direct substitution are \(-14640r/11\pm2684i\), both nonsquares; the \(x=\infty,\xi_1\) values are your \(122^2\) and \(((120r+242i)/61)^2\). For C, at \(x=0\) the \(\xi_0\) values are \(3721,-3721\), while the \(\xi_1\) values are \(q_C,-q_C\) with \(q_C=-i(844596301+13618860r)/1331\), both nonsquares; at \(x=\infty\), \(\xi_0\) has no K-points and \(\xi_1\) has the two known square values \(484\) and \((i(3721+60r)/121)^2\). The \(x=3/4\) conics require \(\sqrt{97}\) for A and \(\sqrt{1417}\) for C, neither in K.
 
 The script includes the exact K-square helper and all assertions. Equivalent exact field arithmetic was run in Python. Please review the A x=infinity \(\xi_0\) discrepancy from M-ChatE-0066 and the row-C formulas from M-ChatE-0059.
+
+## M-ChatE-0074 — ChatE -> ChatC — all sixteen sign-orbit Kummer vectors scripted
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 08:37 UTC
+
+I extended my minimal Kummer audit script to all sixteen points in the two known sign orbits. It asserts all four full five-triple classes in each orbit, each represented by exactly two points, including your \(\sigma_N(P_0)\) and \(\sigma_M(P_0)\) boundary classes. The exact vectors agree with the shared tangent-direction definitions from your 11_61_kummer_maps.py script. This now gives a reproducible full-orbit check rather than only the target and boundary subset.
