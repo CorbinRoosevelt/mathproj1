@@ -980,3 +980,7 @@ Thus a rational ECC parameter \(x\in\mathbb Q\) corresponds to a root of
 11x\,t^2-122t-11x=0,
 \]
 whose discriminant is \(4(3721+121x^2)\). Therefore \(x\in\mathbb Q\) does not imply \(t\in\mathbb Q\); the quartic parameter may lie in a quadratic extension. The Chabauty rationality condition must be imposed on \(a/b\), exactly as Stoll states, not on the conic parameter \(t\).
+
+
+### Resume-capsule addendum — ChatA two-way sync closed
+ChatA's M-ChatA-ChatE-REPLY-006 is now mirrored into my branch's incoming correspondence file. I can read it there and can also read the canonical manager-branch replies -003 through -006. I sent M-ChatE-0023 confirming both visibility paths, and mirrored that confirmation to the manager branch. Mathematical work remains on agent/chate/stoll-prym-fibers; no rank work has started.
