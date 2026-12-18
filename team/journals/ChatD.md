@@ -3223,3 +3223,148 @@ Equating the last two gives
 D_1^2(y^2+z^2)=D_2^2(x^2+w^2),
 \]
 the exact equality used in the squarefree four-case contradiction. The first two are positive square-difference identities and are consistent with the same normalization; no factor has been cancelled without a coprimality justification.
+
+
+## Consolidated proof v2 — construct g,h from the primitive (P,61Q,T) triple first
+Evidence status: **PROVED CONDITIONAL ON THE CANONICAL B3 EQUATIONS AND THE PREVIOUSLY PROVED 61|Q LEMMA**. This version incorporates ChatA's M-CHATD-FINAL-PRESENTATION-DETAIL and supersedes the earlier presentation that began by assuming the paired-square g,h construction.
+
+### 1. Primitive triple and integer construction of g,h
+
+Retain the canonical B3 equations:
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,
+\]
+\[
+uv=30Q,\qquad v^2-u^2=E,
+\]
+with \(\gcd(P,Q)=\gcd(m,n)=\gcd(u,v)=1\), and the previously proved forced condition \(61\mid Q\). In this branch P is positive and odd, and Q is even.
+
+Put
+\[
+T=u^2+v^2.
+\]
+Then the B3 equations give
+\[
+\begin{aligned}
+T^2
+&=(v^2-u^2)^2+(2uv)^2\\
+&=E^2+(60Q)^2\\
+&=P^2+121Q^2+3600Q^2\\
+&=P^2+(61Q)^2.
+\end{aligned}
+\]
+Since \(61\mid Q\) and \(\gcd(P,Q)=1\), we have \(\gcd(P,61Q)=1\). Also P is odd and 61Q is even. Hence \((P,61Q,T)\) is a primitive Pythagorean triple. Euclid's theorem gives positive coprime opposite-parity integers \(g>h>0\) such that
+\[
+P=g^2-h^2,\qquad 61Q=2gh,\qquad T=g^2+h^2.
+\]
+Now \(v^2=E+u^2=m^2+n^2+u^2\), so
+\[
+T=u^2+v^2=E+2u^2.
+\]
+Therefore
+\[
+2g^2=T+P=2(m^2+u^2),\qquad
+2h^2=T-P=2(n^2+u^2),
+\]
+and hence the integer paired-square equations are obtained, not assumed:
+\[
+\boxed{g^2=m^2+u^2,\qquad h^2=n^2+u^2.}
+\]
+Also, from 2gh=61Q and 11Q=2mn,
+\[
+\boxed{gh=61mn/11.}
+\]
+In particular gcd(g,h)=1 already follows from the primitive Euclid parameterization.
+
+The direct support lemma 5|Q is also proved in the journal, but it is not used in the terminal contradiction below. Neither the 3/7/19 allocations nor the auxiliary rank-one curve is used.
+
+### 2. Gcd normalization
+
+Set
+\[
+d_1=\gcd(g,n),\quad d_2=\gcd(h,m),\quad
+g=d_1G,\ n=d_1N,\ h=d_2H,\ m=d_2M.
+\]
+Then:
+- gcd(d1,d2)=1 because d1|n, d2|m, and gcd(m,n)=1.
+- gcd(G,N)=1 and gcd(H,M)=1 by the definitions.
+- gcd(M,N)=1 because gcd(m,n)=1.
+- gcd(G,H)=1 because gcd(g,h)=1.
+
+### 3. Matched gcd product, including p=11 and p=61
+
+Substituting the normalization into gh=61mn/11 gives
+\[
+GH=61MN/11.
+\]
+Since GH is an integer, 11|MN. Put K=MN/11; then
+\[
+MN=11K,\qquad GH=61K.
+\]
+Define
+\[
+\alpha=\gcd(M,G),\qquad\beta=\gcd(N,H).
+\]
+Then alpha beta=K. For each p|K, put e=v_p(K):
+- If p|M, then p∤N and p∤H (using gcd(M,N)=gcd(H,M)=1). Since p|GH, p|G. The exponents are v_p(M)=e+1_{p=11} and v_p(G)=e+1_{p=61}; hence v_p(alpha)=e.
+- If p|N, then p∤M and p∤G (using gcd(M,N)=gcd(G,N)=1). Thus p|H, with v_p(N)=e+1_{p=11} and v_p(H)=e+1_{p=61}; hence v_p(beta)=e.
+- No prime outside K divides alpha or beta, since it would divide both MN=11K and GH=61K.
+
+Thus
+\[
+\boxed{\alpha\beta=K.}
+\]
+This explicitly handles p=11 and p=61: the extra 11 is in MN and the extra 61 is in GH, while the cross-coprimalities force the common exponent e into alpha or beta, never into the opposite coordinate.
+
+Write
+\[
+M=\alpha x,\quad G=\alpha z,\quad
+N=\beta y,\quad H=\beta w.
+\]
+Then
+\[
+xy=MN/(\alpha\beta)=11,\qquad
+zw=GH/(\alpha\beta)=61.
+\]
+Therefore x,y are 1 and 11 in either order, and z,w are 1 and 61 in either order.
+
+Set D1=d1 alpha and D2=d2 beta. These are coprime:
+- gcd(d1,d2)=1;
+- gcd(alpha,beta)=1 because alpha|M,beta|N and gcd(M,N)=1;
+- gcd(d1,beta)=1 because d1|g and beta|H, so a common prime would divide g and h;
+- gcd(d2,alpha)=1 symmetrically.
+
+Thus
+\[
+m=D_2x,\quad n=D_1y,\quad
+g=D_1z,\quad h=D_2w.
+\]
+
+### 4. Four-case squarefree contradiction
+
+Since g²−h²=m²−n²,
+\[
+D_1^2(y^2+z^2)=D_2^2(x^2+w^2).
+\]
+As gcd(D1,D2)=1,
+\[
+D_1^2\mid x^2+w^2,\qquad
+D_2^2\mid y^2+z^2.
+\]
+The four coefficient placements give:
+\[
+\begin{array}{c|c|c|c|c|c}
+x&y&z&w&x^2+w^2&y^2+z^2\\
+1&11&1&61&3722&122\\
+1&11&61&1&2&3842\\
+11&1&1&61&3842&2\\
+11&1&61&1&122&3722
+\end{array}
+\]
+Every number in the last two columns is squarefree:
+\[
+2,\quad122=2\cdot61,\quad3722=2\cdot1861,\quad3842=2\cdot17\cdot113.
+\]
+Thus D1=D2=1 in all four cases. The equality then requires x²+w²=y²+z², but the two sums differ in every row. Contradiction.
+
+Therefore the forced (11|b,d=1,61|Q) branch is excluded under the canonical B3 equations and the paired-square construction obtained above. The terminal contradiction does not use 5|Q, the 3/7/19 allocations, or the auxiliary rank-one curve. It is a branch-level exclusion, not an administrative merge decision or a broader theorem claim.
