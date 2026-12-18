@@ -3061,3 +3061,11 @@ M=\sqrt{1417}
 For A/C, \(\sqrt{97}\notin K=\mathbb Q(i,\sqrt{3842})\) and \(\sqrt{1417}\notin K\): the only rational squareclasses represented by quadratic subfields of \(K\) are \(1,-1,3842,-3842\), and neither 97 nor 1417 is one of these. For B, \(\sqrt{97}\) is real irrational while \(\mathbb Q(\rho)\), \(\rho^2=-3842\), is imaginary quadratic, so it is not in the field. For D, \(\sqrt{1417}\notin\mathbb Q(r)\), \(r^2=3842\), because either \(1417\) or \(1417/3842\) would have to be a rational square; both are nonsquares. Thus none of these exceptional parameters yields an \(F\)-point over the relevant Stoll algebra.
 
 This is a retained-conic obstruction, independent of the quartic \(W\)-square test, and makes explicit which coordinate produces each squareclass.
+
+
+For the squareclass comparisons in this table, the relevant factorizations are
+\[
+3842=2\cdot17\cdot113,\qquad 97\ \text{is prime},\qquad
+1417=13\cdot109
+\]
+with 109 prime. Thus 97 and 1417 are positive squarefree classes different from \(1\) and \(3842\), and neither is negative. In particular neither is among \(1,-1,3842,-3842\), the four rational squareclasses defining the quadratic subfields of \(\mathbb Q(i,\sqrt{3842})\).
