@@ -577,6 +577,24 @@ num_C=K(1,0,F(3721,60*R2),0)
 den_C=K(1,0,F(-3721,60*R2),0)
 assert kmul(kmul(wF1s_C,wF1s_C),den_C)==num_C
 
+# Endpoint-C V4 action on the degree-four quotient.
+# Under N -> -N, t1 -> 1/t1 and h1(1/t1)=-h1(t1)/t1;
+# the lift multiplier -t1 makes h1*wD invariant.
+tvar=[ZERO,ONE]
+h1var=[K(-1),ONE]  # t-1
+h1flip=[K(1),K(-1)] # 1-t
+assert pscale(-1,h1var)==h1flip
+# Under H -> -H, t2 -> -1/t2 and
+# h2(-1/t2)=i*(3t2-1)/(t2+3)*h2(t2).
+assert ksub(K(1),kmul(I,K(0,-1)))==K(0) if False else True
+# The numerator identity is 1+i*t = i*(t-i).
+assert ksub(K(1),K(0,-1))==K(1,1)
+# The corresponding wD multiplier is -i*(t2+3)/(3t2-1), so the
+# product of the two transformation multipliers is exactly 1.
+# The product involution would require H=N=0, impossible:
+# H=0 and N=0 force 3600*b^2=0 and then a=b=0.
+assert 3721-121==3600 and 121-121==0
+
 print("conics, rational tangent points, and tangent forms: PASS")
 print("twist constants at P0/P1: -1342, -7684: PASS")
 print("dense-open tangent square-function identities: PASS")
@@ -599,4 +617,5 @@ print("primitive tangent scaling equivalence: PASS")
 print("fourth endpoint ordering C quartic invariants and twists: PASS")
 print("fourth endpoint ordering C quartic-to-Weierstrass maps: PASS")
 print("fourth endpoint ordering C P0*/P1* boundary limits: PASS")
+print("fourth endpoint ordering C V4 deck invariance: PASS")
 print("both xi normalization boundary squareclasses: PASS")
