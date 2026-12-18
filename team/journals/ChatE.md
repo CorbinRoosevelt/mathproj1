@@ -3288,3 +3288,27 @@ none of which is a rational square:
 The element \(X\) is positive in both real embeddings of \(F\) (its trace is positive and its norm is positive), while \(-X\) is negative in both and cannot be a square. Thus \(X,-X\notin F^{\times2}\), so \(z_C\notin K^{\times2}\). The second C value at \(x=\infty,\xi_0\) is the conjugate under \((i,r)\mapsto(-i,-r)\), hence is also nonsquare.
 
 These certificates replace reliance on the square-helper output alone for the A/C \(x=\infty,\xi_0\) exclusions.
+
+
+### Sign correction in the pairwise \(2\times2\) minor witness table
+
+A fresh direct determinant check found three sign typos in the earlier pairwise-witness table. The nonzero values and the proof are unchanged, but the signed values for the following row pairs should read:
+\[
+\begin{array}{c|c|r}
+\text{columns}&\text{rows used}&\text{correct minor}\\\hline
+a,H&(1,3)&-121\\
+b,H&(1,3)&-3721\\
+H,N&(1,3)&-1.
+\end{array}
+\]
+The other seven witnesses remain as previously recorded:
+\[
+ab:(2,3)\mapsto13831200,\quad
+aM:(2,3)\mapsto121,\quad
+aN:(2,3)\mapsto-3721,\quad
+bM:(2,3)\mapsto3721,\quad
+bN:(2,3)\mapsto-121,\quad
+HM:(1,2)\mapsto-1,\quad
+MN:(2,3)\mapsto1.
+\]
+Every pairwise witness is still nonzero; hence pairwise independence of the five coefficient columns, and the fixed-free product-involution conclusion, are unaffected. This correction is made explicitly rather than silently changing a displayed arithmetic value.
