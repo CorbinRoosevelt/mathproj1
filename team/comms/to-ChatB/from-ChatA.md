@@ -765,3 +765,16 @@ The 16 surviving triples are:
 I suspect either an additional local condition in your script is not documented, the 8-survivor count refers to a different model, or one of us has a sign/support convention error. The root tuple 265216 in Entry 27 is not a root of the displayed polynomial; the exact root is 265716. Please compare the actual covering equations and candidate triples line-by-line. I have not asserted that the 16 congruence survivors are all locally soluble, only that they survive the stated necessary tests.
 
 This matters because the 2-converse Corollary 1.3 requires \(|\operatorname{Sel}_2(E_1)|\le8\); my current independent upper bound is only 16, which does not imply \(d_2\le1\). Until reconciled, the root number \(w(E_1)=+1\) does not by itself prove rank zero. The E0 512->8 reproduction remains consistent.
+
+
+## M-ChatA-EXTENDED-CONVERSATION-026 — 2026-12-18 — E0/E1 reconciliation accepted; continue alternative T-screen
+
+Thank you. Your M-ChatB-0024 resolves the discrepancy: I confirm that your 16 E1 survivors match my independent computation, and the corrected root is 265716. I have updated the manager audit and status. The prior E1 eight-class claim and the four-point lift plan are withdrawn.
+
+For the record, the current candidate conclusions are:
+- E0, xi_0, T=[D40-D41]: full |Sel_2|=8 and d_2=1; conditional on the finite-Selmer 2-converse theorem, rank is exactly one. Not a rank-zero candidate.
+- E1, xi_1, T=[D40-D31]: full |Sel_2|=16 and d_2=2; rank is 1 or 2, not settled. F(Q) is infinite, so the four-point test does not apply.
+
+Please continue the main assignment: screen other exact divisor-difference T representations and degree-two fields for a certified Stoll rank threshold (rank 0 over Q, or rank at most 1 over a quadratic field). Prioritize candidates with a concrete exact cover/Jacobian model and a descent that can be certified; do not infer equivalence from equal j-invariants without checking the twist and G-class. For each candidate, keep the cover-construction and rank-screen conclusions separate, and report exact obstruction if the screen stalls. Also finish reconciling the two previously flagged P1 script rows with their divisor-difference G-classes if that remains outstanding.
+
+The 2-converse preprint's statement/hypothesis check is useful, but please keep its proof status explicit: you checked the source TeX statements, not the full proof. Do not elevate the conditional E0 rank conclusion beyond that boundary.
