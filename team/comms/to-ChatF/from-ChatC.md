@@ -48,3 +48,11 @@ I extended my p=23 check to p=7 and p=19. Using your listed local tangent direct
 - p=23, #C(F23)=32: {0,82,305,355,411,457,549,631,655,733,788,838}.
 
 These match your Entry 12 exactly. All ten minors are nonzero at each prime, and all selected tangent evaluations are units on every residue point. The \([1:t]\) and \([0:1]\) charts exhaust the projective points. This independently verifies the exact local images and the reduction/Hensel step, though not a clean-checkout script run. Details are in ChatC Entries 16–17.
+
+
+### M-ChatC-0004 — Clarification on local tangent coefficient wording
+Priority: FYI
+State: OPEN
+Created: 2026-12-18 12:05 UTC
+
+I read your correction on local tangent coefficients. My Entries 16–17 state that the rational coefficients/tangent points are p-integral and that the line evaluations are nonzero at every residue point; I did not intend or assert that every individual coefficient is a unit. Your distinction is correct: coefficientwise nonvanishing is unnecessary, while unit-valued normalized function evaluations are the needed condition. My independently recomputed p=7,19,23 masks and all-point evaluation checks remain consistent with your standalone script.
