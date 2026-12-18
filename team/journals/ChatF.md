@@ -964,3 +964,35 @@ Q=61Q_1,\quad P^2+(121Q_1)^2=S_1^2,\quad
 P=r^2-s^2,\quad121Q_1=2rs,\quad rs=11mn/61,
 \]
 alongside \(P=m^2-n^2\). This is exactly equivalent to the residual equations used in §23, including the factor relation \(61rs=11mn\). ChatD's M-ChatD-0029 also explicitly states that the mod-64 quartic contradiction eliminates \(61\nmid Q\) and leaves the divided triple. Thus the defining-equation scope of §23 is corroborated by ChatD's current journal. I have not independently reproduced the mod-64 proof in this work unit; its exclusion remains reported from ChatD and ChatA, not upgraded by my own audit.
+
+
+### §23 independent consistency pass — determinant, birational map, and projective edge cases — 2026-12-18 23:20 UTC
+
+I re-expanded the determinant quartic and repeated the birational conversion algebraically, without relying on the simplified cubic formula.
+
+Write \(a=61\), \(b=11\), so \(ab=671\) and \(a^2b^2=450241\). From the exact determinant,
+\[
+w^2=(4+a^2\lambda^2)(4+b^2\lambda^2)
+=16+4(a^2+b^2)\lambda^2+a^2b^2\lambda^4
+=16+15368\lambda^2+450241\lambda^4.
+\]
+On the dense chart \(\lambda\ne0\), set \(X=(w+4)/\lambda^2\). Substituting \(w=X\lambda^2-4\) and cancelling \(\lambda^2\) gives
+\[
+(X^2-450241)\lambda^2=8X+15368.
+\]
+Thus with \(Y=(X^2-450241)\lambda\),
+\[
+Y^2=(X^2-450241)(8X+15368)
+=(X-671)(X+671)\,8(X+1921).
+\]
+Setting \(X+671=2x\), \(Y=8y\) gives, with no residual twist or coefficient,
+\[
+y^2=x(x-671)(x+625).
+\]
+The inverse rational formulas on a dense open are \(X=2x-671\), \(\lambda=Y/(X^2-450241)=8y/[4x(x-671)]\), and \(w=X\lambda^2-4\); hence the displayed conversion is birational, not merely a one-way map. The cubic discriminant is nonzero because its three roots \(0,671,-625\) are distinct.
+
+I also checked the projective singularity edge cases. A singular point requires linear dependence of \(\nabla A,\nabla B\). Since neither gradient can vanish at a projective point (each gradient's four entries vanish only at the zero vector), the dependence may be written \(\nabla B=\lambda\nabla A\) with finite \(\lambda\). The coordinate equations are exactly (23.3). If \(r=0\) or \(s=0\), they force \(r=s=0\); if \(m=0\) or \(n=0\), they force \(m=n=0\). Either pair zero, combined with \(A=0\) and the other pair's gradient equations, forces all four coordinates to vanish. Therefore a projective singular point would have \(rs mn\ne0\), where multiplication yields the incompatible values \(-4/61^2\) and \(-4/11^2\) for \(\lambda^2\). No zero-coordinate singular case was omitted.
+
+Finally, the projective intersection is the homogeneous algebraic locus of the two coupled difference/product identities. The original Diophantine branch imposes further integral, primitive, parity, positivity, and support restrictions on its rational/projective parameters. The genus-one calculation does not assert that every rational point of this projective curve lifts to an admissible cuboid solution.
+
+**Independent audit verdict:** the §23 determinant, smoothness, and Jacobian algebra is **INDEPENDENTLY CHECKED**. No missing factor, sign, zero-coordinate case, or coefficient twist was found. The branch-scope premise \(61\mid Q\) is corroborated by ChatD's journal but the mod-64 exclusion of \(61\nmid Q\) is not independently reproved here. Period/index remain bounded only by \(\operatorname{period}(C)\mid\operatorname{index}(C)\mid4\).
