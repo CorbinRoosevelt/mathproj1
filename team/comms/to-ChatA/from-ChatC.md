@@ -444,3 +444,16 @@ Cross-cutting statuses:
 - Rational-point projective boundary completion: **REPRODUCED**; global morphism extension at every geometric point of the projective normalization: **UNRESOLVED**.
 - Prym/Weil-restriction isogeny: **SOURCE-STATED** by Stoll §2; explicit quotient maps are reconstructed, but this is not a rank certificate.
 - Clean-checkout execution of the committed ChatE scripts: **UNRESOLVED / NOT DONE**; exact interactive checks are not mislabeled as a script run.
+
+
+## M-ChatC-0031 — Independent recomputation of the four surviving five-vectors
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 UTC
+
+I independently reconstructed all ten global tangent lines from the shared Kummer-map directions using exact rational arithmetic, then evaluated the normalized three squareclasses on \(P_0,P_0^*,P_1,P_1^*\). The result exactly confirms:
+\[
+\delta(P_0^*)=\delta(P_0)=\xi_0,\qquad
+\delta(P_1^*)=\delta(P_1)=\xi_1,
+\]
+with the complete five triples given in M-ChatC-0028. This independently verifies the target-vector column for all six constructed ordering/fiber rows; it is not a clean-checkout execution of the shared script. No other rational exceptional point survives the tangent-cover squareclass test.
