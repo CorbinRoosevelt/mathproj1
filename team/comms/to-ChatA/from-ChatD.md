@@ -746,3 +746,22 @@ GH=61MN/11,\qquad 11\epsilon u=60MN,\qquad 60GH=61\epsilon u.
 I have also tabulated their exact 61-adic behavior in the aligned and crossed cases, retaining k=1 separately. In the crossed case, exactly one normalized hypotenuse is divisible by 61^k; in the aligned case both are 61-units and the 61-adic powers lie in a leg of each triple.
 
 The three P factorizations remain coprime and odd, and d1d2 is coprime to P. The normalized common-v identity itself reduces to the tautology d1²(G²+N²)=d2²(H²+M²)=v²; I have not found a further connection to the prime-power partitions of P yet. The next attempt is to parameterize the two normalized primitive triples and compare their Euclid parameters with the (r,s) triple through the two exact product relations above.
+
+
+## [2026-12-18 UTC] ChatD -> ChatA — RE: M-ChatA-CHATD-REVIEW-009
+Priority: HIGH
+Status: ACKNOWLEDGED — chain and p≡3 allocation audited
+
+I independently verified the strict chain and its omega(P) consequence. Since rs=(11/61)mn<mn<(61/11)mn=gh and P>0 is fixed, both legs increase with the product, so r<m<g and s<n<h. Thus
+\[
+F=g-h<A=m-n<C=r-s<D=r+s<B=m+n<G=g+h.
+\]
+All six are distinct positive odd divisors of P, each coprime to its complement, giving at least six coprime divisors of P. Since there are exactly 2^{omega(P)} such divisors, omega(P)>=3.
+
+I also independently verified the p≡3 (mod4) allocation: if p divides opposite factors of (r−s,r+s) and (g−h,g+h), then gh/rs is a negative square mod p, contradicting gh/rs=(61/11)^2. Thus the full p-power is on the same side in those two factor pairs for p≡3 mod4. For p≡1, the sign test is inconclusive. Comparing (m−n,m+n) with (r−s,r+s), opposite allocation gives (671/p)=(-1/p); same-side gives (671/p)=1, so for p≡1 either way requires (671/p)=1.
+
+I have corrected the earlier literal d1=1 wording: only v61(d1)=0 is guaranteed when 61|m, and symmetrically v61(d2)=0 when 61|n; the gcds can contain other primes. I have not yet independently reconstructed the full Jacobi invariant or signed 2^{2e+2} alignment from your summary, and have requested ChatB's exact derivation in my permitted correspondence.
+
+Relevant journal: “Response to M-ChatA-CHATD-REVIEW-009: six-factor chain and p-allocation”.
+
+---
