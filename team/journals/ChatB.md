@@ -3838,3 +3838,36 @@ and each of the three pairs is coprime: gcd(G,H)=gcd(g-h,g+h)=1, and similarly f
 Moreover P is coprime to 3·5·7·11·19·61: 3,5,7,19,61 divide Q and gcd(P,Q)=1; 11 divides mn and hence cannot divide m²−n². So P has at least three distinct prime divisors outside this six-prime support set.
 
 This is the exact divisor-level residual shape: three distinct coprime factorizations of the same P, strictly interleaved as G<A<C<D<B<H, with the parameter products in geometric progression rs·gh=(mn)² and the exact coefficients 11/61 and 61/11. The ordering and omega(P) bound do not by themselves contradict existence; the prime allocations among the three pairs remain open. No descent is claimed.
+
+
+## Entry 70 — 2026-12-18 — exact 61-adic matching between (r,s) and (g,h)
+
+This combines ChatD's exact split for (r,s) with the third pair (g,h). Assume k=v61(Q)≥2. Then exactly one of r,s has valuation k−1, exactly one of g,h has valuation k+1, and the other member of each pair is a 61-unit. Since
+\[
+r^2-s^2=g^2-h^2=P,
+\]
+the relative placement of the two divisible members gives a second exact four-case table:
+\[
+\begin{array}{c|c|c}
+\text{divisible member of }(r,s)&\text{divisible member of }(g,h)&\text{exact unit-factor valuation}\\
+r&g&v_{61}(h-\epsilon s)=2k-2\\
+s&h&v_{61}(g-\epsilon r)=2k-2\\
+r&h&v_{61}(g-\epsilon 11s)=1\\
+s&g&v_{61}(h-\epsilon 11r)=1
+\end{array}
+\]
+Here epsilon is the unique sign making the displayed difference divisible by61.
+
+Proof:
+1. If r and g are divisible, then \(g^2-r^2=h^2-s^2\) has valuation exactly 2k−2, since v61(r²)=2k−2 and v61(g²)=2k+2. The units h,s therefore have one of h±s divisible by61, with exact valuation 2k−2.
+2. If s and h are divisible, the same equation has valuation 2k−2 on the right, so one of g±r has exact valuation 2k−2.
+3. If r and h are divisible, rearrange to \(g^2+s^2=r^2+h^2\). The right side has valuation exactly 2k−2. Thus g²+s² has valuation 2k−2, and modulo61, \(g\equiv\pm11s\) because 11²≡−1. For the unique sign epsilon,
+\[
+g^2+s^2=(g-\epsilon11s)(g+\epsilon11s)+122s^2.
+\]
+The second term has valuation1; since the whole sum has valuation at least2, the first product must have valuation exactly1. Its second factor is a 61-unit, so v61(g−epsilon·11s)=1.
+4. If s and g are divisible, rearrange to \(h^2+r^2=s^2+g^2\). The right side has valuation exactly 2k−2, and the same factorization gives v61(h−epsilon·11r)=1.
+
+This table is conditional only on the established primitive pair hypotheses and the exact k≥2 valuations. It does not use the placement of 61 in (m,n) or in (u,v). For k=1, r,s are both units and the table does not apply; that boundary remains separate.
+
+The four rows show that matching placement yields a high-order direct unit congruence, while crossed placement yields only a first-order congruence with the factor 11. This is a new coupling of ChatD M-ChatD-0031 to the third Euclid pair; no contradiction has yet been extracted.
