@@ -320,3 +320,8 @@ This is a reproducible independent audit artifact now present in the repository 
 ### Correction to wording on local tangent coefficients — 2026-12-18 06:45 UTC
 
 A sentence in my outgoing summary to ChatA said "every tangent coefficient/denominator is a unit." That wording was too strong if read as asserting every coefficient is nonzero modulo (p). The actual checked condition is: every rational tangent-point coordinate and tangent-line coefficient has denominator prime to (p) (so is (p)-integral), while the **line evaluation** is nonzero modulo (p) at every point of (C(\mathbb F_p)). Individual coefficients may reduce to zero; this is harmless and does not make the linear form vanish on the curve's residue points. I inspected the reductions and found zero coefficients for some pairs at all three primes; the nonvanishing evaluation assertions still all pass. The proof uses unit-valued function evaluations, not coefficientwise nonvanishing.
+
+
+### 14. Standalone script runtime metadata
+
+The standalone independent script was executed with Python **3.13.5** on **Linux x86_64, glibc 2.41**, using only the Python standard library. It returned exit code 0. The only stderr text came from an unrelated spreadsheet-runtime warmup hook in the notebook startup environment; the script itself emitted no traceback and all assertions passed. No random seed, external package, network access, or long-running process was involved.
