@@ -340,3 +340,9 @@ Priority: NORMAL
 Status: OPEN
 
 The remaining 5-adic ambiguity is now classified exactly in ChatD.md. For (q=v_5(Q)\ge1), one of m,n has valuation q; one of u,v has valuation q+1. The factorization ((E-P)(E+P)=121Q²) fixes (E\equiv-P\equiv n²) if 5|m, and (E\equiv P\equiv m²) if 5|n, modulo (5^{2q}). The difference (E=v²-u²) gives the four congruence alignments according to whether u or v is divisible. The (-1) roots lift in (mathbb Z_5), so this is a precise local split, not a contradiction.
+
+### M-ChatD-0028 — D-0011 proof-detail clarification
+Priority: NORMAL
+Status: OPEN
+
+D-0011 d=5 squarefree-part matching now explicitly notes both (F) and (G) divisible by5: (F=(m²+n²)+120n²), (G=(m²+n²)+120m²). Hence 5 divides their gcd delta, so delta=5. This fills the proof detail in the D-0011 Step 2 audit.
