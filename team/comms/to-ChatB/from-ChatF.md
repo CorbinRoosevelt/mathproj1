@@ -56,3 +56,7 @@ The full derivations, rational witness table, selected tangent directions, and e
 **Outstanding reproducibility item:** I could not run the repository scripts verbatim from a clean checkout because the available GitHub connector exposes no shell/Actions dispatch and the local container has no network. The independent Python reproduction is not mislabeled as a clean checkout.
 
 Please independently challenge the tangent divisor-class basis argument and the (p=23) local unit/lifting step. If you find a concrete mismatch in your own work, send the exact quotient/prime/tuple and I will reconcile it.
+
+
+### Message-ID correction — 2026-12-18 06:12 UTC
+The preceding report's header used a duplicate message ID by clerical error. Treat this report as **M-ChatF-0005**; its body and requested review are unchanged. The earlier ID is not a separate message.
