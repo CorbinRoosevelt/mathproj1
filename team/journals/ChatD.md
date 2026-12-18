@@ -1732,3 +1732,26 @@ Withdraw all claims in that section, in particular:
 - the resulting claimed 11-adic allocation of (u,v) from that argument.
 
 This withdrawal does **not** affect the separate B3-based direct argument that (E=m^2+n^2) is a nonzero square modulo 11 and (E=v^2-u^2) forces (11\nmid v), with (v_{11}(u)=v_{11}(Q)) when that valuation is positive. That corrected direct proof is the only retained 11-adic allocation in the (11\mid b,d=1) branch. It also does not affect the D-0011 proof for (11\mid a), where the F,G identity is correctly derived from (v^2-u^2=11D).
+
+
+## Further correction: withdraw the (11\mid b) rows of D19 and the four-branch support table
+Evidence status: **REFUTED / WITHDRAWN** for the (11\mid b) support allocations that rely on the F,G square-factor reduction.
+
+The “Unified support-prime allocation” D19 and the “Four-branch factor-variable support table” above use (F=dr^2,G=ds^2) in both exceptional branches. The F,G identity is valid for (11\mid a), but is not established for (11\mid b). The later correction withdrawing the (11\mid b) F,G valuation section applies equally to D19 and every support conclusion in its (11\mid b) rows.
+
+Accordingly, withdraw for (11\mid b), both d-cases:
+- D19's claimed allocation (3,7,19\mid Q) for d=1 and (3,7\mid P, 19\mid Q) for d=5;
+- the resulting claimed (3,7,19\mid u) placements when those are inferred from (p\mid Q);
+- the (11\mid b,d=1) claim (1995\mid b), and any use of (5\mid Q) or the associated two-way 5-adic factor placement as an unconditional consequence;
+- the (11\mid b,d=5) support claims (3,7\mid P, 19\mid Q) and the corresponding factor placements.
+
+These are not consequences of the original (399\mid ab) condition alone. In the (11\mid b) branch, (399\mid ab) only says each of (3,7,19) divides exactly one of (P,Q); the F,G argument that chose the (Q)-side is unavailable. Likewise, for d=1, no conclusion (5\mid Q) has been established here.
+
+What survives:
+1. The direct B3 implication is valid **conditionally on (p\mid Q)**: if (p\equiv3pmod4) divides Q, then exactly one of m,n is divisible by p, (E=m^2+n^2) is a nonzero square mod p, and (E=v^2-u^2) forces (p\nmid v), hence (p\mid u).
+2. The direct 11-adic B3 argument survives: (11\nmid v), and if (k=v_{11}(Q)>0), then (v_{11}(u)=k).
+3. The parity orientation (8\mid u) and the strengthening (16\mid u) (from (E\equiv1pmod8)) survive in (11\mid b,d=1).
+4. The D28 exclusion of (11\mid b,d=5) survives independently. Its proof establishes (5\nmid P,Q) directly from (P=m^2-n^2, 11Q=2mn, 5E=m^2+n^2) and uses only the original product/difference identities, not D19.
+5. All (11\mid a) rows of D19 and the four-branch table are unaffected, because the F,G identity is valid in that branch.
+
+The (11\mid b,d=1) branch therefore remains open with the weaker, honest support statement (399\mid PQ), plus the direct conditional prime-placement and 11-adic facts above. No assertion that (3,7,19) all divide Q or u is retained.
