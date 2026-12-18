@@ -814,3 +814,20 @@ The three rational 2-torsion roots have pairwise differences
 976=16\cdot61,\qquad 15376=16\cdot31^2,\qquad 14400=120^2.
 \]
 This monic model is the convenient form for any subsequent 2-descent. It is equivalent to the quartic determinant double cover; no rank or torsor-solubility conclusion is implied.
+
+
+### Preferred minimal-looking model for the B6 Jacobian
+
+A further shift and scaling simplify the monic model in §22. Starting from
+\[
+Y^2=(X-488)(X+488)(X+14888),
+\]
+put (x_1=X+488), then (x_1=16x, Y=64y). The equation becomes
+\[
+E:\quad y^2=x(x-61)(x+900)=x^3+839x^2-54900x.
+\]
+The pairwise differences of the roots (0,61,-900) are (61,900=30^2,961=31^2). This is the most convenient integral full-2-torsion model for a possible descent. In terms of the intermediate cubic (Y_c^2=(\xi^2-1)(488\xi+14888)), the combined map is
+\[
+x=\frac{61}{2}(\xi+1),\qquad y=\frac{61}{8}Y_c.
+\]
+Direct substitution verifies the model. This replaces the larger monic model as the preferred presentation; no rank or torsor conclusion is implied.
