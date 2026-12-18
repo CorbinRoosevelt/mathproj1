@@ -225,6 +225,51 @@ assert not rational_square(F(64152000000,436030501))
 # For xi0, W^2=3600^2 at s=0; s=infinity would require sqrt(-1).
 assert rational_square(F(3600**2))
 
+def rational_sqrt(z):
+    if z < 0:
+        return None
+    n,d=isqrt(z.numerator),isqrt(z.denominator)
+    return F(n,d) if n*n==z.numerator and d*d==z.denominator else None
+
+def square_in_Qrho(z):
+    A,B=z
+    d=rational_sqrt(A*A+R2*B*B)
+    if d is None:
+        return False
+    u2=(A+d)/2
+    v2=(d-A)/(2*R2)
+    return rational_square(u2) and rational_square(v2)
+
+# x=0: xi0 has W=+/-3600 at s=0 on both components; s=infinity is -1.
+assert div(peval(fplus,q(0)),gamma0p)==q(F(3600**2))
+assert div(peval(fminus,q(0)),gamma0m)==q(F(3600**2))
+assert not square_in_Qrho(div(fplus[4],gamma0p))
+assert not square_in_Qrho(div(fminus[4],gamma0m))
+# xi1 has no rational quotient point at s=0 or s=infinity.
+assert not square_in_Qrho(div(peval(fplus,q(0)),gamma1p))
+assert not square_in_Qrho(div(peval(fminus,q(0)),gamma1m))
+assert not rational_square(F(-35640000,226981))
+assert not rational_square(F(64152000000,436030501))
+
+# x=1: s=50,72. F+ is a branch point at both; F- has only xi1 at s=50.
+for ss in (50,72):
+    assert peval(fplus,q(ss))==q(0)
+assert not square_in_Qrho(div(peval(fminus,q(50)),gamma0m))
+assert div(peval(fminus,q(50)),gamma1m)==q(F(6100**2))
+assert not square_in_Qrho(div(peval(fminus,q(72)),gamma0m))
+assert not square_in_Qrho(div(peval(fminus,q(72)),gamma1m))
+
+# x=-1: s=-50,-72. F- is a branch point at both; F+ has only xi1 at s=-50.
+for ss in (-50,-72):
+    assert peval(fminus,q(ss))==q(0)
+assert not square_in_Qrho(div(peval(fplus,q(-50)),gamma0p))
+assert div(peval(fplus,q(-50)),gamma1p)==q(F(6100**2))
+assert not square_in_Qrho(div(peval(fplus,q(-72)),gamma0p))
+assert not square_in_Qrho(div(peval(fplus,q(-72)),gamma1p))
+
+# x=3/5 requires sqrt(97), not in Q(rho); x=infinity requires s=+/-60i.
+assert not rational_square(F(97))
+
 # Boundary limits at P0*, P1* for both imaginary-split genus-one maps.
 # P0 and P0* both have t1=infinity, hence h1=1; t2+/-=-1 on P0*.
 h1_p0=q(1)
@@ -268,4 +313,5 @@ print("explicit tangent-cover twist normalizations: PASS")
 print("quartic-to-Weierstrass maps and inverse scalings: PASS")
 print("P0*/P1* boundary limits on both imaginary split quotients: PASS")
 print("imaginary split xi1 boundary quotient-point square tests: PASS")
+print("all imaginary-split exceptional rational parameters: PASS")
 print("V4 fixed branches and genus-one Riemann-Hurwitz check: PASS")
