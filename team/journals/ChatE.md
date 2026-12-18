@@ -749,3 +749,6 @@ For the two representatives, this source formula gives exactly
 \gamma_{D,1}=\ell_{21}(P_1)\ell_{34}(P_1)=-5155964.
 \]
 This closes the requested divisor-function/twist comparison at the level of Stoll's theorem. The independent review of the precise pullback-divisor notation remains useful, but the construction is no longer justified merely by point membership.
+
+
+**Updated status after the connecting-class derivation:** the rational tangent twists for the exact representatives \(P_0,P_1\) are now marked SOURCE-STATED + EXACT GAMMA MATCH (Stoll §2 covering-collection formula), rather than merely “point-compatible/reconstructed.” The geometric nonzero class and divisor-function check are exact. The only independent-review caveat remaining on this part is whether the divisor-label/trivialization convention matches the team's canonical notation exactly.
