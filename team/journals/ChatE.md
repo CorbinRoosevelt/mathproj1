@@ -2709,3 +2709,52 @@ so
 \frac{f(P_0)}{f(P_1)}=\frac{671}{3842}.
 \]
 The numerator \(671=11\cdot61\) and denominator \(3842=2\cdot17\cdot113\) are coprime squarefree integers, so the ratio is not a rational square. If the rational divisor \(D_{21}+D_{34}-L\) were principal over \(\overline{\mathbb Q}\), Hilbert 90 would allow a rational function with this divisor to be chosen over \(\mathbb Q\), forcing the displayed ratio to be a rational square. Hence this same half-divisor class is geometrically nonzero. This is a direct coordinate-level verification of the divisor and nonzero witness accepted in ChatB Entries 57–58.
+
+
+### Generic quartic-to-Jacobian scaling identity — symbolic derivation
+
+This closes the algebraic normalization step behind the \(\lambda=3\gamma/2\) entries for every A–D model without relying on a model-specific script. Let a quartic with a rational basepoint be written
+\[
+g(u)=Au^4+Bu^3+Cu^2+Du+q^2,\qquad q\ne0,
+\]
+and set \(k=D/(2q)\). On \(Y^2=g(u)\), define
+\[
+X=\frac{Y+q+ku}{u^2},\qquad
+Z=2(X^2-A)u-(2kX+B).
+\]
+Substitution \(Y=Xu^2-q-ku\) into the quartic gives the quadratic relation
+\[
+(X^2-A)u^2-(2kX+B)u+(k^2-2qX-C)=0,
+\]
+whose discriminant is \(Z^2\). Hence, with \(X_W=8qX\), \(Y_W=8qZ\),
+\[
+Y_W^2=X_W^3+4CX_W^2+
+32q(kB-2qA)X_W+
+64q^2\bigl(B^2+4A(k^2-C)\bigr).
+\]
+The shift \(x_s=X_W+4C/3,\ y_s=Y_W\) removes the quadratic term. Direct expansion gives
+\[
+A_s=32q(kB-2qA)-\frac{(4C)^2}{3}
+=-\frac{16}{3}I_g,
+\]
+\[
+B_s=\frac{2(4C)^3}{27}
+-\frac{(4C)\,32q(kB-2qA)}3
++64q^2(B^2+4A(k^2-C))
+=-\frac{64}{27}J_g,
+\]
+where
+\[
+I_g=12Aq^2-3BD+C^2,\quad
+J_g=72ACq^2+9BCD-27AD^2-27B^2q^2-2C^3.
+\]
+Now write the actual Stoll twist as \(\gamma W^2=f(u)\), with \(g=f/\gamma\). Its quartic invariants are \(I_g=I_f/\gamma^2\), \(J_g=J_f/\gamma^3\). Scaling the short model by
+\[
+x=\lambda^2x_s,\qquad y=\lambda^3y_s,\qquad \lambda=\frac{3\gamma}{2}
+\]
+therefore gives
+\[
+\lambda^4A_s=-27I_f\gamma^2,\qquad
+\lambda^6B_s=-27J_f\gamma^3.
+\]
+This is exactly the Jacobian model used for each A–D twist. The derivation is valid whenever the chosen basepoint chart has \(q\ne0\); the reciprocal/projective charts handle the omitted parameter values. It verifies the universal scaling convention and the coefficient formula, not a global rational-point enumeration.
