@@ -2604,3 +2604,36 @@ M,N&(2,3)&1
 \end{array}
 \]
 This explicitly supplies the rank-two condition on every two-column submatrix used in excluding the \(P^1\) eigenspace of \(\sigma_i\sigma_j\).
+
+
+### Dual-isogeny degree and exact \(G=\ker\phi\) count (expanded)
+
+For clarity, once the five quotient maps \(\pi_i:C\to E_i\) have been shown to have diagonal composition matrix,
+\[
+\pi_{j,*}\pi_i^*=
+\begin{cases}
+[2]_{E_i},&i=j,\\
+0,&i\ne j,
+\end{cases}
+\]
+define
+\[
+\phi:J(C)\longrightarrow \prod_{i=0}^4 E_i,\qquad
+\phi=(\pi_{i,*})_i,
+\quad
+\widehat\phi=\sum_{i=0}^4\pi_i^*.
+\]
+The pullback/norm duality under the principal polarizations identifies \(\widehat\phi\) as the dual isogeny, and the composition identity is
+\[
+\phi\widehat\phi=[2]_{\prod E_i}.
+\]
+The target has dimension five, so \(\deg[2]=2^{10}\). It follows that \(\phi,\widehat\phi\) are isogenies; dual isogenies have equal degree, hence
+\[
+\deg\phi=\deg\widehat\phi=2^5=32.
+\]
+Moreover, \(\ker\widehat\phi\subseteq(\prod E_i)[2]\), since \(\widehat\phi(x)=0\) implies \(2x=\phi\widehat\phi(x)=0\). The image of the full \(2\)-torsion under \(\widehat\phi\) therefore has cardinality
+\[
+\frac{|(\prod E_i)[2]|}{|\ker\widehat\phi|}
+=\frac{2^{10}}{2^5}=2^5=32.
+\]
+For \(x\in(\prod E_i)[2]\), \(\phi\widehat\phi(x)=2x=0\), so this image is contained in \(\ker\phi\). Since \(|\ker\phi|=\deg\phi=32\), it is exactly \(\ker\phi\). The adjacent-edge divisor differences described in ChatB Entry 57 generate this image, giving the geometric \(G=\ker\phi\) and \(\dim_{\mathbb F_2}G=5\). This count is independent of whether some \(E_i\) happen to be isomorphic as elliptic curves; the vanishing of the off-diagonal compositions is the essential input, already independently checked above through the genus-zero \(V_4\) quotients and ramified-pullback injectivity.
