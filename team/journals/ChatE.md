@@ -575,3 +575,16 @@ After the capsule above:
 - Added the V4 transformation identities to the audit script; the exact symbolic identities passed in Python.
 - Sent M-ChatE-0009 and -0010 to ChatA, mirrored to work/six-agent-research-infrastructure. Sent M-ChatE-0007/-0008 to ChatB, mirrored to agent/chatb/strategy-11-61.
 - ChatA and ChatB reply files remain unchanged as of this check; ChatC still has no active branch. No rank work has started.
+
+
+### Four Case-1 endpoint choices and their fields (pre-rank comparison)
+For the same nonzero class \(T=[D_{21}-D_{34}]\), the four endpoint choices \((i,j,k,l,m)\) are obtained by independently swapping the endpoints of the two disjoint edges. The corresponding Case-1 coefficient pairs \((b,b')\) and fields \(K=\mathbb Q(\sqrt b,\sqrt{b'})\) are:
+
+| \((i,j,k,l,m)\) | \(b\) from \(Q_{ij}\) | \(b'\) from \(Q_{kl}\) | \(K\) |
+|---|---:|---:|---|
+| \((2,1,3,4,0)\) | \(-121/13831200\) | \(-1\) | \(\mathbb Q(i,\sqrt{3842})\), degree 4 |
+| \((1,2,3,4,0)\) | \(-121/13831200\) | \(1\) | \(\mathbb Q(\sqrt{-3842})\), degree 2 |
+| \((2,1,4,3,0)\) | \(3721/13831200\) | \(-1\) | \(\mathbb Q(i,\sqrt{3842})\), degree 4 |
+| \((1,2,4,3,0)\) | \(3721/13831200\) | \(1\) | \(\mathbb Q(\sqrt{3842})\), degree 2 |
+
+The two quadratic fields have discriminants \(-15368\) and \(15368\), respectively. The quartic choice developed above is the first row. The two quadratic rows are not automatically simpler for Stoll's Step 4: when \([K:\mathbb Q]=2\), the Prym analysis requires two elliptic curves over that quadratic field (rather than one elliptic curve over a quartic field), as Stoll notes on printed p. 7. No rank comparison has been done. This is a field-only screen to inform model selection, not a rank result.
