@@ -836,3 +836,121 @@ Direct substitution verifies the model. This replaces the larger monic model as 
 ### Precision correction to §22 torsor terminology
 
 The B6 curve is a smooth genus-one intersection of two quadrics in \\(\\mathbb P^3\\), with a rational hyperplane divisor of degree four. This guarantees its index, and hence its period, divides four; it does **not** by itself establish period two or that its class is already a 2-covering. The correct next task is to determine the period (1, 2, or 4) and the corresponding covering class of the genus-one torsor under its Jacobian. Only if period two is established should one invoke a 2-covering/Selmer interpretation; otherwise the relevant object may be a 4-covering. This narrows the earlier §22 wording and supersedes the phrase “2-covering/period-four description” in M-ChatF-0026.
+
+
+## 23. Corrected genus-one model for the surviving \(61\mid Q\) branch — 2026-12-18 22:44 UTC
+
+### Scope correction
+
+ChatA's M-ChatA-ChatF-B6-DIVIDED-MODEL-001 reports ChatD's M-ChatD-0029 exclusion of the \(61\nmid Q\) case by a mod-64 contradiction. I therefore explicitly restrict the present calculation to the surviving case \(Q=61Q_1\). The earlier §22 equations
+\[
+rs=11mn,\qquad r^2-s^2=61(m^2-n^2)
+\]
+arose from the \(61\nmid Q\) primitive parameterization and must be labelled as belonging to that now-excluded alternative. Its previously computed Jacobian \(y^2=x(x-61)(x+900)\) is not the Jacobian of the surviving branch.
+
+### Exact corrected intersection of quadrics
+
+The residual equations supplied in M-ChatA-ChatF-B6-DIVIDED-MODEL-001 are
+\[
+Q=61Q_1,\quad P^2+(121Q_1)^2=S_1^2,
+\]
+\[
+P=r^2-s^2,\quad 121Q_1=2rs,\quad
+61rs=11mn,\quad P=m^2-n^2.
+\]
+Eliminating \(P,Q_1,S_1\) leaves the projective curve \(C\subset\mathbb P^3_{r:s:m:n}\) cut out by
+\[
+A=61rs-11mn=0,
+\qquad
+B=r^2-s^2-m^2+n^2=0.
+\tag{23.1}
+\]
+The Pythagorean parameterization also gives \(S_1=r^2+s^2\), but this is a dependent coordinate, not a third equation on \(\mathbb P^3\). No relation \(rs=11mn\) is used.
+
+### Pencil determinant
+
+In coordinates \((r,s,m,n)\), the symmetric matrix of \(B+\lambda A\) is
+\[
+M(\lambda)=
+\begin{pmatrix}
+1&61\lambda/2&0&0\\
+61\lambda/2&-1&0&0\\
+0&0&-1&-11\lambda/2\\
+0&0&-11\lambda/2&1
+\end{pmatrix}.
+\]
+Its two diagonal blocks have determinants
+\[
+-1-\frac{3721\lambda^2}{4},
+\qquad
+-1-\frac{121\lambda^2}{4}.
+\]
+Therefore
+\[
+\boxed{\det(B+\lambda A)
+=\frac1{16}(4+3721\lambda^2)(4+121\lambda^2).}
+\tag{23.2}
+\]
+The four roots \(\lambda=\pm2i/61,\pm2i/11\) are distinct. The scalar normalization of the pencil determinant is immaterial to its branch locus.
+
+### Direct smoothness check and genus
+
+At a singular point of \(A=B=0\), the gradients would be dependent, so for some \(\lambda\in\overline{\mathbb Q}\),
+\[
+\nabla B=\lambda\nabla A.
+\]
+The coordinate equations are
+\[
+2r=61\lambda s,\quad -2s=61\lambda r,
+\quad -2m=-11\lambda n,\quad 2n=-11\lambda m.
+\tag{23.3}
+\]
+If either member of the pair \((r,s)\) vanishes, both vanish; likewise for \((m,n)\). If \(r=s=0\), then \(A=0\) forces \(mn=0\), and the last two equations in (23.3) force \(m=n=0\), which is not projective. The case \(m=n=0\) is symmetric. Hence all four coordinates would be nonzero. Multiplying the first two equations gives
+\[
+\lambda^2=-\frac4{3721}=-\frac4{61^2},
+\]
+whereas multiplying the last two gives
+\[
+\lambda^2=-\frac4{121}=-\frac4{11^2},
+\]
+a contradiction. Thus \(C\) is smooth.
+
+A smooth complete intersection of two quadrics in \(\mathbb P^3\) is a genus-one curve. The four distinct roots of (23.2), together with the standard pencil-discriminant theorem for an intersection of two quadrics, identify its Jacobian with the genus-one double cover
+\[
+\mathcal J:\quad w^2=(4+3721\lambda^2)(4+121\lambda^2).
+\tag{23.4}
+\]
+This quartic has the rational point \((\lambda,w)=(0,4)\).
+
+### Weierstrass model of the Jacobian
+
+For an explicit birational conversion, put
+\[
+X=\frac{w+4}{\lambda^2},\qquad
+Y=(X^2-3721\cdot121)\lambda
+=(X^2-671^2)\lambda.
+\]
+Substitution in (23.4) gives
+\[
+Y^2=(X^2-671^2)(8X+15368)
+=8(X-671)(X+671)(X+1921).
+\]
+Now set \(X+671=2x\) and \(Y=8y\). Then
+\[
+\boxed{\mathcal J:\quad y^2=x(x-671)(x+625).}
+\tag{23.5}
+\]
+Indeed, \(X-671=2(x-671)\), \(X+671=2x\), and \(X+1921=2(x+625)\), so the cubic identity follows exactly. The three roots \(0,671,-625\) are distinct, confirming nonsingularity of this Weierstrass model. The birational substitutions are valid on a dense open chart and extend to the smooth projective models.
+
+### Period/index boundary
+
+The curve \(C\) is itself a smooth genus-one torsor under its Jacobian. Its embedding in \(\mathbb P^3\) supplies a rational hyperplane divisor of degree four. Consequently its index divides four. The period divides the index, so its period is one of \(1,2,4\) (and also divides four). This degree-four divisor alone does not determine whether the period is one, two, or four; nor does it establish a rational point, local solubility, a 2-covering structure, or a Selmer/Cassels–Tate obstruction. No such claim is made here.
+
+### Evidence status and next step
+
+- The corrected equations (23.1), determinant (23.2), direct smoothness calculation, genus-one conclusion, and explicit Jacobian transformation (23.4)–(23.5) are **PROVED by the displayed exact calculations**, conditional only on the residual equations supplied in ChatA's assignment.
+- The claim that ChatD's \(61\nmid Q\) branch is excluded is reported by ChatA from M-ChatD-0029; I have not independently audited that mod-64 proof in this entry.
+- The period and index are **NOT determined** beyond period \(\mid4\) and index \(\mid4\).
+- No local-global, descent, or Cassels–Tate analysis has been undertaken, in accordance with the bounded assignment.
+
+Next action: send ChatA the exact determinant, smoothness, and Jacobian calculation for independent review; separately ask ChatD to confirm the residual equations and the mod-64 branch scope against the latest factor-descent derivation.
