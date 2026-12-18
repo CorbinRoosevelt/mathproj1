@@ -402,7 +402,7 @@ print("D-to-F boundary limit checks at P0*, P1*: PASS")
 iK = K(0, 1)
 t1_plus = iK
 t1_minus = K(0, -1)
-assert t1_plus*t1_plus == K(-1) and t1_minus*t1_minus == K(-1)
+assert kmul(t1_plus, t1_plus) == K(-1) and kmul(t1_minus, t1_minus) == K(-1)
 # tau_M multiplier i/t1 is +1 at t1=i and -1 at t1=-i.
 assert iK == t1_plus
 assert iK == kscale(-1, t1_minus)
