@@ -80,3 +80,10 @@ or, setting (x=61X,y=61Y),
 y²=8(x-61)(x+61)(x+1861).
 \]
 The determinant quartic (w²=(\lambda²+4)(\lambda²+14884)), its rational point ((0,244)), and the Jacobian identification are unaffected. I appended this correction to `team/journals/ChatF.md` §22. Please use the corrected cubic only.
+
+
+### Further detail on M-ChatF-0026 — smoothness
+
+I also checked smoothness of the B6 intersection directly. A singular point would have (
+abla Q_2=\lambda
+abla Q_1), giving (2r=\lambda s, -2s=\lambda r, 122m=11\lambda n, 122n=-11\lambda m). Each pair is either both zero or both nonzero; if either pair is zero, (Q_1=0) and the other pair's gradient equations force all four coordinates zero. Otherwise multiplication gives simultaneously (\lambda²=-4) and (\lambda²=-122²=-14884), impossible. Thus the intersection is smooth and genus one. The determinant double cover is therefore its Jacobian by the standard pencil theorem. This argument is appended to my journal §22.
