@@ -1024,3 +1024,38 @@ using \((60r)^2+121^2=61^4\). These are explicit rational-parameter ECC points, 
 
 
 The exact audit script has now been extended to check the \(F(K)\) square equations for \(P_0^*,P_1^*\) as well: it verifies \(w_F^2=-1\) for \(P_0^*\) and \(w_F^2=((60r+121i)/3721)^2\) for \(P_1^*\). The equivalent exact field assertions passed in Python.
+
+
+### Boundary evaluation of the explicit \(D\to F\) map at \(P_0^*,P_1^*\)
+The dense-open formulas also give the stated \(F(K)\) points after taking limits at the exceptional denominators.
+
+At \(P_0^*=(0:1:-1:-11:-61)\), both \(t_1\) and \(t_2\) are initially \(0/0\) or have zero denominator. In the chart \(b=1\), with local parameter \(a\),
+\[
+M=-11-\frac{3721}{22}a^2+O(a^4),\quad
+N=-61-\frac{121}{122}a^2+O(a^4),\quad
+H=-1-\frac12a^2+O(a^4).
+\]
+Hence \(61M-11N=-(6915600/671)a^2+O(a^4)\), so \(t_1\to\infty\); also \(t_2=a/(H+1)\to\infty\). Therefore \(h_1\to1\), \(h_2\to1/3\), \(h\to1/3\), and
+\[
+w_F=\frac{h}{h(P_0)}w_D
+\longrightarrow \frac{1}{3i}(\pm3)=\mp i.
+\]
+This matches the quotient equation \(w_F^2=-1\).
+
+At \(P_1^*=(1:0:-1:-61:-11)\), the dense-open parameters are finite:
+\[
+t_1=-r/60,\qquad t_2=-1,\qquad
+h_1=1-60i/r,\qquad h_2=(1+i)/4.
+\]
+Thus
+\[
+\frac{h}{h(P_1)}
+=\frac{i}{2}\frac{r-60i}{r+60i},
+\]
+and using \(r^2=3842\),
+\[
+2\frac{h}{h(P_1)}
+=i\frac{r-60i}{r+60i}
+=\frac{60r+121i}{3721}.
+\]
+With \(w_D=\pm2\), the map gives \(w_F=\pm(60r+121i)/3721\), exactly the previously computed \(F(K)\) point. This verifies the \(D\to F\) map at the nontrivial known lifts, including the \(P_0^*\) boundary limit.
