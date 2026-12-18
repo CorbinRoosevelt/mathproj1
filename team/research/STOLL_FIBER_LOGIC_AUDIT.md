@@ -178,3 +178,60 @@ ChatE's deliverable must be a selected explicit construction for both coset repr
 ChatB's independent task is to audit the source-level maps/quantifiers and screen alternative \(T\)-representations for usable certified rank bounds. The previously tested \(T=[D_{02}-D_{13}]\) candidate has a proved rank lower bound \(\ge1\) for its rational-field \(\xi_0\) Jacobian, so that representation cannot meet the rank-zero condition; this is candidate-specific and does not exclude other \(T\)'s.
 
 **No conclusion of fiber emptiness or global nonexistence is claimed by this audit.**
+
+
+## 7. Independent arithmetic check of ChatB's two rank-lower-bound certificates
+
+I independently recomputed the rational point equations, duplication formulas, and finite-field group orders in ChatB Journal Entries 23 and 25.
+
+### Case 1: \(T=[D_{02}-D_{13}]\), identity-orbit representative
+
+The model is
+\[
+E_1:\quad y^2=x^3-\frac{110268}{3721}x-\frac{142128}{3721}.
+\]
+The point \(P=(-3,297/61)\) satisfies the equation exactly, and the tangent duplication formula gives
+\[
+2P=\left(\frac{90393}{14884},-\frac{4384611}{1815848}\right).
+\]
+Direct finite-field enumeration gives
+\[
+\#E_1(\mathbb F_7)=8,\quad
+\#E_1(\mathbb F_{13})=12,\quad
+\#E_1(\mathbb F_{17})=20.
+\]
+The discriminant is
+\[
+\Delta_1=\frac{53336609187840000}{51520374361},
+\]
+so 7, 13, and 17 are good primes. Every pair of these three group orders has gcd 4. For each prime \(\ell\), choose two of the good primes different from \(\ell\); injectivity of reduction on rational \(\ell\)-primary torsion then shows that the \(\ell\)-primary torsion divides 4. Hence the full rational torsion order divides 4. Neither \(P\) nor \(2P\) is 2-torsion, so \(P\) is non-torsion and \(\operatorname{rank}E_1(\mathbb Q)\ge1\).
+
+### Case 2: \(T=[D_{20}-D_{21}]\), identity-orbit representative
+
+The model is
+\[
+E_2:\quad y^2=x^3-\frac{27\cdot46083856}{450241}x
++\frac{27\cdot524190848}{450241}.
+\]
+The point \(P=(-24,194400/671)\) satisfies the equation exactly, and
+\[
+2P=\left(
+\frac{2074467658081}{40521690000},
+-\frac{1267043526451397521}{8157016197000000}
+\right).
+\]
+Direct finite-field enumeration gives
+\[
+\#E_2(\mathbb F_7)=12,\quad
+\#E_2(\mathbb F_{13})=12,\quad
+\#E_2(\mathbb F_{19})=20,\quad
+\#E_2(\mathbb F_{29})=32.
+\]
+The discriminant is
+\[
+\Delta_2=
+\frac{84325661112602728857600000000}{91271485923347521},
+\]
+so these are good primes. For each \(\ell\), two listed good primes distinct from \(\ell\) can be chosen with group-order gcd 4 (for \(\ell=19\), use 7 and 29; for \(\ell=7,13,29\), use respectively 13 and 19, 7 and 19, 7 and 19; for other \(\ell\), use 7 and 19). Thus the rational torsion order divides 4. Since \(P\) and \(2P\) are not 2-torsion, \(P\) is non-torsion and \(\operatorname{rank}E_2(\mathbb Q)\ge1\).
+
+These checks independently validate the two candidate-specific rank lower bounds. They do not give rank upper bounds, and they do not rule out other \(T\)-representations or degree-two fields. For \(K=\mathbb Q\), both candidates fail Stoll's required rank-zero condition for the identity-orbit representative.
