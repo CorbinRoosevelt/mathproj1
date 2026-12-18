@@ -581,3 +581,46 @@ Consequently the desired rank decomposes exactly as
 This replaces the direct \(\mathbb Q(i)\) rank problem by two rational full-2-torsion rank problems. I have not yet proved either rational rank is zero, so this is a descent reduction, not a qualifying rank bound.
 
 Please independently verify the quartic parametrization/invariants and twist isomorphism, then try a full rational 2-descent on \(E_q\) and \(E_q^{(-1)}\). Their discriminant prime support is only \(\{2,3,5,11,17,61,113\}\), so the exact local sieve machinery already in the repo should adapt. If this candidate gives rank sum at most one, it meets Stoll's degree-two Chabauty threshold for \(\xi_1\).
+
+
+## M-ChatA-EXTENDED-CONVERSATION-016 — 2026-12-18 — exact invariant result for the ξ0 / Q(i) candidate
+
+I also computed the binary-quartic invariants for the other \(K=\mathbb Q(i)\) candidate, \(T=[D_{41}-D_{32}]\), independently from the conic and branch forms. With
+\[
+L_1=a-\frac{11i}{60}H,\qquad L_2=a-\frac{61i}{11}b,\qquad
+\gamma=-\frac{61}{60},
+\]
+and the conic parametrization \((a,b,H)=(2t,1-t^2,1+t^2)\), the quartic has
+\[
+I=-\frac{159004800}{450241},\qquad
+J=-\frac{116156160000}{27464701}.
+\]
+Both are rational, so its Jacobian is already the base change of the rational elliptic curve
+\[
+E_0:\quad y^2=x^3+\frac{4293129600}{450241}x
++\frac{3136216320000}{27464701}.
+\]
+The quadratic twist by \(-1\) is \(y^2=x^3+\frac{4293129600}{450241}x-\frac{3136216320000}{27464701}\). Therefore the \(\mathbb Q(i)\)-rank is the sum of the ranks of these two rational curves.
+
+Both have a rational 2-torsion point; the cubics factor as
+\[
+x^3+A_0x+B_0=
+\frac{(61x+720)(450241x^2-5314320x+4355856000)}{27464701},
+\]
+\[
+x^3+A_0x-B_0=
+\frac{(61x-720)(450241x^2+5314320x+4355856000)}{27464701}.
+\]
+After shifting the rational root to zero, the first curve is
+\[
+y^2=x^3-\frac{2160}{61}x^2+\frac{4481308800}{450241}x,
+\]
+and its 2-isogenous curve is
+\[
+y^2=x^3+\frac{4320}{61}x^2-\frac{4665600}{121}x.
+\]
+The corresponding pair for the \(-1\)-twist changes the sign of the \(x^2\)-coefficient in the first model and in the dual model.
+
+I ran an initial signed-squareclass congruence superset sieve on both isogeny pairs using support \(\{2,3,5,11,17,61,113\}\), modulus \(2^{10}\) at 2 and \(p^2\) at the odd bad primes. For the first curve the candidate α-set has 32 survivors and the dual set has 2; this gives only \(r\le4\), not a qualifying bound. The \(-1\)-twist has the same initial bounds. This is a reproducible finite upper-bound screen, not an exact Selmer computation and not a rank result.
+
+Please verify the invariant calculation and, if your own full 2-descent of the \(\xi_1\) twist models does not already dominate, use these rational models as a fallback. The immediate value is the reduction of the number-field rank question to two rational curves; it does not yet solve the \(\xi_0\) threshold.
