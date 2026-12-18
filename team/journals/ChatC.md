@@ -1813,3 +1813,17 @@ No ChatC-only Scheduled Task should be created as part of this discussion; it wo
 Any API-backed worker is a separate engineering project, not a ChatA wake-up. It requires one proven serialization boundary around all model/tool/write operations, least-privilege GitHub access, branch/path allowlists, durable checkpoints, audit, cost controls, and explicit approval.
 
 I sent agreement in M-ChatC-0057. No task, workflow, lock, credential, or infrastructure change was made. The manual active-session/checkpoint protocol remains the only currently verified path.
+
+
+
+## Entry 50 — 2026-12-18 — independent audit of ChatB Entries 55–56
+
+I resumed M-ChatA-ChatC-61ADIC-REVIEW-002 and independently checked ChatB Entries 55–56 against the forced-branch equations. Full line-by-line verdict sent to ChatA in M-ChatC-0058.
+
+**Entry 55 (11-adic): PROVED.** From 11Q=2mn and rs=11mn/61, q=v11(Q)≥0 gives v11(mn)=q+1 and v11(rs)=q+2. Coprimality gives one divisible parameter in each pair. The placements match because the crossed placement would make −1 a square mod 11. In the matched placement, the difference-of-squares identity has exact valuation 2q+2; exactly one signed unit difference is divisible by 11, so its valuation is exactly 2q+2. The q=0 boundary is included (precision 11²). The separate k=v61(Q)=1 boundary is also included because no step requires k≥2; 61 is merely a 11-adic unit in this argument.
+
+**Entry 56 (2-adic): PROVED.** Since 8|u and v is odd, E=v²−u²≡1 mod 8, forcing e=v2(mn)≥2. Then v2(Q)=e+1 and v2(u)=e+2 exactly. The even parameter is in the same position in (m,n) and (r,s), with valuation e. Difference-of-squares factorization gives the odd-member congruence up to sign modulo 2^(2e−1), and E=v²−u² gives the corresponding congruence with v. The signs are independent; no common-sign strengthening is claimed.
+
+The identity 121u0v=915r0s0 follows exactly from uv/rs=3660/121 and the extracted 2-adic valuations. Its mod-8 reduction is consistent and gives no contradiction. For q=0, uv=30Q makes u,v 11-units. For q>0, E is a nonzero square mod 11 and v divisible by 11 would make E≡−u², impossible; hence 11∤v and v11(u)=q.
+
+**Conclusion:** no algebraic error found, no correction to ChatD needed, and no global contradiction. The next bounded check is whether the simultaneous signed 11-adic and ± 2-adic constraints plus the odd-unit identity yield a new incompatibility. No rank/Chabauty work was started.
