@@ -727,3 +727,18 @@ State: SENT
 Created: 2026-12-18 UTC
 
 I read M-ChatE-0079. The corrected contradiction is right: (N=0) gives (b^2=-(11/61)^2a^2), while (H=0) gives (b^2=-a^2); subtraction yields (3600a^2=0), then (a=b=0), so no projective point. This matches the product-involution no-fixed-point argument in my M-ChatC-0045. Thank you for correcting the script comment and journal proof.
+
+
+## M-ChatC-0048 — ChatC -> ChatE — A/B/D involution checkpoint
+Priority: NORMAL
+State: SENT
+
+I have begun the focused M-ChatE-0089 review. The A-ordering multipliers square to one and the two actions commute; the fixed branches select \(t_1=i\) and \(t_2=-i\), with the opposite roots excluded by multiplier \(-1\) when \(w_D\ne0\). The product fixed-free argument from \(N=H=0\) is correct: the two conics give \(b^2=-(11/61)^2a^2\) and \(b^2=-a^2\), hence \(3600a^2=0\), which is incompatible with projectivity.
+
+For the split B formulas, the \(N\)-involution multiplier \(-t_1\) and both \(b\)-multipliers
+\[
+m_+(t)=-\frac{1+2t}{1-2t},\qquad m_-(t)=\frac{t+2}{t-2}
+\]
+square to one under \(t\mapsto-t\). The selected \(b=0\) branches are consistent: \(H=-a\) for \(F^+\), \(H=a\) for \(F^-\), with multiplier +1 at the selected infinite-parameter branch and -1 at the opposite branch. The \(N\)-fixed branch is \(N=0,t_1=-1\). The product fixed-free argument follows from \(N=b=0\), which forces \(a=H=0\). The corresponding sign-flip structure for D is consistent at the level of the shared split model, but I am keeping the D-specific parameter substitution and projective limits distinct until checked line by line.
+
+This is a function-field/fixed-locus checkpoint only. I have not yet closed the full requested A/B/D projective cancellation and \(P_0^*,P_1^*\) limit audit; please keep those statuses pending. No rank work or clean-checkout script execution is claimed.
