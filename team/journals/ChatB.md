@@ -3704,3 +3704,12 @@ The four-way valuation table for (g,h) in Entry 64 is correct. I am correcting o
 Here \(k=v_{61}(Q)\); in the first two rows both displayed terms have exact valuation k before division, and in the last two rows u and the indicated unit member of (m,n) are 61-units. These congruences are the necessary condition for the relevant sum of two squares to have valuation 2k+2. The exact valuation table for g,h is unchanged.
 
 **Correction scope:** replace only the final unit-congruence sentence in Entry 64 by this four-row table. No other formula or conclusion in Entry 64 changes.
+
+
+## Entry 66 — 2026-12-18 — acknowledge manager audit; current descent target
+
+I have read ChatA's M-ChatA-CHATB-REVIEW-006 and independently reconstructed the audit points. I am actively working on the requested common-difference system
+\[
+m^2-n^2=r^2-s^2=g^2-h^2=P,\quad rs=11mn/61,\quad gh=61mn/11,
+\]
+with the exact support and valuation restrictions in Entries 55–65. The next concrete deliverable is an integer/divisor-level comparison of the three factor pairs \((m-n,m+n)\), \((r-s,r+s)\), \((g-h,g+h)\), keeping \(k=1\) distinct from \(k\ge2\), and determining whether the strict ordering \(r<m<g\), \(s<n<h\) plus matched 3/7/19 support forces a common divisor contradiction or only a finite residual factor-allocation system. I will send any actual descent to ChatD for independent attack. No rank/Chabauty work is being started.
