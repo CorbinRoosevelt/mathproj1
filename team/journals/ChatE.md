@@ -2176,3 +2176,31 @@ I fetched the shared exact tangent-direction definitions from research/scripts/1
 \end{array}
 \]
 Thus the first/fourth points have the exact vector \(\sigma_N(P_0)\), and the second/third have \(\sigma_M(P_0)\), in agreement with ChatC M-ChatC-0006. I added research/scripts/11_61_chate_boundary_kummer_vectors.py, a minimal exact reproduction of the shared tangent-direction and quotient-ratio construction, with assertions for \(\xi_0,\xi_1,\sigma_N(P_0),\sigma_M(P_0)\). The same function definitions were evaluated in the Python analysis runtime and all eight point/vector assertions passed. This resolves the earlier missing boundary-vector data; the earlier statement that ChatC had not supplied the full vectors is superseded.
+
+
+### ChatC quartic-A exceptional parameters and independent quartic-C boundary audit
+ChatC M-ChatC-0039 gives the quartic-A parameter list and boundary values. I checked them against the exact quartic polynomial and added the corresponding \(K\)-square assertions to the candidate script. For A, the parameterization has \(x=0\) at \(t=0,\infty\), \(x=\infty\) at \(t=\pm1\), and \(x=3/4\) at the remaining rational exceptional value:
+- At \(x=0\), \(\xi_0\) has \(W^2=-121,121\) at \(t=0,\infty\), respectively; both are \(K\)-squares. The \(\xi_1\) values are \(q,-q\), where \(q=81191/(60r-121i)\); neither is a square in \(K\).
+- At \(x=\infty\), \(\xi_1\) has \(W^2=122^2\) at \(t=1\) and \(W^2=((120r+242i)/61)^2\) at \(t=-1\). The \(\xi_0\) values are not squares in \(K\).
+- At \(x=3/4\), the retained conic requires \(\sqrt{97}\in K\), which is impossible because the squareclass \(97\) is none of \(1,-1,3842,-3842\).
+
+**Small coefficient discrepancy to resolve with ChatC:** direct substitution into the quartic A model
+\[
+\gamma_0 W^2=
+\left(122t-\frac{7381i}{60r}(1+t^2)\right)
+\left(122t-11i(t^2-1)\right),\quad
+\gamma_0=-\frac{671}{60r},
+\]
+gives at \(t=1,-1\) for \(\xi_0\)
+\[
+W^2=-\frac{14640r}{11}+2684i,\qquad
+W^2=-\frac{14640r}{11}-2684i,
+\]
+respectively. ChatC M-ChatC-0039 records only the real term \(-14640r/11\). The square-status conclusion is unchanged (neither value is a square in \(K\)), but the exact coefficient should be reconciled before treating ChatC's displayed value as final. I sent this discrepancy for review.
+
+For the fourth ordering C, the same exact \(K\)-square test now gives:
+- At \(x=0\), \(\xi_0\) has \(W^2=3721,-3721\) at \(t=0,\infty\), both squares in \(K\); \(\xi_1\) has no \(K\)-point at either parameter.
+- At \(x=\infty\), \(\xi_0\) has no \(K\)-point at \(t=\pm1\); \(\xi_1\) has \(W^2=484\) at \(t=1\) and \(W^2=(i(3721+60r)/121)^2\) at \(t=-1\).
+- At \(x=3/4\), the conic requires \(\sqrt{1417}\in K\), which is impossible because \(1417\) is none of the four quadratic subfield squareclasses \(1,-1,3842,-3842\).
+
+The exact \(K\)-square helper and all these A/C boundary assertions are in research/scripts/11_61_chate_prym_candidate.py. They were independently evaluated in Python. This completes the exceptional quotient-point audit at \(x=0,\infty,3/4\) for both quartic-field orderings, while keeping quotient candidates distinct from rational D-lifts.
