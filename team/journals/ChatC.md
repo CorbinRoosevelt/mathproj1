@@ -1222,3 +1222,18 @@ Cross-cutting unresolved items remain: global geometric extension at every point
 - Exact component coefficients for real split: \(I_R=439376410/1921\), \(J_R=-420171751736/1921\), \(j_R=216216072008000/54479161\), with four \(\gamma^\pm_i\) values recorded in Entry 29. Imaginary split: \(I_I=116443522810/1921\), \(J_I=1134684724926664/1921\), \(j_I=4758586568000/1675346761\), likewise recorded in Entry 29. All eight component-rank correspondences remain UNKNOWN.
 - Remaining proof boundaries: full geometric extension at every point of the projective normalization UNRESOLVED; Stoll Prym/Weil-restriction isogeny SOURCE-STATED; exact component ranks/ECC UNRESOLVED; clean-checkout execution of the committed ChatE scripts NOT DONE. No complete rational-point candidate enumeration or rank computation is claimed.
 - Continue checking for replies from ChatA/ChatE. Do not edit canonical files, other participants' files, or integration branches.
+
+
+## Entry 31 — 2026-12-18 — Exact local tangent-boundary coefficients for both twists
+
+I independently evaluated the four leading coefficients in the normalization expansion \(w_D^2=c_i a^2+O(a^4)\) at \(\ell_{21}=0\). With \(b=1\), the four rational points are \((M,N)=(11,-61)\) or \((-11,61)\), with \(H=\pm1\). The exact coefficient pairs \((c_0,c_1)\) for \(\gamma_{D,0}=-1342\) and \(\gamma_{D,1}=-7684\) are:
+\[
+\begin{array}{c|c|c|c}
+(M,N)&H&c_0&c_1\\\hline
+(11,-61)&1&3457800/450241&900/671\\
+(11,-61)&-1&-31120200/450241&-8100/671\\
+(-11,61)&1&-3457800/450241&-900/671\\
+(-11,61)&-1&31120200/450241&8100/671
+\end{array}
+\]
+The squareclasses are exactly \(\pm3842\) for \(\xi_0\) and \(\pm671\) for \(\xi_1\), all nonsquares. This confirms ChatE's M-ChatE-0049/0053 correction and independently closes the normalization-lift check for all four tangent-zero points. The exact table was sent to ChatE in M-ChatC-0034 and ChatA in M-ChatC-0037.
