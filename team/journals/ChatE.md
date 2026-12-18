@@ -633,3 +633,6 @@ E_{T,\xi_i}:\quad y^2=x^3-27I\gamma_{F,i}^{\,2}x
 -27J\gamma_{F,i}^{\,3}
 \]
 is exactly the quadratic twist of \(E_*\) by \(\gamma_{F,i}\) over \(K\). This follows from the standard twist model \(y^2=x^3+d^2Ax+d^3B\). In particular the \(j\)-invariant is the same rational number for both Jacobians. For \(\xi_0\), the twist parameter \(\gamma_{F,0}\) is in \(\mathbb Q(r)\), giving the quadratic-extension rank decomposition recorded above. This is a structural observation only; no rank calculation has been made.
+
+
+Among the two quartic-field endpoint choices that normalize both fixed representatives, the first row is preferable as a starting model for structural reasons: its \(\xi_0\) twist parameter \(-671/(60r)\) is in the real quadratic subfield \(\mathbb Q(r)\), so the Jacobian descends to that subfield and its rank over \(K\) splits into two quadratic-field ranks. In the third row \(\gamma_{F,0}=671i/(60r)\), so that immediate real-quadratic descent is lost. This is not a rank comparison, but it explains why the first row is retained as the canonical test model.
