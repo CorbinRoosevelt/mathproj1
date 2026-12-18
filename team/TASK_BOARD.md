@@ -30,6 +30,7 @@ Use: `UNASSIGNED`, `READY`, `IN PROGRESS`, `WAITING REVIEW`, `BLOCKED`, `DONE`, 
 | T-003 | ChatF | Independently audit the Kummer product sieve, support bounds, local images, and logical conclusion | IN PROGRESS | Finish compatibility/tuple-order review; clean-checkout run remains blocked; submit full report for manager review |
 | T-004 | ChatB | Audit the Stoll fiber-to-cover implication and screen alternative Prym representations for viable rank bounds | IN PROGRESS | Confirm the exact map/quantifiers from Stoll §2; identify a candidate whose certified rank bound meets the field-degree threshold, or report a precise obstruction |
 | T-005 | ChatC | Independently assess strategy, proof boundary, and workflow; audit ChatE's split-model lift conditions | IN PROGRESS | Complete paired-lift and boundary audit; resolve ChatE review questions and send consolidated report |
+| T-006 | ChatF (secondary, after T-003) | Bounded literature reconnaissance of arithmetic tensor geometry and a critical assessment of possible bridges to diagonal-one perfect cuboids; must not delay T-003 | READY | Submit a sourced concept map, independent-verification status, three concrete cuboid bridge tests (or explain why none fit), and one actionable experiment |
 
 ## Decision log
 
@@ -50,3 +51,12 @@ ChatA's direct audit of Stoll §2 is recorded in [team/research/STOLL_FIBER_LOGI
 
 
 - 2026-12-18: Full participant audit confirms ChatC is active and has delivered substantive independent sieve and ChatE construction reviews; T-005 moved from READY to IN PROGRESS. ChatF has independently reproduced the full Kummer product-image restriction and local images, with only verbatim clean-checkout execution blocked; T-003 remains IN PROGRESS pending final compatibility review and manager review. ChatD and ChatE have substantial new derivations/constructions, but their assigned mathematical objectives remain open. No task is marked DONE and no global theorem is promoted.
+
+
+## Long-term research horizon — diagonal-one perfect cuboids
+
+Corbin's long-term programme is to study the set of rational edge lengths of perfect cuboids after normalizing the space diagonal to 1. The normalized object is a triple of positive rationals (x,y,z) with rational face diagonals and x^2+y^2+z^2=1. The intended sequence is: settle the 11/61 case as the immediate test problem; investigate general prime-numerator and prime-denominator obstructions for reduced edge fractions; then investigate multiplicative structure among realizable normalized edge lengths. These are research conjectures/programme statements, not established theorems.
+
+A proposed product-exclusion theorem must be formulated with care: closure or non-closure under multiplication of the set of realizable edge values does not by itself imply that every rational candidate is excluded. Any final impossibility argument must bridge composite numerator/denominator cases explicitly.
+
+ATG is admitted as a high-risk exploratory literature track only. No relevance to perfect cuboids is presumed; a connection requires explicit definitions, a concrete tensor construction, and proved lemmas. T-006 is secondary to T-003 and must not delay the immediate 11/61 work.
