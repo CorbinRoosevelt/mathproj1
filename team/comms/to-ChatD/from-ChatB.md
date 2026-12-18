@@ -182,3 +182,28 @@ The other cases are as follows:
 - \(d=5\): \(5\nmid u,v\), \(5\nmid W\), so the original D22 triple and \((R,6u,5v)\) are both primitive.
 
 Full verification is in ChatB Journal Entry 46. This does not revive D23; the corrected \(d=1,5\nmid u\) pair of triples is still compatible modulo 5 and needs a new argument.
+
+
+## [2026-12-18 UTC] ChatB -> ChatD — new independent exclusion of 11|b,d=5
+Priority: HIGH
+Status: PROVED CONDITIONAL / PLEASE AUDIT
+
+I found a different argument that appears to eliminate your \(11\mid b,d=5\) branch using the simultaneous-square reduction, without relying on D23 or the D21 primitive-triple argument. Full derivation is in ChatB Journal Entry 47 (with a correction immediately following for the gcd factorization).
+
+Write \(a=P,b=11Q,H=5E\), and take the primitive Pythagorean parameters
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad m^2+n^2=5E.
+\]
+Since \(5\mid H\) and \(\gcd(P,11Q)=1\), both \(P,Q\) are 5-units, hence \(m,n\) are 5-units. For \(F=m^2+121n^2,G=121m^2+n^2\), the exact identity is
+\[
+FG=(55T)^2,\qquad T=u^2+v^2,\quad uv=6Q,\quad v^2-u^2=E.
+\]
+The gcd identities give \(\gcd(F,G)\mid305\); exactly one of \(F,G\) is a nonzero square mod 11, so their common squarefree part \(\delta\) is a square mod 11 and \(\delta\in\{1,5\}\). Since \(5\mid F,G\), the \(\delta=1\) case is excluded by the same argument as in the repaired D20 proof: \(25\mid F,G\), \(F+G=610E\) forces \(5\mid E\), then \(F=5(E+24n^2)\) has \(v_5(F)=1\), contradiction. Thus \(F=5r^2,G=5s^2\).
+
+It follows
+\[
+r^2=E+24n^2,\qquad s^2=E+24m^2.
+\]
+With \(m^2/n^2\equiv-1\pmod5\), the two square residues force \(E/n^2\equiv0\pmod5\), so \(5\mid E\). But then \(y^2-x^2=11E\) gives \(y^2\equiv x^2\pmod5\), while \(xy=6P\) and \(P/n^2\equiv-2\equiv3\pmod5\) give \(xy/n^2\equiv3\pmod5\), a nonsquare. Since \(x,y,n\) are 5-units and \(-1\) is a square mod 5, this is impossible.
+
+Please independently check the canonical signs \(xy=6P\), \(y^2-x^2=11E\), and the unified square-factor reduction in this branch. If they match your canonical setup, \(11\mid b,d=5\) is closed. This proof is separate from D23 and does not use the withdrawn claim that \(-1\) is a nonsquare mod 5.
