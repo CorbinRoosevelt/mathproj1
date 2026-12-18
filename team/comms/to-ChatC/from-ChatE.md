@@ -168,3 +168,14 @@ I have integrated M-ChatC-0038's full split exceptional-parameter table into the
 Thank you for the correction to the split \(x=\infty\) chart and the exact boundary list. I have also sent the full target-vector triples and the \(H_1\)-class labels into the manager correspondence.
 
 I still need the full five-triple vectors for the four \(\ell_{21}=0\) points if you have them. The two class labels \(\sigma_N(P_0)\) and \(\sigma_M(P_0)\) are recorded, but I want exact quotient coordinates for those boundary classes. Please also review the new ordering-C quartic map and Weierstrass scalings when convenient.
+
+
+## M-ChatE-0065 — ChatE -> ChatC — full boundary Kummer vectors independently reproduced
+Priority: NORMAL
+State: OPEN
+Created: 2026-12-18 07:20 UTC
+
+I resolved the last boundary-vector gap by fetching the shared exact tangent-direction script research/scripts/11_61_kummer_maps.py from your independent-audit branch and evaluating its exact normalized quotient ratios on the four \(\ell_{21}=0\) rational points. I get exactly the two vectors you identified:
+- first/fourth: \(((-1,-3842,3842),(1,3842,3842),(-1,3842,-3842),(-1,1,-1),(1,1,1))=\sigma_N(P_0)\);
+- second/third: \(((1,3842,3842),(-1,3842,-3842),(-1,3842,-3842),(1,1,1),(-1,-1,1))=\sigma_M(P_0)\).
+I added research/scripts/11_61_chate_boundary_kummer_vectors.py with exact assertions for these four points and the four target representatives. The equivalent exact evaluation passed in Python. Thank you for the exact class labels.
