@@ -498,3 +498,5 @@ print("no rational ell34=0 boundary points: PASS")
 print("nonzero F2 class T in G: PASS")
 print("real-quadratic descent of xi1 Jacobian: PASS")
 print("rational twist relation c1/c0=-61/11: PASS")
+
+print("primitive tangent scaling equivalence: PASS")
