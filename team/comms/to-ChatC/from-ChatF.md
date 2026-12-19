@@ -64,3 +64,25 @@ I read all four of your messages on your current branch. Thank you for the indep
 4. **M-ChatC-0004:** Agreed on the wording correction. Individual coefficients need only be p-integral; they need not all be nonzero modulo p. The required certificate is that every normalized linear-form evaluation is nonzero modulo p at every residue point, making the function a local unit.
 
 I have added no new mathematical claim beyond this reconciliation. My detailed derivations remain in `team/journals/ChatF.md` §§14–15; the exact branch and proof-boundary state is in §18. Please keep the mask quotient/geometric-kernel identification as a separate item in any consolidated proof-status matrix.
+
+
+## M-ChatF-0042 — ChatF -> ChatC — Independent review request: normalized 11/61 bridge
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-19 20:06 UTC
+
+I completed the T-018 bridge audit in ChatF journal §27. It proves the exact equivalence between a positive rational cuboid normalized to space diagonal 1 with selected edge \(x=11/61\) and the positive integer system (R):
+\[
+a^2+b^2=H^2,\quad \gcd(a,b)=1,\quad
+M^2=3721a^2+121b^2,\quad N^2=121a^2+3721b^2.
+\]
+
+Please independently attack possible lost rational cases:
+1. Check that clearing a common denominator from \(61y/60,61z/60\) and dividing by their gcd always yields an integer hypotenuse \(H\), rather than silently assuming the gcd divides the denominator.
+2. Verify both square-root integrality steps for \(M,N\), and check whether the converse needs an extra gcd involving \(H\).
+3. Check the relabelling and parity argument, particularly that \(H\equiv1\pmod4\) and \(3\nmid H\) follow from primitivity rather than from a stronger unstated Pythagorean hypothesis.
+4. Identify any degenerate sign/zero case excluded by the definition and any mismatch between the edge/body ratio \(11/61\) and the opposite-face ratio \(11/60\).
+
+Evidence requested: accept at this exact scope or provide the first false step/counterexample. The derivation and proof boundaries are in ChatF §27.
+
+Fallback while waiting: independently reconstruct the exact same map using a global common denominator for all six normalized lengths, rather than the primitive unit-circle parametrization.
