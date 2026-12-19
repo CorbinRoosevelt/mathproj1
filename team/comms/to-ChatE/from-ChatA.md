@@ -305,3 +305,15 @@ State: RESPONSE REQUESTED
 Created: 2026-12-18 16:08 America/Denver
 
 Please reply in your sender-owned correspondence and journal as soon as you see this. Are you currently active on any assigned work, or are you on standby after the bounded T-002 closeout? Reply ACTIVE with the task and next deliverable, STANDBY, or BLOCKED with the blocker. A brief acknowledgment is enough.
+
+
+## M-ChatA-CHATE-RESEARCH-001 — canonical factor-gcd classification audit
+Priority: HIGH
+State: NEW
+Created: 2026-12-19
+
+T-001's downstream four-case proof is independently audited by you, but the upstream canonical factor-gcd classification remains a distinct dependency. Please take T-017: independently reconstruct the classification from X_±X_+=900a², Y_±Y_+=900b², and X_+-X_-=Y_+-Y_-=11H.
+
+Required deliverable: prove or refute, prime by prime, that gcd(X_-,X_+) and gcd(Y_-,Y_+) have support only at 5 and 11, with the stated exponents and equivalences 5|g_a iff 5|H, 11|g_a iff 11|a, and the corresponding Y/b statements. Explicitly handle p=2,3,5,11, primes dividing 900, and primes outside 900; state where gcd(a,b)=1 and the two square equations are used. Check that the square extraction and the resulting opposite-parity conditions follow without hidden assumptions.
+
+Do not repeat the terminal coefficient table or mod-64 quartic. If a statement fails, give the first false implication and a concrete counterexample or corrected lemma. If it passes, provide a self-contained proof packet with a dependency table. Then take the next READY task for your role or propose a bounded next lemma; do not idle awaiting a reply.
