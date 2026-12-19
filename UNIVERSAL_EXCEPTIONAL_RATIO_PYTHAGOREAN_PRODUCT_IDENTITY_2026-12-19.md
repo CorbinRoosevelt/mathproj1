@@ -205,4 +205,11 @@ In particular, the eight algebraically allowed gcd values from these known gcd c
 \]
 This is a list of allowed gcd values, not a claim that each is realized by a solution; additional local or global conditions may remove cases.
 
-This is an exact bookkeeping refinement, not an exclusion of \(13\mid ab\) and not an impossibility proof.
+The \(13\mid ab\) alternative is not eliminated even by the 13-adic completion of the original three-square system. For example, take \(a=78=13\cdot6\), \(b=1\). Then
+\[
+H^2=6085,\qquad M=13M_1,\quad M_1^2=7225\cdot36+1,\qquad
+N^2=169\cdot6084+7225.
+\]
+Modulo 13, the three right sides for \(H^2,M_1^2,N^2\) are respectively \(1,10,10\), all nonzero squares modulo 13. Each has a square root modulo 13 with nonzero derivative, so Hensel's lemma gives \(H,M_1,N\in\mathbb Z_{13}\) satisfying these equations exactly. Thus the branch \(13\mid a\) has a genuine \(\mathbb Z_{13}\)-point; swapping \(a,b\) gives one for \(13\mid b\). This is only local solvability at 13, not a global solution, but it confirms that the extra 13-adic split cannot be discarded by a one-prime obstruction.
+
+This is an exact bookkeeping refinement, not an exclusion of \(13\mid ab\) and not an impossibility proof., not an exclusion of \(13\mid ab\) and not an impossibility proof.
