@@ -752,3 +752,24 @@ This clarifies the relation to Entry 62:
 For \(k=1\), both r,s are 61-units and this four-row table is not applicable; no 61-adic signed comparison is imported. Entry 62's 2-adic parity character and Entries 60–61's 2/11 restrictions remain valid unchanged for \(k=1\) and \(k\ge2\).
 
 **Disposition:** this resolves the bookkeeping of the k-boundary without identifying any 2-, 11-, and 61-adic signs. The combined local conditions remain compatible at the level proved; no branch exclusion is obtained.
+
+
+## Entry 64 — 2026-12-19 — 2-adic sign refinement of the \(k\ge2\) 61-table
+
+Entry 63 can be sharpened slightly when the 61-divisible members are both odd. From Entry 62,
+\[
+D_0K_0\equiv\gamma\pmod8.
+\]
+For odd \(D_0,K_0\), this determines their relative sign modulo 4:
+\[
+\boxed{D_0-\gamma K_0\equiv0\pmod4,\qquad
+v_2(D_0+\gamma K_0)=1.}
+\]
+Indeed, \(\gamma=+1\) gives \(D_0K_0\equiv1\pmod4\), so \(D_0\equiv K_0\pmod4\); \(\gamma=-1\) gives product \(3\bmod4\), so \(D_0\equiv-K_0\pmod4\).
+
+Consequently, for \(k\ge2\):
+- If \(61\mid O,L\), Entry 70 gives \(v_{61}(D_0-\epsilon K_0)=2k-2\). When \(\epsilon=\gamma\), this same signed difference is divisible by 4 at 2; when \(\epsilon=-\gamma\), it has exact 2-adic valuation 1.
+- If \(61\mid D,K\), Entry 70 gives \(v_{61}(O-\epsilon L)=2k-2\). Entry 62 gives \(v_2(O-\gamma L)\ge2e+2\); the opposite sign has exact valuation 1 at 2.
+- In the crossed rows, the Entry 70 forms \(K-\epsilon11O\) and \(L-\epsilon11D\) are odd, so their 2-adic valuations are zero. Their first-order 61-adic divisibility is compatible with the 2-adic parity data.
+
+Thus in each \(k\ge2\) row, the 61-adic sign is free to agree or disagree with the corresponding 2-adic sign, with the stated change in its 2-adic valuation. No forced sign identity or contradiction results. For \(k=1\), Entry 70 remains unavailable and none of these comparisons is asserted.
