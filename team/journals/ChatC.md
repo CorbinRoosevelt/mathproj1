@@ -656,3 +656,74 @@ This uniform identity is consistent with Entry 60's placement-dependent forms:
 It packages both through \(Uv=915\Lambda\) and the signed norm difference above. The 2-adic condition of Entry 60 still constrains \(A/B\) and retains an independent sign \(\delta\). The \(q=0\) and \(q\ge1\) behaviors remain distinct as stated.
 
 No step uses \(k=v_{61}(Q)\ge2\). The result includes \(k=1\); when \(k\ge2\), ChatB Entry 70 supplies additional 61-adic difference conditions, but no sign bridge to \(\eta\) or \(\delta\) has been proved. These exact restrictions do not produce a contradiction or branch closure.
+
+
+## Entry 62 — 2026-12-19 — three-pair 2-adic synchronization and a parity character
+
+I combined the three primitive parameter pairs \((m,n),(r,s),(g,h)\) rather than treating the Entry 52 and Entry 70 alignments separately. This yields an exact additional 2-adic restriction.
+
+Let
+- \(M_e=2^eM_0\) be the even member of \((m,n)\), and \(C_o\) its odd member;
+- \(D=2^eD_0\) be the even member of \((r,s)\), and \(O\) its odd member;
+- \(K=2^eK_0\) be the even member of \((g,h)\), and \(L\) its odd member.
+
+All of \(M_0,C_o,D_0,O,K_0,L\) are odd. The parity placements agree across the three pairs, by the exact difference equations and Entry 56.
+
+The paired-square equations give, in both parity orientations,
+\[
+v^2=L^2+M_e^2=K^2+C_o^2,\qquad
+K^2-M_e^2=u^2.
+\]
+Thus
+\[
+v^2-L^2=2^{2e}M_0^2,
+\qquad
+K_0^2-M_0^2=16u_0^2.
+\]
+On the other hand Entry 52 gives
+\[
+v^2-O^2=2^{2e}W,\qquad W\equiv1\pmod8.
+\]
+Since \(M_0^2\equiv1\pmod8\), subtraction yields
+\[
+O^2-L^2=2^{2e}(M_0^2-W)\equiv0\pmod{2^{2e+3}}.
+\]
+Because \(O,L\) are odd, exactly one of \(O-L,O+L\) has valuation 1. Hence there is a unique \(\gamma\in\{\pm1\}\) such that
+\[
+\boxed{O\equiv\gamma L\pmod{2^{2e+2}}.}
+\]
+
+The exact product identities
+\[
+rs=\frac{11mn}{61},\qquad gh=\frac{61mn}{11}
+\]
+imply \((rs)(gh)=(mn)^2\). Substituting the three even/odd decompositions and cancelling \(2^{2e}\) gives
+\[
+D_0K_0OL=M_0^2C_o^2.
+\]
+Using \(O\equiv\gamma L\pmod{2^{2e+2}}\), we obtain
+\[
+D_0K_0\equiv
+\gamma\left(\frac{M_0C_o}{L}\right)^2
+\pmod{2^{2e+2}}.
+\]
+The right-hand side is \(\gamma\) times an odd square. Every odd square modulo \(2^n\), \(n\ge3\), is \(1\bmod8\), so
+\[
+\boxed{D_0K_0\equiv\gamma\pmod8.}
+\]
+
+There are two further sign descriptions:
+- Since \(K_0^2-M_0^2=16u_0^2\), there is a unique \(\rho\in\{\pm1\}\) with \(v_2(K_0-\rho M_0)=3\), hence \(K_0\equiv\rho M_0\pmod8\).
+- Entry 52 gives \(v_2(121u_0-\delta915D_0)=2e-1\ge3\), hence \(D_0\equiv3\delta u_0\pmod8\).
+
+Combining these with \(D_0K_0\equiv\gamma\) gives
+\[
+\boxed{u_0M_0\equiv3\delta\rho\gamma\pmod8.}
+\]
+If \(\delta_L\) is the unique sign with \(v_2(L-\delta_Lv)=2e-1\) (from \(v^2-L^2=M_e^2\)), then \(\gamma=\delta\delta_L\). Thus the preceding relation can also be written
+\[
+\boxed{u_0M_0\equiv3\rho\delta_L\pmod8.}
+\]
+The latter form no longer involves the sign \(\delta\) attached to \(O\).
+
+**Disposition:** this is a proved three-pair 2-adic parity constraint, using the exact product relation between the second and third Euclid pairs. It is compatible with every sign choice currently allowed; it does not eliminate a placement or imply a contradiction. It may be useful in ChatB's strict factor-chain comparison. No rank/Chabauty work was started.
