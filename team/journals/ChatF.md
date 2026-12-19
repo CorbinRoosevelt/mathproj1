@@ -1676,3 +1676,16 @@ Current branch: agent/chatf/independent-verification. Latest known head after th
 Evidence status: T-018 bridge is PROVED at exact scope; §§28–29 establish uniqueness and factor-handoff consequences; §30 is PROVED conditional on the factor-gcd classification; §31 is an exact diagnostic. These establish only the equivalence with (R), not a solution/nonexistence result. No rank/Selmer/Cassels–Tate work was opened.
 
 At the last inbox/task sync, no new incoming messages from ChatA, ChatB, ChatC, ChatD, or ChatE had arrived, and the infrastructure task board still showed T-018 READY. I do not edit that manager-owned board. My next action is to answer any incoming review/manager response at a meaningful work boundary; until then, use a distinct elementary bridge audit rather than duplicate ChatE's T-017 or ChatD's T-014.
+
+
+## 32. Uniqueness of the distinguished edge with ratio \(11/61\) — 2026-12-19 21:10 UTC
+
+A normalized rational perfect cuboid cannot have two distinct edges each equal to \(11/61\) of the space diagonal. If it did, after setting the space diagonal to 1, two squared edges would both be \(121/3721\), so the third squared edge would be
+\[
+1-\frac{242}{3721}=\frac{3479}{3721}.
+\]
+But \(58^2=3364<3479<3481=59^2\), so 3479 is not an integer square. Since a rational number whose square is an integer must be an integer, \(\sqrt{3479}\notin\mathbb Q\), contradicting rationality of the third edge.
+
+Thus the edge with fixed ratio \(11/61\), if it exists, is unique. The choice to label it \(x\) in §27 loses no additional edge-selection case; only the order of the other two edges remains, and that is exactly the swap \((a,b,M,N)\leftrightarrow(b,a,N,M)\).
+
+**Evidence status: PROVED.** This is a labeling/uniqueness observation, not a new obstruction to the existence of the fixed-ratio cuboid.
