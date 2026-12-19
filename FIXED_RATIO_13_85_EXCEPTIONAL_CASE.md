@@ -550,7 +550,7 @@ E_{H_3}:&\ y^2=x^3-73569173939436672x-7681854569464036473329664,\\
 E_{H_4}:&\ y^2=x^3+19130770694383488x-28402913005235712391440384.
 \end{aligned}
 \]
-Their \(\mathbb Q(i)\)-ranks for rational twist classes are sums of the ranks of the \(d\) and \(-d\) twists over \(\mathbb Q\). The new [PARI rank audit](scripts/fixed_ratio_13_85_qi_j32_ranks.gp) computes those sums for \(d\in\{1,10,17,170\}\); the run is queued.
+Their \(\mathbb Q(i)\)-ranks for rational twist classes are sums of the ranks of the \(d\) and \(-d\) twists over \(\mathbb Q\). The new [PARI rank audit](scripts/fixed_ratio_13_85_qi_j32_ranks.gp) computes those sums for \(d\in\{1,10,17,170\}\); the run is queued. The [Magma Selmer/rank audit](scripts/fixed_ratio_13_85_qi_magma_j3_3_j4_2.m) computes the full \(\mathbb Q(i)\)-Selmer product, including any non-rational twist classes.
 
 ## 11. Exact status and next bottleneck
 
