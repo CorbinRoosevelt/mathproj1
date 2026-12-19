@@ -538,19 +538,27 @@ E_D&[4,6]&1&2&3
 \]
 In particular the trivial twist \(d=1\), which is necessarily present, already has rank at least four for both auxiliary curves. Thus this \(j_3=j_4=2\) pairing also fails the required rank-\(<2\) condition. The Magma script remains useful as an independent Selmer audit, but it cannot change this rank obstruction.
 
-A further common-field choice \(j_3=3,j_4=2\) remains to be tested. Here
+The third common-field choice `j_3=3,j_4=2` has now also been audited. Here
 \[
 p_{3+}=t^2+169,\quad p_{3-}=t^2+13^6,\quad
 p_{4\pm}=t^2\mp2210it-85^4.
 \]
-The two distinct auxiliary Jacobians again descend to \(\mathbb Q\), with models
+The two distinct auxiliary Jacobians descend to \(\mathbb Q\), with models
 \[
 \begin{aligned}
 E_{H_3}:&\ y^2=x^3-73569173939436672x-7681854569464036473329664,\\
 E_{H_4}:&\ y^2=x^3+19130770694383488x-28402913005235712391440384.
 \end{aligned}
 \]
-Their \(\mathbb Q(i)\)-ranks for rational twist classes are sums of the ranks of the \(d\) and \(-d\) twists over \(\mathbb Q\). The new [PARI rank audit](scripts/fixed_ratio_13_85_qi_j32_ranks.gp) computes those sums for \(d\in\{1,10,17,170\}\); the run is queued. The [Magma Selmer/rank audit](scripts/fixed_ratio_13_85_qi_magma_j3_3_j4_2.m) computes the full \(\mathbb Q(i)\)-Selmer product, including any non-rational twist classes.
+For rational twist classes, the \(\mathbb Q(i)\)-rank is the sum of the ranks of the \(d\) and \(-d\) twists over \(\mathbb Q\). The [PARI rank audit](scripts/fixed_ratio_13_85_qi_j32_ranks.gp), completed successfully in [Actions run 50535421030](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50535421030), gives:
+\[
+\begin{array}{c|rrrr}
+&d=1&10&17&170\\ \hline
+E_{H_3}&[4,6]&[3,5]&[2,2]&[3,3]\\
+E_{H_4}&[2,6]&[1,1]&[2,2]&[3,5]
+\end{array}
+\]
+The necessary rank-\(<2\) condition already fails at the trivial twist \(d=1\) for both curves. Therefore this third \(\mathbb Q(i)\) pairing is obstructed as well. The [Magma Selmer/rank audit](scripts/fixed_ratio_13_85_qi_magma_j3_3_j4_2.m) remains an independent check of the full number-field Selmer product, but cannot remove this unconditional rank obstruction.
 
 ## 11. Exact status and next bottleneck
 
@@ -568,4 +576,4 @@ What is proved in this note:
 - the canonical complete-intersection model (26) in \(\mathbb P^4\);
 - the diagonal model (27) and the explicit covering/elliptic-Chabauty setup (29)–(32).
 
-What is **not** proved: that any of the nine gcd cases is impossible. The exact Selmer twist set is now known. The next target is to finish the (L=\mathbb Q(i)) factorization choice, compute its auxiliary elliptic ranks over (\mathbb Q(i)), and apply elliptic Chabauty to the four twist classes. The ordinary Chabauty route is ruled out by the rank lower bound above; the equal-value correspondence (21) and the five-factor rank audit remain useful cross-checks. The four prime allocations in (19) can then be imposed on the surviving points. No nonexistence conclusion is claimed.
+What is **not** proved: that any of the nine gcd cases is impossible. The exact Selmer twist set is now known. The tested rational-factorization choice and all three audited common-field \\(\\mathbb Q(i)\\) pairings fail the required auxiliary rank threshold. The covering route is therefore not presently closing the problem; it must not be described as merely awaiting one more routine rank run. The next serious routes are (i) prove that the remaining factorization choices are conjugate/equivalent to the audited pairings, then pursue a different descent; (ii) build an explicit Mordell–Weil sieve on the equal-value correspondence (21), using certified generators and reductions at several good primes; and (iii) combine the four prime allocations in (19) with the exact gcd cases (9), rather than discard those arithmetic restrictions when passing to the genus-five curve. No nonexistence conclusion is claimed.
