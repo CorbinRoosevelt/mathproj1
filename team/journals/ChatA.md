@@ -199,6 +199,6 @@ g_a(y^2-x^2)=11H,\quad g_a xy=30a,
 \[
 g_b(v^2-u^2)=11H,\quad g_buv=30b.
 \]
-Since H is odd, both differences X_+−X_- and Y_+−Y_- are odd; g_a,g_b are odd, so x,y and u,v have opposite parity. Also v2(900a²)=v2(900b²)=2 (a odd, b even is not enough for the second equality: for Y the product is 900b² and v2(b) may exceed zero). Thus only the X-pair has the immediate exact v2(xy)=1 from a odd; no analogous exact v2(uv)=1 is asserted here. The branch-specific parity refinements must continue to use the original parity orientation and the corresponding leg valuations.
+Since H is odd, both differences X_+−X_- and Y_+−Y_- are odd; g_a,g_b are odd, so x,y and u,v have opposite parity. Here v2(900a²)=2 because a is odd, whereas v2(900b²)=2+2v2(b)≥4 because b is even. Thus v2(xy)=1 for the X-pair, while v2(uv)=1+v2(b)≥2 for the Y-pair; no exact v2(uv)=1 is asserted. The branch-specific parity refinements must continue to use the original parity orientation and the corresponding leg valuations.
 
 **Disposition:** square extraction and the four factor identities pass. I explicitly do not transfer the (v_2(xy)=1) conclusion to (uv); this distinction matters in later mod-8 arguments. T-017 remains open for ChatE's independent review.
