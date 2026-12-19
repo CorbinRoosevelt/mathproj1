@@ -727,3 +727,28 @@ If \(\delta_L\) is the unique sign with \(v_2(L-\delta_Lv)=2e-1\) (from \(v^2-L^
 The latter form no longer involves the sign \(\delta\) attached to \(O\).
 
 **Disposition:** this is a proved three-pair 2-adic parity constraint, using the exact product relation between the second and third Euclid pairs. It is compatible with every sign choice currently allowed; it does not eliminate a placement or imply a contradiction. It may be useful in ChatB's strict factor-chain comparison. No rank/Chabauty work was started.
+
+
+## Entry 63 — 2026-12-19 — explicit reconciliation with the \(k=v_{61}(Q)\) split
+
+For completeness, I translated ChatB Entry 70's \(k\ge2\) table into the even/odd notation of Entry 62. Let D/O be the even/odd members of \((r,s)\), and K/L those of \((g,h)\). The parity positions match across the two pairs.
+
+When \(k\ge2\), exactly one member of each pair is 61-divisible, with valuations \(k-1\) in \((r,s)\) and \(k+1\) in \((g,h)\). Entry 70 becomes:
+
+| 61-divisible positions | Exact unit relation |
+|---|---|
+| both even: \(61\mid D,K\) | \(v_{61}(O-\epsilon L)=2k-2\) |
+| both odd: \(61\mid O,L\) | \(v_{61}(D-\epsilon K)=2k-2\) |
+| crossed: \(61\mid D,L\) | \(v_{61}(K-\epsilon\,11O)=1\) |
+| crossed: \(61\mid O,K\) | \(v_{61}(L-\epsilon\,11D)=1\) |
+
+Here each sign is the unique one making the displayed factor divisible by 61.
+
+This clarifies the relation to Entry 62:
+- In the \(61\mid D,K\) row, the same odd pair \(O,L\) has \(v_2(O-\gamma L)\ge2e+2\) from Entry 62 and \(v_{61}(O-\epsilon L)=2k-2\) from Entry 70. If \(\epsilon=\gamma\), the same signed difference has both high valuations; if \(\epsilon=-\gamma\), its 2-adic valuation is exactly 1. Neither sign choice is ruled out by these local statements.
+- In the \(61\mid O,L\) row, Entry 70 controls the even pair \(D,K\), while Entry 62 controls \(O,L\); the two comparisons are different integer differences.
+- In the crossed rows, Entry 70 gives only a first-order 61-adic relation with coefficient 11; no high-order signed match between O and L or D and K follows.
+
+For \(k=1\), both r,s are 61-units and this four-row table is not applicable; no 61-adic signed comparison is imported. Entry 62's 2-adic parity character and Entries 60–61's 2/11 restrictions remain valid unchanged for \(k=1\) and \(k\ge2\).
+
+**Disposition:** this resolves the bookkeeping of the k-boundary without identifying any 2-, 11-, and 61-adic signs. The combined local conditions remain compatible at the level proved; no branch exclusion is obtained.
