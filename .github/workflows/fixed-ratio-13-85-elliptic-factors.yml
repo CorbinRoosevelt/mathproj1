@@ -1,0 +1,24 @@
+name: 13/85 elliptic factor rank audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/fixed_ratio_13_85_elliptic_factors.gp"
+      - ".github/workflows/fixed-ratio-13-85-elliptic-factors.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pari-elliptic-ranks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PARI/GP
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pari-gp
+      - name: Compute unconditional rank bounds and generators
+        run: gp -q scripts/fixed_ratio_13_85_elliptic_factors.gp
