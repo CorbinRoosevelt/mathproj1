@@ -1551,3 +1551,57 @@ and \(M_1,D_0,V,L,v\) all 61-units. This is the matching \(61\mid m,u,g\) row of
 Finally, the \(2\)-adic local component and \(11\)-adic local component from Entry76 are independent of this \(61\)-adic component. By CRT, for every finite precision \(2^a11^b61^c\), the corresponding residue conditions can be imposed simultaneously on all normalized variables. Hence the q=0, k=1 local conditions at 2, 11, and 61 have no internal congruence/Hensel obstruction in this placement.
 
 **Scope:** this is local solvability at the three specified primes, not a global integer solution, not a proof of a rational or integral point, and not a descent/exclusion result. It does not establish compatibility with all other primes, positivity/size constraints, or the full global gcd requirements. It only removes a possible local obstruction at the \(q=0,k=1\) boundary.
+
+
+## Entry 78 — 2026-12-19 — explicit \(61^4\) certificate for the \(q=0,k=1\) Hensel component
+
+Entry77's Hensel construction has the following explicit finite-precision certificate, independently recomputed modulo \(61^4=13\,845\,841\). With \(B=23,M_1=1\), the lifted residues are
+\[
+\begin{array}{c|r}
+x&3\,692\,225\\
+A=xB&1\,846\,129\\
+M_0=61A&1\,847\,141\\
+U=61B&1\,403\\
+L&1\,507\,016\\
+K_0=61^2A/L&6\,467\,098\\
+v=15x&11\\
+D_0&1\,502\,187\\
+V&187\,966
+\end{array}
+\qquad(\bmod 61^4).
+\]
+They satisfy
+\[
+\begin{aligned}
+&(x^2+16)(121+256\cdot61^2B^2)-61^2x^2\equiv0,\\
+&L^2-(121+256\cdot61^2B^2)\equiv0,\\
+&D_0V-A\equiv0,\\
+&16D_0^2-121^2V^2-16M_0^2+121\equiv0
+\end{aligned}
+\qquad(\bmod61^4).
+\]
+Set
+\[
+m=4M_0,\quad n=11,\quad u=16U,\quad
+r=4D_0,\quad s=121V,\quad
+g=4K_0,\quad h=L,\quad Q=8M_0.
+\]
+The following full residuals are all \(0\bmod61^4\):
+\[
+\begin{gathered}
+11Q-2mn,\quad uv-30Q,\quad
+v^2-u^2-m^2-n^2,\\
+m^2-n^2-r^2+s^2,\quad
+m^2-n^2-g^2+h^2,\\
+g^2-m^2-u^2,\quad h^2-n^2-u^2,\\
+61rs-11mn,\quad11gh-61mn.
+\end{gathered}
+\]
+The exact 61-valuations of the normalized parameters are
+\[
+v_{61}(M_0)=v_{61}(U)=v_{61}(Q)=1,\quad
+v_{61}(K_0)=2,
+\]
+while \(D_0,V,L,v,M_1\) are units. Thus the k=1 placement is exactly \(61\mid m,u,g\), with r,s both 61-units.
+
+This certificate is the finite-precision check of the Hensel construction, not a global integer solution. Together with Entry76 and CRT, it confirms that the q=0,k=1 local conditions at 2,11,61 are simultaneously solvable to arbitrary finite precision. It does not satisfy or decide the remaining prime conditions or global branch.
