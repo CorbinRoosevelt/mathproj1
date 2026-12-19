@@ -149,6 +149,52 @@ and the analogous identity holds for \(r,s,\beta\).
 
 This is a potentially useful second-level parametrization, but by itself it is not a contradiction: rational points on the circle in (12) exist.
 
+## 5. The second Pythagorean constraint gives a genus-five cover of a positive-rank elliptic curve
+
+Write
+\[
+X=2\alpha,\qquad Y=2\beta.
+\]
+Then \(X^2+Y^2=(84/85)^2\), while the two coprime-square parametrizations give rational \(A,B\) with
+\[
+A^2+X^2=1,\qquad B^2+Y^2=1.
+\]
+Parametrize the first circle by \(t\in\mathbb Q\):
+\[
+X=\frac{84}{85}\frac{1-t^2}{1+t^2},\qquad
+Y=\frac{84}{85}\frac{2t}{1+t^2}.
+\]
+For the positive solution range one may take \(0<t<1\). Put \(x=t^2\), \(Z=85A(1+x)\), \(W=85B(1+x)\). The remaining square conditions become
+\[
+Z^2=169x^2+28562x+169,\qquad
+W^2=7225x^2-13774x+7225,\qquad x=t^2.
+\tag{13}
+\]
+The first two equations define a smooth genus-one intersection of quadrics in \(\mathbb P^3\); smoothness follows from the four distinct roots of the determinant of the quadric pencil. With homogeneous coordinates \([x:q:Z:W]\), the quadrics are
+\[
+Z^2=169x^2+28562xq+169q^2,\quad
+W^2=7225x^2-13774xq+7225q^2.
+\]
+For their symmetric matrices \(Q_1,Q_2\), direct determinant calculation gives
+\[
+\det(Q_1+\lambda Q_2)
+=28224\,\lambda(\lambda-1)(169\lambda+7225).
+\]
+Since \(28224=168^2\), the Jacobian is
+\[
+E:\quad y^2=x(x-169)(x+7225).
+\tag{14}
+\]
+The genus-one intersection has a rational point \([0:1:13:85]\), so it is isomorphic to its Jacobian after choosing that point.
+
+The Jacobian is **not** rank zero: it contains
+\[
+P=(1105,92820),
+\]
+which lies on (14). Modulo 31 the curve has good reduction and \(P\) reduces to \((20,6)\), of order 20. Mazur's theorem bounds the order of rational torsion on an elliptic curve over \(\mathbb Q\) by 16, and reduction at 31 is injective on this torsion. Thus \(P\) is non-torsion and \(\operatorname{rank}E(\mathbb Q)\ge1\).
+
+The original problem is not merely the rational-point problem on this elliptic curve: it also requires the \(x\)-coordinate in (13) to be a rational square. Adjoining \(t=\sqrt{x}\) gives a double cover of the genus-one curve. The function \(x\) has four simple zeros above \(x=0\) and four simple poles above \(q=0\), so this cover is branched at eight points and has genus five by Riemann–Hurwitz. This identifies a concrete higher-genus obstruction, but does not classify its rational points.
+
 ## 5. Exact status and next bottleneck
 
 What is proved in this note:
@@ -157,6 +203,7 @@ What is proved in this note:
 - the factor identities (3)–(4);
 - the sharp gcd bounds (5), the square-pair representation (8), and the nine cases (9);
 - the local necessary condition (11);
-- the second Pythagorean relation (12).
+- the second Pythagorean relation (12);
+- the genus-five square-\x-cover (13) above a positive-rank elliptic curve (14).
 
-What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to combine the fixed \(\{5,17\}\)-gcd allocation with the four forced \(p\equiv3\bmod4\) leg allocations and the simultaneous square-pair relation (12). No nonexistence conclusion is claimed.
+What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to classify the rational points on the genus-five square-\(x\) cover in (13), then impose the fixed \(\{5,17\}\)-gcd allocation and the four forced \(p\equiv3\bmod4\) leg allocations. No nonexistence conclusion is claimed.
