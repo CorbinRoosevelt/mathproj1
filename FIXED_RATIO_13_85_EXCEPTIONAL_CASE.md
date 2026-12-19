@@ -470,7 +470,12 @@ All four quadratic factors are positive definite over \(\mathbb R\), so \(\delta
 \[
 \{2,3,5,7,13,17\},
 \]
-the primes in the discriminants and pairwise resultants of the factors. The projective local sieve checks every positive squarefree divisor of \(2\cdot3\cdot5\cdot7\cdot13\cdot17\), testing both projective patches modulo \(p^k\) for \(k\le4\). Every other supported squareclass has an explicit local obstruction. For each of the four survivors, the audit also exhibits a parameter giving two \(p\)-adic squares at every bad prime. At primes outside this set the covering has good reduction, and the Hasse bound gives a point over the residue field. Thus the two Selmer sets are exactly
+the primes in the discriminants and pairwise resultants of the factors. More explicitly, for the \(p_3\) pair the discriminants are
+\(-2^2 13^2\) and \(-2^2 13^6\), while the resultant is
+\(2^8 3^2 5^2 7^2 13^4 17^2\). For the \(p_4\) pair both discriminants are
+\(-2^2 5^2 13^2 17^2\), and the resultant is
+\(2^8 3^2 5^6 7^2 17^6\). Thus the union of these prime supports is exactly
+\(\{2,3,5,7,13,17\}\), not merely a guessed cutoff. The covering audit derives and asserts this set from the quadratic discriminants and resultants. The projective local sieve checks every positive squarefree divisor of \(2\cdot3\cdot5\cdot7\cdot13\cdot17\), testing both projective patches modulo \(p^k\) for \(k\le4\). Every other supported squareclass has an explicit local obstruction. For each of the four survivors, the audit also exhibits a parameter giving two \(p\)-adic squares at every bad prime. At primes outside this set the covering has good reduction, and the Hasse bound gives a point over the residue field. Thus the two Selmer sets are exactly
 \[
 \boxed{\mathcal S_3=\mathcal S_4=\{1,10,17,170\}.}
 \tag{30}
