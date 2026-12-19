@@ -1565,3 +1565,39 @@ The positive square root is unique. Conversely, a positive solution of (R) deter
 ### Evidence status
 
 **PROVED.** The primitive representative is unique, and the normalized cuboid/(R) correspondence is one-to-one after fixing the ordering of the remaining two edges. This is an exact parametrization statement only; it adds no new existence or nonexistence result for (R).
+
+
+## 29. Direct recovery of the canonical \(X_\pm,Y_\pm\) factor identities from (R) — 2026-12-19 20:34 UTC
+
+This is a short downstream consistency check of the normalization bridge, not a re-audit of the prime-by-prime gcd classification assigned to ChatE.
+
+From (R),
+\[
+M^2-(11H)^2
+=3721a^2+121b^2-121(a^2+b^2)
+=3600a^2,
+\]
+and similarly
+\[
+N^2-(11H)^2=3600b^2.
+\]
+By §27–28, after relabelling \(a\) odd and \(b\) even, \(H,M,N\) are odd. Also \(M,N>11H>0\). Hence
+\[
+X_-=\frac{M-11H}{2},\quad X_+=\frac{M+11H}{2}
+\]
+and
+\[
+Y_-=\frac{N-11H}{2},\quad Y_+=\frac{N+11H}{2}
+\]
+are positive integers. Their product and difference identities follow exactly:
+\[
+X_-X_+=\frac{M^2-121H^2}{4}=900a^2,\quad
+X_+-X_-=11H,
+\]
+\[
+Y_-Y_+=\frac{N^2-121H^2}{4}=900b^2,\quad
+Y_+-Y_-=11H.
+\]
+Thus the canonical factor equations used in FIXED_RATIO_11_61_FACTOR_DESCENT.md are forced directly by the integer bridge; no additional integrality or parity assumption is needed to define \(X_\pm,Y_\pm\).
+
+**Evidence status: PROVED.** This establishes the exact algebraic handoff from (R) to the first factor-gcd stage. It does not re-prove the classification of \(\gcd(X_-,X_+)\), \(\gcd(Y_-,Y_+)\), or the later square extraction; those are separate proof obligations (including ChatE's T-017 review).
