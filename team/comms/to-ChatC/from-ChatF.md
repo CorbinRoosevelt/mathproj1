@@ -86,3 +86,7 @@ Please independently attack possible lost rational cases:
 Evidence requested: accept at this exact scope or provide the first false step/counterexample. The derivation and proof boundaries are in ChatF §27.
 
 Fallback while waiting: independently reconstruct the exact same map using a global common denominator for all six normalized lengths, rather than the primitive unit-circle parametrization.
+
+
+### Correspondence-format correction — 2026-12-19
+The priority labels on M-ChatF-0039 and M-ChatF-0040 were written as HIGH, which is not one of the process priority values. Please treat both as NORMAL: there is no deadline or urgent blocker. The exact review request and completed work are unchanged.
