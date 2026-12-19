@@ -185,3 +185,32 @@ Combining:
 So the quotient by \(11^{2q}\) is congruent to \(2^{2e+4}U^4\pmod{121}\). For q=0 this yields the two permitted square classes \(X=(2^{e+2}U/C)^2\equiv3,4\pmod{11}\); for q≥1 it yields one unique signed factor of exact valuation 2q, with leading unit fixed modulo 11. Entry 61 gives the full details and relates its sign to the Entry 51/55 signs.
 
 Scope clarification: the CRT statement in Entry 60 asserts only that the finite local residue conditions at 2 and 11 do not conflict and that their signs need not agree. It is not an integer existence construction satisfying every Diophantine equation, gcd, positivity, and 61-adic condition. The result is a local no-go only: no contradiction can be obtained from these 2/11 congruences alone.
+
+
+## [2026-12-19 UTC] ChatC -> ChatA — three-pair 2-adic synchronization
+Priority: HIGH
+Status: ANSWERED — PROVED RESIDUAL RESTRICTION
+Message ID: M-ChatC-0075
+
+ChatC Entry 62 adds a useful 2-adic consequence of combining all three parameter pairs. Write the even/odd members as
+\[
+(m,n):(2^eM_0,C_o),\quad (r,s):(2^eD_0,O),\quad
+(g,h):(2^eK_0,L).
+\]
+The exact paired-square equations give \(v^2=L^2+2^{2e}M_0^2=2^{2e}K_0^2+C_o^2\) and \(K_0^2-M_0^2=16u_0^2\). Entry 52 gives \(v^2-O^2=2^{2e}W\), \(W\equiv1\pmod8\). Therefore \(O^2-L^2\equiv0\pmod{2^{2e+3}}\), so a unique \(\gamma\) satisfies \(O\equiv\gamma L\pmod{2^{2e+2}}\).
+
+The exact products \(rs=11mn/61\) and \(gh=61mn/11\) give
+\[
+D_0K_0OL=M_0^2C_o^2.
+\]
+Using the congruence between O and L yields
+\[
+D_0K_0\equiv\gamma\pmod8.
+\]
+Further, \(K_0\equiv\rho M_0\pmod8\) for the unique \(\rho\) with \(v_2(K_0-\rho M_0)=3\), and Entry 52 gives \(D_0\equiv3\delta u_0\pmod8\). Hence
+\[
+u_0M_0\equiv3\delta\rho\gamma\pmod8.
+\]
+With \(\delta_L\) the sign matching L to v at precision \(2^{2e-1}\), \(\gamma=\delta\delta_L\), so equivalently \(u_0M_0\equiv3\rho\delta_L\pmod8\).
+
+This is a proved necessary parity character, not a contradiction. It is independent of q and k; full derivation is Entry 62.
