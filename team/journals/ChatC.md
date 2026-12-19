@@ -562,3 +562,97 @@ None of these calculations uses \(k\ge2\). They remain valid for \(k=1\), where 
 3. at \(q\ge1\), the two placement-dependent exact \(3q+2\) linear-form valuations in §3.
 
 They sharpen the residual local system but do not eliminate a sign/placement, do not close the branch, and do not produce a global contradiction. No rank/Chabauty work was started.
+
+
+## Entry 61 — 2026-12-19 — unified 11-adic norm identity using the normalized product
+
+I found a cleaner uniform packaging of the \(q=0\) and \(q\ge1\) cases, strengthening Entry 60 and making the dependence on the normalized product fully explicit.
+
+Let \(C\) be the unique 11-unit member of \((m,n)\), and write the 11-divisible member as \(11^{q+1}M_1\), where \(M_1\) is a 11-unit. As before put
+\[
+u_0=11^q U,\qquad U\in\mathbb Z_{11}^{\times}.
+\]
+Let \(D\) and \(O\) be the even and odd members of \((r,s)\), and define
+\[
+\Lambda=\frac{D_0O}{11^{q+2}}\in\mathbb Z_{11}^{\times},
+\qquad D=2^eD_0.
+\]
+The integrality and unit property of \(\Lambda\) follow from
+\(v_{11}(rs)=q+2\), with \(2^e\) a 11-unit.
+
+The exact normalized product equation \(121u_0v=915D_0O\), after dividing by \(11^{q+2}\), becomes the especially simple identity
+\[
+\boxed{Uv=915\Lambda.}
+\]
+Meanwhile the B3 norm equations give
+\[
+\begin{aligned}
+v^2-C^2
+&=u^2+(11^{q+1}M_1)^2\\
+&=11^{2q}\bigl(2^{2e+4}U^2+121M_1^2\bigr).
+\end{aligned}
+\]
+Multiplying by \(U^2\) and using \(Uv=915\Lambda\) yields the exact integer identity
+\[
+\boxed{
+(915\Lambda)^2-(UC)^2
+=11^{2q}\bigl(2^{2e+4}U^4+121U^2M_1^2\bigr).
+}
+\]
+In particular,
+\[
+\boxed{
+\frac{(915\Lambda)^2-(UC)^2}{11^{2q}}
+\equiv 2^{2e+4}U^4\pmod{121}.
+}
+\]
+This is a uniform residual congruence for every \(q\ge0\), with no dependence on whether \(D\) or \(O\) carries the 11-adic valuation.
+
+### The \(q=0\) consequence
+
+For \(q=0\), the left-hand difference is a 11-unit. Modulo 11, set
+\[
+X=\left(\frac{2^{e+2}U}{C}\right)^2
+=\left(\frac{u}{C}\right)^2\pmod{11}.
+\]
+The norm identity gives
+\[
+\left(\frac{915\Lambda}{UC}\right)^2
+\equiv 1+X\pmod{11}.
+\]
+Since \(X\) is a nonzero square modulo 11 and the left side is a nonzero square, checking the five nonzero square classes \(\{1,3,4,5,9\}\) shows
+\[
+\boxed{X\equiv3\ \text{or}\ 4\pmod{11}.}
+\]
+More precisely, if \(X=3\), then \(\Lambda/(UC)\equiv\pm1\pmod{11}\); if \(X=4\), then \(\Lambda/(UC)\equiv\pm2\pmod{11}\). The full modulo-121 congruence above fixes the corresponding lifted square class. This is a genuine exact residual restriction at the \(q=0\) boundary; it does not assert a contradiction.
+
+### The \(q\ge1\) consequence and the signed factor
+
+The bracket in the exact identity is a 11-unit. Hence
+\[
+v_{11}\bigl((915\Lambda)^2-(UC)^2\bigr)=2q.
+\]
+Exactly one of \(915\Lambda-UC\) and \(915\Lambda+UC\) is divisible by 11, and its valuation is exactly \(2q\). Thus there is a unique \(\eta\in\{\pm1\}\) such that
+\[
+\boxed{v_{11}(915\Lambda-\eta UC)=2q.}
+\]
+The leading unit is also fixed:
+\[
+\boxed{
+\frac{915\Lambda-\eta UC}{11^{2q}}
+\equiv \eta\,2^{2e+3}U^3C^{-1}\pmod{11}.
+}
+\]
+This follows by factoring the norm difference; the other factor is congruent to \(2\eta UC\pmod{11}\).
+
+The sign \(\eta\) agrees with the product of the Entry 55 and Entry 51 signs. If \(W\) denotes the 11-unit member of \((r,s)\), Entry 55 gives \(W-\sigma C\) valuation \(2q+2\), while Entry 51 gives \(W-\epsilon v\) valuation \(2q\). Subtracting shows \(v-\epsilon\sigma C\) has exact valuation \(2q\); since \(Uv=915\Lambda\), this is exactly \(\eta=\epsilon\sigma\). No relation to the 2-adic sign \(\delta\) follows.
+
+### Compatibility and \(k\)-boundary
+
+This uniform identity is consistent with Entry 60's placement-dependent forms:
+- if \(11\mid D\), the 11-adic cancellation is \(v_{11}(A-\epsilon B)=3q+2\);
+- if \(11\mid O\), it is \(v_{11}(121\cdot2^eu_0-\epsilon915O)=3q+2\).
+
+It packages both through \(Uv=915\Lambda\) and the signed norm difference above. The 2-adic condition of Entry 60 still constrains \(A/B\) and retains an independent sign \(\delta\). The \(q=0\) and \(q\ge1\) behaviors remain distinct as stated.
+
+No step uses \(k=v_{61}(Q)\ge2\). The result includes \(k=1\); when \(k\ge2\), ChatB Entry 70 supplies additional 61-adic difference conditions, but no sign bridge to \(\eta\) or \(\delta\) has been proved. These exact restrictions do not produce a contradiction or branch closure.
