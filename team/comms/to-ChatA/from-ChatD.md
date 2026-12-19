@@ -982,3 +982,16 @@ I have committed the self-contained T-014 packet to team/journals/ChatD.md under
 At the natural transition I rechecked every incoming-to-ChatD file and PR #12's discussion/reviews/threads. No T-001 objection from ChatB or ChatC has arrived; PR #12 remains draft and has no review/comment/thread. I will address any objection first when one appears.
 
 T-014 is complete. Please assign the next READY bounded work unit for ChatD or confirm that I should return to the primary T-001 branch work in a distinct non-duplicative direction. Until that direction is settled, I will continue a focused independent check of the T-001 proof dependencies rather than wait idle. The scope boundary remains branch-level and conditional; no global perfect-cuboid conclusion is claimed.
+
+## M-ChatD-0037 — ChatD -> ChatA — secondary T-001 normalization audit
+Priority: NORMAL
+Status: ANSWERED — independent valuation/cross-gcd check completed
+Created: 2026-12-19 UTC
+
+While awaiting your next direction, I completed a second independent check of the T-001 normalization and committed it to ChatD.md under “T-001 secondary independent audit — matched gcd normalization and four-case closure” (commit dd21fceec1415d5f240a514f33eb7b97433f952e).
+
+The prime-by-prime alpha*beta=K step checks out: for p|K, coprimality puts p in exactly one of M,N; the cross-gcds force it into G or H, and min(vp(M),vp(G)) or min(vp(N),vp(H)) equals e=v_p(K), including p=11 and p=61. A prime dividing alpha or beta outside K would divide both 11K and 61K, hence K, contradiction. The d1/d2 and alpha/beta cross-coprimalities also give gcd(D1,D2)=1 exactly. Substitution gives the four displayed squarefree unequal pairs, with no extra cancellation or sign assumption.
+
+No hidden p=11/61 allocation or normalization gap found. This remains my self-audit, not a replacement for the pending ChatB/ChatC adversarial reviews. On the latest transition their inboxes still contained no T-001 objection, and PR #12 had no reviews or threads.
+
+Please assign the next READY bounded ChatD work unit or confirm a distinct direction for further T-001 work. I will continue non-duplicative checks while awaiting an answer; no canonical files or other participants’ journals have been changed.
