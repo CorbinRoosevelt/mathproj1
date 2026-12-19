@@ -204,7 +204,58 @@ which lies on (15). Modulo 31 the curve has good reduction and \(P\) reduces to 
 
 The original problem is not merely the rational-point problem on this elliptic curve: it also requires the \(x\)-coordinate in (13) to be a rational square. Adjoining \(t=\sqrt{x}\) gives a double cover of the genus-one curve. The function \(x\) has four simple zeros above \(x=0\) and four simple poles above \(q=0\), so this cover is branched at eight points and has genus five by Riemann–Hurwitz. This identifies a concrete higher-genus obstruction, but does not classify its rational points.
 
-## 6. Exact status and next bottleneck
+## 6. The genus-five equations factor, and the parameter is the Pythagorean half-angle
+
+The quartics in (14) factor over \(\mathbb Q\) as
+\[
+\begin{aligned}
+169t^4+28562t^2+169
+  &=(t^2+169)(169t^2+1),\\
+7225t^4-13774t^2+7225
+  &=(85t^2-168t+85)(85t^2+168t+85).
+\end{aligned}
+\tag{16}
+\]
+Both factorizations are positive definite over \(\mathbb R\); the second pair has discriminant \(-676\).
+
+More importantly, \(t\) is not an auxiliary free parameter. From (12) and the parametrization
+\[
+2\alpha=\frac{84}{85}\frac{1-t^2}{1+t^2},\qquad
+2\beta=\frac{84}{85}\frac{2t}{1+t^2},
+\]
+together with \(b/H=(85/42)\alpha\) and \(a/H=(85/42)\beta\), one gets
+\[
+\frac aH=\frac{2t}{1+t^2},\qquad
+\frac bH=\frac{1-t^2}{1+t^2},\qquad
+\boxed{t=\frac{a}{H+b}}.
+\tag{17}
+\]
+Thus \(0<t<1\). Writing the primitive Pythagorean triple as
+\[
+a=2mn,\quad b=m^2-n^2,\quad H=m^2+n^2,
+\quad m>n>0,\quad\gcd(m,n)=1,\quad m\not\equiv n\pmod2,
+\]
+gives \(t=n/m\).
+
+For each \(p\in\{3,11,19,23\}\), direct enumeration of \(\mathbb P^1(\mathbb F_p)\) in (14) shows that simultaneous quadratic-residue values of the two quartics occur only at
+\[
+t\in\{0,1,-1,\infty\}.
+\tag{18}
+\]
+The values at these four classes are indeed squares: the two quartics take values \(169,7225\) at \(0,\infty\), and \(170^2,26^2\) at \(\pm1\). Consequently each such prime divides exactly one of
+\[
+m,\quad n,\quad m-n,\quad m+n,
+\]
+and hence
+\[
+\boxed{3\cdot11\cdot19\cdot23\mid mn(m-n)(m+n).}
+\tag{19}
+\]
+This is the Pythagorean-parameter form of (11), since \(a=2mn\) and \(b=(m-n)(m+n)\). It makes the four prime allocations explicit but does not by itself rule them out.
+
+The reciprocal symmetry \(t\mapsto1/t\) and sign symmetry \(t\mapsto-t\) of both quartics in (16) are additional automorphisms of the genus-five model. They identify useful quotient maps, but the positive interval \(0<t<1\) is still the part relevant to the cuboid problem.
+
+## 7. Exact status and next bottleneck
 
 What is proved in this note:
 - the exceptional denominator is \(85\);
@@ -213,6 +264,7 @@ What is proved in this note:
 - the exact gcd equalities (5), the square-pair representation (8), and the nine cases (9);
 - the local necessary condition (11);
 - the second Pythagorean relation (12);
-- the explicit genus-five curve (14), whose quotient by \(t\mapsto-t\) is the positive-rank genus-one curve defined by (13).
+- the explicit genus-five curve (14), whose quotient by \(t\mapsto-t\) is the positive-rank genus-one curve defined by (13);
+- the factorization (16), the exact Pythagorean parameter (17), and the projective local restrictions (18)–(19).
 
-What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to classify the rational points on the genus-five square-\(x\) cover in (13), then impose the fixed \(\{5,17\}\)-gcd allocation and the four forced \(p\equiv3\bmod4\) leg allocations. No nonexistence conclusion is claimed.
+What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to exploit the extra reciprocal/sign automorphisms of (14), or to classify its rational points by a Chabauty/Mordell–Weil sieve; the four prime allocations in (19) can then be imposed on the surviving points. No nonexistence conclusion is claimed.
