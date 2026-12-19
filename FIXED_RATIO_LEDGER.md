@@ -29,6 +29,7 @@ When (0.2) has no solution with \(m\geq0\), (0.1) is already impossible. The few
 | \(4\) | \(n\geq5,\ n\ne5\) | Excluded | The only exceptional square case is \(n=5\) |
 | \(4\) | \(n=5\) | **Excluded** | Two-factor squarefree descent leaves two branches, both excluded by the audited quartic and 2-isogeny descent |
 | \(7\) | \(n=25\) | User-replayed Magma certificate; independent maintainer replay pending | Linked rational points on \(Y^2=X(X-49)(X+625)\), height bound, exact finite search |
+| \\(13\\) | \\(n=86\\) | **Excluded** | Opposite-face square has odd 11-adic valuation |
 | \(11\) | \(n=61\) | Open after audit | Exact simultaneous-Pythagorean system; local condition \(399\mid ab\) |
 
 
