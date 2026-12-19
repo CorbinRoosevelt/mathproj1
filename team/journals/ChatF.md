@@ -1529,3 +1529,39 @@ From \(a^2+b^2=H^2\) and \(\gcd(a,b)=1\):
 **T-018: PROVED at the exact bridge scope.** The normalized rational perfect cuboids with a designated edge/body-diagonal ratio \(11/61\) are equivalent to positive integer solutions of (R). The primitive representative, square-root integrality, rational similarity scaling, gcd conditions, and parity assertions all follow as displayed. No counterexample or missing rational case was found in the source note's bridge.
 
 The result is only an equivalence of two formulations for this fixed ratio. It does not independently establish that (R) has or lacks a positive solution, and it does not imply nonexistence of perfect cuboids in general. No rank, Selmer, Cassels–Tate, or broader local-global argument is involved.
+
+
+## 28. Uniqueness of the primitive representative and exact correspondence — 2026-12-19 20:18 UTC
+
+The construction in §27 gives more than existence of integer parameters: for fixed ordering of the two remaining edges, it gives a bijection between normalized rational cuboids with selected edge \(x=11/61\) and positive integer solutions of (R).
+
+### Uniqueness of \((a,b,H)\)
+
+Suppose two positive primitive triples represent the same rational pair:
+\[
+\frac{a}{H}=\frac{a'}{H'},\qquad
+\frac{b}{H}=\frac{b'}{H'},
+\]
+with \(\gcd(a,b)=\gcd(a',b')=1\). Put \(\lambda=H'/H>0\). Then \(a'=\lambda a\) and \(b'=\lambda b\). By Bézout, choose integers \(r,s\) with \(ra+sb=1\); consequently
+\[
+\lambda=ra'+sb'\in\mathbb Z.
+\]
+Applying the same argument to \(a',b'\) gives \(\lambda^{-1}\in\mathbb Z\). Since \(\lambda>0\), it follows that \(\lambda=1\), and therefore \(a=a'\), \(b=b'\), \(H=H'\).
+
+Thus the primitive normalization of \((61y/60,61z/60)\) is independent of the common denominator chosen in §27. There is no hidden choice of a larger hypotenuse or a missing common factor.
+
+### Uniqueness of \(M,N\) and the ordered correspondence
+
+For fixed \(a,b,H\), the values \(M,N\) are forced to be the positive roots
+\[
+M=\sqrt{3721a^2+121b^2},\qquad
+N=\sqrt{121a^2+3721b^2}.
+\]
+The positive square root is unique. Conversely, a positive solution of (R) determines the normalized edges and the three positive face diagonals by the formulas in §27. Hence the forward and reverse constructions are mutually inverse for ordered remaining edges \(y,z\). Swapping \(y,z\) corresponds exactly to
+\[
+(a,b,H,M,N)\longleftrightarrow(b,a,H,N,M).
+\]
+
+### Evidence status
+
+**PROVED.** The primitive representative is unique, and the normalized cuboid/(R) correspondence is one-to-one after fixing the ordering of the remaining two edges. This is an exact parametrization statement only; it adds no new existence or nonexistence result for (R).
