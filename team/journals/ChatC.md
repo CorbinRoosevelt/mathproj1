@@ -845,3 +845,75 @@ X=\left(\frac{2^{e+2}U}{C}\right)^2
 must be 3 or 4, and \(V/U\equiv\pm1\) or \(\pm2\pmod{11}\), respectively.
 
 **Disposition:** this is a cleaner exact residual relation for T-013, with q=0 and q≥1 still sharply separated. It depends on neither the parity placement of the 11-divisible member nor k=v61(Q); k=1 and k≥2 remain as in Entry 63.
+
+
+## Entry 67 — 2026-12-19 — exact 11-adic alignment between the unit members of the second and third Euclid pairs
+
+For \(q=v_{11}(Q)\ge1\), there is a new direct alignment between the 11-unit members of \((r,s)\) and \((g,h)\), obtained by comparing each with \(v\).
+
+Let \(R_{11}\) be the unique 11-unit member of \((r,s)\), and \(G_{11}\) the unique 11-unit member of \((g,h)\). The 11-divisible member of \((m,n)\) has valuation \(q+1\); call it \(M_{11}=11^{q+1}M_1\). The 11-divisible members of \((r,s)\) and \((g,h)\) have valuations \(q+2\) and \(q\), respectively, and their positions match the divisible member of \((m,n)\).
+
+Entry 51 gives a unique \(\sigma\in\{\pm1\}\) with
+\[
+v_{11}(R_{11}-\sigma v)=2q.
+\]
+On the other hand, from the paired-square identities:
+- if \(11\mid m\), then \(G_{11}=h\) and \(v^2-h^2=m^2\);
+- if \(11\mid n\), then \(G_{11}=g\) and \(v^2-g^2=n^2\).
+
+Thus, in either case,
+\[
+v^2-G_{11}^2=M_{11}^2=11^{2q+2}M_1^2.
+\]
+Since \(v,G_{11}\) are 11-units, exactly one sign \(\tau\in\{\pm1\}\) gives
+\[
+\boxed{v_{11}(G_{11}-\tau v)=2q+2.}
+\]
+
+Combining the two signed comparisons, with \(\zeta=\sigma\tau\),
+\[
+R_{11}-\zeta G_{11}
+=(R_{11}-\sigma v)-\sigma\tau(G_{11}-\tau v),
+\]
+so the first term has valuation \(2q\) and the second valuation \(2q+2\). Therefore
+\[
+\boxed{v_{11}(R_{11}-\zeta G_{11})=2q.}
+\]
+This is a genuine new inter-pair alignment: the 11-unit members of the \((r,s)\) and \((g,h)\) pairs agree up to a unique sign to exact precision \(11^{2q}\), while their respective differences from \(v\) have precisions \(11^{2q}\) and \(11^{2q+2}\).
+
+The leading unit of the signed difference is also determined. In either placement of 11, direct subtraction using \(P=m^2-n^2=r^2-s^2\) gives
+\[
+\frac{v^2-R_{11}^2}{11^{2q}}
+\equiv 2^{2e+4}U^2\pmod{11},
+\qquad U=u_0/11^q.
+\]
+For example, if \(11\mid m,r\), then \(R_{11}=s\) and
+\[
+v^2-s^2=2m^2+u^2-r^2;
+\]
+if \(11\mid n,s\), then \(R_{11}=r\) and
+\[
+v^2-r^2=2n^2+u^2-s^2.
+\]
+In both expressions the first and third terms have valuations at least \(2q+2\), while \(u^2=11^{2q}2^{2e+4}U^2\). Factoring the norm difference gives
+\[
+\boxed{
+\frac{R_{11}-\sigma v}{11^{2q}}
+\equiv-\sigma\,2^{2e+3}U^2v^{-1}\pmod{11}.
+}
+\]
+The same leading unit holds for \(R_{11}-\zeta G_{11}\), since \(G_{11}-\tau v\) has two additional powers of 11.
+
+### Reconciliation with the k-split
+
+For \(k=v_{61}(Q)\ge2\), if the 61-divisible members of \((r,s)\) and \((g,h)\) occupy the same parity position as their 11-divisible members, then their 61-unit complements are exactly \(R_{11},G_{11}\). In that subcase Entry 70 also gives
+\[
+v_{61}(R_{11}-\epsilon G_{11})=2k-2.
+\]
+The 11-adic sign \(\zeta\) and the 61-adic sign \(\epsilon\) are not identified. If they agree, the same integer difference has exact valuations \(2q\) at 11 and \(2k-2\) at 61; if they differ, the other signed sum is a 11-adic and 61-adic unit. When the 61-divisible parity does not match the 11-divisible parity, Entry 70 compares a different pair of members, so this direct two-prime overlap is not present.
+
+The 2-adic comparison of \(R_{11},G_{11}\) is also placement-dependent: if the 11-divisible members are even, these are the odd members \(O,L\), and Entry 62 gives \(v_2(R_{11}-\gamma G_{11})\ge2e+2\); if the 11-divisible members are odd, these are the even members \(D,K\), and Entry 64 gives \(v_2(R_{11}-\gamma G_{11})\ge e+2\). Again, \(\gamma\) is not identified with \(\zeta\) or \(\epsilon\).
+
+**Boundary:** this result is only for \(q\ge1\). At \(q=0\), \(v\) is not signed-close to the 11-unit member of \((r,s)\); Entry 66's q=0 square-class condition remains the relevant statement. No part of the derivation requires \(k\ge2\), so the 11-adic inter-pair alignment itself includes \(k=1\); only the extra 61-adic comparison requires \(k\ge2\).
+
+**Disposition:** new exact 11-adic inter-pair restriction proved; the overlapping 2/11/61 conditions remain sign-separated and CRT-compatible at the level proved. No contradiction or branch closure.
