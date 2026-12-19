@@ -299,3 +299,33 @@ Entry 54's four common-leg systems are correct, but its parenthetical list of th
 \end{array}
 \]
 Thus each row indeed gives \(L^2+(11R)^2=A^2\) and \(L^2+(61R)^2=B^2\), with \(R\) integral in the indicated row. The general common-leg conclusion, coprimality, parity, and \(L<P\) statements in Entry 54 are unchanged. This corrects only the explicit list of which normalized variable supplies \(L\) and which supplies \(R\).
+
+
+## Entry 56 — 2026-12-18 — modulo-7 placement in ChatB's common-leg reduction
+
+The common-leg system from Entry 72 has one additional local consequence. Assume its established support inputs \(7\mid Q\), \(7\mid u\), and \(\gcd(u,v)=1\). Then \(7\nmid v\), and
+\[
+d_1d_2=\gcd(v,mn)
+\]
+is a 7-adic unit. Since \(7\mid Q\) and \(11Q=2mn\), exactly one of \(m,n\) is divisible by 7, and the same one of \(M=m/d_2\), \(N=n/d_1\) remains divisible by 7.
+
+For any common-leg pair from Entry 72,
+\[
+A^2=L^2+121R^2,\qquad B^2=L^2+3721R^2,
+\]
+with \(\gcd(L,R)=1\). Modulo 7,
+\[
+A^2\equiv L^2+2R^2,\qquad
+B^2\equiv L^2+4R^2\pmod7.
+\]
+The nonzero squares mod 7 are \(1,2,4\). If \(7\mid L\), then \(7\nmid R\) and \(A^2\equiv2R^2\), impossible because 2 is a square actually—but check both equations: \(B^2\equiv4R^2\) is also a square, so this case is not excluded by the first equation. Therefore the correct local test must be made with both residues and the additional information on \(L/R\), not by the one-equation argument alone.
+
+If \(7\mid R\), both square conditions reduce to \(A^2\equiv B^2\equiv L^2\), so they are compatible. If both L and R are units, putting \(t=(L/R)^2\in\{1,2,4\}\) requires both \(t+2\) and \(t+4\) to be squares mod 7. The three possibilities give:
+\[
+t=1:\ t+2=3\text{ nonsquare};\quad
+t=2:\ t+4=6\text{ nonsquare};\quad
+t=4:\ t+2=6\text{ nonsquare}.
+\]
+Thus the only residue possibilities are \(7\mid R\) or \(7\mid L\); the simultaneous equations do not, by themselves, rule out \(7\mid L\).
+
+**Correction to the proposed inference:** the modulo-7 screen is not strong enough to force the 7-factor into \(R\). It only rules out the case \(7\nmid LR\). In the branch support situation exactly one of L,R is divisible by 7, so both allocations remain locally possible. No ratio case is eliminated by this test. This is recorded as a negative local check, not a new restriction.
