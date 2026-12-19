@@ -1154,3 +1154,48 @@ In terms of the 11-unit members \(R_C,G_C\):
 So the 2-adic relative sign of these corresponding unit members is always **plus**. The 11-adic sign \(\zeta\) in Entry 68 can still be either sign, and the 61-adic sign in the matching-placement \(k\ge2\) case can still be either sign. Opposite signs simply mean that the other signed sum/difference is the one divisible at that odd prime; CRT does not force cross-prime sign equality.
 
 The q=0 and k=1 boundaries remain separate as before. This is a genuine strengthening of the local synchronization through ChatB's Jacobi invariant, but it does not yield a branch contradiction.
+
+
+## Entry 72 — 2026-12-19 — explicit simultaneous residue witness for the q=0 boundary
+
+Entry 70 gave a three-prime witness for q≥1,k≥2. Here is a complementary congruence-level witness for q=0, preserving the exact 2-adic ratio condition and the modulo-121 normalized product/norm condition.
+
+Take \(e=2,q=0\), and choose
+\[
+u_0=4841,\qquad D_0=243,\qquad C=1332,\qquad V=45,
+\]
+with the 11-divisible member of \((r,s)\) in the odd position, so \(R_{\rm div}=121V\) and the 11-unit member is \(W_{11}=D_0\). Choose \(M_1=1\) for the 11-divisible member \(M_{11}=11M_1\) of \((m,n)\).
+
+The shared variables have the required parity and unit residues:
+\[
+u_0\equiv41\pmod{64},\quad u_0\equiv1\pmod{121};
+\quad D_0\equiv51\pmod{64},\quad D_0\equiv1\pmod{121};
+\]
+\[
+C\equiv4\pmod{16},\quad C\equiv1\pmod{121};
+\qquad V\equiv45\pmod{121}.
+\]
+Thus \(v_2(u)=v_2(16u_0)=4\), \(v_2(C)=2\), \(u_0,D_0\) are odd, and the first-pair parameters have opposite parity.
+
+For the 2-adic ratio \(t=121u_0/(915D_0)\), direct reduction gives
+\[
+\boxed{t\equiv25\pmod{64}.}
+\]
+So the unique sign is \(\delta=+1\), \(v_2(t-1)=3=2e-1\), and \(a=(t-1)/8\equiv3\pmod8\), exactly the \(e=2\) condition in Entry 60.
+
+For the q=0 11-adic normalized product/norm reduction, \(U=u_0\equiv1\), \(C\equiv1\), \(W_{11}=D_0\equiv1\), \(V\equiv45\pmod{121}\). Then
+\[
+915^2(V/U)^2\equiv26\cdot89\equiv15\pmod{121},
+\]
+while
+\[
+1+(2^{e+2}U/C)^2\equiv1+16^2\equiv15\pmod{121}.
+\]
+Also \(W_{11}-C=D_0-C=-1089=-9\cdot121\), so its exact 11-adic valuation is 2, as required by Entry 55. The normalized product equation gives \(v\equiv915VW_{11}/U\equiv35\pmod{121}\); then
+\[
+v^2-C^2\equiv35^2-1\equiv14
+\equiv16^2+11^2\equiv u^2+M_{11}^2\pmod{121}.
+\]
+Thus the q=0 product and norm congruences are simultaneously satisfied with the shared \(u_0,D_0,C\) residues that also satisfy the 2-adic ratio condition.
+
+**Scope:** this is a finite local-congruence witness, not a full integer or p-adic solution of every B3 equation. It demonstrates that the q=0 2-adic and modulo-121 T-013 conditions do not conflict. The \(k=1\) 61-adic boundary remains separate because Entry 70 is not available there.
