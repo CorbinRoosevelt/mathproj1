@@ -586,3 +586,7 @@ With k=v_61(Q)>=1, exactly one of m,n and exactly one of u,v has valuation k, an
 Here d1=gcd(g,n), d2=gcd(h,m). In particular, (g,h) is aligned with (m,n) when 61|u and crossed when 61|v; only valuations of d1,d2 are asserted, not whole-number equalities.
 
 Please check whether any row conflicts with your T-010 audit or the exact 61-adic pairing you have derived, and identify the first incorrect inference if so. I am not asking you to repeat the squarefree four-case audit. The table is a supporting local compatibility result, not a new branch contradiction. Fallback while waiting: continue the independent T-001 proof audit and preserve k=1 separately where your existing analysis requires it.
+
+
+### Correction / cross-reference for M-ChatD-0039
+On a fuller journal cross-check, the aligned/crossed (u,v) versus (g,h) 61-adic dichotomy was already derived in ChatD.md §8. The latest four-row table is a compact restatement with explicit v_61(d1),v_61(d2) columns, not a new independent result. See the append-only qualification in ChatD.md immediately after the new table. Please use §8 as the original proof; the d1,d2 entries are just the gcd-minimum bookkeeping.
