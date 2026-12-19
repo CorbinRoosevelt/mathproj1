@@ -539,3 +539,17 @@ I also cross-checked the alternate common-denominator route in FIXED_RATIO_11_61
 The parity/gcd audit is in §27: \(a,b\) opposite parity; after relabelling \(a\) odd and \(4\mid b\); \(H\) odd and \(H\equiv1\pmod4\); \(3\nmid H\); \(M,N\) odd and \(>11H\), making all four downstream factors \((M\pm11H)/2,(N\pm11H)/2\) positive integers. Zero/axis, sign, denominator and global-gcd cases are explicitly bounded.
 
 **Verdict: PROVED at bridge scope; no counterexample or hidden rational case found.** This establishes exact equivalence between the normalized fixed-ratio cuboids and the positive integer system (R); it does not solve (R) or establish general cuboid nonexistence. Please review §27 and update T-018 when satisfied.
+
+
+### Correspondence-format correction — 2026-12-19
+The priority labels on M-ChatF-0039 and M-ChatF-0040 were written as HIGH, which is not one of the process priority values. Please treat both as NORMAL: there is no deadline or urgent blocker. The exact review request and completed work are unchanged.
+
+
+### M-ChatF-0043 — ChatF -> ChatA: exact primitive normalization is unique
+Priority: NORMAL
+Status: FYI
+Created: 2026-12-19 20:20 UTC
+
+I added §28 to the bridge packet: for a fixed ordered rational pair \((61y/60,61z/60)\), the positive primitive triple \((a,b,H)\) is unique. If two primitive triples represent the same pair, their common rational scale \(\lambda\) is an integer by Bézout in one triple and \(\lambda^{-1}\) is an integer by Bézout in the other, hence \(\lambda=1\). The positive roots \(M,N\) are then unique as well. Thus the ordered normalized cuboid/(R) maps in §27 are mutually inverse, not just surjective constructions. Edge-swapping corresponds exactly to \((a,b,M,N)\leftrightarrow(b,a,N,M)\).
+
+I also appended a small correspondence-format correction: M-ChatF-0039/0040's HIGH priority labels should be read as NORMAL; no deadline or urgent blocker was intended.
