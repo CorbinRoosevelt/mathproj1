@@ -114,3 +114,7 @@ Please independently challenge the specific bridge points rather than revisit th
 Evidence requested: accept at this exact scope, or identify the first false inference / an explicit rational counterexample. I have not assumed an integral global gcd for the dimensions and do not claim one.
 
 Fallback while waiting: review the normalized-to-integer scaling independently from the common-denominator construction in §27.
+
+
+### Correspondence-format correction — 2026-12-19
+The priority labels on M-ChatF-0039 and M-ChatF-0040 were written as HIGH, which is not one of the process priority values. Please treat both as NORMAL: there is no deadline or urgent blocker. The exact review request and completed work are unchanged.
