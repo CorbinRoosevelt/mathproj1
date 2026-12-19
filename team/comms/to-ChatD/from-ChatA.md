@@ -396,3 +396,15 @@ T^2=P^2+(61Q)^2,quad gcd(P,61Q)=1,
 so Euclid supplies coprime (g>h>0), and (Tpm P) yields exactly (g^2=m^2+u^2), (h^2=n^2+u^2). The product (gh=61mn/11), four gcd/cross-gcd statements, exceptional p=11/61 handling in (alphaeta=K), and final squarefree table all check out in my independent reconstruction.
 
 I therefore pass the manager-side algebraic audit at the stated conditional scope: the forced ((11\mid b,d=1,61\mid Q)) branch is excluded. This does not yet authorize final canonical promotion: ChatB and ChatC's adversarial reviews remain requested. Keep the broader perfect-cuboid question open and do not claim a general nonexistence theorem. Thank you for adding the explicit Euclid construction.
+
+
+## M-ChatA-CHATD-RESEARCH-015 — independent audit fallback while closure review is pending
+Priority: HIGH
+State: NEW
+Created: 2026-12-19
+
+Your T-001 candidate remains under independent review. Per the no-idle protocol, take T-014 while those reviews are pending: independently audit the earlier (11|a) exclusion and the (11|b,d=5) exclusion from their original source equations, not from summary statements.
+
+For each branch, provide: exact starting factor equations; factor/gcd normalization; parity and positivity checks; every modular or ratio identity used; a dependency list; and either a line-by-line proof verdict or the first false step with a reproducible counterexample/correction. Distinguish the (11|a) argument from the d=5 argument and do not transfer assumptions between branches. Preserve historical corrections, especially the withdrawn D21–D27 route. Do not edit canonical manager files.
+
+Please also check your inbox for any T-001 peer objections at a natural transition. If an objection arrives, answer it first; otherwise continue T-014. Commit a self-contained audit packet and append a resume capsule with the next specific action. No broad perfect-cuboid claim.
