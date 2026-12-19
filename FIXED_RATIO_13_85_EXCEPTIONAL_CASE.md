@@ -516,6 +516,20 @@ E_{H_2}^{\delta}&[2,2]&[2,2]&[0,2]&[0,0]
 \]
 Since all four classes occur in \(\mathfrak G\), the rational-factorization choice \(L=\mathbb Q\) **fails** the rank-zero requirement. This is not a failure of the overall covering method: the alternative common field \(L=\mathbb Q(i)\) is now being tested.
 
+For the first (L=mathbb Q(i)) pairing choice (j_3=1,j_4=2), the two auxiliary Jacobians descend to rational elliptic curves (E_A,E_B). For a rational twist (d), the rank over (mathbb Q(i)) is
+[
+r(E^d/mathbb Q(i))=r(E^d/mathbb Q)+r(E^{-d}/mathbb Q).
+]
+The PARI audit in [Actions run 50534208321](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50534208321) gives the rank sums:
+[
+egin{array}{c|rrrr}
+&d=1&10&17&170\ hline
+E_A&4&2&2&2\
+E_B&[7,9]&3&1&1
+end{array}
+]
+(The interval for (E_B,d=1) comes from a ([1,3]) bound on one rational twist; it is already enough to rule out the required (<2).) Hence this first (L=mathbb Q(i)) pairing also fails: neither auxiliary curve has rank below two for all four required twists. The second pairing (j_3=2,j_4=2) is being audited next.
+
 ## 11. Exact status and next bottleneck
 
 What is proved in this note:
