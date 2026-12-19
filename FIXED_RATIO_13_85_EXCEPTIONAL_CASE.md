@@ -170,7 +170,16 @@ Z^2=169x^2+28562x+169,\qquad
 W^2=7225x^2-13774x+7225,\qquad x=t^2.
 \tag{13}
 \]
-The first two equations define a smooth genus-one intersection of quadrics in \(\mathbb P^3\); smoothness follows from the four distinct roots of the determinant of the quadric pencil. With homogeneous coordinates \([x:q:Z:W]\), the quadrics are
+Equivalently, the required rational parameter \(t\) lies on the explicit genus-five curve
+\[
+C:\quad
+Z^2=169t^4+28562t^2+169,\qquad
+W^2=7225t^4-13774t^2+7225,
+\tag{14}
+\]
+with \(0<t<1\). This is a \((\mathbb Z/2\mathbb Z)^2\)-cover of the \(t\)-line, branched at the eight distinct roots of the two quartics, hence has genus five.
+
+The first two equations of (13), before imposing \(x=t^2\), define a smooth genus-one intersection of quadrics in \(\mathbb P^3\); smoothness follows from the four distinct roots of the determinant of the quadric pencil. With homogeneous coordinates \([x:q:Z:W]\), the quadrics are
 \[
 Z^2=169x^2+28562xq+169q^2,\quad
 W^2=7225x^2-13774xq+7225q^2.
@@ -204,6 +213,6 @@ What is proved in this note:
 - the exact gcd equalities (5), the square-pair representation (8), and the nine cases (9);
 - the local necessary condition (11);
 - the second Pythagorean relation (12);
-- the genus-five square-\(x\)-cover (13) above a positive-rank elliptic curve (14).
+- the explicit genus-five curve (14), whose quotient by \(t\mapsto-t\) is the positive-rank genus-one curve (13).
 
 What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to classify the rational points on the genus-five square-\(x\) cover in (13), then impose the fixed \(\{5,17\}\)-gcd allocation and the four forced \(p\equiv3\bmod4\) leg allocations. No nonexistence conclusion is claimed.
