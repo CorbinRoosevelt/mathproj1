@@ -3955,3 +3955,32 @@ For each (k\ge1), Hensel's lemma gives a root (ho_kpmod{11^{2k}}) of (5ho_k^2\
 The sign is not determined by this square congruence alone. The boundary (k=0) is deliberately separate: then u and v are both 11-units, so the displayed (11^{2k}) statement is only a vacuous modulus-1 assertion and yields no positive-depth lift.
 
 The x,y side has a first-order sign correlation. Both are 11-units since (xy=6P) and (11\nmid P). Also (y^2-x^2=11E) implies (y\equiv\pm xpmod{11}). If (11\mid m), then (P\equiv-n^2), so (xy=6P\equiv-6n^2\equiv5n^2\pmod{11}), a square; hence (y\equiv x\pmod{11}). If (11\mid n), then (P\equiv m^2), so (xy\equiv6m^2\pmod{11}), a nonsquare; hence (y\equiv-x\pmod{11}). This remains a local compatibility refinement only; D28's independent mod-5 ratio/difference contradiction already excludes the branch.
+
+
+### Sign-resolved version of the four-form 11-adic valuation table
+The valuation multiset above can be made sign-explicit. Let (epsilon\in\{\pm1\}) be the synchronized sign with
+\[
+m\equiv\epsilon n\pmod{11},\qquad
+v\equiv\epsilon u\pmod{11}.
+\]
+Since (B=(60/d)mn) and (D=(m^2+n^2)/d),
+\[
+B\equiv\epsilon\,30D\pmod{11}.
+\]
+Thus (30D-B) has valuation (2+2k) when (epsilon=+1), while (30D+B) has valuation (2+2k) when (epsilon=-1).
+
+Combining this with the two linear factorizations and their pairwise gcd-divides-61 property gives the exact signed table:
+\[
+\begin{array}{c|c|c|c|c}
+\epsilon&
+\text{form of valuation }3+2k&
+\text{form of valuation }1&
+\text{first unit form}&
+\text{second unit form}\\ \hline
++1&6v+5u&5v+6u&5v-6u&6v-5u\\
+-1&6v-5u&5v-6u&5v+6u&6v+5u
+\end{array}
+\]
+For (epsilon=+1), the congruence (v\equiv upmod{11}) makes (6v+5u) the only 11-divisible factor in the high pair and (5v+6u) the only divisible factor in the low pair. For (epsilon=-1), (v\equiv-upmod{11}) makes (6v-5u) the high factor and (5v-6u) the low factor. The pairwise gcd bounds then force the exact valuations shown, not merely lower bounds.
+
+This resolves which of the four linear forms carries the exceptional (11^{3+2k}) power in either sign case, for both (d=1) and (d=5). It is still a local refinement only; the D-0011 mod-8 argument is the branch exclusion.
