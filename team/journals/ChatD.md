@@ -3994,3 +3994,15 @@ For reproducibility, the positive root branch (ho_k\equiv3\pmod{11}) begins
 \rho_3=1708457\pmod{11^6},
 \]
 and direct integer checks give (5\rho_k^2\equiv1\pmod{11^{2k}}) in each case. The lifts are unique in the residue class (3\pmod{11}) because the derivative (10\rho_k) is a 11-unit. Hence, for example, if (k=1), the D28 condition is (v\equiv\pm58n\pmod{121}) when (11\mid m), or (v\equiv\pm58m\pmod{121}) when (11\mid n). These values are local certificates only and do not alter the D28 exclusion.
+
+
+#### First-order x,y,v residues in D28 when (k>0)
+The preceding Hensel relation also yields a compact mod-11 table. Since (5\rho_k^2\equiv1\pmod{11}), (ho_k\equiv3\pmod{11}); hence (v\equiv\pm3n\pmod{11}) when (11\mid m), and (v\equiv\pm3m\pmod{11}) when (11\mid n). Meanwhile:
+\[
+\begin{array}{c|c|c|c}
+\text{11-divisible member}&xy\pmod{11}&(x,y)\pmod{11}&v\pmod{11}\\ \hline
+m&5n^2&(\epsilon4n,\epsilon4n)&\pm3n\\
+n&6m^2&(\epsilon4m,-\epsilon4m)&\pm3m
+\end{array}
+\]
+Here (epsilon\in\{\pm1\}), since (4^2\equiv5\pmod{11}). In both rows (v/x\equiv\pm2\pmod{11}). This is only a compatibility table: the independent D28 modulo-5 contradiction remains the branch-exclusion step.
