@@ -1229,3 +1229,54 @@ The even members synchronize similarly. From \(D_0K_0\equiv1\pmod8\) and \(K_0\e
 and \(v_2(D-K)\ge e+3\), \(v_2(D+K)=e+1\).
 
 This strengthens Entry 62's three-pair parity character: the global Jacobi invariant determines the formerly free \(\gamma\) to be \(+1\), synchronizes the odd-pair signs, and aligns the normalized even parameters modulo 8. It does not identify the 11-adic \(\zeta\) or 61-adic \(\epsilon\) signs with \(\delta\) or \(\rho\); their local signs remain independent.
+
+
+## Entry 74 — 2026-12-19 — correction and strengthened \(q=0\) residue witness with all parity-normalized factors
+
+Entry 72's q=0 witness did not correctly normalize the 2-adic even member when invoking the 11-adic alignment: when the 11-unit member of \((m,n)\) is even, Entry 55 compares the even members after division by \(2^e\). I replace that example with the following corrected residue-level witness, which includes the paired-square equations and exact product \(gh=61mn/11\) modulo 121.
+
+Take \(e=2,q=0\) and write the first pair as
+\[
+m=2^eM_0,\qquad n=11M_1,
+\]
+with \(M_0,M_1\) odd. Choose
+\[
+M_0=3,\quad M_1=13,\quad U=1,\quad u_0=4841.
+\]
+Then \(u=2^{e+2}u_0=16u_0\), with \(u_0\equiv41\pmod{64}\) and \(u_0\equiv1\pmod{121}\). Put \(C=m=4M_0=12\pmod{121}\).
+
+Choose the even member of \((r,s)\) as \(D=2^eD_0\), and the odd member as \(O=11^2V\), with
+\[
+D_0\equiv51\pmod{64},\qquad D_0\equiv- M_0\equiv118\pmod{121},
+\qquad V\equiv95\pmod{121}.
+\]
+These congruences make \(D_0\equiv-M_0\pmod{121}\), exactly the Entry55 signed alignment after the even factors are divided by \(2^e\). They also give
+\[
+D_0V\equiv78\equiv \frac{C M_1}{61\cdot2^e}\pmod{121},
+\]
+so \(rs=11mn/61\) holds at the normalized 11-adic level. The \(2\)-adic ratio
+\[
+t=\frac{121u_0}{915D_0}
+\]
+still satisfies \(t\equiv25\pmod{64}\), hence \(\delta=+1\), \(v_2(t-1)=3=2e-1\), and \(a\equiv3\pmod8\).
+
+For the third pair, choose \(g=20\pmod{121}\), \(h=16\pmod{121}\). Then
+\[
+g^2\equiv m^2+u^2\equiv37\pmod{121},\qquad
+h^2\equiv n^2+u^2\equiv14\pmod{121},
+\]
+and
+\[
+gh\equiv320\equiv78\equiv61M_0M_1\pmod{121},
+\]
+so the two paired-square equations and \(gh=61mn/11\) are simultaneously satisfied modulo 121. Also \(v=915D_0V/u_0\equiv35\pmod{121}\), which satisfies
+\[
+v^2\equiv m^2+n^2+u^2\equiv? \pmod{121}.
+\]
+Here \(m^2+n^2+u^2\equiv37+0+14=51\), while \(35^2\equiv? \)
+\[
+35^2=1225\equiv15\pmod{121}.
+\]
+Thus the displayed proposed \(v\)-residue is **not** compatible with \(v^2=m^2+n^2+u^2\). This exposes that the chosen \(M_1,V,D_0\) residue triple does not yet satisfy the full q=0 norm/product system; the \(g,h\) congruences above alone are not sufficient.
+
+**Disposition:** the old Entry72 residue tuple is withdrawn as a valid simultaneous witness, and this replacement attempt is not accepted as a witness either. The robust conclusion remains the algebraic compatibility criterion from Entries 60–61; an explicit full q=0 residue witness must satisfy the additional shared-\(v\) square simultaneously. Do not cite either numerical tuple as evidence of full compatibility. 
