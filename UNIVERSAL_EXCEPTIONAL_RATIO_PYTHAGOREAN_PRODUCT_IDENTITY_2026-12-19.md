@@ -172,3 +172,28 @@ The most promising next tests are:
 4. **Only then specialize to 13/85.** The aim is a uniform lemma whose hypotheses can be checked in every exceptional case, not another isolated finite computation.
 
 A proof of impossibility does **not** follow from (2) alone: primitive Pythagorean triples with these coefficient patterns are not ruled out merely by their existence. The individual-square constraints in (1), positivity, and the exact gcd \(g\) remain essential. This note records a rigorously derived common structure and a research program, not a claimed solution of any still-open case.
+
+
+## 7. A necessary gcd distinction in the 13/85 case
+
+For (p=13,n=85,m=84), the gcd in the universal product triple is
+[
+G:=gcd(1105,ab)=gcd(5cdot13cdot17,ab).
+]
+This is **not automatically one of the nine ordered pairs** ((g,h)) in the earlier 13/85 factor-gcd reduction. To avoid overloading notation, write those earlier factors as
+[
+g_0=gcd(b,85),qquad h_0=gcd(a,85).
+]
+The exact earlier result gives
+[
+g_0h_0=gcd(ab,85)=gcd(ab,5cdot17).
+]
+Since (gcd(a,b)=1) and (1105) is squarefree, the universal product-triple gcd is therefore exactly
+[
+oxed{G=g_0h_0,13^{epsilon_{13}},qquad
+epsilon_{13}=egin{cases}1&13mid ab,\\0&13
+mid ab.end{cases}}
+]
+Thus the nine old ordered ((g_0,h_0)) cases classify the 5- and 17-allocation only; a separate 13-adic split is required. The local support condition (3cdot11cdot19cdot23mid ab) is coprime to 1105 and does not decide this split. Also (gcd(H,ab)=1), so if (13mid ab), then (v_{13}(1105H^2)=1), and the primitive product triple has its first leg divided by exactly one factor of 13 when normalized by (G). Any use of the second Euclid parametrization in this case must retain this extra 13-adic alternative rather than silently identifying (G) with (g_0h_0).
+
+This is an exact bookkeeping refinement, not an exclusion of (13mid ab) and not an impossibility proof.
