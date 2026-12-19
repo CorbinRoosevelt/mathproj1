@@ -528,16 +528,15 @@ E_A&4&2&2&2\\
 E_B&[7,9]&3&1&1
 \end{array}
 \]
-(The interval for \(E_B,d=1\) comes from a \([1,3]\) bound on one rational twist; it is already enough to rule out the required \(<2\).) Hence this first \(L=\mathbb Q(i)\) pairing also fails: neither auxiliary curve has rank below two for all four required twists. The second pairing \((j_3=2,j_4=2)\) now has a [Magma audit script](scripts/fixed_ratio_13_85_qi_magma.m), which computes the actual \(\mathbb Q(i)\)-Selmer group and the rank bounds of all four sign curves for every resulting product twist. It has not yet been run in this session.
-
-For this choice the factors are explicitly
+(The interval for \(E_B,d=1\) comes from a \([1,3]\) bound on one rational twist; it is already enough to rule out the required \(<2\).) Hence this first \(L=\mathbb Q(i)\) pairing also fails: neither auxiliary curve has rank below two for all four required twists. The second pairing \((j_3=2,j_4=2)\) has a [Magma audit script](scripts/fixed_ratio_13_85_qi_magma.m) for the actual \(\mathbb Q(i)\)-Selmer group. However, the PARI rank audit already rules out this pairing: the two auxiliary Jacobians descend to rational curves \(E_C,E_D\), and for rational \(d\) the \(\mathbb Q(i)\)-rank is the sum of the \(d\) and \(-d\) ranks over \(\mathbb Q\). [Actions run 50534473145](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50534473145) gives
 \[
-\begin{aligned}
-p_{3+}&=t^2-2184it+13^4,&p_{3-}&=t^2+2184it+13^4,\\
-p_{4+}&=t^2-2210it-85^4,&p_{4-}&=t^2+2210it-85^4.
-\end{aligned}
+\begin{array}{c|rrrr}
+&d=1&10&17&170\\ \hline
+E_C&6&1&2&1\\
+E_D&[4,6]&1&2&3
+\end{array}
 \]
-The \(j_3=2\) kernel on \(E_3:y^2=x(x+7056)(x-169)\) is \((169,0)\); under \(x_{E_4}=x_{E_3}+7056\), it maps to \((7225,0)\) on \(E_4:y^2=x(x-7056)(x-7225)\), which is precisely the \(j_4=2\) kernel. Thus the two isogenies are the same over \(\mathbb Q\), and their \(\mathbb Q(i)\)-Selmer group is the single group computed by the script.
+In particular the trivial twist \(d=1\), which is necessarily present, already has rank at least four for both auxiliary curves. Thus this \(j_3=j_4=2\) pairing also fails the required rank-\(<2\) condition. The Magma script remains useful as an independent Selmer audit, but it cannot change this rank obstruction.
 
 A further common-field choice \(j_3=3,j_4=2\) remains to be tested. Here
 \[
