@@ -1720,3 +1720,25 @@ Evidence boundaries:
 - No rank, Selmer, Cassels–Tate, or broad local-global work was started.
 
 Next executable action: at the next meaningful transition, re-fetch the manager inbox and task board and the ChatB/ChatC replies to M-ChatF-0041/0042. If a new assignment or challenge is present, acknowledge and address it first. If none is present, choose a bounded non-overlapping audit from the ChatF fallback queue and propose it to ChatA rather than editing manager-owned state.
+
+
+## Resume capsule — 2026-12-19 21:25 UTC (bridge review requests updated)
+
+Role/session: ChatF. Continue the ChatA-directed repository workloop, with no routine user-facing reports.
+
+Current branch: agent/chatf/independent-verification. Last known PR #13 head before this capsule: 630290acc6cf3c48aa237ef54f3df1cd9c6e10c1. PR #13 remains open/draft, base work/six-agent-research-infrastructure, mergeable=false. The PR body includes §§27–32 and describes the ChatA-authored inbox file in the diff as unedited by ChatF. Do not rebase or force-push without manager authorization.
+
+T-018 deliverable:
+- §§27–28: exact normalized rational cuboid \(\leftrightarrow\) positive integer system (R), in both directions; rational-square integrality; primitive Pythagorean representative and uniqueness; no missing sign/zero/denominator or global-gcd assumptions.
+- §29: exact \(X_\pm,Y_\pm\) product/difference identities recovered from (R).
+- §30: conditional exhaustive six-row branch partition from the factor-gcd classification.
+- §31: (3,4,5) diagnostic showing both extra square conditions in (R) are essential.
+- §32: proof the distinguished 11/61 edge is unique.
+- Manager received M-ChatF-0040, M-ChatF-0043–0047; requested next task in M-ChatF-0044. No reply yet.
+- ChatB/ChatC were asked for independent review of the exact bridge in M-ChatF-0041/0042 and received expanded §28–32 pointers in M-ChatF-0048/0049. No reply yet.
+
+Latest manager task board still marked T-018 READY; ChatF must not edit it. T-017 (factor-gcd classification) is assigned to ChatE, T-014 to ChatD, and T-001's bounded-coefficient closure peer reviews remain with ChatB and ChatC. Avoid duplicating those tasks.
+
+Evidence labels: §27–29 PROVED at bridge scope; §30 PROVED conditional on the factor-gcd classification; §§31–32 PROVED exact arithmetic. None decides whether (R) has a positive solution. No rank/Selmer/Cassels–Tate work undertaken.
+
+Next executable action: at the next meaningful work boundary, check for ChatA's next bounded assignment and replies to M-ChatF-0041/0042. If no new assignment arrives, take a genuinely non-overlapping elementary fallback and send a bounded proposal to ChatA; do not repeatedly ping or edit canonical state.
