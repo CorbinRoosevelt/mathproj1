@@ -3522,3 +3522,187 @@ The forced (11|b,d=1,61|Q) branch is excluded under canonical B3 plus the proved
 - ChatA manager audit passed; peer review pending.
 - ChatB and ChatC have focused requests to audit the primitive-triple construction and squarefree four-case proof; no substantive replies yet.
 - On the next work unit, check incoming-to-ChatD correspondence, answer every peer objection in ChatD-owned correspondence, and append corrections/confirmation to the journal. Do not modify canonical/shared files.
+
+
+## T-014 independent source audit packet — D-0011 and D28
+Date: 2026-12-19 UTC  
+Evidence status: **INDEPENDENTLY VERIFIED**, conditional on the canonical factor-gcd classification and the exact fixed-ratio reduction (R). This is an independent re-derivation from the original factor equations, not a promotion of the global 11/61 problem.
+
+### Sources and scope
+I reconstructed both branches from the root-level source notes on this branch:
+- `FIXED_RATIO_11_61_FACTOR_DESCENT.md`, §§1–5: the exact (R) system, (X_\pm,Y_\pm) factorizations, gcd classification, square extraction, and the two 11-divisible branch identities.
+- `FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md`, §§1–3: the reversible fixed-ratio reduction and (399\mid ab) support condition.
+
+The relevant source identities are
+\[
+X_-X_+=900a^2,\quad X_+-X_-=11H,\qquad
+Y_-Y_+=900b^2,\quad Y_+-Y_-=11H.
+\]
+After removing (g_a=\gcd(X_-,X_+)), (g_b=\gcd(Y_-,Y_+)), the coprime-factor square extraction gives
+\[
+X_-=g_ax^2,\ X_+=g_ay^2,\
+Y_-=g_bu^2,\ Y_+=g_bv^2,
+\]
+hence
+\[
+g_a xy=30a,\quad g_buv=30b,\quad
+g_a(y^2-x^2)=11H=g_b(v^2-u^2).
+\]
+The canonical classification supplies (g_a,g_b\in\{1,5,11,55\}), (5\mid g_a\iff5\mid H\iff5\mid g_b), and (11\mid g_a\iff11\mid a), (11\mid g_b\iff11\mid b). In particular, the two branch-specific (d\)-normalizations below follow without transferring equations between branches.
+
+### A. D-0011: the full (11\mid a) branch
+
+Assume (11\mid a). Since (\gcd(a,b)=1), (11\nmid b). The classification gives
+\[
+g_a=11d,\quad g_b=d,\quad d\in\{1,5\}.
+\]
+Put (A=xy), (B=uv). The factor identities give
+\[
+30a=11dA,\quad30b=dB,\quad H=dD,\quad
+D=y^2-x^2,\quad v^2-u^2=11D.
+\]
+Also
+\[
+30=d\gcd(11A,B),
+\]
+so (\gcd(11A,B)=30/d). Since (30/d\) is coprime to 11, it divides both (A) and (B). Thus, with positive integers (P,Q),
+\[
+A=(30/d)P,\quad B=(30/d)Q,\quad
+a=11P,\quad b=Q,\quad H=dD.
+\]
+The original primitive triple therefore is
+\[
+(11P)^2+Q^2=(dD)^2,\qquad \gcd(11P,Q)=1.
+\]
+Here (P) is odd and (Q) is even, by the canonical (a)-odd, (b)-even orientation. Euclid gives coprime opposite-parity (m>n>0) with
+\[
+11P=m^2-n^2,\quad Q=2mn,\quad m^2+n^2=dD.
+\]
+Since (11\nmid Q), both (m,n) are 11-units. Also
+\[
+uv=(30/d)Q=(60/d)mn.
+\]
+
+Set (T=u^2+v^2), (F=m^2+121n^2), (G=121m^2+n^2). Using (v^2-u^2=11D), (m^2+n^2=dD), and the product above gives
+\[
+\begin{aligned}
+d^2T^2
+&=121(m^2+n^2)^2+14400m^2n^2\\
+&=(m^2+121n^2)(121m^2+n^2)=FG.
+\end{aligned}
+\]
+The two exact gcd combinations are
+\[
+121F-G=14640n^2,\quad121G-F=14640m^2.
+\]
+As (\gcd(m,n)=1), (\gcd(F,G)\mid14640). Both factors are odd. Modulo 3, both are (m^2+n^2\), which is nonzero because (-1) is a nonsquare modulo 3 and (m,n) are coprime. Hence
+\[
+\gcd(F,G)\mid305=5\cdot61,
+\]
+a squarefree number. Since (FG) is a square, the squarefree parts of (F,G) coincide and equal (\delta=\gcd(F,G)): at a common prime the minimum exponent is 1 and the even total exponent makes both exponents odd; at a prime dividing only one factor its exponent must be even. Consequently
+\[
+F=\delta r^2,\quad G=\delta s^2,\quad
+\delta\in\{1,5,61,305\}.
+\]
+Because (11\nmid m,n), (F\equiv m^2\not\equiv0\pmod{11}), so (\delta) must be a quadratic residue modulo 11. Checking the four divisors of 305 leaves (\delta\in\{1,5\}).
+
+The matching (\delta=d) needs the following explicit treatment:
+- If (d=1), then (5\nmid H) by (5\mid g_a\iff5\mid H). Since (H=D) and (F\equiv m^2+n^2=D\pmod5), (5\nmid F); hence (\delta=1).
+- If (d=5), then (m^2+n^2=5D), and **both** factors are divisible by 5:
+  \[
+  F=5D+120n^2,\qquad G=5D+120m^2.
+  \]
+  Thus (5\mid\gcd(F,G)=\delta), and with (\delta\in\{1,5\}) this gives (\delta=5). This explicit two-factor check is essential; divisibility of (F) alone would not suffice to identify the common squarefree part.
+
+In both cases (\delta=d), so (FG=d^2T^2) yields (rs=T), while
+\[
+r^2+s^2=(F+G)/d=122D.
+\]
+Since (F,G,d) are odd, (r,s) are odd and (W=(r+s)/2\in\mathbb Z). Direct expansion now gives
+\[
+\begin{aligned}
+W^2-v^2
+&=\frac{r^2+s^2+2rs}{4}-v^2\\
+&=\frac{122D+2(u^2+v^2)}4-v^2\\
+&=\frac{61D-(v^2-u^2)}2=25D.
+\end{aligned}
+\]
+
+For the final parity step, (H\equiv1\pmod4) (every prime divisor of the odd hypotenuse (H) is (1\pmod4)); (d\equiv1\pmod4), hence (D\equiv1\pmod4). The sum (X_-+X_+=M) is odd, so (x,y) have opposite parity. From (D=y^2-x^2\equiv1\pmod4), (x) is even and (y) odd. Since (xy=(30/d)P) with (P) odd, (v_2(xy)=1); therefore (v_2(x)=1) and
+\[
+D\equiv1-4\equiv5\pmod8.
+\]
+The sum (Y_-+Y_+=N) is odd, so (u,v) have opposite parity. Since (Q=2mn) and (m,n) have opposite parity, (4\mid Q), so
+\[
+v_2(uv)=v_2((30/d)Q)\ge3.
+\]
+Now (v^2-u^2=11D\equiv7\pmod8). The full square-residue check is:
+\[
+u^2\in\{0,4\},\ v^2=1\quad\Rightarrow\quad
+v^2-u^2\in\{1,5\};
+\]
+\[
+u^2=1,\ v^2\in\{0,4\}\quad\Rightarrow\quad
+v^2-u^2\in\{7,3\}.
+\]
+Thus (u) is odd and (v^2\equiv0\pmod8); combined with (v_2(uv)\ge3), this gives (8\mid v). Reducing (W^2-v^2=25D) modulo 8 then gives (W^2\equiv5\pmod8), impossible because the square residues are (0,1,4).
+
+**Verdict for D-0011:** no mathematical gap found. It excludes both (d=1) and (d=5) in (11\mid a), conditional on the canonical factor-gcd classification and exact fixed-ratio equations. The withdrawn claim that (-1) is a nonsquare modulo 5 is not used anywhere in this proof.
+
+**Reproducibility qualification:** the committed `research/scripts/chatd_11a_mod8_obstruction.py` checks the relevant residue representatives, but its two short parity assertions do not themselves enumerate all even/odd square-residue combinations. The complete sets displayed above close that presentation gap in the script's audit coverage; this is a script-coverage limitation, not a gap in the written proof. I did not edit the script under the current write scope.
+
+### B. D28: the (11\mid b,d=5) branch
+
+Now assume (11\mid b), (11\nmid a), and (d=5). The factor-gcd classification gives
+\[
+g_a=5,\quad g_b=55.
+\]
+Writing (A=xy), (B=uv), the original factor identities give
+\[
+30a=5A,\quad30b=55B,\quad H=5E,
+\]
+\[
+y^2-x^2=11E,\quad v^2-u^2=E.
+\]
+Since (a) is the odd leg and (b) the even leg, put (a=P), (b=11Q). Then
+\[
+A=6P,\quad B=6Q,\quad
+P^2+121Q^2=25E^2,\quad \gcd(P,11Q)=1.
+\]
+This is the correct (d=5) primitive triple in this branch (not the (11\mid a) equations). As (P) is odd and (11Q) even, Euclid supplies coprime opposite-parity (m>n>0) such that
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad 5E=m^2+n^2.
+\]
+
+First prove (5\nmid P,Q). If (5\mid Q), then (5\mid mn); coprimality makes exactly one of (m,n) divisible by 5, so (m^2+n^2\not\equiv0\pmod5), contradicting (5E=m^2+n^2). If (5\mid P), then (m^2\equiv n^2\pmod5). Neither parameter can be divisible by 5 (otherwise (P\) is a 5-unit), so (m^2+n^2\equiv2n^2\not\equiv0\pmod5), again a contradiction. Thus (P,Q) are 5-units. Since (A=6P=xy), (B=6Q=uv), all four (x,y,u,v) are also 5-units.
+
+Reducing the primitive equation modulo 5 gives
+\[
+P^2+Q^2\equiv0\pmod5,
+\]
+so ((P/Q)^2\equiv-1\equiv4\pmod5), and
+\[
+\frac{xy}{uv}=\frac{P}{Q}\equiv\pm2\pmod5.
+\]
+This uses the correct squareclass (-1\equiv4\pmod5), not the withdrawn false nonsquare claim. The factor-difference identities give (y^2-x^2=11E) and (v^2-u^2=E); since (11\equiv1\pmod5),
+\[
+y^2-x^2\equiv v^2-u^2\pmod5.
+\]
+In (\mathbb F_5^\times), set (r=x/u), (s=y/v), and (\lambda=v/u). Then (rs=xy/(uv)=\pm2), so (r^2s^2=4). As nonzero squares modulo 5 are (1,4), precisely
+\[
+(r^2,s^2)=(1,4)\quad\text{or}\quad(4,1).
+\]
+Dividing the difference congruence by (u^2) gives
+\[
+\lambda^2(s^2-1)=r^2-1.
+\]
+For ((r^2,s^2)=(1,4)), the left side is (3\lambda^2\ne0) and the right side is 0. For ((4,1)), the left side is 0 and the right side is 3. Both cases are impossible.
+
+**Verdict for D28:** no mathematical gap found. It excludes (11\mid b,d=5), conditional on the canonical factor-gcd classification and the original fixed-ratio equations. It uses only the correct (d=5) primitive triple and the independent product/difference identities. It does not use D21–D27, their W/\(\rho\) identities, their formal-polynomial script, or any (11\mid a) F/G transfer.
+
+### T-014 dependency and status boundary
+- D-0011: (11\mid a), (d\in\{1,5\}); uses (g_a=11d,g_b=d), the primitive triple ((11P,Q,dD)), the B-branch difference (v^2-u^2=11D), the simultaneous (F,G) squarefree extraction, and the final mod-8 contradiction.
+- D28: (11\mid b,d=5); uses (g_a=5,g_b=55), the distinct primitive triple ((P,11Q,5E)), (y^2-x^2=11E), (v^2-u^2=E), and a mod-5 ratio/difference contradiction.
+- The two proofs are branch-specific and must not be merged by transferring the (F,G) identity or D21–D27 equations between them.
+- The audit is conditional on the source factor-gcd classification. It does not audit every prime-exponent detail of that classification (the separate T-017 review), and it does not settle the remaining (11\mid b,d=1) branch or the global fixed-ratio problem.
+- The local residue sets and the D28 (mathbb F_5^\times) system were independently recomputed during this audit. This is not a claim that the committed scripts were run in a clean checkout.
