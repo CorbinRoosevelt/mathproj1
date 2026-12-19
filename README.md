@@ -1,10 +1,10 @@
-## Fixed ratio \\(13/85\\): exceptional numerator-13 case
+## Fixed ratio \(13/85\): exceptional numerator-13 case
 
-The opposite-face square-gap leaves the unique candidate denominator 85. The exact primitive system, corrected factor-gcd bounds, nine gcd cases, and local obstruction
-\\[
-3\\cdot11\\cdot19\\cdot23\\mid ab
-\\]
-are recorded in [the 13/85 reduction](FIXED_RATIO_13_85_EXCEPTIONAL_CASE.md). The finite-field check is in [the standard-library audit script](scripts/fixed_ratio_13_85_local_sieve.py). This is a necessary reduction only; **no impossibility proof is claimed**.
+The opposite-face square-gap leaves the unique candidate denominator 85. The exact primitive system, factor-gcd equalities, nine gcd cases, and local obstruction
+\[
+3\cdot11\cdot19\cdot23\mid ab
+\]
+are recorded in [the 13/85 reduction](FIXED_RATIO_13_85_EXCEPTIONAL_CASE.md). The second-level parametrization gives a genus-five square-coordinate cover over a positive-rank elliptic curve; see the [genus-one quotient audit](scripts/fixed_ratio_13_85_genus1_quotient_audit.py). The local finite-field check is in [the local sieve](scripts/fixed_ratio_13_85_local_sieve.py). This is a necessary reduction only; **no impossibility proof is claimed**.
 
 ---
 
