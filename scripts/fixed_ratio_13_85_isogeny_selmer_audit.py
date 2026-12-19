@@ -58,7 +58,7 @@ def is_rational_square(q):
 def verify_point(A, B, point, squareclass):
     x, y = point
     assert y*y == x*(x*x + A*x + B)
-    assert is_rational_square(x / squareclass)
+    assert is_rational_square(Fraction(x) / squareclass)
 
 
 def main():
