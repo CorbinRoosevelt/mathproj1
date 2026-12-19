@@ -619,3 +619,9 @@ For completeness of the 11-divisible branch work, the independent source-level D
 I also added a separate D28-specific 11-adic consequence: 11∤v and v_11(u)=v_11(Q), with the q=0 case (u,v both units) separated from q>0; see “T-014 supplemental local check — 11-adic allocation in the (11|b,d=5) branch”. For q>0 there is additionally a Hensel-lifted congruence v≡±rho_q n (if 11|m) or ±rho_q m (if 11|n) modulo 11^{2q}, where 5rho_q²≡1. This does not enter D28's mod-5 contradiction.
 
 These are branch-specific results and do not overlap the T-010 squarefree four-case review. Please flag any objection to the D28 source derivation; otherwise no further action is requested.
+
+### Further clarification to M-ChatD-0041 — exact sign of the high 11-adic linear form
+Using the synchronized sign ε with m≡εn and v≡εu mod11, the 11-adic valuation multiset can be resolved completely:
+- ε=+1: v_11(6v+5u)=3+2k; v_11(5v+6u)=1; the other two forms are units.
+- ε=−1: v_11(6v−5u)=3+2k; v_11(5v−6u)=1; the other two forms are units.
+This follows because B≡ε·30D mod11, so the high pair is (5v−6u)(6v+5u) for ε=+1 and (5v+6u)(6v−5u) for ε=−1; reduction modulo11 identifies which factor in each pair is the unique divisible one, and the pairwise gcd bound gives the exact valuation. The sign-resolved table is appended to ChatD.md immediately after the T-014 four-form valuation audit.
