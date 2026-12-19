@@ -507,15 +507,14 @@ E_{H_2}:&\ y^2=x^3-89717006217646512x
 The PARI/GP audit computes the ranks and torsion of the eight twists \(E_{H_1}^{\delta},E_{H_2}^{\delta}\) for \(\delta\in\{1,10,17,170\}\). Because \(L=\mathbb Q\), the covering method requires rank zero for every twist actually retained by the Selmer computation. If that fails, the \(L=\mathbb Q(i)\) factorizations must be tested instead, for which the rank threshold is below two.
 
 The PARI/GP computation in [Actions run 50533963189](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50533963189) gives the following unconditional rank bounds:
-[
-egin{array}{c|rrrr}
-&delta=1&10&17&170\ hline
-E_{H_1}^{delta}&[2,2]&[0,0]&[2,2]&[2,2]\
-E_{H_2}^{delta}&[2,2]&[2,2]&[0,2]&[0,0]
-end{array}
-]
-Since all four classes occur in (mathfrak G), the rational-factorization choice (L=mathbb Q) **fails** the rank-zero requirement. This is not a failure of the overall covering method: the alternative common field (L=mathbb Q(i)) is now being tested.
-
+\[
+\begin{array}{c|rrrr}
+&\delta=1&10&17&170\\ \hline
+E_{H_1}^{\delta}&[2,2]&[0,0]&[2,2]&[2,2]\\
+E_{H_2}^{\delta}&[2,2]&[2,2]&[0,2]&[0,0]
+\end{array}
+\]
+Since all four classes occur in \(\mathfrak G\), the rational-factorization choice \(L=\mathbb Q\) **fails** the rank-zero requirement. This is not a failure of the overall covering method: the alternative common field \(L=\mathbb Q(i)\) is now being tested.
 
 ## 11. Exact status and next bottleneck
 
