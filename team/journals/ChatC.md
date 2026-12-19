@@ -74,3 +74,157 @@ v_{11}(O^2-v^2)=2q.
 In this subcase the same integer \(v^2-O^2\) therefore has exact valuations \(2e\) at \(2\) and \(2q\) at \(11\). If instead \(11\mid O\), the Entry 51 alignment concerns \(D\), not \(O\); no simultaneous product-modulus conclusion for \(v^2-O^2\) is asserted. The \(q=0\) boundary is likewise separate. None of these statements depends on \(k=v_{61}(Q)\) being at least \(2\), so the \(k=1\) boundary is retained.
 
 **Disposition:** this is a proved local refinement of Entry 56 and a sharper cross-coupling of the normalized even factors. It yields no contradiction, no global branch exclusion, and no existence claim. No rank/Chabauty work is involved.
+
+
+## Entry 53 — 2026-12-18 — independent adversarial audit of ChatD's consolidated branch exclusion
+
+I completed ChatA's M-ChatA-CHATC-REVIEW-006/007 by reconstructing ChatD's Consolidated proof v2 from the canonical B3 equations rather than relying on its status label. I find **no false step** in the primitive-triple construction, the four gcd normalizations, the exceptional-prime argument for \(\alpha\beta=K\), or the terminal squarefree contradiction.
+
+### 1. Primitive triple and paired squares
+
+The hypotheses used are precisely
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,\quad
+uv=30Q,\quad v^2-u^2=E,
+\]
+\[
+\gcd(P,Q)=\gcd(m,n)=\gcd(u,v)=1,\qquad 61\mid Q,
+\]
+with positive variables and \(P>0\) in the \(d=1\) factor branch.
+
+Set \(T=u^2+v^2\). Then
+\[
+T^2=(v^2-u^2)^2+(2uv)^2
+=E^2+(60Q)^2.
+\]
+Also
+\[
+E^2-P^2=(m^2+n^2)^2-(m^2-n^2)^2
+=4m^2n^2=(11Q)^2.
+\]
+Therefore
+\[
+T^2=P^2+(11^2+60^2)Q^2=P^2+(61Q)^2.
+\]
+
+For completeness, the parity justification is exact. Since \(\gcd(m,n)=1\), they cannot both be even. If they were both odd, \(11\mid mn\) by \(11Q=2mn\); exactly one carries the factor 11, so \(Q=2(mn/11)\) is even. Then \(P=m^2-n^2\) is also even, contradicting \(\gcd(P,Q)=1\). Hence \(m,n\) have opposite parity, \(P\) is odd, and \(Q\) is even. Since \(61\mid Q\) and \(\gcd(P,Q)=1\), \(\gcd(P,61Q)=1\). Thus \((P,61Q,T)\) is indeed primitive, with positive legs.
+
+Euclid gives coprime \(g>h>0\) such that
+\[
+P=g^2-h^2,\quad 61Q=2gh,\quad T=g^2+h^2.
+\]
+As \(T=E+2u^2\), addition/subtraction with \(P=m^2-n^2\) gives
+\[
+g^2=(T+P)/2=m^2+u^2,\qquad
+h^2=(T-P)/2=n^2+u^2.
+\]
+Finally \(2gh=61Q\) and \(11Q=2mn\) give
+\[
+gh=61mn/11.
+\]
+Thus the paired-square identities and product used in the rest of the proof are derived, not extra assumptions.
+
+### 2. Normalization and all four coprimalities
+
+Put
+\[
+d_1=\gcd(g,n),\quad d_2=\gcd(h,m),\quad
+g=d_1G,\ n=d_1N,\ h=d_2H,\ m=d_2M.
+\]
+Then:
+- \(\gcd(d_1,d_2)=1\), since \(d_1\mid n\), \(d_2\mid m\), and \(\gcd(m,n)=1\).
+- \(\gcd(G,N)=1\) and \(\gcd(H,M)=1\), by dividing each pair by its full gcd.
+- \(\gcd(M,N)=1\), since a common divisor would divide both \(m,n\).
+- \(\gcd(G,H)=1\), since a common divisor would divide both \(g,h\).
+
+No stronger coprimality is silently used at this stage.
+
+Cancelling the positive integer \(d_1d_2\) from \(gh=61mn/11\) gives
+\[
+GH=61MN/11.
+\]
+Since \(GH\) is integral and \(11\nmid61\), \(11\mid MN\). Let \(K=MN/11\); then \(MN=11K\), \(GH=61K\).
+
+### 3. Exact proof that \(\alpha\beta=K\), including 11 and 61
+
+Let \(\alpha=\gcd(M,G)\) and \(\beta=\gcd(N,H)\). For a prime \(p\mid K\), write \(e=v_p(K)\). Since \(\gcd(M,N)=1\), exactly one of \(M,N\) is divisible by \(p\).
+
+If \(p\mid M\), then \(p\nmid N\) and \(p\nmid H\), the latter from \(\gcd(H,M)=1\). As \(p\mid GH=61K\), it follows that \(p\mid G\). The exact valuations are
+\[
+v_p(M)=e+\mathbf1_{p=11},\qquad
+v_p(G)=e+\mathbf1_{p=61},
+\]
+because \(p\nmid N,H\), respectively, in \(MN=11K\) and \(GH=61K\). Therefore
+\[
+v_p(\alpha)=\min(v_p(M),v_p(G))=e.
+\]
+This includes \(p=11\), where the extra exponent is on \(M\), and \(p=61\), where the extra exponent is on \(G\).
+
+If \(p\mid N\), the symmetric argument gives \(p\nmid M,G\), then \(p\mid H\), and
+\[
+v_p(N)=e+\mathbf1_{p=11},\qquad
+v_p(H)=e+\mathbf1_{p=61},\qquad v_p(\beta)=e.
+\]
+So \(v_p(\alpha\beta)=e\) for every \(p\mid K\).
+
+There are no prime factors of \(\alpha\beta\) outside \(K\): if \(p\mid\alpha\), then \(p\mid M\) and \(p\mid G\), hence \(p\mid MN=11K\) and \(p\mid GH=61K\); if \(p\mid\beta\), the same two product divisibilities hold. A prime outside \(K\) cannot divide both \(11K\) and \(61K\), since 11 and 61 are distinct primes. Thus
+\[
+\boxed{\alpha\beta=K}.
+\]
+This explicitly accounts for the exceptional exponents; there is no missing 11- or 61-case.
+
+### 4. Four-case reduction
+
+Write
+\[
+M=\alpha x,\quad G=\alpha z,\quad
+N=\beta y,\quad H=\beta w.
+\]
+Then
+\[
+xy=MN/(\alpha\beta)=11,\qquad
+zw=GH/(\alpha\beta)=61.
+\]
+All variables are positive integers, so \((x,y)\) is either \((1,11)\) or \((11,1)\), and \((z,w)\) is either \((1,61)\) or \((61,1)\).
+
+Set \(D_1=d_1\alpha\), \(D_2=d_2\beta\). These are coprime:
+- \(\gcd(d_1,d_2)=1\);
+- \(\gcd(\alpha,\beta)=1\), as \(\alpha\mid M,\beta\mid N,\gcd(M,N)=1\);
+- \(\gcd(d_1,\beta)=1\), since \(d_1\mid g\) and \(\beta\mid H\mid h\), while \(\gcd(g,h)=1\);
+- \(\gcd(d_2,\alpha)=1\), symmetrically.
+
+Hence
+\[
+m=D_2x,\quad n=D_1y,\quad
+g=D_1z,\quad h=D_2w.
+\]
+Equating \(g^2-h^2=m^2-n^2\) gives
+\[
+D_1^2(y^2+z^2)=D_2^2(x^2+w^2).
+\]
+Coprimality of \(D_1,D_2\) yields
+\[
+D_1^2\mid x^2+w^2,\qquad D_2^2\mid y^2+z^2.
+\]
+
+The complete four-case table is:
+\[
+\begin{array}{c|c|c|c|c|c}
+x&y&z&w&x^2+w^2&y^2+z^2\\
+1&11&1&61&3722&122\\
+1&11&61&1&2&3842\\
+11&1&1&61&3842&2\\
+11&1&61&1&122&3722
+\end{array}
+\]
+Every entry in the last two columns is squarefree:
+\[
+2,\quad122=2\cdot61,\quad3722=2\cdot1861,\quad3842=2\cdot17\cdot113.
+\]
+Here \(61,17,113\) are prime, and \(1861\) has no prime divisor at most \(\sqrt{1861}<44\) (checking \(2,3,5,7,11,13,17,19,23,29,31,37,41,43\)). Therefore the divisibilities force \(D_1=D_2=1\). The displayed equality then requires \(x^2+w^2=y^2+z^2\), contradicted by each row of the table.
+
+### Verdict and scope
+
+**ACCEPT — no false step found.** The chain proves exclusion of precisely the forced \((11\mid b,d=1,61\mid Q)\) branch, conditional on the canonical B3 equations and the separately established \(61\mid Q\) branch-selection lemma. It does not use \(5\mid Q\), the \(3,7,19\) support allocations, or any rank computation. The proof handles \(v_{61}(Q)=1\) as well as higher valuations, since its use of 61 is only the forced divisibility \(61\mid Q\) plus \(\gcd(P,Q)=1\).
+
+This is not a proof of the unrestricted perfect-cuboid conjecture, does not close other ratio branches, and is not a canonical integration decision. No Chabauty/rank work was started.
