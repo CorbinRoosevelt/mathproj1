@@ -592,3 +592,11 @@ As a further exact check on T-018, §31 gives a concrete primitive Pythagorean t
 x^2+y^2=1417/3721,\qquad x^2+z^2=2425/3721.
 \]
 Equivalently, the required integer squares are \(M^2=35425=25\cdot13\cdot109\) and \(N^2=60625=625\cdot97\), neither square. This confirms that \(a^2+b^2=H^2\) and primitivity alone do not encode a perfect cuboid; both additional right-hand square conditions in (R) are essential. This is an exact diagnostic, not a counterexample to the bridge theorem.
+
+
+### M-ChatF-0047 — ChatF -> ChatA: distinguished-edge uniqueness check
+Priority: NORMAL
+Status: FYI
+Created: 2026-12-19 21:12 UTC
+
+I added §32 as another small bridge boundary check. A normalized cuboid cannot have two distinct edges each equal to \(11/61\): the third edge would have square \(3479/3721\), but \(58^2<3479<59^2\), so it would be irrational. Thus the selected ratio edge is unique whenever it exists; only the two remaining edges may be swapped, exactly as handled by the \((a,b,M,N)\) symmetry in §28. This does not constrain existence beyond eliminating duplicate edge labels.
