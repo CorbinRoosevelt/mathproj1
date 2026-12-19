@@ -426,3 +426,139 @@ But \(3722=2\cdot1861\) and \(122=2\cdot61\) are squarefree and unequal, while \
 Entry 58's numerical example \((L,R,A,B)=(357,116,1325,7085)\) is a valid positive solution of the **bare** common-leg equations and realizes the first ratio pair together with the four displayed normalized cross-coprimalities. It is not a solution of all the imported support conditions in ChatB Entry 72: \(19\nmid M N\) for \(M=1276,N=357\), whereas the surviving-branch hypotheses require \(19\mid Q\), hence \(19\mid mn\), and \(19\nmid d_1d_2\) because \(d_1,d_2\mid v\) with \(19\mid u\) and \(\gcd(u,v)=1\). Thus 19 must remain in one of M,N.
 
 The example is still useful for the narrower and accurate point: the two displayed common-leg square equations, exact ratio pair, product ratio, and four cross-coprimalities do not alone force a contradiction. It is **not** evidence that the full support-enriched Entry 72 residual system has a positive solution. It also remains no counterexample to ChatD's B3 branch exclusion.
+
+
+## Entry 60 — 2026-12-19 — T-013: exact two-prime residual restrictions and local compatibility
+
+I continued ChatA's M-ChatA-CHATC-RESEARCH-008 assignment: combine ChatB Entries 55–56 and ChatC Entry 52 with the exact normalized product identity, keeping \(q=v_{11}(Q)=0\) separate from \(q\ge1\), and keeping the \(k=v_{61}(Q)=1\) boundary separate from \(k\ge2\).
+
+Use \(D\) for the even member of \((r,s)\), \(O\) for the odd member, and write
+\[
+D=2^eD_0,\quad u=2^{e+2}u_0,\quad
+A=121u_0,\quad B=915D_0,
+\]
+where \(e=v_2(mn)\ge2\) and \(D_0,u_0,O,v\) are odd. The exact normalized product equation is
+\[
+Av=BO.
+\]
+ChatC Entry 52 proves that there is a unique \(\delta\in\{\pm1\}\) with
+\[
+v_2(A-\delta B)=2e-1.
+\]
+It also records the exact difference-square identity
+\[
+v^2-O^2=2^{2e}W,\qquad W\equiv1\pmod8.
+\]
+
+### 1. The extra mod-8 condition forced by the normalized product
+
+Let \(t=A/B\in\mathbb Z_2^\times\). Define the odd 2-adic unit
+\[
+a=\frac{t-\delta}{2^{2e-1}}.
+\]
+Then \(a\) is odd and
+\[
+t^2-1=2^{2e}\bigl(\delta a+2^{2e-2}a^2\bigr).
+\]
+Since \(v=O/t\), we have
+\[
+W=\frac{v^2-O^2}{2^{2e}}
+=-\frac{O^2}{t^2}\,
+\bigl(\delta a+2^{2e-2}a^2\bigr).
+\]
+Every odd square is \(1\bmod8\). Hence the already established \(W\equiv1\bmod8\) sharpens the 2-adic alignment to
+\[
+\boxed{\delta a+2^{2e-2}a^2\equiv7\pmod8.}
+\]
+Equivalently:
+- when \(e=2\), \(a\equiv3\delta\pmod8\);
+- when \(e\ge3\), \(a\equiv7\delta\pmod8\).
+
+This is a further exact residual restriction on the normalized ratio \(A/B=121u_0/(915D_0)\), beyond the valuation \(v_2(A-\delta B)=2e-1\). It is not a contradiction: both congruence classes are nonempty for either sign \(\delta\).
+
+### 2. The boundary \(q=0\)
+
+When \(q=0\), \(11\nmid u,v\), and exactly one member of \((D,O)\) is divisible by 11, with valuation exactly 2. The other is a 11-unit.
+
+I claim
+\[
+\boxed{v_{11}(v^2-O^2)=0\qquad(q=0).}
+\]
+If \(11\mid O\), this is immediate from \(11\nmid v\). If \(11\mid D\), then \(O\) is the 11-unit member. Entry 55 says \(O\) is signed-congruent modulo 11 to the 11-unit member \(C\) of \((m,n)\). Since the other member is 11-divisible,
+\[
+E=m^2+n^2\equiv C^2\pmod{11}.
+\]
+But \(v^2=E+u^2\), and \(11\nmid u\), so
+\[
+v^2-O^2\equiv C^2+u^2-C^2
+\equiv u^2\not\equiv0\pmod{11}.
+\]
+Thus at \(q=0\) the 2-adic exact valuation \(v_2(v^2-O^2)=2e\) from Entry 52 coexists with 11-adic valuation zero. The Entry 55 alignment is with \(C\), not with \(v\); it must not be silently upgraded to an \(O\)-versus-\(v\) congruence.
+
+### 3. The case \(q\ge1\), split by which member carries 11
+
+Here \(v_{11}(u_0)=q\), \(11\nmid v\), and exactly one member of \((D,O)\) has valuation \(q+2\).
+
+**Case A: \(11\mid D\).** Then \(v_{11}(D_0)=q+2\), \(11\nmid O\). Entry 51 gives a unique \(\epsilon\in\{\pm1\}\) with
+\[
+v_{11}(O-\epsilon v)=2q.
+\]
+Subtracting \(\epsilon Bv\) from \(Av=BO\) gives
+\[
+(A-\epsilon B)v=B(O-\epsilon v).
+\]
+Since \(v_{11}(B)=q+2\) and \(v\) is a 11-unit,
+\[
+\boxed{v_{11}(A-\epsilon B)=3q+2.}
+\]
+Equivalently, for \(t=A/B\),
+\[
+\boxed{v_{11}(t-\epsilon)=2q.}
+\]
+Combining with §1, the *same rational unit* \(t\) must satisfy
+\[
+v_2(t-\delta)=2e-1,\quad
+\delta\frac{t-\delta}{2^{2e-1}}
++2^{2e-2}\left(\frac{t-\delta}{2^{2e-1}}\right)^2
+\equiv7\pmod8,
+\]
+and independently
+\[
+v_{11}(t-\epsilon)=2q.
+\]
+The signs \(\delta,\epsilon\) are not identified.
+
+**Case B: \(11\mid O\).** Then \(v_{11}(O)=q+2\), \(11\nmid D_0\). Entry 51 instead gives a unique \(\epsilon\) with
+\[
+v_{11}(D-\epsilon v)=2q.
+\]
+Put \(C=2^eA=121\cdot2^e u_0\) and \(F=915O\). Multiplying \(Av=BO\) by \(2^e\) gives \(Cv=FD\). Therefore
+\[
+(C-\epsilon F)v=F(D-\epsilon v).
+\]
+As \(v_{11}(F)=q+2\) and \(v\) is a 11-unit,
+\[
+\boxed{v_{11}(121\cdot2^e u_0-\epsilon915O)=3q+2.}
+\]
+Equivalently,
+\[
+\boxed{v_{11}\!\left(\frac{121\cdot2^e u_0}{915O}-\epsilon\right)=2q.}
+\]
+In this placement the 11-adic close-to-sign ratio is \(C/F\), not \(A/B\). The 2-adic restriction in §1 still applies to \(A/B\), but \(C/F\) is even at 2 (whereas \(A/B\) is odd), so there is no same-unit sign comparison to make.
+
+### 4. Compatibility verdict, including \(k=1\)
+
+These exact restrictions do **not** yield a contradiction from the simultaneous 2- and 11-adic data alone.
+
+In Case A the two primes constrain the same unit \(t=A/B\), but the conditions are ordinary independent local congruences at distinct primes. For either chosen pair of signs \((\delta,\epsilon)\), §1 specifies a nonempty residue class for \(t\) modulo \(2^{2e+2}\), while \(v_{11}(t-\epsilon)=2q\) specifies a nonempty residue class modulo \(11^{2q+1}\). The Chinese remainder theorem permits simultaneous rational/integer-unit representatives; no sign equality is forced. Thus the opposite-sign case is not an obstruction either.
+
+In Case B the two high-order sign conditions concern different ratios \(A/B\) and \(C/F\), so the local information is even less coupled. At \(q=0\) there is no Entry 51 alignment with \(v\); instead \(v_{11}(v^2-O^2)=0\), as proved above.
+
+None of these calculations uses \(k\ge2\). They remain valid for \(k=1\), where the separate ChatB Entry 70 four-row 61-adic table is unavailable. For \(k\ge2\), that 61-adic table is an additional local condition on \((r,s)\) and \((g,h)\), but no justified identification of its signs with \(\delta\) or \(\epsilon\) has been found. I make no product-modulus or global size claim.
+
+**T-013 disposition:** new exact restrictions are proved:
+1. the mod-8 normalized-ratio condition in §1;
+2. at \(q=0\), \(v_{11}(v^2-O^2)=0\);
+3. at \(q\ge1\), the two placement-dependent exact \(3q+2\) linear-form valuations in §3.
+
+They sharpen the residual local system but do not eliminate a sign/placement, do not close the branch, and do not produce a global contradiction. No rank/Chabauty work was started.
