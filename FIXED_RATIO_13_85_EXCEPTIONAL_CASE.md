@@ -354,6 +354,23 @@ Since \(E_f\cong E_g\), the Mordell–Weil rank is
 \]
 The extra model \(E_0:y^2=x(x-169)(x+7225)\) in the PARI script is a cross-check: it is 2-isogenous to \(J(D_\sigma)\), via the degree-two quotient from the intersection-of-quadrics model.
 
+The first PARI/GP rank audit completed successfully in [GitHub Actions run 50532644480](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50532644480). It returned:
+[
+egin{array}{c|c|c}
+	ext{curve}&	ext{conductor}&	ext{rank bounds}\
+E_fcong E_g&371280&[1,1]\
+E_0&130725920&[2,2]\
+J(D_\sigma)&130725920&[2,2]\
+J(D_\tau)&130725920&[2,2]\
+J(D_{\sigma\tau})&1372622160&[0,2].
+end{array}
+]
+The (E_0) line is only a cross-check of (J(D_\sigma)), not an additional factor. Thus (25) gives the unconditional lower bound
+[
+\boxed{\operatorname{rank}J(C)(\mathbb Q)\ge 1+1+2+2=6.}
+]
+Consequently ordinary Chabauty on the genus-five curve is **not** available from this decomposition. The last factor still has rank interval ([0,2]) at effort 10. The covering/elliptic-Chabauty method in §10 is now the more promising route, because it works with auxiliary genus-one twists over a quadratic field rather than requiring \(\operatorname{rank}J(C)<5\).
+
 ## 9. Explicit canonical model in \(\mathbb P^4\)
 
 The five holomorphic differentials on \(C\) can be taken as
@@ -449,4 +466,4 @@ What is proved in this note:
 - the canonical complete-intersection model (26) in \(\mathbb P^4\);
 - the diagonal model (27) and the explicit covering/elliptic-Chabauty setup (28)–(29).
 
-What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to compute the isogeny Selmer twist set for (27) and the ranks of the auxiliary curves (29) over the corresponding quadratic fields, following the cited covering method. The five-factor rank computation and correspondence (21) remain independent cross-checks. The four prime allocations in (19) can then be imposed on the surviving points. No nonexistence conclusion is claimed.
+What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to compute the isogeny Selmer twist set for (27), then certify the ranks and rational-parameter points on every auxiliary twist (29) over the chosen quadratic field. The ordinary Chabauty route is ruled out by the rank lower bound above; the equal-value correspondence (21) and the five-factor rank audit remain useful cross-checks. The four prime allocations in (19) can then be imposed on the surviving points. No nonexistence conclusion is claimed.
