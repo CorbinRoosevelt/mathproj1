@@ -1,15 +1,20 @@
-\\ Exact elliptic factors in the 13/85 genus-five decomposition.
-\\ PARI/GP rank bounds are unconditional when the first two entries agree.
+\\ Elliptic factors of the 13/85 genus-five curve.
+\\ J(C) is isogenous to E_f x E_g x J(D), with E_f ~= E_g.
+\\ The genus-three D has three genus-one V4 quotients.
+\\ PARI ellrank bounds are unconditional when the first two entries agree.
 
+x='x;
 E1 = ellinit([0, 28562, 0, -114244, -3263037128]);
-E2 = ellinit([0, 29576, 0, -(8840^2), -29576*(8840^2)]);
-E3 = ellinit([0, 208916744, 0, -(9768200^2), -208916744*(9768200^2)]);
+E0 = ellinit([0, 7056, 0, -1221025, 0]);
+EDsigma = ellinit(ellfromeqn(y^2 - (169*x^2+28562*x+169)*(7225*x^2-13774*x+7225)));
+EDtau = ellinit(ellfromeqn(y^2 - (169*x^2+28224)*(7225*x^2-28224)));
+EDtautau = ellinit(ellfromeqn(y^2 - (169*x^2+28900)*(7225*x^2+676)));
 
-for(i=1,3,
-  E = [E1,E2,E3][i];
-  print("E",i," conductor data = ",ellglobalred(E)[1]);
-  print("E",i," root number = ",ellrootno(E));
-  print("E",i," rank bounds = ",ellrank(E,10));
-  print("E",i," torsion = ",elltors(E));
-  print("E",i," generators = ",ellgenerators(E));
+Es = [E1,E0,EDsigma,EDtau,EDtautau];
+for(i=1,5,
+  E = Es[i];
+  print("factor ",i," conductor = ",ellglobalred(E)[1]);
+  print("factor ",i," root number = ",ellrootno(E));
+  print("factor ",i," rank bounds = ",ellrank(E,10));
+  print("factor ",i," torsion = ",elltors(E));
 );
