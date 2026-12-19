@@ -1637,3 +1637,29 @@ The branch ledger therefore refines into exactly six potential rows before the m
 The mod-8 argument in the factor-descent note excludes both \(11\nmid ab\) rows. The audited D-0011 argument targets both \(11\mid a\) rows. D28 targets \(11\mid b,d=5\). The \(11\mid b,d=1\) row is the residual B3 branch analyzed in §§24–26. Thus the branch-coverage diagram has no additional \(d\)- or 11-placement case, conditional on the stated gcd classification.
 
 **Evidence status: PROVED conditional on the factor-gcd classification and the cited branch exclusions.** This is only an exhaustiveness/logic check. The primality, exponent and equivalence claims used to establish the gcd classification remain within T-017 and are not independently upgraded here.
+
+
+## 31. Exact diagnostic: the Pythagorean triple alone does not imply a perfect cuboid — 2026-12-19 20:58 UTC
+
+To verify that the two right-hand square conditions in (R) are genuine and not redundant consequences of \(a^2+b^2=H^2\), take the primitive triple
+\[
+(a,b,H)=(3,4,5).
+\]
+It produces the normalized rational right-angle edge triple
+\[
+(x,y,z)=\left(\frac{11}{61},\frac{36}{61},\frac{48}{61}\right),
+\]
+whose space diagonal is 1 and whose face diagonal opposite \(x\) is \(60/61\). But the other two squared face diagonals are
+\[
+x^2+y^2=\frac{1417}{3721}=\frac{13\cdot109}{61^2},
+\qquad
+x^2+z^2=\frac{2425}{3721}=\frac{25\cdot97}{61^2}.
+\]
+Neither is a rational square. Equivalently, the integer-system candidates are
+\[
+M^2=35425=25\cdot13\cdot109,\qquad
+N^2=60625=625\cdot97,
+\]
+so neither \(M\) nor \(N\) is integral. This is a concrete demonstration that the primitive Pythagorean condition alone is insufficient and that both right-hand square conditions in (R) are essential.
+
+**Evidence status: PROVED by exact arithmetic.** This is a diagnostic example, not a counterexample to the bridge equivalence: it does not satisfy (R), and the resulting rational right-angle box is not a perfect cuboid because two face diagonals are irrational.
