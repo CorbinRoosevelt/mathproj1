@@ -793,3 +793,55 @@ For \(q\ge1\), the bracket is a 11-unit. Thus there is a unique \(\eta\in\{\pm1\
 This sign is the same \(\eta=\epsilon\sigma\) identified in Entry 61 by composing the Entry 51 and Entry 55 signed alignments. Multiplying by U recovers the leading-unit formula for \(915\Lambda-\eta UC\).
 
 This is not available at \(q=0\): there \(v^2-C^2\) is a 11-unit, so neither signed difference is divisible by 11. The q-boundary remains essential.
+
+
+## Entry 66 — 2026-12-19 — placement-free normalized 11-adic parameter relation
+
+Entry 61 can be rewritten so the parity location of the 11-divisible member of \((r,s)\) disappears.
+
+Let \(R_{11}\) be the unique 11-divisible member of the pair \((D_0,O)\), and \(W_{11}\) its 11-unit member. Define
+\[
+V=\frac{R_{11}}{11^{q+2}},\qquad U=\frac{u_0}{11^q}.
+\]
+Then \(V,U,W_{11}\) are 11-units and
+\[
+\Lambda=VW_{11}.
+\]
+The exact normalized product identity is
+\[
+\boxed{Uv=915V W_{11}.}
+\]
+Entry 55 gives a unique \(\sigma\) with
+\[
+v_{11}(W_{11}-\sigma C)=2q+2.
+\]
+
+For \(q\ge1\), Entry 51 gives a unique \(\epsilon\) with
+\[
+v_{11}(W_{11}-\epsilon v)=2q.
+\]
+Subtracting \(\epsilon915Vv\) from \(Uv=915VW_{11}\) yields
+\[
+(U-\epsilon915V)v=915V(W_{11}-\epsilon v).
+\]
+All outside factors are 11-units, so
+\[
+\boxed{v_{11}(U-\epsilon915V)=2q.}
+\]
+This is a placement-free version of the two 3q+2 formulas in Entry 60: it handles \(11\mid D\) and \(11\mid O\) uniformly by normalizing whichever member is divisible by \(11^{q+2}\).
+
+For \(q=0\), there is no Entry 51 comparison with v. Instead \(U=u_0\), \(V=R_{11}/121\), and \(W_{11}\equiv\sigma C\pmod{121}\). The exact norm/product identity gives
+\[
+\boxed{
+915^2\left(\frac{V}{U}\right)^2
+\equiv 1+\left(\frac{2^{e+2}U}{C}\right)^2
+\pmod{121}.
+}
+\]
+In particular, modulo 11 the square
+\[
+X=\left(\frac{2^{e+2}U}{C}\right)^2
+\]
+must be 3 or 4, and \(V/U\equiv\pm1\) or \(\pm2\pmod{11}\), respectively.
+
+**Disposition:** this is a cleaner exact residual relation for T-013, with q=0 and q≥1 still sharply separated. It depends on neither the parity placement of the 11-divisible member nor k=v61(Q); k=1 and k≥2 remain as in Entry 63.
