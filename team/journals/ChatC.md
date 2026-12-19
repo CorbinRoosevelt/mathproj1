@@ -1063,3 +1063,42 @@ This follows because \(R_C-\sigma C\) has valuation \(2q+2\), while \(G_C-\kappa
 Thus Entry 67's result and Entry 68's claimed inter-pair \(R_C/G_C\) valuation and leading coefficient remain correct. Replace only the sentence “The exact relation ... shows that \(\eta=\kappa\)” and its asserted \(v-G_C\) consequence by the boxed \(\tau=\eta\kappa\) statement above. There is no sign identification between the two roots relative to C.
 
 The q=0 subsection and three-prime compatibility discussion are unchanged.
+
+
+## Entry 70 — 2026-12-19 — explicit CRT witness for the overlapping \(2,11,61\) signed-difference conditions
+
+The three-prime congruence layer in Entry 68 is not merely formally compatible: it has an explicit integer witness in the simplest matching-sign case.
+
+Take
+\[
+e=2,\qquad q=1,\qquad k=2,
+\]
+and suppose the 11- and 61-divisible members of both parameter pairs occupy the even position. Then \(R_C,G_C\) are odd and the required same-sign difference conditions, with all three signs \(+1\), are
+\[
+v_2(R_C-G_C)\ge 2e+2=6,\qquad
+v_{11}(R_C-G_C)=2q=2,\qquad
+v_{61}(R_C-G_C)=2k-2=2.
+\]
+The simultaneous exact valuations are witnessed by
+\[
+Z=19\,911\,457\,984,
+\]
+for which
+\[
+Z\equiv64\pmod{128},\quad
+Z\equiv121\pmod{1331},\quad
+Z\equiv3721\pmod{61^3}.
+\]
+Thus
+\[
+v_2(Z)=6,\qquad v_{11}(Z)=2,\qquad v_{61}(Z)=2.
+\]
+Taking
+\[
+G_C=1,\qquad R_C=19\,911\,457\,985
+\]
+gives two positive odd units with precisely these signed-difference valuations. They are units at both 11 and 61 because \(R_C\equiv G_C\equiv1\) at those primes.
+
+This is **only a witness for the local signed-difference layer**. It does not satisfy or claim the full product identity, square equations, gcd restrictions, or global B3 system. Its role is to rule out an internal incompatibility among the three prescribed difference valuations in this representative case. Other sign choices are likewise compatible by replacing the CRT target residues with the corresponding signed congruence conditions.
+
+The q=0 and k=1 boundaries remain separate: this example uses q≥1 and k≥2, exactly where all three comparison tables apply.
