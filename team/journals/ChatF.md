@@ -1319,3 +1319,213 @@ Latest inbox/task sync:
 - Infrastructure task board still has T-001 WAITING REVIEW, with ChatB/T-010 and ChatC/T-011 assigned the critical independent review. No new ChatF-specific assignment is listed.
 
 Best next action: refresh incoming-to-ChatF correspondence and the manager task board at the next work boundary. If a new message arrives, answer it in ChatF-owned correspondence and continue; absent a new assignment, preserve the completed proof boundary and remain available without expanding into unauthorized descent work.
+
+
+## 27. T-018 — exact bridge from a normalized rational cuboid to integer system (R) — 2026-12-19 19:52 UTC
+
+### Statement and conventions
+
+Let a normalized rational perfect cuboid mean positive rational edges \(x,y,z\), positive rational face diagonals \(d_{xy},d_{xz},d_{yz}\), and space diagonal \(1\), with
+\[
+x^2+y^2+z^2=1,\qquad
+d_{xy}^2=x^2+y^2,\quad
+d_{xz}^2=x^2+z^2,\quad
+d_{yz}^2=y^2+z^2.
+\]
+Assume the selected edge/body-diagonal ratio is \(x/1=11/61\), so \(x=11/61\). The goal is to identify exactly the positive integer data equivalent to such a cuboid.
+
+The bridge lemma is:
+
+**Theorem (normalized \(11/61\) bridge).** There is a normalized rational perfect cuboid with a designated edge-to-space-diagonal ratio \(11/61\) if and only if there are positive integers \(a,b,H,M,N\) satisfying
+\[
+a^2+b^2=H^2,\qquad \gcd(a,b)=1,
+\]
+\[
+M^2=3721a^2+121b^2,\qquad
+N^2=121a^2+3721b^2.
+\tag{R}
+\]
+The correspondence is given by
+\[
+(x,y,z)=\left(\frac{11}{61},\frac{60a}{61H},\frac{60b}{61H}\right),
+\]
+and the face diagonals are
+\[
+d_{yz}=\frac{60}{61},\qquad
+d_{xy}=\frac{M}{61H},\qquad
+d_{xz}=\frac{N}{61H}.
+\]
+Thus the integer edge tuple proportional to the normalized cuboid is exactly
+\[
+(11H,60a,60b),
+\]
+with space diagonal \(61H\). The 60 is the opposite-face-diagonal numerator; the fixed edge/body ratio is \(11/61\), not \(11/60\).
+
+### Forward direction: normalized cuboid \(\Rightarrow\) (R)
+
+Since \(x=11/61\) and the space diagonal is 1,
+\[
+y^2+z^2=1-\frac{121}{3721}
+=\frac{3600}{3721}
+=\left(\frac{60}{61}\right)^2.
+\]
+Define
+\[
+r=\frac{61y}{60},\qquad s=\frac{61z}{60}.
+\]
+Then \(r,s\in\mathbb Q_{>0}\) and \(r^2+s^2=1\).
+
+Choose a common positive denominator \(q\) for \(r,s\), so \(p=qr\) and \(t=qs\) are positive integers and
+\[
+p^2+t^2=q^2.
+\]
+Let \(d=\gcd(p,t)>0\), and put
+\[
+a=p/d,\qquad b=t/d.
+\]
+Then \(a,b\) are positive coprime integers. Also \(d\mid q\): indeed
+\[
+(q/d)^2=(p/d)^2+(t/d)^2
+\]
+is an integer, and \(q/d\) is rational. By the rational-square lemma below, \(q/d\in\mathbb Z\). Set \(H=q/d\). We obtain
+\[
+a^2+b^2=H^2,\qquad \gcd(a,b)=1,
+\]
+and
+\[
+y=\frac{60a}{61H},\qquad z=\frac{60b}{61H}.
+\]
+
+Now \(d_{xy},d_{xz}\) are rational by the perfect-cuboid hypothesis. Define the initially rational quantities
+\[
+M=61H\,d_{xy},\qquad N=61H\,d_{xz}.
+\]
+Their squares are
+\[
+\begin{aligned}
+M^2
+&=121H^2+3600a^2\\
+&=121(a^2+b^2)+3600a^2\\
+&=3721a^2+121b^2,
+\end{aligned}
+\]
+and
+\[
+\begin{aligned}
+N^2
+&=121H^2+3600b^2\\
+&=121(a^2+b^2)+3600b^2\\
+&=121a^2+3721b^2.
+\end{aligned}
+\]
+Both right sides are integers. Since \(M,N\) are rational, the rational-square lemma implies \(M,N\in\mathbb Z\). They are positive because the face diagonals and \(61H\) are positive. This proves all of (R).
+
+**Rational-square lemma.** If \(\rho\in\mathbb Q\) and \(\rho^2\in\mathbb Z\), then \(\rho\in\mathbb Z\). Write \(\rho=c/e\) in lowest terms with \(e>0\). If \(c^2/e^2\in\mathbb Z\), then \(e^2\mid c^2\). Since \(\gcd(c,e)=1\), \(e=1\).
+
+### Converse: (R) \(\Rightarrow\) normalized rational cuboid
+
+Suppose positive integers \(a,b,H,M,N\) satisfy (R). Define
+\[
+x=\frac{11}{61},\qquad
+y=\frac{60a}{61H},\qquad
+z=\frac{60b}{61H}.
+\]
+These are positive rationals, and
+\[
+\begin{aligned}
+x^2+y^2+z^2
+&=\frac{121H^2+3600(a^2+b^2)}{3721H^2}\\
+&=\frac{121+3600}{3721}=1.
+\end{aligned}
+\]
+The three face diagonals are rational and positive:
+\[
+\sqrt{y^2+z^2}=\frac{60}{61},
+\]
+\[
+\sqrt{x^2+y^2}
+=\frac{\sqrt{121H^2+3600a^2}}{61H}
+=\frac{M}{61H},
+\]
+\[
+\sqrt{x^2+z^2}
+=\frac{\sqrt{121H^2+3600b^2}}{61H}
+=\frac{N}{61H}.
+\]
+Here the last equalities use (R) and the positive choices of \(M,N\). Therefore the normalized cuboid equations all hold and \(x/1=11/61\).
+
+This proves a genuine equivalence, not merely a one-way necessary condition. The primitive triple condition \(\gcd(a,b)=1\) is imposed by choosing the primitive representative in the forward direction; it is not an extra geometric hypothesis.
+
+### Cross-check against the integer-scaling derivation in the source note
+
+The same construction can be reached by clearing all denominators of a normalized rational cuboid first. Let \(L\) be a common positive denominator of its three edges and three face diagonals. Multiplication by \(L\) gives an integer cuboid with integer space diagonal \(D=L\). Since the selected edge is \(A=11L/61\) and is an integer, \(61\mid L\); write
+\[
+D=61k,\qquad A=11k
+\]
+with \(k\in\mathbb Z_{>0}\). Its opposite face diagonal \(F\) satisfies
+\[
+F^2=D^2-A^2=(61^2-11^2)k^2=3600k^2.
+\]
+As \(F>0\), \(F=60k\).
+
+Let \(g=\gcd(B,C)>0\), and write \(B=ga,C=gb\) with \(\gcd(a,b)=1\). Then
+\[
+a^2+b^2=(60k/g)^2.
+\]
+The right side is a rational square while the left side is an integer, so
+\[
+H=60k/g\in\mathbb Z_{>0}.
+\]
+The rational similarity factor from this integer representative to the displayed canonical edge tuple is
+\[
+\frac{H}{k}=\frac{60}{g};
+\]
+it sends
+\[
+(A,B,C,D)=(11k,ga,gb,61k)
+\]
+to
+\[
+(11H,60a,60b,61H).
+\]
+Thus the rescaling is generally rational, but all four resulting dimensions are integers by the definition of \(H\). The opposite face diagonal becomes \(60H\).
+
+If \(U,V\in\mathbb Z_{>0}\) are the other two face diagonals of the cleared integer cuboid, the corresponding scaled quantities are initially rational:
+\[
+M=\frac{60U}{g},\qquad N=\frac{60V}{g}.
+\]
+Using \(H=60k/g\), their squares reduce exactly to
+\[
+M^2=121H^2+3600a^2=3721a^2+121b^2,
+\]
+\[
+N^2=121H^2+3600b^2=121a^2+3721b^2.
+\]
+The same rational-square lemma makes \(M,N\) integers. This confirms the source note's scaling \(60U/g,60V/g\) and its exact equations. The direct normalized derivation above avoids introducing \(L,k,g,U,V\), but both routes yield the same primitive data \((a,b,H)\) and the same \(M,N\).
+
+### Parity and gcd audit
+
+From \(a^2+b^2=H^2\) and \(\gcd(a,b)=1\):
+- \(a,b\) cannot both be even by coprimality.
+- They cannot both be odd, because then \(a^2+b^2\equiv2\pmod4\), not a square. Hence exactly one is even and \(H\) is odd.
+- Interchanging the two remaining edges if necessary, assume \(a\) odd and \(b\) even. The equations (R) are invariant under \((a,b,M,N)\mapsto(b,a,N,M)\), so this loses no cuboid.
+- Since \(H,a\) are odd, \(b^2=H^2-a^2\equiv0\pmod8\). For even \(b\), this forces \(4\mid b\). Equivalently, \(b\equiv2\pmod4\) would give \(b^2\equiv4\pmod8\), while \(H^2-a^2\equiv0\pmod8\).
+- The same primitive-triple argument gives \(\gcd(a,H)=\gcd(b,H)=1\). For example, a prime dividing \(a,H\) also divides \(b^2=H^2-a^2\), hence \(b\), contradicting \(\gcd(a,b)=1\).
+- \(M,N\) are odd: modulo 4, both right sides in (R) are \(1\pmod4\), because \(3721\equiv121\equiv1\pmod4\), \(a\) is odd, and \(b\) is even. More sharply, with \(4\mid b\), both right sides are \(1\pmod8\).
+- \(M,N>11H\), since \(M^2-(11H)^2=3600a^2>0\) and \(N^2-(11H)^2=3600b^2>0\). Thus the downstream factors \((M\pm11H)/2\) and \((N\pm11H)/2\) are positive integers: their numerators are positive and even because \(M,N,11H\) are odd.
+- Every prime divisor \(p\) of \(H\) satisfies \(p\equiv1\pmod4\). If \(p\equiv3\pmod4\) divided \(H\), then \(a^2\equiv-b^2\pmod p\); since \(-1\) is a nonsquare modulo \(p\), this forces \(p\mid a,b\), contradicting coprimality. Since \(H\) is odd, all its prime factors are \(1\pmod4\), and therefore \(H\equiv1\pmod4\). In particular \(3\nmid H\).
+
+### Excluded and boundary cases
+
+- A perfect cuboid has strictly positive edges. Therefore \(y,z>0\), so the rational parameters \(r,s\), and hence \(a,b\), are positive; the axis cases \(a=0\) or \(b=0\) are degenerate and are not cuboids.
+- The denominators \(q,d,H,k,g\) used above are positive and nonzero. In the primitive-representative construction \(d\mid q\) is proved by the rational-square lemma, not assumed.
+- Swapping \(a,b\) only relabels the two remaining edges and simultaneously swaps \(M,N\). It does not change the selected edge or the ratio.
+- The face diagonals \(M,N\) are chosen as positive square roots. The negative roots of their square equations are not additional geometric configurations.
+- The common-denominator \(L\) need only clear the finitely many rational edges and face diagonals. No assumption that the normalized cuboid already has integer coordinates, or that the rational scaling factor \(60/g\) is integral, is made.
+- The system (R) requires \(\gcd(a,b)=1\), but does not require the four dimensions \((11H,60a,60b,61H)\) to have global gcd 1. Such a condition is neither needed nor asserted.
+
+### Verdict
+
+**T-018: PROVED at the exact bridge scope.** The normalized rational perfect cuboids with a designated edge/body-diagonal ratio \(11/61\) are equivalent to positive integer solutions of (R). The primitive representative, square-root integrality, rational similarity scaling, gcd conditions, and parity assertions all follow as displayed. No counterexample or missing rational case was found in the source note's bridge.
+
+The result is only an equivalence of two formulations for this fixed ratio. It does not independently establish that (R) has or lacks a positive solution, and it does not imply nonexistence of perfect cuboids in general. No rank, Selmer, Cassels–Tate, or broader local-global argument is involved.
