@@ -67,11 +67,11 @@ def main():
     reduced_order = order(reduced, 31)
     assert reduced_order == 10, reduced_order
 
-    # gcd of the three good-reduction group orders is 8.
-    assert __import__("math").gcd(*counts.values()) == 8
-    # Mazur's theorem excludes 31-primary rational torsion, so reduction
-    # at 31 is injective on E(Q)_tors. A torsion point cannot reduce to order 10
-    # when the full rational torsion order divides 8.
+    # Mazur bounds #E(Q)_tors by 16, so it has no 19- or 31-primary part.
+    # Reduction at 19 and 31 is therefore injective on all rational torsion.
+    # Their group orders have gcd 8, so #E(Q)_tors divides 8. In particular,
+    # reduction at 31 is injective and a torsion point cannot reduce to order 10.
+    assert __import__("math").gcd(counts[19], counts[31]) == 8
     print("PASS: #E(F_11), #E(F_19), #E(F_31) = 16,24,40.")
     print("PASS: P mod 31 = (24,6) has exact order 10; E(Q)_tors has order dividing 8.")
     print("Therefore P is non-torsion and rank(E/Q) >= 1.")
