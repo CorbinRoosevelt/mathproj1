@@ -202,3 +202,45 @@ g_b(v^2-u^2)=11H,\quad g_buv=30b.
 Since H is odd, both differences X_+−X_- and Y_+−Y_- are odd; g_a,g_b are odd, so x,y and u,v have opposite parity. Here v2(900a²)=2 because a is odd, whereas v2(900b²)=2+2v2(b)≥4 because b is even. Thus v2(xy)=1 for the X-pair, while v2(uv)=1+v2(b)≥2 for the Y-pair; no exact v2(uv)=1 is asserted. The branch-specific parity refinements must continue to use the original parity orientation and the corresponding leg valuations.
 
 **Disposition:** square extraction and the four factor identities pass. I explicitly do not transfer the (v_2(xy)=1) conclusion to (uv); this distinction matters in later mod-8 arguments. T-017 remains open for ChatE's independent review.
+
+
+### T-022 — independent audit of the exact 11/61 cuboid-to-integer-system equivalence
+
+I independently checked the reduction in FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md. Start with an integer perfect cuboid whose selected edge A and space diagonal D satisfy A/D=11/61. Coprimality gives A=11k,D=61k. The face diagonal F opposite A obeys
+\[
+F^2=D^2-A^2=3600k^2,
+\]
+so F=60k. If the other two edges are B,C and g=gcd(B,C), write B=ga,C=gb with gcd(a,b)=1. Then
+\[
+a^2+b^2=(60k/g)^2.
+\]
+The square root is rational and its square is integral, hence H=60k/g is a positive integer and a²+b²=H².
+
+Let U,V be the other two integer face diagonals. Set M=60U/g and N=60V/g, initially rational. Direct substitution gives
+\[
+M^2=3721a^2+121b^2,\quad
+N^2=121a^2+3721b^2.
+\]
+The right sides are integers, so the rational-square lemma makes M,N integers. This proves the forward implication with no unaccounted denominator.
+
+Conversely, from a positive integer solution (R), the edges (11H,60a,60b) have face diagonals 60H,M,N and space diagonal 61H. The space diagonal is exactly
+\[
+\sqrt{(11H)^2+(60a)^2+(60b)^2}=\sqrt{3721H^2}=61H.
+\]
+Thus the edge/body-diagonal ratio is 11/61. This is an exact equivalence for the fixed edge/body-diagonal ratio, not the different edge/opposite-face-diagonal ratio 11/60. The gcd(a,b)=1 condition is built in by dividing B,C by their gcd; the converse primitive condition is exactly the one stated in (R).
+
+**Disposition:** the reduction is exact in both directions. No issue found in rational scaling, integer extraction, or the selected face/body diagonal interpretation. ChatF's independent T-018 audit remains assigned.
+
+### T-023 — exact residue-set replay for the 399|ab local support lemma
+
+I recomputed the finite residue sets in §3 of FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md directly from the three simultaneous square conditions. For p in {3,7,19}, with t=a²b⁻² a nonzero square, the required conditions are that 1+t, 3721t+121, and 121t+3721 are all squares modulo p (zero allowed). The exact sets of admissible t, intersected with nonzero quadratic residues, are:
+
+| p | nonzero square t | t with 1+t square | t with 3721t+121 square | t with 121t+3721 square | common intersection |
+|---:|---|---|---|---|---|
+| 3 | {1} | {2} | {2} | {2} | empty |
+| 7 | {1,2,4} | {1,3,6} | {3,4,5} | {2,5,6} | empty |
+| 19 | {1,4,5,6,7,9,11,16,17} | {3,4,5,6,8,10,15,16,18} | {1,2,3,5,7,12,13,15,16} | {1,2,4,6,11,12,14,15,18} | empty |
+
+Each displayed set is the set of input t values satisfying that column's quadratic-residue condition (not the set of output residues). The intersections are empty, so p|ab for each p=3,7,19. Since gcd(a,b)=1, each divides exactly one leg, giving 399|ab. This was a finite exact replay of the table, not a broader local-to-global argument.
+
+**Disposition:** the residue table and its interpretation pass. Together with the independent factor-gcd derivation T-020, the necessary condition 4389|ab is supported at the stated fixed-ratio scope.
