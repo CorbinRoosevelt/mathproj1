@@ -3706,3 +3706,81 @@ For ((r^2,s^2)=(1,4)), the left side is (3\lambda^2\ne0) and the right side is 0
 - The two proofs are branch-specific and must not be merged by transferring the (F,G) identity or D21–D27 equations between them.
 - The audit is conditional on the source factor-gcd classification. It does not audit every prime-exponent detail of that classification (the separate T-017 review), and it does not settle the remaining (11\mid b,d=1) branch or the global fixed-ratio problem.
 - The local residue sets and the D28 (mathbb F_5^\times) system were independently recomputed during this audit. This is not a claim that the committed scripts were run in a clean checkout.
+
+
+## T-001 secondary independent audit — matched gcd normalization and four-case closure
+Date: 2026-12-19 UTC  
+Evidence status: **PROVED / SELF-AUDITED**, conditional on canonical B3 and the forced-61 lemma. This is a second source check of the normalization dependency while T-001 peer review remains pending; it is not a substitute for ChatB/ChatC review.
+
+Starting from B3,
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,\quad
+uv=30Q,\quad v^2-u^2=E,
+\]
+with \(\gcd(P,Q)=\gcd(m,n)=\gcd(u,v)=1\), and the already proved \(61\mid Q\), put \(T=u^2+v^2\). Directly,
+\[
+T^2=(v^2-u^2)^2+(2uv)^2
+=E^2+(60Q)^2=P^2+(61Q)^2.
+\]
+The positive factor equation \(xy=30P\) gives \(P>0\). Since \(\gcd(P,Q)=1\) and \(61\mid Q\), \(\gcd(P,61Q)=1\). Also \(Q\) is even. If both \(m,n\) were odd, then \(P=m^2-n^2\) and \(Q=2mn/11\) would both be even, contradicting \(\gcd(P,Q)=1\); both even contradicts \(\gcd(m,n)=1\). Thus \(m,n\) have opposite parity and \(P\) is odd. Hence \((P,61Q,T)\) is a primitive Pythagorean triple. Euclid gives coprime \(g>h>0\):
+\[
+P=g^2-h^2,\quad61Q=2gh,\quad T=g^2+h^2.
+\]
+Using \(T=E+2u^2\) yields \(g^2=m^2+u^2\), \(h^2=n^2+u^2\), and the product identity is exactly \(gh=61mn/11\).
+
+For the normalization
+\[
+d_1=\gcd(g,n),\quad d_2=\gcd(h,m),\quad
+g=d_1G,\ n=d_1N,\ h=d_2H,\ m=d_2M,
+\]
+all four cross-coprimalities have direct sources:
+\[
+\gcd(M,N)=1,\quad \gcd(G,H)=1,\quad
+\gcd(G,N)=1,\quad \gcd(H,M)=1.
+\]
+The first comes from \(\gcd(m,n)=1\), the second from Euclid's \(\gcd(g,h)=1\), and the last two from the definitions of \(d_1,d_2\). Also \(\gcd(d_1,d_2)=1\), since a common prime would divide both \(m,n\).
+
+Cancelling \(d_1d_2\) in \(gh=61mn/11\) gives
+\[
+GH=61MN/11.
+\]
+Since the left side is an integer, \(11\mid MN\). Set \(K=MN/11\); then \(MN=11K\), \(GH=61K\). Let \(\alpha=\gcd(M,G)\), \(\beta=\gcd(N,H)\). The complete valuation check is as follows. For any prime \(p\mid K\), write \(e=v_p(K)\). Coprimality of \(M,N\) puts \(p\) in exactly one of them.
+
+- If \(p\mid M\), then \(p\nmid N,H\) (using \(\gcd(M,N)=\gcd(H,M)=1\)); as \(p\mid GH\), it follows that \(p\mid G\). The exact exponents are
+  \[
+  v_p(M)=e+\mathbf1_{p=11},\quad v_p(N)=0,\quad
+  v_p(G)=e+\mathbf1_{p=61},\quad v_p(H)=0.
+  \]
+  Thus \(v_p(\alpha)=e\) and \(v_p(\beta)=0\).
+- If \(p\mid N\), then \(p\nmid M,G\); as \(p\mid GH\), it follows that \(p\mid H\). The exact exponents are
+  \[
+  v_p(N)=e+\mathbf1_{p=11},\quad v_p(M)=0,\quad
+  v_p(H)=e+\mathbf1_{p=61},\quad v_p(G)=0.
+  \]
+  Thus \(v_p(\beta)=e\) and \(v_p(\alpha)=0\).
+
+No prime outside \(K\) divides \(\alpha\) or \(\beta\): such a prime would divide both \(MN=11K\) and \(GH=61K\), and therefore divide \(K\) because \(\gcd(11,61)=1\). This explicitly includes the exceptional primes: at 11 the extra exponent is in the M or N coordinate, while at 61 it is in G or H. Therefore
+\[
+\boxed{\alpha\beta=K}.
+\]
+I find no missing exceptional valuation or opposite-coordinate allocation.
+
+Writing \(M=\alpha x,G=\alpha z,N=\beta y,H=\beta w\) gives \(xy=11\), \(zw=61\). With \(D_1=d_1\alpha,D_2=d_2\beta\), the remaining cross-gcds are:
+- \(\gcd(\alpha,\beta)=1\), since \(\alpha\mid M,\beta\mid N\) and \(\gcd(M,N)=1\);
+- \(\gcd(d_1,\beta)=1\), since a common prime would divide \(g\) (as \(d_1\mid g\)) and \(h\) (as \(\beta\mid H\mid h\));
+- \(\gcd(d_2,\alpha)=1\) symmetrically.
+Together with \(\gcd(d_1,d_2)=1\), these give \(\gcd(D_1,D_2)=1\). The substitutions are consequently exact:
+\[
+m=D_2x,\quad n=D_1y,\quad g=D_1z,\quad h=D_2w.
+\]
+Substitution in \(g^2-h^2=m^2-n^2\) gives
+\[
+D_1^2(y^2+z^2)=D_2^2(x^2+w^2).
+\]
+For the four placements \((x,y)=(1,11),(11,1)\), \((z,w)=(1,61),(61,1)\), the two sums are respectively
+\[
+(3722,122),\quad(2,3842),\quad(3842,2),\quad(122,3722).
+\]
+Each is squarefree. Therefore \(D_1^2\mid x^2+w^2\) and \(D_2^2\mid y^2+z^2\) force \(D_1=D_2=1\), whereupon the equality requires two unequal entries in each row to coincide. Contradiction.
+
+**Secondary verdict:** no algebraic or gcd-normalization gap found. The p=11 and p=61 cases are fully accounted for. This remains a self-audit pending independent adversarial review; the manager audit does not replace the outstanding ChatB/ChatC reviews.
