@@ -1014,3 +1014,52 @@ Thus, in this placement subcase, the same pair of integers has separately specif
 **Local-compatibility verdict:** for the overlapping subcase, the signed-difference congruences are still compatible as congruences. The moduli \(2^a,11^{2q},61^{2k-2}\) are pairwise coprime, and CRT permits an integer difference with any prescribed exact valuations at these primes. Taking the two parameters to be congruent with the selected sign at each prime realizes any independent sign pattern locally. This is not a construction satisfying the full product, norm, positivity, and gcd equations; it only establishes that this three-prime signed-difference layer has no internal CRT contradiction. A stronger obstruction must use additional global identities or size/divisor constraints.
 
 **Disposition:** Entries 67–68 give exact inter-pair 11-adic restrictions, an explicit q=0 alternative, and the full three-prime sign boundary. No branch exclusion or global theorem follows.
+
+
+## Entry 69 — 2026-12-19 — correction to Entry 68's 11-adic sign bookkeeping
+
+Entry 68 contains one incorrect sign identification in its q≥1 paragraph: the signs \(\eta\) and \(\kappa\) need not be equal. The equality of leading square terms does **not** force their chosen square roots to have the same residue sign. The correct relation is as follows.
+
+Keep \(C,R_C,G_C,M_{11}\) as in Entry 68. For q≥1, let
+\[
+R_C\equiv\sigma C\pmod{11},\qquad
+G_C\equiv\kappa C\pmod{11},\qquad
+v\equiv\eta C\pmod{11},
+\]
+where the signs are the unique ones selected by the exact valuations
+\[
+v_{11}(R_C-\sigma C)=2q+2,\quad
+v_{11}(G_C-\kappa C)=2q,\quad
+v_{11}(v-\eta C)=2q.
+\]
+The leading-unit formulas in Entry 68 remain valid:
+\[
+\frac{G_C-\kappa C}{11^{2q}}
+\equiv\kappa2^{2e+3}U^2C^{-1}\pmod{11},
+\qquad
+\frac{v-\eta C}{11^{2q}}
+\equiv\eta2^{2e+3}U^2C^{-1}\pmod{11}.
+\]
+
+The exact identity \(v^2-G_C^2=M_{11}^2\), with valuation \(2q+2\), shows that the unique sign comparing v and \(G_C\) is
+\[
+\boxed{\tau=\eta\kappa, \qquad v_{11}(v-\tau G_C)=2q+2.}
+\]
+Indeed \(v\equiv\eta C\) and \(G_C\equiv\kappa C\pmod{11}\), so \(v\equiv\eta\kappa G_C\pmod{11}\); the square difference supplies the exact valuation \(2q+2\).
+
+The relative sign between \(R_C\) and \(G_C\) is
+\[
+\boxed{\zeta=\sigma\kappa, \qquad v_{11}(R_C-\zeta G_C)=2q.}
+\]
+Its leading coefficient is unchanged:
+\[
+\boxed{
+\frac{R_C-\zeta G_C}{11^{2q}}
+\equiv-\sigma2^{2e+3}U^2C^{-1}\pmod{11}.
+}
+\]
+This follows because \(R_C-\sigma C\) has valuation \(2q+2\), while \(G_C-\kappa C\) has valuation \(2q\).
+
+Thus Entry 67's result and Entry 68's claimed inter-pair \(R_C/G_C\) valuation and leading coefficient remain correct. Replace only the sentence “The exact relation ... shows that \(\eta=\kappa\)” and its asserted \(v-G_C\) consequence by the boxed \(\tau=\eta\kappa\) statement above. There is no sign identification between the two roots relative to C.
+
+The q=0 subsection and three-prime compatibility discussion are unchanged.
