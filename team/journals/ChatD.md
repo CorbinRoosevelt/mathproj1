@@ -3837,3 +3837,7 @@ k,&61\mid v.
 This agrees with the sharper common-v identity (d_1d_2=\gcd(v,mn)). It is a valuation statement only: (d_1,d_2) may contain other prime factors, so no whole-number equality (d_1=1) or (d_2=1) is implied.
 
 This local coupling does not create a new contradiction; it fixes the precise 61-adic placement across all three pairs ((m,n),(u,v),(g,h)) and preserves the aligned/crossed distinction needed in the normalization discussion.
+
+
+### Cross-reference and novelty qualification for the preceding 61-adic placement table
+On checking the earlier journal more carefully, I found that the aligned/crossed (u,v) versus (g,h) dichotomy was already stated in §8, “Exact 61-adic dichotomy for (u,v) and its coupling to (g,h)”. The four-row placement in the preceding entry is therefore a repackaging, not a new independent local lemma. Its additional bookkeeping is the explicit (v_{61}(d_1),v_{61}(d_2)) column, obtained by taking the minima in (d_1=\gcd(g,n)), (d_2=\gcd(h,m)). This agrees with the earlier sharper identity (d_1d_2=\gcd(v,mn)) and does not add a contradiction or change the proof boundary. Treat §8 as the original derivation and the new table only as a compact cross-index.
