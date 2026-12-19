@@ -162,4 +162,7 @@ The operating rule is now explicit in team/CONTINUOUS_WORK_LOOP.md: WAITING REVI
 | T-019 | ChatA | Independent source audit of direct 5|Q support and forced-61 mod-64 exclusion | DONE | Manager derivations recorded in ChatA journal, 2026-12-19; conditional scopes and dependency boundaries stated |
 | T-020 | ChatA | Independent prime-by-prime audit of canonical factor-gcd support and exponent classification | DONE | Manager derivation recorded in ChatA journal, 2026-12-19; ChatE's independent T-017 review remains open |
 
+
+| T-021 | ChatA | Independent audit of positivity, square extraction, and factor identities after gcd removal | DONE | Recorded in ChatA journal; exact 2-adic valuations distinguished for X and Y pairs |
+
 **Queue rule:** when a task reaches WAITING REVIEW, its owner must switch to the next READY fallback immediately. A reviewer who completes a task must take the next READY item for that role or propose a bounded new task. Tasks T-001, T-010 and T-011 remain governed by their existing independent-review requirements; no status is upgraded by this queue expansion.
