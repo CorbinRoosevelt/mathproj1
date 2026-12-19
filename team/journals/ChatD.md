@@ -3932,3 +3932,26 @@ At the boundary (ell=0), this states (u,v) are both 11-units; when (ell>0), all 
 Also, since (xy=6P) is a 11-unit, x and y are 11-units. The difference (y^2-x^2=11E) has valuation exactly 1; therefore exactly one of (y-x,y+x) has valuation 1 and the other is a 11-unit. Thus its signed congruence (y\equiv\pm x\pmod{11}) does not lift to modulus (11^2).
 
 This parallels the direct B3-based 11-adic fact in the (d=1) branch, but the derivation here uses the actual D28 equation (5E=m^2+n^2). It does not transfer the (11\mid a) F,G identity or any withdrawn D21–D27 relation.
+
+
+### Higher-order 11-adic congruence in D28 when (k=v_{11}(Q)>0)
+The preceding D28 allocation gives (v_{11}(u)=k), (11\nmid v), and exactly one of (m,n) has valuation (k+1). There is a further exact approximation for the unit parameter v.
+
+If (11\mid m), then
+\[
+5E=m^2+n^2\equiv n^2\pmod{11^{2k+2}},
+\]
+so (E\equiv5^{-1}n^2\pmod{11^{2k+2}}). Since (u^2) has valuation (2k) and (v^2=E+u^2),
+\[
+5v^2\equiv n^2\pmod{11^{2k}}.
+\]
+If (11\mid n), the symmetric statement is (5v^2\equiv m^2\pmod{11^{2k}}).
+
+For each (k\ge1), Hensel's lemma gives a root (ho_kpmod{11^{2k}}) of (5ho_k^2\equiv1pmod{11^{2k}}), with (ho_k\equiv3pmod{11}) (and the other root (-ho_k)). Because (v) and the relevant one of m,n are units, factoring the difference of squares shows that one signed factor is a unit and the other is divisible by (11^{2k}). Consequently:
+\[
+11\mid m\Rightarrow v\equiv\pm\rho_k n\pmod{11^{2k}},\qquad
+11\mid n\Rightarrow v\equiv\pm\rho_k m\pmod{11^{2k}}.
+\]
+The sign is not determined by this square congruence alone. The boundary (k=0) is deliberately separate: then u and v are both 11-units, so the displayed (11^{2k}) statement is only a vacuous modulus-1 assertion and yields no positive-depth lift.
+
+The x,y side has a first-order sign correlation. Both are 11-units since (xy=6P) and (11\nmid P). Also (y^2-x^2=11E) implies (y\equiv\pm xpmod{11}). If (11\mid m), then (P\equiv-n^2), so (xy=6P\equiv-6n^2\equiv5n^2\pmod{11}), a square; hence (y\equiv x\pmod{11}). If (11\mid n), then (P\equiv m^2), so (xy\equiv6m^2\pmod{11}), a nonsquare; hence (y\equiv-x\pmod{11}). This remains a local compatibility refinement only; D28's independent mod-5 ratio/difference contradiction already excludes the branch.
