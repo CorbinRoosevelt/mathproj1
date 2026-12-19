@@ -539,6 +539,20 @@ p_{4+}&=t^2-2210it-85^4,&p_{4-}&=t^2+2210it-85^4.
 \]
 The \(j_3=2\) kernel on \(E_3:y^2=x(x+7056)(x-169)\) is \((169,0)\); under \(x_{E_4}=x_{E_3}+7056\), it maps to \((7225,0)\) on \(E_4:y^2=x(x-7056)(x-7225)\), which is precisely the \(j_4=2\) kernel. Thus the two isogenies are the same over \(\mathbb Q\), and their \(\mathbb Q(i)\)-Selmer group is the single group computed by the script.
 
+A further common-field choice \(j_3=3,j_4=2\) remains to be tested. Here
+\[
+p_{3+}=t^2+169,\quad p_{3-}=t^2+13^6,\quad
+p_{4\pm}=t^2\mp2210it-85^4.
+\]
+The two distinct auxiliary Jacobians again descend to \(\mathbb Q\), with models
+\[
+\begin{aligned}
+E_{H_3}:&\ y^2=x^3-73569173939436672x-7681854569464036473329664,\\
+E_{H_4}:&\ y^2=x^3+19130770694383488x-28402913005235712391440384.
+\end{aligned}
+\]
+Their \(\mathbb Q(i)\)-ranks for rational twist classes are sums of the ranks of the \(d\) and \(-d\) twists over \(\mathbb Q\). The new [PARI rank audit](scripts/fixed_ratio_13_85_qi_j32_ranks.gp) computes those sums for \(d\in\{1,10,17,170\}\); the run is queued.
+
 ## 11. Exact status and next bottleneck
 
 What is proved in this note:
