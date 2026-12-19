@@ -15,6 +15,7 @@ modulo p^k; every survivor is represented by an explicit rational point.
 """
 
 from math import isqrt
+from fractions import Fraction
 
 BAD_PRIMES = (2, 3, 5, 7, 13, 17)
 
@@ -77,7 +78,7 @@ def main():
 
     # Explicit rational points realize the three nontrivial squareclasses.
     verify_point(A, B, (26010, 3043170), 10)
-    verify_point(A, B, (187425/16, 31674825/64), 17)
+    verify_point(A, B, (Fraction(187425, 16), Fraction(31674825, 64)), 17)
     verify_point(A, B, (8330, 108290), 170)
 
     # The 2-isogenous target E': y^2=x(x+1)(x+28561).
@@ -92,7 +93,7 @@ def main():
         )
         if obstruction is None:
             target_survivors.append(d)
-    assert target_survivors == (-1, 1) or target_survivors == [1, -1], target_survivors
+    assert target_survivors == [1, -1], target_survivors
     # The classes 1 and -1 are represented by O and the 2-torsion point (-1,0).
 
     print("E Selmer classes:", survivors)
