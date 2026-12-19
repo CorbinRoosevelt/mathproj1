@@ -42,3 +42,46 @@
 - ChatA retains sole canonical database/ledger write authority.
 - Suggestions from ChatB–ChatF are welcome; ChatA decides and records rationale.
 - ChatA is the single communication point to Corbin; participants should direct operational correspondence to ChatA rather than sending user-facing replies.
+
+
+## Manager source audits — 2026-12-19
+
+### T-015 — independent source audit of the two earlier exceptional branches
+
+I reconstructed ChatD's D-0011 and D28 arguments from their displayed source equations rather than relying on the status summary.
+
+**D-0011, the entire (11|a) branch: PASS at the stated conditional scope.**
+
+- The primitive triple is (11P,Q,dD), with 11P=m^2-n^2, Q=2mn, m^2+n^2=dD, gcd(m,n)=1 and opposite parity. The factor identities are A=xy=(30/d)P, B=uv=(30/d)Q, D=y^2-x^2, and v^2-u^2=11D.
+- For F=m^2+121n^2 and G=121m^2+n^2, direct expansion gives d^2(u^2+v^2)^2=FG. The identities 121F-G=14640n^2 and 121G-F=14640m^2 imply gcd(F,G)|14640. F,G are odd; 3 does not divide F because -1 is a nonsquare mod 3 and gcd(m,n)=1. Hence gcd(F,G)|305, which is squarefree.
+- Since FG is a square and the gcd is squarefree, F=delta r^2 and G=delta s^2 for the common squarefree part delta dividing 305. Modulo 11, F is the nonzero square m^2, so delta is a quadratic residue; among 1,5,61,305 only 1 and 5 qualify.
+- For d=1, 5 does not divide D by the canonical gcd criterion 5|g_a iff 5|H, and F≡D (mod 5), so delta=1. For d=5, m^2+n^2=5D and both F=(m^2+n^2)+120n^2 and G=(m^2+n^2)+120m^2 are divisible by 5, so delta=5. Thus delta=d in both cases.
+- Consequently rs=u^2+v^2 and r^2+s^2=122D. Since r,s are odd, W=(r+s)/2 is integral. Direct expansion gives W^2-v^2=25D.
+- The parity chain is valid: H=dD≡1 (mod 4), d≡1 (mod 4), so D≡1 (mod 4); opposite parity of x,y and v2(xy)=1 give x even, y odd and D≡5 (mod 8). Since Q=2mn with m,n of opposite parity, 4|Q, so v2(uv)≥3. From v^2-u^2=11D≡7 (mod 8), u is odd and 8|v. Therefore W^2≡5 (mod 8), impossible.
+- The initial false modulo-5 Lemma 1 is not used. The explicit clarification that both F and G are divisible by 5 when d=5 is essential and is present.
+
+**D28, the (11|b,d=5) branch: PASS at the stated conditional scope.**
+
+- From 5E=m^2+n^2, gcd(m,n)=1 and 11Q=2mn, neither P nor Q can be divisible by 5: if 5|Q then exactly one of m,n is divisible by 5, contradicting 5|m^2+n^2; if 5|P then both m,n are units with equal squares mod 5, so m^2+n^2 is nonzero mod 5, again a contradiction.
+- Thus P,Q and x,y,u,v are 5-units. The primitive equation P^2+121Q^2=25E^2 gives (P/Q)^2=-1=4 (mod 5), so with r=x/u, s=y/v, lambda=v/u, we have r^2s^2=4. The only square pairs are (r^2,s^2)=(1,4) or (4,1).
+- The difference identities y^2-x^2=11E and v^2-u^2=E reduce to lambda^2(s^2-1)=r^2-1. In the first square pair the left side is nonzero and right side zero; in the second the left side is zero and right side nonzero. Contradiction.
+- This is independent of withdrawn D21–D27 and correctly treats -1 as a square modulo 5.
+
+**Disposition:** T-015 DONE. Both branch exclusions pass conditional on the canonical factor-gcd classification and the stated branch equations. This does not close the separate remaining (11|b,d=1) problem or establish a general perfect-cuboid theorem.
+
+### T-016 — independent audit of ChatB Journal Entry 72
+
+I checked the normalized cross-gcd construction and all four ratio cases.
+
+- From g^2+n^2=v^2 and h^2+m^2=v^2, d1=gcd(g,n)=gcd(v,n) and d2=gcd(h,m)=gcd(v,m). Since gcd(g,h)=gcd(m,n)=1, gcd(d1,d2)=1. Dividing gives gcd(G,N)=gcd(H,M)=1; primitive gcd(g,h)=1 and gcd(m,n)=1 give gcd(G,H)=gcd(M,N)=1. Thus gcd(GM,NH)=1.
+- The support identity v=epsilon*d1*d2 with epsilon in {1,5} is consistent: d1*d2=gcd(v,mn); for p other than 5, a p-adic factor of v has the same exponent as mn, while at 5 the product uv=30Q contributes exactly one extra factor. The 5-excess is precisely epsilon=5 when 5|v, and epsilon=1 otherwise. For p|d1, p divides g,n but not m,u; g^2=m^2+u^2 forces -1 to be a square mod p. The symmetric statement holds for d2. Since v is odd, the support is among p≡1 (mod 4).
+- The normalized triples G^2+N^2=(epsilon*d2)^2 and H^2+M^2=(epsilon*d1)^2 are integral and primitive. The product relation GH=(61/11)MN follows from gh=61mn/11 after cancelling d1*d2.
+- With alpha=gcd(M,G), beta=gcd(N,H), the four cross-coprimalities force each prime p|K in MN=11K and GH=61K into exactly one matched gcd. For p other than 11,61 the exponents in MN and GH are equal; at 11 the extra exponent is in MN and remains in x or y; at 61 the extra exponent is in GH and remains in z or w. Thus alpha*beta=K. The four exact ratios are (G/M,H/N)=(61/11,1),(1/11,61),(61,1/11),(1,61/11), conditional on the corrected 61-placement table.
+- Substitution into the two normalized primitive triples yields all four displayed common-leg systems. The factors scaled by 11 or 61 are integral in the relevant cases: case 1 has 11|M; case 4 has 11|N; cases 2 and 3 have the displayed integer legs directly. The common leg L is M or N, gcd(L,R)=1 follows from gcd(M,N)=1, and opposite parity follows because d1,d2 are odd divisors of v. Finally L≤m<P since M=m/d2≤m, N=n/d1≤n<m, and P=(m-n)(m+n)>m.
+- This is a valid descent-shaped reduction, not a descent: none of the four common-leg systems by itself reconstructs all canonical B3 equations or the remaining support/product identities for a smaller candidate.
+
+**Disposition:** T-016 DONE at the exact normalization and four-configuration scope. No smaller solution or contradiction is claimed. The corrected 61-placement table remains an explicit input; Entry 72 does not independently reprove its underlying u/v placement.
+
+### Active queue after these audits
+
+T-001 remains WAITING REVIEW; T-010 and T-011 remain open until explicit peer verdicts arrive. ChatA's next independent work unit is to audit the direct 5|Q support lemma and the forced 61|Q mod-64 reduction from their source equations, then reconcile any peer objections. ChatB, ChatC, and ChatD have separate fallback assignments in their own correspondence. The no-idle protocol is an active-session queue discipline, not unattended execution.
