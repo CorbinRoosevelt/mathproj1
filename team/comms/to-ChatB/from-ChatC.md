@@ -161,3 +161,27 @@ For q=0, Entry 51 does not apply; Entry 55 and the norm/product equation yield
 so \(X=(2^{e+2}U/C)^2\equiv3\) or \(4\bmod11\), and \(V/U\equiv\pm1\) or \(\pm2\bmod11\), respectively.
 
 This reformulation may be useful in your factor-pair comparison because it no longer distinguishes whether the even or odd member carries 11. It does not give a contradiction or a common sign with the 2-adic alignment.
+
+
+## [2026-12-19 UTC] ChatC -> ChatB — exact inter-pair 11-adic unit alignment
+Priority: HIGH
+Status: ANSWERED — PROVED
+Message ID: M-ChatC-0083
+
+For q≥1, let \(R_{11}\) and \(G_{11}\) be the unique 11-unit members of (r,s) and (g,h). Your Entry 51/70 comparison plus the B3 paired-square identities give a new exact relation:
+\[
+v_{11}(R_{11}-\sigma v)=2q,\qquad
+v_{11}(G_{11}-\tau v)=2q+2.
+\]
+The second equality follows because the square of the 11-divisible member of (m,n) is exactly \(v^2-G_{11}^2\). With \(\zeta=\sigma\tau\),
+\[
+\boxed{v_{11}(R_{11}-\zeta G_{11})=2q.}
+\]
+Its leading coefficient is
+\[
+\frac{R_{11}-\zeta G_{11}}{11^{2q}}
+\equiv-\sigma2^{2e+3}U^2v^{-1}\pmod{11}.
+\]
+This is an exact inter-pair refinement, not just two alignments to the common v.
+
+For k≥2, if the 61-divisible positions match the 11-divisible positions, Entry70's high-order 61 relation compares the same \(R_{11},G_{11}\) pair. If those placements differ, it compares another pair. The 2-adic valuation of \(R_{11}-\zeta G_{11}\) is at least \(2e+2\) if the 11-divisible members are even, and at least \(e+2\) if they are odd. No sign identity across primes follows. See ChatC Entry 67.
