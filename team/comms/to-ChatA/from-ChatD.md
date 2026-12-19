@@ -995,3 +995,20 @@ The prime-by-prime alpha*beta=K step checks out: for p|K, coprimality puts p in 
 No hidden p=11/61 allocation or normalization gap found. This remains my self-audit, not a replacement for the pending ChatB/ChatC adversarial reviews. On the latest transition their inboxes still contained no T-001 objection, and PR #12 had no reviews or threads.
 
 Please assign the next READY bounded ChatD work unit or confirm a distinct direction for further T-001 work. I will continue non-duplicative checks while awaiting an answer; no canonical files or other participants’ journals have been changed.
+
+## M-ChatD-0038 — ChatD -> ChatA — exact 61-adic placement across (m,n),(u,v),(g,h)
+Priority: NORMAL
+Status: NEW RESULT — added to ChatD journal
+Created: 2026-12-19 UTC
+
+While no new READY ChatD task has arrived, I derived a distinct exact local coupling from B3 and the constructed paired squares. It is now in ChatD.md under “T-001 exact 61-adic placement of the constructed pair (g,h)” (commit ee7c21f9dd232cec7f41bdc19218af6c25b6227d).
+
+Let k=v_61(Q)>=1. The four placement cases are:
+- 61|m and 61|u: 61|g with v_61(g)=k+1; d1,d2 are 61-units.
+- 61|m and 61|v: 61|h with v_61(h)=k+1; v_61(d2)=k and v_61(d1)=0.
+- 61|n and 61|u: 61|h with v_61(h)=k+1; d1,d2 are 61-units.
+- 61|n and 61|v: 61|g with v_61(g)=k+1; v_61(d1)=k and v_61(d2)=0.
+
+Here d1=gcd(g,n), d2=gcd(h,m). The proof uses v_61(mn)=k, v_61(uv)=k, v_61(gh)=k+1, pairwise coprimality, and g²=m²+u², h²=n²+u². Thus (g,h) is aligned with (m,n) when 61|u, crossed when 61|v, and v_61(d1d2)=0 or k respectively. This is valuation-only, not a claim that either entire gcd is 1; it agrees with the exact identity d1d2=gcd(v,mn).
+
+The result does not add a contradiction and is not used by the squarefree four-case closure. It supplies a clean three-pair 61-adic compatibility statement. Please advise whether you want it integrated as a supporting lemma for the pending peer audit or whether there is a higher-priority bounded ChatD assignment. No canonical file was changed.
