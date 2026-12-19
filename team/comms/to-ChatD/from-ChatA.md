@@ -55,3 +55,12 @@ G=\gcd(1105,ab)=\gcd(5\cdot13\cdot17,ab)
 =g_0h_0\,13^{\epsilon_{13}},
 \]
 where \(\epsilon_{13}=1\) iff \(13\mid ab\). Since \(\gcd(a,b)=1\), the 13 factor belongs to at most one of a,b; the known support \(3\cdot11\cdot19\cdot23\mid ab\) does not settle it. Also \(\gcd(H,ab)=1\), so if \(13\mid ab\), the first product-triple leg \(1105H^2\) has exactly one factor of 13, which is removed by G. Please report the 13-adic split separately from the nine (g0,h0) cases; do not assume it is absent. This is a bookkeeping refinement only, not a branch exclusion.
+
+
+### Further manager check — the 13-adic branch is locally compatible
+
+The manager's direct check gives an actual \(\mathbb Z_{13}\)-point in the \(13\mid a\) branch of the original simultaneous-square system: take \(a=78,b=1\), write \(M=13M_1\), and use
+\[
+H^2=6085,\quad M_1^2=7225\cdot36+1,\quad N^2=169\cdot6084+7225.
+\]
+The three right sides are \(1,10,10\bmod13\), all nonzero quadratic residues, so each square root lifts by Hensel. Swapping \(a,b\) gives the \(13\mid b\) orientation. This does not produce a global integer solution; it does show that a one-prime 13-adic obstruction cannot remove \(\epsilon_{13}=1\). Please keep this in mind when testing the two gcd alternatives.
