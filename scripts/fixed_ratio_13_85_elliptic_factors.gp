@@ -19,15 +19,24 @@ for(k=1,5,{
   print("factor ",k," torsion = ",elltors(E));
 });
 
-\\ The rational-factorization auxiliary curve H has binary quartic
-\\ (t^2+169)(85*t^2+168*t+85). Its Jacobian is
-\\ y^2=x^3-5646921264*x+162126289411200.
-\\ The covering Selmer classes found in the companion audit are 1,10,17,170.
-EH1 = ellinit([0,0,0,-5646921264,162126289411200]);
-EH10 = ellinit([0,0,0,-5646921264*10^2,162126289411200*10^3]);
-EH17 = ellinit([0,0,0,-5646921264*17^2,162126289411200*17^3]);
-EH170 = ellinit([0,0,0,-5646921264*170^2,162126289411200*170^3]);
-print("H twist 1 rank bounds = ",ellrank(EH1,10)," torsion = ",elltors(EH1));
-print("H twist 10 rank bounds = ",ellrank(EH10,10)," torsion = ",elltors(EH10));
-print("H twist 17 rank bounds = ",ellrank(EH17,10)," torsion = ",elltors(EH17));
-print("H twist 170 rank bounds = ",ellrank(EH170,10)," torsion = ",elltors(EH170));
+\\ The correct auxiliary quartics from the diagonal-model covering are
+\\ H1: y^2=(t^2+169)(t^2+14280*t+85^4)
+\\ H2: y^2=(t^2+13^6)(t^2+14280*t+85^4).
+\\ Their binary-quartic Jacobians are given by y^2=x^3+A*x+B below.
+\\ The possible product twists are contained in {1,10,17,170}.
+H1 = ellinit([0,0,0,-73572985002666672,7681108547667309709470336]);
+H1_10 = ellinit([0,0,0,-73572985002666672*10^2,7681108547667309709470336*10^3]);
+H1_17 = ellinit([0,0,0,-73572985002666672*17^2,7681108547667309709470336*17^3]);
+H1_170 = ellinit([0,0,0,-73572985002666672*170^2,7681108547667309709470336*170^3]);
+H2 = ellinit([0,0,0,-89717006217646512,9361490125634515887359616]);
+H2_10 = ellinit([0,0,0,-89717006217646512*10^2,9361490125634515887359616*10^3]);
+H2_17 = ellinit([0,0,0,-89717006217646512*17^2,9361490125634515887359616*17^3]);
+H2_170 = ellinit([0,0,0,-89717006217646512*170^2,9361490125634515887359616*170^3]);
+print("H1 twist 1 rank bounds = ",ellrank(H1,10)," torsion = ",elltors(H1));
+print("H1 twist 10 rank bounds = ",ellrank(H1_10,10)," torsion = ",elltors(H1_10));
+print("H1 twist 17 rank bounds = ",ellrank(H1_17,10)," torsion = ",elltors(H1_17));
+print("H1 twist 170 rank bounds = ",ellrank(H1_170,10)," torsion = ",elltors(H1_170));
+print("H2 twist 1 rank bounds = ",ellrank(H2,10)," torsion = ",elltors(H2));
+print("H2 twist 10 rank bounds = ",ellrank(H2_10,10)," torsion = ",elltors(H2_10));
+print("H2 twist 17 rank bounds = ",ellrank(H2_17,10)," torsion = ",elltors(H2_17));
+print("H2 twist 170 rank bounds = ",ellrank(H2_170,10)," torsion = ",elltors(H2_170));
