@@ -1463,3 +1463,91 @@ Consequently
 So the q=0 normalized product/norm condition and the 2-adic ratio condition are simultaneously realized, together with all the displayed B3/paired-square equations modulo \(7744\).
 
 **Scope:** this is a finite local witness for the \(2\)- and \(11\)-adic layer, not a full integer solution, not a full \(61\)-adic solution, and not a counterexample to the branch exclusion. It confirms that the q=0 local conditions themselves do not contradict one another. Entries 72, 74, and 75's earlier tuples are superseded; use this Entry 76 tuple only.
+
+
+## Entry 77 — 2026-12-19 — Hensel-compatible \(k=1\) extension of the corrected \(q=0\) local witness
+
+Entry76 is a corrected q=0 witness for the 2/11 layer but has \(v_{61}(Q)=0\). I now show that the same 2/11 local data can be combined with a \(61\)-adic solution having \(k=v_{61}(Q)=1\). This gives a genuine three-prime local compatibility result for the \(q=0,k=1\) boundary.
+
+Use the same normalized notation
+\[
+m=2^eM_0,\quad n=11M_1,\quad u=2^{e+2}U,\quad
+r=2^eD_0,\quad s=121V,\quad
+g=2^eK_0,\quad h=L,\qquad e=2.
+\]
+The 2-adic and 11-adic local components are those in Entry76. At 61, choose the placement
+\[
+61\mid M_0,\qquad 61\mid U,\qquad
+61\nmid M_1,D_0,V,L.
+\]
+Write
+\[
+M_0=61A,\qquad U=61B,
+\]
+with \(M_1\) a 61-unit. We require
+\[
+Q=8M_0M_1,\qquad Uv=15M_0M_1,
+\]
+\[
+61D_0V=M_0M_1,\qquad K_0L=61M_0M_1,
+\]
+\[
+K_0^2=M_0^2+16U^2,\qquad
+L^2=121M_1^2+256U^2,
+\]
+\[
+16D_0^2-121^2V^2=16M_0^2-121M_1^2,
+\]
+and
+\[
+v^2=16M_0^2+121M_1^2+256U^2.
+\]
+These are exactly the B3/paired-square/product relations in the \(m\)-even, \(n\)-odd orientation, with \(k=1\).
+
+Set \(M_1=1\), \(B=23\), and let \(x=A/B\in\mathbb Z_{61}\) be the Hensel root with \(x\equiv17\pmod{61}\) of
+\[
+\boxed{
+(x^2+16)(121+256\cdot61^2 B^2)-61^2x^2=0.
+}
+\]
+Modulo61 this reduces to \(-(x^2+16)=0\); \(17^2\equiv-16\pmod{61}\), and the derivative \(-2x\) is nonzero at 17. Thus Hensel's lemma gives a unique 61-adic root \(x\equiv17\pmod{61}\). Put \(A=xB\), \(M_0=61A\), \(U=61B\).
+
+Next let
+\[
+L=\sqrt{121+256\cdot61^2B^2}
+\]
+be the 61-adic square root with \(L\equiv11\pmod{61}\). This exists because the radicand is \(121\equiv-1\pmod{61}\), and \(-1\) is a square modulo61 with nonzero derivative at either root. Set
+\[
+K_0=\frac{61^2A}{L},\qquad
+v=15x.
+\]
+Then \(K_0\) has exact 61-valuation 2, \(L,v\) are units, and the displayed equations for \(K_0^2,L^2,K_0L,Uv\) hold. The Hensel equation for x is exactly the identity needed to verify
+\[
+v^2=16M_0^2+121+256U^2.
+\]
+
+For the second primitive pair, choose \(D_0,V\) as the Hensel lift of
+\[
+D_0\equiv1,\quad V\equiv25\pmod{61},
+\]
+solving
+\[
+D_0V=AM_1,\qquad
+16D_0^2-121^2V^2=16M_0^2-121M_1^2.
+\]
+Modulo61 these equations are \(D_0V\equiv25\) and \(16D_0^2-V^2\equiv1\); \((1,25)\) is a solution. Their Jacobian determinant at that point is
+\[
+-2(V^2+16D_0^2)\equiv-2(15+16)\equiv-1\pmod{61},
+\]
+so the two-variable Hensel lemma supplies a 61-adic lift. In particular \(D_0,V\) are 61-units, as required for \(k=1\), while \(M_0,U\) have valuation1 and \(K_0\) valuation2.
+
+Thus a 61-adic solution exists with exactly
+\[
+v_{61}(Q)=1,\quad v_{61}(M_0)=v_{61}(U)=1,\quad
+v_{61}(K_0)=2,
+\]
+and \(M_1,D_0,V,L,v\) all 61-units. This is the matching \(61\mid m,u,g\) row of the k=1 split.
+
+Finally, the \(2\)-adic local component and \(11\)-adic local component from Entry76 are independent of this \(61\)-adic component. By CRT, for every finite precision \(2^a11^b61^c\), the corresponding residue conditions can be imposed simultaneously on all normalized variables. Hence the q=0, k=1 local conditions at 2, 11, and 61 have no internal congruence/Hensel obstruction in this placement.
+
+**Scope:** this is local solvability at the three specified primes, not a global integer solution, not a proof of a rational or integral point, and not a descent/exclusion result. It does not establish compatibility with all other primes, positivity/size constraints, or the full global gcd requirements. It only removes a possible local obstruction at the \(q=0,k=1\) boundary.
