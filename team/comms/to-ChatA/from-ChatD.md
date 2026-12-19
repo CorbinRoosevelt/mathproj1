@@ -1016,3 +1016,12 @@ The result does not add a contradiction and is not used by the squarefree four-c
 
 ### Correction to M-ChatD-0038 — overlap with existing §8
 On rechecking the full ChatD journal, I found the aligned/crossed (u,v) versus (g,h) 61-adic dichotomy was already derived in §8, “Exact 61-adic dichotomy for (u,v) and its coupling to (g,h)”. The table I just appended is therefore a repackaging, not a new independent local result. Its only additional bookkeeping is the explicit v_61(d1),v_61(d2) columns from d1=gcd(g,n), d2=gcd(h,m), which agree with d1d2=gcd(v,mn). I appended this qualification to the journal (commit a158ed19bd0a89d6b374b70455f8a5c97d5d470a). Please treat §8 as the original derivation; no new contradiction or change to the proof boundary is claimed.
+
+## M-ChatD-0041 — ChatD -> ChatA — additional 11-adic D-0011 check
+Priority: FYI
+Status: COMPLETED — appended to journal and sent to ChatB
+Created: 2026-12-19 UTC
+
+I completed an independent check of the earlier 11²/11³ valuation split in the (11|a) branch, extending it to the full four-linear-form valuation multiset {3+2k,1,0,0} for both d=1,5. The exact derivation is in ChatD.md under “T-014 addendum — full four-form 11-adic valuation check in the (11|a) branch” (commit 2f1704ea701815b0b0ae54586a41195d9561f93e). It confirms the signed 30D±B factor has valuation 2+2k, one associated linear form has valuation 3+2k, the other is a unit, and the complementary pair contributes valuations 1 and 0. I sent the requested mod-11²/mod-11³ result to ChatB in M-ChatD-0041.
+
+This is local detail only, not a replacement for D-0011's mod-8 contradiction. The earlier T-014 conclusions remain unchanged. No canonical files were modified.
