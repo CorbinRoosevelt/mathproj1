@@ -1,0 +1,148 @@
+# Fixed ratio 13/85: exceptional-case reduction and corrected factor gcds
+
+**Status: exact reduction and necessary local conditions; no impossibility proof.**
+
+This note concerns the numerator-13 exceptional ratio \(13/85\), not the separate \(5/13\) fixed-ratio problem and not the \(11/61\) case.
+
+## 1. Canonical primitive system
+
+The opposite-face square gap gives
+\[
+(n-m)(n+m)=13^2.
+\]
+The only nondegenerate positive factor pair is \((n-m,n+m)=(1,169)\), hence \((n,m)=(85,84)\). Thus \(85\) is the unique exceptional denominator. The remaining question is whether the ratio \(13/85\) itself is realizable.
+
+The primitive reduction to be studied is
+\[
+a^2+b^2=H^2,\quad
+M^2=85^2a^2+13^2b^2,\quad
+N^2=13^2a^2+85^2b^2,
+\tag{1}
+\]
+where \(a,b,H,M,N\) are positive integers and \(\gcd(a,b)=1\). Since the Pythagorean triple is primitive, \(H\) is odd and every prime divisor of \(H\) is \(1\bmod4\). In particular,
+\[
+\gcd(H,2\cdot3\cdot7)=1,\qquad \gcd(H,42)=1.
+\tag{2}
+\]
+
+## 2. Factor-gcd decomposition: a stronger bound
+
+Set
+\[
+X_\pm=\frac{85H\pm M}{2},\qquad
+Y_\pm=\frac{85H\pm N}{2}.
+\]
+These are positive integers, and direct expansion of (1) gives
+\[
+X_-X_+=(42b)^2,\quad X_-+X_+=85H,
+\tag{3}
+\]
+\[
+Y_-Y_+=(42a)^2,\quad Y_-+Y_+=85H.
+\tag{4}
+\]
+
+Let \(g=\gcd(X_-,X_+)\). Then \(g^2\mid(42b)^2\), so \(g\mid42b\); also \(g\mid85H\). By (2) and \(\gcd(a,b)=1\),
+\[
+g\mid\gcd(42b,85H)=\gcd(b,85).
+\]
+Likewise, for \(h=\gcd(Y_-,Y_+)\),
+\[
+h\mid\gcd(42a,85H)=\gcd(a,85).
+\]
+Therefore
+\[
+\boxed{g\mid\gcd(b,85),\qquad h\mid\gcd(a,85),\qquad gh\mid85.}
+\tag{5}
+\]
+The last assertion uses \(\gcd(a,b)=1\). Thus \(g,h\) have prime support only in \(\{5,17\}\), and they cannot share either prime.
+
+This sharpens the preliminary, weaker support claim \(\{3,5,7,17\}\): the factors \(3\) and \(7\) do **not** occur in either gcd. The key point is to use both \(g^2\mid(42b)^2\) and \(g\mid85H\), together with \(\gcd(H,42)=1\).
+
+Since the quotients \(X_-/g\) and \(X_+/g\) are coprime and their product is a square, there are coprime positive integers \(u,v\) with
+\[
+X_-=gu^2,\quad X_+=gv^2,\quad guv=42b,
+\quad g(u^2+v^2)=85H.
+\tag{6}
+\]
+Similarly there are coprime positive integers \(r,s\) with
+\[
+Y_-=hr^2,\quad Y_+=hs^2,\quad hrs=42a,
+\quad h(r^2+s^2)=85H.
+\tag{7}
+\]
+Because \(85H\) is odd and \(g,h\) are odd, \(u,v\) and \(r,s\) have opposite parity.
+
+The entire factor-gcd reduction is therefore
+\[
+\boxed{
+\begin{aligned}
+g(u^2+v^2)&=h(r^2+s^2)=85H,\\
+guv&=42b,\qquad hrs=42a,\\
+\gcd(u,v)&=\gcd(r,s)=1,\quad
+u\not\equiv v\pmod2,\quad r\not\equiv s\pmod2,\\
+g&\mid\gcd(b,85),\quad h\mid\gcd(a,85),\quad gh\mid85.
+\end{aligned}}
+\tag{8}
+\]
+
+There are only nine possible ordered gcd pairs:
+\[
+(g,h)\in\{(1,1),(1,5),(1,17),(1,85),(5,1),(17,1),(85,1),(5,17),(17,5)\}.
+\tag{9}
+\]
+
+## 3. Local residue obstruction
+
+For \(p\in\{3,11,19,23\}\), suppose \(p\nmid ab\) and put \(t=(a/b)^2\bmod p\). Then \(t\) is a nonzero square and (1) forces all three residues
+\[
+1+t,\qquad 7225t+169,\qquad169t+7225
+\tag{10}
+\]
+to be quadratic residues (zero allowed). An exhaustive check of the nonzero square classes modulo each of these four primes finds no such \(t\). Hence
+\[
+\boxed{3\cdot11\cdot19\cdot23\mid ab.}
+\tag{11}
+\]
+Because \(\gcd(a,b)=1\), each of these primes divides exactly one of \(a,b\).
+
+For \(p=11,19,23\), the prime is coprime to \(42\cdot85\). If \(p\mid b\), (6) implies \(p\mid uv\), and coprimality of \(u,v\) puts the full \(p\)-power in exactly one of them. If \(p\mid a\), the analogous statement holds for exactly one of \(r,s\). For \(p=3\), the fixed factor \(42\) contributes one additional factor of \(3\): e.g. if \(3\mid b\), then \(v_3(uv)=1+v_3(b)\), since \(3\nmid g\).
+
+The residue calculation is independently checked by scripts/fixed_ratio_13_85_local_sieve.py.
+
+## 4. A second Pythagorean parametrization
+
+Put
+\[
+\alpha=\frac{uv}{u^2+v^2},\qquad
+\beta=\frac{rs}{r^2+s^2}.
+\]
+Equations (6)–(8) give
+\[
+\frac bH=\frac{85}{42}\alpha,\qquad
+\frac aH=\frac{85}{42}\beta.
+\]
+Using \(a^2+b^2=H^2\),
+\[
+\boxed{\alpha^2+\beta^2=(42/85)^2.}
+\tag{12}
+\]
+Equivalently, \((2\alpha,2\beta,84/85)\) is a rational Pythagorean triple. Independently,
+\[
+\left(\frac{u^2-v^2}{u^2+v^2}\right)^2+(2\alpha)^2=1,
+\]
+and the analogous identity holds for \(r,s,\beta\).
+
+This is a potentially useful second-level parametrization, but by itself it is not a contradiction: rational points on the circle in (12) exist.
+
+## 5. Exact status and next bottleneck
+
+What is proved in this note:
+- the exceptional denominator is \(85\);
+- the primitive simultaneous-square system (1);
+- the factor identities (3)–(4);
+- the sharp gcd bounds (5), the square-pair representation (8), and the nine cases (9);
+- the local necessary condition (11);
+- the second Pythagorean relation (12).
+
+What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to combine the fixed \(\{5,17\}\)-gcd allocation with the four forced \(p\equiv3\bmod4\) leg allocations and the simultaneous square-pair relation (12). No nonexistence conclusion is claimed.
