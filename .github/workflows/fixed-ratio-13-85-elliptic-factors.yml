@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "scripts/fixed_ratio_13_85_elliptic_factors.gp"
+      - "scripts/fixed_ratio_13_85_elliptic_point_audit.py"
       - ".github/workflows/fixed-ratio-13-85-elliptic-factors.yml"
   workflow_dispatch:
 
@@ -20,5 +21,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y pari-gp
-      - name: Compute unconditional rank bounds and generators
+      - name: Verify explicit non-torsion point
+        run: python3 scripts/fixed_ratio_13_85_elliptic_point_audit.py
+      - name: Compute unconditional rank bounds
         run: gp -q scripts/fixed_ratio_13_85_elliptic_factors.gp
