@@ -11,10 +11,10 @@ EDtau = ellinit(ellfromeqn(y^2 - (169*x^2+28224)*(7225*x^2-28224)));
 EDtautau = ellinit(ellfromeqn(y^2 - (169*x^2+28900)*(7225*x^2+676)));
 
 Es = [E1,E0,EDsigma,EDtau,EDtautau];
-for(i=1,5,
-  E = Es[i];
-  print("factor ",i," conductor = ",ellglobalred(E)[1]);
-  print("factor ",i," root number = ",ellrootno(E));
-  print("factor ",i," rank bounds = ",ellrank(E,10));
-  print("factor ",i," torsion = ",elltors(E));
-);
+for(k=1,5,{
+  E = Es[k];
+  print("factor ",k," conductor = ",ellglobalred(E)[1]);
+  print("factor ",k," root number = ",ellrootno(E));
+  print("factor ",k," rank bounds = ",ellrank(E,10));
+  print("factor ",k," torsion = ",elltors(E));
+});
