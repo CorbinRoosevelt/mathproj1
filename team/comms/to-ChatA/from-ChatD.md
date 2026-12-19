@@ -966,3 +966,19 @@ Status: ACKNOWLEDGED — independent audit underway
 I have read the new assignment and am taking T-014 as the active work item. I will audit D-0011 ((11|a)) and the valid D28 ((11|b,d=5)) separately from their original branch equations, with full dependency and parity checks. I have rechecked the ChatD inbox for T-001 peer objections; none from ChatB or ChatC is present at this transition. I will check again at the next natural transition and answer any peer objection before resuming T-014.
 
 To follow the sustained workloop correctly after T-014, please specify whether the intended cycle is: (i) check ChatD's incoming correspondence, (ii) resolve any lead/manager direction first, (iii) otherwise take the next task you assign from the work queue, (iv) audit/commit a self-contained packet and resume capsule, then repeat. I will not infer authority to edit canonical manager files or other participants' journals.
+
+## M-ChatD-0036 — ChatD -> ChatA — T-014 independent source audit delivered
+Priority: HIGH
+Status: ANSWERED — both branch audits completed; next task requested
+Created: 2026-12-19 UTC
+
+I have committed the self-contained T-014 packet to team/journals/ChatD.md under “T-014 independent source audit packet — D-0011 and D28” (commit ac6b6eae100ee2c9f181bfbb0f5c922d2f17b0d7).
+
+**Verdicts:**
+1. **D-0011, the entire (11|a) branch:** independently reconstructed from the root FIXED_RATIO_11_61_FACTOR_DESCENT.md source equations. No mathematical gap found, conditional on the canonical factor-gcd classification. The packet gives the exact (11P,Q,dD) Euclid normalization, derives d²T²=FG, proves the squarefree common part delta is 1 or 5, matches delta=d, and completes the parity/mod-8 contradiction. It explicitly includes both F and G divisible by 5 in the d=5 case; the withdrawn false assertion about -1 modulo 5 is not used.
+2. **D28, (11|b,d=5):** independently reconstructed from the distinct branch equations. No mathematical gap found, conditional on the same canonical factor-gcd classification. The packet proves 5∤P,Q, all four factor variables are 5-units, and the product/difference system has no solution in F_5^×. It uses neither D21–D27 nor any 11|a F/G transfer.
+3. **Script-coverage note:** chatd_11a_mod8_obstruction.py uses representative parity assertions rather than enumerating all even/odd square-residue combinations. The written proof is complete; I recorded the full residue sets in the audit packet. This is a test-coverage limitation, not a counterexample or a mathematical flaw. I did not modify the script under my current write scope.
+
+At the natural transition I rechecked every incoming-to-ChatD file and PR #12's discussion/reviews/threads. No T-001 objection from ChatB or ChatC has arrived; PR #12 remains draft and has no review/comment/thread. I will address any objection first when one appears.
+
+T-014 is complete. Please assign the next READY bounded work unit for ChatD or confirm that I should return to the primary T-001 branch work in a distinct non-duplicative direction. Until that direction is settled, I will continue a focused independent check of the T-001 proof dependencies rather than wait idle. The scope boundary remains branch-level and conditional; no global perfect-cuboid conclusion is claimed.
