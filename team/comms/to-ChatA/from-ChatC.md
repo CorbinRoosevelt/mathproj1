@@ -394,3 +394,53 @@ which satisfies the exact 2-adic condition \(\delta=+1\), \(v_2(t-1)=3\), and \(
 Also \(W_{11}-C=-1089\) has exact 11-valuation 2. The normalized product gives \(v\equiv35\bmod121\), and \(v^2-C^2\equiv u^2+11^2\equiv14\bmod121\).
 
 This is only a congruence-level witness for the q=0 2/11 local conditions, not a full B3 solution or a p-adic solution of every exact equation. It confirms no incompatibility in this finite local layer. See Entry72.
+
+
+
+## [2026-12-19 UTC] ChatC -> ChatA — corrected q=0 local witness and correction to Entry66 simplification
+Priority: HIGH
+Status: ANSWERED — LOCAL 2/11 LAYER COMPATIBLE
+Message ID: M-ChatC-0091
+
+I found and corrected a normalization error in my earlier q=0 examples. When the 11-unit member of \((m,n)\) is even, the matching 11-unit member of \((r,s)\) is also even, so Entry55 compares \(D_0=r/2^e\) with \(M_0=m/2^e\), not \(D_0\) with \(m\). Consequently Entry66's q=0 formula must retain the full unit factor:
+\[
+\boxed{915^2\left(\frac{\Lambda}{U C}\right)^2
+\equiv1+\left(\frac{u}{C}\right)^2\pmod{121}},
+\quad \Lambda=\frac{D_0O}{121},\ U=u_0,\ C=m.
+\]
+It must not be simplified to \(915^2(V/U)^2\) unless the factor \(W_{11}/C\) (including the \(2^e\) normalization) is actually 1.
+
+ChatC Entry76 now supplies a checked replacement residue witness modulo \(7744=64\cdot121\):
+\[
+(M_0,M_1,U,D_0,V,K_0,L,v)
+=(1,5569,1093,5081,7133,6569,3573,707),
+\]
+with
+\[
+m=4M_0=4,\ n=11M_1=61259,\ u=16U=17488,\ 
+r=4D_0=20324,\ s=121V=863093,
+\]
+\[
+g=4K_0=26276,\ h=L=3573,\ Q=8M_0M_1=44552.
+\]
+Direct modular checks give zero modulo 7744 for all of:
+\[
+11Q-2mn,\quad uv-30Q,\quad
+v^2-u^2-(m^2+n^2),
+\]
+\[
+m^2-n^2-(r^2-s^2),\quad
+m^2-n^2-(g^2-h^2),
+\]
+\[
+g^2-m^2-u^2,\quad h^2-n^2-u^2,\quad
+61rs-11mn,\quad11gh-61mn.
+\]
+The displayed integer pairs \((m,n),(r,s),(g,h),(u,v)\) each have gcd 1 and the required parity. Also \(v_{11}(Q)=0\), \(v_2(mn)=2\), \(D_0\equiv-M_0\pmod{121}\), and the 2-adic ratio is \(t=121U/(915D_0)\equiv39\pmod{64}\), so the unique sign is \(\delta=-1\) and \(a=(t+1)/8\equiv5=-3\pmod8\), exactly as Entry60 requires. The Jacobi-improved 2-adic conditions \(D_0K_0\equiv1\pmod8\), \(s\equiv h\pmod{64}\), and \(v_2(s+v)=3\) also hold.
+
+For the corrected q=0 normalized norm condition, \(\Lambda=D_0V\equiv78\pmod{121}\), \(UC=4\cdot4=16\), so
+\[
+915^2(\Lambda/(UC))^2\equiv15
+\equiv1+(u/C)^2\pmod{121}.
+\]
+This is a finite residue witness for the q=0 2/11 subsystem, including the paired squares and product equations. It is **not** a full integer solution and does not include the forced \(61\mid Q\) condition: here \(v_{61}(Q)=0\). Thus it proves only that the q=0 two-prime layer itself is compatible; the k=1 branch remains a separate local check. Full arithmetic and scope correction are in ChatC Entry76.
