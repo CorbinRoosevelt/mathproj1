@@ -441,54 +441,64 @@ g(t)&=(85t^2+168t+85)(85t^2-168t+85).
 \end{aligned}
 \tag{28}
 \]
-For the rational-factorization choice, the four auxiliary genus-one curves \(H_{s_1,s_2}\) are
+For the rational factorization choice \(j_3=3,j_4=1\), take the rational base points
 \[
-Y^2=f_{s_1}(t)g_{s_2}(t),\qquad
-f_+=t^2+169,\ f_-=169t^2+1,\quad
-g_\pm=85t^2\pm168t+85.
+P_{03}=[1:0:1:13],\qquad P_{04}=[1:0:1:85]
+\]
+on the corresponding genus-one intersections. Substitution in the quartic parametrization formula (A.2) of the cited paper gives
+\[
+\begin{aligned}
+p_3(t)&=t^4+4826978t^2+13^8
+=(t^2+169)(t^2+13^6),\\
+p_4(t)&=t^4-99517150t^2+85^8\\
+&=(t^2+14280t+85^4)(t^2-14280t+85^4).
+\end{aligned}
 \tag{29}
 \]
-All four are \(\mathbb Q\)-isomorphic: \(t\mapsto-t\) swaps \(g_+\) and \(g_-\), and \(t\mapsto1/t\), with the ordinate scaled by \(t^{-2}\), swaps \(f_+\) and \(f_-\). For the rational choice \(j_3=3,j_4=1\), the two 2-isogenies are identified with the same rational isogeny
+Both factor pairs are defined over \(\mathbb Q\), so the covering field is \(L=\mathbb Q\). Write the factors as \(p_{3+},p_{3-},p_{4+},p_{4-}\) in the displayed order.
+
+The twists have the form
 \[
-E:\ y^2=x(x-7056)(x-7225)
-\longrightarrow
-E':\ y^2=x(x+1)(x+28561).
+\delta_3Y_{3+}^2=p_{3+}(t),\quad
+\delta_3Y_{3-}^2=p_{3-}(t),\qquad
+\delta_4Y_{4+}^2=p_{4+}(t),\quad
+\delta_4Y_{4-}^2=p_{4-}(t).
+\]
+All four quadratic factors are positive definite over \(\mathbb R\), so \(\delta_i>0\). The primes that can support a squareclass \(\delta_i\) are contained in
+\[
+\{2,3,5,7,13,17\},
+\]
+the primes in the discriminants and pairwise resultants of the factors. The projective local sieve checks every positive squarefree divisor of \(2\cdot3\cdot5\cdot7\cdot13\cdot17\), testing both projective patches modulo \(p^k\) for \(k\le4\). It leaves the certified upper bounds
+\[
+\boxed{\mathcal S_3,\mathcal S_4\subseteq\{1,10,17,170\}.}
 \tag{30}
 \]
-Indeed, translating the selected kernel point on the first elliptic model gives \(E\), and the standard 2-isogenous model is \(E'\). In the \(x(x^2+Ax+B)\) form these have
+Every other supported squareclass has an explicit local obstruction. The survivors are candidates only; this finite test does not assert that all four are locally soluble at every place. Since \(\{1,10,17,170\}\) is closed under multiplication of squareclasses, the product twist set \(\mathfrak G\) in the covering method is also contained in this same four-element set. The exact sieve is in [the projective covering-Selmer audit](scripts/fixed_ratio_13_85_covering_selmer_audit.py).
+
+The four auxiliary curves are
 \[
-(A,B)=(-14281,7140^2),\qquad
-(A',B')=(28562,28561).
-\]
-The standard descent covering for a squareclass \(d\) is
-\[
-N^2=dU^4+AU^2V^2+(B/d)V^4.
+H_{s_3,s_4}^{\delta}:\quad
+\delta Y^2=p_{3s_3}(t)p_{4s_4}(t).
 \tag{31}
 \]
-The local audit at \(2,3,5,7,13,17\) gives exactly
+The change \(t\mapsto-t\) interchanges \(p_{4+}\) and \(p_{4-}\), so there are only two base isomorphism classes:
 \[
-S_E=\{1,10,17,170\},\qquad S_{E'}=\{1,-1\}.
+H_1:\ Y^2=(t^2+169)(t^2+14280t+85^4),
+\]
+\[
+H_2:\ Y^2=(t^2+13^6)(t^2+14280t+85^4).
+\]
+Their binary-quartic Jacobians have short Weierstrass models
+\[
+\begin{aligned}
+E_{H_1}:&\ y^2=x^3-73572985002666672x
++7681108547667309709470336,\\
+E_{H_2}:&\ y^2=x^3-89717006217646512x
++9361490125634515887359616.
+\end{aligned}
 \tag{32}
 \]
-For \(E\), the 32 positive squarefree divisors of \(7140\) reduce to the four classes in (32); negative classes are excluded over \(\mathbb R\). For \(E'\), the candidates are \(\pm1,\pm13\), and the classes \(\pm13\) fail already modulo \(5\). Every surviving class is represented by a rational point: on \(E\), representatives for \(10,17,170\) are respectively
-\[
-(26010,3043170),\quad
-(187425/16,31674825/64),\quad
-(8330,108290);
-\]
-on \(E'\), the classes \(1,-1\) are represented by \(O\) and \((-1,0)\). Thus the local Selmer candidates are exactly the global descent images, with no unaccounted locally soluble classes. The calculation is independently checked by [the exact isogeny Selmer audit](scripts/fixed_ratio_13_85_isogeny_selmer_audit.py).
-
-The four curves in (29) are \(\mathbb Q\)-isomorphic, so one binary quartic suffices:
-\[
-H:\quad Y^2=(t^2+169)(85t^2+168t+85).
-\]
-Its binary-quartic invariants are \(I=209145232\), \(J=-6004677385600\), giving Jacobian
-\[
-E_H:\quad y^2=x^3-5646921264x+162126289411200.
-\tag{33}
-\]
-The twist classes needed for the rational-factorization covering route lie in \(\{1,10,17,170\}\) (the quotient by trivial points may shrink this set). The PARI/GP rank audit now also computes the four twists \(E_H^\delta\). For \(L=\mathbb Q\), the covering method requires rank zero for every retained twist; if that fails, the \(L=\mathbb Q(i)\) choices require rank below two.
-
+The PARI/GP audit computes the ranks and torsion of the eight twists \(E_{H_1}^{\delta},E_{H_2}^{\delta}\) for \(\delta\in\{1,10,17,170\}\). Because \(L=\mathbb Q\), the covering method requires rank zero for every twist actually retained by the Selmer computation. If that fails, the \(L=\mathbb Q(i)\) factorizations must be tested instead, for which the rank threshold is below two.
 
 
 ## 11. Exact status and next bottleneck
@@ -505,6 +515,6 @@ What is proved in this note:
 - the two maps to the common elliptic curve (20) and the equal-value correspondence (21);
 - the complete elliptic isogeny decomposition (22)–(24) of the genus-five Jacobian;
 - the canonical complete-intersection model (26) in \(\mathbb P^4\);
-- the diagonal model (27) and the explicit covering/elliptic-Chabauty setup (28)–(29).
+- the diagonal model (27) and the explicit covering/elliptic-Chabauty setup (29)–(32).
 
-What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to compute the isogeny Selmer twist set for (27), then certify the ranks and rational-parameter points on every auxiliary twist (29) over the chosen quadratic field. The ordinary Chabauty route is ruled out by the rank lower bound above; the equal-value correspondence (21) and the five-factor rank audit remain useful cross-checks. The four prime allocations in (19) can then be imposed on the surviving points. No nonexistence conclusion is claimed.
+What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to compute the Selmer twist set for the explicit quartic pair (29), then certify the ranks and rational-parameter points on every auxiliary twist (31). The ordinary Chabauty route is ruled out by the rank lower bound above; the equal-value correspondence (21) and the five-factor rank audit remain useful cross-checks. The four prime allocations in (19) can then be imposed on the surviving points. No nonexistence conclusion is claimed.
