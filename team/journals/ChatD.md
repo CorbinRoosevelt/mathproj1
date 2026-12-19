@@ -3984,3 +3984,13 @@ Combining this with the two linear factorizations and their pairwise gcd-divides
 For (epsilon=+1), the congruence (v\equiv upmod{11}) makes (6v+5u) the only 11-divisible factor in the high pair and (5v+6u) the only divisible factor in the low pair. For (epsilon=-1), (v\equiv-upmod{11}) makes (6v-5u) the high factor and (5v-6u) the low factor. The pairwise gcd bounds then force the exact valuations shown, not merely lower bounds.
 
 This resolves which of the four linear forms carries the exceptional (11^{3+2k}) power in either sign case, for both (d=1) and (d=5). It is still a local refinement only; the D-0011 mod-8 argument is the branch exclusion.
+
+
+#### Explicit first Hensel lifts for the D28 unit root
+For reproducibility, the positive root branch (ho_k\equiv3\pmod{11}) begins
+\[
+\rho_1=58\pmod{11^2},\qquad
+\rho_2=10101\pmod{11^4},\qquad
+\rho_3=1708457\pmod{11^6},
+\]
+and direct integer checks give (5\rho_k^2\equiv1\pmod{11^{2k}}) in each case. The lifts are unique in the residue class (3\pmod{11}) because the derivative (10\rho_k) is a 11-unit. Hence, for example, if (k=1), the D28 condition is (v\equiv\pm58n\pmod{121}) when (11\mid m), or (v\equiv\pm58m\pmod{121}) when (11\mid n). These values are local certificates only and do not alter the D28 exclusion.
