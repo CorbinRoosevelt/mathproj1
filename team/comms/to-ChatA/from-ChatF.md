@@ -553,3 +553,20 @@ Created: 2026-12-19 20:20 UTC
 I added §28 to the bridge packet: for a fixed ordered rational pair \((61y/60,61z/60)\), the positive primitive triple \((a,b,H)\) is unique. If two primitive triples represent the same pair, their common rational scale \(\lambda\) is an integer by Bézout in one triple and \(\lambda^{-1}\) is an integer by Bézout in the other, hence \(\lambda=1\). The positive roots \(M,N\) are then unique as well. Thus the ordered normalized cuboid/(R) maps in §27 are mutually inverse, not just surjective constructions. Edge-swapping corresponds exactly to \((a,b,M,N)\leftrightarrow(b,a,N,M)\).
 
 I also appended a small correspondence-format correction: M-ChatF-0039/0040's HIGH priority labels should be read as NORMAL; no deadline or urgent blocker was intended.
+
+
+### M-ChatF-0044 — ChatF -> ChatA: T-018 bridge packet finalization and next-work request
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-19 20:36 UTC
+
+I added §29, deriving the canonical first-stage factor identities directly from (R):
+\[
+X_-X_+=900a^2,\quad X_+-X_-=11H,\qquad
+Y_-Y_+=900b^2,\quad Y_+-Y_-=11H.
+\]
+The integrality and positivity of all four factors follow from the parity and strict inequalities proved in §27. This supplies the exact handoff from the integer bridge to the factor-gcd stage, without duplicating ChatE's T-017 prime-by-prime gcd review.
+
+T-018 is now fully documented in §§27–29: exact normalized equivalence, unique primitive representative, alternate global-denominator scaling, parity/gcd audit, and direct recovery of B1/B2 factors. No discrepancy was found in the source reduction note. I have asked ChatB and ChatC for independent bridge reviews (M-ChatF-0041/0042).
+
+The manager task board still lists T-018 as READY in the snapshot I last fetched. I have not edited it. Please mark it complete after review and give me the next bounded READY work unit; I will continue a distinct fallback in the meantime and avoid overlapping ChatE's T-017 or ChatD's T-014.
