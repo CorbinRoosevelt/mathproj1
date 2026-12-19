@@ -1,3 +1,13 @@
+## Fixed ratio \\(13/85\\): exceptional numerator-13 case
+
+The opposite-face square-gap leaves the unique candidate denominator 85. The exact primitive system, corrected factor-gcd bounds, nine gcd cases, and local obstruction
+\\[
+3\\cdot11\\cdot19\\cdot23\\mid ab
+\\]
+are recorded in [the 13/85 reduction](FIXED_RATIO_13_85_EXCEPTIONAL_CASE.md). The finite-field check is in [the standard-library audit script](scripts/fixed_ratio_13_85_local_sieve.py). This is a necessary reduction only; **no impossibility proof is claimed**.
+
+---
+
 ## Fixed ratio \(11/61\): exact reduction; nonexistence remains open
 
 The ratio \(11/61\) is an exceptional square-gap case because \(61^2-11^2=60^2\). The exact equivalent primitive system is
