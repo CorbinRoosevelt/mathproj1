@@ -1367,3 +1367,99 @@ For clarity, the correct q=0 normalized norm/product relation in this placement 
 Here \(D_0V/(UC)\equiv78/12\), so the left side is \(70\pmod{121}\); the right side is \(1+(16/12)^2\equiv70\pmod{121}\). This corrects Entry66's placement-free q=0 display: when the 11-unit member is the even first parameter, \(W_{11}=D_0\) is congruent to \(\pm M_0\), not \(\pm C=m\). If the 11-unit first parameter is odd, the earlier unscaled \(W_{11}\equiv\pm C\) version applies.
 
 **Scope:** this is a consistent finite residue witness for the q=0 2-adic and 11-adic B3 equations, paired squares, normalized products, and primitive parity/gcd conditions at the exhibited modulus. It is not a global integer or full \(61\)-adic solution. The \(k=1\) valuation boundary remains a separate condition. The earlier q=0 tuples in Entries72/74 are superseded and must not be cited as valid witnesses.
+
+
+## Entry 76 — 2026-12-19 — final corrected q=0 residue witness, with all B3 and paired-square equations
+
+Entry 75's attempted replacement still used an inconsistent choice of \(M_1,U\). The following CRT tuple is checked against **all** B3 equations, both paired-square systems, both product equations, parity, and the 2-adic sign/Jacobi conditions modulo \(64\cdot121=7744\).
+
+Set the odd normalized parameters to
+\[
+\begin{aligned}
+M_0&=1,& M_1&=5569,& U&=1093,\\
+D_0&=5081,& V&=7133,& K_0&=6569,\\
+L&=3573,& v&=707.
+\end{aligned}
+\]
+Define
+\[
+\begin{aligned}
+m&=4M_0=4,& n&=11M_1=61259,& u&=16U=17488,\\
+r&=4D_0=20324,& s&=121V=863093,\\
+g&=4K_0=26276,& h&=L=3573,\\
+Q&=8M_0M_1=44552.
+\end{aligned}
+\]
+These numbers have the required parity and coprimalities:
+\[
+\gcd(m,n)=\gcd(r,s)=\gcd(g,h)=\gcd(u,v)=1,
+\]
+and \(v_2(mn)=2\), \(v_{11}(Q)=0\). Also \(Q\) is 11-adically a unit, so this is the \(q=0\) boundary. This tuple is not asserted to satisfy \(61\mid Q\); the 61-adic \(k\)-condition remains a separate component.
+
+All relevant equations vanish modulo \(7744\):
+\[
+11Q-2mn\equiv0,\qquad uv-30Q\equiv0,
+\]
+\[
+(v^2-u^2)-(m^2+n^2)\equiv0,
+\]
+\[
+(m^2-n^2)-(r^2-s^2)\equiv0,\qquad
+(m^2-n^2)-(g^2-h^2)\equiv0,
+\]
+\[
+g^2-m^2-u^2\equiv0,\qquad h^2-n^2-u^2\equiv0,
+\]
+\[
+61rs-11mn\equiv0,\qquad 11gh-61mn\equiv0.
+\]
+The explicit gcds above are 1, so this is stronger than a bare residue-class witness.
+
+The q=0 Entry55 alignment is also exact to the required 11-adic precision: \(D_0\equiv- M_0\pmod{121}\), and since \(r=4D_0,\ m=4M_0\), we have
+\[
+r+m\equiv0\pmod{121}.
+\]
+The odd member \(s=121V\) has exact valuation 2 at 11.
+
+For the 2-adic ratio,
+\[
+u_0=U\equiv5\pmod{64},\qquad D_0\equiv25\pmod{64},
+\]
+so
+\[
+t=\frac{121U}{915D_0}\equiv39\pmod{64}.
+\]
+Thus \(\delta=-1\), \(v_2(t+1)=3=2e-1\), and \((t+1)/8\equiv5\equiv-3\pmod8\), as required for \(e=2\).
+
+The global Jacobi sign also holds:
+\[
+D_0K_0\equiv1\pmod8,\qquad s\equiv h\pmod{64}.
+\]
+Moreover \(s+v\equiv56\pmod{64}\), so \(v_2(s+v)=3\), matching the same \(\delta=-1\) sign.
+
+### Correct q=0 normalized product/norm formula
+
+The exact general form is always
+\[
+\boxed{
+915^2\left(\frac{\Lambda}{U C}\right)^2
+\equiv1+\left(\frac{u}{C}\right)^2\pmod{121},
+}
+\]
+where \(C\) is the 11-unit member of \((m,n)\), and
+\(\Lambda=D_0O/121\). Do not simplify this to \(915^2(V/U)^2\) without including the unit member \(W_{11}\) and the scaling \(2^e\). In the present placement \(C=m=4M_0\), \(W_{11}=D_0\), and \(\Lambda=D_0V\).
+
+Here \(D_0V\equiv6\pmod{121}\), \(U\equiv4\), and \(C\equiv4\). Hence
+\[
+\frac{\Lambda}{UC}\equiv\frac6{16}\equiv76\pmod{121},
+\qquad
+\frac{u}{C}\equiv\frac{64}{4}\equiv16\pmod{121}.
+\]
+Consequently
+\[
+915^2\cdot76^2\equiv15
+\equiv1+16^2\pmod{121}.
+\]
+So the q=0 normalized product/norm condition and the 2-adic ratio condition are simultaneously realized, together with all the displayed B3/paired-square equations modulo \(7744\).
+
+**Scope:** this is a finite local witness for the \(2\)- and \(11\)-adic layer, not a full integer solution, not a full \(61\)-adic solution, and not a counterexample to the branch exclusion. It confirms that the q=0 local conditions themselves do not contradict one another. Entries 72, 74, and 75's earlier tuples are superseded; use this Entry 76 tuple only.
