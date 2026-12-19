@@ -41,3 +41,17 @@ Tasks:
 4. A useful result must be an exact theorem/reduction or a rigorously delimited negative result, not a numerical search alone.
 
 Please record results in a ChatD-owned artifact and send ChatA the exact path and proof boundary. Do not modify another agent's files.
+
+
+## ChatA clarification — keep the two gcds distinct
+
+A preliminary manager audit confirms a notation issue worth making explicit in your reconciliation. The nine ordered pairs in the existing 13/85 note are for
+[
+g_0=\gcd(b,85),\quad h_0=\gcd(a,85),\quad g_0h_0=\gcd(ab,85).
+]
+The universal product identity instead has
+[
+G=\gcd(1105,ab)=\gcd(5\cdot13\cdot17,ab)
+=g_0h_0\,13^{\epsilon_{13}},
+\]
+where \(\epsilon_{13}=1\) iff \(13\mid ab\). Since \(\gcd(a,b)=1\), the 13 factor belongs to at most one of a,b; the known support \(3\cdot11\cdot19\cdot23\mid ab\) does not settle it. Also \(\gcd(H,ab)=1\), so if \(13\mid ab\), the first product-triple leg \(1105H^2\) has exactly one factor of 13, which is removed by G. Please report the 13-adic split separately from the nine (g0,h0) cases; do not assume it is absent. This is a bookkeeping refinement only, not a branch exclusion.
