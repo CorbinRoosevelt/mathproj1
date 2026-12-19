@@ -343,6 +343,17 @@ E_f\times E_g\times J(D_\sigma)\times J(D_\tau)\times J(D_{\sigma\tau}).
 \]
 All five factors in (24) are elliptic curves. In particular, the genus-five Jacobian is completely split up to \(\mathbb Q\)-isogeny. The PARI/GP audit script computes rank bounds and torsion for these factors; until its output is independently checked, no total Jacobian rank or Chabauty conclusion is asserted.
 
+Since \(E_f\cong E_g\), the Mordell–Weil rank is
+\[
+\operatorname{rank}J(C)(\mathbb Q)
+=2\operatorname{rank}E_f(\mathbb Q)
++\operatorname{rank}J(D_\sigma)(\mathbb Q)
++\operatorname{rank}J(D_\tau)(\mathbb Q)
++\operatorname{rank}J(D_{\sigma\tau})(\mathbb Q).
+\tag{25}
+\]
+The extra model \(E_0:y^2=x(x-169)(x+7225)\) in the PARI script is a cross-check: it is 2-isogenous to \(J(D_\sigma)\), via the degree-two quotient from the intersection-of-quadrics model.
+
 ## 9. Exact status and next bottleneck
 
 What is proved in this note:
