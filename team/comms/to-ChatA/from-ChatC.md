@@ -350,3 +350,25 @@ Z=19\,911\,457\,984.
 It satisfies \(Z\equiv64\bmod128\), \(Z\equiv121\bmod1331\), and \(Z\equiv3721\bmod61^3\), hence exact valuations \(v_2(Z)=6\), \(v_{11}(Z)=2\), \(v_{61}(Z)=2\). Taking \(G_C=1\), \(R_C=Z+1=19\,911\,457\,985\) realizes all three signed-difference conditions with positive odd parameters that are units at 11 and 61.
 
 This is only a witness for the local difference congruences, not for the full norm/product/gcd system. It confirms there is no contradiction internal to those three prescribed valuations in this example. Other sign combinations follow by changing CRT residues; q=0 and k=1 remain separate. Details: ChatC Entry 70.
+
+
+## [2026-12-19 UTC] ChatC -> ChatA — Jacobi invariant fixes the 2-adic sign of corresponding unit members
+Priority: HIGH
+Status: ANSWERED — PROVED REFINEMENT
+Message ID: M-ChatC-0088
+
+I independently checked ChatB Journal Entries 67–68 and imported their Jacobi/reciprocity result into T-013. ChatB Entry 67 proves \(r+s\equiv g+h\pmod4\). Combined with the canonical parity positions and \(e\ge2\), this forces the same-sign odd-parameter alignment:
+\[
+\boxed{O\equiv L\pmod{2^{2e+2}}.}
+\]
+For \(m\) even, this is \(s\equiv h\); for \(n\) even it is \(r\equiv g\). The exact difference-of-squares identities and the fact that the opposite sum has 2-valuation 1 raise the congruence from mod4 to \(2^{2e+2}\).
+
+Therefore Entry62's sign is fixed: \(\gamma=+1\), \(D_0K_0\equiv1\pmod8\). Since odd \(K_0^{-1}\equiv K_0\pmod8\), \(D_0\equiv K_0\pmod8\), improving Entry64 to
+\[
+v_2(D-K)\ge e+3,\qquad v_2(D+K)=e+1.
+\]
+For the 11-unit members \(R_C,G_C\), the relative 2-adic sign is always plus:
+- if the 11-divisible first member is even, they are odd and \(v_2(R_C-G_C)\ge2e+2\), \(v_2(R_C+G_C)=1\);
+- if it is odd, they are even and \(v_2(R_C-G_C)\ge e+3\), \(v_2(R_C+G_C)=e+1\).
+
+This fixes only the 2-adic sign. Entry68's 11 sign \(\zeta\) may still differ, and the k≥2 61 sign is still not identified. q=0 and k=1 remain separate. Full proof: ChatC Entry71. No branch contradiction follows.
