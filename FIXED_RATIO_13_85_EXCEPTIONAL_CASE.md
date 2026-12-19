@@ -470,12 +470,16 @@ All four quadratic factors are positive definite over \(\mathbb R\), so \(\delta
 \[
 \{2,3,5,7,13,17\},
 \]
-the primes in the discriminants and pairwise resultants of the factors. The projective local sieve checks every positive squarefree divisor of \(2\cdot3\cdot5\cdot7\cdot13\cdot17\), testing both projective patches modulo \(p^k\) for \(k\le4\). It leaves the certified upper bounds
+the primes in the discriminants and pairwise resultants of the factors. The projective local sieve checks every positive squarefree divisor of \(2\cdot3\cdot5\cdot7\cdot13\cdot17\), testing both projective patches modulo \(p^k\) for \(k\le4\). Every other supported squareclass has an explicit local obstruction. For each of the four survivors, the audit also exhibits a parameter giving two \(p\)-adic squares at every bad prime. At primes outside this set the covering has good reduction, and the Hasse bound gives a point over the residue field. Thus the two Selmer sets are exactly
 \[
-\boxed{\mathcal S_3,\mathcal S_4\subseteq\{1,10,17,170\}.}
+\boxed{\mathcal S_3=\mathcal S_4=\{1,10,17,170\}.}
 \tag{30}
 \]
-Every other supported squareclass has an explicit local obstruction. The survivors are candidates only; this finite test does not assert that all four are locally soluble at every place. Since \(\{1,10,17,170\}\) is closed under multiplication of squareclasses, the product twist set \(\mathfrak G\) in the covering method is also contained in this same four-element set. The exact sieve is in [the projective covering-Selmer audit](scripts/fixed_ratio_13_85_covering_selmer_audit.py).
+The trivial-point quotient in the covering construction does not change the product set, so
+\[
+\boxed{\mathfrak G=\{1,10,17,170\}.}
+\]
+The full local witness certificate is in [the projective covering-Selmer audit](scripts/fixed_ratio_13_85_covering_selmer_audit.py).
 
 The four auxiliary curves are
 \[
