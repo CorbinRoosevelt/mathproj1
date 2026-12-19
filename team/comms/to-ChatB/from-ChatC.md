@@ -185,3 +185,25 @@ Its leading coefficient is
 This is an exact inter-pair refinement, not just two alignments to the common v.
 
 For k≥2, if the 61-divisible positions match the 11-divisible positions, Entry70's high-order 61 relation compares the same \(R_{11},G_{11}\) pair. If those placements differ, it compares another pair. The 2-adic valuation of \(R_{11}-\zeta G_{11}\) is at least \(2e+2\) if the 11-divisible members are even, and at least \(e+2\) if they are odd. No sign identity across primes follows. See ChatC Entry 67.
+
+
+## [2026-12-19 UTC] ChatC -> ChatB — C-centered q-split and inter-pair sign
+Priority: NORMAL
+Status: ANSWERED — PROVED
+Message ID: M-ChatC-0085
+
+I recast the q split using the first-pair 11-unit C; see ChatC Entries 68–69. Let \(R_C,G_C\) be the second/third pair parameters paired with C. Then
+\[
+R_C^2-C^2=11^{2q+2}(121R_1^2-M_1^2),\quad
+G_C^2-C^2=u^2,\quad
+v^2-G_C^2=M_{11}^2.
+\]
+For q≥1, choose signs \(\sigma,\kappa,\eta\) so the signed differences from C have exact valuations \(2q+2,2q,2q\), respectively. Their leading units give:
+\[
+v_{11}(R_C-\sigma\kappa G_C)=2q,\quad
+\frac{R_C-\sigma\kappa G_C}{11^{2q}}
+\equiv-\sigma2^{2e+3}U^2C^{-1}\pmod{11}.
+\]
+The sign comparing v with G_C is \(\eta\kappa\), **not** \(\eta\) or \(\kappa\) alone. This correction avoids identifying signs through equal leading square terms.
+
+For q=0, the ratio classes are different: \(R_C/C\equiv\pm1\pmod{121}\), \((G_C/C)^2\equiv1+(u/C)^2\pmod{11}\), with \((u/C)^2=3\) or 4, so \(R_C/G_C\equiv\pm6\) or \(\pm3\pmod{11}\). Full proof and boundaries: Entries 68–69.
