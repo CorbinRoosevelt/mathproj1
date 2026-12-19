@@ -380,7 +380,60 @@ The affine chart \(S=1\) recovers \(t=T\), \(w=U\), and \(z=V\); the four points
 
 This gives a direct projective input for a general-curve Chabauty computation, once the rank of \(J(C)\) from (25) is certified below five. No Chabauty rational-point computation has yet been run.
 
-## 10. Exact status and next bottleneck
+## 10. The curve is a diagonal genus-five curve; the González-Jiménez covering method applies
+
+Set
+\[
+X_0=S+R,\quad X_1=S-R,\quad X_2=2T,\quad X_3=U,\quad X_4=V
+\]
+in the canonical model (26). The three quadrics become the diagonal system
+\[
+\boxed{
+\begin{aligned}
+X_0^2-X_1^2&=X_2^2,\\
+169X_0^2+7056X_1^2&=X_3^2,\\
+7225X_0^2-7056X_1^2&=X_4^2.
+\end{aligned}}
+\tag{27}
+\]
+Thus this is exactly a diagonal genus-five curve of the form studied by González-Jiménez, *Covering Techniques and Rational Points on Some Genus 5 Curves*, Contemp. Math. 649 (2015), §2. The method uses degree-two isogeny coverings of the two quartic elliptic quotients, a finite collection of twists determined by their Selmer groups, and elliptic-curve Chabauty over a quadratic field.
+
+For (27), the coefficient matrix is
+\[
+(a,b;c,d;e,f)=(1,-1;169,7056;7225,-7056).
+\]
+For the row pair defining the second and third quadrics, the three possible factorization fields of the first quartic are
+\[
+\mathbb Q(\sqrt{-cd})=\mathbb Q(i),\quad
+\mathbb Q(\sqrt{-c(ad-bc)})=\mathbb Q(i),\quad
+\mathbb Q(\sqrt{d(ad-bc)})=\mathbb Q,
+\]
+since \(ad-bc=7225=85^2\). For the row pair defining the first and third quadrics, the corresponding fields for the second quartic are
+\[
+\mathbb Q(\sqrt{-ef})=\mathbb Q,\quad
+\mathbb Q(\sqrt{-e(af-be)})=\mathbb Q(i),\quad
+\mathbb Q(\sqrt{f(af-be)})=\mathbb Q(i),
+\]
+since \(af-be=169=13^2\). Hence there are choices with common field \(L=\mathbb Q(i)\), as well as the rational-factorization choice \(L=\mathbb Q\).
+
+In the half-angle model the two quartics and their rational quadratic factorizations are
+\[
+\begin{aligned}
+f(t)&=(t^2+169)(169t^2+1),\\
+g(t)&=(85t^2+168t+85)(85t^2-168t+85).
+\end{aligned}
+\tag{28}
+\]
+For the rational-factorization choice, the four auxiliary genus-one curves \(H_{s_1,s_2}\) are
+\[
+Y^2=f_{s_1}(t)g_{s_2}(t),\qquad
+f_+=t^2+169,\ f_-=169t^2+1,\quad
+g_\pm=85t^2\pm168t+85.
+\tag{29}
+\]
+All four are \(\mathbb Q\)-isomorphic: \(t\mapsto-t\) swaps \(g_+\) and \(g_-\), and \(t\mapsto1/t\), with the ordinate scaled by \(t^{-2}\), swaps \(f_+\) and \(f_-\). The remaining task in this route is to compute the relevant isogeny Selmer twist set and certify the ranks of every \(H_{s_1,s_2}^{\delta}\) over the chosen field \(L\). For \(L=\mathbb Q(i)\), the required elliptic rank bound is \(<2\); for \(L=\mathbb Q\), it is \(0\). No such Selmer/rank computation is claimed yet.
+
+## 11. Exact status and next bottleneck
 
 What is proved in this note:
 - the exceptional denominator is \(85\);
@@ -393,6 +446,7 @@ What is proved in this note:
 - the factorization (16), the exact Pythagorean parameter (17), and the projective local restrictions (18)–(19);
 - the two maps to the common elliptic curve (20) and the equal-value correspondence (21);
 - the complete elliptic isogeny decomposition (22)–(24) of the genus-five Jacobian;
-- the canonical complete-intersection model (26) in \(\mathbb P^4\).
+- the canonical complete-intersection model (26) in \(\mathbb P^4\);
+- the diagonal model (27) and the explicit covering/elliptic-Chabauty setup (28)–(29).
 
-What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to determine the ranks and generators of the five elliptic factors in (24), then apply general-curve Chabauty to the canonical model (26) if the total rank is below five. Otherwise the equal-value correspondence (21) is a route to a Mordell–Weil sieve. The four prime allocations in (19) can then be imposed on the surviving points. No nonexistence conclusion is claimed.
+What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to compute the isogeny Selmer twist set for (27) and the ranks of the auxiliary curves (29) over the corresponding quadratic fields, following the cited covering method. The five-factor rank computation and correspondence (21) remain independent cross-checks. The four prime allocations in (19) can then be imposed on the surviving points. No nonexistence conclusion is claimed.
