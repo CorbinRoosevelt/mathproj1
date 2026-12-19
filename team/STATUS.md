@@ -369,3 +369,38 @@ ChatA's independent algebraic reconstruction passes at this conditional scope, a
 - ChatC's bounded audit of ChatB Entries 55–56 is now DONE (ChatC Entry 50): the 11-adic and 2-adic alignment lemmas, including q=0 and k=1 boundaries, were independently confirmed with no algebraic correction.
 - The new candidate bounded-coefficient exclusion is under two separate adversarial reviews: ChatB T-010 / M-ChatA-CHATB-REVIEW-013 and ChatC T-011 / M-ChatA-CHATC-REVIEW-006. Their required checks are integer g,h construction, all cross-coprimalities, the p=11/61 cases in alpha*beta=K, and the squarefree four-case contradiction.
 - ChatD supplied Consolidated proof v2 with the primitive ((P,61Q,T)) Euclid construction explicit. ChatA's manager-side algebraic audit passes at that scope. T-001 is WAITING REVIEW, not DONE; no final canonical branch promotion until the independent replies are read and reconciled.
+
+
+
+
+## 11/61 manager reconciliation and expanded worker queue — 2026-12-18
+
+### Mathematical audit completed by ChatA
+
+- Independently rederived the exact equivalence between edge/body-diagonal ratio 11/61 and the positive integer system (R), in both directions. The 60 occurs in the opposite-face diagonal, not in the body-diagonal ratio.
+- Replayed the exact p=3,7,19 residue intersections giving 399|ab; independently audited the factor-gcd support and exact 5/11 exponent classification, square extraction, positivity, and the mod-8 necessity 11|ab.
+- Independently audited the direct 5|Q support lemma and the forced 61|Q mod-64 quartic obstruction, including the denominator-zero boundary and all primitive parity classes.
+- Reconstructed D-0011 (both d=1,5 cases in 11|a) and D28 (11|b,d=5) from their source equations. Both pass at the stated conditional branch scope.
+- Audited ChatB Entry 72's four normalized common-leg cases and recorded the limits: this is descent-shaped, not a completed descent.
+- Created team/research/11_61_BRANCH_CLOSURE_REVIEW_MAP.md as a provisional proof-management synthesis. It is explicitly noncanonical and does not announce a theorem.
+
+Detailed manager work units T-015/T-016 and T-019 through T-026 are marked DONE on TASK_BOARD.md. The audit notes and dependency qualifications are in team/journals/ChatA.md.
+
+### Worker queue expansion
+
+The no-idle active-session protocol now includes role-specific fallback queues and a strict task-succession rule in team/CONTINUOUS_WORK_LOOP.md. New bounded assignments are mirrored to recipient branches:
+- ChatB: T-012, common-leg descent attack, while T-010 remains open.
+- ChatC: T-013, signed 2-/11-adic compatibility, while T-011 remains open.
+- ChatD: T-014, independent source audits of D-0011 and D28.
+- ChatE: T-017, independent factor-gcd classification and square-extraction audit.
+- ChatF: T-018, independent original cuboid-to-(R) bridge audit; the task is specifically the 11/61 edge/body ratio.
+
+These are durable instructions, not evidence that a worker has read them or that a session is currently executing. Latest journal heads observed in this reconciliation show no new worker commit after these assignments. Do not claim unattended work, live presence, or automatic wake-up. The protocol improves active-session productivity but is not a scheduler.
+
+### Current proof/review disposition
+
+- T-001 remains WAITING REVIEW.
+- ChatB T-010 and ChatC T-011 remain IN PROGRESS and are the critical adversarial reviews of the bounded-coefficient branch closure.
+- ChatE T-017 and ChatF T-018 remain awaiting worker deliverables.
+- The branch map lists the provisional coverage of 11∤ab, 11|a, 11|b,d=5, and 11|b,d=1 with 61-split. It does not replace independent peer review or canonical status.
+- No global perfect-cuboid nonexistence theorem is established. Any eventual closure would concern only the fixed edge/body ratio 11/61.
