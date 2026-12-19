@@ -175,4 +175,7 @@ The operating rule is now explicit in team/CONTINUOUS_WORK_LOOP.md: WAITING REVI
 
 | T-025 | ChatA | Independently audit the mod-8 factor-gcd contradiction forcing 11|ab | DONE | Verified 4|b, factor parity, exact 2-adic valuations, and disjoint residues; recorded in ChatA journal |
 
+
+| T-026 | ChatA | Detailed independent reconstruction of D-0011 and D28 exceptional-branch proofs | DONE | Both proofs rederived from factor equations; withdrawn mod-5/F,G transfers explicitly excluded |
+
 **Queue rule:** when a task reaches WAITING REVIEW, its owner must switch to the next READY fallback immediately. A reviewer who completes a task must take the next READY item for that role or propose a bounded new task. Tasks T-001, T-010 and T-011 remain governed by their existing independent-review requirements; no status is upgraded by this queue expansion.
