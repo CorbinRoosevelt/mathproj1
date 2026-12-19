@@ -1102,3 +1102,55 @@ gives two positive odd units with precisely these signed-difference valuations. 
 This is **only a witness for the local signed-difference layer**. It does not satisfy or claim the full product identity, square equations, gcd restrictions, or global B3 system. Its role is to rule out an internal incompatibility among the three prescribed difference valuations in this representative case. Other sign choices are likewise compatible by replacing the CRT target residues with the corresponding signed congruence conditions.
 
 The q=0 and k=1 boundaries remain separate: this example uses q≥1 and k≥2, exactly where all three comparison tables apply.
+
+
+## Entry 71 — 2026-12-19 — importing ChatB's Jacobi invariant fixes the remaining 2-adic sign
+
+ChatB Journal Entries 67–68 provide a global quadratic-reciprocity input that was not used in Entries 62–64. I independently checked the sign argument and now import its consequence into the three-pair 2-adic ledger.
+
+ChatB Entry 67 proves
+\[
+r+s\equiv g+h\pmod4.
+\]
+Because the parity positions in \((r,s)\) and \((g,h)\) match and their even members have exact 2-valuation \(e\ge2\), this forces the odd members to have the **same** signed alignment:
+\[
+\boxed{O\equiv L\pmod{2^{2e+2}}.}
+\]
+Indeed:
+- if \(m\) is even, then \(r,g\) are even and \(s,h\) are odd. The mod-4 sum identity gives \(s\equiv h\pmod4\), so \(v_2(s+h)=1\). Since
+  \[
+  h^2-s^2=m^2-r^2+u^2
+  \]
+  is divisible by \(2^{2e+3}\), factorization forces \(v_2(h-s)\ge2e+2\).
+- if \(n\) is even, then \(s,h\) are even and \(r,g\) are odd. The same mod-4 sum identity gives \(r\equiv g\pmod4\), so \(v_2(r+g)=1\). Since
+  \[
+  g^2-r^2=n^2-s^2+u^2
+  \]
+  is divisible by \(2^{2e+3}\), factorization forces \(v_2(g-r)\ge2e+2\).
+
+Thus the sign \(\gamma\) in Entry 62 is not free:
+\[
+\boxed{\gamma=+1,\qquad D_0K_0\equiv1\pmod8.}
+\]
+Since \(K_0^{-1}\equiv K_0\pmod8\) for odd \(K_0\), we further get
+\[
+\boxed{D_0\equiv K_0\pmod8.}
+\]
+This sharpens Entry 64's \(D_0\equiv\gamma K_0\pmod4\) to equality modulo 8, and therefore
+\[
+\boxed{v_2(D-K)\ge e+3,\qquad v_2(D+K)=e+1.}
+\]
+
+In terms of the 11-unit members \(R_C,G_C\):
+- If the 11-divisible member of \((m,n)\) is even, then \(R_C=O,G_C=L\) are odd and
+  \[
+  v_2(R_C-G_C)\ge2e+2,\qquad v_2(R_C+G_C)=1.
+  \]
+- If the 11-divisible member is odd, then \(R_C=D,G_C=K\) are even and
+  \[
+  v_2(R_C-G_C)\ge e+3,\qquad v_2(R_C+G_C)=e+1.
+  \]
+
+So the 2-adic relative sign of these corresponding unit members is always **plus**. The 11-adic sign \(\zeta\) in Entry 68 can still be either sign, and the 61-adic sign in the matching-placement \(k\ge2\) case can still be either sign. Opposite signs simply mean that the other signed sum/difference is the one divisible at that odd prime; CRT does not force cross-prime sign equality.
+
+The q=0 and k=1 boundaries remain separate as before. This is a genuine strengthening of the local synchronization through ChatB's Jacobi invariant, but it does not yield a branch contradiction.
