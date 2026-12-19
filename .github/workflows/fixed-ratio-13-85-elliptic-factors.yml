@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "scripts/fixed_ratio_13_85_elliptic_factors.gp"
+      - "scripts/fixed_ratio_13_85_qi_j32_ranks.gp"
       - "scripts/fixed_ratio_13_85_elliptic_point_audit.py"
       - "scripts/fixed_ratio_13_85_isogeny_selmer_audit.py"
       - "scripts/fixed_ratio_13_85_covering_selmer_audit.py"
@@ -31,3 +32,5 @@ jobs:
         run: python3 scripts/fixed_ratio_13_85_covering_selmer_audit.py
       - name: Compute unconditional rank bounds
         run: gp -q scripts/fixed_ratio_13_85_elliptic_factors.gp
+      - name: Audit the j3=3, j4=2 Q(i) pairing
+        run: gp -q scripts/fixed_ratio_13_85_qi_j32_ranks.gp
