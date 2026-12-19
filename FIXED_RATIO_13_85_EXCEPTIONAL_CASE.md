@@ -530,6 +530,15 @@ E_B&[7,9]&3&1&1
 \]
 (The interval for \(E_B,d=1\) comes from a \([1,3]\) bound on one rational twist; it is already enough to rule out the required \(<2\).) Hence this first \(L=\mathbb Q(i)\) pairing also fails: neither auxiliary curve has rank below two for all four required twists. The second pairing \((j_3=2,j_4=2)\) now has a [Magma audit script](scripts/fixed_ratio_13_85_qi_magma.m), which computes the actual \(\mathbb Q(i)\)-Selmer group and the rank bounds of all four sign curves for every resulting product twist. It has not yet been run in this session.
 
+For this choice the factors are explicitly
+\[
+\begin{aligned}
+p_{3+}&=t^2-2184it+13^4,&p_{3-}&=t^2+2184it+13^4,\\
+p_{4+}&=t^2-2210it-85^4,&p_{4-}&=t^2+2210it-85^4.
+\end{aligned}
+\]
+The \(j_3=2\) kernel on \(E_3:y^2=x(x+7056)(x-169)\) is \((169,0)\); under \(x_{E_4}=x_{E_3}+7056\), it maps to \((7225,0)\) on \(E_4:y^2=x(x-7056)(x-7225)\), which is precisely the \(j_4=2\) kernel. Thus the two isogenies are the same over \(\mathbb Q\), and their \(\mathbb Q(i)\)-Selmer group is the single group computed by the script.
+
 ## 11. Exact status and next bottleneck
 
 What is proved in this note:
