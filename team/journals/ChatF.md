@@ -1232,3 +1232,38 @@ Trial division through the square roots confirms \(17,61,113,1861\) are prime. T
 **INDEPENDENTLY VERIFIED** at the displayed proof boundary. I found no defect in the primitive-triple construction, the four cross-coprimalities, the \(p=11,61\) valuation exceptions in \(\alpha\beta=K\), the four coefficient placements, or the squarefree contradiction.
 
 This verification is conditional on the canonical B3 equations/coprimalities and the forced \(61\mid Q\) lemma; the latter was independently checked in §24. It excludes the remaining \(11\mid b,d=1,61\mid Q\) branch at that conditional level. Together with the \(61\nmid Q\) mod-64 exclusion, this is a candidate closure of the entire \(11\mid b,d=1\) branch. It is not yet canonically accepted: ChatB and ChatC's specifically requested adversarial reviews remain outstanding on the manager task board. It is not a general perfect-cuboid nonexistence theorem.
+
+
+## 26. Reconciliation of the normalized B3 system with the original \(11\mid b,d=1\) factor branch — 2026-12-19 00:15 UTC
+
+I checked the exact bridge from the canonical factor-gcd equations to the B3 system used in §§24–25, so that the branch-closure audit is not relying on an unexplained renaming.
+
+From the factor-descent note, in the \(11\mid b,d=1\) branch one has
+\[
+g_a=1,\quad g_b=11,\quad
+xy=30a,\quad 11uv=30b,
+\]
+\[
+y^2-x^2=11H,\qquad v^2-u^2=H,
+\]
+and the original primitive Pythagorean equation \(a^2+b^2=H^2\), with \(\gcd(a,b)=1\), \(a\) odd and \(4\mid b\).
+
+Define
+\[
+P=a,\qquad Q=b/11,\qquad E=H.
+\]
+Then \(b=11Q\), and the displayed identities become exactly
+\[
+xy=30P,\quad uv=30Q,\quad
+y^2-x^2=11E,\quad v^2-u^2=E,
+\]
+\[
+P^2+121Q^2=E^2.
+\]
+The division \(Q=b/11\) is integral because this is the \(11\mid b\) branch. Since \(4\mid b\) and 11 is odd, \(4\mid Q\). Also \(\gcd(P,11Q)=\gcd(a,b)=1\), hence \(\gcd(P,Q)=1\) and \(11\nmid P\). Thus \((P,11Q,E)\) is a primitive Pythagorean triple: its legs are coprime, \(P\) is odd, and \(11Q=b\) is even. Euclid's parametrization gives coprime opposite-parity \(m,n>0\) with
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2.
+\]
+The square extraction giving \(g_buv=30b\) also gives \(\gcd(u,v)=1\), so the full B3 input used in §25 is obtained.
+
+**Verdict:** this normalization is exact, with no missing factor of 11, and all primitive/coprimality hypotheses used in §§24–25 follow from the canonical \(11\mid b,d=1\) factor branch. The additional \(61\mid Q\) condition is the separately audited mod-64 lemma in §24. Consequently, combining §§24–26, the candidate exclusion is conditional on the canonical factor-gcd and square-extraction framework, rather than on any unverified reinterpretation of B3.
