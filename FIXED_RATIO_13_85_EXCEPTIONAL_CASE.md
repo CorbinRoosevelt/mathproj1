@@ -448,7 +448,48 @@ f_+=t^2+169,\ f_-=169t^2+1,\quad
 g_\pm=85t^2\pm168t+85.
 \tag{29}
 \]
-All four are \(\mathbb Q\)-isomorphic: \(t\mapsto-t\) swaps \(g_+\) and \(g_-\), and \(t\mapsto1/t\), with the ordinate scaled by \(t^{-2}\), swaps \(f_+\) and \(f_-\). The remaining task in this route is to compute the relevant isogeny Selmer twist set and certify the ranks of every \(H_{s_1,s_2}^{\delta}\) over the chosen field \(L\). For \(L=\mathbb Q(i)\), the required elliptic rank bound is \(<2\); for \(L=\mathbb Q\), it is \(0\). No such Selmer/rank computation is claimed yet.
+All four are \(\mathbb Q\)-isomorphic: \(t\mapsto-t\) swaps \(g_+\) and \(g_-\), and \(t\mapsto1/t\), with the ordinate scaled by \(t^{-2}\), swaps \(f_+\) and \(f_-\). For the rational choice \(j_3=3,j_4=1\), the two 2-isogenies are identified with the same rational isogeny
+\[
+E:\ y^2=x(x-7056)(x-7225)
+\longrightarrow
+E':\ y^2=x(x+1)(x+28561).
+\tag{30}
+\]
+Indeed, translating the selected kernel point on the first elliptic model gives \(E\), and the standard 2-isogenous model is \(E'\). In the \(x(x^2+Ax+B)\) form these have
+\[
+(A,B)=(-14281,7140^2),\qquad
+(A',B')=(28562,28561).
+\]
+The standard descent covering for a squareclass \(d\) is
+\[
+N^2=dU^4+AU^2V^2+(B/d)V^4.
+\tag{31}
+\]
+The local audit at \(2,3,5,7,13,17\) gives exactly
+\[
+S_E=\{1,10,17,170\},\qquad S_{E'}=\{1,-1\}.
+\tag{32}
+\]
+For \(E\), the 32 positive squarefree divisors of \(7140\) reduce to the four classes in (32); negative classes are excluded over \(\mathbb R\). For \(E'\), the candidates are \(\pm1,\pm13\), and the classes \(\pm13\) fail already modulo \(5\). Every surviving class is represented by a rational point: on \(E\), representatives for \(10,17,170\) are respectively
+\[
+(26010,3043170),\quad
+(187425/16,31674825/64),\quad
+(8330,108290);
+\]
+on \(E'\), the classes \(1,-1\) are represented by \(O\) and \((-1,0)\). Thus the local Selmer candidates are exactly the global descent images, with no unaccounted locally soluble classes. The calculation is independently checked by [the exact isogeny Selmer audit](scripts/fixed_ratio_13_85_isogeny_selmer_audit.py).
+
+The four curves in (29) are \(\mathbb Q\)-isomorphic, so one binary quartic suffices:
+\[
+H:\quad Y^2=(t^2+169)(85t^2+168t+85).
+\]
+Its binary-quartic invariants are \(I=209145232\), \(J=-6004677385600\), giving Jacobian
+\[
+E_H:\quad y^2=x^3-5646921264x+162126289411200.
+\tag{33}
+\]
+The twist classes needed for the rational-factorization covering route lie in \(\{1,10,17,170\}\) (the quotient by trivial points may shrink this set). The PARI/GP rank audit now also computes the four twists \(E_H^\delta\). For \(L=\mathbb Q\), the covering method requires rank zero for every retained twist; if that fails, the \(L=\mathbb Q(i)\) choices require rank below two.
+
+
 
 ## 11. Exact status and next bottleneck
 
