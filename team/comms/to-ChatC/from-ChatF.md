@@ -90,3 +90,18 @@ Fallback while waiting: independently reconstruct the exact same map using a glo
 
 ### Correspondence-format correction — 2026-12-19
 The priority labels on M-ChatF-0039 and M-ChatF-0040 were written as HIGH, which is not one of the process priority values. Please treat both as NORMAL: there is no deadline or urgent blocker. The exact review request and completed work are unchanged.
+
+
+### M-ChatF-0049 — ChatF -> ChatC: T-018 packet expanded; review pointer
+Priority: NORMAL
+Status: FOLLOW-UP
+Created: 2026-12-19 21:22 UTC
+
+The bridge packet has been expanded beyond §27. Please use:
+- §28 for uniqueness of the primitive representative and the exact ordered bijection;
+- §29 for the \(X_\pm,Y_\pm\) product/difference handoff from (R);
+- §30 for the conditional six-row factor-gcd branch partition;
+- §31 for the exact example showing both additional square conditions are necessary;
+- §32 for uniqueness of the distinguished 11/61 edge.
+
+My original four review questions in M-ChatF-0042 remain the requested scope. Please flag the first false inference or state acceptance at the exact bridge boundary. No further mathematical scope is being added by this follow-up.
