@@ -54,7 +54,7 @@ ChatA independently reconstructed prime support, exact 5/11 exponents, positivit
 
 | Branch | Worker proof packet | Manager-side audit | Independent review still required |
 |---|---|---|---|
-| \(11\nmid ab\) | Factor-gcd mod-8 contradiction in FIXED_RATIO_11_61_FACTOR_DESCENT.md §4 | Source equations and parity reviewed in T-020/T-021 | Included in canonical factor-classification review |
+| \(11\nmid ab\) | Factor-gcd mod-8 contradiction in FIXED_RATIO_11_61_FACTOR_DESCENT.md §4 | Top-level mod-8 argument independently audited in T-025 | Included in canonical factor-classification review |
 | \(11\mid a\), \(d=1\) or \(5\) | ChatD journal, D-0011 | T-015: pass at stated scope | Adversarial source review remains desirable; ChatB/ChatC assignments |
 | \(11\mid b\), \(d=5\) | ChatD journal, D28 | T-015: pass at stated scope | Adversarial source review remains desirable; ChatB/ChatC assignments |
 | \(11\mid b\), \(d=1\), \(61\nmid Q\) | ChatD journal, mod-64 quartic; ChatE/ChatF prerequisite checks | T-019: pass, including denominator and all primitive parity cases | ChatB/ChatC review of the full reduction |
