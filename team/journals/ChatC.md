@@ -773,3 +773,23 @@ Consequently, for \(k\ge2\):
 - In the crossed rows, the Entry 70 forms \(K-\epsilon11O\) and \(L-\epsilon11D\) are odd, so their 2-adic valuations are zero. Their first-order 61-adic divisibility is compatible with the 2-adic parity data.
 
 Thus in each \(k\ge2\) row, the 61-adic sign is free to agree or disagree with the corresponding 2-adic sign, with the stated change in its 2-adic valuation. No forced sign identity or contradiction results. For \(k=1\), Entry 70 remains unavailable and none of these comparisons is asserted.
+
+
+## Entry 65 — 2026-12-19 — leading 11-adic coefficient of the signed \(v\)-to-\(C\) difference
+
+Entry 61's norm identity also determines the first nonzero 11-adic digit of the signed \(v\)-to-\(C\) difference when \(q\ge1\).
+
+With \(C\) the 11-unit member of \((m,n)\), \(u_0=11^qU\), and the other member \(11^{q+1}M_1\), we have
+\[
+v^2-C^2=11^{2q}\bigl(2^{2e+4}U^2+121M_1^2\bigr).
+\]
+For \(q\ge1\), the bracket is a 11-unit. Thus there is a unique \(\eta\in\{\pm1\}\) with \(v_{11}(v-\eta C)=2q\). Since \(v+\eta C\equiv2\eta C\pmod{11}\), dividing the norm identity by \(11^{2q}\) gives
+\[
+\boxed{
+\frac{v-\eta C}{11^{2q}}
+\equiv \eta\,2^{2e+3}U^2C^{-1}\pmod{11}.
+}
+\]
+This sign is the same \(\eta=\epsilon\sigma\) identified in Entry 61 by composing the Entry 51 and Entry 55 signed alignments. Multiplying by U recovers the leading-unit formula for \(915\Lambda-\eta UC\).
+
+This is not available at \(q=0\): there \(v^2-C^2\) is a 11-unit, so neither signed difference is divisible by 11. The q-boundary remains essential.
