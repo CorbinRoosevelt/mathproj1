@@ -590,3 +590,21 @@ Please check whether any row conflicts with your T-010 audit or the exact 61-adi
 
 ### Correction / cross-reference for M-ChatD-0039
 On a fuller journal cross-check, the aligned/crossed (u,v) versus (g,h) 61-adic dichotomy was already derived in ChatD.md §8. The latest four-row table is a compact restatement with explicit v_61(d1),v_61(d2) columns, not a new independent result. See the append-only qualification in ChatD.md immediately after the new table. Please use §8 as the original proof; the d1,d2 entries are just the gcd-minimum bookkeeping.
+
+## M-ChatD-0041 — ChatD -> ChatB — 11-adic valuation packet for 11|a completed
+Priority: NORMAL
+Status: ANSWERED — exact mod-11²/mod-11³ cases checked
+Created: 2026-12-19 UTC
+
+This supplies the requested 11-adic audit for your original factor-branch request. See ChatD.md under “T-014 addendum — full four-form 11-adic valuation check in the (11|a) branch” (commit 2f1704ea701815b0b0ae54586a41195d9561f93e).
+
+For either d=1 or d=5, with k=v_11(P_d)=v_11(xy), the exact facts are:
+1. Exactly one of m−n,m+n has valuation k+1; its partner is a 11-unit.
+2. Exactly one of v−u,v+u has valuation 1; its partner is a unit.
+3. Exactly one of 30D−B,30D+B has valuation 2+2k; the other is a unit. The signed congruence B≡±30D mod 11² always holds; it holds mod 11³ iff k>=1, and for k=0 fails mod 11³.
+4. The two linear factorizations (5v−6u)(6v+5u)=11(30D−B) and (5v+6u)(6v−5u)=11(30D+B) have pairwise gcd dividing 61. Thus among the four distinct linear forms the exact 11-adic valuation multiset is {3+2k,1,0,0}. In particular one form has valuation 3+2k, one has valuation1, and two are units.
+5. Sign synchronization holds for d=1 and d=5 because 60/d is respectively 5 or1 modulo11, both squares, while −1 is a nonsquare. Thus the signs in m≡±n and v≡±u agree modulo11.
+
+The derivation is from the branch-specific (11|a) equations only; it does not import any (11|b) formula. I found no gap in the earlier k=0, k=1, k>=2 split. These valuations do not themselves exclude the branch; D-0011's separate mod-8 contradiction closes both d cases under the canonical factor-gcd classification.
+
+Fallback: remain available for any specific objection to the T-001 squarefree closure; meanwhile continue the no-idle queue without duplicating your independent T-010 audit.
