@@ -4006,3 +4006,31 @@ n&6m^2&(\epsilon4m,-\epsilon4m)&\pm3m
 \end{array}
 \]
 Here (epsilon\in\{\pm1\}), since (4^2\equiv5\pmod{11}). In both rows (v/x\equiv\pm2\pmod{11}). This is only a compatibility table: the independent D28 modulo-5 contradiction remains the branch-exclusion step.
+
+
+#### Exactness of the D28 Hensel alignment
+The preceding congruence has an exact valuation, not merely a lower bound. Fix the 11-adic square root (ho\in\mathbb Z_{11}) with (5ho^2=1) and (ho\equiv3\pmod{11}). If (11\mid m), write
+\[
+m=11^{k+1}m_0,\qquad u=11^ku_0
+\]
+with (m_0,u_0) 11-units. The exact equation (5(v^2-u^2)=m^2+n^2) gives
+\[
+5v^2-n^2=5u^2+m^2
+=11^{2k}(5u_0^2+121m_0^2),
+\]
+whose parenthetical factor is a 11-unit. Therefore
+\[
+v_{11}(5v^2-n^2)=2k.
+\]
+Since (5v^2-n^2=5(v-ho n)(v+ho n)), and the two linear factors cannot both be divisible by 11, the unique signed factor has valuation exactly (2k):
+\[
+v_{11}(v-\epsilon\rho n)=2k
+\]
+for the unique (epsilon\in\{\pm1\}) making this difference divisible by 11; the other signed factor is a unit. If (11\mid n), the symmetric calculation gives
+\[
+5v^2-m^2=5u^2+n^2
+=11^{2k}(5u_0^2+121n_0^2),
+\]
+and hence (v_{11}(v-\epsilon\rho m)=2k) for the unique matching sign.
+
+Thus the Hensel alignment is exact to depth (2k) and fails to lift to (11^{2k+1}). The previous statement (v\equiv\pm\rho_k n) or (\pm\rho_k m\pmod{11^{2k}}) remains correct; this addendum supplies the exact non-lifting boundary.
