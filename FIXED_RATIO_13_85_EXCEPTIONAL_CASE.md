@@ -372,7 +372,7 @@ Its image is the complete intersection of the three quadrics
 \begin{aligned}
 T^2&=SR,\\
 U^2&=7225R^2-13774RS+7225S^2,\\
-V^2&=169R^2+28582RS+169S^2.
+V^2&=169R^2+28562RS+169S^2.
 \end{aligned}}
 \tag{26}
 \]
