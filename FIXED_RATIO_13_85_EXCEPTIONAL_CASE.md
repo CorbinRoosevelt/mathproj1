@@ -50,12 +50,12 @@ Likewise, for \(h=\gcd(Y_-,Y_+)\),
 \[
 h\mid\gcd(42a,85H)=\gcd(a,85).
 \]
-Therefore
+In fact the divisibilities are equalities. If \(p\in\{5,17\}\) divides \(b\), then \(p\mid X_-X_+\) and \(p\mid X_-+X_+=85H\); hence \(p\) divides both factors and so divides \(g\). Since 85 is squarefree, this and the preceding divisibility give
 \[
-\boxed{g\mid\gcd(b,85),\qquad h\mid\gcd(a,85),\qquad gh\mid85.}
+\boxed{g=\gcd(b,85),\qquad h=\gcd(a,85),\qquad gh=\gcd(ab,85).}
 \tag{5}
 \]
-The last assertion uses \(\gcd(a,b)=1\). Thus \(g,h\) have prime support only in \(\{5,17\}\), and they cannot share either prime.
+In particular \(gh\mid85\), and \(g,h\) cannot share either prime.
 
 This sharpens the preliminary, weaker support claim \(\{3,5,7,17\}\): the factors \(3\) and \(7\) do **not** occur in either gcd. The key point is to use both \(g^2\mid(42b)^2\) and \(g\mid85H\), together with \(\gcd(H,42)=1\).
 
