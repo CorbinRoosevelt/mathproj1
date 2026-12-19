@@ -4,7 +4,7 @@ The opposite-face square-gap leaves the unique candidate denominator 85. The exa
 \[
 3\cdot11\cdot19\cdot23\mid ab
 \]
-are recorded in [the 13/85 reduction](FIXED_RATIO_13_85_EXCEPTIONAL_CASE.md). The second-level parametrization gives a genus-five square-coordinate cover over a positive-rank elliptic curve; see the [genus-one quotient audit](scripts/fixed_ratio_13_85_genus1_quotient_audit.py). The local finite-field check is in [the local sieve](scripts/fixed_ratio_13_85_local_sieve.py). This is a necessary reduction only; **no impossibility proof is claimed**.
+are recorded in [the 13/85 reduction](FIXED_RATIO_13_85_EXCEPTIONAL_CASE.md). The second-level parametrization gives a genus-five square-coordinate cover over a positive-rank elliptic curve; see the [genus-one quotient audit](scripts/fixed_ratio_13_85_genus1_quotient_audit.py). The local finite-field check is in [the local sieve](scripts/fixed_ratio_13_85_local_sieve.py), and the Pythagorean-parameter projective classes are checked by the [projective sieve](scripts/fixed_ratio_13_85_projective_sieve.py) with [CI](.github/workflows/fixed-ratio-13-85-projective-sieve.yml). The factorization, half-angle parameter, and prime-allocation refinement are in the research note. This is a necessary reduction only; **no impossibility proof is claimed**.
 
 ---
 
