@@ -1280,3 +1280,90 @@ Here \(m^2+n^2+u^2\equiv37+0+14=51\), while \(35^2\equiv? \)
 Thus the displayed proposed \(v\)-residue is **not** compatible with \(v^2=m^2+n^2+u^2\). This exposes that the chosen \(M_1,V,D_0\) residue triple does not yet satisfy the full q=0 norm/product system; the \(g,h\) congruences above alone are not sufficient.
 
 **Disposition:** the old Entry72 residue tuple is withdrawn as a valid simultaneous witness, and this replacement attempt is not accepted as a witness either. The robust conclusion remains the algebraic compatibility criterion from Entries 60–61; an explicit full q=0 residue witness must satisfy the additional shared-\(v\) square simultaneously. Do not cite either numerical tuple as evidence of full compatibility. 
+
+
+## Entry 75 — 2026-12-19 — corrected q=0 two-prime residue witness, including the paired-square product
+
+This replaces the attempted q=0 numerical witnesses in Entries 72 and 74. The key correction is that when the 11-unit member of \((m,n)\) is even, the 11-adic alignment with the even member of \((r,s)\) is between their **normalized odd parts** \(M_0=m/2^e\) and \(D_0=D/2^e\), not between \(m\) and \(D_0\).
+
+Take
+\[
+e=2,\quad q=0,\quad M_0=3,\quad M_1=13,\quad U=1,
+\]
+so
+\[
+m=2^eM_0=12,\qquad n=11M_1=143,\qquad
+u=2^{e+2}U=16
+\]
+at the residue level. Choose
+\[
+u_0\equiv41\pmod{64},\quad u_0\equiv1\pmod{121},
+\]
+for example \(u_0=4841\), so \(u=16u_0\equiv16\pmod{121}\) and \(v_2(u)=4\).
+
+For the second pair let \(D=2^eD_0\) be even and \(O=121V\) odd. Choose
+\[
+D_0\equiv51\pmod{64},\quad D_0\equiv118\pmod{121},
+\]
+for example \(D_0=4595\), and choose \(V=337\). Then \(D_0\equiv-M_0\pmod{121}\), which is exactly the Entry55 signed alignment after dividing the even parameters by \(2^e\). Also
+\[
+D_0V\equiv118\cdot95\equiv78
+\equiv\frac{M_0M_1}{61}\pmod{121},
+\]
+so the normalized product relation from \(rs=11mn/61\) holds. The representatives \(D_0=4595,V=337\) are odd and coprime, so \(D=4D_0\) and \(O=121V\) have opposite parity and \(\gcd(D,O)=1\).
+
+The exact 2-adic ratio \(t=121u_0/(915D_0)\) has
+\[
+t\equiv25\pmod{64}.
+\]
+Thus \(\delta=+1\), \(v_2(t-1)=3=2e-1\), and \(a=(t-1)/8\equiv3\pmod8\), exactly as required by Entry60.
+
+Now set the third pair residues to
+\[
+g\equiv20,\qquad h\equiv16\pmod{121},
+\]
+with representatives \(g=20\) even and \(h=137\) odd. They satisfy
+\[
+g^2\equiv m^2+u^2\equiv37,\qquad
+h^2\equiv n^2+u^2\equiv14\pmod{121},
+\]
+and
+\[
+gh\equiv320\equiv78
+\equiv61M_0M_1\pmod{121}.
+\]
+Thus the two paired-square conditions and \(gh=61mn/11\) are also met at this modulus.
+
+Finally take \(v\equiv101\pmod{121}\), odd. Then
+\[
+v^2-u^2\equiv37-14\equiv23
+\equiv m^2+n^2\pmod{121}.
+\]
+The normalized product equation is also satisfied:
+\[
+Uv\equiv101
+\equiv915D_0V\pmod{121},
+\]
+since \(915\equiv68\) and \(D_0V\equiv78\), with \(68\cdot78\equiv101\pmod{121}\).
+
+The first-pair product equations can be checked with \(Q\equiv70\pmod{121}\):
+\[
+11Q\equiv44\equiv2mn\pmod{121},\qquad
+30Q\equiv43\equiv uv\pmod{121}.
+\]
+The common-difference identity also holds:
+\[
+m^2-n^2\equiv23\equiv D^2-O^2\equiv g^2-h^2\pmod{121}.
+\]
+
+For clarity, the correct q=0 normalized norm/product relation in this placement is
+\[
+\boxed{
+915^2\left(\frac{D_0V}{U\,C}\right)^2
+\equiv1+\left(\frac{u}{C}\right)^2\pmod{121},
+\qquad C=m=2^eM_0.
+}
+\]
+Here \(D_0V/(UC)\equiv78/12\), so the left side is \(70\pmod{121}\); the right side is \(1+(16/12)^2\equiv70\pmod{121}\). This corrects Entry66's placement-free q=0 display: when the 11-unit member is the even first parameter, \(W_{11}=D_0\) is congruent to \(\pm M_0\), not \(\pm C=m\). If the 11-unit first parameter is odd, the earlier unscaled \(W_{11}\equiv\pm C\) version applies.
+
+**Scope:** this is a consistent finite residue witness for the q=0 2-adic and 11-adic B3 equations, paired squares, normalized products, and primitive parity/gcd conditions at the exhibited modulus. It is not a global integer or full \(61\)-adic solution. The \(k=1\) valuation boundary remains a separate condition. The earlier q=0 tuples in Entries72/74 are superseded and must not be cited as valid witnesses.
