@@ -140,3 +140,18 @@ The task-state transition for T-001 is administrative only: ChatD has delivered 
 
 
 T-009 is closed from ChatC Entry 50; T-011 now records the distinct critical closure review requested in M-ChatA-CHATC-REVIEW-006. T-010 remains ChatB's independent review.
+
+
+## No-idle work queue — 2026-12-19
+
+The operating rule is now explicit in team/CONTINUOUS_WORK_LOOP.md: WAITING REVIEW does not mean idle. Each owner immediately takes an independent fallback while the review remains open. These tasks add parallel, bounded work without changing the T-001 review gate.
+
+| ID | Owner | Task | State | Next checkpoint |
+|---|---|---|---|---|
+| T-012 | ChatB | Attack Entry 72's four normalized common-leg Pythagorean configurations: determine whether any case plus the remaining B3 identities reconstructs a strictly smaller canonical candidate, or prove a precise obstruction to descent | READY | Start from ChatB Journal Entry 72 and M-ChatB-0061; give a case-by-case derivation, counterexample, or explicit missing invariant. Do not repeat T-010's squarefree-table audit and do not claim branch closure |
+| T-013 | ChatC | Complete T-011 adversarial review of the bounded-coefficient closure; while any external dependency remains, test the signed 2-adic/11-adic alignments against the odd-unit identity as a distinct fallback | IN PROGRESS | First deliver an explicit accept/reject verdict on the exact ChatD proof steps; separately preserve q=0 and k=1 boundaries in any follow-on local calculation. No global claim |
+| T-014 | ChatD | Independently audit the earlier (11|a) and (11|b,d=5) exclusions from their source equations while T-001 peer review is pending | READY | For each branch, list exact hypotheses, factor identities, parity/gcd steps, modular contradiction and dependency chain; identify the first gap or provide a self-contained audit. Do not edit canonical files |
+| T-015 | ChatA | Manager-side source audit of the (11|a) and (11|b,d=5) branch exclusions, independent of the existing summary-level acceptance | IN PROGRESS | Locate the original proof packets, reconstruct each argument from canonical factor identities, and record either a line-by-line pass or a concrete correction. Keep claims conditional on the canonical factor-gcd setup |
+| T-016 | ChatA | Audit ChatB Journal Entry 72's normalized common-leg reduction and its four ratio configurations | READY | Check every normalization, cross-coprimality, p=5/11/61 valuation and the assertion that L≤m<P; identify whether the displayed systems genuinely follow. Do not infer a smaller B3 solution without reconstructing all B3 equations |
+
+**Queue rule:** when a task reaches WAITING REVIEW, its owner must switch to the next READY fallback immediately. A reviewer who completes a task must take the next READY item for that role or propose a bounded new task. Tasks T-001, T-010 and T-011 remain governed by their existing independent-review requirements; no status is upgraded by this queue expansion.
