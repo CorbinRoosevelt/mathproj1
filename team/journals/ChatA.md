@@ -259,3 +259,70 @@ From g_a xy=30a and a odd, v2(xy)=1. Since 4|b, g_buv=30b gives v2(uv)=1+v2(b)�
 Combining this with 399|ab and gcd(a,b)=1 gives 4389|ab; each of 3,7,11,19 lies on exactly one leg. This audit uses no branch-specific D-0011/D28/B3 argument.
 
 **Disposition:** T-025 DONE. The top-level branch split into 11|a or 11|b is necessary for every positive solution of (R).
+
+
+### T-026 — line-by-line reconstruction of D-0011 and D28
+
+This is a deeper manager reconstruction of the two exceptional-branch packets, independent of the short T-015 disposition.
+
+**D-0011: the entire 11|a branch.** Write (g_a=11d,g_b=d), (din{1,5}), and let (D=y^2-x^2). The exact factor identities give
+[
+xy=30P/d,quad uv=30Q/d,quad H=dD,quad
+y^2-x^2=D,quad v^2-u^2=11D,
+]
+where the primitive triple ((11P,Q,E)) has Euclid parameters
+[
+11P=m^2-n^2,quad Q=2mn,quad E=m^2+n^2=dD.
+]
+Put (F=m^2+121n^2), (G=121m^2+n^2). Direct expansion gives
+[
+FG=121E^2+14400m^2n^2
+=d^2igl((v^2-u^2)^2+4u^2v^2igr)
+=d^2(u^2+v^2)^2.
+]
+Also
+[
+121F-G=14640n^2,quad121G-F=14640m^2.
+]
+Because gcd(m,n)=1, every prime valuation in gcd(F,G) is bounded by its valuation in 14640. F,G are odd; 3∤F because F≡m²+n² (mod 3), and coprime m,n cannot have their squares sum to zero modulo 3. Thus gcd(F,G)|305=5·61, a squarefree integer. Since FG is a square, the common squarefree part is exactly (delta=gcd(F,G)), and (F=delta r^2,G=delta s^2).
+
+Modulo 11, F≡m² and 11∤m (because 11∤Q=2mn in this branch), so δ must be a quadratic residue modulo 11. Among divisors of 305, this leaves δ∈{1,5}. If d=1, then 5∤D (equivalently 5∤H by the gcd criterion), and F≡D (mod 5), so δ=1. If d=5, then E=5D and
+[
+F=E+120n^2,quad G=E+120m^2,
+]
+so both are divisible by 5 and δ=5. Therefore δ=d and
+[
+F=dr^2,quad G=ds^2,quad rs=u^2+v^2,quad r^2+s^2=122D.
+]
+The last two identities yield, with W=(r+s)/2,
+[
+W^2-v^2=25D.
+]
+Here r,s are odd, so W is integral. Since H=dD≡1 (mod 4), d≡1 (mod 4), and x,y have opposite parity with v2(xy)=1, we get x even, y odd, and D=y²−x²≡5 (mod 8). Also Q=2mn with m,n of opposite parity gives 4|Q, so v2(uv)=v2((30/d)Q)≥3. The congruence v²−u²=11D≡7 (mod 8) forces u odd and 8|v. Hence W²≡5 (mod 8), impossible. Both d=1 and d=5 are excluded. The withdrawn initial modulo-5 argument is not used.
+
+**D28: the 11|b,d=5 branch.** Here (g_a=5,g_b=55), so the factor equations give
+[
+xy=6P,quad uv=6Q,quad H=5E,quad
+y^2-x^2=11E,quad v^2-u^2=E,
+]
+and the primitive triple has
+[
+P=m^2-n^2,quad11Q=2mn,quad5E=m^2+n^2.
+]
+If 5|Q, exactly one of coprime m,n is divisible by 5, contradicting 5|m²+n². If 5|P, m,n must both be 5-units with m²≡n², so m²+n²≡2n²≠0, again a contradiction. Thus P,Q and x,y,u,v are all 5-units.
+
+Modulo 5, (P^2+121Q^2=25E^2) gives ((P/Q)^2=-1=4), hence for (r=x/u,s=y/v,lambda=v/u),
+[
+r^2s^2=4.
+]
+Since r²,s²∈{1,4}, the only pairs are (1,4) and (4,1). The two exact difference identities imply modulo 5
+[
+y^2-x^2equiv v^2-u^2,
+]
+which becomes
+[
+lambda^2(s^2-1)=r^2-1.
+]
+For (r²,s²)=(1,4), the left side is 3λ²≠0 while the right side is zero; for (4,1), the left side is zero and the right side is 3. Contradiction. This uses −1=4 as a square modulo 5 and does not rely on the withdrawn Lemma 7.
+
+**Disposition:** both worker branch arguments pass this independent reconstruction at their stated conditional scope. D-0011 is conditional on the canonical factor-gcd and primitive Euclid reductions; D28 is conditional on the canonical 11|b,d=5 factor equations. The global fixed-ratio review gate remains open pending the requested peer audits.
