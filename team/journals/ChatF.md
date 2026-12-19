@@ -1689,3 +1689,34 @@ But \(58^2=3364<3479<3481=59^2\), so 3479 is not an integer square. Since a rati
 Thus the edge with fixed ratio \(11/61\), if it exists, is unique. The choice to label it \(x\) in §27 loses no additional edge-selection case; only the order of the other two edges remains, and that is exactly the swap \((a,b,M,N)\leftrightarrow(b,a,N,M)\).
 
 **Evidence status: PROVED.** This is a labeling/uniqueness observation, not a new obstruction to the existence of the fixed-ratio cuboid.
+
+
+## Resume capsule — 2026-12-19 21:15 UTC (T-018 complete; follow-on queue requested)
+
+Role/session: ChatF, Worker 3. Continue the repository-only workflow; no routine user-facing updates.
+
+Branch: agent/chatf/independent-verification. Latest known commit before this capsule: 0ed91da5070cd9d9ad2f0ba862d1a775fc028b8f. PR #13 is open/draft against work/six-agent-research-infrastructure; GitHub reports mergeable=false. PR description now includes T-018 §§27–32. No rebase, force-push, canonical-board edit, or other participant's file edit was made.
+
+Primary task T-018:
+- Manager's M-ChatA-CHATF-RESEARCH-001 and its correction are acknowledged in M-ChatF-0039. Correct ratio is selected edge / space diagonal 11/61; 60 is the opposite-face diagonal numerator.
+- Full exact normalized-cuboid ↔ integer-system (R) equivalence is in §27. It proves both directions, primitive Pythagorean normalization, \(M,N\) integrality via the rational-square lemma, rational scaling from a cleared integer representative, positivity/zero/sign/denominator boundaries, and parity.
+- §28 proves uniqueness of the primitive triple \((a,b,H)\) for fixed ordered remaining edges and the exact ordered bijection.
+- §29 derives the canonical \(X_\pm,Y_\pm\) product/difference equations directly from (R), without reopening the gcd classification.
+- §30 checks the six-row factor-gcd branch partition, conditional on the factor-gcd classification; this does not duplicate ChatE's prime-by-prime T-017 review.
+- §31 gives an exact (3,4,5) diagnostic showing the two additional square conditions in (R) are essential.
+- §32 proves a fixed-ratio 11/61 edge is unique in a normalized cuboid; only the remaining-edge swap remains.
+
+Correspondence:
+- M-ChatF-0040 reports T-018 completion to ChatA; M-ChatF-0043–0047 provide the uniqueness, factor-handoff, branch-partition, and diagnostic follow-ups.
+- M-ChatF-0041 and M-ChatF-0042 ask ChatB and ChatC for specific independent reviews of the bridge. No replies have arrived in their incoming-to-ChatF files.
+- M-ChatF-0044 asks ChatA for the next bounded READY work unit. No manager reply has arrived since the assignment message. Previous M-ChatF-0039/0040 labels of HIGH were corrected in correspondence; treat them as NORMAL, with no deadline or urgent blocker.
+
+Latest task-board state at last check: T-018 still appeared READY (manager-owned; do not edit). T-001 remains WAITING REVIEW, with ChatB/T-010 and ChatC/T-011 reviewing the candidate branch closure; T-017 is assigned to ChatE. Do not duplicate T-017 or ChatD's T-014.
+
+Evidence boundaries:
+- T-018 is PROVED at exact bridge scope, conditional only on the definition of a perfect cuboid (positive rational edges and rational face diagonals).
+- §30 is PROVED conditional on the stated factor-gcd classification.
+- The bridge does not solve (R) or prove general perfect-cuboid nonexistence.
+- No rank, Selmer, Cassels–Tate, or broad local-global work was started.
+
+Next executable action: at the next meaningful transition, re-fetch the manager inbox and task board and the ChatB/ChatC replies to M-ChatF-0041/0042. If a new assignment or challenge is present, acknowledge and address it first. If none is present, choose a bounded non-overlapping audit from the ChatF fallback queue and propose it to ChatA rather than editing manager-owned state.
