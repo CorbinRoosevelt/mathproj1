@@ -255,7 +255,41 @@ This is the Pythagorean-parameter form of (11), since \(a=2mn\) and \(b=(m-n)(m+
 
 The reciprocal symmetry \(t\mapsto1/t\) and sign symmetry \(t\mapsto-t\) of both quartics in (16) are additional automorphisms of the genus-five model. They identify useful quotient maps, but the positive interval \(0<t<1\) is still the part relevant to the cuboid problem.
 
-## 7. Exact status and next bottleneck
+## 7. Two elliptic maps from the genus-five curve give an explicit correspondence on one elliptic curve
+
+The two quartic projections of (14) are themselves elliptic curves:
+\[
+E_f:\ z^2=169t^4+28562t^2+169,\qquad
+E_g:\ w^2=7225t^4-13774t^2+7225.
+\]
+They are \(\mathbb Q\)-isomorphic. Explicitly, the first maps to
+\[
+E:\quad y^2=(x+28562)(x-338)(x+338)
+\tag{20}
+\]
+by
+\[
+X_f=\frac{z+13}{t^2},\qquad
+x_f=26X_f,\qquad
+y_f=26t(X_f^2-169),
+\]
+with inverse \(t=26(x_f+28562)/y_f\). The second maps to the same model by
+\[
+X_g=\frac{w+85}{t^2},\qquad
+x_g=170X_g-14112,\qquad
+y_g=170t(X_g^2-7225),
+\]
+with inverse \(t=170(x_g+338)/y_g\). These identities follow by direct substitution in the quartics; the shift \(x_g=170X_g-14112\) is essential.
+
+Thus a rational point \((t,z,w)\) on (14) determines two rational points
+\(P=(x_P,y_P)\), \(Q=(x_Q,y_Q)\) on the *same* elliptic curve (20), satisfying
+\[
+\boxed{13(x_P+28562)y_Q=85(x_Q+338)y_P.}
+\tag{21}
+\]
+Conversely, a rational pair on (20) satisfying (21), with the inverse parameters equal and lying in the required positive interval, gives a rational point on (14). This reframes the genus-five rational-point problem as an explicit equal-value correspondence on one elliptic curve. It is a concrete target for a Mordell–Weil sieve, but no finite-point classification has yet been proved.
+
+## 8. Exact status and next bottleneck
 
 What is proved in this note:
 - the exceptional denominator is \(85\);
@@ -265,6 +299,7 @@ What is proved in this note:
 - the local necessary condition (11);
 - the second Pythagorean relation (12);
 - the explicit genus-five curve (14), whose quotient by \(t\mapsto-t\) is the positive-rank genus-one curve defined by (13);
-- the factorization (16), the exact Pythagorean parameter (17), and the projective local restrictions (18)–(19).
+- the factorization (16), the exact Pythagorean parameter (17), and the projective local restrictions (18)–(19);
+- the two maps to the common elliptic curve (20) and the equal-value correspondence (21).
 
-What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to exploit the extra reciprocal/sign automorphisms of (14), or to classify its rational points by a Chabauty/Mordell–Weil sieve; the four prime allocations in (19) can then be imposed on the surviving points. No nonexistence conclusion is claimed.
+What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to determine the Mordell–Weil group of (20) and use (21) in an effective Mordell–Weil sieve; the four prime allocations in (19) can then be imposed on the surviving points. No nonexistence conclusion is claimed.
