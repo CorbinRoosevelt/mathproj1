@@ -21,6 +21,48 @@ Thus the two local Selmer sets are exactly {1,10,17,170}.
 PRIMES = (2, 3, 5, 7, 13, 17)
 
 
+def prime_divisors(n):
+    """Distinct prime divisors of a nonzero integer, by exact trial division."""
+    n = abs(n)
+    if n == 0:
+        raise ValueError("zero has no finite prime support")
+    out = set()
+    p = 2
+    while p*p <= n:
+        if n % p == 0:
+            out.add(p)
+            while n % p == 0:
+                n //= p
+        p = 3 if p == 2 else p + 2
+    if n > 1:
+        out.add(n)
+    return out
+
+
+def quadratic_discriminant(b, c):
+    """Discriminant of the monic quadratic t^2 + b*t + c."""
+    return b*b - 4*c
+
+
+def quadratic_resultant(b, c, d, e):
+    """Resultant of t^2+b*t+c and t^2+d*t+e (Sylvester determinant)."""
+    return b*b*e - b*c*d - b*d*e + c*c + c*d*d - 2*c*e + e*e
+
+
+def exact_bad_primes():
+    """Derive the bad-prime support from the two quadratic factor pairs."""
+    pairs = (
+        ((0, 169), (0, 13**6)),
+        ((14280, 85**4), (-14280, 85**4)),
+    )
+    bad = set()
+    for (b, c), (d, e) in pairs:
+        bad |= prime_divisors(quadratic_discriminant(b, c))
+        bad |= prime_divisors(quadratic_discriminant(d, e))
+        bad |= prime_divisors(quadratic_resultant(b, c, d, e))
+    return bad
+
+
 def square_residues(modulus):
     return {x * x % modulus for x in range(modulus)}
 
@@ -133,6 +175,9 @@ def survivors(kind):
 
 
 def main():
+    derived_bad_primes = exact_bad_primes()
+    assert derived_bad_primes == set(PRIMES), derived_bad_primes
+    print("PASS: exact discriminant/resultant support =", sorted(derived_bad_primes))
     assert 169 + 13**6 == 4_826_978
     assert 2*85**4 - 14280**2 == -99_517_150
 
