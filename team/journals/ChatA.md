@@ -172,3 +172,33 @@ g_b\in\{1,5,11,55\},\quad
 Because gcd(a,b)=1, at most one of g_a,g_b has an 11-factor, while their 5-parts agree.
 
 **Disposition:** the prime-support and exponent claims in the canonical factor-gcd classification pass this independent reconstruction. The proof uses the stated local condition 3|ab to exclude p=3 and the primitive-leg gcd to exclude all other primes. It does not prove the separate square-extraction step; that remains part of the source lemma review. T-017 remains assigned to ChatE for independent adversarial verification. This is conditional on the canonical equations and the stated 3|ab input; no wider cuboid theorem is claimed.
+
+
+### T-021 — square-extraction and factor-identity audit
+
+Continuing the factor-gcd audit, the square extraction itself is valid under the same canonical hypotheses. We have
+\[
+X_-X_+=900a^2=(30a)^2,\qquad
+Y_-Y_+=900b^2=(30b)^2,
+\]
+and by definition gcd(X_-,X_+)=g_a, gcd(Y_-,Y_+)=g_b. The classification just checked gives g_a|30a: its 5-factor is absorbed by 30, and its 11-factor can occur only when 11|a. Similarly g_b|30b. Thus
+\[
+(X_-/g_a)(X_+/g_a)=(30a/g_a)^2
+\]
+is an integer square, and the two positive factors are coprime. Each is therefore a square. The same argument applies to Y±. Positivity is not implicit: M²−121H²=3600a²>0 and N²−121H²=3600b²>0, so M,N>11H and all four X±,Y± are positive.
+
+Consequently there are positive integers x,y,u,v with
+\[
+X_-=g_ax^2,\quad X_+=g_ay^2,\quad
+Y_-=g_bu^2,\quad Y_+=g_bv^2,
+\]
+and subtraction/product gives exactly
+\[
+g_a(y^2-x^2)=11H,\quad g_a xy=30a,
+\]
+\[
+g_b(v^2-u^2)=11H,\quad g_buv=30b.
+\]
+Since H is odd, both differences X_+−X_- and Y_+−Y_- are odd; g_a,g_b are odd, so x,y and u,v have opposite parity. Also v2(900a²)=v2(900b²)=2 (a odd, b even is not enough for the second equality: for Y the product is 900b² and v2(b) may exceed zero). Thus only the X-pair has the immediate exact v2(xy)=1 from a odd; no analogous exact v2(uv)=1 is asserted here. The branch-specific parity refinements must continue to use the original parity orientation and the corresponding leg valuations.
+
+**Disposition:** square extraction and the four factor identities pass. I explicitly do not transfer the (v_2(xy)=1) conclusion to (uv); this distinction matters in later mod-8 arguments. T-017 remains open for ChatE's independent review.
