@@ -354,7 +354,33 @@ Since \(E_f\cong E_g\), the Mordell–Weil rank is
 \]
 The extra model \(E_0:y^2=x(x-169)(x+7225)\) in the PARI script is a cross-check: it is 2-isogenous to \(J(D_\sigma)\), via the degree-two quotient from the intersection-of-quadrics model.
 
-## 9. Exact status and next bottleneck
+## 9. Explicit canonical model in \(\mathbb P^4\)
+
+The five holomorphic differentials on \(C\) can be taken as
+\[
+\frac{dt}{z},\quad \frac{dt}{w},\quad
+\frac{dt}{zw},\quad \frac{t\,dt}{zw},\quad
+\frac{t^2dt}{zw}.
+\]
+They are the pullbacks of the differentials on the two elliptic quotients and the genus-three quotient \(D\), and are linearly independent by their sign characters. Multiplying the corresponding projective coordinates by \(zw/dt\), the canonical map is
+\[
+(t,z,w)\longmapsto [U:V:S:T:R]=[w:z:1:t:t^2].
+\]
+Its image is the complete intersection of the three quadrics
+\[
+\boxed{
+\begin{aligned}
+T^2&=SR,\\
+U^2&=7225R^2-13774RS+7225S^2,\\
+V^2&=169R^2+28582RS+169S^2.
+\end{aligned}}
+\tag{26}
+\]
+The affine chart \(S=1\) recovers \(t=T\), \(w=U\), and \(z=V\); the four points at \(t=\infty\) are separated by the signs \(U=\pm85R\), \(V=\pm13R\). At a simple zero of \(z\) or \(w\), that coordinate supplies the local parameter, so the canonical map is an embedding. The complete intersection has degree \(8=2g-2\) and genus \(5\), confirming that (26) is the canonical model of \(C\).
+
+This gives a direct projective input for a general-curve Chabauty computation, once the rank of \(J(C)\) from (25) is certified below five. No Chabauty rational-point computation has yet been run.
+
+## 10. Exact status and next bottleneck
 
 What is proved in this note:
 - the exceptional denominator is \(85\);
@@ -366,6 +392,7 @@ What is proved in this note:
 - the explicit genus-five curve (14), whose quotient by \(t\mapsto-t\) is the positive-rank genus-one curve defined by (13);
 - the factorization (16), the exact Pythagorean parameter (17), and the projective local restrictions (18)–(19);
 - the two maps to the common elliptic curve (20) and the equal-value correspondence (21);
-- the complete elliptic isogeny decomposition (22)–(24) of the genus-five Jacobian.
+- the complete elliptic isogeny decomposition (22)–(24) of the genus-five Jacobian;
+- the canonical complete-intersection model (26) in \(\mathbb P^4\).
 
-What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to determine the ranks and generators of the five elliptic factors in (24). If their total rank is below five, Chabauty on (C) becomes available; otherwise the equal-value correspondence (21) is a route to a Mordell–Weil sieve. The four prime allocations in (19) can then be imposed on the surviving points. No nonexistence conclusion is claimed.
+What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to determine the ranks and generators of the five elliptic factors in (24), then apply general-curve Chabauty to the canonical model (26) if the total rank is below five. Otherwise the equal-value correspondence (21) is a route to a Mordell–Weil sieve. The four prime allocations in (19) can then be imposed on the surviving points. No nonexistence conclusion is claimed.
