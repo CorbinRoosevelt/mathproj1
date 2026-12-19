@@ -329,3 +329,16 @@ t=4:\ t+2=6\text{ nonsquare}.
 Thus the only residue possibilities are \(7\mid R\) or \(7\mid L\); the simultaneous equations do not, by themselves, rule out \(7\mid L\).
 
 **Correction to the proposed inference:** the modulo-7 screen is not strong enough to force the 7-factor into \(R\). It only rules out the case \(7\nmid LR\). In the branch support situation exactly one of L,R is divisible by 7, so both allocations remain locally possible. No ratio case is eliminated by this test. This is recorded as a negative local check, not a new restriction.
+
+
+## Entry 57 — 2026-12-18 — clean correction of the modulo-7 common-leg check
+
+Entry 56's conclusion is that the mod-7 test gives **no new restriction**; its first discussion of the \(7\mid L\) case contains an awkward self-correction that should be read as follows.
+
+If \(7\mid L\), then \(7\nmid R\) and
+\[
+A^2\equiv2R^2,\qquad B^2\equiv4R^2\pmod7.
+\]
+Both residues are squares because \(2\equiv3^2\) and \(4\equiv2^2\pmod7\). Thus this allocation is locally compatible. If \(7\mid R\), then \(A^2\equiv B^2\equiv L^2\pmod7\), also compatible. If neither is divisible by 7, writing \(t=(L/R)^2\in\{1,2,4\}\) shows that at least one of \(t+2,t+4\) is a nonsquare, so that case is excluded.
+
+Because \(\gcd(L,R)=1\), the simultaneous support fact that exactly one of \(M,N\) carries 7 already puts us in one of the two compatible cases. Neither \(7\mid L\) nor \(7\mid R\) is eliminated, so no one of ChatB's four ratio cases is removed. Entry 56's final disposition stands: this was a negative local check, not a new theorem.
