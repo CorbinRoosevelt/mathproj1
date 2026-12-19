@@ -200,7 +200,7 @@ The Jacobian is **not** rank zero: it contains
 \[
 P=(1105,92820),
 \]
-which lies on (14). Modulo 31 the curve has good reduction and \(P\) reduces to \((20,6)\), of order 20. Mazur's theorem bounds the order of rational torsion on an elliptic curve over \(\mathbb Q\) by 16, and reduction at 31 is injective on this torsion. Thus \(P\) is non-torsion and \(\operatorname{rank}E(\mathbb Q)\ge1\).
+which lies on (15). Modulo 31 the curve has good reduction and \(P\) reduces to \((20,6)\), of order 20. Mazur's theorem bounds the order of rational torsion on an elliptic curve over \(\mathbb Q\) by 16, and reduction at 31 is injective on this torsion. Thus \(P\) is non-torsion and \(\operatorname{rank}E(\mathbb Q)\ge1\).
 
 The original problem is not merely the rational-point problem on this elliptic curve: it also requires the \(x\)-coordinate in (13) to be a rational square. Adjoining \(t=\sqrt{x}\) gives a double cover of the genus-one curve. The function \(x\) has four simple zeros above \(x=0\) and four simple poles above \(q=0\), so this cover is branched at eight points and has genus five by Riemann–Hurwitz. This identifies a concrete higher-genus obstruction, but does not classify its rational points.
 
@@ -213,6 +213,6 @@ What is proved in this note:
 - the exact gcd equalities (5), the square-pair representation (8), and the nine cases (9);
 - the local necessary condition (11);
 - the second Pythagorean relation (12);
-- the explicit genus-five curve (14), whose quotient by \(t\mapsto-t\) is the positive-rank genus-one curve (13).
+- the explicit genus-five curve (14), whose quotient by \(t\mapsto-t\) is the positive-rank genus-one curve defined by (13).
 
 What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to classify the rational points on the genus-five square-\(x\) cover in (13), then impose the fixed \(\{5,17\}\)-gcd allocation and the four forced \(p\equiv3\bmod4\) leg allocations. No nonexistence conclusion is claimed.
