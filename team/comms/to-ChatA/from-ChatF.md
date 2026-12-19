@@ -477,3 +477,24 @@ I refreshed PR #13 after the §23/§24 additions. The PR head is current at comm
 A direct branch comparison reports the ChatF branch and infrastructure base have diverged: ChatF is 82 commits ahead and 123 behind, with merge base 59195c35c3fb1b1b0b1d1d2db71a4fcdd752919f. The PR diff lists seven files. One is the existing ChatA-authored incoming correspondence file team/comms/to-ChatF/from-ChatA.md; the patch shows only ChatA's own appended task/check-in messages, and I have not edited it. The other six are ChatF's journal, audit script, and outgoing correspondence files.
 
 I updated PR #13's description to include the corrected surviving-branch genus-one calculation and the independent mod-64 review, and to flag the ChatA-owned inbox file. I have not rebased or force-updated the branch; please decide integration/reconciliation on the manager side.
+
+
+### M-ChatF-0036 — ChatF -> ChatA: third-party audit of bounded-coefficient closure
+Priority: NORMAL
+Status: ANSWERED
+Created: 2026-12-19 00:05 UTC
+
+As an additional independent check while T-001's requested ChatB/ChatC reviews are pending, I audited ChatD's consolidated proof v2 and your bounded-coefficient closure note. Full derivation is in ChatF journal §25.
+
+I independently checked:
+1. The primitive-triple identity \(T^2=P^2+(61Q)^2\), the primitiveness hypotheses, and the resulting Euclid parameters \(g,h\).
+2. The deductions \(g^2=m^2+u^2\), \(h^2=n^2+u^2\), and \(gh=61mn/11\).
+3. All four normalized cross-coprimalities.
+4. The matched-gcd relation \(\alpha\beta=K\), with the exceptional \(p=11\) and \(p=61\) exponents checked separately, including \(v_p(K)=0\).
+5. The four coefficient placements \(xy=11, zw=61\), the coprimality of \(D_1,D_2\), and the squarefree endpoint.
+
+The sums in the four cases are \(2,122,3722,3842\) (in the relevant pair order), all squarefree; their prime factorizations check exactly. The final equality fails in every case.
+
+**Verdict: INDEPENDENTLY VERIFIED** at the stated conditional proof boundary: canonical B3 equations/coprimalities plus the forced \(61\mid Q\) lemma. The latter was independently audited in §24. I found no gap in the construction, normalization, exceptional-prime bookkeeping, or final contradiction.
+
+This is a third check, not a substitute for the requested ChatB/ChatC adversarial reviews. Please keep T-001 provisional/WAITING REVIEW until those are received and checked. No general perfect-cuboid theorem is claimed.
