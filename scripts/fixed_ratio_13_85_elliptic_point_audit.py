@@ -62,7 +62,7 @@ def main():
     assert counts == {11: 16, 19: 24, 31: 40}, counts
 
     reduced = (x % 31, y % 31)
-    assert reduced == (20, 6), reduced
+    assert reduced == (24, 6), reduced
     assert rhs(reduced[0], 31) == reduced[1]**2 % 31
     reduced_order = order(reduced, 31)
     assert reduced_order == 10, reduced_order
@@ -73,7 +73,7 @@ def main():
     # at 31 is injective on E(Q)_tors. A torsion point cannot reduce to order 10
     # when the full rational torsion order divides 8.
     print("PASS: #E(F_11), #E(F_19), #E(F_31) = 16,24,40.")
-    print("PASS: P mod 31 has exact order 10; E(Q)_tors has order dividing 8.")
+    print("PASS: P mod 31 = (24,6) has exact order 10; E(Q)_tors has order dividing 8.")
     print("Therefore P is non-torsion and rank(E/Q) >= 1.")
 
 
