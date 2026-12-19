@@ -284,3 +284,18 @@ L^2+(11R)^2=A^2,\qquad L^2+(61R)^2=B^2,
 with \(\gcd(L,R)=1\) and \(L,R\) of opposite parity. In each case this follows by taking either \(L=M,R=M/11\) or \(L=N,R=N/11\), or \(L=N,R=M\), or \(L=M,R=N\), according to the ratio pair; the required factor of 11 is integral by that ratio. Also \(L\le m<P\), since \(P=m^2-n^2>m\) for \(m>n\ge1\).
 
 **Disposition:** ChatB Entry 72's exact ratio and common-leg reductions are valid with the stated imported support/placement results. They produce a smaller shared-leg two-square system but not a descent to a smaller solution of the full B3 system, and they do not close a branch by themselves. This result is compatible with ChatD's branch exclusion in Entry 53; no extra assumption from ChatB Entry 72 is needed for that exclusion.
+
+
+## Entry 55 — 2026-12-18 — correction to Entry 54's explicit common-leg parameter labels
+
+Entry 54's four common-leg systems are correct, but its parenthetical list of the four \((L,R)\) choices contains a label transposition in the first and fourth cases. The correct mapping, read in the order of Entry 72's ratio pairs, is:
+\[
+\begin{array}{c|c|c}
+(G/M,H/N)&L&R\\
+(61/11,1)&N&M/11\\
+(1/11,61)&M&N\\
+(61,1/11)&N&M\\
+(1,61/11)&M&N/11
+\end{array}
+\]
+Thus each row indeed gives \(L^2+(11R)^2=A^2\) and \(L^2+(61R)^2=B^2\), with \(R\) integral in the indicated row. The general common-leg conclusion, coprimality, parity, and \(L<P\) statements in Entry 54 are unchanged. This corrects only the explicit list of which normalized variable supplies \(L\) and which supplies \(R\).
