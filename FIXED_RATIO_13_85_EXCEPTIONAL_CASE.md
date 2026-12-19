@@ -289,6 +289,18 @@ Thus a rational point \((t,z,w)\) on (14) determines two rational points
 \]
 Conversely, a rational pair on (20) satisfying (21), with the inverse parameters equal and lying in the required positive interval, gives a rational point on (14). This reframes the genus-five rational-point problem as an explicit equal-value correspondence on one elliptic curve. It is a concrete target for a Mordell–Weil sieve, but no finite-point classification has yet been proved.
 
+The common elliptic curve (20) has positive rank. For example, the point
+\[
+P=(75478,24345360)
+\]
+comes from \(t=1/9\), \(z=1850/81\) on \(E_f\). Its reductions have
+\[
+\#E(\mathbb F_{11})=16,\quad
+\#E(\mathbb F_{19})=24,\quad
+\#E(\mathbb F_{31})=40,
+\]
+while \(P\bmod31=(24,6)\) has exact order 10. The gcd of the three group orders is 8; by Mazur's theorem the rational torsion has no 31-primary part, so reduction at 31 is injective on rational torsion. Thus \(P\) is non-torsion and \(\operatorname{rank}E(\mathbb Q)\ge1\). The finite-field arithmetic is checked by [the point audit](scripts/fixed_ratio_13_85_elliptic_point_audit.py).
+
 ## 8. A full elliptic decomposition of the genus-five Jacobian
 
 Let
