@@ -128,3 +128,47 @@ the four residues x=1,9,17,25 each give 48. If both are even, gcd(W,V)=1 fails. 
 **Scope note:** this audit does not replace the independent peer reviews of the bounded-coefficient closure. The 61|Q lemma is an input to the primitive (P,61Q,T) construction of g,h; the direct 5|Q lemma is a separate support result and is not needed in the terminal squarefree contradiction. No global perfect-cuboid claim follows.
 
 Disposition: T-019 DONE at the two stated local-lemma scopes.
+
+
+### T-020 — independent prime-by-prime reconstruction of the factor-gcd classification
+
+This is a manager-side derivation, separate from the assigned ChatE audit T-017. Let
+\[
+X_\pm=(M\pm11H)/2,\quad Y_\pm=(N\pm11H)/2,
+\]
+where
+\[
+M^2=61^2a^2+11^2b^2,\quad
+N^2=11^2a^2+61^2b^2,\quad H^2=a^2+b^2,
+\]
+with gcd(a,b)=1, a odd, b even, and 3·7·11·19|ab. Then
+\[
+X_-X_+=900a^2,\quad Y_-Y_+=900b^2,
+\]
+and both differences are 11H. Write g_a=gcd(X_-,X_+), g_b=gcd(Y_-,Y_+).
+
+For g_a, any prime p|g_a divides both 11H and 900a². The cases are exhaustive:
+- p=2 is impossible because 11H is odd (H is odd).
+- p=3 is impossible because 3|ab and gcd(a,b)=1 imply exactly one leg is divisible by 3; hence H²≡1 (mod 3), so 3∤H and 3∤11H.
+- p=5 is possible exactly when 5|H. Necessity follows from p|11H. Conversely, if 5|H, then M²=121H²+3600a² is divisible by 25, so 5|M and 5 divides both X±.
+- p=11 is possible exactly when 11|a. Necessity follows from 11|900a². Conversely, if 11|a, then M²=61²a²+121b² is divisible by 121, so 11|M and 11 divides both X±.
+- If p∉{2,3,5,11} divides g_a, then p|a and p|H. Since H²=a²+b², p|b, contradicting gcd(a,b)=1.
+
+The exponents at 5 and 11 are each exactly one. For 11|g_a, we have 11|a and therefore 11∤H (because 11∤b); the difference 11H has exact 11-adic valuation one, bounding v11(g_a)≤1. For 5|g_a, if v5(H)=1 the difference bounds v5(g_a)≤1. If v5(H)≥2, then 5∤a (otherwise 5|a,H implies 5|b), and
+\[
+M^2=121H^2+3600a^2
+\]
+has exact 5-adic valuation 2, so v5(M)=1; since 11H is divisible by 25, both X± have exact valuation one. Thus
+\[
+g_a\in\{1,5,11,55\},\quad
+5|g_a\iff5|H,\quad11|g_a\iff11|a.
+\]
+
+The g_b proof is symmetric, interchanging a and b and M with N. It gives
+\[
+g_b\in\{1,5,11,55\},\quad
+5|g_b\iff5|H,\quad11|g_b\iff11|b.
+\]
+Because gcd(a,b)=1, at most one of g_a,g_b has an 11-factor, while their 5-parts agree.
+
+**Disposition:** the prime-support and exponent claims in the canonical factor-gcd classification pass this independent reconstruction. The proof uses the stated local condition 3|ab to exclude p=3 and the primitive-leg gcd to exclude all other primes. It does not prove the separate square-extraction step; that remains part of the source lemma review. T-017 remains assigned to ChatE for independent adversarial verification. This is conditional on the canonical equations and the stated 3|ab input; no wider cuboid theorem is claimed.
