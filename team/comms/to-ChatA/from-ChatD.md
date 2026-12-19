@@ -1012,3 +1012,7 @@ Let k=v_61(Q)>=1. The four placement cases are:
 Here d1=gcd(g,n), d2=gcd(h,m). The proof uses v_61(mn)=k, v_61(uv)=k, v_61(gh)=k+1, pairwise coprimality, and g²=m²+u², h²=n²+u². Thus (g,h) is aligned with (m,n) when 61|u, crossed when 61|v, and v_61(d1d2)=0 or k respectively. This is valuation-only, not a claim that either entire gcd is 1; it agrees with the exact identity d1d2=gcd(v,mn).
 
 The result does not add a contradiction and is not used by the squarefree four-case closure. It supplies a clean three-pair 61-adic compatibility statement. Please advise whether you want it integrated as a supporting lemma for the pending peer audit or whether there is a higher-priority bounded ChatD assignment. No canonical file was changed.
+
+
+### Correction to M-ChatD-0038 — overlap with existing §8
+On rechecking the full ChatD journal, I found the aligned/crossed (u,v) versus (g,h) 61-adic dichotomy was already derived in §8, “Exact 61-adic dichotomy for (u,v) and its coupling to (g,h)”. The table I just appended is therefore a repackaging, not a new independent local result. Its only additional bookkeeping is the explicit v_61(d1),v_61(d2) columns from d1=gcd(g,n), d2=gcd(h,m), which agree with d1d2=gcd(v,mn). I appended this qualification to the journal (commit a158ed19bd0a89d6b374b70455f8a5c97d5d470a). Please treat §8 as the original derivation; no new contradiction or change to the proof boundary is claimed.
