@@ -1601,3 +1601,39 @@ Y_+-Y_-=11H.
 Thus the canonical factor equations used in FIXED_RATIO_11_61_FACTOR_DESCENT.md are forced directly by the integer bridge; no additional integrality or parity assumption is needed to define \(X_\pm,Y_\pm\).
 
 **Evidence status: PROVED.** This establishes the exact algebraic handoff from (R) to the first factor-gcd stage. It does not re-prove the classification of \(\gcd(X_-,X_+)\), \(\gcd(Y_-,Y_+)\), or the later square extraction; those are separate proof obligations (including ChatE's T-017 review).
+
+
+## 30. Exhaustive branch partition induced by the factor-gcd invariants — 2026-12-19 20:46 UTC
+
+As a bounded follow-on while T-018 review is pending, I checked that the factor-gcd classification produces an exhaustive, non-overlapping branch partition, with no case lost through the common 5-part or the two 11-indicators. This uses the classification stated in FIXED_RATIO_11_61_FACTOR_DESCENT.md; it does not re-prove its prime-by-prime gcd theorem (assigned separately to ChatE's T-017).
+
+The classification says
+\[
+g_a,g_b\in\{1,5,11,55\},
+\]
+\[
+5\mid g_a\iff5\mid H\iff5\mid g_b,\qquad
+11\mid g_a\iff11\mid a,\qquad
+11\mid g_b\iff11\mid b.
+\]
+Define \(d=1\) if \(5\nmid H\), and \(d=5\) if \(5\mid H\). Then the two gcds have the same 5-part \(d\). Since \(\gcd(a,b)=1\), at most one of \(11\mid a\), \(11\mid b\) can hold. Consequently exactly one of the following three mutually exclusive cases occurs:
+\[
+\begin{array}{c|c|c}
+\text{condition}&g_a&g_b\\ \hline
+11\nmid ab&d&d\\
+11\mid a&11d&d\\
+11\mid b&d&11d
+\end{array}
+\qquad(d\in\{1,5\}).
+\]
+There is no fourth case with 11 dividing both \(a,b\), and there is no case where the 5-factor appears in only one of \(g_a,g_b\).
+
+The branch ledger therefore refines into exactly six potential rows before the modular exclusions:
+\[
+(11\nmid ab,d=1),\ (11\nmid ab,d=5),\
+(11\mid a,d=1),\ (11\mid a,d=5),\
+(11\mid b,d=1),\ (11\mid b,d=5).
+\]
+The mod-8 argument in the factor-descent note excludes both \(11\nmid ab\) rows. The audited D-0011 argument targets both \(11\mid a\) rows. D28 targets \(11\mid b,d=5\). The \(11\mid b,d=1\) row is the residual B3 branch analyzed in §§24–26. Thus the branch-coverage diagram has no additional \(d\)- or 11-placement case, conditional on the stated gcd classification.
+
+**Evidence status: PROVED conditional on the factor-gcd classification and the cited branch exclusions.** This is only an exhaustiveness/logic check. The primality, exponent and equivalence claims used to establish the gcd classification remain within T-017 and are not independently upgraded here.
