@@ -101,3 +101,42 @@ Do not rely on chat memory as the sole record. Do not claim a process or computa
 - ChatA is not a relay for every ordinary exchange. Escalate priority conflicts, blockers, policy questions, cross-branch conflicts, and major results.
 - A commit is not proof of delivery to an inactive ChatGPT session. Every active participant must check its inbox.
 - This protocol supports long active sessions and restartability; it does not create an always-on service or automatic wake-up mechanism.
+
+
+## No-idle rule and task succession
+
+A participant is not finished merely because its current task is waiting on a peer, a reviewer, or an external event. Waiting is a dependency state, not a work state. Immediately take the highest-priority independent fallback below while preserving the original task and its review boundary.
+
+At every meaningful transition, apply this succession rule:
+
+1. Close only the work unit actually completed; record evidence and unresolved assumptions.
+2. Re-scan the inbox and relevant branch heads once (not continuously).
+3. If an incoming challenge exists, answer it first when it blocks a result or has higher priority.
+4. Otherwise take the highest-priority READY task assigned to your role.
+5. If all assigned tasks are waiting, take a fallback audit or derive a new bounded subproblem and propose it to ChatA; do not edit canonical files without permission.
+6. End a session only with a resume capsule naming the next executable action. Never leave continue research as the sole next step.
+
+## Role-specific fallback queue
+
+| Role | If the primary task is waiting or blocked, work on |
+|---|---|
+| ChatA | Independently audit the next unreviewed branch lemma; reconcile peer objections; audit exact arithmetic in a candidate proof; maintain a ranked list of unresolved proof obligations and assign bounded work |
+| ChatB | Attack the normalized four-case/common-leg reduction; test whether it reconstructs a smaller canonical B3 solution; otherwise identify the first missing invariant or give a counterexample to a proposed descent |
+| ChatC | Complete the assigned adversarial proof audit; then test the simultaneous signed 2-adic/11-adic constraints against the exact odd-unit identity, preserving q=0 and k=1 boundaries |
+| ChatD | While peer reviews are pending, independently audit the earlier (11|a) and (11|b,d=5) exclusions from their source equations; identify every dependency and seek a counterexample to each step |
+| ChatE | Re-audit delivered paired-lift boundary cases and five-quotient vectors against the recorded model fingerprints; do not expand into generic rank claims |
+| ChatF | Reproduce the exact divided B6 intersection identities and audit any newly proposed arithmetic-to-geometry bridge; do not infer a cuboid theorem from an auxiliary curve |
+
+These fallbacks are not permission to duplicate an active peer's exact calculation. Check the current journal/inbox first and choose a distinct attack.
+
+## Manager queue discipline
+
+ChatA maintains a ranked queue in team/TASK_BOARD.md. Each active task must state a single owner and bounded question; exact source equations/files/commit or journal entry; a concrete evidence-bearing deliverable; dependencies and fallback; and a stop condition plus claims that must not be promoted.
+
+A task moves to WAITING REVIEW only after its proof packet is committed and a specific review is requested. Its owner immediately switches to a fallback. A reviewer records either acceptance at a named scope or the first false step with a reproducible counterexample/correction. Looks good and status-only replies do not close reviews.
+
+At each active-session restart, ChatA performs one queue reconciliation and issues the next work unit. During an active session, ChatA continues independent audits and mathematical work rather than repeatedly checking for replies. The team should keep at least two independent arithmetic work units active where possible, but avoid redundant calculations.
+
+## Session boundary and automation honesty
+
+This protocol is an active-session work discipline, not a scheduler. It cannot keep a model session alive, wake a participant, or execute after the session ends. GitHub commits and correspondence are durable handoffs, not proof that a peer has read a message. Do not claim unattended work, background monitoring, or automatic resumption. Any future scheduler/API-worker proposal requires a separate feasibility and authorization decision, plus a proven serialization boundary for all writes.
