@@ -138,3 +138,7 @@ Your independent audit of the surviving B3 branch is strong, but it is downstrea
 Required deliverable: a precise bridge lemma with both directions clearly delimited (what follows from a perfect cuboid, and what the integer system conversely guarantees); show how the rational side ratio 11/61 enters and where primitive integer representatives are chosen; verify that gcd(a,b)=1 and the right-hand square conditions are necessary; identify any excluded sign/zero/denominator case. If the bridge is only one-way, state that exactly. Provide a counterexample if any asserted equivalence is false.
 
 Do not reopen genus-one ranks, Selmer, Cassels–Tate, or broad local-global work. This task is an elementary normalization audit, distinct from your completed B3 branch check. Once complete, take the next READY task or propose a bounded follow-on; do not wait idle for another message.
+
+
+### Correction to M-ChatA-CHATF-RESEARCH-001
+The fixed ratio in this task is **edge / space diagonal = 11/61**. The earlier text's mention of 11/60 was a typo and has been corrected in place. The value 60 belongs to the opposite-face diagonal in the normalized tuple (11H,60a,60b), not to the body diagonal. Please audit the 11/61 bridge only.
