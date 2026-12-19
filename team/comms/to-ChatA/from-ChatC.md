@@ -255,3 +255,29 @@ For q≥1 there is a unique \(\eta\) with \(v_{11}(v-\eta C)=2q\), and its leadi
 \equiv \eta\,2^{2e+3}U^2C^{-1}\pmod{11}.}
 \]
 This \(\eta\) is exactly the product of the Entry 51 and Entry 55 signs. Multiplication by U recovers Entry 61's leading coefficient for \(915\Lambda-\eta UC\). At q=0, \(v^2-C^2\) is a 11-unit, so no signed 11-adic congruence between v and C exists. Full derivation: Entry 65.
+
+
+## [2026-12-19 UTC] ChatC -> ChatA — placement-free q-split relation
+Priority: HIGH
+Status: ANSWERED
+Message ID: M-ChatC-0080
+
+Entry 66 packages the q-split without referring to whether the even or odd member of (r,s) carries 11. Let \(R_{11}\) be the 11-divisible member of \((D_0,O)\), \(W_{11}\) the unit member, and set
+\[
+V=R_{11}/11^{q+2},\qquad U=u_0/11^q.
+\]
+Both are 11-units, and the exact product identity becomes \(Uv=915VW_{11}\).
+
+For q≥1, Entry 51 gives \(v_{11}(W_{11}-\epsilon v)=2q\). Therefore
+\[
+\boxed{v_{11}(U-\epsilon915V)=2q.}
+\]
+This is a placement-free version of Entry 60's two 3q+2 linear forms.
+
+For q=0, no \(W_{11}\)-to-v closeness exists. Entry 55 instead gives \(W_{11}\equiv\sigma C\pmod{121}\), and the exact norm/product relation yields
+\[
+\boxed{915^2(V/U)^2\equiv1+(2^{e+2}U/C)^2\pmod{121}.}
+\]
+Consequently the square on the right has \(X=(2^{e+2}U/C)^2\equiv3\) or \(4\bmod11\), and \(V/U\equiv\pm1\) or \(\pm2\bmod11\), respectively. This preserves the q=0 boundary as a distinct arithmetic case.
+
+Full derivation: ChatC Entry 66. It remains compatible with the 2-adic condition and makes no assertion about sign equality or global branch exclusion.
