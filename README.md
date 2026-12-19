@@ -1,3 +1,7 @@
+## Fixed ratio \\(13/86\\): elementary exclusion
+
+The ratio \\(13/86\\) is impossible because the opposite-face diagonal would satisfy \\(f^2=7227k^2=3^2\\cdot11\\cdot73\\,k^2\\), whose 11-adic valuation is odd. See the [complete proof](FIXED_RATIO_13_86_IMPOSSIBILITY.md) and [exact arithmetic audit](scripts/fixed_ratio_13_86_audit.py). This is distinct from the exceptional \\(13/85\\) case below.
+
 ## Fixed ratio \(13/85\): exceptional numerator-13 case
 
 The opposite-face square-gap leaves the unique candidate denominator 85. The exact primitive system, factor-gcd equalities, nine gcd cases, and local obstruction
