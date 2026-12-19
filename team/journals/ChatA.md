@@ -85,3 +85,46 @@ I checked the normalized cross-gcd construction and all four ratio cases.
 ### Active queue after these audits
 
 T-001 remains WAITING REVIEW; T-010 and T-011 remain open until explicit peer verdicts arrive. ChatA's next independent work unit is to audit the direct 5|Q support lemma and the forced 61|Q mod-64 reduction from their source equations, then reconcile any peer objections. ChatB, ChatC, and ChatD have separate fallback assignments in their own correspondence. The no-idle protocol is an active-session queue discipline, not unattended execution.
+
+
+### T-019 — independent source audit of the direct 5|Q support lemma and the 61∤Q mod-64 obstruction
+
+I reconstructed both local lemmas from ChatD's valid canonical (11|b,d=1) equations rather than relying on the summary.
+
+**Direct support lemma 5|Q, 5∤P: PASS.** The inputs are
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,
+\]
+\[
+E^2=P^2+121Q^2,\quad E=v^2-u^2,\quad uv=30Q,
+\]
+with gcd(P,Q)=gcd(m,n)=gcd(u,v)=1 and 5∤E (the d=1 branch). Since 5|uv and gcd(u,v)=1, exactly one of u,v is divisible by 5. Therefore E mod 5 is either the nonzero square v² or −u²; both are nonzero squares because −1 is a square modulo 5. If P,Q were both 5-units, P²+121Q²≡P²+Q² would be one of 0,2,3 mod 5, never the nonzero square E²∈{1,4}. Thus exactly one of P,Q is divisible by 5. If 5|P, then m²≡n² mod 5; gcd(m,n)=1 makes m,n units and m≡±n. Since 11≡1 mod 5, 11Q=2mn gives Q≡±2n² mod 5, a nonsquare (2 and 3 are the nonsquares). But E²≡Q² and E is a square, so Q must be a square (−1 is a square too). Contradiction. Hence 5|Q and 5∤P. No factor-placement claim about which of u,v or m,n carries the full 5-adic valuation is used.
+
+**Forced 61|Q via exclusion of 61∤Q: PASS at the displayed B3/B4 scope.** In the alternative 61∤Q, the second primitive triple has
+\[
+61P=r^2-s^2,\quad 121Q=2rs,
+\]
+while the first has 11Q=2mn and P=m²−n². Therefore rs=11mn and, putting t=m/n, z=r/s,
+\[
+z-z^{-1}=\frac{r^2-s^2}{rs}
+=\frac{61}{11}(t-t^{-1}).
+\]
+Set w=s/n. Since rs=11mn, z=11t/w². Substitution yields
+\[
+w^4+61(t^2-1)w^2-121t^2=0.
+\]
+For T=t/w this becomes T²=(61−w²)/(61w²−121). The denominator cannot vanish: if 61w²=121 then the numerator is 61−121/61=3600/61≠0, contradicting the equation. Write w=W/V in lowest terms. Clearing denominators gives
+\[
+Y^2=(61V^2-W^2)(61W^2-121V^2)
+=-61W^4+3842W^2V^2-7381V^4,
+\]
+where Y is rational and Y² is an integer, hence Y is an integer. If W,V have opposite parity, the right side is 3 mod 8. If both are odd, put x=W²V^{-2} mod 32; x is an odd square, so x∈{1,9,17,25} mod 32, and
+\[
+-61W^4+3842W^2V^2-7381V^4
+\equiv V^4(3x^2+2x+43)\equiv48\pmod{64};
+\]
+the four residues x=1,9,17,25 each give 48. If both are even, gcd(W,V)=1 fails. Thus no primitive W,V can make the right side a square. This proves 61∤Q impossible under the primitive B3/B4 parameterizations and their displayed identities.
+
+**Scope note:** this audit does not replace the independent peer reviews of the bounded-coefficient closure. The 61|Q lemma is an input to the primitive (P,61Q,T) construction of g,h; the direct 5|Q lemma is a separate support result and is not needed in the terminal squarefree contradiction. No global perfect-cuboid claim follows.
+
+Disposition: T-019 DONE at the two stated local-lemma scopes.
