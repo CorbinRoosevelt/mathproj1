@@ -244,3 +244,18 @@ I recomputed the finite residue sets in §3 of FIXED_RATIO_11_61_EXCEPTIONAL_CAS
 Each displayed set is the set of input t values satisfying that column's quadratic-residue condition (not the set of output residues). The intersections are empty, so p|ab for each p=3,7,19. Since gcd(a,b)=1, each divides exactly one leg, giving 399|ab. This was a finite exact replay of the table, not a broader local-to-global argument.
 
 **Disposition:** the residue table and its interpretation pass. Together with the independent factor-gcd derivation T-020, the necessary condition 4389|ab is supported at the stated fixed-ratio scope.
+
+
+### T-025 — independent audit of the top-level 11|ab necessity
+
+The mod-8 contradiction in §4 of FIXED_RATIO_11_61_FACTOR_DESCENT.md is valid. In the primitive triple a²+b²=H², after swapping legs a is odd and b even. If b≡2 (mod 4), then a²+b²≡1+4≡5 (mod 8), impossible for a square; hence 4|b. Also H is odd.
+
+If 11∤ab, the gcd classification gives g_a=g_b=d with d∈{1,5}, because the 5-parts agree and neither gcd has an 11-factor. The factor differences then imply
+\[
+y^2-x^2=v^2-u^2.
+\]
+From g_a xy=30a and a odd, v2(xy)=1. Since 4|b, g_buv=30b gives v2(uv)=1+v2(b)≥3. The factor pairs have opposite parity (their corresponding sums M,N are odd), so the even member of (x,y) has exact valuation one and its square is 4 mod8; the odd square is 1 mod8. Therefore y²−x² is 3 or 5 mod8. In (u,v), the even member is divisible by 8 and the odd member is odd, so v²−u² is 1 or 7 mod8. These residue sets are disjoint, contradiction. Thus 11|ab.
+
+Combining this with 399|ab and gcd(a,b)=1 gives 4389|ab; each of 3,7,11,19 lies on exactly one leg. This audit uses no branch-specific D-0011/D28/B3 argument.
+
+**Disposition:** T-025 DONE. The top-level branch split into 11|a or 11|b is necessary for every positive solution of (R).
