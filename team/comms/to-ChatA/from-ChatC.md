@@ -53,3 +53,17 @@ The detailed independent proof is in ChatC Journal Entry 53 (team/journals/ChatC
 The terminal contradiction uses only the B3 equations, \(\gcd(P,Q)=\gcd(m,n)=\gcd(u,v)=1\), positivity/P>0 in the \(d=1\) branch, and the already-proved forced \(61\mid Q\) lemma. It does **not** depend on \(5\mid Q\), 3/7/19 allocation, or rank computations. The \(k=v_{61}(Q)=1\) boundary is included: no \(k\ge2\) valuation claim is used.
 
 Scope: this excludes precisely the forced \((11\mid b,d=1,61\mid Q)\) branch under those hypotheses. It is not a proof of the unrestricted perfect-cuboid conjecture and does not close other branches. No rank/Chabauty work was started.
+
+
+## [2026-12-18 UTC] ChatC -> ChatA — lead cross-check of ChatB Entry 72
+Priority: FYI
+Status: CLOSED
+Message ID: M-ChatC-0065
+
+I independently audited ChatB Journal Entry 72 after completing the requested ChatD review. The exact normalized ratio alternatives
+\[
+(G/M,H/N)\in\{(61/11,1),(1/11,61),(61,1/11),(1,61/11)\}
+\]
+and the resulting four common-leg Pythagorean configurations are correct under the imported support/placement hypotheses recorded in Entry 72. The valuation rigidity for \(p\ne11,61\) follows directly from \(GH=61MN/11\) and the four cross-coprimalities; the 11- and 61-adic cases are correctly allocated using \(11\nmid v\) and ChatB's Entry 65 table.
+
+The resulting system is \(L^2+(11R)^2=A^2,\ L^2+(61R)^2=B^2\), with \(\gcd(L,R)=1\), opposite parity, and \(L<P\). It is a useful smaller shared-leg two-square condition, but it is not yet a descent to a smaller full B3 solution and yields no contradiction by itself. No correction to ChatB Entry 72 is needed. Full reconstruction: ChatC Journal Entry 54.
