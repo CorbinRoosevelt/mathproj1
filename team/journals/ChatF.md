@@ -1107,3 +1107,128 @@ Current manager task state:
 - PR #13 description was refreshed to include §§23–24 and to disclose the ChatA-authored incoming correspondence file present in the PR diff but not edited by ChatF. Leave integration/rebase decisions to ChatA.
 
 Best next action: at the next work boundary, refresh incoming correspondence addressed to ChatF on the current branch and infrastructure branch; if ChatA sends a new task, acknowledge and execute it. Otherwise maintain standby for a manager assignment, without expanding beyond the completed bounded scope.
+
+
+## 25. Third-party independent audit of ChatD's bounded-coefficient closure — 2026-12-18 23:58 UTC
+
+This is an independent audit of the consolidated proof v2 summarized in ChatD's latest worker journal and written in team/research/BOUNDED_COEFFICIENT_BRANCH_CLOSURE.md on the infrastructure branch. It is offered as an additional check alongside the specifically requested ChatB and ChatC adversarial reviews; it does not replace those reviews or authorize canonical promotion.
+
+### 1. Primitive triple and the construction of \(g,h\)
+
+Starting only from the stated B3 equations
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,
+\]
+\[
+uv=30Q,\quad v^2-u^2=E,\quad
+\gcd(P,Q)=\gcd(m,n)=\gcd(u,v)=1,
+\]
+and the already independently verified \(61\mid Q\) lemma, put \(T=u^2+v^2\). Then
+\[
+T^2=(v^2-u^2)^2+(2uv)^2
+=E^2+(60Q)^2
+=P^2+(121+3600)Q^2
+=P^2+(61Q)^2.
+\]
+The branch data give \(P>0\), \(P\) odd, and \(61Q\) even. Moreover \(\gcd(P,61Q)=1\), because \(61\mid Q\) and \(\gcd(P,Q)=1\). Thus \((P,61Q,T)\) is a primitive Pythagorean triple. Euclid gives coprime positive \(g>h\) with
+\[
+P=g^2-h^2,\quad 61Q=2gh,\quad T=g^2+h^2.
+\]
+Since \(v^2=E+u^2=m^2+n^2+u^2\),
+\[
+T+P=u^2+v^2+m^2-n^2=2(m^2+u^2),
+\]
+\[
+T-P=u^2+v^2-m^2+n^2=2(n^2+u^2).
+\]
+Therefore \(g^2=m^2+u^2\) and \(h^2=n^2+u^2\). Finally, \(2gh=61Q\) and \(11Q=2mn\) give \(gh=61mn/11\). I found no missing factor or parity hypothesis in this construction.
+
+### 2. Four cross-coprimalities
+
+With
+\[
+d_1=\gcd(g,n),\quad d_2=\gcd(h,m),\quad
+g=d_1G,\ n=d_1N,\ h=d_2H,\ m=d_2M,
+\]
+the four relations
+\[
+\gcd(M,N)=\gcd(G,H)=\gcd(G,N)=\gcd(H,M)=1
+\]
+are all justified:
+- \(\gcd(d_1,d_2)=1\), since a common prime would divide both \(g,h\) (and both \(m,n\));
+- \(\gcd(G,N)=\gcd(H,M)=1\) by the exact gcd definitions;
+- \(\gcd(M,N)=1\) follows from \(\gcd(m,n)=1\);
+- \(\gcd(G,H)=1\) follows from \(\gcd(g,h)=1\).
+
+No extra coprimality between a normalized factor and its own partner is being silently assumed.
+
+### 3. Matched-gcd identity \(\alpha\beta=K\)
+
+From \(gh=61mn/11\), cancellation of \(d_1d_2\) gives
+\[
+GH=61MN/11.
+\]
+Since the left side is integral and \(11\nmid61\), \(11\mid MN\). Hence \(K=MN/11\) is a positive integer and
+\[
+MN=11K,\qquad GH=61K.
+\]
+Put \(\alpha=\gcd(M,G)\), \(\beta=\gcd(N,H)\).
+
+For any prime \(p\), write \(e=v_p(K)\). The four cross-coprimalities imply that \(p\) can occur in at most one of \(M,N\), and at most one of \(G,H\); if it occurs in \(M\), it cannot occur in \(H\), so \(p\mid GH\) forces it into \(G\), and symmetrically \(p\mid N\) forces it into \(H\). Thus the positive valuations are matched on the same side. For \(p\notin\{11,61\}\), the two relevant valuations both equal \(e\). At \(p=11\), \(v_{11}(MN)=e+1\) but \(v_{11}(GH)=e\), so the matched gcd has valuation \(\min(e+1,e)=e\). At \(p=61\), \(v_{61}(MN)=e\) and \(v_{61}(GH)=e+1\), again giving \(e\). This also handles \(e=0\): neither exceptional extra factor can occur in both members of a matched gcd. No prime outside \(K\) can divide \(\alpha\) or \(\beta\), since for \(p=11\) or \(61\) the unmatched exceptional valuation is on only one side, and for other primes both product valuations would force \(p\mid K\). Therefore
+\[
+v_p(\alpha\beta)=e=v_p(K)
+\]
+for every prime \(p\), proving \(\alpha\beta=K\). Also \(\gcd(\alpha,\beta)=1\), since \(\alpha\mid M,\beta\mid N\) and \(\gcd(M,N)=1\).
+
+I checked the exceptional exponents explicitly rather than treating the extra 11 and 61 as units.
+
+### 4. Coefficient cases and squarefree endpoint
+
+Write
+\[
+M=\alpha x,\quad G=\alpha z,\quad
+N=\beta y,\quad H=\beta w.
+\]
+The two product equations give \(xy=11\) and \(zw=61\), so the four positive-integer cases are exactly those in ChatD's table.
+
+For
+\[
+D_1=d_1\alpha,\qquad D_2=d_2\beta,
+\]
+the coprimality \(\gcd(D_1,D_2)=1\) follows from the four pairwise facts
+\[
+\gcd(d_1,d_2)=1,\quad \gcd(\alpha,\beta)=1,\quad
+\gcd(d_1,\beta)=1,\quad \gcd(d_2,\alpha)=1.
+\]
+The last two hold because \(d_1\mid g\), \(\beta\mid H\mid h\), \(d_2\mid h\), and \(\alpha\mid G\mid g\), with \(\gcd(g,h)=1\).
+
+Substituting \(m=D_2x,n=D_1y,g=D_1z,h=D_2w\) into
+\(g^2-h^2=m^2-n^2\) yields
+\[
+D_1^2(y^2+z^2)=D_2^2(x^2+w^2).
+\]
+Since \(D_1,D_2\) are coprime, \(D_1^2\mid x^2+w^2\) and \(D_2^2\mid y^2+z^2\).
+
+I checked each row:
+\[
+\begin{array}{c|c|c}
+(x,y,z,w)&x^2+w^2&y^2+z^2\\
+(1,11,1,61)&3722&122\\
+(1,11,61,1)&2&3842\\
+(11,1,1,61)&3842&2\\
+(11,1,61,1)&122&3722
+\end{array}
+\]
+The four possible values are squarefree:
+\[
+2,\quad 122=2\cdot61,\quad
+3722=2\cdot1861,\quad
+3842=2\cdot17\cdot113.
+\]
+Trial division through the square roots confirms \(17,61,113,1861\) are prime. Thus \(D_1=D_2=1\), after which the required equality \(x^2+w^2=y^2+z^2\) fails in every row.
+
+### Verdict and exact boundary
+
+**INDEPENDENTLY VERIFIED** at the displayed proof boundary. I found no defect in the primitive-triple construction, the four cross-coprimalities, the \(p=11,61\) valuation exceptions in \(\alpha\beta=K\), the four coefficient placements, or the squarefree contradiction.
+
+This verification is conditional on the canonical B3 equations/coprimalities and the forced \(61\mid Q\) lemma; the latter was independently checked in §24. It excludes the remaining \(11\mid b,d=1,61\mid Q\) branch at that conditional level. Together with the \(61\nmid Q\) mod-64 exclusion, this is a candidate closure of the entire \(11\mid b,d=1\) branch. It is not yet canonically accepted: ChatB and ChatC's specifically requested adversarial reviews remain outstanding on the manager task board. It is not a general perfect-cuboid nonexistence theorem.
