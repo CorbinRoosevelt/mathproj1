@@ -1199,3 +1199,33 @@ v^2-C^2\equiv35^2-1\equiv14
 Thus the q=0 product and norm congruences are simultaneously satisfied with the shared \(u_0,D_0,C\) residues that also satisfy the 2-adic ratio condition.
 
 **Scope:** this is a finite local-congruence witness, not a full integer or p-adic solution of every B3 equation. It demonstrates that the q=0 2-adic and modulo-121 T-013 conditions do not conflict. The \(k=1\) 61-adic boundary remains separate because Entry 70 is not available there.
+
+
+## Entry 73 — 2026-12-19 — the global 2-adic sign synchronizes both odd members with v
+
+Entry 71 fixes \(\gamma=+1\) in Entry 62. Since Entry 62 defines \(\gamma=\delta\delta_L\), where \(\delta\) is the unique sign with
+\[
+v_2(O-\delta v)=2e-1
+\]
+and \(\delta_L\) is the unique sign with
+\[
+v_2(L-\delta_Lv)=2e-1,
+\]
+we obtain
+\[
+\boxed{\delta_L=\delta.}
+\]
+Thus both odd members of the second and third Euclid pairs are signed-close to the *same* \(v\) with the same 2-adic sign:
+\[
+v_2(O-\delta v)=v_2(L-\delta v)=2e-1,
+\qquad O\equiv L\pmod{2^{2e+2}}.
+\]
+The second congruence is the stronger relative-pair statement from Entry 71; the first two exact valuations share one sign, not independent signs.
+
+The even members synchronize similarly. From \(D_0K_0\equiv1\pmod8\) and \(K_0\equiv\rho M_0\pmod8\), we have \(D_0\equiv\rho M_0\pmod8\). Hence
+\[
+\boxed{D_0\equiv K_0\equiv\rho M_0\pmod8,}
+\]
+and \(v_2(D-K)\ge e+3\), \(v_2(D+K)=e+1\).
+
+This strengthens Entry 62's three-pair parity character: the global Jacobi invariant determines the formerly free \(\gamma\) to be \(+1\), synchronizes the odd-pair signs, and aligns the normalized even parameters modulo 8. It does not identify the 11-adic \(\zeta\) or 61-adic \(\epsilon\) signs with \(\delta\) or \(\rho\); their local signs remain independent.
