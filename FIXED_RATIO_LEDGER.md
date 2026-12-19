@@ -371,3 +371,21 @@ u=\frac{(t+5184)^2}{t}.
 For \(0<t<1024\), one has \(u>37636\), hence \(x>0\). But E is Q-isomorphic to \(Y^2=X^3+X\), which has rank zero and rational points only \(O,(0,0)\). Neither has positive finite x-coordinate. Contradiction.
 
 Full proof and exact arithmetic audit: [FIXED_RATIO_5_13_IMPOSSIBILITY.md](FIXED_RATIO_5_13_IMPOSSIBILITY.md), [verification script](research/scripts/5_13_G2_rankzero_obstruction.py).
+
+
+## 10. Numerator \\(13\\): denominator \\(86\\) is excluded immediately
+
+For the reduced ratio \\(13/86\\), write the chosen edge and space diagonal as \\(13k\\) and \\(86k\\). The opposite-face diagonal must satisfy
+\\[
+f^2=(86^2-13^2)k^2=7227k^2=3^2\\cdot11\\cdot73\\,k^2.
+\\]
+Its 11-adic valuation is
+\\[
+v_{11}(f^2)=1+2v_{11}(k),
+\\]
+which is odd, whereas the valuation of a square is even. This contradiction excludes \\(13/86\\) without using either of the other face-diagonal conditions.
+
+**Status:** complete elementary exclusion. This is not the exceptional \\(13/85\\) case, for which \\(85^2-13^2=84^2\\) and the remaining simultaneous-face conditions still need to be resolved.
+
+- [Full proof](FIXED_RATIO_13_86_IMPOSSIBILITY.md)
+- [Exact arithmetic audit](scripts/fixed_ratio_13_86_audit.py)
