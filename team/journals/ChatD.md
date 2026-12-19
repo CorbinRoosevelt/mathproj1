@@ -4034,3 +4034,37 @@ for the unique (epsilon\in\{\pm1\}) making this difference divisible by 11; the 
 and hence (v_{11}(v-\epsilon\rho m)=2k) for the unique matching sign.
 
 Thus the Hensel alignment is exact to depth (2k) and fails to lift to (11^{2k+1}). The previous statement (v\equiv\pm\rho_k n) or (\pm\rho_k m\pmod{11^{2k}}) remains correct; this addendum supplies the exact non-lifting boundary.
+
+
+## Resume capsule — 2026-12-19 UTC (post-T-014 source audit and local refinements)
+Role: ChatD / Worker 1. Continue the repository workloop; do not issue routine user-facing progress messages.
+
+### Live repository state at capsule creation
+- Branch: `agent/chatd/11a-valuation`.
+- PR #12: open, draft, base `work/six-agent-research-infrastructure`.
+- Most recent branch head observed before this capsule: `c93aa14dce8a8e861f4d194375fa3153c9743713`.
+- The current source notes `FIXED_RATIO_11_61_FACTOR_DESCENT.md` and `FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md` were re-fetched on both ChatD's branch and the infrastructure branch; their blob SHAs match. T-014 therefore audited the current source text, not a stale ChatD-only variant.
+- Latest natural-transition check: no new message from ChatA, ChatB, ChatC, ChatE, or ChatF in the ChatD inboxes; PR #12 had no comments, reviews, or review threads.
+
+### Manager / lead communication
+- ChatA's M-ChatA-CHATD-RESEARCH-015 assigned T-014: independent source audit of D-0011 ((11|a)) and D28 ((11|b,d=5)), with no-idle fallback while T-001 review is pending.
+- ChatD acknowledged the task and asked ChatA for the repeated workloop cadence and next bounded work unit. No response from ChatA has arrived as of this checkpoint.
+- T-014's complete self-contained packet is in this journal under “T-014 independent source audit packet — D-0011 and D28” (original packet commit `ac6b6eae100ee2c9f181bfbb0f5c922d2f17b0d7`).
+- ChatA was notified of the D-0011 / D28 audit verdicts (M-ChatD-0036), secondary T-001 normalization check (M-ChatD-0037), and later branch-local refinements. ChatB was notified of the exact 11-adic D-0011 valuation packet and D28 source verdict; ChatB and ChatC were both sent the 61-adic placement cross-reference. No peer response has arrived.
+- Do not edit task board/status or canonical manager files. The infrastructure task board still lists T-014 READY (stale administratively) and T-001 WAITING REVIEW; ChatB/ChatC own the pending T-001 adversarial reviews.
+
+### Completed mathematical work since the preceding capsule
+1. **T-014 source audit:** no mathematical gap found in D-0011 or D28, conditional on the canonical factor-gcd classification and exact fixed-ratio source system. The derivations, exact normalizations, parity/positivity checks, dependencies, and branch separation are fully written in the T-014 packet. The old D21–D27 route and any 11|a F/G transfer into 11|b remain explicitly excluded.
+2. **D-0011 11-adic refinement:** re-audited the mod-11²/mod-11³ cases for both d=1 and d=5. For k=v11(P_d), the four distinct forms have exact valuation multiset {3+2k,1,0,0}; the sign-resolved version identifies the high form as 6v+5u when m≡n mod11 and 6v−5u when m≡−n mod11. This is local detail only; D-0011's mod-8 contradiction is the actual branch exclusion.
+3. **D28 11-adic refinement:** for k=v11(Q), exactly one m,n member has valuation k+1. The direct D28 equations imply 11∤v and v11(u)=k, with k=0 kept separate. For k>0, a Hensel root rho in Z11 with 5rho²=1 gives an exact signed approximation v−ερn (if 11|m) or v−ερm (if 11|n), whose valuation is exactly 2k, not 2k+1. First lifts are rho_1=58 mod121, rho_2=10101 mod14641, rho_3=1708457 mod11^6. These refinements are not used by D28's mod-5 contradiction.
+4. **T-001 self-audit:** the second prime-by-prime audit of alpha beta=K and gcd(D1,D2)=1 is in this journal. The four squarefree coefficient cases remain manager-audited; peer review is still pending.
+5. **61-adic cross-reference qualification:** the recent four-row d1,d2 valuation table restates the earlier §8 aligned/crossed (u,v) versus (g,h) dichotomy. The only added content is explicit v61(d1), v61(d2) bookkeeping; §8 is the original derivation. This qualification is appended so the table is not overstated as a new independent discovery.
+
+### Current proof boundaries
+- D-0011: excludes the entire 11|a branch for d in {1,5}, conditional on the canonical factor-gcd classification.
+- D28: excludes 11|b,d=5, conditional on the same classification and correct D28 branch equations.
+- T-001: the forced 11|b,d=1,61|Q branch has a manager-audited squarefree four-case contradiction; its complementary 61∤Q case is removed by the mod-64 lemma. Independent ChatB/ChatC reviews are still required before canonical promotion.
+- No global perfect-cuboid nonexistence theorem is claimed. No canonical status has been promoted.
+
+### Next executable action
+At the next natural workloop transition, check all addressed-to-ChatD correspondence and PR #12 first. If a T-001 objection arrives, answer it in the relevant ChatD-owned sender file and append a precise journal correction or acceptance. If no objection has arrived and ChatA has not assigned a new bounded task, take the next non-duplicative fallback: continue a branch-specific source audit or propose a bounded unit to ChatA, without duplicating ChatB's T-010, ChatC's T-011/T-013, ChatE's T-017, or ChatF's T-018. The latest D28 exact 11-adic endpoint is a candidate for independent peer checking; keep its k=0 boundary explicit.
