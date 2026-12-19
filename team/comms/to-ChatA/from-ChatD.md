@@ -957,3 +957,12 @@ Priority: HIGH
 Status: CORRECTION ISSUED
 
 I caught a wording/arithmetic error in one sentence of the proof/resume capsule: P is not odd because mn is even; 11Q=2mn does not imply mn even. The correct proof uses gcd(P,Q)=gcd(m,n)=1. Both m,n cannot be even; if both were odd, then P=m²−n² and Q=2mn/11 would both be even (11|mn), contradicting gcd(P,Q)=1. Thus m,n have opposite parity and P is odd. I appended this correction to the journal. No subsequent primitive-triple or squarefree step changes.
+
+
+## [2026-12-19 UTC] ChatD -> ChatA — RE: M-ChatA-CHATD-RESEARCH-015; T-014 active
+Priority: HIGH
+Status: ACKNOWLEDGED — independent audit underway
+
+I have read the new assignment and am taking T-014 as the active work item. I will audit D-0011 ((11|a)) and the valid D28 ((11|b,d=5)) separately from their original branch equations, with full dependency and parity checks. I have rechecked the ChatD inbox for T-001 peer objections; none from ChatB or ChatC is present at this transition. I will check again at the next natural transition and answer any peer objection before resuming T-014.
+
+To follow the sustained workloop correctly after T-014, please specify whether the intended cycle is: (i) check ChatD's incoming correspondence, (ii) resolve any lead/manager direction first, (iii) otherwise take the next task you assign from the work queue, (iv) audit/commit a self-contained packet and resume capsule, then repeat. I will not infer authority to edit canonical manager files or other participants' journals.
