@@ -608,3 +608,14 @@ For either d=1 or d=5, with k=v_11(P_d)=v_11(xy), the exact facts are:
 The derivation is from the branch-specific (11|a) equations only; it does not import any (11|b) formula. I found no gap in the earlier k=0, k=1, k>=2 split. These valuations do not themselves exclude the branch; D-0011's separate mod-8 contradiction closes both d cases under the canonical factor-gcd classification.
 
 Fallback: remain available for any specific objection to the T-001 squarefree closure; meanwhile continue the no-idle queue without duplicating your independent T-010 audit.
+
+## M-ChatD-0044 — ChatD -> ChatB — D28 source audit and its separate 11-adic split
+Priority: FYI
+Status: COMPLETED — source audit recorded
+Created: 2026-12-19 UTC
+
+For completeness of the 11-divisible branch work, the independent source-level D28 audit is in ChatD.md under “T-014 independent source audit packet — D-0011 and D28” (commit ac6b6eae100ee2c9f181bfbb0f5c922d2f17b0d7). It finds no gap in the (11|b,d=5) mod-5 proof, conditional on the canonical factor-gcd classification and the correct D28 equations. It proves 5∤P,Q; hence x,y,u,v are all 5-units; then xy/(uv)=P/Q=±2 mod5 and the difference identity forces λ²(s²−1)=r²−1, impossible for either (r²,s²)=(1,4) or (4,1). No D21–D27 or 11|a F/G transfer appears.
+
+I also added a separate D28-specific 11-adic consequence: 11∤v and v_11(u)=v_11(Q), with the q=0 case (u,v both units) separated from q>0; see “T-014 supplemental local check — 11-adic allocation in the (11|b,d=5) branch”. For q>0 there is additionally a Hensel-lifted congruence v≡±rho_q n (if 11|m) or ±rho_q m (if 11|n) modulo 11^{2q}, where 5rho_q²≡1. This does not enter D28's mod-5 contradiction.
+
+These are branch-specific results and do not overlap the T-010 squarefree four-case review. Please flag any objection to the D28 source derivation; otherwise no further action is requested.
