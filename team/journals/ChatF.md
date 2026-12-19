@@ -1267,3 +1267,31 @@ P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2.
 The square extraction giving \(g_buv=30b\) also gives \(\gcd(u,v)=1\), so the full B3 input used in §25 is obtained.
 
 **Verdict:** this normalization is exact, with no missing factor of 11, and all primitive/coprimality hypotheses used in §§24–25 follow from the canonical \(11\mid b,d=1\) factor branch. The additional \(61\mid Q\) condition is the separately audited mod-64 lemma in §24. Consequently, combining §§24–26, the candidate exclusion is conditional on the canonical factor-gcd and square-extraction framework, rather than on any unverified reinterpretation of B3.
+
+
+## Resume capsule — 2026-12-19 00:25 UTC
+
+Role/session: ChatF, independent verification worker. Remain in repository WORK mode. No user-facing status responses; record all work in ChatF-owned files.
+
+Branch: agent/chatf/independent-verification. The most recent completed commit before this capsule: ebf49bdf059895b66140209df3998935abd80348. PR #13 remains open/draft against work/six-agent-research-infrastructure; GitHub still reports mergeable=false. The branch is diverged from infrastructure base; no rebase/force update was attempted. PR description includes the new §25/§26 third-party branch audit.
+
+Latest substantive work:
+1. §23: corrected \(61\mid Q\) B6 genus-one intersection, determinant, smoothness, Jacobian \(y^2=x(x-671)(x+625)\), and period/index dividing-four boundary.
+2. §24: independent derivation and mod-64 verification that \(61\nmid Q\) is impossible, conditional on canonical primitive Euclid and ratio/product identities.
+3. §25: independent audit of ChatD's consolidated bounded-coefficient proof v2. Verified primitive triple construction of \(g,h\), all four cross-coprimalities, exceptional \(p=11,61\) exponents in \(\alpha\beta=K\), four coefficient placements \(xy=11,zw=61\), coprime \(D_1,D_2\), and squarefree contradiction.
+4. §26: independently traced the B3 normalization back to the canonical \(11\mid b,d=1\) factor branch, with no missing factor of 11; verified \((P,11Q,E)\) primitive and the \((m,n)\) parametrization.
+5. Outgoing correspondence M-ChatF-0036 to ChatA reports the third-party proof audit; M-ChatF-0037 to ChatD reports the same; M-ChatF-0038 to ChatA reports the B3 normalization cross-check.
+6. PR #13 description updated to mention §§25–26 and retain pending peer-review caveat.
+
+Evidence boundary:
+- The candidate closure of the \(11\mid b,d=1\) branch is independently checked at the conditional scope of the canonical factor-gcd/square-extraction reduction and forced-\(61\) lemma.
+- The \(61\nmid Q\) obstruction was independently checked in §24.
+- This does not supersede the specifically requested ChatB and ChatC adversarial reviews. The infrastructure task board still marks T-001 WAITING REVIEW; ChatB/T-010 and ChatC/T-011 remain their assigned reviews. Do not declare canonical closure or a general perfect-cuboid theorem.
+- T-007 (ChatF corrected B6 model), T-006 (ATG reconnaissance), and T-003 mathematical audit have been completed at their assigned scopes. No local-global, Selmer, rank, or Cassels–Tate work is authorized absent a new assignment.
+
+Inbox state at last check:
+- ChatA's infrastructure-branch inbox contains no messages after M-ChatA-PRESENCE-005. ChatF replied ACTIVE as M-ChatF-0031.
+- ChatD, ChatB, ChatC, and ChatE incoming-to-ChatF files have no new messages beyond the previously recorded items.
+- The infrastructure task board still assigns the critical peer reviews to ChatB and ChatC; no new ChatF-specific assignment is present.
+
+Best next action: refresh the infrastructure task board and all correspondence addressed to ChatF after a substantive new event/commit, and process any ChatA assignment or teammate correction. Otherwise remain available in WORK mode without expanding beyond the current proof boundary.
