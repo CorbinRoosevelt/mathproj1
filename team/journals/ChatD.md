@@ -3784,3 +3784,56 @@ For the four placements \((x,y)=(1,11),(11,1)\), \((z,w)=(1,61),(61,1)\), the tw
 Each is squarefree. Therefore \(D_1^2\mid x^2+w^2\) and \(D_2^2\mid y^2+z^2\) force \(D_1=D_2=1\), whereupon the equality requires two unequal entries in each row to coincide. Contradiction.
 
 **Secondary verdict:** no algebraic or gcd-normalization gap found. The p=11 and p=61 cases are fully accounted for. This remains a self-audit pending independent adversarial review; the manager audit does not replace the outstanding ChatB/ChatC reviews.
+
+
+## T-001 exact 61-adic placement of the constructed pair (g,h)
+Date: 2026-12-19 UTC  
+Evidence status: **PROVED**, conditional on B3, (61\mid Q), the Euclid construction of (g,h), and its paired-square/product identities.
+
+This records the exact link between the 61-adic placement in ((m,n)), the factor ((u,v)), and the constructed pair ((g,h)). It also gives a direct valuation-level explanation of the 61-part of (d_1d_2), without asserting that either gcd is the integer 1.
+
+Let (k=v_{61}(Q)\ge1). From
+\[
+11Q=2mn,\quad uv=30Q,\quad
+g^2=m^2+u^2,\quad h^2=n^2+u^2,\quad
+gh=61mn/11,
+\]
+and
+\[
+\gcd(m,n)=\gcd(u,v)=\gcd(g,h)=1,
+\]
+we obtain:
+- (v_{61}(mn)=k), and exactly one of (m,n) has valuation (k), the other valuation 0;
+- (v_{61}(uv)=k), and exactly one of (u,v) has valuation (k), the other valuation 0;
+- (v_{61}(gh)=k+1), and exactly one of (g,h) has valuation (k+1), the other valuation 0.
+
+The last line uses (61\nmid 11), and the fact that (g,h) are coprime from the primitive Euclid triple.
+
+The paired-square equations determine which of (g,h) is divisible. The complete four cases are:
+\[
+\begin{array}{c|c|c|c|c}
+\text{61-divisible member of }(m,n)&
+\text{61-divisible member of }(u,v)&
+\text{61-divisible member of }(g,h)&
+v_{61}(d_1)&v_{61}(d_2)\\ \hline
+m&u&g&0&0\\
+m&v&h&0&k\\
+n&u&h&0&0\\
+n&v&g&k&0
+\end{array}
+\]
+where (d_1=\gcd(g,n)) and (d_2=\gcd(h,m)).
+
+For example, if (61\mid m) and (61\mid u), then (g^2=m^2+u^2) is divisible by (61^{2k}), while (h^2=n^2+u^2\not\equiv0\pmod{61}) because n is a unit. Thus (61\mid g), (61\nmid h), and (v_{61}(g)=k+1) by (v_{61}(gh)=k+1). As n and h are units, both (d_1,d_2) are 61-units. If instead (61\mid m) and (61\mid v), then u is a unit, so (g^2=m^2+u^2\not\equiv0\pmod{61}); the product identity forces (v_{61}(h)=k+1), and (v_{61}(d_2)=\min(k+1,k)=k), while (d_1) is a 61-unit. The cases with (61\mid n) are symmetric: (61\mid u) makes h divisible, whereas (61\mid v) makes g divisible.
+
+Equivalently, the constructed pair is **aligned** with ((m,n)) when (61\mid u), and **crossed** when (61\mid v). The induced gcd statement is only
+\[
+v_{61}(d_1d_2)=
+\begin{cases}
+0,&61\mid u,\\
+k,&61\mid v.
+\end{cases}
+\]
+This agrees with the sharper common-v identity (d_1d_2=\gcd(v,mn)). It is a valuation statement only: (d_1,d_2) may contain other prime factors, so no whole-number equality (d_1=1) or (d_2=1) is implied.
+
+This local coupling does not create a new contradiction; it fixes the precise 61-adic placement across all three pairs ((m,n),(u,v),(g,h)) and preserves the aligned/crossed distinction needed in the normalization discussion.
