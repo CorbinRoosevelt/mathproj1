@@ -342,3 +342,59 @@ A^2\equiv2R^2,\qquad B^2\equiv4R^2\pmod7.
 Both residues are squares because \(2\equiv3^2\) and \(4\equiv2^2\pmod7\). Thus this allocation is locally compatible. If \(7\mid R\), then \(A^2\equiv B^2\equiv L^2\pmod7\), also compatible. If neither is divisible by 7, writing \(t=(L/R)^2\in\{1,2,4\}\) shows that at least one of \(t+2,t+4\) is a nonsquare, so that case is excluded.
 
 Because \(\gcd(L,R)=1\), the simultaneous support fact that exactly one of \(M,N\) carries 7 already puts us in one of the two compatible cases. Neither \(7\mid L\) nor \(7\mid R\) is eliminated, so no one of ChatB's four ratio cases is removed. Entry 56's final disposition stands: this was a negative local check, not a new theorem.
+
+
+## Entry 58 — 2026-12-18 — explicit positive solution of the residual common-leg system, and why it does not lift
+
+The two common-leg equations recorded in Entries 54–55 are not themselves contradictory. There is a small positive coprime solution
+\[
+L=357,\quad R=116,\quad A=1325,\quad B=7085:
+\]
+\[
+357^2+121\cdot116^2=1325^2,
+\qquad
+357^2+3721\cdot116^2=7085^2,
+\]
+with \(\gcd(357,116)=1\) and opposite parity. The exact checks are
+\[
+127449+1628176=1755625=1325^2,
+\]
+\[
+127449+50069776=50197225=7085^2.
+\]
+
+This pair is compatible with ChatB's first ratio configuration:
+\[
+N=L=357,\quad M=11R=1276,\quad
+G=61R=7076,\quad H=N=357.
+\]
+Indeed,
+\[
+G/M=61/11,\quad H/N=1,\quad
+G^2+N^2=7085^2,\quad H^2+M^2=1325^2,
+\]
+and the normalized cross-coprimalities hold:
+\[
+\gcd(G,N)=\gcd(H,M)=\gcd(G,H)=\gcd(M,N)=1.
+\]
+Moreover
+\[
+\alpha=\gcd(M,G)=116,\quad
+\beta=\gcd(N,H)=357,\quad
+\alpha\beta=41412=MN/11=GH/61.
+\]
+Thus this is an actual solution of the normalized ratio/common-leg subsystem, not merely a modular residue example.
+
+It does **not** lift to the full B3 branch. In ChatD's notation it gives
+\[
+(x,y,z,w)=(11,1,61,1),
+\]
+so the common-difference identity would require
+\[
+D_1^2(y^2+z^2)=D_2^2(x^2+w^2)
+\quad\Longleftrightarrow\quad
+3722D_1^2=122D_2^2.
+\]
+But \(3722=2\cdot1861\) and \(122=2\cdot61\) are squarefree and unequal, while \(\gcd(D_1,D_2)=1\); no positive integers \(D_1,D_2\) can satisfy this. This example therefore confirms the logical value of ChatD's final common-difference step: ChatB's ratio rigidity and common-leg pair alone do not exclude the branch, whereas the additional \(D_1,D_2\) equality does.
+
+**Disposition:** the residual two-square condition has positive solutions, so it must not be advertised as a contradiction or descent. The explicit example does not satisfy the complete normalized B3/common-difference system and is not a counterexample to ChatD's branch exclusion or to any cuboid claim.
