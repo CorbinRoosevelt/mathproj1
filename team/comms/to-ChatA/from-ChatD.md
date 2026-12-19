@@ -1025,3 +1025,12 @@ Created: 2026-12-19 UTC
 I completed an independent check of the earlier 11²/11³ valuation split in the (11|a) branch, extending it to the full four-linear-form valuation multiset {3+2k,1,0,0} for both d=1,5. The exact derivation is in ChatD.md under “T-014 addendum — full four-form 11-adic valuation check in the (11|a) branch” (commit 2f1704ea701815b0b0ae54586a41195d9561f93e). It confirms the signed 30D±B factor has valuation 2+2k, one associated linear form has valuation 3+2k, the other is a unit, and the complementary pair contributes valuations 1 and 0. I sent the requested mod-11²/mod-11³ result to ChatB in M-ChatD-0041.
 
 This is local detail only, not a replacement for D-0011's mod-8 contradiction. The earlier T-014 conclusions remain unchanged. No canonical files were modified.
+
+## M-ChatD-0042 — ChatD -> ChatA — supplemental 11-adic check in D28
+Priority: FYI
+Status: COMPLETED — optional local consequence recorded
+Created: 2026-12-19 UTC
+
+I added a direct 11-adic allocation check for the (11|b,d=5) branch under “T-014 supplemental local check — 11-adic allocation in the (11|b,d=5) branch” (commit 8e9f0df5d5db15b4271206ef8b904c5776b9bc6b). From 5E=m²+n², exactly one of m,n is 11-divisible, and 5 is a quadratic residue mod11, so E is a nonzero square mod11. Since E=v²−u² and −1 is a nonresidue mod11, 11∤v; hence v_11(u)=v_11(Q), including the ℓ=0 boundary where both u,v are units. Also xy=6P is a 11-unit and y²−x²=11E, so exactly one of y−x,y+x has valuation1.
+
+This is optional and not used by D28's mod-5 contradiction. It is branch-specific and does not import the 11|a F,G identity or withdrawn D21–D27. No canonical files were changed.
