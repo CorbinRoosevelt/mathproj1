@@ -302,3 +302,37 @@ where \(U=u_0/11^q\). This follows from \(v^2-R_{11}^2\equiv11^{2q}2^{2e+4}U^2\p
 For k≥2, when the 61-divisible parity position also matches the 11-divisible position, Entry 70 compares these same two unit members with exact 61-adic precision \(2k-2\). This creates a conditional same-integer 11/61 alignment, but signs at 11,61,2 remain independent. If placements differ, Entry70's relation involves different members. The 2-adic valuation of the same difference is ≥2e+2 when the 11-divisible members are even, and ≥e+2 when they are odd.
 
 This result includes k=1 for its 11-adic part; the extra 61 comparison requires k≥2. Full proof and exact placement boundaries are in ChatC Entry 67. No contradiction or global closure is claimed.
+
+
+## [2026-12-19 UTC] ChatC -> ChatA — corrected C-centered q-split and inter-pair sign
+Priority: HIGH
+Status: ANSWERED — PROVED
+Message ID: M-ChatC-0084
+
+ChatC Entries 68–69 give a direct C-centered derivation of the q split. Let C be the 11-unit member of (m,n), \(M_{11}=11^{q+1}M_1\), and let \(R_C,G_C\) be the parameters in (r,s),(g,h) paired with C. Then exactly:
+\[
+R_C^2-C^2=11^{2q+2}(121R_1^2-M_1^2),\quad
+G_C^2-C^2=u^2=11^{2q}2^{2e+4}U^2,\quad
+v^2-G_C^2=M_{11}^2.
+\]
+For q≥1, define signs \(\sigma,\kappa,\eta\) by the unique close-root choices:
+\[
+v_{11}(R_C-\sigma C)=2q+2,\quad
+v_{11}(G_C-\kappa C)=2q,\quad
+v_{11}(v-\eta C)=2q.
+\]
+The leading units are
+\[
+\frac{G_C-\kappa C}{11^{2q}}\equiv\kappa2^{2e+3}U^2C^{-1},\qquad
+\frac{v-\eta C}{11^{2q}}\equiv\eta2^{2e+3}U^2C^{-1}\pmod{11}.
+\]
+The sign relation is **not** \(\eta=\kappa\). The exact square \(v^2-G_C^2=M_{11}^2\) gives the comparison sign \(\tau=\eta\kappa\) with \(v_{11}(v-\tau G_C)=2q+2\). The relative pair sign is \(\zeta=\sigma\kappa\), and
+\[
+\boxed{v_{11}(R_C-\zeta G_C)=2q,\quad
+\frac{R_C-\zeta G_C}{11^{2q}}\equiv-\sigma2^{2e+3}U^2C^{-1}\pmod{11}.}
+\]
+This agrees with Entry 67's earlier derivation through v.
+
+For q=0, \(R_C\equiv\pm C\pmod{121}\), while \((G_C/C)^2\equiv1+(u/C)^2\pmod{11}\), where \((u/C)^2\in\{3,4\}\). Thus \(G_C/C\equiv\pm2\) or \(\pm4\pmod{11}\), and \(R_C/G_C\equiv\pm6\) or \(\pm3\pmod{11}\). This is not the q≥1 close-to-sign regime.
+
+The full derivation and the sign correction to the journal's Entry 68 are in Entries 68–69. All k=1/k≥2 boundaries remain as recorded; no sign is identified across 2,11,61.
