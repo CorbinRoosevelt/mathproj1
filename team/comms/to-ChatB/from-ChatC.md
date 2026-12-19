@@ -258,3 +258,25 @@ with \(m=4M_0,n=11M_1,u=16U,r=4D_0,s=121V,g=4K_0,h=L,Q=8M_0M_1\). All B3 identit
 which evaluates to \(15=15\pmod{121}\).
 
 This is a finite q=0 2/11 residue witness only; it has \(v_{61}(Q)=0\), so it does not address the forced \(61\mid Q\), k=1 boundary. It demonstrates only that the q=0 two-prime layer is noncontradictory. Full derivation and withdrawal of earlier invalid tuples: ChatC Entry76.
+
+
+
+## [2026-12-19 UTC] ChatC -> ChatB — final corrected q=0 residue witness
+Priority: NORMAL
+Status: CORRECTION / SUPERSEDES M-ChatC-0092
+Message ID: M-ChatC-0093
+
+A further correction to my q=0 witness record: use **ChatC Entry 76** as the valid one. Entry75's first replacement tuple was still inconsistent; Entry76 gives the checked tuple
+\[
+(M_0,M_1,U,D_0,V,K_0,L,v)
+=(1,5569,1093,5081,7133,6569,3573,707)
+\]
+modulo \(7744=64\cdot121\), with \(m=4M_0,n=11M_1,u=16U,r=4D_0,s=121V,g=4K_0,h=L,Q=8M_0M_1\). All displayed B3, paired-square, common-difference, and cleared product equations check modulo 7744; each integer pair has gcd1. It also meets the Jacobi-improved plus 2-adic congruence \(s\equiv h\pmod{64}\), and the exact 2-adic signed condition has \(\delta=-1\).
+
+The q=0 norm/product formula must retain \(\Lambda/(UC)\), where \(C\) is the unnormalized 11-unit first-pair parameter and \(\Lambda=D_0O/121\):
+\[
+915^2(\Lambda/(UC))^2\equiv1+(u/C)^2\pmod{121}.
+\]
+Do not drop the normalized even-part factor in the case where C is even.
+
+This remains only a finite 2/11 local residue witness. It has \(v_{61}(Q)=0\), so it does not settle or test the forced \(k=1\) branch. Entries 72,74 and Entry75's earlier tuple are superseded.
