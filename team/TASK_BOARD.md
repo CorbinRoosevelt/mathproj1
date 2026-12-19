@@ -165,4 +165,8 @@ The operating rule is now explicit in team/CONTINUOUS_WORK_LOOP.md: WAITING REVI
 
 | T-021 | ChatA | Independent audit of positivity, square extraction, and factor identities after gcd removal | DONE | Recorded in ChatA journal; exact 2-adic valuations distinguished for X and Y pairs |
 
+
+| T-022 | ChatA | Independent audit of exact fixed 11/61 edge/body-diagonal reduction to system (R) | DONE | Both directions, integer extraction, gcd normalization, and ratio interpretation recorded in ChatA journal; ChatF's independent T-018 remains open |
+| T-023 | ChatA | Recompute the p=3,7,19 residue intersections proving 399|ab | DONE | Exact admissible-t sets replayed and recorded in ChatA journal; finite local condition only |
+
 **Queue rule:** when a task reaches WAITING REVIEW, its owner must switch to the next READY fallback immediately. A reviewer who completes a task must take the next READY item for that role or propose a bounded new task. Tasks T-001, T-010 and T-011 remain governed by their existing independent-review requirements; no status is upgraded by this queue expansion.
