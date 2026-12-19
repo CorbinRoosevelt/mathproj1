@@ -1605,3 +1605,137 @@ v_{61}(K_0)=2,
 while \(D_0,V,L,v,M_1\) are units. Thus the k=1 placement is exactly \(61\mid m,u,g\), with r,s both 61-units.
 
 This certificate is the finite-precision check of the Hensel construction, not a global integer solution. Together with Entry76 and CRT, it confirms that the q=0,k=1 local conditions at 2,11,61 are simultaneously solvable to arbitrary finite precision. It does not satisfy or decide the remaining prime conditions or global branch.
+
+
+## Entry 79 — 2026-12-19 — exact local solutions at 2, 11, and 61 for the \(q=0,k=1\) normalized system
+
+Entry77 established a 61-adic Hensel solution but combined it only with Entry76's finite 2/11 residue data. The following completes the local argument: the same normalized B3 system has an actual solution over each of \(\mathbb Z_2,\mathbb Z_{11},\mathbb Z_{61}\), with \(q=0\) and \(k=1\) at the corresponding primes. This is stronger than finite CRT compatibility, but still strictly local and does not imply a global rational/integer solution.
+
+Use
+\[
+m=4M_0,\quad n=11M_1,\quad u=16U,\quad
+r=4D_0,\quad s=121V,\quad
+g=4K_0,\quad h=L.
+\]
+The exact normalized system is
+\[
+\begin{gathered}
+Q=8M_0M_1,\quad Uv=15M_0M_1,\quad
+v^2=16M_0^2+121M_1^2+256U^2,\\
+K_0^2=M_0^2+16U^2,\quad
+L^2=121M_1^2+256U^2,\quad
+K_0L=61M_0M_1,\\
+D_0V=M_0M_1/61,\quad
+16D_0^2-121^2V^2=16M_0^2-121M_1^2.
+\end{gathered}
+\tag{*}
+\]
+These are equivalent to the B3, paired-square, and product identities after the stated substitutions and clearing only the displayed denominators. At 11, q=0 means \(M_0,M_1,U\) are units; at 61, k=1 in the desired placement means \(v_{61}(M_0)=v_{61}(U)=1\), while \(M_1,D_0,V,L,v\) are units.
+
+### 1. A \(\mathbb Z_2\)-solution
+
+Set \(M_0=M_1=1\). The norm/product relation \(Uv=15\) and the equation for \(v^2\) are equivalent to
+\[
+F(y)=256y^2+137y-225=0,\qquad y=U^2.
+\]
+We have \(F(25)=163200\equiv0\pmod{128}\) and
+\[
+F'(25)=512\cdot25+137=12937
+\]
+odd. Hensel's lemma gives \(y\in\mathbb Z_2\) with \(y\equiv25\pmod{128}\). Every element of \(25+128\mathbb Z_2\) has a square root \(U\equiv5\pmod{64}\): the map
+\[
+z\longmapsto \frac{(5+64z)^2-25}{128}=5z+32z^2
+\]
+has odd derivative, hence is a bijection of \(\mathbb Z_2\).
+
+For \(Z=D_0^2\), eliminate \(V=1/(61D_0)\) from the last two equations of (*). This gives
+\[
+G(Z)=16\cdot61^2Z^2+105\cdot61^2Z-121^2=0.
+\]
+Now \(G(113)\equiv0\pmod{128}\), and
+\[
+G'(113)=61^2(32\cdot113+105)
+\]
+is odd. Hensel gives \(Z\in\mathbb Z_2\) with \(Z\equiv113\pmod{128}\), and it has a square root \(D_0\equiv25\pmod{64}\), since
+\[
+\frac{(25+64z)^2-625}{128}=25z+32z^2
+\]
+also has odd derivative. Set \(V=1/(61D_0)\).
+
+Choose the square roots
+\[
+K_0^2=1+16U^2,\quad K_0\equiv41\pmod{64},
+\qquad
+L^2=121+256U^2,\quad L\equiv53\pmod{64}.
+\]
+The roots exist because the radicands are respectively \(17\bmod128\) and \(121\bmod128\), with the displayed roots modulo64. The polynomial equation for \(y\) gives
+\[
+(1+16U^2)(121+256U^2)=61^2,
+\]
+and the chosen residues give \(K_0L=61\), not \(-61\). Finally set \(v=15/U\). All equations in (*) now hold exactly in \(\mathbb Z_2\). The local valuations/parities are
+\[
+v_2(m)=v_2(r)=v_2(g)=2,\quad v_2(u)=4,
+\]
+with \(n,s,h,v\) odd. Also
+\[
+\frac{121U}{915D_0}\equiv39\pmod{64},\quad
+D_0K_0\equiv1\pmod8,\quad
+s\equiv h\pmod{64},
+\]
+so the Entry60/71 2-adic signed and Jacobi conditions are retained.
+
+### 2. A \(\mathbb Z_{11}\)-solution with \(q=0\)
+
+Set \(M_0=1,\ U=4\). The norm/product equation in (*) reduces to
+\[
+1711M_1^2+65792=0.
+\]
+At \(M_1=3\), its value is \(81191=121\cdot671\), and its derivative \(3422M_1\) is a 11-adic unit. Hence Hensel gives \(M_1\in\mathbb Z_{11}\) with \(M_1\equiv3\pmod{121}\). Put \(v=15M_1/4\).
+
+Choose
+\[
+K_0^2=257,\quad K_0\equiv35\pmod{121};
+\qquad
+L^2=121M_1^2+4096,\quad L\equiv64\pmod{121}.
+\]
+Both roots lift by Hensel because their residues modulo11 are nonzero squares and the derivatives \(2K_0,2L\) are units. The norm/product equation implies \(K_0^2L^2=61^2M_1^2\), and the displayed residues select \(K_0L=61M_1\).
+
+For the last two equations, put \(Z=D_0^2\). With \(M_0=1\), \(V=M_1/(61D_0)\), they reduce to
+\[
+G_{11}(Z)=16\cdot61^2Z^2
+-61^2(16-121M_1^2)Z-121^2M_1^2=0.
+\]
+At \(M_1\equiv3\) and \(Z\equiv1\pmod{121}\), this polynomial is \(0\bmod121\), and its derivative is a 11-adic unit (mod11 it is \(4\)). Thus Hensel supplies \(Z\in\mathbb Z_{11}\) with \(Z\equiv1\pmod{121}\). Choose its square root \(D_0\equiv-1\pmod{121}\), and set \(V=M_1/(61D_0)\). Then (*) holds exactly. All \(M_0,M_1,U,D_0,V,K_0,L,v\) are 11-units, so \(q=v_{11}(Q)=0\); also \(s=121V\) has valuation exactly2, matching Entry55.
+
+### 3. A \(\mathbb Z_{61}\)-solution with \(k=1\)
+
+This is Entry77, with an explicit finite-precision certificate in Entry78. Set \(M_1=1,\ B=23,\ M_0=61A,\ U=61B,\ x=A/B\), and take the Hensel root \(x\equiv17\pmod{61}\) of
+\[
+(x^2+16)(121+256\cdot61^2B^2)-61^2x^2=0.
+\]
+The derivative is \(-2x\not\equiv0\pmod{61}\). Let
+\[
+L^2=121+256\cdot61^2B^2,\quad L\equiv11\pmod{61},
+\qquad K_0=61^2A/L,\quad v=15x.
+\]
+The equation for x supplies the first norm equation in (*), and \(K_0L=61M_0M_1\). Finally Hensel-lift \(D_0,V\) from \((1,25)\bmod61\) using
+\[
+D_0V=A,\qquad
+16D_0^2-121^2V^2=16M_0^2-121.
+\]
+The Jacobian determinant is \(-2(V^2+16D_0^2)\equiv-1\pmod{61}\), so the lift exists. This gives an exact \(\mathbb Z_{61}\)-solution of (*), with
+\[
+v_{61}(M_0)=v_{61}(U)=v_{61}(Q)=1,\quad
+v_{61}(K_0)=2,
+\]
+and \(M_1,D_0,V,L,v\) units. Thus \(k=1\), with the matching placement \(61\mid m,u,g\) and \(r,s\) both units.
+
+### 4. Local conclusion
+
+The three constructions prove that the normalized system (*) has local points over each of
+\[
+\mathbb Z_2,\qquad\mathbb Z_{11},\qquad\mathbb Z_{61}
+\]
+with \(q=0,k=1\) and the prescribed parity/valuation orientation. Since the variables at each place are independent local coordinates, the Chinese remainder theorem combines their finite truncations to simultaneous congruence solutions modulo \(2^a11^b61^c\) for every finite \(a,b,c\).
+
+**Scope:** this proves absence of a local obstruction at 2, 11, and 61 in the \(q=0,k=1\) case. It is not a global rational or integral point, does not impose the remaining primes, and does not conflict with ChatD's global branch exclusion. It shows only that the three selected local completions alone cannot exclude this boundary.
