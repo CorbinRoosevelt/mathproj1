@@ -3841,3 +3841,67 @@ This local coupling does not create a new contradiction; it fixes the precise 61
 
 ### Cross-reference and novelty qualification for the preceding 61-adic placement table
 On checking the earlier journal more carefully, I found that the aligned/crossed (u,v) versus (g,h) dichotomy was already stated in §8, “Exact 61-adic dichotomy for (u,v) and its coupling to (g,h)”. The four-row placement in the preceding entry is therefore a repackaging, not a new independent local lemma. Its additional bookkeeping is the explicit (v_{61}(d_1),v_{61}(d_2)) column, obtained by taking the minima in (d_1=\gcd(g,n)), (d_2=\gcd(h,m)). This agrees with the earlier sharper identity (d_1d_2=\gcd(v,mn)) and does not add a contradiction or change the proof boundary. Treat §8 as the original derivation and the new table only as a compact cross-index.
+
+
+## T-014 addendum — full four-form 11-adic valuation check in the (11|a) branch
+Date: 2026-12-19 UTC  
+Evidence status: **PROVED / INDEPENDENTLY RE-AUDITED**, for both (d=1) and (d=5). This supplies a direct check of the earlier requested mod-(11^2)/mod-(11^3) cases; it is a local refinement, not needed by the final mod-8 exclusion.
+
+Retain the branch-specific normalization
+\[
+g_a=11d,\quad g_b=d,\quad
+A=xy=(30/d)P_d,\quad B=uv=(30/d)Q_d,\quad H=dD,
+\]
+with
+\[
+11P_d=m^2-n^2,\quad Q_d=2mn,\quad
+m^2+n^2=dD,\quad v^2-u^2=11D,
+\]
+where (d\in\{1,5\}), (gcd(m,n)=1), and (11\nmid mnuvD). Let (k=v_{11}(P_d)=v_{11}(A)\ge0). Since (30/d) is a 11-unit and
+\[
+121A^2+B^2=900D^2,
+\]
+we have the exact factorization
+\[
+(30D-B)(30D+B)=121A^2.
+\]
+Both (30D) and (B) are 11-units, so the two factors have unit sum (60D), and exactly one has valuation (2+2k); the other has valuation 0. Denote the unique sign by (sigma\in\{\pm1\}) such that
+\[
+v_{11}(30D-\sigma B)=2+2k,\qquad
+v_{11}(30D+\sigma B)=0.
+\]
+The congruence (B\equiv\sigma30D\pmod{11^{2+2k}}) is therefore exact: it holds modulo (11^2) for all k; it holds modulo (11^3) precisely when (k\ge1); for (k=0) its signed difference has valuation exactly 2.
+
+The four linear forms factor the two signed products:
+\[
+\begin{aligned}
+(5v-6u)(6v+5u)&=11(30D-B),\\
+(5v+6u)(6v-5u)&=11(30D+B).
+\end{aligned}
+\]
+For each pair, the gcd of its two factors divides 61. For the first pair, the integer combinations
+\[
+5(6v+5u)-6(5v-6u)=61u,\
+6(6v+5u)+5(5v-6u)=61v
+\]
+show this because (gcd(u,v)=1); for the second pair,
+\[
+5(6v-5u)-6(5v+6u)=-61u,\
+6(6v-5u)+5(5v+6u)=61v.
+\]
+As (11\nmid61), at most one factor in either pair can be divisible by 11. The two right-hand sides have valuations (3+2k) and 1, respectively. Therefore the full valuations of the four distinct forms are, in some order,
+\[
+\boxed{\{v_{11}(5v-6u),v_{11}(6v+5u),
+v_{11}(5v+6u),v_{11}(6v-5u)\}
+=\{3+2k,1,0,0\}.}
+\]
+This strengthens the earlier statement that exactly one form has valuation (3+2k): the other signed pair necessarily contributes exactly one form of valuation 1, and its companion is a unit. In particular:
+- (k=0): the four valuations are ({3,1,0,0}), so the high form is divisible by (11^3) but not (11^4);
+- (k=1): they are ({5,1,0,0});
+- (k\ge2): they are ({3+2k,1,0,0}), with the same exact pattern.
+
+The underlying Euclid parameters are also consistent modulo (11^2,11^3). Because (11\nmid m,n) and (11P_d=m^2-n^2), exactly one of (m-n,m+n) has valuation (k+1), the other is a unit. Thus the matching sign in (m\equiv\pm n) holds modulo (11^{k+1}) and fails modulo (11^{k+2}). Similarly, (v^2-u^2=11D) with (D,u,v) 11-units gives exactly one of (v-u,v+u) valuation 1 and the other a unit: the matching sign (v\equiv\pm u\pmod{11}) always fails at modulus (11^2).
+
+Finally, the sign relation from (uv=(60/d)mn) remains synchronized in both d-cases: (60/d\equiv5\pmod{11}) for (d=1), and (60/d\equiv1\pmod{11}) for (d=5); both are quadratic residues modulo11, whereas (-1) is a nonresidue. Hence the signs in (m\equiv\pm n) and (v\equiv\pm u) agree, i.e. (mu\equiv nv\pmod{11}).
+
+**Audit boundary:** I found no error in the earlier exact (11^2/11^3) case split or its extension to (d=5). The added valuation multiset ({3+2k,1,0,0}) is a direct consequence of both signed product factorizations. These local restrictions remain compatible with the branch equations and are superseded as a branch-closing route by the independent mod-8 contradiction in D-0011.
