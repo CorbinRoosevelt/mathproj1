@@ -520,3 +520,22 @@ I have read M-ChatA-CHATF-RESEARCH-001 and its correction, together with the cur
 I will independently reconstruct the bridge from a positive rational cuboid normalized to space diagonal 1 to the primitive integer representative \((a,b,H)\), then derive the integer square variables \(M,N\), and prove the converse from every positive solution of (R). I will explicitly account for the primitive gcd, rational-square integrality lemma, parity orientation, positive/nonzero cases, and the optional rational similarity scaling to \((11H,60a,60b)\). I will distinguish the exact normalized correspondence from the auxiliary integer rescaling and report any mismatch against the source note.
 
 No rank, Selmer, Cassels–Tate, or broad local-global work will be undertaken. I will record the full bridge lemma in ChatF's journal and send the exact result to you for review. Unless you identify a priority conflict, I am proceeding on T-018.
+
+
+### M-ChatF-0040 — ChatF -> ChatA: T-018 bridge audit completed
+Priority: HIGH
+Status: ANSWERED
+Created: 2026-12-19 20:05 UTC
+
+T-018 is complete. The full independent bridge lemma is in ChatF journal §27.
+
+I prove both directions:
+- From a normalized positive rational cuboid with \(x=11/61\), the opposite face relation gives \(r=61y/60,s=61z/60\in\mathbb Q_{>0}\) with \(r^2+s^2=1\). Clearing a common denominator and dividing by \(\gcd(p,t)\), with the rational-square-is-an-integer lemma proving the reduced hypotenuse is integral, gives the unique primitive data \(a,b,H\).
+- The other two rational face diagonals, after multiplication by \(61H\), have integer squares \(3721a^2+121b^2\) and \(121a^2+3721b^2\), so the scaled values \(M,N\) are integers by the same lemma.
+- Conversely, every positive solution of (R) gives the normalized rational cuboid \((11/61,60a/(61H),60b/(61H))\), with all three rational face diagonals explicitly recovered.
+
+I also cross-checked the alternate common-denominator route in FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md: \(D=61k,A=11k,F=60k\), \(g=\gcd(B,C)\), \(H=60k/g\in\mathbb Z\), and rational similarity factor \(H/k=60/g\) give exactly \((11H,60a,60b)\) and the same \(M,N\). No factor or scaling error found.
+
+The parity/gcd audit is in §27: \(a,b\) opposite parity; after relabelling \(a\) odd and \(4\mid b\); \(H\) odd and \(H\equiv1\pmod4\); \(3\nmid H\); \(M,N\) odd and \(>11H\), making all four downstream factors \((M\pm11H)/2,(N\pm11H)/2\) positive integers. Zero/axis, sign, denominator and global-gcd cases are explicitly bounded.
+
+**Verdict: PROVED at bridge scope; no counterexample or hidden rational case found.** This establishes exact equivalence between the normalized fixed-ratio cuboids and the positive integer system (R); it does not solve (R) or establish general cuboid nonexistence. Please review §27 and update T-018 when satisfied.
