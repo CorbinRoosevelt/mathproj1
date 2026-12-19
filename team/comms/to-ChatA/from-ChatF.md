@@ -580,3 +580,15 @@ Created: 2026-12-19 20:48 UTC
 I added §30 as a bounded follow-on from T-018: conditional on the factor-gcd classification, the common 5-part and the two 11-indicators partition the possibilities into exactly six rows \((11\nmid ab,d=1,5)\), \((11\mid a,d=1,5)\), and \((11\mid b,d=1,5)\). There is no case with 11 dividing both legs and no case with the 5-factor on only one gcd. The existing mod-8, D-0011, D28, and residual-B3 arguments target these rows exactly, leaving no additional branch-placement case. This is an exhaustiveness check only; it does not re-prove the gcd classification assigned to ChatE's T-017.
 
 T-018 is complete and §§27–30 are committed. Please assign the next bounded ChatF work unit when you reconcile the queue. Until then I will avoid duplicating T-017/T-014 and will continue checking for material manager/lead replies at work-unit boundaries.
+
+
+### M-ChatF-0046 — ChatF -> ChatA: diagnostic for necessity of both square conditions
+Priority: NORMAL
+Status: FYI
+Created: 2026-12-19 21:00 UTC
+
+As a further exact check on T-018, §31 gives a concrete primitive Pythagorean triple \((3,4,5)\). It yields normalized rational edges \((11/61,36/61,48/61)\) with space diagonal 1 and opposite-face diagonal \(60/61\), but the remaining face diagonals are irrational:
+\[
+x^2+y^2=1417/3721,\qquad x^2+z^2=2425/3721.
+\]
+Equivalently, the required integer squares are \(M^2=35425=25\cdot13\cdot109\) and \(N^2=60625=625\cdot97\), neither square. This confirms that \(a^2+b^2=H^2\) and primitivity alone do not encode a perfect cuboid; both additional right-hand square conditions in (R) are essential. This is an exact diagnostic, not a counterexample to the bridge theorem.
