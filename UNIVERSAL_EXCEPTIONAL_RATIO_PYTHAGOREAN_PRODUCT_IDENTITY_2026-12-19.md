@@ -176,24 +176,33 @@ A proof of impossibility does **not** follow from (2) alone: primitive Pythagore
 
 ## 7. A necessary gcd distinction in the 13/85 case
 
-For (p=13,n=85,m=84), the gcd in the universal product triple is
-[
-G:=gcd(1105,ab)=gcd(5cdot13cdot17,ab).
-]
-This is **not automatically one of the nine ordered pairs** ((g,h)) in the earlier 13/85 factor-gcd reduction. To avoid overloading notation, write those earlier factors as
-[
-g_0=gcd(b,85),qquad h_0=gcd(a,85).
-]
+For \(p=13,n=85,m=84\), the gcd in the universal product triple is
+\[
+G:=\gcd(1105,ab)=\gcd(5\cdot13\cdot17,ab).
+\]
+This is **not automatically one of the nine ordered pairs** \((g,h)\) in the earlier 13/85 factor-gcd reduction. To avoid overloading notation, write those earlier factors as
+\[
+g_0=\gcd(b,85),\qquad h_0=\gcd(a,85).
+\]
 The exact earlier result gives
-[
-g_0h_0=gcd(ab,85)=gcd(ab,5cdot17).
-]
-Since (gcd(a,b)=1) and (1105) is squarefree, the universal product-triple gcd is therefore exactly
-[
-oxed{G=g_0h_0,13^{epsilon_{13}},qquad
-epsilon_{13}=egin{cases}1&13mid ab,\\0&13
-mid ab.end{cases}}
-]
-Thus the nine old ordered ((g_0,h_0)) cases classify the 5- and 17-allocation only; a separate 13-adic split is required. The local support condition (3cdot11cdot19cdot23mid ab) is coprime to 1105 and does not decide this split. Also (gcd(H,ab)=1), so if (13mid ab), then (v_{13}(1105H^2)=1), and the primitive product triple has its first leg divided by exactly one factor of 13 when normalized by (G). Any use of the second Euclid parametrization in this case must retain this extra 13-adic alternative rather than silently identifying (G) with (g_0h_0).
+\[
+g_0h_0=\gcd(ab,85)=\gcd(ab,5\cdot17).
+\]
+Since \(\gcd(a,b)=1\) and \(1105\) is squarefree, the universal product-triple gcd is therefore exactly
+\[
+\boxed{G=g_0h_0\,13^{\epsilon_{13}},\qquad
+\epsilon_{13}=
+\begin{cases}
+1&13\mid ab,\\
+0&13\nmid ab.
+\end{cases}}
+\]
+Thus the nine old ordered \((g_0,h_0)\) cases classify the 5- and 17-allocation only; a separate 13-adic split is required. The local support condition \(3\cdot11\cdot19\cdot23\mid ab\) is coprime to 1105 and does not decide this split. Also \(\gcd(H,ab)=1\), so if \(13\mid ab\), then \(v_{13}(1105H^2)=1\), and the primitive product triple has its first leg divided by exactly one factor of 13 when normalized by \(G\). Any use of the second Euclid parametrization in this case must retain this extra 13-adic alternative rather than silently identifying \(G\) with \(g_0h_0\).
 
-This is an exact bookkeeping refinement, not an exclusion of (13mid ab) and not an impossibility proof.
+In particular, the eight algebraically allowed gcd values from these known gcd classifications are
+\[
+\boxed{G\in\{1,5,13,17,65,85,221,1105\}.}
+\]
+This is a list of allowed gcd values, not a claim that each is realized by a solution; additional local or global conditions may remove cases.
+
+This is an exact bookkeeping refinement, not an exclusion of \(13\mid ab\) and not an impossibility proof.
