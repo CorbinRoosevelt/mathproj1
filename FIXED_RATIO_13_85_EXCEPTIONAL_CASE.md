@@ -195,15 +195,15 @@ which lies on (14). Modulo 31 the curve has good reduction and \(P\) reduces to 
 
 The original problem is not merely the rational-point problem on this elliptic curve: it also requires the \(x\)-coordinate in (13) to be a rational square. Adjoining \(t=\sqrt{x}\) gives a double cover of the genus-one curve. The function \(x\) has four simple zeros above \(x=0\) and four simple poles above \(q=0\), so this cover is branched at eight points and has genus five by Riemann–Hurwitz. This identifies a concrete higher-genus obstruction, but does not classify its rational points.
 
-## 5. Exact status and next bottleneck
+## 6. Exact status and next bottleneck
 
 What is proved in this note:
 - the exceptional denominator is \(85\);
 - the primitive simultaneous-square system (1);
 - the factor identities (3)–(4);
-- the sharp gcd bounds (5), the square-pair representation (8), and the nine cases (9);
+- the exact gcd equalities (5), the square-pair representation (8), and the nine cases (9);
 - the local necessary condition (11);
 - the second Pythagorean relation (12);
-- the genus-five square-\x-cover (13) above a positive-rank elliptic curve (14).
+- the genus-five square-\(x\)-cover (13) above a positive-rank elliptic curve (14).
 
 What is **not** proved: that any of the nine gcd cases is impossible. The next meaningful target is to classify the rational points on the genus-five square-\(x\) cover in (13), then impose the fixed \(\{5,17\}\)-gcd allocation and the four forced \(p\equiv3\bmod4\) leg allocations. No nonexistence conclusion is claimed.
