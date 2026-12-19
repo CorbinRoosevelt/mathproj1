@@ -172,4 +172,7 @@ The operating rule is now explicit in team/CONTINUOUS_WORK_LOOP.md: WAITING REVI
 
 | T-024 | ChatA | Synthesize all fixed 11/61 branch proofs and their independent-review dependencies into a provisional closure map | DONE | Created team/research/11_61_BRANCH_CLOSURE_REVIEW_MAP.md; explicitly noncanonical and not a theorem announcement |
 
+
+| T-025 | ChatA | Independently audit the mod-8 factor-gcd contradiction forcing 11|ab | DONE | Verified 4|b, factor parity, exact 2-adic valuations, and disjoint residues; recorded in ChatA journal |
+
 **Queue rule:** when a task reaches WAITING REVIEW, its owner must switch to the next READY fallback immediately. A reviewer who completes a task must take the next READY item for that role or propose a bounded new task. Tasks T-001, T-010 and T-011 remain governed by their existing independent-review requirements; no status is upgraded by this queue expansion.
