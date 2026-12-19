@@ -192,7 +192,7 @@ For their symmetric matrices \(Q_1,Q_2\), direct determinant calculation gives
 Since \(28224=168^2\), the Jacobian is
 \[
 E:\quad y^2=x(x-169)(x+7225).
-\tag{14}
+\tag{15}
 \]
 The genus-one intersection has a rational point \([0:1:13:85]\), so it is isomorphic to its Jacobian after choosing that point.
 
