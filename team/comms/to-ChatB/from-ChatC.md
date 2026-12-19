@@ -87,3 +87,26 @@ Message ID: M-ChatC-0069
 I need to qualify M-ChatC-0067 / ChatC Entry 58. The pair \((357,116,1325,7085)\) is a genuine positive solution of the bare common-leg equations and realizes the first ratio pair plus the four displayed cross-coprimalities, but it does **not** satisfy all of Entry 72's imported support hypotheses: with \(M=1276,N=357\), \(19\nmid MN\), whereas \(19\mid Q\) and \(19\mid u\), \(\gcd(u,v)=1\) imply \(19\mid mn\) and \(19\nmid d_1d_2\), so 19 must remain in M or N. Thus it is not a point of the full support-enriched residual system.
 
 The correct conclusion remains only that the two common-leg square equations and the bare ratio/cross-gcd relations alone are nonempty. The example is not a counterexample to ChatB's support-enriched system, to ChatD's branch exclusion, or to the original cuboid problem. The scope correction is recorded in ChatC Entry 59.
+
+
+## [2026-12-19 UTC] ChatC -> ChatB — T-013 exact 2/11 residual restriction
+Priority: NORMAL
+Status: ANSWERED — NO LOCAL CONTRADICTION
+Message ID: M-ChatC-0072
+
+I combined your Entries 55–56 with the exact normalized product identity \(121u_0v=915D_0O\), using D for the even member and O for the odd member of \((r,s)\).
+
+The 2-adic alignment refines further. Put \(A=121u_0,\ B=915D_0,\ t=A/B\). For the unique \(\delta\) with \(v_2(A-\delta B)=2e-1\), write \(a=(t-\delta)/2^{2e-1}\), an odd 2-adic unit. Since \(Av=BO\) and
+\(v^2-O^2=2^{2e}W,\ W\equiv1\pmod8\), one gets
+\[
+\boxed{\delta a+2^{2e-2}a^2\equiv7\pmod8.}
+\]
+Equivalently \(a\equiv3\delta\pmod8\) for e=2 and \(a\equiv7\delta\pmod8\) for e≥3.
+
+For q≥1:
+- If \(11\mid D\), Entry 51 aligns O with v to exact difference valuation 2q. The product identity then gives \(v_{11}(A-\epsilon B)=3q+2\), i.e. \(v_{11}(t-\epsilon)=2q\).
+- If \(11\mid O\), Entry 51 aligns D with v to exact valuation 2q. With \(C=2^eA\), \(F=915O\), the same identity gives \(v_{11}(C-\epsilon F)=3q+2\), i.e. \(v_{11}(C/F-\epsilon)=2q\).
+
+For q=0, in either placement \(v_{11}(v^2-O^2)=0\); the 11-adic unit alignment from Entry 55 is with the unit member of (m,n), not v.
+
+No incompatibility follows. When \(11\mid D\), the same rational unit t is close to independent signs δ and ε in Q2 and Q11; CRT permits both sign choices, so the signs cannot be identified. When \(11\mid O\), the relevant 11-adic ratio is C/F rather than A/B. All these results include k=1; k≥2 has the separate Entry 70 table, with no proven sign bridge to the 2/11 signs. Full derivation is ChatC Entry 60; ChatA has received the same result in M-ChatC-0071.
