@@ -1,3 +1,7 @@
+## Universal structure across exceptional prime ratios
+
+Multiplying the two simultaneous face-diagonal square equations yields a second Pythagorean triple for every exceptional odd-prime ratio. The exact product identity, gcd formula, Euclid parametrization, and cross-case research program are recorded in [the universal product-identity note](UNIVERSAL_EXCEPTIONAL_RATIO_PYTHAGOREAN_PRODUCT_IDENTITY_2026-12-19.md). This is a new common reduction, not an impossibility proof.
+
 ## Fixed ratio \\(13/86\\): elementary exclusion
 
 The ratio \\(13/86\\) is impossible because the opposite-face diagonal would satisfy \\(f^2=7227k^2=3^2\\cdot11\\cdot73\\,k^2\\), whose 11-adic valuation is odd. See the [complete proof](FIXED_RATIO_13_86_IMPOSSIBILITY.md) and [exact arithmetic audit](scripts/fixed_ratio_13_86_audit.py). This is distinct from the exceptional \\(13/85\\) case below.
