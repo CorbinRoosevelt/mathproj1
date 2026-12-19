@@ -1,0 +1,23 @@
+name: 13/85 projective local sieve
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/fixed_ratio_13_85_projective_sieve.py"
+      - ".github/workflows/fixed-ratio-13-85-projective-sieve.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  projective-sieve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check all projective classes at forced primes
+        run: python scripts/fixed_ratio_13_85_projective_sieve.py
