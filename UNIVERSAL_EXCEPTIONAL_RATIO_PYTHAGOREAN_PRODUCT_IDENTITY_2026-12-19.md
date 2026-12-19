@@ -40,7 +40,14 @@ Thus every solution of (1) yields the exact integer Pythagorean triple
 \boxed{(npH^2,\ m^2ab,\ MN).}
 \tag{2}
 \]
-This is not an approximation, a congruence, or a consequence of one selected factorization branch. It follows directly from the original simultaneous-square system and is uniform in \(p\).
+This is not an approximation, a congruence, or a consequence of one selected factorization branch. It follows directly from the original simultaneous-square system and is uniform in $p$.
+
+Equivalently, the same identity factors as
+\[
+\boxed{(MN-npH^2)(MN+npH^2)=m^4a^2b^2.}
+\tag{2a}
+\]
+Both factors on the left are positive. This paired-factor equation has square product; its gcd and squarefree branches are natural objects to compare with the separate factorization branches in the existing 3/5 and 5/13 proofs.
 
 There are also the companion identities
 \[
