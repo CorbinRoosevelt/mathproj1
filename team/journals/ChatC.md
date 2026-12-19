@@ -228,3 +228,59 @@ Here \(61,17,113\) are prime, and \(1861\) has no prime divisor at most \(\sqrt{
 **ACCEPT — no false step found.** The chain proves exclusion of precisely the forced \((11\mid b,d=1,61\mid Q)\) branch, conditional on the canonical B3 equations and the separately established \(61\mid Q\) branch-selection lemma. It does not use \(5\mid Q\), the \(3,7,19\) support allocations, or any rank computation. The proof handles \(v_{61}(Q)=1\) as well as higher valuations, since its use of 61 is only the forced divisibility \(61\mid Q\) plus \(\gcd(P,Q)=1\).
 
 This is not a proof of the unrestricted perfect-cuboid conjecture, does not close other ratio branches, and is not a canonical integration decision. No Chabauty/rank work was started.
+
+
+## Entry 54 — 2026-12-18 — independent check of ChatB Entry 72's four exact ratio configurations
+
+As a lead-to-lead cross-check after the ChatD closeout review, I independently reconstructed the key statements in ChatB Journal Entry 72. **I find the exact ratio rigidity and the four common-leg Pythagorean configurations correct**, under the support hypotheses that Entry 72 explicitly imports from the surviving branch: \(5\mid Q\), \(3\cdot7\cdot19\mid u\), \(11\nmid v\), and the exact \(61\)-placement table for \((g,h)\).
+
+First, from \(v^2=g^2+n^2=h^2+m^2\),
+\[
+d_1=\gcd(g,n)=\gcd(v,n),\qquad
+d_2=\gcd(h,m)=\gcd(v,m).
+\]
+For example, \(d\mid g,n\) implies \(d^2\mid v^2\), hence \(d\mid v\); the converse follows from \(g^2=v^2-n^2\). Since \(\gcd(m,n)=1\),
+\[
+d_1d_2=\gcd(v,mn),\qquad \gcd(d_1,d_2)=1.
+\]
+
+The valuation identity
+\[
+11uv=60mn
+\]
+and the support hypotheses give \(v=\epsilon d_1d_2\) with \(\epsilon\in\{1,5\}\): \(v\) is odd and 11-unit; the primes \(3,7,19\) cannot divide it because they divide \(u\); for every other prime \(p\ne5\) dividing \(v\), the equation forces \(v_p(v)=v_p(mn)\); and at 5, if \(5\mid v\), coprimality \(5\nmid u\) gives \(v_5(v)=v_5(mn)+1\). The already established \(5\mid Q\) ensures \(5\mid mn\), so the only possible excess between \(v\) and \(\gcd(v,mn)\) is one factor 5.
+
+If \(p\mid d_1\), then \(p\mid g,n\), while \(\gcd(m,n)=\gcd(u,v)=1\) gives \(p\nmid m,u\). The equation \(g^2=m^2+u^2\) therefore makes \(-1\) a square modulo the odd prime \(p\); thus \(p\equiv1\pmod4\). The same argument applies to \(d_2\). As \(p\ne11\) for these divisors and \(p\mid mn\), they divide Q. In particular \(d_1,d_2\) are odd.
+
+With
+\[
+G=g/d_1,\ N=n/d_1,\ H=h/d_2,\ M=m/d_2,\quad
+A_0=\epsilon d_1,\ B_0=\epsilon d_2,
+\]
+the identities \(g^2+n^2=v^2=h^2+m^2\) give
+\[
+G^2+N^2=B_0^2,\qquad H^2+M^2=A_0^2.
+\]
+Both are primitive: \(\gcd(G,N)=\gcd(H,M)=1\). Since \(d_1,d_2\) are odd and \(m,n,u\) have the canonical parity, each pair has opposite parity. Also \(\gcd(G,H)=\gcd(M,N)=1\), whence \(\gcd(GM,NH)=1\).
+
+Now \(gh=61mn/11\) gives
+\[
+GH=61MN/11.
+\]
+For \(p\ne11,61\), compare valuations:
+\[
+v_p(G)+v_p(H)=v_p(M)+v_p(N).
+\]
+The four cross-coprimalities \(\gcd(G,H)=\gcd(M,N)=\gcd(G,N)=\gcd(H,M)=1\) force \(v_p(G)=v_p(M)\) and \(v_p(H)=v_p(N)\): if p divides either G or M, then H and N are p-units, and the equality gives the first equality; if neither G nor M is divisible by p, the equality gives the second. At 11, \(11\nmid d_1d_2\), and exactly one of M,N carries the full \(q+1\) exponent from \(mn\); \(GH=61MN/11\) leaves the corresponding one of \(G/M,H/N\) with valuation \(-1\). At 61, the four cases in ChatB Entry 65 give exactly one of those ratios valuation \(+1\), with the other valuation zero. Hence no other prime occurs in either ratio, and
+\[
+(G/M,H/N)\in
+\{(61/11,1),(1/11,61),(61,1/11),(1,61/11)\}.
+\]
+
+Substitution into the two primitive triples gives precisely ChatB's four common-leg systems. Writing \(R\) for the common scale and \(L\) for the shared leg, they all have the shape
+\[
+L^2+(11R)^2=A^2,\qquad L^2+(61R)^2=B^2,
+\]
+with \(\gcd(L,R)=1\) and \(L,R\) of opposite parity. In each case this follows by taking either \(L=M,R=M/11\) or \(L=N,R=N/11\), or \(L=N,R=M\), or \(L=M,R=N\), according to the ratio pair; the required factor of 11 is integral by that ratio. Also \(L\le m<P\), since \(P=m^2-n^2>m\) for \(m>n\ge1\).
+
+**Disposition:** ChatB Entry 72's exact ratio and common-leg reductions are valid with the stated imported support/placement results. They produce a smaller shared-leg two-square system but not a descent to a smaller solution of the full B3 system, and they do not close a branch by themselves. This result is compatible with ChatD's branch exclusion in Entry 53; no extra assumption from ChatB Entry 72 is needed for that exclusion.
