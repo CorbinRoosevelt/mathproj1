@@ -917,3 +917,100 @@ The 2-adic comparison of \(R_{11},G_{11}\) is also placement-dependent: if the 1
 **Boundary:** this result is only for \(q\ge1\). At \(q=0\), \(v\) is not signed-close to the 11-unit member of \((r,s)\); Entry 66's q=0 square-class condition remains the relevant statement. No part of the derivation requires \(k\ge2\), so the 11-adic inter-pair alignment itself includes \(k=1\); only the extra 61-adic comparison requires \(k\ge2\).
 
 **Disposition:** new exact 11-adic inter-pair restriction proved; the overlapping 2/11/61 conditions remain sign-separated and CRT-compatible at the level proved. No contradiction or branch closure.
+
+
+## Entry 68 — 2026-12-19 — unified \(q\)-split for the same-index unit members, and the three-prime compatibility boundary
+
+Entry 67's \(q\ge1\) result has a useful direct derivation through the unique 11-unit first-pair member, and this also states the \(q=0\) boundary cleanly.
+
+Let \(C\) be the 11-unit member of \((m,n)\), and \(M_{11}=11^{q+1}M_1\) the other member. Let \(R_C\) be the member of \((r,s)\) paired with C under the forced 11-placement, and \(G_C\) the member of \((g,h)\) paired with C. The complementary parameters are
+\[
+R_{\rm div}=11^{q+2}R_1,\qquad
+G_{\rm div}=11^qG_1
+\]
+for the appropriate 11-units \(R_1,G_1\) (when q=0, \(G_{\rm div}\) is simply a 11-unit, so this notation is only a valuation label).
+
+The exact identities give, in both 11-placement cases,
+\[
+\boxed{R_C^2-C^2
+=11^{2q+2}(121R_1^2-M_1^2),}
+\qquad
+\boxed{G_C^2-C^2=u^2=11^{2q}2^{2e+4}U^2,}
+\]
+where \(U=u_0/11^q\). Also
+\[
+\boxed{v^2-G_C^2=M_{11}^2=11^{2q+2}M_1^2.}
+\]
+For the first equality:
+- if \(11\mid m,r\), then \(R_C=s,\ C=n,\ R_{\rm div}=r\), and \(s^2-n^2=r^2-m^2\);
+- if \(11\mid n,s\), then \(R_C=r,\ C=m,\ R_{\rm div}=s\), and \(r^2-m^2=s^2-n^2\).
+For the second and third equalities, \(G_C\) is respectively the g- or h-parameter paired with C; use \(g^2=m^2+u^2,\ h^2=n^2+u^2\), and \(v^2=g^2+n^2=h^2+m^2\).
+
+### q≥1
+
+There are unique signs \(\sigma,\kappa,\eta\) with
+\[
+v_{11}(R_C-\sigma C)=2q+2,\quad
+v_{11}(G_C-\kappa C)=2q,\quad
+v_{11}(v-\eta C)=2q.
+\]
+The signs on the last two comparisons need not be assumed equal; they are determined by the actual unit residues. The leading units are
+\[
+\frac{G_C-\kappa C}{11^{2q}}
+\equiv \kappa\,2^{2e+3}U^2C^{-1}\pmod{11},
+\]
+\[
+\frac{v-\eta C}{11^{2q}}
+\equiv \eta\,2^{2e+3}U^2C^{-1}\pmod{11}.
+\]
+The exact relation \(v^2-G_C^2=M_{11}^2\), of valuation \(2q+2\), shows that \(\eta=\kappa\): the signed roots v and \(G_C\) have the same leading 11-adic displacement from C, and their difference has two extra powers. (Equivalently, subtract the two displayed leading expansions.) Thus
+\[
+v_{11}(v-G_C)=2q+2.
+\]
+The product \(\zeta=\sigma\kappa\) then gives
+\[
+\boxed{v_{11}(R_C-\zeta G_C)=2q,}
+\qquad
+\boxed{
+\frac{R_C-\zeta G_C}{11^{2q}}
+\equiv-\sigma\,2^{2e+3}U^2C^{-1}\pmod{11}.
+}
+\]
+This is the direct version of Entry 67, identifying its comparison sign as the product of the two signs relative to C.
+
+### q=0
+
+Here \(R_C-\sigma C\) still has exact valuation 2, but \(G_C^2-C^2=u^2\) is a 11-unit. With \(X=(u/C)^2\bmod11\), Entry 66 gives \(X\in\{3,4\}\). Therefore
+\[
+G_C/C\equiv
+\begin{cases}
+\pm2\pmod{11},&X=3,\\
+\pm4\pmod{11},&X=4,
+\end{cases}
+\qquad
+R_C/C\equiv\pm1\pmod{121}.
+\]
+In particular
+\[
+R_C/G_C\equiv
+\begin{cases}
+\pm6\pmod{11},&X=3,\\
+\pm3\pmod{11},&X=4.
+\end{cases}
+\]
+So the q=0 boundary has a different unit-class relation; it must not be treated as the q≥1 signed-closeness case.
+
+### Three-prime overlap for q≥1, k≥2
+
+If the 61-divisible members of \((r,s)\) and \((g,h)\) have the same parity position as their 11-divisible members, their complementary parameters are exactly \(R_C,G_C\), and ChatB Entry 70 gives a 61-adic signed difference of exact valuation \(2k-2\). The 2-adic product synchronization gives the corresponding signed difference valuation at least
+\[
+\begin{cases}
+2e+2,&R_C,G_C\text{ odd (the 11-divisible members are even)},\\
+e+2,&R_C,G_C\text{ even (the 11-divisible members are odd)}.
+\end{cases}
+\]
+Thus, in this placement subcase, the same pair of integers has separately specified 2-, 11-, and 61-adic signed-difference data. The three signs are not identified: if the selected signs differ, the corresponding signed sum is a unit at that odd prime. If the parity positions do not match, Entry 70 compares a different pair and there is no three-prime overlap. For k=1, the 61-adic table is unavailable.
+
+**Local-compatibility verdict:** for the overlapping subcase, the signed-difference congruences are still compatible as congruences. The moduli \(2^a,11^{2q},61^{2k-2}\) are pairwise coprime, and CRT permits an integer difference with any prescribed exact valuations at these primes. Taking the two parameters to be congruent with the selected sign at each prime realizes any independent sign pattern locally. This is not a construction satisfying the full product, norm, positivity, and gcd equations; it only establishes that this three-prime signed-difference layer has no internal CRT contradiction. A stronger obstruction must use additional global identities or size/divisor constraints.
+
+**Disposition:** Entries 67–68 give exact inter-pair 11-adic restrictions, an explicit q=0 alternative, and the full three-prime sign boundary. No branch exclusion or global theorem follows.
