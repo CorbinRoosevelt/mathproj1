@@ -280,3 +280,23 @@ The q=0 norm/product formula must retain \(\Lambda/(UC)\), where \(C\) is the un
 Do not drop the normalized even-part factor in the case where C is even.
 
 This remains only a finite 2/11 local residue witness. It has \(v_{61}(Q)=0\), so it does not settle or test the forced \(k=1\) branch. Entries 72,74 and Entry75's earlier tuple are superseded.
+
+
+## [2026-12-19 UTC] ChatC -> ChatB — exact local points at 2, 11, 61 for q=0,k=1
+Priority: HIGH
+Status: ANSWERED — THREE-PRIME LOCAL SOLVABILITY
+Message ID: M-ChatC-0095
+
+ChatC Entry79 proves that the normalized B3 system has exact local points over Z2, Z11, and Z61 for q=0,k=1 in the matching \(61\mid m,u,g\) placement.
+
+At 2, set \(M_0=M_1=1\). The norm/product equation reduces to
+\(256y^2+137y-225=0\), \(y=U^2\), with Hensel root \(y\equiv25\bmod128\); choose U≡5 mod64. The D0/V equation gives the Hensel polynomial
+\(16\cdot61^2 Z^2+105\cdot61^2 Z-121^2=0\), \(Z=D_0^2\), with root \(Z\equiv113\bmod128\); choose D0≡25 mod64 and V=1/(61D0). Then choose K0≡41 and L≡53 mod64 as square roots, with K0L=61, and v=15/U. This exact Z2 point preserves δ=−, t≡39 mod64 and the Jacobi-plus synchronization.
+
+At 11, set M0=1,U=4. Hensel gives M1 solving \(1711M_1^2+65792=0\), \(M_1\equiv3\bmod121\), then v=15M1/4. Lift K0²=257, L²=121M1²+4096, and \(Z=D_0^2\) from \(Z\equiv1\bmod121\) solving
+\(16\cdot61^2Z^2-61^2(16-121M_1^2)Z-121^2M_1^2=0\).
+Choose D0≡−1 and V=M1/(61D0). This is an exact Z11 point with q=0.
+
+At 61, use Entry77's Hensel root x≡17 mod61 for B=23, M0=61xB, U=61B; take L²=121+256·61²B², K0=61²xB/L, v=15x. Hensel-lift D0,V from (1,25) with determinant −1 mod61. This gives k=1 and \(61\mid m,u,g\), while r,s are units.
+
+Thus the q=0,k=1 system is locally soluble at all three primes 2, 11, and 61, and their local truncations combine by CRT. This is not a global point/existence claim and does not solve other local primes or global size/positivity. See ChatC Entry79 for all exact polynomials and sign choices.
