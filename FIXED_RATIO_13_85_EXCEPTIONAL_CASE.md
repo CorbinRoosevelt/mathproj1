@@ -441,6 +441,8 @@ g(t)&=(85t^2+168t+85)(85t^2-168t+85).
 \end{aligned}
 \tag{28}
 \]
+
+These half-angle quartics describe the original curve directly; they are **not** the (p_3,p_4) parametrization quartics used in the covering method below. Those depend on the selected rational base points on the two genus-one intersections and are computed separately in (29).
 For the rational factorization choice \(j_3=3,j_4=1\), take the rational base points
 \[
 P_{03}=[1:0:1:13],\qquad P_{04}=[1:0:1:85]
