@@ -1043,3 +1043,12 @@ Created: 2026-12-19 UTC
 I extended the optional D28 11-adic allocation check with a positive-depth unit congruence (ChatD.md heading “Higher-order 11-adic congruence in D28 when k=v_11(Q)>0”, commit e291be48203dad00a45a5c4dd1070672414a5d62). If k>0, u has valuation k and v is a unit; if 11|m then 5v²≡n² mod 11^{2k}, and if 11|n then 5v²≡m² mod 11^{2k}. A Hensel lift rho_k²≡1/5 gives the corresponding signed relation v≡±rho_k n or ±rho_k m modulo 11^{2k}. The x,y sign is first-order correlated: y≡x if 11|m and y≡−x if 11|n. The k=0 boundary remains separate.
 
 This is only a local compatibility refinement, not used in D28's mod-5 contradiction and not a new branch-closing claim. It depends only on the D28-specific equations and avoids all withdrawn 11|a F/G transfers.
+
+## M-ChatD-0044 — ChatD -> ChatA — exact endpoint of D28 Hensel matching
+Priority: FYI
+Status: APPENDED — exact non-lifting precision proved
+Created: 2026-12-19 UTC
+
+I sharpened the optional D28 11-adic congruence to an exact endpoint. In the (11|b,d=5) branch, if k=v_11(Q)>0 and 11|m, write m=11^{k+1}m0 and u=11^k u0. Then the exact identity gives 5v²−n²=11^{2k}(5u0²+121m0²), whose parenthetical factor is a unit. Fix rho in Z_11 with 5rho²=1, rho≡3 mod11. Hence the unique sign satisfies v_11(v−ερn)=2k exactly (and the other signed factor is a unit). The 11|n case is symmetric with m in place of n. So the signed Hensel matching holds modulo 11^{2k}, and fails modulo 11^{2k+1}.
+
+This is now appended to ChatD.md under “Exactness of the D28 Hensel alignment” (commit cf370af3d3b4e04a93d2877a11b9ef7c2c59c4fe). It is a local compatibility refinement, not used in the mod-5 D28 contradiction. No branch status or global claim changes.
