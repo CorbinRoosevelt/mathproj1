@@ -92,6 +92,20 @@ There are only nine possible ordered gcd pairs:
 \tag{9}
 \]
 
+The 5- and 17-adic orientations are exact. For either \(q\in\{5,17\}\):
+- If \(q\mid b\), then \(q\mid g\), \(q\nmid h\), and \(q\nmid H\). Equations (6)–(7) force
+  \[
+  v_q(uv)=v_q(b)-1,\quad q\nmid(u^2+v^2),\quad
+  v_q(r^2+s^2)=1,\quad q\nmid rs.
+  \]
+- If \(q\mid a\), the symmetric conclusion is
+  \[
+  v_q(rs)=v_q(a)-1,\quad q\nmid(r^2+s^2),\quad
+  v_q(u^2+v^2)=1,\quad q\nmid uv.
+  \]
+
+For example, in the first case \(v_q(g)=1\), while \(v_q(85H)=1\), so (6) gives \(q\nmid u^2+v^2\); (7) gives \(v_q(r^2+s^2)=1\). These conditions are compatible with \(q\equiv1\pmod4\), so they do not yet eliminate a gcd case.
+
 ## 3. Local residue obstruction
 
 For \(p\in\{3,11,19,23\}\), suppose \(p\nmid ab\) and put \(t=(a/b)^2\bmod p\). Then \(t\) is a nonzero square and (1) forces all three residues
