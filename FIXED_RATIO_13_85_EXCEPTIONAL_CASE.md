@@ -299,7 +299,7 @@ comes from \(t=1/9\), \(z=1850/81\) on \(E_f\). Its reductions have
 \#E(\mathbb F_{19})=24,\quad
 \#E(\mathbb F_{31})=40,
 \]
-while \(P\bmod31=(24,6)\) has exact order 10. The gcd of the three group orders is 8; by Mazur's theorem the rational torsion has no 31-primary part, so reduction at 31 is injective on rational torsion. Thus \(P\) is non-torsion and \(\operatorname{rank}E(\mathbb Q)\ge1\). The finite-field arithmetic is checked by [the point audit](scripts/fixed_ratio_13_85_elliptic_point_audit.py).
+while \(P\bmod31=(24,6)\) has exact order 10. Mazur's bound \(\#E(\mathbb Q)_{\rm tors}\le16\) excludes 19- and 31-primary torsion. Reduction at 19 and 31 is therefore injective on rational torsion, whose order divides \(\gcd(24,40)=8\). In particular reduction at 31 is injective, and the order-10 reduction proves that \(P\) is non-torsion. Hence \(\operatorname{rank}E(\mathbb Q)\ge1\). The finite-field arithmetic is checked by [the point audit](scripts/fixed_ratio_13_85_elliptic_point_audit.py).
 
 ## 8. A full elliptic decomposition of the genus-five Jacobian
 
