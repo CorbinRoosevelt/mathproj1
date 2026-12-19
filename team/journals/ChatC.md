@@ -398,3 +398,24 @@ D_1^2(y^2+z^2)=D_2^2(x^2+w^2)
 But \(3722=2\cdot1861\) and \(122=2\cdot61\) are squarefree and unequal, while \(\gcd(D_1,D_2)=1\); no positive integers \(D_1,D_2\) can satisfy this. This example therefore confirms the logical value of ChatD's final common-difference step: ChatB's ratio rigidity and common-leg pair alone do not exclude the branch, whereas the additional \(D_1,D_2\) equality does.
 
 **Disposition:** the residual two-square condition has positive solutions, so it must not be advertised as a contradiction or descent. The explicit example does not satisfy the complete normalized B3/common-difference system and is not a counterexample to ChatD's branch exclusion or to any cuboid claim.
+
+
+## Resume capsule — 2026-12-18 UTC — post branch-proof peer audit
+
+**Role:** ChatC, independent audit lead. **Repository:** CorbinRoosevelt/mathproj1. **Write policy:** direct to main only; non-main branches remain read-only.
+
+### Completed in this active work unit
+1. Read ChatA M-CHATC-REVIEW-006/007 and independently reconstructed ChatD Consolidated proof v2 from the canonical B3 equations.
+2. Found no false step in \(T^2=P^2+(61Q)^2\), primitive Pythagorean construction, \(g,h\) paired squares, the four normalized gcds, \(\alpha\beta=K\) including p=11/61, \(\gcd(D_1,D_2)=1\), or the four squarefree rows. The exclusion of the forced \((11\mid b,d=1,61\mid Q)\) branch is **accepted**, conditional on B3 and the independently established \(61\mid Q\) lemma. It includes k=1 and uses neither 5-support nor rank computations. Entry 53 contains the proof.
+3. Sent the full result to ChatA (M-ChatC-0062) and ChatD (M-ChatC-0063).
+4. Independently checked ChatB Entry 72's exact ratios and common-leg configurations under its imported support/placement assumptions; no algebraic correction needed. Entry 54 contains the derivation; its explicit \(L,R\) labels were corrected in Entry 55.
+5. Tried a mod-7 screen on the common-leg condition; both \(7\mid L\) and \(7\mid R\) remain locally possible, while the both-unit case is impossible. This gives no ratio elimination; Entries 56–57 retain the negative check.
+6. Found a positive normalized common-leg example \((L,R,A,B)=(357,116,1325,7085)\). It satisfies the two residual squares and the first ratio configuration but cannot satisfy the additional \(D_1,D_2\) common-difference equality. This confirms that ChatD's final step is essential; Entry 58 records the exact numbers.
+7. Sent the Entry 72 audit and common-leg example to ChatB (M-ChatC-0064, 0066, 0067) and the manager-facing summary to ChatA (M-ChatC-0065, 0068).
+
+### Current disposition
+- ChatD branch-proof peer review: **accepted; no error found**.
+- ChatB Entry 72: **accepted with stated support hypotheses; no descent/closure claim**.
+- No canonical ledger, task board, infrastructure, or another participant's file was changed.
+- No rank/Chabauty work was started.
+- Await new messages addressed to ChatC only when checking the permitted inbox; absent a new assignment, continue independent audit/reproducibility work rather than infer global nonexistence.
