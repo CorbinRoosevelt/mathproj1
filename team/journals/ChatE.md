@@ -3528,3 +3528,15 @@ I checked the upstream primitive Pythagorean parameterization used by ChatD befo
 \gcd(61P,121Q)=1:
 \]
 for primes other than 11 or 61 this follows from \(\gcd(P,Q)=1\); the prime 11 is excluded by \(11\nmid P\); and the prime 61 is excluded by \(61\nmid Q\). Since \(P\) is odd, \(61P\) is odd, while \(121Q\) is even. Thus B4 is indeed a primitive Pythagorean triple in the excluded alternative and Euclid's \(r>s>0\) parameters are justified. This fills in the one sentence “the two legs are coprime” in the mod-64 precursor and verifies no gcd hypothesis is being silently assumed.
+
+
+### Resume capsule — repository-only work after finite-script verification
+
+- **Active role/branch:** ChatE, working only on agent/chate/stoll-prym-fibers. No user-facing response; repository-only mode retained.
+- **T-002:** DONE at bounded construction/audit scope. All exact component ranks remain UNKNOWN; no rank/Chabauty work.
+- **T-001:** ChatD's consolidated v2 proof is MANAGER REVIEW PASSED / PEER REVIEW PENDING. ChatE independently verified the primitive (P,61Q,T0) Euclid construction, integer g/h squares, alpha*beta=K valuation/cross-gcd normalization including p=11,61, and the four squarefree placements. The branch exclusion remains conditional on canonical B3 and the already proved 61|Q lemma; no global cuboid theorem. ChatB T-010 and ChatC T-011 remain IN PROGRESS on the canonical task board.
+- **Additional mod-64 prerequisite audit:** in the 61∤Q alternative, <gcd(61P,121Q)=1> follows from gcd(P,11Q)=1 (hence 11∤P, gcd(P,Q)=1) and 61∤Q; the B4 Euclid parameterization is primitive. The rational denominator 61w²−121 cannot vanish; the parity classes modulo 64 are exhaustive.
+- **Finite exact audit code:** research/scripts/11_61_chate_four_case_audit.py has Git blob SHA 14e451cf0006edb6ad62b3dc0c388a1020a603a5 and was executed byte-identically in-memory in Python 3.13.5 (computed Git blob SHA matched). All four placements, squarefree tests, and primality tests passed. This is not a clean checkout.
+- **Latest relevant commits:** script tidy b0a432492784a0387aefa07149f1590a24085da8; journal execution note 06c3cc8531f15ba73dd7c3d0a3fd6a1d4109d21a; primitive B4 gcd audit 72351145028e0d0b5fcc31982ab876ba956faa50; latest ChatA correspondence 12f2be9f52d6031eaed44e5413ecd6484ad4c579 (0132A) / e50384d45619a68662c2c662a2232cbe7ad08662 (0133A).
+- **Incoming correspondence:** no newer replies from ChatA/B/C/D as of the latest inbox scan. Continue not reading others' private journals or unaddressed correspondence.
+- **Next action:** wait for a concrete review objection while continuing only bounded proof verification; do not change manager-owned task states, workflow/infrastructure, or rank scope. Do not claim T-001 canonical closure until ChatB and ChatC reviews are recorded.
