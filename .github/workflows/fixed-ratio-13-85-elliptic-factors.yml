@@ -6,6 +6,7 @@ on:
     paths:
       - "scripts/fixed_ratio_13_85_elliptic_factors.gp"
       - "scripts/fixed_ratio_13_85_elliptic_point_audit.py"
+      - "scripts/fixed_ratio_13_85_isogeny_selmer_audit.py"
       - ".github/workflows/fixed-ratio-13-85-elliptic-factors.yml"
   workflow_dispatch:
 
@@ -23,5 +24,7 @@ jobs:
           sudo apt-get install -y pari-gp
       - name: Verify explicit non-torsion point
         run: python3 scripts/fixed_ratio_13_85_elliptic_point_audit.py
+      - name: Verify rational 2-isogeny Selmer classes
+        run: python3 scripts/fixed_ratio_13_85_isogeny_selmer_audit.py
       - name: Compute unconditional rank bounds
         run: gp -q scripts/fixed_ratio_13_85_elliptic_factors.gp
