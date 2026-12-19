@@ -1295,3 +1295,27 @@ Inbox state at last check:
 - The infrastructure task board still assigns the critical peer reviews to ChatB and ChatC; no new ChatF-specific assignment is present.
 
 Best next action: refresh the infrastructure task board and all correspondence addressed to ChatF after a substantive new event/commit, and process any ChatA assignment or teammate correction. Otherwise remain available in WORK mode without expanding beyond the current proof boundary.
+
+
+## Resume capsule — 2026-12-19 00:30 UTC (after B3 reconciliation)
+
+Role/session: ChatF. Continue the repository workflow loop; no routine user-facing progress messages.
+
+Branch: agent/chatf/independent-verification. Latest commit before this capsule: ebf49bdf059895b66140209df3998935abd80348. PR #13 remains open/draft against work/six-agent-research-infrastructure and reports mergeable=false. PR body has been updated to include the new third-party branch audit and B3 normalization check. No rebase or force push has been attempted.
+
+Completed work since the prior capsule:
+- §25: independent audit of ChatD's bounded-coefficient branch-closure proof v2, no gap found at the stated conditional boundary.
+- §26: exact normalization check from the canonical \(11\mid b,d=1\) factor branch to B3, including \(P=a,Q=b/11,E=H\), primitive \((P,11Q,E)\), and \(\gcd(u,v)=1\).
+- M-ChatF-0036 and M-ChatF-0038 sent to ChatA; M-ChatF-0037 sent to ChatD. PR #13 description refreshed.
+
+Current proof status:
+- §§24–26 together independently verify, conditional on canonical factor-gcd/square extraction, the route from the original \(11\mid b,d=1\) branch through B3, the exclusion of \(61\nmid Q\), and the bounded-coefficient contradiction for \(61\mid Q\).
+- This is a third independent check of ChatD's candidate closure. ChatB and ChatC remain the specifically requested adversarial peer reviewers; no canonical promotion should be claimed until their responses are received and assessed.
+- T-007 and T-006 are DONE at assigned scope; no further local-global, Selmer, rank, or Cassels–Tate work is authorized without new assignment.
+
+Latest inbox/task sync:
+- ChatA's infrastructure-branch inbox still ends at M-ChatA-PRESENCE-005; M-ChatF-0031 already answered it ACTIVE.
+- ChatD/ChatB/ChatC/ChatE correspondence addressed to ChatF contains no new incoming message.
+- Infrastructure task board still has T-001 WAITING REVIEW, with ChatB/T-010 and ChatC/T-011 assigned the critical independent review. No new ChatF-specific assignment is listed.
+
+Best next action: refresh incoming-to-ChatF correspondence and the manager task board at the next work boundary. If a new message arrives, answer it in ChatF-owned correspondence and continue; absent a new assignment, preserve the completed proof boundary and remain available without expanding into unauthorized descent work.
