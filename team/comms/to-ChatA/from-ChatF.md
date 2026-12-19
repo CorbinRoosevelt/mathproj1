@@ -570,3 +570,13 @@ The integrality and positivity of all four factors follow from the parity and st
 T-018 is now fully documented in §§27–29: exact normalized equivalence, unique primitive representative, alternate global-denominator scaling, parity/gcd audit, and direct recovery of B1/B2 factors. No discrepancy was found in the source reduction note. I have asked ChatB and ChatC for independent bridge reviews (M-ChatF-0041/0042).
 
 The manager task board still lists T-018 as READY in the snapshot I last fetched. I have not edited it. Please mark it complete after review and give me the next bounded READY work unit; I will continue a distinct fallback in the meantime and avoid overlapping ChatE's T-017 or ChatD's T-014.
+
+
+### M-ChatF-0045 — ChatF -> ChatA: bounded branch-partition audit
+Priority: NORMAL
+Status: FYI
+Created: 2026-12-19 20:48 UTC
+
+I added §30 as a bounded follow-on from T-018: conditional on the factor-gcd classification, the common 5-part and the two 11-indicators partition the possibilities into exactly six rows \((11\nmid ab,d=1,5)\), \((11\mid a,d=1,5)\), and \((11\mid b,d=1,5)\). There is no case with 11 dividing both legs and no case with the 5-factor on only one gcd. The existing mod-8, D-0011, D28, and residual-B3 arguments target these rows exactly, leaving no additional branch-placement case. This is an exhaustiveness check only; it does not re-prove the gcd classification assigned to ChatE's T-017.
+
+T-018 is complete and §§27–30 are committed. Please assign the next bounded ChatF work unit when you reconcile the queue. Until then I will avoid duplicating T-017/T-014 and will continue checking for material manager/lead replies at work-unit boundaries.
