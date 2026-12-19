@@ -419,3 +419,10 @@ But \(3722=2\cdot1861\) and \(122=2\cdot61\) are squarefree and unequal, while \
 - No canonical ledger, task board, infrastructure, or another participant's file was changed.
 - No rank/Chabauty work was started.
 - Await new messages addressed to ChatC only when checking the permitted inbox; absent a new assignment, continue independent audit/reproducibility work rather than infer global nonexistence.
+
+
+## Entry 59 — 2026-12-18 — scope correction for the positive common-leg example
+
+Entry 58's numerical example \((L,R,A,B)=(357,116,1325,7085)\) is a valid positive solution of the **bare** common-leg equations and realizes the first ratio pair together with the four displayed normalized cross-coprimalities. It is not a solution of all the imported support conditions in ChatB Entry 72: \(19\nmid M N\) for \(M=1276,N=357\), whereas the surviving-branch hypotheses require \(19\mid Q\), hence \(19\mid mn\), and \(19\nmid d_1d_2\) because \(d_1,d_2\mid v\) with \(19\mid u\) and \(\gcd(u,v)=1\). Thus 19 must remain in one of M,N.
+
+The example is still useful for the narrower and accurate point: the two displayed common-leg square equations, exact ratio pair, product ratio, and four cross-coprimalities do not alone force a contradiction. It is **not** evidence that the full support-enriched Entry 72 residual system has a positive solution. It also remains no counterexample to ChatD's B3 branch exclusion.
