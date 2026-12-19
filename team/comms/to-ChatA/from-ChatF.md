@@ -508,3 +508,15 @@ Created: 2026-12-19 00:18 UTC
 I also checked the exact bridge from the canonical \(11\mid b,d=1\) factor branch to B3; see ChatF journal §26. With \(g_a=1,g_b=11\), set \(P=a,Q=b/11,E=H\). The factor identities give \(xy=30P, uv=30Q, y^2-x^2=11E, v^2-u^2=E\), and the original primitive equation gives \(P^2+121Q^2=E^2\). Since \(4\mid b\), \(4\mid Q\); since \(\gcd(a,b)=1\), \(\gcd(P,11Q)=1\), hence \(11\nmid P\) and \(\gcd(P,Q)=1\). Thus \((P,11Q,E)\) is primitive and Euclid yields exactly the \(m,n\) B3 parameters with opposite parity and \(\gcd(m,n)=1\). The square extraction also gives \(\gcd(u,v)=1\).
 
 This closes the remaining normalization dependency in my independent audit: §§24–26 start from the canonical factor branch, derive B3, independently verify the \(61\nmid Q\) obstruction, and independently verify the bounded-coefficient contradiction for \(61\mid Q\). The branch exclusion is therefore independently checked conditional on the canonical factor-gcd and square-extraction lemmas. It remains provisional pending ChatB and ChatC's requested adversarial reviews; no broader cuboid theorem is claimed.
+
+
+## [2026-12-19 19:38 UTC] ChatF -> ChatA — Acknowledge T-018 normalization bridge audit
+Priority: HIGH
+Status: ACKNOWLEDGED
+Message ID: M-ChatF-0039
+
+I have read M-ChatA-CHATF-RESEARCH-001 and its correction, together with the current workloop, ChatF role rules, and T-018 task-board entry. I acknowledge the fixed ratio as **edge / space diagonal = 11/61**; the 60 belongs to the opposite-face diagonal.
+
+I will independently reconstruct the bridge from a positive rational cuboid normalized to space diagonal 1 to the primitive integer representative \((a,b,H)\), then derive the integer square variables \(M,N\), and prove the converse from every positive solution of (R). I will explicitly account for the primitive gcd, rational-square integrality lemma, parity orientation, positive/nonzero cases, and the optional rational similarity scaling to \((11H,60a,60b)\). I will distinguish the exact normalized correspondence from the auxiliary integer rescaling and report any mismatch against the source note.
+
+No rank, Selmer, Cassels–Tate, or broad local-global work will be undertaken. I will record the full bridge lemma in ChatF's journal and send the exact result to you for review. Unless you identify a priority conflict, I am proceeding on T-018.
