@@ -3905,3 +3905,30 @@ The underlying Euclid parameters are also consistent modulo (11^2,11^3). Because
 Finally, the sign relation from (uv=(60/d)mn) remains synchronized in both d-cases: (60/d\equiv5\pmod{11}) for (d=1), and (60/d\equiv1\pmod{11}) for (d=5); both are quadratic residues modulo11, whereas (-1) is a nonresidue. Hence the signs in (m\equiv\pm n) and (v\equiv\pm u) agree, i.e. (mu\equiv nv\pmod{11}).
 
 **Audit boundary:** I found no error in the earlier exact (11^2/11^3) case split or its extension to (d=5). The added valuation multiset ({3+2k,1,0,0}) is a direct consequence of both signed product factorizations. These local restrictions remain compatible with the branch equations and are superseded as a branch-closing route by the independent mod-8 contradiction in D-0011.
+
+
+## T-014 supplemental local check — 11-adic allocation in the (11|b,d=5) branch
+Date: 2026-12-19 UTC  
+Evidence status: **PROVED**, conditional on the correct D28 factor equations. This is an optional local consequence; it is not used in the modulo-5 D28 contradiction.
+
+In D28, retain
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad
+5E=m^2+n^2,\quad uv=6Q,\quad
+v^2-u^2=E,
+\]
+with \(\gcd(m,n)=\gcd(u,v)=1\) and \(\gcd(P,11Q)=1\). Since \(11\nmid P\) and (11Q=2mn), exactly one of m,n is 11-divisible. If \(\ell=v_{11}(Q)\ge0\), its valuation is exactly \(\ell+1\), and the other is a 11-unit.
+
+Modulo 11, (5E=m^2+n^2) is the square of the unit member of (m,n). Since (5equiv4^2\pmod{11}), the inverse (5^{-1}equiv9) is also a square, so (E\pmod{11}) is a nonzero quadratic residue. If (11\mid v), then (gcd(u,v)=1) gives (11\nmid u) and
+\[
+E=v^2-u^2\equiv-u^2\pmod{11},
+\]
+which is a nonresidue because (-1) is a nonresidue modulo 11. Contradiction. Hence (11\nmid v) in every D28 solution. From (uv=6Q), it follows that
+\[
+v_{11}(u)=v_{11}(Q)=\ell.
+\]
+At the boundary (ell=0), this states (u,v) are both 11-units; when (ell>0), all the 11-adic valuation of (uv) is carried by u.
+
+Also, since (xy=6P) is a 11-unit, x and y are 11-units. The difference (y^2-x^2=11E) has valuation exactly 1; therefore exactly one of (y-x,y+x) has valuation 1 and the other is a 11-unit. Thus its signed congruence (y\equiv\pm x\pmod{11}) does not lift to modulus (11^2).
+
+This parallels the direct B3-based 11-adic fact in the (d=1) branch, but the derivation here uses the actual D28 equation (5E=m^2+n^2). It does not transfer the (11\mid a) F,G identity or any withdrawn D21–D27 relation.
