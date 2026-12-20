@@ -4190,3 +4190,49 @@ A/N\equiv60\text{ or }245\pmod{305}.
 The symmetric normalized pair gives the same alternatives when (61\mid n,h).
 
 This only checks compatibility of the *necessary slope residues*; it does not assert that arbitrary representatives lift to the full integer equations or satisfy the product identities. It does show that the obvious (5)-versus-(61) mixed-modulus test on the normalized leg/hypotenuse ratios does not force a contradiction. The unresolved global step is still the common integer realization of the primitive ((G,N)), ((H,M)), and ((r,s)) triples with the exact common difference (P).
+
+
+## Dependency audit — (3,7,19\mid u) used in the common-v gcd support lemma
+Date: 2026-12-19 UTC  
+Evidence status: **PROVED**, conditional on the canonical (399\mid PQ) support, the divided B4 primitive triple in the forced (61\mid Q) case, and the audited ChatB square (U^2=s^2+121r^2). This audit explicitly avoids the withdrawn D19 allocation.
+
+This verifies the support input used in the (v=\epsilon d_1d_2) audit. Fix (p\in\{3,7,19\}). The canonical support gives (p\mid PQ), and (gcd(P,Q)=1), so exactly one of P,Q is divisible by p.
+
+**First, p cannot divide P.** Suppose (p\mid P). Then (p\nmid Q). Since (p\notin\{2,11,61\}), the identities
+\[
+11Q=2mn,\qquad 121(Q/61)=2rs
+\]
+show that (m,n,r,s) are all p-units. From (P=r^2-s^2\equiv0\pmod p), (r^2\equiv s^2\pmod p). But the audited integer square
+\[
+U^2=s^2+121r^2
+\]
+then gives
+\[
+U^2\equiv122s^2\pmod p.
+\]
+The unit (122) is a quadratic nonresidue for each of these three primes:
+\[
+122\equiv2\pmod3,\qquad
+122\equiv3\pmod7,\qquad
+122\equiv8\pmod{19}.
+\]
+The nonzero square sets are respectively ({1}), ({1,2,4}), and ({1,4,5,6,7,9,11,16,17}), so each residue is nonsquare. This contradicts the displayed square. Therefore (p\nmid P), and the support condition forces (p\mid Q).
+
+**Next, the p-placement in (m,n) and (r,s) is aligned.** Since (p\mid Q), exactly one member of ((m,n)) and one member of ((r,s)) is divisible by p. If (p\mid m) but (p\mid s), then (n,r) are units and
+\[
+P=m^2-n^2\equiv-n^2\pmod p,qquad
+P=r^2-s^2\equiv r^2\pmod p,
+\]
+forcing ((r/n)^2\equiv-1\pmod p), impossible because (p\equiv3\pmod4). Thus (p\mid m\Rightarrow p\mid r). The symmetric argument gives (p\mid n\Rightarrow p\mid s).
+
+**Finally, the p-placement in (g,h) is aligned and p divides u.** The product identity (gh=61mn/11) shows (p\mid gh). If (p\mid m), then (P\equiv-n^2\pmod p). If p divided h rather than g, (P=g^2-h^2\equiv g^2\pmod p), again forcing (-1) to be a square. Hence (p\mid g). Similarly (p\mid n\Rightarrow p\mid h). From the paired squares
+\[
+g^2=m^2+u^2,\qquad h^2=n^2+u^2,
+\]
+the relevant aligned pair has both its corresponding parameter and square root divisible by p, so (p\mid u^2), hence (p\mid u). Since (gcd(u,v)=1), (p\nmid v).
+
+Therefore the exact support used by the common-v gcd audit is indeed
+\[
+\boxed{3,7,19\mid u,\qquad 3,7,19\nmid v.}
+\]
+Its dependencies are explicit: it is not a consequence of (399\mid PQ) and B3 alone; it also uses the divided B4 pair (r,s), the audited U-square, and the g,h paired-square/product identities. No D19 F/G transfer or D21–D27 identity is involved.
