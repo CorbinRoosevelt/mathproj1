@@ -203,6 +203,17 @@ def main() -> None:
     for p in generic_small:
         assert unit_ratio_nonzero_survivors(p), p
 
+    # For these small primes, all-unit residue compatibility forces T=-1.
+    for p in (5, 13, 29, 37, 53):
+        assert unit_ratio_survivors(p) == [p - 1]
+    assert unit_ratio_survivors(17) == [1, 16]
+
+    # At p=17, the T=1 branch cannot lift: with T=1+17*k,
+    # v_17(L3),v_17(L4) >= 2 require k=11 and k=6 respectively.
+    assert (-5 * pow(15, -1, 17)) % 17 == 11
+    assert (-5 * pow(2, -1, 17)) % 17 == 6
+    assert 11 != 6
+
     # The Weil-bound lower estimate is already positive at p=409:
     # N >= (p - 17*sqrt(p) - 64)/16.
     assert 345**2 > 17**2 * 409
