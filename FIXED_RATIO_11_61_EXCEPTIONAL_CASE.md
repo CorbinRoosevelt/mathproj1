@@ -1289,6 +1289,58 @@ The result is an exhaustive finite-field calculation, not a heuristic search: fo
 
 The exact standard-library checker is `scripts/11_61_product_euclid_mod13.py` (blob `13a51e3224ac1bc163341862b0618aa294910db5`). It checks all eight branches and verifies the displayed pattern counts. It does not impose the global coprimality/opposite-parity restrictions on (u,v), so it enumerates a superset of the reductions of genuine global solutions; the forced divisibility conclusions therefore remain necessary.
 
+### 35.1 Symbolic Legendre-symbol proof of the dichotomy
+
+The finite-field table admits a short hand proof. In \(\mathbb F_{13}\),
+\[
+3842=7,\quad 671=8,\quad 3600=-1,\quad -1\text{ is a square}.
+\]
+For \(d=1\), \(d^2=1\) and \(c:=3600/d^2=-1\). For \(d=5\), \(d^2=12=-1\) (also a square) and \(c=1\). In both cases \(c\) and \(d^2\) are squares, and \(h^2=(a^2+b^2)/d^2\).
+
+**Case A: \(a,b\ne0\).** Normalize \(a=1\) and put \(t=b/a\in\mathbb F_{13}^{\times}\). The individual equations give
+\[
+(m^2,n^2)=
+\begin{cases}
+(3+4t^2,\ 4+3t^2),&d=1,\\
+(-3-4t^2,\ -4-3t^2),&d=5.
+\end{cases}
+\]
+Since \(-1\) is a square, the square tests are the same for both d. The complete 12-value table is
+\[
+\begin{array}{c|c|c|c}
+t&h^2&(m^2)_{d=1}&(n^2)_{d=1}\\\hline
+1&2&7&7\\
+2&5&6&3\\
+3&10&0&5\\
+4&4&2&0\\
+5&0&12&1\\
+6&11&4&8\\
+7&11&4&8\\
+8&0&12&1\\
+9&4&2&0\\
+10&10&0&5\\
+11&5&6&3\\
+12&2&7&7
+\end{array}
+\]
+The nonzero squares are \(1,3,4,9,10,12\). Thus the only t for which \(h^2,m^2,n^2\) are all squares are \(t=5,8\), and then \(h=0\), so \(13\mid H\). At these t, \(m^2=12\), \(n^2=1\), hence \(mn=\pm5\). The product-Euclid equations give \(u^2=v^2=mn/(2g_0)\). Since \(\chi_{13}(5)=\chi_{13}(2)=-1\),
+\[
+\chi_{13}\!\left(\frac{mn}{2g_0}\right)=\chi_{13}(g_0).
+\]
+Therefore a solution with \(a,b\ne0\) exists only if \(g_0\) is a square modulo 13.
+
+**Case B: \(a=0\) or \(b=0\).** Both cannot vanish because \((r,s)\ne(0,0)\). Suppose \(a=0,b\ne0\); then \(h^2=b^2/d^2\ne0\). The individual equations give
+\[
+(m^2,n^2)=
+\begin{cases}
+(4b^2,3b^2),&d=1,\\
+(9b^2,10b^2),&d=5.
+\end{cases}
+\]
+The product equation has \(2uv=0\), while \(u^2-v^2=8h^2/g_0\ne0\), so exactly one of u,v is zero and \(mn=\pm8h^2\). The nonzero one of \(u,v\) is a square root of \(\pm8h^2/g_0\); since \(-1\) and \(h^2) are squares, this requires \(\chi_{13}(8/g_0)=1\). But \(\chi_{13}(8)=-1\), so \(g_0\) must be a nonsquare. The case b=0 is symmetric.
+
+Thus square g0 forces Case A and h=0; nonsquare g0 forces Case B and exactly one of a,b zero. This proves the boxed dichotomy without relying on the exhaustive enumeration; the checker remains an independent exact audit of all eight branches.
+
 **Application to the maximal-gcd survivor.** For ((r,s)=(2856,2185)), (g_0=671), while
 \[
 (a,b,H)\equiv(5,2,4)\pmod{13}.
