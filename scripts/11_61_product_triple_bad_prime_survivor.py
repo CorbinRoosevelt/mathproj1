@@ -64,6 +64,18 @@ def unit_ratio_survivors(p: int) -> list[int]:
     ]
 
 
+def unit_ratio_nonzero_survivors(p: int) -> list[int]:
+    """t values for which all four linear forms are nonzero quadratic residues."""
+    nonzero_squares = {x * x % p for x in range(1, p)}
+    return [
+        t for t in range(1, p)
+        if t in nonzero_squares
+        and (1 + t) % p in nonzero_squares
+        and (3721 * t + 121) % p in nonzero_squares
+        and (121 * t + 3721) % p in nonzero_squares
+    ]
+
+
 def main() -> None:
     a = 2 * R * S
     b = R * R - S * S
@@ -147,6 +159,46 @@ def main() -> None:
     assert excluded == [3, 7, 19]
     print("Finite all-unit ratio scan through p=5000: "
           f"no-survivor primes {excluded}; no others in this range.")
+
+    # Finite base cases for the all-prime local-support theorem below.
+    # The three exceptional primes have no t even when zero forms are allowed.
+    for p in (3, 7, 19):
+        assert not unit_ratio_survivors(p)
+
+    # p=2: an explicit primitive local pair with all three right sides 1 mod 8.
+    assert all(is_local_square(value, 2) for value in (17, 5657, 59657))
+
+    # The singular coefficient primes have a simple all-unit witness t=3.
+    for p in (11, 61):
+        assert all(is_local_square(value, p)
+                   for value in (3, 4, 3721*3 + 121, 121*3 + 3721))
+
+    # The small primes without a nonzero-residue t use t=-1+p^e.
+    special_t = {
+        5: 624,
+        13: 168,
+        17: 288,
+        29: 840,
+        37: 1368,
+        53: 2808,
+    }
+    for p, t in special_t.items():
+        assert all(is_local_square(value, p)
+                   for value in (t, 1+t, 3721*t+121, 121*t+3721))
+
+    exceptional_small = {2, 3, 5, 7, 11, 13, 17, 19, 29, 37, 53, 61}
+    generic_small = [
+        p for p in primes_up_to(408) if p not in exceptional_small
+    ]
+    assert len(generic_small) == 67
+    for p in generic_small:
+        assert unit_ratio_nonzero_survivors(p), p
+
+    # The Weil-bound lower estimate is already positive at p=409:
+    # N >= (p - 17*sqrt(p) - 64)/16.
+    assert 345**2 > 17**2 * 409
+    print("All-prime local-support base cases: PASS "
+          "(67 generic primes below 409; explicit exceptional constructions).")
 
 
 if __name__ == "__main__":
