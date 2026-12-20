@@ -4397,3 +4397,170 @@ p\equiv1\pmod4,\qquad
 \left(\frac2p\right)=\left(\frac{11}p\right)=\left(\frac{61}p\right).
 \]
 Modulo (8\cdot11\cdot61=5368), there are exactly 300 reduced residue classes satisfying these conditions: 150 classes with (p\equiv1\pmod8) and both ((11/p),(61/p)=+1), and 150 with (p\equiv5\pmod8) and both symbols −1. The reduced residue group has (arphi(5368)=2400) elements, so this is a one-eighth set of its classes. By Dirichlet's theorem on primes in arithmetic progressions, each of these 300 reduced classes contains infinitely many primes. Therefore the per-prime necessary conditions, even taken together, do not bound or eliminate the possible (p\equiv1\pmod4) prime divisors of P. This is a rigorous local sieve boundary, not evidence for existence of a full B3/B4 integer solution.
+
+
+## CRITICAL AUDIT CORRECTION — the squarefree four-case normalization does not follow as written
+Date: 2026-12-19 UTC  
+Evidence status: **REFUTED / WITHDRAWN** for the claimed implication (D_1^2(y^2+z^2)=D_2^2(x^2+w^2)) from the stated matched-gcd normalization. The primitive-triple construction, the matched-gcd product (alphaeta=K), and the local branch results are not withdrawn; the terminal squarefree contradiction and the claimed exclusion of the forced (61\mid Q) case are no longer established by this argument pending a corrected descent.
+
+I independently re-expanded the substitutions in “Consolidated proof v2” and found a variable-assignment error immediately after
+\[
+M=\alpha x,\quad G=\alpha z,\quad
+N=\beta y,\quad H=\beta w,
+\]
+where the definitions are
+\[
+g=d_1G,\quad n=d_1N,\quad
+h=d_2H,\quad m=d_2M.
+\]
+The actual original variables are therefore
+\[
+\boxed{
+g=d_1\alpha z,\quad
+n=d_1\beta y,\quad
+h=d_2\beta w,\quad
+m=d_2\alpha x.}
+\tag{C1}
+\]
+The proof instead asserts (m=D_2x,n=D_1y,g=D_1z,h=D_2w) for (D_1=d_1\alpha,D_2=d_2\beta). The formulas for g and h agree with (C1), but the formulas for m and n do not: they require (m=d_2\alpha x) and (n=d_1\beta y), not (d_2\beta x) and (d_1\alpha y). No previously established coprimality implies (alpha=eta); in fact (alpha,eta) are coprime and may differ.
+
+Substituting (C1) into the actual common-difference identity (g^2-h^2=m^2-n^2) gives
+\[
+d_1^2\alpha^2 z^2-d_2^2\beta^2w^2
+=d_2^2\alpha^2x^2-d_1^2\beta^2y^2,
+\]
+or equivalently
+\[
+\boxed{
+d_1^2(\alpha^2z^2+\beta^2y^2)
+=d_2^2(\alpha^2x^2+\beta^2w^2).}
+\tag{C2}
+\]
+Since (gcd(d_1,d_2)=1), the valid divisibilities are
+\[
+d_1^2\mid \alpha^2x^2+\beta^2w^2,\qquad
+d_2^2\mid \alpha^2z^2+\beta^2y^2.
+\]
+They are **not** (D_1^2\mid x^2+w^2) and (D_2^2\mid y^2+z^2). The latter small squarefree sums therefore do not force (D_1=D_2=1). In particular, the four-case squarefree contradiction does not follow from the stated normalization.
+
+The same mismatch invalidates the four “explicit subtraction/factorization identities in D1,D2 variables” immediately preceding proof v2: for example,
+\[
+g^2-m^2=\alpha^2(d_1^2z^2-d_2^2x^2),
+\]
+not ((D_1z)^2-(D_2x)^2) with (D_2=d_2\beta). Likewise
+\[
+h^2-n^2=\beta^2(d_2^2w^2-d_1^2y^2).
+\]
+
+### Exact arithmetic witness for the normalization error
+The error is not just a notational discomfort. The stated gcd/product hypotheses and common-difference identity admit the following positive integer normalized data:
+\[
+d_1=265,\ d_2=1417,\
+\alpha=116,\ \beta=357,\
+x=11,\ y=1,\ z=61,\ w=1.
+\]
+Then
+\[
+M=\alpha x=1276,\quad G=\alpha z=7076,\quad
+N=\beta y=357,\quad H=\beta w=357,
+\]
+and
+\[
+\begin{gathered}
+MN=455532=11\cdot41412,\
+GH=2526132=61\cdot41412,\
+\alpha\beta=41412.
+\end{gathered}
+\]
+The four required gcds are all 1:
+\[
+\gcd(M,N)=\gcd(G,H)=\gcd(G,N)=\gcd(H,M)=1,
+\]
+and (d_1,d_2,\alpha,\beta) are pairwise coprime. The original variables defined by the actual normalization are
+\[
+m=d_2M=1808092,\quad n=d_1N=94605,\quad
+g=d_1G=1875140,\quad h=d_2H=505869.
+\]
+Here (d_1=\gcd(g,n)), (d_2=\gcd(h,m)), and
+\[
+g^2-m^2=h^2-n^2=496944^2,
+\]
+so the common-difference/paired-square identity holds. Also the exact common-v relation holds with
+\[
+u=496944,\qquad v=1877525=5d_1d_2,
+\]
+since
+\[
+g^2+n^2=h^2+m^2=v^2,\
+uv=30Q,\
+11Q=2mn,
+\]
+for (Q=31100826120), and (gcd(m,n)=gcd(g,h)=gcd(u,v)=gcd(P,Q)=1), (P=m^2-n^2>0). The product identity (gh=61mn/11) also holds. This is a witness to the algebraic normalization data used in the terminal step; it is **not** claimed to satisfy the full remaining B4/11–61 cuboid system.
+
+For this witness, the claimed squarefree equality would read
+\[
+(d_1\alpha)^2( y^2+z^2)
+=3517094967200
+\quad\stackrel{?}{=}\quad
+31220220309642
+=(d_2\beta)^2(x^2+w^2),
+\]
+which is false. The actual equation (C2) does hold:
+\[
+d_1^2(\alpha^2z^2+\beta^2y^2)
+=d_2^2(\alpha^2x^2+\beta^2w^2)
+=3525100125625.
+\]
+Thus the compact (D_1,D_2) substitution is a genuinely false algebraic inference.
+
+### Corrected residual system
+The matched-gcd reduction up to (xy=11,zw=61,alpha\beta=K) remains valid. The exact remaining identities from (C1) are
+\[
+\begin{aligned}
+u^2&=\alpha^2(d_1^2z^2-d_2^2x^2)
+=\beta^2(d_2^2w^2-d_1^2y^2),\\
+v^2&=d_1^2(\alpha^2z^2+\beta^2y^2)
+=d_2^2(\alpha^2x^2+\beta^2w^2).
+\end{aligned}
+\]
+Using (v=\epsilon d_1d_2), (u=60\alpha\beta/\epsilon), with (epsilon\in\{1,5\}), gives the equivalent pair of positive Pythagorean equations
+\[
+\boxed{
+(d_1z)^2=(d_2x)^2+(60\beta/\epsilon)^2,\qquad
+(d_2w)^2=(d_1y)^2+(60\alpha/\epsilon)^2.}
+\tag{C3}
+\]
+The two triples are primitive: their odd legs are (d_2x) and (d_1y), their even legs are (60\beta/\epsilon) and (60\alpha/\epsilon); the gcd statements follow from the pairwise coprimalities of (d_1,d_2,\alpha,\beta), (gcd(M,N)=1), (x,y\in\{1,11}), (z,w\in\{1,61}), the oddness of (d_1,d_2), and the separate (epsilon=1) (5-units) / (epsilon=5) (factor 60 divided by 5) cases. These provide a corrected residual parameterization, not yet a contradiction.
+
+In particular, if
+\[
+d_1z=a^2+b^2,\quad d_2x=a^2-b^2,\quad 60\beta/\epsilon=2ab,
+\]
+\[
+d_2w=c^2+d^2,\quad d_1y=c^2-d^2,\quad 60\alpha/\epsilon=2cd,
+\]
+with coprime opposite-parity parameter pairs, then
+\[
+ab=30\beta/\epsilon,\quad cd=30\alpha/\epsilon,
+\]
+and the coefficient placements give the exact cross-product identities
+\[
+(a^2+b^2)(c^2+d^2)=61d_1d_2,\
+(a^2-b^2)(c^2-d^2)=11d_1d_2.
+\]
+Equivalently,
+\[
+25(a c)^2+25(b d)^2
+=36(a d)^2+36(b c)^2.
+\]
+This may be a viable new descent/curve direction, but no exclusion is claimed.
+
+### Status correction and review consequence
+The following prior statements are withdrawn as proof conclusions (history is preserved):
+- (D_1^2(y^2+z^2)=D_2^2(x^2+w^2)) with (D_1=d_1\alpha,D_2=d_2\beta);
+- divisibility of the small sums by (D_1^2,D_2^2);
+- the inference (D_1=D_2=1) from the squarefree table;
+- the resulting terminal contradiction excluding ((11\mid b,d=1,61\mid Q));
+- the “strongest form” assertion that the branch is excluded using only the integer paired-square identities and coprimalities.
+
+The Euclid construction of integer (g,h), the primitive B3/B4 identities, the (alpha\beta=K) prime-by-prime valuation result, and all local support/valuation lemmas are not withdrawn. The actual full branch may still be excluded by a corrected argument using (C2)/(C3), or by B4 conditions not yet exploited. Until that is proved and peer-reviewed, the forced ((11\mid b,d=1,61\mid Q)) branch is **OPEN / UNRESOLVED**, not worker-excluded. ChatA's earlier M-REVIEW-014 manager pass must be revisited in light of this explicit correction. No canonical file is modified.
