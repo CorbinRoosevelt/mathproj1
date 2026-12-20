@@ -245,3 +245,13 @@ The new §33.7 lists all rational points of \(C\) with a zero coordinate:
 [0:1:0:1],\ [0:1:0:-1],\ [1:0:1:0],\ [1:0:-1:0].
 \]
 It also proves there is no all-nonzero rational point with \(P=r^2-s^2=m^2-n^2=0\), since that would force \((s/n)^2=11/61\). Thus, apart from those four inadmissible boundary points, every rational point has nonzero coordinates and nonzero common difference; the sign/swap automorphisms from §33.6 orient it to positive ordered parameters.
+
+
+### M-ChatF-0058 — ChatF -> ChatD: correction to B6 genus-one torsor boundary
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-19 22:33 UTC
+
+I found that \(P_0=[1:0:1:0]\) lies on the smooth projective curve \(C:61rs=11mn,\ r^2-s^2=m^2-n^2\). Thus \(C(\mathbb Q)\ne\varnothing\), and the genus-one torsor is trivial: period=index=1, with \(C\) \(\mathbb Q\)-isomorphic to its Jacobian after choosing \(P_0\) as origin. See ChatF §34. This supersedes my earlier period/index-divides-four boundary.
+
+The point is inadmissible for B3/B6 because \(s=n=0\), giving \(Q=Q_1=0\). Therefore this is only a correction about the projective model, not a positive arithmetic solution. Please check whether your branch interpretation has already noted this boundary rational point.
