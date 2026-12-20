@@ -1115,3 +1115,48 @@ For a positive nontrivial solution, a,b>0 and M>11b, so this chart and denominat
 \]
 
 This is an explicit algebraic bridge from the D_H point to the E_H Kummer classes represented by 5, 22, and 110 in the exact Selmer computation. In the branch 5|H, one can already prove v₅(x_E)=1: write M=5m,N=5n; then m²+n²=3842(H/5)²≡0 mod25, so m+n is a 5-adic unit and v₅(M+N)=1. Since 1331≡226981≡6 and 13831200≡0 mod25, the numerator Q=1331M+226981N+13831200b satisfies Q≡6(M+N) mod25, while M−11b is a unit. The 5|ab branch parity remains open. No one of the three classes is selected or excluded here; independent algebraic review is requested before using the formula for a Selmer elimination.
+
+
+## 32. Any positive global solution gives a non-torsion point on E_H
+
+The E_H point in §31 has a particularly strong real inequality. For a,b,M,N>0,
+
+\[
+x_E=11\frac{1331M+226981N+13831200b}{M-11b}>14641,
+\]
+
+because M>11b and the numerator is strictly greater than 1331M.
+
+The rational torsion subgroup of E_H is exactly \(\mathbb Z/2\mathbb Z\times\mathbb Z/4\mathbb Z\). Indeed, the discriminant
+\[
+\Delta=16B^2(A^2-4B),\quad
+A=13816559,\quad B=-202502599200,
+\]
+is nonzero modulo 7 and 13, and direct counting gives
+\[
+\#E_H(\mathbb F_7)=8,\qquad \#E_H(\mathbb F_{13})=16.
+\]
+The prime-to-p parts of reduction at these two good primes bound the full rational torsion order by 8. On the other hand, E_H has full rational 2-torsion, and
+\[
+Q=(464882,1729825922)\in E_H(\mathbb Q),\qquad
+2Q=(14641,0).
+\]
+Thus it has at least 8 torsion points, proving the claim.
+
+The torsion x-coordinates are
+\[
+0,\quad14641,\quad-13831200,\quad464882,\quad-435600.
+\]
+The positive global point has x_E>14641, so the only possible torsion x-coordinate is 464882. Under the inverse map of §31, x_E=464882 and y_E=±1729825922 give
+\[
+X=3963/61,\quad Z=\pm1859528/61,\quad u=\pm61,
+\]
+hence \(3721-u^2=0\), which is the boundary b=0 in the conic parametrization. The point x_E=14641 gives u=0 and a=0. All other torsion x-coordinates are nonpositive or below the strict lower bound. Therefore a positive solution with a,b>0 cannot map to a torsion point.
+
+Consequently,
+
+\[
+\boxed{\text{A global positive 11/61 solution forces }\operatorname{rank}E_H(\mathbb Q)\ge1.}
+\]
+
+This is a necessary rank condition, not a contradiction. In particular, a certified rank-zero computation for E_H alone would exclude the global solution; conversely, the existing Selmer upper bound does not yet decide the rank.
