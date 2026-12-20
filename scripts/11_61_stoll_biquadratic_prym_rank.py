@@ -152,7 +152,7 @@ def main():
         lines += [
             f'E{i}=[0,0,0,Mod({a4p},pol),Mod({a6p},pol)];',
             f'rank{i}=bnfellrank(bnf,E{i});',
-            f'if(type(rank{i})==t_VEC,fac{i}=nffactor(bnf.nf,x^3+Mod({a4p},pol)*x+Mod({a6p},pol));n2_{i}=sum(j=1,matsize(fac{i})[1],poldegree(fac{i}[j,1])==1);print("MODEL {i} {coset} {kind} {indices} P={P}: ",rank{i}," linear 2-torsion roots=",n2_{i}," rank upper=",rank{i}[2]-if(n2_{i}==3,2,1)),print("MODEL {i} FAILED"));'
+            f'if(type(rank{i})==t_VEC,fac{i}=nffactor(bnf.nf,x^3+Mod({a4p},pol)*x+Mod({a6p},pol));n2_{i}=sum(j=1,matsize(fac{i})[1],poldegree(fac{i}[j,1])==1);print("MODEL {i} {coset} {kind} {indices} P={P}: ",rank{i}," linear 2-torsion roots=",n2_{i}," rank upper=",rank{i}[2]-if(n2_{i}==3,2,if(n2_{i}==1,1,0))),print("MODEL {i} FAILED"));'
         ]
     lines.append("quit")
     run=subprocess.run([gp,"-q","-s","512000000"],input="\n".join(lines)+"\n",
