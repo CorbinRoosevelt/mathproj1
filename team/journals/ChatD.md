@@ -5342,3 +5342,37 @@ v_2(ho)=1+v_2(L).
 But S5 would then give (v_2(m_1)=v_2(ho)-1=v_2(L)), contradicting (v_2(m_1)=v_2(R)) because R,L have opposite parity. Hence (lambda,sigma) are the even pair, and (mu,ho) are odd. S13 follows immediately from the two product equations and S5.
 
 Thus the two B4 Euclid product factorizations have a fixed 2-adic orientation: all 2-adic valuation of (2R) lies in (lambda), and all that of (2L) in (sigma). This includes the (k_{61}=1) case and does not depend on the 5- or 61-allocation exponents.
+
+
+### The squareclass exponent (delta_{61}) records whether the 61-part of ((m,n)) is on the 11-divisible member
+The binary exponent (delta_{61}) has an exact arithmetic interpretation. Since
+\[
+v_{61}(XY)=1+2v_{61}(R),\qquad
+v_{61}(AB)=1+2v_{61}(L),
+\]
+and the 61-class in S4 is paired as X/A or Y/B, we obtain:
+\[
+\begin{array}{c|cc|cc}
+&v_{61}(\lambda)&v_{61}(\mu)&v_{61}(\rho)&v_{61}(\sigma)\\ \hline
+\delta_{61}=1&v_{61}(R)&0&v_{61}(L)&0\\
+\delta_{61}=0&0&v_{61}(R)&0&v_{61}(L)
+\end{array}
+\]
+Substitute into (2m_1=61^{\delta_{61}}\lambda\rho) and (2m_2=61^{1-\delta_{61}}\mu\sigma). Because (mn=61RL), the valuations (v_{61}(R)+v_{61}(L)=k_{61}-1), so
+\[
+\boxed{
+\begin{cases}
+v_{61}(m_1)=k_{61},quad v_{61}(m_2)=0,&\delta_{61}=1,\\
+v_{61}(m_1)=0,quad v_{61}(m_2)=k_{61},&\delta_{61}=0.
+\end{cases}}
+\]
+Recall (m_1) is the member of ((m,n)) divisible by 11, and (m_2) its unit member. Thus
+\[
+\boxed{
+\delta_{61}=1\iff
+\text{the 61-divisible member of }(m,n)\text{ is the 11-divisible member};
+\quad
+\delta_{61}=0\iff
+\text{the two divisibilities lie on opposite members}.}
+\]
+This characterization includes (k_{61}=1): then R,L are both 61-units, so the single 61 factor comes entirely from the explicit (61^{\delta_{61}}) or (61^{1-\delta_{61}}) coefficient in S5. It is a clean bridge from the 61-adic branch table to the squareclass parameter (delta_{61}), without deciding which member of (r,s) carries 61 when k≥2.
