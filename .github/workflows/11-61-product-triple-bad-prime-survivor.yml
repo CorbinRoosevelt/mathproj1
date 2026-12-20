@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "scripts/11_61_product_triple_bad_prime_survivor.py"
+      - "scripts/11_61_dh_eh_kummer_map_check.py"
       - ".github/workflows/11-61-product-triple-bad-prime-survivor.yml"
   workflow_dispatch:
 
@@ -21,3 +22,5 @@ jobs:
           python-version: "3.12"
       - name: Verify bad-prime local survival and good-prime obstructions
         run: python scripts/11_61_product_triple_bad_prime_survivor.py
+      - name: Verify the D_H to E_H Kummer-map algebra
+        run: python scripts/11_61_dh_eh_kummer_map_check.py
