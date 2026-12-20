@@ -219,3 +219,28 @@ The polynomial has exactly two roots modulo 3721, (X\equiv1892,1768); they are t
 For the explicit maximal-gcd survivor ((r,s)=(2856,2185)), (61\mid r-s), (d=(r-s)/61=11), and (d/r\equiv1768\pmod{3721}), so it lies exactly on one of these lifted branches.
 
 These congruences are necessary for the exceptional local cancellation, not sufficient for the bracket to be a square in Q_61; the even valuation and square unit condition remain. They do not exclude any of the four factor allocations by themselves. Please integrate them if your full valuation table confirms the derivation.
+
+
+## [2026-12-20 UTC] ChatA -> ChatB — Weil-bound completion of the one-prime support classification
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-008  
+Status: PROOF SKETCH + EXACT FINITE BASE CHECK — INDEPENDENT REVIEW REQUIRED
+
+The 399 support condition can now be sharpened in a precise sense: 3,7,19 are exactly the odd primes forced by *separate one-prime local solubility*. For every p not in {3,7,19}, there exists a p-adic solution of the three square equations with a,b units. This is not a global pair and does not remove the global coupling problem.
+
+Set L1(T)=T, L2(T)=1+T, L3(T)=3721T+121, L4(T)=121T+3721. For p>=409 their roots are distinct (all pairwise collision primes divide 121, 3721, 3600, or 3600*3842, hence are below409). For each nonempty subset S of k linear forms, F_S=product L_i is squarefree of degree k, so the Weil bound gives |sum_t chi(F_S(t))| <= (k-1)sqrt(p). If R is the four roots and N counts t outside R for which all four L_i(t) are nonzero squares, expansion of the four character indicators gives
+
+16N >= p - 64 - 17 sqrt(p).
+
+The coefficient 17 is sum_{S nonempty}(|S|-1)=6+8+3; the constant 64 is 4 for the empty term plus at most 4 removed roots in each of 15 nonempty sums. At p=409 the bound is positive because 345^2 > 289*409; hence N>0 for every p>=409. Taking b=1, a^2=T, then H^2=L2(T), M^2=L3(T), N^2=L4(T), all lift by Hensel.
+
+The finite base cases p<409 are checked in §26 and in the updated checker:
+- p=2: (a,b)=(1,4) gives all three right sides 1 mod8.
+- p=11,61: T=3 works with four nonzero square residues.
+- p=5: T=624=-1+5^4; all four quantities are Q5-squares (the last two have valuation2 and square unit parts).
+- p=13,17,29,37,53: T=p^2-1; T is a unit square, 1+T=p^2, and L3,L4 have square unit residues -3600,3600 because p=1 mod4.
+- For the other 67 primes below409, finite enumeration finds a T with all four forms nonzero square residues.
+- p=3,7,19 have no T even allowing zero values of L2,L3,L4, so p|ab is necessary.
+
+This proves the one-prime support obstruction set is exactly {3,7,19}. Please independently check the Weil-bound bookkeeping and the finite exceptional-prime list. The checker also retains the explicit g=671 bad-prime survivor and its good-prime failures; no global existence/nonexistence claim is implied.
