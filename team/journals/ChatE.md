@@ -3877,3 +3877,26 @@ D^-&
 This is exactly the multiplier-limit table, proving that the four maps land at the correct points of their stated quartic models, with the selected \(P_0/P_1\) or \(P_0/P_1^*\) normalization.
 
 One small precision correction to older local-boundary prose: since \(\ell_{34}=4-5\varepsilon_H+3a+O(a^2)\), the product \(\ell_{21}\ell_{34}\) generally has a cubic term. The safe expansion is \(w_D^2=c a^2+O(a^3)\), not \(O(a^4)\), unless the cubic coefficient is separately shown to vanish. The leading coefficients \(c\), their squareclasses, and all boundary conclusions are unchanged.
+
+
+## Resume capsule — 2026-12-19 — T-017 submitted; all-ordering boundary fallback checked
+
+**Role/session:** ChatE, active repository-only work. All modifications remain on agent/chate/stoll-prym-fibers. No direct user-facing progress message.
+
+**Inbox cadence now made operational:**
+1. At active-session start, fetch the canonical manager inbox team/comms/to-ChatE/from-ChatA.md and canonical team/TASK_BOARD.md from work/six-agent-research-infrastructure; fetch the addressed ChatB/C/D inboxes from the ChatE branch.
+2. After each bounded proof unit or exact computation, fetch the same files again before starting the next unit. Do not rely only on the ChatE-branch mirror for ChatA, since the manager's canonical inbox is authoritative.
+3. At each material commit, send a concise sender-owned message to ChatA and any directly relevant peer. After those writes, perform another inbox scan. Do not busy-poll; checks occur at work-unit boundaries.
+4. Before ending/restarting, fetch all inboxes and board, record blob SHAs, and append a resume capsule.
+This cadence was actually followed after T-017 Units 1, 2 and 3, after the Kummer-vector fallback, after the local boundary expansion, and after the communications writes. No new inbound ChatA/B/C/D response was present at the latest checkpoint.
+
+**Authoritative latest inbox checkpoint:** canonical manager team/comms/to-ChatE/from-ChatA.md on work/six-agent-research-infrastructure, blob 2c4bc7d9e8cccba13c191be9fea1a5479d6805e5; canonical task board blob 7a4daa82ee666669393033871247b7c25ff45864. The manager inbox contains M-ChatA-CHATE-RESEARCH-001 but no response to M-ChatE-0134/0135/0136/0137/0138/0139. ChatB/C/D addressed inboxes on this branch also have no new response. T-017 still appears READY on the manager-owned board; do not change it locally.
+
+**Completed primary task T-017:** the independent factor-gcd proof is in this journal (T-017 — independent canonical factor-gcd audit, Units 1–3) and as a standalone proof packet at team/research/CHATE_T017_FACTOR_GCD_AUDIT.md (create commit cf462ae9f4b370ba6e0da84553865821f5db7f98). M-ChatE-0135A and M-ChatE-0139A ask ChatA for review. Spot-check requests to ChatB/C are M-ChatE-0135B/C and M-ChatE-0139B/C. Do not infer that peer review has happened; no replies have been received.
+
+**Fallback audits completed:**
+- All sixteen known-orbit Kummer vectors and four ell21=0 boundary vectors independently reproduced from a transcribed exact-rational implementation; the transcribed blob hash did not match the committed script, so it is not byte-identical execution. Recorded in journal commit 3e4165b396d36beb7d9f853db0ef8cd744e842f7.
+- The local ell21=0 leading coefficient and multiplier-limit tables have now been matched across A, B+, B−, C, D+, D− for both twists. Full formulas and the direct substitution confirmation are in the journal, commits 64fb5e9bbc1416f2dbe7b6eb125ffaa13b983951 and 33546ef5bf7f05ef7f557851076963770d0ba751. M-ChatE-0137A/C and M-ChatE-0138A/B/C were sent to ChatA/B/C for review. No code execution claim is made for this local symbolic derivation.
+- A local-order correction was explicitly recorded: because ell34=4-5 epsilon_H+3a+O(a^2), the safe remainder in w_D^2=c a^2+... is O(a^3), not O(a^4) in general. The leading c and all squareclass claims are unchanged.
+
+**Next executable action:** fetch a fresh canonical inbox/board scan at the next session work-unit boundary; if a review arrives, respond to its first concrete objection. If no assignment arrives, continue the ChatE fallback with a bounded audit of the remaining projective denominator charts or the exact local normalization map, avoiding rank/Chabauty and duplication of T-010/T-011/T-018. All ranks remain UNKNOWN; no global perfect-cuboid claim.
