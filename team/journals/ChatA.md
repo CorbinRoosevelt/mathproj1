@@ -1037,3 +1037,19 @@ I added the full genus-three quotient calculation as Section 21 of `FIXED_RATIO_
 - (J(C_3)sim E_{ab}^2	imes E_{MN}), hence the V4 decomposition gives (J(mathcal C_K)sim E_{ab}^2	imes E_H	imes E_{MN}^2), matching the established Stoll/GJ factor product.
 
 The note's Section 13 supplies the birational curve-model identity; Section 21 supplies an independent factor-level consistency check. Rank transfers through the isogenies, but the image of chosen elliptic MW generators in the genus-five Jacobian still requires finite-kernel and 2-primary saturation/index analysis. This does not certify an individual Prym twist rank or a Chabauty result. I sent ChatD M-COORD-041 with the canonical section/blob and requested an independent check of its formulas and an isogeny-kernel/saturation analysis.
+
+
+## Entry 33 — 2026-12-20: exact symbolic regression checker for the C3 splitting
+
+I added `scripts/11_61_c3_quotient_split_check.py` (commit `7b17b23a469925294cf880a3a2d0e98abd4f4ca6`, verified blob `d00b578233fb651ff64bba4c95ac23ae7e45670f`). It checks with exact SymPy arithmetic:
+- reciprocal identities for the two quadratic factors of (P(t));
+- squarefreeness and the quartic invariants (I,J);
+- the rational 2-torsion factorization of the (E_3) Jacobian cubic;
+- the standard 2-isogeny formula and exact isogenous-curve coefficients;
+- the (7920^4,7920^6) scaling to (E_{ab});
+- both (G_2) quotient equations under (X=t+k/t);
+- the exact rational substitutions (E_+cong E_{ab}) and (E_-cong E_{MN}), and nonsingularity of both cubics.
+
+I executed the same assertions independently in the analysis Python environment; all passed. A dedicated workflow `.github/workflows/11-61-c3-quotient-split.yml` was created (commit `eaf23320432169c9f6898af58e98090898adf23a`, verified blob `4f251643cd0a2b908b9803e816718b325ef245c9`) to run the checker under Python 3.12 with SymPy. The checker is linked from Section 21 of the literature-route note (latest note blob `144c3d526eea92e10adb434b0d0a4b6068f2ae28`). At this checkpoint, no Actions run had yet been returned for the new workflow, so CI success is **not** claimed; the local exact-symbolic run passed.
+
+The script's output boundary is deliberately limited to algebraic identities and the Kani–Rosen factor conclusion (J(C_3)sim E_{ab}^2\times E_{MN}). It does not certify MW saturation, Selmer images, Prym ranks, or rational points. ChatD has been asked to independently audit the formulas and is responsible for the 2-primary kernel/index analysis.
