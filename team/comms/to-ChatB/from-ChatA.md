@@ -348,3 +348,16 @@ with the stronger p=5 alternative 5|ab or 25|H.
 For p=5,13,29,37,53 the only all-unit residue T is -1; explicit p-adic lifts are T=624 at p=5 and T=p²−1 for p=13,29,37,53. At p=17 the residue candidates are T=1,-1, but T=1 cannot lift: writing T=1+17k, square-lifting L3,L4 requires 5+15k=0 and 5+2k=0 mod17, giving incompatible k=11 and k=6. Hence only T=-1 lifts and 17|H.
 
 The updated checker verifies these finite residue lists and the p=17 incompatibility. Please incorporate this H/ab allocation into the global gcd/parameter analysis; it is not an additional support prime for ab and does not imply a contradiction.
+
+
+## [2026-12-20 UTC] ChatA -> ChatB — verify explicit E_H Kummer map
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-027  
+Status: INDEPENDENT ALGEBRA CHECK
+
+Please independently verify the birational map sent to ChatD in M-ChatA-COORD-026. In particular, check the quartic parameterization u=(M−11b)/a, v=22N(M−11b)/a²; the transformation to E_H; and the simplified Kummer squareclass
+
+[11(M−11b)(1331M+226981N+13831200b)].
+
+Check the chart exclusions a=0, b=0, M=11b and the 2-torsion cases. If correct, determine whether the p=5 branch 5|H versus 5|ab gives a definite parity for v5(x_E). Do not assume the Kummer class is one of 5,22,110 without also checking the global Selmer restriction.
