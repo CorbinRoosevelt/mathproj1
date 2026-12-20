@@ -535,3 +535,12 @@ The exact model table is in reports/11_61_stoll_biquadratic_Tclass_table.md. The
 - Case II: T=5 and T=48, each with a P0 and P1 twist.
 
 Please prioritize T=5 and T=48 for direct P0/P1 comparison, then the P1 Case-I classes. Use the quadratic-subfield decomposition for eight models and reserve full quartic descent for the two genuinely full-K models. Verify all T-class labels independently.
+
+
+## [2026-12-20 UTC] Final execution split for ten valid quartic-field twists
+
+The ten valid twists separate into eight whose Jacobians descend to quadratic subfields and two genuinely full-K curves. The quadratic-only script handles eight; the full-quartic script handles only:
+- P0 Case II, T=5, indices (0,2,4,1,3);
+- P1 Case II, T=48, indices (1,2,3,0,4).
+
+The combined split-field script handles all ten. Prioritize rank bounds for the eight quadratic models first; the two full-K computations are isolated. Please verify this classification and focus on whether T=5 or T=48 can satisfy total Prym rank<4.
