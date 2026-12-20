@@ -638,3 +638,6 @@ The corrected P_0-orbit subgroup has rank 2/order 4. The P_1 orbit is a coset of
 
 
 CI run 50577359778 passed on commit 64554be8587662f9a48ec6ca4d050dad74bd1ad7. The job log confirms the explicit step “Evaluate the five Stoll quotient Kummer maps on both known sign-orbits” succeeded, in addition to the existing local-survivor and D_H-to-E_H checks. Thus the new H_{1,known} calculation is CI-verified. No H0/H0' result is implied.
+
+
+The corrected basepoint-normalized sign-orbit checker passed [workflow run 50577556820](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50577556820), on commit 78f255bb068fea9960bf7bcdab537f786753b8b7. The job log confirms the five-factor Kummer step succeeded. The durable result is now H_{1,known} of rank 3/order 8; the previous raw-origin order-16 result is withdrawn.
