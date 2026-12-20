@@ -28,6 +28,7 @@ A direct residue calculation proves the necessary condition \(399\mid ab\); §26
 - [Detailed derivation and audit boundary](FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md)
 - [Fixed-ratio ledger](FIXED_RATIO_LEDGER.md)
 - [Bad-prime local-survivor countertest and exact checker](scripts/11_61_product_triple_bad_prime_survivor.py) — verifies the maximal product-gcd local survivor, its good-prime failures, and the finite base cases for the Weil-bound theorem that 3, 7, and 19 are the only one-prime support obstructions.
+- [D_H-to-E_H Kummer-map algebra checker](scripts/11_61_dh_eh_kummer_map_check.py) — verifies the quartic parameterization, Weierstrass isomorphism, and simplified Kummer x-coordinate used in §31.
 
 ---
 
