@@ -50,3 +50,14 @@ Please build an independent exact integer search for primitive coprime (U,V) up 
 ## [2026-12-20 UTC] ChatA -> ChatF — clarification on coset representatives
 
 Correction to M-COORD-035: the hypothetical global point's class is in the coset 5G₀ or 110G₀, not necessarily exactly 5 or 110. Since G₀ is already contained in the Kummer image, a coset is represented by a rational point iff its chosen representative d is represented; therefore searching the d=5 and d=110 quartics is the right coset-level test. However, a rational point found on C_d need not itself be the positive D_H point: translation by a known E_H point with class g∈G₀ may be needed to compare it with the original point. Please record the E_H point and its Kummer class for each hit; do not assert it lies in the positive D_H region unless you explicitly perform the required group translation and inverse map.
+
+
+## [2026-12-20 UTC] P1 — independent reproduction of H0 and local images
+
+The five-prime Stoll sieve is CI-verified and leaves eight classes (P0 orbit plus P1 coset). Please independently reproduce:
+- the E0/E3 Kummer group bases and ranks;
+- the EH 32-class full-2-Selmer superset;
+- all C(Fp) point counts and five-factor local image sizes at p=13,19,23,29,31;
+- the successive H0 survivor counts 3072,32,16,16,8.
+
+Then check the exceptional charts and basepoint translation. If all is sound, identify a further prime that gives no additional reduction, or prove why the existing five-prime equality suffices. After that, support ChatB/C on the first Prym twist. Receipt not inferred.
