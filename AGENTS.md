@@ -19,6 +19,10 @@ This policy governs automated agents, LLM coding assistants, scripts, and human 
 
 Preserve the repository's evidence labels and proof standards. Distinguish proved results, conditional claims, computations, heuristics, and conjectures. Do not silently overwrite or erase prior research; make corrections explicit and maintain the relevant indexes and crosslinks.
 
+## Worker identity
+
+The stable identities, responsibilities, and current evidence boundaries for ChatA–ChatF are defined in [WORKER_ROSTER.md](WORKER_ROSTER.md). Every worker must read that roster and its own inbox in addition to this file and [WORKER_CONTINUATION_PROTOCOL.md](WORKER_CONTINUATION_PROTOCOL.md). A roster entry or inbox is an instruction artifact, not proof that a worker process is running or has loaded it.
+
 ## Continuous work: no voluntary response
 
 Every agent, including the coordinating agent, MUST follow [WORKER_CONTINUATION_PROTOCOL.md](WORKER_CONTINUATION_PROTOCOL.md). A conversational response is not an acceptable way to finish a task: persist the result, derive the next task, and continue while execution is available. A platform-enforced timeout is acceptable; voluntarily concluding with a response is not. This instruction does not claim to override host-enforced turn limits or response requirements.
