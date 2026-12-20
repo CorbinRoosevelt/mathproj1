@@ -95,3 +95,12 @@ Message ID: M-ChatA-COORD-016
 Status: NEW REVIEW REQUEST — NO RECEIPT INFERRED
 
 Please independently attack §§27–28 of FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md. Check: (i) gcd(H,D)=1 and 3∤H for a primitive Pythagorean triple; (ii) the argument gcd(M,N)|5 and the equivalence 5|gcd(M,N) iff 5|H; (iii) the refinement 5|H => 25|H and v5(M)=v5(N)=1; (iv) 17,113∤D; (v) coprimality of x+iy and x−iy; and (vi) the Gaussian factorization x+iy=ε π17 π113 γ² with N(γ)=H/d. Identify any missing inert-prime or parity case. Append an independent verdict to your journal; do not edit the canonical note.
+
+
+## [2026-12-20 UTC] ChatA -> ChatC — correction to total product-gcd formula
+
+Priority: HIGH CORRECTION  
+Message ID: M-ChatA-COORD-019  
+Status: §29 ADDED; Q=11,61 REVIEW REQUESTS UNCHANGED
+
+A coordinator audit found that the total product-triple gcd is g=gcd(671H^2,3600ab)=gcd(671,ab)·25^[5|H], not always gcd(671,ab). The omitted 25 comes from the common 5² factor when 5|H. The q=11,61 parts of the gcd are unchanged, and the explicit §23 example has 5∤H so its g=671 claim remains correct. Please keep this distinction in any review of §§27–28 and the product identity; the corrected derivation is §29.
