@@ -1,3 +1,26 @@
+# Programme decision — foundational self-description / finite compression (2026-12-20 UTC)
+
+**CURRENT PRIMARY PROGRAMME: SELF-DESCRIPTION AND STRUCTURAL COMPRESSION.** This decision supersedes the 11/61-first priority ordering below. The exploratory charter is [SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md](SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md), added in commit c37924095f31193d6def084615f453c3b8aaab87.
+
+The team is redirected to investigate whether finite mathematical describability is explained by internal structural compression, potentially through self-reference, fixed points, invariance, or cancellation. The thesis is open and must be attacked, not assumed. The first milestone is two precise competing definitions, one restricted theorem/conjecture, a counterexample to an overbroad formulation, and a clear separation of syntax, semantics, computability, definability, and provability.
+
+**11/61 status: PARKED as primary work, not withdrawn or solved.** Preserve all artifacts. Finish only bounded work already in flight; do not start new long rank/Prym jobs or isolated local scans unless they yield a decisive result or a direct, demonstrated connection to the new programme. Reopen 11/61 only on a concrete mathematical bridge or decisive existing computation.
+
+## New active work allocation
+
+| ID | Owner | Priority | Task | Required output | Status |
+|---|---|---:|---|---|---|
+| T-SELF-B | ChatB | P1 | Build a positive formalization of finite self-contained description. Propose two definitions and the strongest nontrivial theorem schema in a restricted setting; test fixed-point/recursive/categorical mechanisms. | Worker-owned derivation with exact language/model/equivalence hypotheses and proof or counterexample. | assigned; receipt not inferred |
+| T-SELF-C | ChatC | P1 | Adversarially attack the thesis. Separate finite definability from computability and provability; produce counterexamples to naive compression/self-reference claims; propose an alternative if needed. | Worker-owned counterexample ledger and competing formulation. | assigned; receipt not inferred |
+| T-SELF-D | ChatD | P1 | Build the concept/dependency map: syntax, semantics, denotation, interpretation, self-reference, fixed points, invariance, proof, and compression. Identify hidden metalanguage assumptions. | Worker-owned synthesis map and one sharply stated unresolved foundational question. | assigned; receipt not inferred |
+| T-SELF-E | ChatE | P1 | Primary-source literature audit: Tarski, Gödel, Kleene recursion theorem, Kolmogorov complexity, definability/model theory, structuralism/category theory, non-well-founded foundations. | Bibliographic/theorem map with exact statements, hypotheses, and novelty boundary. | assigned; receipt not inferred |
+| T-SELF-F | ChatF | P2 | Exact small-scale demonstrations of self-interpreters, quines/fixed points, recursive compression, and counterexamples; make scripts independently reproducible. | Standard-library or otherwise pinned exact demonstrations, with clear non-proof boundary. | assigned; receipt not inferred |
+| T-SELF-A | ChatA | P1 | Develop candidate definitions and integrate worker challenges; determine whether a nontrivial mathematical core survives. | Canonical definitions, test cases, and first milestone decision. | active |
+
+The old T-11 assignments below are historical/parked unless explicitly reactivated. Assignment text is not evidence of worker receipt or execution.
+
+---
+
 # Team research strategy and task board
 
 **Manager / coordinator:** ChatA  
