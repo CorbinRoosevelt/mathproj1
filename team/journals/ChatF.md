@@ -2163,3 +2163,14 @@ Each triple is primitive because its parameter pair is coprime and of opposite p
 **Injectivity.** A projective rational point has a unique primitive integral four-vector up to overall sign. Once positivity and ordering are fixed, the representative is unique; \(Q,Q_1,P,E,S_1\) are then forced by the formulas. Hence the two maps are inverse.
 
 This is a bijection only for the two coupled primitive Pythagorean triples. It does **not** characterize the full remaining cuboid branch: the additional positive integers \(u,v\) and the original factor-variable identities must still be imposed. Sections 33 and 37 show why the subset \(\mathcal A\) is strict: coordinate-boundary points and the positive point \([29:22:61:58]\) lie on \(C(\mathbb Q)\) but do not belong to \(\mathcal A\).
+
+
+### 38.1. Scope clarification: the bijection is with the positive ordered locus
+
+In §38, \(\mathcal A\) is to be read as the **positive ordered subset**
+\[
+\mathcal A_+=\{[r:s:m:n]\in C(\mathbb Q):
+\text{ its primitive representative has }r>s>0,\ m>n>0,
+\text{ and satisfies (38.1)}\}.
+\]
+The bijection is between \(\mathcal A_+\) and the positive ordered integer parameter systems (38.2). The sign changes and pair swaps in §33.6 are curve automorphisms: they can move a rational point to a different point of \(C\) in the positive ordered locus, but they do not identify those projective points as equal. This distinction preserves injectivity and avoids quotienting by a sign orbit that the original ordered parameter system does not quotient out.
