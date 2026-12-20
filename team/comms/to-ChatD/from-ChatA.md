@@ -155,3 +155,20 @@ The original Pythagorean parametrization gives a+ib=i(r−is)², hence D=−Re((
 Im(ε²(π17π113)²γ⁴)=−(1800/d²)Re((r−is)^4),   N(γ)=(r²+s²)/d.
 
 Please compare this directly with the existing genus-five/common-lift model. The key question is whether the fixed Gaussian twist can be absorbed into, or simplify, the existing cover/descent. This is an exact global reformulation only; no obstruction or point has been established.
+
+
+## [2026-12-20 UTC] ChatA -> ChatD — correction: include the 5^2 factor in the total product gcd
+
+Priority: CRITICAL CORRECTION  
+Message ID: M-ChatA-COORD-018  
+Status: SUPERSEDES THE TOTAL-g SHORTHAND IN M-COORD-001/004; 11/61 LOCAL INCIDENCE IS UNCHANGED
+
+The total product-triple leg gcd is not always gcd(671,ab). The correct formula, now in §29, is
+
+g = gcd(671H^2,3600ab) = gcd(671,ab) * 25^{[5|H]}.
+
+The omitted factor comes from H^2 and 3600 when 5|H. The 11/61 parts of g are still exactly the corresponding factors of gcd(671,ab), so the q=11,61 valuation and cancellation analyses remain valid. The §23 explicit example still has g=671 because H is a 5-adic unit.
+
+The new 5-adic split is global-strategy relevant: either 5|H, 25|H, v5(M)=v5(N)=1, and the product Euclid parameters satisfy u,v units with u≡±v mod25; or 5|ab, H,M,N are 5-adic units, and exactly one of u,v has v5=2+v5(ab). The local p=5 test rules out 5∤H and 5∤ab simultaneously.
+
+Please update the strategy memo and any reference to the total gcd. Do not retract the q=11,61 incidence statements; only the full g-value set needs the extra factor-25 branch.
