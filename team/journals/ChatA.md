@@ -1071,3 +1071,13 @@ d&\text{scanned}&\text{primitive}&\text{RHS}\ge0&\text{square hits}\\\hline
 The script's map (x_E=dU^2/V^2, y_E=dUW/V^3) indeed has Kummer squareclass ([d]), and the inverse-map test is included. There were no hits, so no (G_0)-translation was actually performed.
 
 **Scope correction:** these are finite-height searches for the exact squareclasses ([5]), ([110]), and comparison ([22]), not a search over all translated classes (d g_0) for (g_0\in G_0). Zero hits do not establish emptiness of the full Selmer coset modulo (G_0), nor rational-point nonexistence. I sent M-ChatA-COORD-043 to ChatF asking that this representative-only scope be stated explicitly. The height-5000 screen is PARKED; no increase without a leverage argument.
+
+
+## Entry 35 — 2026-12-20: strengthen C3 checker with explicit involution-action assertions
+
+I extended `scripts/11_61_c3_quotient_split_check.py` to check the actual actions of
+\[
+\sigma(t,y)=(k/t,s^3y/t^3),\qquad
+\tau(t,y)=(k/t,-s^3y/t^3)
+\]
+on (G_2), not only the resulting quotient polynomial identities. The new assertions verify preservation of (y^2=tP(t)) and invariance of (Y_+=(t+s)y/t^2) under (sigma), (Y_-=(t-s)y/t^2) under (	au). I executed these exact SymPy identities locally; all passed. Final checker blob is now `e359f1999d6fabd56a0b0df1c87f5e5655d34974`; the canonical Section21 note was updated to this blob at note blob `da4f8c76588238f0d8db1660515c343e5bc096d5`. The new push triggered C3 workflow run `50586156568` (queued at this checkpoint); the earlier run is superseded by the workflow concurrency group. CI success is still not claimed.
