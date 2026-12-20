@@ -1039,3 +1039,79 @@ Consequently any global solution must satisfy
 \]
 
 with the sharper alternative 5 | ab or 25 | H at p=5. This does not force any of these primes individually into ab; it records a finite allocation constraint between the primitive hypotenuse and the two primitive legs. The checker verifies the residue lists and the p=17 lift incompatibility.
+
+
+## 31. Explicit Kummer map from the D_H quotient to E_H
+
+Let D_H be the genus-one quotient obtained by omitting H:
+
+\[
+M^2=3721a^2+121b^2,\qquad
+N^2=121a^2+3721b^2.
+\]
+
+The rational point (a:b:M:N)=(0:1:11:61) identifies D_H with its Jacobian. On the chart ab≠0, put
+
+\[
+u=\frac{M-11b}{a},\qquad
+v=\frac{22N(M-11b)}{a^2}.
+\]
+
+Using the first equation to eliminate a/b and the second to eliminate N gives the quartic model
+
+\[
+v^2=3721u^4-27633118u^2+3721^3.
+\]
+
+Set
+
+\[
+s=61^3=226981,\qquad
+X=\frac{v+s}{u^2},\qquad
+Z=u(X^2-3721).
+\]
+
+A direct substitution gives
+
+\[
+Z^2=(X^2-3721)(453962X-27633118).
+\]
+
+Now put x_c=453962X and y_c=453962Z, followed by
+
+\[
+x_c=4x_E+27633118,\qquad y_c=8y_E.
+\]
+
+The resulting Weierstrass equation is exactly
+
+\[
+E_H:\quad y_E^2=x_E(x_E-14641)(x_E+13831200),
+\]
+
+the model used by the exact Selmer computation in research/scripts/11_61_eh_exact_selmer_local.py.
+
+The x-coordinate simplifies substantially. From
+\[
+(M-11b)(M+11b)=3721a^2
+\]
+one obtains
+
+\[
+\boxed{
+x_E=
+11\,\frac{1331M+226981N+13831200b}{M-11b}.
+}
+\]
+
+For a positive nontrivial solution, a,b>0 and M>11b, so this chart and denominator are valid. Since the 2-isogeny Kummer map on E_H with kernel (0,0) sends a point P with x_E≠0 to the squareclass [x_E], the corresponding class is
+
+\[
+\boxed{
+\alpha(P)=
+[\,11(M-11b)(1331M+226981N+13831200b)\,]
+\quad\text{in }\mathbb Q^\times/\mathbb Q^{\times2}.
+}
+\]
+
+This is an explicit algebraic bridge from the D_H point to the E_H Kummer classes represented by 5, 22, and 110 in the exact Selmer computation. The p=5 valuation of this expression has not yet been fully classified across both branches; no one of the three classes is selected or excluded here. Independent algebraic review is requested before using the formula for a Selmer elimination.
