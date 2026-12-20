@@ -97,7 +97,7 @@ slope_to_zero = Qy // Qx
 assert Qy % Qx == 0 and slope_to_zero == 3721
 assert slope_to_zero**2 - A_E - Qx == -435600
 
-# Inverse-map checks for the only positive torsion x-coordinates above 14641.
+# Inverse-map checks for the positive torsion x-coordinates at or above 14641.
 # x_E=464882 maps to u=+/-61, hence b=0; x_E=14641 maps to u=0, hence a=0.
 from fractions import Fraction
 xc_Q = 4*Qx + K
@@ -117,3 +117,43 @@ assert v_T**2 == A**3 and 22*u_T == 0  # hence a/b=0
 
 print("E_H torsion audit passed: E_H(Q)_tors ~= Z/2 x Z/4.")
 print("Every positive D_H point with a,b>0 maps to a non-torsion E_H point.")
+
+
+# The two quartics defining the genus-five fiber product in §34 are
+# squarefree and have disjoint branch loci.  A gcd check modulo 7 certifies
+# that their discriminants and mutual resultant are nonzero over Q.
+def trim_mod(poly, p):
+    poly = [coefficient % p for coefficient in poly]
+    while len(poly) > 1 and poly[-1] == 0:
+        poly.pop()
+    return poly
+
+def remainder_mod(a, b, p):
+    a = trim_mod(a, p)
+    b = trim_mod(b, p)
+    inverse_lead = pow(b[-1], -1, p)
+    while len(a) >= len(b) and not (len(a) == 1 and a[0] == 0):
+        coefficient = a[-1] * inverse_lead % p
+        shift = len(a) - len(b)
+        for i, value in enumerate(b):
+            a[i + shift] = (a[i + shift] - coefficient*value) % p
+        a = trim_mod(a, p)
+    return a
+
+def gcd_mod(a, b, p):
+    a = trim_mod(a, p)
+    b = trim_mod(b, p)
+    while not (len(b) == 1 and b[0] == 0):
+        a, b = b, remainder_mod(a, b, p)
+    inverse_lead = pow(a[-1], -1, p)
+    return trim_mod([coefficient*inverse_lead for coefficient in a], p)
+
+f1 = [A**3, 0, -K, 0, A]
+f2 = [A**2, 0, -6958, 0, 1]
+f1_derivative = [0, -2*K, 0, 4*A]
+f2_derivative = [0, -2*6958, 0, 4]
+assert gcd_mod(f1, f2, 7) == [1]
+assert gcd_mod(f1, f1_derivative, 7) == [1]
+assert gcd_mod(f2, f2_derivative, 7) == [1]
+
+print("Genus-five fiber-product branch-locus audit passed modulo 7.")
