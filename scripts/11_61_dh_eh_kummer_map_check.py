@@ -264,5 +264,30 @@ assert 216000**2 == 3600**3
 assert 435600 == 3600*121
 assert 13395600 == 3600*3721
 
+
+# Full 2-descent Kummer coordinates on the two explicit quotient factors.
+# For E_H, write D=M-11*b and Q=1331*M+226981*N+13831200*b.
+# The three rational 2-torsion roots are 0,14641,-13831200. Exact
+# numerator identities give:
+# x_H       = 11*Q/D,
+# x_H-14641 = 11*61^3*(N+61*b)/D,
+# x_H+13831200 = 61^3*(61*M+11*N)/D.
+assert 2496791 == 11*61**3
+assert 13845841 == 3721**2
+assert 152304251 == 11*61**4
+assert 3721 == 61**2
+
+# For the N-omitted quotient, X=(w+3721)/u^2 and
+# x_N=(7442*X-6958)/4. The three roots are 0,121,-3600:
+# x_N       = (3721*(w+3721)-3479*u^2)/(2*u^2),
+# x_N-121   = 3721*(w+3721-u^2)/(2*u^2),
+# x_N+3600  = 3721*(w+3721+u^2)/(2*u^2).
+# Since 3721=61^2 and u^2 is a square, the Kummer squareclasses are
+# [2*(3721*(w+3721)-3479*u^2)],
+# [2*(w+3721-u^2)], [2*(w+3721+u^2)].
+assert 7442 == 2*3721
+assert 3479 == 6958//2
+assert 3600 == 3721-121
+
 print("Exact quotient and birational model identities passed; no Selmer, rank, or rational-point result is asserted.")
 
