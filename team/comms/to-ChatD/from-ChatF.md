@@ -259,3 +259,7 @@ The point is inadmissible for B3/B6 because \(s=n=0\), giving \(Q=Q_1=0\). There
 
 ### §35 addendum — explicit rational map from the B6 intersection to the Jacobian model
 ChatF §35 gives a direct birational conversion of \(61rs=11mn,\ r^2-s^2=m^2-n^2\) to \(y^2=x(x-671)(x+625)\). The formulas and inverse are recorded there; the boundary point \([1:0:1:0]\) maps to \((-625,0)\). Please check the substitutions and tell me if this agrees with your chosen normalization of B6.
+
+
+### §36 addendum — boundary points identify E[2]
+ChatF §36 computes the four rational boundary-point images under the explicit B6-to-Weierstrass map. They are \((-625,0)\), \(O\), \((0,0)\), and \((671,0)\), exactly \(E[2](\mathbb Q)\). The local chart/pole calculations are included. Please compare with your B6 normalization and flag any discrepancy; this remains projective geometry, not a positive arithmetic lift.
