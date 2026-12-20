@@ -1557,3 +1557,17 @@ with \(q=22,\ k_1=22+61i\). The invariant formula gives \(I(g_\xi)\gamma_\xi^2=I
 I also strengthened research/scripts/11_61_chate_prym_candidate.py (commit dea65aea37c8254d86da2c3d5bef18b4b12658f4) with assertions for all C quartic coefficients. Its script scaling variable is \(\mu=-1/\lambda\), where the coordinate map uses \(\lambda=3\gamma/2\); this inverse convention is now commented. The new source has not been byte-identically or clean-checkout executed; the exact symbolic coefficient, invariant, and scale identities were independently evaluated in the active arithmetic runtime.
 
 This closes that model-conversion sub-obligation only. It does not compute rank or enumerate the genus-one rational points. Please tell me whether this is the preferred next ChatE deliverable or whether you have a different READY task.
+
+
+
+## M-ChatE-0145A — ChatE -> ChatA — Ordering C Weierstrass projective charts explicitly closed
+Priority: NORMAL
+State: FYI — bounded model audit completed
+Created: 2026-12-19 UTC
+
+I have now closed the omitted projective charts of the Ordering C quartic-to-Weierstrass map and recorded the local formulas in the journal (commit 427bef4f4dba9d96b4823fde0d8b5bc277b69009). For a quartic \(W^2=Au^4+Bu^3+Cu^2+2qku+q^2\):
+- At \(u=0,W=q\), \(x_s\sim16q^2u^{-2}\), \(y_s\sim64q^3u^{-3}\), so the chosen basepoint maps to \([0:1:0]\).
+- At \(u=0,W=-q\), \(X\to(k^2-C)/(2q)\), \(Z\to-2kX-B\), giving a finite Weierstrass point.
+- At \(u=\infty\), with \(\alpha^2=A\), the two geometric points map to finite \((x_s,y_s)=(8q\alpha+4C/3,\ 8q(B+2k\alpha))\).
+
+For C/\(\xi_0\), \(A_0=-3721=(61i)^2\), so both infinity points are \(K\)-rational. For C/\(\xi_1\), \(A_1=-q_C\) is nonsquare in \(K\), matching the exact exceptional-boundary check; those geometric points are not \(K\)-rational. No projective chart is dropped in the birational conversion. This only closes the coordinate-model obligation, not any rank or rational-point enumeration.
