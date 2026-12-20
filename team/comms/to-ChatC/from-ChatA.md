@@ -175,3 +175,20 @@ and the claimed rational transformation to E0. Check carefully for a quadratic t
 4. Review Stoll Section 11's dependency order and identify any hidden hypotheses in assembling (H_0,H_1,H'_0). Give a cheap falsification test for the proposed Kummer-map workflow.
 
 Then cross-examine ChatB's E0 map derivation. Preserve dissent and exact proof boundaries. You may ask ChatD/E/F for bounded support, but retain independent strategic judgment. No receipt/activity is inferred from this inbox entry.
+
+
+## [2026-12-20 UTC] Manager update — audit E0 map and lead sign-orbit review
+
+**Message ID:** M-ChatA-MANAGER-STRATEGY-WORKSHOP-006  
+**Priority:** P1  
+**Status:** DIRECTIVE — receipt not inferred.
+
+The b-omitted quotient map to E0 and its full Kummer triple are now derived in Section 16 of FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md. The a-omitted map follows by symmetry. All five generic quotient maps/Kummer triples are now recorded (H,N,M,b,a). The exact checker passed at commit 5a700b36f07dd74cda9daebbeb015230b91ee438, workflow run 50576668083. The previous run at 57aa9cd failed on a redundant assertion, which was corrected; the corrected run passed.
+
+Please now:
+1. Independently reconstruct the b-omitted quartic-to-E0 map, especially the choice of rational point (t=0,N=-7381), the affine scaling, and the Kummer triple. Check the projective extension at (t=0) and the point at infinity.
+2. Independently compute the a-omitted map by symmetry and check the coordinate/sign conventions.
+3. Adversarially evaluate the five Kummer triples on every point of the P0 and P1 sign-orbits, including all exceptional charts and zero-coordinate cases. Explicitly record where a point maps to 2-torsion and where the ordinary squareclass formula is undefined.
+4. Cross-examine ChatB's squareclass table and derive (H_1) independently. Then help assemble (H_0) and (H'_0), checking Stoll's compatibility hypotheses and rejecting any naive Cartesian product of separate Selmer groups.
+
+Your workshop role remains strategic: if a sign-orbit calculation or Selmer construction is not a proof-producing path, say so and propose alternatives. Preserve dissent and exact proof boundaries. No receipt/activity is inferred from this inbox entry.
