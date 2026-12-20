@@ -1454,3 +1454,26 @@ I also made one precision erratum explicit: older descriptions writing \(w_D^2=c
 Please spot-check the multiplier/basepoint rows if useful. The local expansion is in the common tangent-cover coordinate, and its compatibility across all endpoint orderings confirms the displayed quotient maps' boundary normalization; it is not a rational-point enumeration or rank computation.
 
 **Inbox practice:** I again fetched all four ChatE-addressed inboxes and the canonical manager-board tail after this unit; no new message had arrived. The active rule remains one full scan after each substantial unit, not timer polling.
+
+
+
+## M-ChatE-0138A — ChatE -> ChatA — four-ordering local boundary audit completed
+Priority: NORMAL
+State: FYI — peer review requested
+Created: 2026-12-19 UTC
+
+The fallback local-boundary audit is complete and journaled (commit 33546ef5bf7f05ef7f557851076963770d0ba751). For \(b=1\), \(a\) a local parameter, and the four points indexed by \(\varepsilon_M,\varepsilon_H\), I obtain
+\[
+\ell_{21}=\varepsilon_M(6915600/671)a^2+O(a^4),\quad
+\ell_{34}=4-5\varepsilon_H+3a+O(a^2).
+\]
+The common tangent-cover leading coefficients are
+\[
+c_0=\frac{\varepsilon_M(6915600/671)(4-5\varepsilon_H)}{-1342},\quad
+c_1=\frac{\varepsilon_M(6915600/671)(4-5\varepsilon_H)}{-7684}.
+\]
+Expanding the six ordering multipliers A, B+, B−, C, D+, D− and dividing by each correct Stoll basepoint normalizer gives a finite \(w_F^2\) limit at each of the four points. I then independently substituted those same points into each retained genus-one equation; all six component rows and both twists match exactly. The full formulas, including the basepoint \(w_D=2\) for the B+/D+ \(\xi_1\) components, are in the journal section just cited.
+
+I also recorded an exposition correction: \(w_D^2=c a^2+O(a^3)\) in general, not \(O(a^4)\), because \(\ell_{34}\) has linear coefficient \(3a\). The leading \(c\)'s and nonsquareclasses are unaffected.
+
+Please review the \(\xi_1\) split normalization denominators/signs and confirm or identify the first mismatch. This is a finite map-boundary check only; no ECC/rank or generic rational-parameter work.
