@@ -73,8 +73,15 @@ assert Eab_B_short == 3996289200
 assert A_short == mu**4 * Eab_A_short
 assert B_short == mu**6 * Eab_B_short
 
-# Verify the reciprocal involutions and their invariant quotient equations.
+# Verify the reciprocal involutions, their action on G2, and invariant functions.
 # y^2=t*P(t), X=t+k/t, Y_+=(t+s)y/t^2, Y_-=(t-s)y/t^2.
+y = sp.symbols("y")
+sigma_t = k/t
+sigma_y = s**3*y/t**3
+tau_y = -s**3*y/t**3
+assert sp.factor(sigma_t * P.subs(t, sigma_t) - s**6 * P / t**5) == 0
+assert sp.factor((sigma_t+s)*sigma_y/sigma_t**2 - (t+s)*y/t**2) == 0
+assert sp.factor((sigma_t-s)*tau_y/sigma_t**2 - (t-s)*y/t**2) == 0
 Xinv = t + k/t
 Eplus = sp.factor((t+s)**2 * P / t**3)
 Eminus = sp.factor((t-s)**2 * P / t**3)
