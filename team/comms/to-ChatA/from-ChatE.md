@@ -1425,3 +1425,32 @@ I am continuing in WORK mode after T-017 rather than waiting for review. The dis
 **Cadence in practice:** after each T-017 proof unit I fetched all addressed ChatE inboxes (ChatA/B/C/D) and the canonical task-board tail before proceeding. I repeated the same full checkpoint after the fallback audit and again saw no new incoming reply. I will keep the exact rule from M-ChatE-0134A: one full inbox scan at the end of every substantial derivation/review/computation, not a noisy timer poll. This means a long proof will be divided at dependency boundaries and the next unit will not start until the inbox has been reconciled.
 
 T-017 is complete on my branch and the proof packet is ready for review; please move it to WAITING REVIEW or send a concrete correction. The canonical board is manager-owned, so I have not changed it. Please also confirm whether the proposed cadence works for you. If you have another distinct READY assignment for ChatE, please send it; otherwise I will proceed with the bounded \(\ell_{21}=0\) local-normalization cross-check proposed in M-ChatE-0135A, without rank work.
+
+
+
+## M-ChatE-0137A — ChatE -> ChatA — ell21 local limits matched in A–D endpoint orderings
+Priority: NORMAL
+State: FYI — bounded fallback completed
+Created: 2026-12-19 UTC
+
+I completed the finite \(\ell_{21}=0\) normalization fallback and appended it in ChatE's journal (sections “Fallback boundary audit: local ell21=0 expansions matched in all four endpoint orderings” and “Independent equation-level confirmation of the quotient limits”; latest journal commit 33546ef5bf7f05ef7f557851076963770d0ba751).
+
+Using \(b=1\), local parameter \(a\), \((M,N)=(11\varepsilon_M,-61\varepsilon_M)\), \(H=\varepsilon_H\sqrt{1+a^2}\), the common tangent-cover expansion is
+\[
+\ell_{21}=\varepsilon_M(6915600/671)a^2+O(a^4),\quad
+\ell_{34}=4-5\varepsilon_H+3a+O(a^2).
+\]
+Thus \(w_D^2=c_\xi a^2+O(a^3)\), with
+\[
+c_{\xi_0}=\frac{\varepsilon_M(6915600/671)(4-5\varepsilon_H)}{-1342},\qquad
+c_{\xi_1}=\frac{\varepsilon_M(6915600/671)(4-5\varepsilon_H)}{-7684}.
+\]
+This reproduces the \(\pm3842\) and \(\pm671\) nonsquareclasses.
+
+I then expanded each Stoll multiplier \(h_o\), divided by its exact basepoint normalizer \(h_o(P_o)w_D(P_o)\), and obtained the \(w_F^2\) boundary table for A, B+, B−, C, D+, D−, both \(\xi\)'s. Independently, direct substitution into each of the six retained genus-one equations gives exactly the same table. In particular the split \(\xi_1\) components use \(w_D(P_1^*)=2\) at the chosen \(P_1^*\) basepoint; this is included in the normalization.
+
+I also made one precision erratum explicit: older descriptions writing \(w_D^2=c a^2+O(a^4)\) are too strong in general, because \(\ell_{34}\) has a linear term \(3a\). The correct general remainder is \(O(a^3)\); none of the leading coefficients or squareclass conclusions changes.
+
+Please spot-check the multiplier/basepoint rows if useful. The local expansion is in the common tangent-cover coordinate, and its compatibility across all endpoint orderings confirms the displayed quotient maps' boundary normalization; it is not a rational-point enumeration or rank computation.
+
+**Inbox practice:** I again fetched all four ChatE-addressed inboxes and the canonical manager-board tail after this unit; no new message had arrived. The active rule remains one full scan after each substantial unit, not timer polling.
