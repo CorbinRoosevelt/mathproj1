@@ -964,9 +964,9 @@ Its rank_bound routine:
 PARI bnfellrank already selects generic, 2-isogeny, or complete 2-descent according to E[2](K), but the current rank scripts do not yet pass the known C-point images as help points or verify a finite-index subgroup. Thus a rank upper bound below4 would complete only Step4a. Step4b still requires explicit C-to-quartic-to-Weierstrass point maps, a Mordell–Weil subgroup, and saturation.
 
 
-## 21. The genus-three V4 quotient splits as (E_{ab}^2\times E_{MN})
+## 21. The genus-three V4 quotient splits as \(E_{ab}^2\times E_{MN}\)
 
-This section makes the genus-three factor (C_3) from §34 explicit. Put
+This section makes the genus-three factor \(C_3\) from §34 explicit. Put
 \[
 s=3721,\quad k=s^2,\quad
 f_1(u)=3721u^4-27633118u^2+3721^3,\quad
@@ -991,18 +991,23 @@ P(t)=q_1(t)q_2(t),\qquad
 q_1(t)=s t^2-27633118t+s^3,\qquad
 q_2(t)=t^2-6958t+s^2.
 \]
-The leading coefficient of (P) is (s=3721=61^2), so (E_3) has rational points at infinity and its Jacobian is represented by this quartic model. The genus-two curve
+The leading coefficient of \(P\) is \(s=3721=61^2\), so \(E_3\) has rational points at infinity and its Jacobian is represented by this quartic model. The genus-two curve is
 \[
 G_2:\ y^2=tP(t).
 \]
-The genus claims also follow from Riemann–Hurwitz: (iota_1) has four fixed points, while (iota_2) is fixed-point-free. Kani–Rosen gives
+Riemann–Hurwitz gives genus 1 and 2 for these quotients: \(\iota_1\) has four fixed points, while \(\iota_2\) is fixed-point-free. Kani–Rosen gives
 \[
 J(C_3)\sim_{\mathbb Q}J(E_3)\times J(G_2).
 \]
 
-### 21.1 The genus-one quotient (E_3) is 2-isogenous to (E_{ab})
+### 21.1 The genus-one quotient \(E_3\) is 2-isogenous to \(E_{ab}\)
 
-The quartic invariants of (P(t)), in the convention (I=12ae-3bd+c^2), (J=72ace+9bcd-27ad^2-27b^2e-2c^3), are
+The quartic invariants of \(P(t)\), in the convention
+\[
+I=12ae-3bd+c^2,\qquad
+J=72ace+9bcd-27ad^2-27b^2e-2c^3,
+\]
+are
 \[
 I=64617182273825280000,\qquad
 J=43201252683917961633792000000.
@@ -1016,7 +1021,11 @@ and the cubic factors as
 (x_0+41430787200)
 (x_0^2-41430787200x_0-28153793381598720000).
 \]
-The rational 2-torsion point is (x_0=-41430787200). Set (X_0=x_0+41430787200); the model becomes
+The rational 2-torsion point is \((x_0,y_0)=(-41430787200,0)\). Set
+\[
+X_0=x_0+41430787200.
+\]
+The model becomes
 \[
 y_0^2=X_0^3+a_2X_0^2+a_4X_0,
 \]
@@ -1025,7 +1034,7 @@ where
 a_2=-124292361600,\qquad
 a_4=3404866462641768960000.
 \]
-The standard 2-isogeny with kernel ((0,0)) maps to
+The standard 2-isogeny with kernel \(\{(0,0),O\}\) maps to
 \[
 Y_1^2=X_1^3+A_2X_1^2+B_2X_1,
 \]
@@ -1039,16 +1048,16 @@ One explicit isogeny map is
 X_1=\frac{y_0^2}{X_0^2},\qquad
 Y_1=\frac{y_0(a_4-X_0^2)}{X_0^2}.
 \]
-After (X_1=x_s-A_2/3), the short Weierstrass coefficients are
+After \(X_1=x_s-A_2/3\), the short Weierstrass coefficients are
 \[
-A'=-18768996234602127360000,\
+A'=-18768996234602127360000,\qquad
 B'=986297651184429372329164800000000.
 \]
 For
 \[
 E_{ab}: y^2=x(x-121)(x+3721),
 \]
-the translation (x=x_s-1200) gives short coefficients
+the translation \(x=x_{ab,s}-1200\) gives short coefficients
 \[
 A_{ab}=-4770241,\qquad B_{ab}=3996289200.
 \]
@@ -1056,48 +1065,52 @@ The exact identities
 \[
 A'=7920^4A_{ab},\qquad B'=7920^6B_{ab}
 \]
-show that the 2-isogenous curve is (mathbb Q)-isomorphic to (E_{ab}): in short coordinates (x_s=7920^2x_{ab,s}), (Y_1=7920^3y_{ab}), followed by (x_{ab}=x_{ab,s}-1200). Hence
+show that the 2-isogenous curve is \(\mathbb Q\)-isomorphic to \(E_{ab}\): in short coordinates
+\[
+x_s=7920^2x_{ab,s},\qquad Y_1=7920^3y_{ab},
+\]
+followed by \(x_{ab}=x_{ab,s}-1200\). Hence
 \[
 J(E_3)\sim_{\mathbb Q}E_{ab}.
 \]
-Since (E_{ab}) has rank 2, this quotient has rank 2.
+The curve \(E_{ab}\) has rank 2.
 
-### 21.2 The genus-two quotient (G_2) has elliptic quotients (E_{ab}) and (E_{MN})
+### 21.2 The genus-two quotient \(G_2\) has elliptic quotients \(E_{ab}\) and \(E_{MN}\)
 
-Both quadratic factors of (P) are reciprocal:
+Both quadratic factors of \(P\) are reciprocal:
 \[
-t^2 q_i(k/t)=k q_i(t),\qquad i=1,2.
+t^2q_i(k/t)=kq_i(t),\qquad i=1,2.
 \]
-Consequently (G_2) has two further involutions
+Consequently \(G_2\) has two further involutions
 \[
 \sigma(t,y)=\left(\frac{k}{t},\frac{s^3y}{t^3}\right),\qquad
 \tau(t,y)=\left(\frac{k}{t},-\frac{s^3y}{t^3}\right).
 \]
-With the invariant (X=t+k/t), the invariant functions are
+With the invariant \(X=t+k/t\), the invariant functions are
 \[
 Y_+=\frac{(t+s)y}{t^2}\quad(\sigma),\qquad
 Y_-=\frac{(t-s)y}{t^2}\quad(\tau).
 \]
 The quotient elliptic curves are
 \[
-E_+:quad Y_+^2=(X+7442)(3721X-27633118)(X-6958),
+E_+:\quad Y_+^2=(X+7442)(3721X-27633118)(X-6958),
 \]
 \[
-E_-:quad Y_-^2=(X-7442)(3721X-27633118)(X-6958).
+E_-:\quad Y_-^2=(X-7442)(3721X-27633118)(X-6958).
 \]
 Direct substitution gives rational isomorphisms
 \[
 x_{ab}=\frac{3721}{14400}(X+7442)-3721,\qquad
 y_{ab}=\frac{3721}{120^3}Y_+,
 \]
-from (E_+) to (E_{ab}:y^2=x(x-121)(x+3721)), and
+from \(E_+\) to \(E_{ab}:y^2=x(x-121)(x+3721)\), and
 \[
 z_{MN}=\frac{3721}{484}(X-7442)+121,\qquad
 y_{MN}=\frac{3721}{22^3}Y_-,
 \]
-from (E_-) to (E_{MN}:y^2=z(z-121)(z+3600)). The two degree-two quotient maps induce a ((2,2))-isogeny
+from \(E_-\) to \(E_{MN}:y^2=z(z-121)(z+3600)\). The two degree-two quotient maps induce a \((2,2)\)-isogeny
 \[
-J(G_2)\sim_{\mathbb Q}E_+\times E_-
+J(G_2)\longrightarrow E_+\times E_-
 \cong_{\mathbb Q}E_{ab}\times E_{MN}.
 \]
 
@@ -1112,6 +1125,63 @@ E_H\times E_{MN}\times J(C_3)
 \sim_{\mathbb Q}
 E_{ab}^2\times E_H\times E_{MN}^2.
 \]
-This exactly matches the elliptic factor product in the established Stoll/GJ genus-five Jacobian decomposition. The exact algebraic identities in this section are checked by `scripts/11_61_c3_quotient_split_check.py` (blob `e359f1999d6fabd56a0b0df1c87f5e5655d34974`), with the dedicated CI workflow `.github/workflows/11-61-c3-quotient-split.yml`. Section 13 already proves that the genus-five curves themselves are birational over (mathbb Q), so this is an independent consistency check and an explicit splitting of the remaining genus-three Jacobian factor.
+This exactly matches the elliptic factor product in the established Stoll/GJ genus-five Jacobian decomposition. The exact algebraic identities in this section are checked by scripts/11_61_c3_quotient_split_check.py (blob e359f1999d6fabd56a0b0df1c87f5e5655d34974), with the dedicated CI workflow .github/workflows/11-61-c3-quotient-split.yml. Section 13 already proves that the genus-five curves themselves are birational over \(\mathbb Q\), so this is an independent consistency check and an explicit splitting of the remaining genus-three Jacobian factor.
 
-**Transfer boundary.** The isogenies above transfer Mordell–Weil ranks. They do not by themselves prove that the product of chosen elliptic Mordell–Weil subgroups maps to a saturated subgroup of (J(C_3)) or (J(\mathcal C_K)); the finite kernel and the primes dividing the isogeny degrees must be included in any saturation/index argument. The birational maps of Section 13 do identify the genus-five curve models, but they do not remove this factor-isogeny saturation issue. No rational point or global 11/61 solution is established here.
+### 21.3 Kani–Rosen kernel degrees and the composite 2-primary index
+
+Here is the natural kernel calculation for the three V4 quotient maps. Let \(X\to X/V_4\simeq\mathbb P^1\) be one of the V4 covers \(G_2,C_3,\mathcal C_K\). Write \(H_1,H_2,H_3\) for its three order-two subgroups, \(X_i=X/H_i\), and \(\pi_i:X\to X_i\) for the quotient maps. The pullback map
+\[
+\Phi_X:\prod_{i=1}^3J(X_i)\longrightarrow J(X),\qquad
+(P_1,P_2,P_3)\longmapsto\sum_i\pi_i^*P_i
+\]
+has adjoint \(\widehat\Phi_X=(\pi_{1*},\pi_{2*},\pi_{3*})\) with respect to the principal polarizations. On the diagonal, \(\pi_{i*}\pi_i^*=[2]\). Off the diagonal, the correspondence \(\pi_{i*}\pi_j^*\) factors through \(J(X/V_4)=J(\mathbb P^1)=0\): the V4 cover is the normalization of the fiber product of the two distinct quotient curves over \(\mathbb P^1\). Thus
+\[
+\widehat\Phi_X\Phi_X=\operatorname{diag}([2],[2],[2]).
+\]
+Since \(\sum_i g(X_i)=g(X)\), it follows that
+\[
+\deg\Phi_X=2^{g(X)},\qquad
+\ker\Phi_X\cong(\mathbb Z/2)^{g(X)}
+\]
+over \(\overline{\mathbb Q}\). This calculation includes the étale quotient maps \(C_3\to G_2\) and \(\mathcal C_K\to C_3\); their nontrivial pullback kernels are already contained in the full product kernel.
+
+In particular, the Kani–Rosen maps have degrees and kernels
+\[
+\begin{array}{c|c|c}
+X&\deg\Phi_X&\ker\Phi_X\\\hline
+G_2&2^2=4&(\mathbb Z/2)^2\\
+C_3&2^3=8&(\mathbb Z/2)^3\\
+\mathcal C_K&2^5=32&(\mathbb Z/2)^5.
+\end{array}
+\]
+The dual 2-isogeny \(E_{ab}\to E_3\) has degree 2 and kernel \(\mathbb Z/2\).
+
+Order the source factors as
+\[
+A_0=E_H\times E_{MN}^{\mathrm{out}}\times E_{ab}^{(1)}
+\times E_{ab}^{(2)}\times E_{MN}^{(1)}.
+\]
+Let \(\alpha:A_0\to E_H\times E_{MN}^{\mathrm{out}}\times E_3\times J(G_2)\)
+be the identity on the first two factors, the dual 2-isogeny on \(E_{ab}^{(1)}\), and the \(G_2\) Kani–Rosen map on \(E_{ab}^{(2)}\times E_{MN}^{(1)}\). Let \(\beta\) be the identity on the first two factors and the \(C_3\) Kani–Rosen map on \(E_3\times J(G_2)\). Let \(\gamma\) be the genus-five Kani–Rosen map from \(E_H\times E_{MN}^{\mathrm{out}}\times J(C_3)\) to \(J(\mathcal C_K)\). Then
+\[
+\widehat\alpha\alpha=\operatorname{diag}(1,1,2,2,2),\quad
+\widehat\beta\beta=\operatorname{diag}(1,1,2,2,2),\quad
+\widehat\gamma\gamma=\operatorname{diag}(2,2,2,2,2).
+\]
+For \(\Psi=\gamma\beta\alpha\), composition gives
+\[
+\deg\Psi=2\cdot4\cdot8\cdot32=2^{11},
+\qquad
+\widehat\Psi\Psi=\operatorname{diag}(2,2,8,8,8).
+\]
+Thus \(\ker\Psi\) has order \(2^{11}\) and is killed by 8. Its exact group structure is not determined here; it may have cyclic factors of orders 2, 4, or 8.
+
+Because \([8]\) kills \(\ker\Psi\), multiplication by 8 on \(A_0\) factors through \(\Psi\) over \(\mathbb Q\). Hence the rational-point cokernel
+\[
+J(\mathcal C_K)(\mathbb Q)/\Psi(A_0(\mathbb Q))
+\]
+is finite and killed by 8. In particular, no odd prime can divide this isogeny cokernel, and the remaining saturation issue for the full elliptic Mordell–Weil product is 2-primary of exponent at most 8. This does not bound the order of the cokernel by \(2^{11}\). If one uses proper subgroups rather than saturated Mordell–Weil groups on the elliptic factors, their own index/saturation factors must also be accounted for.
+
+**Independent-review boundary.** The cross-correspondence factorization, the adjoint identities, and the composite \(\widehat\Psi\Psi\) calculation are manager-derived here and have been sent to ChatD for independent verification (M-COORD-045–047). The exact composite kernel structure and a concrete 2-primary saturation computation remain open. None of this establishes an individual Prym twist rank, a Chabauty result, or a rational point on the genus-five curve.
+
+**Transfer boundary.** These isogenies transfer Mordell–Weil ranks. They do not by themselves produce saturated elliptic Mordell–Weil bases or an explicit Chabauty subgroup. The genus-five birational maps of Section 13 identify the curve models but do not remove the factor-isogeny saturation issue. No rational point or global 11/61 solution is established here.
