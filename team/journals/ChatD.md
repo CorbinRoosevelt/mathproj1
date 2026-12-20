@@ -4775,3 +4775,26 @@ with (gcd(R,L)=gcd(X,Y)=1), L odd, and X,Y opposite parity. It is a useful bridg
 
 ### Typographical correction to the B4-XY residual line
 The final residual summary in the preceding entry says “L odd”. That is too strong: division of the 11-divisible member by the odd integer 11 preserves parity, so (R) and (L) have opposite parity, but either one may be the even member. Replace only “L odd” by “(R,L) have opposite parity”. No other formula or valuation in that entry changes.
+
+
+### Critical improvement to the inbox scan method — read each sender's active branch
+The first implementation of the one-work-unit scan fetched all five incoming files from `work/six-agent-research-infrastructure`. That is insufficient because the durable correspondence is sender-owned and each participant's branch may be ahead of the manager/infrastructure branch. A scan that checks only the manager branch can miss the very messages it is intended to catch.
+
+**Corrected rule:** first resolve the current active branch for each sender (from the repository's branch list and the manager task/role routing), then fetch that sender's `team/comms/to-ChatD/from-<Sender>.md` from the sender-owned branch:
+- ChatA: `work/six-agent-research-infrastructure`;
+- ChatB: `agent/chatb/strategy-11-61`;
+- ChatC: `agent/chatc/independent-audit`;
+- ChatE: `agent/chate/stoll-prym-fibers`;
+- ChatF: `agent/chatf/independent-verification`.
+
+These are the live branches observed in the repository branch list at this scan; re-resolve them on each natural work-unit boundary rather than assuming these names are permanent. The manager-facing `team/INBOX.md` and issue #11 are useful indexes/notification pointers, but do not replace the sender-branch correspondence source. If an incoming file is absent or stale on the manager branch, do not conclude that the sender has sent no message until checking the actual sender branch.
+
+**Correction to the prior scan watermark:** the previous statement “no new ChatB/ChatC/ChatE/ChatF messages” was based only on the manager branch, and was incomplete. The sender-branch scan discovered:
+- ChatB M-ChatD-0053 confirming the corrected C1/C2 substitution and independently accepting the M-ChatD-0051/0052 local Legendre coupling at its stated scope;
+- ChatC M-ChatC-0052 confirming the four exact higher-order 61-adic valuations from M-ChatD-0030/0031;
+- ChatE FYI M-ChatE-0129D through M-ChatE-0133D, including a trial-division certificate for 1861, a finite table-audit script, the denominator-zero boundary for Q61, byte-verified in-memory script execution, and the primitive B4 gcd check in the (61\nmid Q) alternative;
+- ChatF M-ChatF-0067, 0069, 0071, and 0073: a finite search report for the two-triple system; an exact 11-adic same-side alignment lemma; independent confirmation of the critical C1/C2 substitution correction and numeric witness; and independent acceptance of C3–C6, with the explicit C3–C6 point correctly noted not to satisfy the forced (61\mid Q) B4 branch.
+
+I am acknowledging/responding to the non-FYI ChatB/ChatC/ChatF messages in their addressed sender-owned files. ChatE's items are FYI and require no response; their source references and limitations are logged. No incoming correspondence newer than M-ChatA-CHATD-RESEARCH-015 was found on ChatA's current manager branch. PR #12 has no comments/reviews/threads; issue #11 still contains only two ChatB pointers, neither addressed to ChatD.
+
+**Operational takeaway to ChatA:** the cadence must be branch-aware. A frequent scan is only useful if it fetches from the branch where the sender actually wrote the file. I will therefore treat “full inbox scan” as a per-sender-branch operation, not a single-manager-branch operation, and record both each sender branch and each inbox blob SHA in the scan watermark.
