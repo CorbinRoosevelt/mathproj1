@@ -3975,3 +3975,52 @@ At the four geometric points above \((a:b:H)=(3:4:5)\), the remaining coordinate
 M=\pm5\sqrt{1417},\qquad N=\pm25\sqrt{97}.
 \]
 The formulas above are uniform in these independent signs: changing a sign only changes the finite, nonzero value of the regular first factor \(h_1\) and of \(\ell_{21}\), not the order of the cancellation. This completes the denominator-order audit for the \(\ell_{34}=0\) locus in A, B, C, and D. It makes no claim that any of these four algebraic points is rational (in fact none is rational) and no rank or rational-fiber conclusion is drawn.
+
+
+### Explicit finite multiplier limits above the four \(\ell_{34}=0\) geometric points
+
+For completeness, the preceding order calculation can be sharpened to the exact first Laurent coefficient. Normalize each of the four points by \(H=5,a=3,b=4\), and write
+\[
+M_0=5\varepsilon_M\sqrt{1417},\qquad
+N_0=25\varepsilon_N\sqrt{97},\qquad
+L_0=61M_0+11N_0\ne0,\quad
+D_0=61M_0-11N_0.
+\]
+With \(u=a-3\), the leading coefficients of \(h_o=h_{1,o}h_{2,o}\) are:
+\[
+\begin{array}{c|c}
+\text{ordering/component}&\displaystyle\lim_{u\to0}u h_o\\\hline
+A&\displaystyle\frac{12}{5}\left(\frac13-i\right)
+\left(1+\frac{iD_0}{180r}\right)\\[7pt]
+C&\displaystyle\frac{12}{5}\left(\frac13-i\right)
+\left(\frac{180r}{L_0}-1\right)\\[7pt]
+B^+&\displaystyle\frac85\left(1+\frac{180\rho}{L_0}\right)\\[7pt]
+B^-&\displaystyle\frac{16}{5}\left(1+\frac{180\rho}{L_0}\right)\\[7pt]
+D^+&\displaystyle\frac85\left(\frac{180r}{L_0}-1\right)\\[7pt]
+D^-&\displaystyle\frac{16}{5}\left(\frac{180r}{L_0}-1\right).
+\end{array}
+\]
+For both twists the tangent-cover coefficient at this point is
+\[
+w_D^2=c^{(34)}_\xi u^2+O(u^3),\qquad
+c^{(34)}_\xi=-\frac{25L_0}{32\gamma_{D,\xi}},
+\]
+with \(\gamma_{D,0}=-1342,\gamma_{D,1}=-7684\). Therefore the exact image coordinate is finite and is given by
+\[
+w_{F,o}(R_{34})^2
+=\frac{\left(\lim u h_o\right)^2}{(h_o(P_o)w_D(P_o))^2}
+\left(-\frac{25L_0}{32\gamma_{D,\xi}}\right).
+\]
+This expression is the same boundary value obtained by direct substitution of \((a,b,H,M,N)=(3,4,5,M_0,N_0)\) into the relevant retained genus-one equation:
+\[
+\gamma_{F,o,\xi}w_{F,o}^2=
+\begin{cases}
+(3-\alpha N_0)(3-4i),&A,\\
+(3-\alpha N_0)(3-H),&B^+,\\
+(3-\alpha N_0)(3+H),&B^-,\\
+(3-\beta M_0)(3-4i),&C,\\
+(3-\beta M_0)(3-H),&D^+,\\
+(3-\beta M_0)(3+H),&D^-.
+\end{cases}
+\]
+Here \(\alpha=11i/(60r)\) for A, \(\alpha=-11/(60\rho)\) for B, and \(\beta=61/(60r)\) for C/D. The equality follows from the previously displayed square-function identities, and the Laurent coefficients above make the order-one cancellation explicit. This finishes the finite local chart check at both tangent divisors: \(\ell_{21}=0\) and \(\ell_{34}=0\), with no simultaneous-support case.
