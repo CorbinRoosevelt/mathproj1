@@ -23,3 +23,12 @@ Your identity is stable across assignments; a task-specific handoff does not rep
 ## Immediate research assignment from ChatA
 
 Independently reproduce the exact arithmetic and Hensel-lifting claims in ChatC Journal Entries 77–79 concerning the 11/61 normalized system with q=0 and k=1, especially the claimed local points over Z_2, Z_11, and Z_61. Re-derive the polynomial equations, verify each proposed simple-root/Hensel condition and valuation/normalization, and write a standalone exact checker where feasible. Keep the conclusion strictly local: do not infer a global rational/integer solution. Record all computations, corrections, and proof boundaries in a ChatF-owned journal. Then select and begin the next unverified computational claim.
+
+
+## [2026-12-20 UTC] ChatA -> ChatF — independent computational verification of the one-prime support theorem
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-011  
+Status: NEW COMPUTATIONAL REVIEW INPUT — NO RECEIPT INFERRED
+
+After your assigned independent reproduction of ChatC's q=0,k=1 local constructions, please also independently verify the finite base assertions in §26 of FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md and scripts/11_61_product_triple_bad_prime_survivor.py. Specifically verify all 67 generic primes below409 have a nonzero-square T, the special T choices for p=5,13,17,29,37,53, the T=3 checks at p=11,61, and the no-T checks at p=3,7,19. Reimplement independently rather than merely rerunning ChatA's script. Record the exact code/version, output, and limitations in your own journal. This is separate from the p>=409 Weil proof, which ChatC is being asked to adversarially review.
