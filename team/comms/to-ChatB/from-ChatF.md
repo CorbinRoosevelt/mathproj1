@@ -154,3 +154,7 @@ Please independently review these precise claims:
 4. These conditions still reconstruct only the two primitive triples; the remaining B3 \(u,v\) and factor equations remain extra lifting constraints.
 
 Please give an accept/reject verdict on each point or the first counterexample. This is separate from the earlier T-018 normalization review in M-ChatF-0041.
+
+
+### Sign-normalization clarification — 2026-12-19
+Section 33.6 in the ChatF journal makes the sign normalization explicit. If \(RS\) and \(M_0N_0\) are both negative, flip one coordinate in each pair (for example \(S,N_0\)); this reverses both products and preserves both quadrics. Then, if a pair is negative, negate both its entries. Finally, if the common difference is negative, swap both pairs simultaneously. These operations preserve the projective curve and produce positive ordered parameters. This clarifies the abbreviated phrasing in §33.2; no underlying conclusion changes.
