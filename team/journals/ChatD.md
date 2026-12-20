@@ -4167,3 +4167,26 @@ The valuation may be higher than (2q); no exact upper endpoint is asserted.
 **Opposite-side placement.** If the 5-divisible member of ((g,h)) and the 5-divisible member of ((r,s)) lie on opposite sides, every factor (g\pm r) and (h\pm s) is a 5-unit. Both sides of the common-difference identity have valuation 0, so the identity imposes no positive-depth 5-adic matching and is locally compatible.
 
 This table couples the 5-adic B3 choice (u)-carries-(5^{q+1}) versus (v)-carries-(5^{q+1}) to the independent (r,s) placement. In particular, the (epsilon=5) normalized-triple case has the high/low (iota)-approximation depths (2q+2) and (2) from the preceding entry; the common-difference identity adds a (2q)-depth match exactly when the (g,h) and (r,s) divisible sides agree. All four combinations remain locally possible: same-side cases require the displayed unit-factor match, while opposite-side cases have valuation 0 on both sides. Thus this does not yet force the (r,s) orientation or close the branch.
+
+
+### Mixed-modulus (5\cdot61) check for the (epsilon=5) normalized triples
+The preceding 5-adic slope conditions can be checked simultaneously with the 61-adic normalized-triple alternatives. This is a bounded local-solubility check, not a global point construction.
+
+Assume (epsilon=5). Then all (G,N,H,M) are 5-units, and each of the two ratios (G/N), (H/M) is congruent to a square root of (-1) modulo 5. In the 61-crossed case, the normalized hypotenuse on the relevant side is divisible by (61^k), while both its legs are 61-units. Thus the same ratio is also a square root of (-1) modulo 61, since (11^2\equiv-1\pmod{61}). The simultaneous roots modulo 305 are exactly
+\[
+72,\quad133,\quad172,\quad233
+\]
+and each satisfies (x^2\equiv-1\pmod{305}). Direct checks:
+\[
+72^2\equiv133^2\equiv172^2\equiv233^2\equiv-1\pmod{305}.
+\]
+So the crossed 61-adic root condition and the (epsilon=5) 5-adic root condition do not conflict modulo 305.
+
+In the 61-aligned case, for example when (61\mid m,g), one has (G/N\equiv0\pmod{61}) and (A/N\equiv\pm1\pmod{61}), while (G/N\equiv\pm2\pmod5) and (A/N\equiv0\pmod5). These mixed conditions also have simultaneous residues:
+\[
+G/N\equiv122\text{ or }183\pmod{305},\qquad
+A/N\equiv60\text{ or }245\pmod{305}.
+\]
+The symmetric normalized pair gives the same alternatives when (61\mid n,h).
+
+This only checks compatibility of the *necessary slope residues*; it does not assert that arbitrary representatives lift to the full integer equations or satisfy the product identities. It does show that the obvious (5)-versus-(61) mixed-modulus test on the normalized leg/hypotenuse ratios does not force a contradiction. The unresolved global step is still the common integer realization of the primitive ((G,N)), ((H,M)), and ((r,s)) triples with the exact common difference (P).
