@@ -635,3 +635,6 @@ For the b-omitted E0 map, the normalized quartic coordinate is N_*=2662N/(M-11H)
 I evaluated all 16 points in the two projective sign-orbits. The exceptional cases map to O or rational 2-torsion; I used the limiting image and the standard special Kummer value at 2-torsion, not a zero squareclass. The exact checker is scripts/11_61_stoll_sign_orbit_kummer.py. Its computed known-point subgroup has rank 4 over F2, order 16, with four independent point generators listed in the note.
 
 This is H_{1,known} only. The compatible upper-bound image H_0 and local survivor H'_0 remain to be constructed. The CI run triggered by the new script is pending at this journal entry.
+
+
+CI run 50577359778 passed on commit 64554be8587662f9a48ec6ca4d050dad74bd1ad7. The job log confirms the explicit step “Evaluate the five Stoll quotient Kummer maps on both known sign-orbits” succeeded, in addition to the existing local-survivor and D_H-to-E_H checks. Thus the new H_{1,known} calculation is CI-verified. No H0/H0' result is implied.
