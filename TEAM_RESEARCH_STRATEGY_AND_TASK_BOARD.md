@@ -274,3 +274,8 @@ Thus the eight models can be bounded using pairs of quadratic-field 2-descent co
 ## Correction — exact subfield counts for the ten quartic twists (2026-12-20 UTC)
 
 A finer coefficient audit corrects the preliminary count above. The ten valid P0/P1 twists split as **1 over Q(i), 5 over Q(sqrt(3842)), 2 over Q(sqrt(-3842)), and 2 genuinely over K=Q(i,sqrt(3842))**. The earlier 2/3/3 count was a misclassification of models whose I or J invariant was rational (Q is contained in the relevant quadratic field). The split-field rank script's assertion has been corrected accordingly. The rank decomposition itself is unchanged.
+
+
+## Rank-workflow correction — first quartic PARI attempt was not a result (2026-12-20 UTC)
+
+Workflow 50580445579 exited with process status success, but its logs show PARI stack overflows in bnfellrank and subsequent vector-indexing errors. The script at that commit did not detect PARI diagnostics, so **no rank bound was produced**; do not treat that run as a pass. The script now allocates a 512 MB initial PARI stack (2 GB maximum), guards failed rank calls, and fails CI if PARI reports errors. A separate optimized split-field script computes eight models by paired quadratic-field descents and only two over the full quartic field. The corrected direct-quartic run 50580744455 and split-field run 50580972094 are pending.
