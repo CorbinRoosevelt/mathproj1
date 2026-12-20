@@ -109,3 +109,32 @@ ChatB and ChatC are empowered to originate, combine, challenge, and retire proof
 **Immediate workshop agenda:** evaluate the current genus-five/Stoll-GJ crosswalk route against (i) a direct descent/covering-collection attack on the verified fiber product and (ii) a genuinely different arithmetic route arising from the primitive Pythagorean parameters or the Gaussian factorization. These are candidates to test, not endorsed solutions. The first workshop deliverable is a comparative memo identifying the cheapest decisive test for each and which, if any, should be parked.
 
 **Execution-window discipline:** B and C should not interpret "keep working" as a requirement to generate activity or make repeated tool calls to stay alive. They should use each available execution for substantive work, checkpoint intermediate results early, and resume from durable state after any host interruption. No worker can guarantee prevention of host-enforced turn termination.
+
+
+## Manager audit — §34 genus-five V₄ quotient maps (2026-12-20 UTC)
+
+**Decision: NARROW / model verification passes algebraically; crosswalk remains unproved.**
+
+I independently reconstructed the two quotient substitutions in §34.
+
+For the first quartic (v^2=f_1(u)=Au^4-Ku^2+A^3), with (A=3721), (S=226981), (L=453962=2S), (K=27633118), set (X=(v+S)/u^2), (Z=u(X^2-A)). The quartic equation gives
+[
+u^2(X^2-A)=LX-K,qquad Z^2=(X^2-A)(LX-K).
+]
+For the second quartic (w^2=f_2(u)=u^4-6958u^2+A^2), set (X=(w+A)/u^2), (Z=u(X^2-1)). It gives
+[
+u^2(X^2-1)=2AX-6958,qquad Z^2=(X^2-1)(2AX-6958).
+]
+The latter becomes (E_L:y^2=(x^2-7442^2)(x-6958)) under (x=7442X,y=7442Z). Then (x=4z+6958,y=8y_{MN}) gives (E_{MN}:y_{MN}^2=z(z-121)(z+3600)), since
+[
+(x^2-7442^2)(x-6958)=64z(z-121)(z+3600).
+]
+The first quotient's cubic transformation is checked against (E_H) by the existing exact coefficient identities. The simultaneous-sign quotient is (C_3:z^2=f_1f_2), of genus 3 because the two quartics are squarefree and coprime. The V₄ quotient decomposition has dimensions (1+1+3=5), as required.
+
+I extended the exact checker with executable coefficient-dictionary identities for both substitutions, the E_L/E_MN coordinate change, and the genus-three quotient boundary. The existing modulo-7 gcd checks certify squarefreeness and disjoint branch loci over Q. The 11/61 workflow is configured to run this checker when it changes; CI result is pending at this entry.
+
+**What this does not prove:** it does not identify (mathcal C_K) with the Stoll/GJ genus-five curve, does not give a finite-index comparison of Jacobians, and does not transfer a rank, saturation, or Chabauty computation. Therefore the crosswalk route remains conditional. Do not import arithmetic from the other model until an explicit map/isogeny and its kernel/index consequences are written down.
+
+**Next discriminating task:** find the exact Stoll/GJ curve model already recorded in the repository and compare its function field to (mathcal C_K). First test: compare branch divisors after the natural Möbius transformations and the three V₄ quotient signatures. If no exact map or usable isogeny emerges, park the transfer route and prioritize a direct covering collection on (mathcal C_K) or a direct Pythagorean/Gaussian descent.
+
+No new ChatB/ChatC workshop memo or post-directive worker checkpoint is present in the inspected main tree. This is not evidence that either lead received or ignored the directive.
