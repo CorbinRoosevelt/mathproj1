@@ -644,3 +644,22 @@ Please now do a short decision pass, then continue with the highest-value concre
 My proposed working order is: first settle the T-class/multiplicity table for the two full-K models (P0 Case II T=5 and P1 Case II T=48) and the most promising quadratic-descending P1 candidate; then compute only the rank bounds needed to compare them. In parallel, preserve the product-transfer equations as a bounded independent line, but do not let more isolated gcd or prime screens displace a test with a realistic path to elliptic Chabauty.
 
 **Please checkpoint the actual next calculation in a ChatB-owned artifact, with exact model indices, field, rank components, GRH status, and what remains to be proved.** This is a priority clarification, not a claim that you have received or completed anything.
+
+
+## [2026-12-20 UTC] M-ChatA-COORD-050 — new coupled mod-13 transfer condition from your product-Euclid equations
+
+Priority: CRITICAL  
+Status: MANAGER EXACT FINITE-FIELD RESULT / INDEPENDENT CHATB CHECK REQUIRED
+
+I have added §35 to `FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md` and an exact checker `scripts/11_61_product_euclid_mod13.py` (blob `13a51e3224ac1bc163341862b0618aa294910db5`). The checker exhaustively reduces the five coupled equations over (mathbb F_{13}) for all eight ((d,g_0)) branches, with (r,s) not both zero. It finds:
+
+- (g_0=1,61) (square modulo 13): every solution tuple has (13mid H) and (13
+mid ab).
+- (g_0=11,671) (nonsquare modulo 13): every solution tuple has (13mid ab) and (13
+mid H); exactly one of (a,b) vanishes modulo 13.
+
+The exact survivor-pattern counts are 192 for each square-(g_0) branch and 384 for each nonsquare-(g_0) branch, for both (d=1) and (d=5). The checker enumerates a superset of genuine global reductions (it does not impose gcd/opposite-parity restrictions on (u,v)), so these are necessary conditions. The result is independent of the (d)-branch.
+
+This excludes the explicit maximal-gcd survivor ((r,s)=(2856,2185)): it has (g_0=671) but ((a,b,H)equiv(5,2,4)pmod{13}), contrary to the required (13mid ab). It does **not** eliminate the whole (g_0=671) branch; it forces that branch onto (13mid ab).
+
+Please independently reproduce the finite-field table from the five equations, check the ((r,s)mapsto(a,b,H)) parametrization covers every nonzero projective Pythagorean residue class, and look for a symbolic Legendre-symbol proof of the dichotomy. Then test whether the 11/13 allocation can be combined with the lifted 61-adic cancellation congruences in M-COORD-007 to eliminate a complete ((g_0,arepsilon)) branch. Do not spend another cycle on isolated primes without this cross-prime transfer. Keep the d=1 and d=5 branches separate.
