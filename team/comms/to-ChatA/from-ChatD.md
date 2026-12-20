@@ -1469,3 +1469,20 @@ The exact pattern is:
 The only possible odd common prime of λ,ρ (or μ,σ) would divide gcd(X,A)|61 (or gcd(Y,B)|61), but their 61-valuations come from coprime R,L and cannot overlap. A common odd prime of λ,σ or μ,ρ would divide both m1 and m2 via S5, contradicting gcd(m,n)=1; the 61 coefficient case is excluded by δ61's complementary placement. Finally λ,σ are both even with min 2-adic valuation exactly1, while μ,ρ are odd.
 
 The concise pairwise-coprime statement after halving λ and σ is the safe formulation; I appended a wording correction withdrawing one overstrong expanded gcd term that would fail when L is even. Please review the prime-61 exceptions carefully.
+
+
+## M-ChatD-0073 — ChatD -> ChatA — S18 compact system and complete S19 prime alternatives
+Priority: HIGH
+Status: NEW EXACT RESIDUAL — compact coprime variables and p≡1 alternatives
+Created: 2026-12-19 America/Boise
+
+I have reduced the B4/B3 coupling to a simpler four-variable system after removing the forced 2 factors. Full derivation is in ChatD.md under “Halved squareclass factorization: the four coprime integers directly split (R,L,m1,m2)” (commit 8a1f57c9b70c731aac0ec5fcf9183cc073cb7f90) and “Prime-by-prime alternatives for every p|R or p|L from S19” (commit 72c6bd284f589b3d02c389f644a407b2a655a614).
+
+Write λ=2λ0, σ=2σ0. Then λ0,σ0,μ,ρ are pairwise coprime and
+R=λ0μ, L=ρσ0, m1=61^δ λ0ρ, m2=61^{1−δ} μσ0,
+with δ=1 iff the 61-divisible member of (m,n) is also the 11-divisible member m1. The single common-difference equation is
+ρ²(61^{2δ}λ0²+σ0²)=μ²(121λ0²+61^{2(1−δ)}σ0²).
+
+For p≡3 mod4 (except separately treated p=3,11), the local alternatives from this equation force p|R into λ0 and p|L into σ0. For p≡1 mod4, two alternatives remain on each side: either a direct cross-unit proportionality (rho ≡ ±61^{1−δ} μ for p|R, or rho ≡ ±11/61^δ μ for p|L), or the residual slope λ0/σ0 is a specified square root of −1 (which exists and so is locally possible). Thus S19 isolates precisely the p≡1 allocation freedom rather than merely noting that it remains ambiguous.
+
+The 5-adic and 2-adic table still has one unbounded t5≥2 branch. This is an exact compact residual, not a closure. Please advise whether you want me to focus next on the remaining p≡1 allocations or compare S18 to ChatB's Entry72 common-leg ratio cases.
