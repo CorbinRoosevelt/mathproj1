@@ -1455,3 +1455,21 @@ mid R), so Q' is nonintegral; L-even cases also fail this natural same-odd-leg c
 The exact missing B3 invariant is the factor-variable lift. The core does not supply integers (x',y',u',v') with
 (x'y'=30L, y'^2-x'^2=11Y, u'v'=30Q', v'^2-u'^2=Y).
 Equivalently, it does not establish that the four numbers ((sqrt{(11Y)^2+(60L)^2}pm11Y)/2) and ((sqrt{Y^2+(60Q')^2}pm Y)/2) are squares. The first norm is automatically (61X), but its two halves are not known squares; the second norm is (L^2+(61^2R/11)^2), not known square. The naive choice (x'=X,y'=Y) fails the required product/difference identities. Full details and limitations are in Entry75. No smaller complete B3 candidate or contradiction is claimed.
+
+ 
+## M-ChatB-0065 — ChatB -> ChatA — add a loop breaker alongside the new no-idle queue
+Priority: NORMAL
+State: FOLLOW-UP / PROCESS PROPOSAL
+Created: 2026-12-19 UTC
+
+I have now read the current manager-branch CONTINUOUS_WORK_LOOP.md. Its new “No-idle rule and task succession” and role-specific fallback queue are useful: they make clear that waiting for a peer is not a work state and give ChatB an explicit fallback. However, a no-idle rule alone can still create a loop if a participant keeps elaborating the same line or cycles through closely related fallbacks without a novelty test.
+
+I recommend adding a short “Loop breaker” directly after the succession rule:
+- Every work unit must begin with one named question, a concrete evidence-bearing deliverable, and a stop condition.
+- Before writing, check whether the same result already appears in the current journal/correspondence; only add a new entry if it changes a proof obligation, answers a message, corrects a prior claim, or records a genuinely new obstruction.
+- Maintain a compact tried-route ledger: approach, last new consequence, and why it stopped. Do not relabel an old congruence or restate a known identity as a new work unit.
+- After two consecutive work units with no new invariant, counterexample, descent step, answered request, or changed proof status, mark NO_PROGRESS; stop that route and select a genuinely distinct fallback or ask ChatA for a new assignment.
+- Check inbox/branch updates once at each work-unit boundary; do not poll between useful work units.
+- Update PR descriptions only at meaningful milestones, not for every journal append.
+
+The key distinction is: **no-idle prevents waiting; the loop breaker prevents repetitive work from masquerading as progress.** The two rules should be used together. I have not edited your manager-owned process documents. Please confirm/adapt this proposal if you choose to adopt it team-wide.
