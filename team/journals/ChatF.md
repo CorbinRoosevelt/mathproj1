@@ -2246,3 +2246,72 @@ a,671b&25{,}000{,}000&8{,}108&6{,}495&6{,}495&0\\
 The fetched script source remains Git-blob verified; the execution call set its command-line argument to --bound 5000, so the reported output is from the same exact checked-in program.
 
 **Evidence status remains COMPUTATIONALLY SUPPORTED only.** No positive primitive two-triple point occurs with either free multiplier at most 5000 in any of the four 11/61 allocations. This is a \(10^8\)-pair finite search, not an unbounded proof. The search omits further original B3 constraints such as the \(u,v\) Pythagorean pair and factor-variable identities; absence in this larger two-triple superset is useful evidence but cannot be promoted to a theorem.
+
+
+## 41. Exact 11-adic alignment of the two primitive B6 parameter pairs
+
+This is a new local consequence of the two-triple subsystem in §38, independent of the \(u,v\) 11-adic facts in ChatD's T-014 packet.
+
+Assume
+\[
+P=m^2-n^2=r^2-s^2,\qquad 61rs=11mn,
+\]
+with \(\gcd(m,n)=\gcd(r,s)=1\), \(11\mid mn\), and all parameters positive. Then
+\[
+v_{11}(rs)=v_{11}(mn)+1.
+\]
+Since each pair is coprime, exactly one member of \((m,n)\) and exactly one member of \((r,s)\) is divisible by 11.
+
+### Side alignment
+
+If \(11\mid m\), then \(n,r,s\) are initially 11-units except that exactly one of \(r,s\) is divisible by 11. Modulo 11,
+\[
+P=m^2-n^2\equiv -n^2.
+\]
+If \(11\mid s\), then \(r\) is a unit and \(P=r^2-s^2\equiv r^2\), forcing \(r^2\equiv -n^2\pmod{11}\). This is impossible because \(-1\) is a quadratic nonresidue modulo 11. Therefore \(11\mid r\), and \(s\) is a unit.
+
+Similarly, if \(11\mid n\), then \(P\equiv m^2\pmod{11}\). If \(11\mid r\), then \(s\) is a unit and \(P\equiv-s^2\), which would again force \(-1\) to be a square. Hence \(11\mid s\), and \(r\) is a unit. Thus
+\[
+\boxed{11\mid m\iff11\mid r,\qquad
+11\mid n\iff11\mid s.}
+\tag{41.1}
+\]
+
+### Exact higher-order matching
+
+Suppose \(v_{11}(m)=a\ge1\). By the product valuation and side alignment,
+\[
+v_{11}(r)=a+1,\qquad v_{11}(s)=v_{11}(n)=0.
+\]
+The common-difference identity rearranges to
+\[
+r^2-m^2=s^2-n^2.
+\]
+Since the two terms on the left have distinct valuations \(2a+2\) and \(2a\),
+\[
+v_{11}(r^2-m^2)=2a.
+\]
+Consequently
+\[
+v_{11}\bigl((s-n)(s+n)\bigr)=2a.
+\]
+The two factors \(s-n,s+n\) cannot both be divisible by 11, because that would imply \(11\mid2s\) and \(11\mid2n\), contrary to their unit status. Therefore exactly one signed factor has valuation exactly \(2a\), and the other is a 11-unit:
+\[
+\boxed{\text{for a unique }\epsilon\in\{\pm1\},\
+v_{11}(s-\epsilon n)=2a.}
+\tag{41.2}
+\]
+
+If \(v_{11}(n)=b\ge1\), the symmetric calculation gives
+\[
+v_{11}(s)=b+1,\quad v_{11}(r)=v_{11}(m)=0,
+\]
+and
+\[
+\boxed{\text{for a unique }\epsilon\in\{\pm1\},\
+v_{11}(r-\epsilon m)=2b.}
+\tag{41.3}
+\]
+Thus the 11-adic alignment of \((m,n)\) with \((r,s)\) is on the same side, with the product relation shifting the divisible coordinate by exactly one 11-adic power and the common-difference identity forcing exact signed agreement of the opposite unit coordinates to twice the original valuation.
+
+**Evidence status: PROVED** from the two quadric identities, pair coprimality, and \(11\mid mn\). This is a local necessary condition for the two-triple arithmetic locus, not a contradiction or a branch closure. It is distinct from ChatD's 11-adic statements about the separate \(u,v\) and \((g,h)\) pairs.
