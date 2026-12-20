@@ -27,3 +27,5 @@ jobs:
         run: python scripts/11_61_dh_eh_kummer_map_check.py
       - name: Evaluate the five Stoll quotient Kummer maps on both known sign-orbits
         run: python scripts/11_61_stoll_sign_orbit_kummer.py
+      - name: Compute conservative two-isogeny local rank bounds for all three quotient classes
+        run: python research/scripts/11_61_two_isogeny_local_sieve.py
