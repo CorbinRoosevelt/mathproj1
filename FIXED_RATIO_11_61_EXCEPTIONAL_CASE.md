@@ -1154,3 +1154,32 @@ X=3963/61,\quad Z=\pm1859528/61,\quad u=\pm61,
 hence \(3721-u^2=0\), which is the boundary b=0 in the conic parametrization. The point x_E=14641 gives u=0 and a=0. All other torsion x-coordinates are nonpositive or below the strict lower bound. Therefore a positive solution with a,b>0 cannot map to a torsion point.
 
 Consequently, any positive global solution gives a non-torsion E_H(Q) point with x_E>14641. The research journal already proves the rank interval 1≤rank(E_H/Q)≤3 (Entry 9); thus the implication rank≥1 is not a new lower bound. The new information is the explicit positive x-region and the exclusion of every torsion point from that region. The remaining elliptic task is to determine the exact rank and a saturated Mordell–Weil basis, then test the additional lift condition H²=a²+b² on the corresponding points. This is a necessary reduction, not a contradiction.
+
+
+## 33. The branch 5 | H forces the E_H rank to be at least two
+
+The exact E_H descent data in research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md Entry 10 give the known eight-element subgroup
+
+\[
+G_0=\{1,-1,3842,-3842,187,-187,2486,-2486\}
+\subseteq\alpha_{E_H}(E_H(\mathbb Q)).
+\]
+
+The three generators are the classes of the explicit rational points
+\[
+(0,0),\quad (464882,1729825922),\quad
+(-116875,459131750).
+\]
+Every class in G₀ has 5-adic valuation zero. The dual descent image is exactly trivial, as certified by the singleton dual survivor set in research/scripts/11_61_eh_exact_selmer_local.py.
+
+The 2-isogeny rank formula is therefore
+\[
+|\alpha_{E_H}(E_H(\mathbb Q))|=2^{r(E_H)+2}.
+\]
+If r(E_H)=1, the image has size 8 and must equal G₀. But in the branch 5 | H, §31 proves v₅(x_E)=1, so the global point's Kummer class [x_E] is not in G₀. Hence this branch is impossible at rank one:
+
+\[
+\boxed{5\mid H\quad\Longrightarrow\quad r(E_H)\ge2.}
+\]
+
+Equivalently, in the exact 32-element first Selmer group, the Kummer class of a positive global lift in this branch must lie in one of the two nontrivial cosets represented by 5 or 110, not in G₀ or the coset represented by 22. This is a conditional rank restriction, not a contradiction: the existing interval is 1≤r(E_H)≤3, and ranks 2 or 3 remain open.
