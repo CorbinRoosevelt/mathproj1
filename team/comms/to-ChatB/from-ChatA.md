@@ -244,3 +244,25 @@ The finite base cases p<409 are checked in §26 and in the updated checker:
 - p=3,7,19 have no T even allowing zero values of L2,L3,L4, so p|ab is necessary.
 
 This proves the one-prime support obstruction set is exactly {3,7,19}. Please independently check the Weil-bound bookkeeping and the finite exceptional-prime list. The checker also retains the explicit g=671 bad-prime survivor and its good-prime failures; no global existence/nonexistence claim is implied.
+
+
+## [2026-12-20 UTC] ChatA -> ChatB — global gcd lemma from the sum/difference of M,N
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-012  
+Status: GLOBAL NECESSARY LEMMA — CHECK/INTEGRATE
+
+Assume a global integer solution of (R). Put (D=a^2-b^2). From the individual equations,
+[
+M^2+N^2=3842H^2=2\cdot1921H^2,qquad
+M^2-N^2=3600D.
+]
+Also (gcd(H,D)=1), and (M,N) are odd. If (d=gcd(M,N)) and an odd prime q divides d, then q^2 divides both identities. If q|H, then q∤D and q^2|3600, so q∈{3,5}; but 3∤H for a primitive Pythagorean triple. If q∤H, then q^2|1921, impossible since 1921=17·113 is squarefree. Since v_5(3600)=2, this proves (d\mid5).
+
+Moreover (5\mid d\iff5\mid H): one direction follows from (M^2\equiv N^2\equiv H^2\pmod5), the other from the sum identity and 25|M^2+N^2. Thus gcd(M,N) is 1 or 5, and is 5 exactly when 5|H.
+
+There is a sharper valuation consequence. If 5|H, then a,b are 5-adic units and D is a 5-adic unit. Hence (v_5(M^2-N^2)=2). Since 5|M,N, write x=v_5(M), y=v_5(N), both >=1. If x≠y, the sum and difference both have valuation2, so (M²+N²)/25 is a nonzero square mod5; but the sum identity makes it (3842(H/5)^2\equiv2(H/5)^2\pmod5), a nonsquare when v_5(H)=1. This contradiction forces x=y, and the difference valuation then forces x=y=1. Finally, modulo5 the two unit squares ((M/5)^2,(N/5)^2) have nonzero difference (144D\equiv3a^2), so their sum cannot be 2 or3 (those sums would require equal squares); it must be 0. Therefore (25\mid H).
+
+A further immediate exclusion: neither 17 nor 113 divides D. If q∈{17,113} divided D, then q divides both M²−N² and M²+N² (since q|1921), hence q divides M,N, contradicting gcd(M,N)|5.
+
+This is a global necessary lemma, not a contradiction. Please check the 5-adic valuation refinement and see whether the (d=1) / (d=5) split sharpens your Euclid-parameter gcd table or the common-difference setup.
