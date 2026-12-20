@@ -5,21 +5,22 @@ E_H has full rational 2-torsion with roots 0,14641,-13831200.  A full
 2-covering class is a triple (d1,d2,d3) of squareclasses with product 1.
 The three coordinates are supported on primes dividing the corresponding
 root differences.  The first coordinate must lie in the exact 32-element
-first-isogeny Selmer group already certified by
+first-isogeny Selmer group certified by
 research/scripts/11_61_eh_exact_selmer_local.py.
 
-This script imposes the necessary F_p-solubility conditions at every bad
-prime p<=113 on the two-quadrics model.  A class with no F_p point cannot
-have a Q_p point, so the survivors are a rigorous superset of Sel_2(E_H).
-For p>113 the covering has good reduction and the Hasse bound supplies an
-F_p point.  Singular/bad-prime survivors are retained (not assumed soluble).
+This script imposes necessary projective solubility modulo 8 at 2 and
+modulo p^2 at every odd bad prime p<=113.  For odd p it enumerates every
+F_p-point of the two-quadrics covering and tests whether that point lifts
+to mod p^2 by the exact first-order Taylor system.  A global Selmer class
+must pass all these tests.  At p>113 the covering has good reduction and
+the Hasse bound supplies an F_p point.  Thus the survivors are a rigorous
+superset for Sel_2(E_H); no singular survivor is assumed locally soluble.
 """
 from itertools import product
 
 E2 = 14641
 E3 = -13831200
-BAD = (2, 3, 5, 11, 17, 61, 113)
-D1_SUPPORT = (2, 3, 5, 11, 17, 113)
+BAD_ODD = (3, 5, 11, 17, 61, 113)
 D2_SUPPORT = (11, 61)
 D3_SUPPORT = (2, 3, 5, 17, 61, 113)
 FIRST_SELmer = {
@@ -66,39 +67,109 @@ def prime_support(n):
     return out
 
 
-def local_mod_p(d1,d2,d3,p):
-    """Necessary projective F_p-solubility of the two quadrics.
+def roots_mod_p(p):
+    roots={}
+    for x in range(p):
+        roots.setdefault(x*x%p,[]).append(x)
+    return roots
 
-    d1 U1^2 - d2 U2^2 = 14641 Z^2
-    d1 U1^2 - d3 U3^2 = -13831200 Z^2.
-    """
-    sq={x*x%p for x in range(p)}
-    a=d1%p;b=d2%p;c=d3%p
-    e2=E2%p;e3=E3%p
-    # Chart Z=1. Enumerate U1^2; the other two square variables
-    # are then determined if their coefficients are units.
-    invb=pow(b,-1,p) if b else None
-    invc=pow(c,-1,p) if c else None
-    for u1sq in sq:
-        v=a*u1sq%p
-        rhs2=(v-e2)%p
+
+def all_projective_points_mod_p(d1,d2,d3,p):
+    """Enumerate every point on the two quadrics in P^3(F_p)."""
+    roots=roots_mod_p(p)
+    a,b,c=d1%p,d2%p,d3%p
+    e2,e3=E2%p,E3%p
+
+    # Z=1 chart.
+    for u1 in range(p):
+        A=a*u1*u1%p
+        rhs2=(A-e2)%p
+        rhs3=(A-e3)%p
         if b:
-            if rhs2*invb%p not in sq:continue
-        elif rhs2:
-            continue
-        rhs3=(v-e3)%p
+            vals2=roots.get(rhs2*pow(b,-1,p)%p,[])
+        else:
+            vals2=range(p) if rhs2==0 else []
         if c:
-            if rhs3*invc%p not in sq:continue
-        elif rhs3:
+            vals3=roots.get(rhs3*pow(c,-1,p)%p,[])
+        else:
+            vals3=range(p) if rhs3==0 else []
+        for u2,u3 in product(vals2,vals3):
+            yield (u1,u2,u3,1)
+
+    # Z=0 chart: d1*U1^2=d2*U2^2=d3*U3^2.
+    zero=[a==0,b==0,c==0]
+    count=sum(zero)
+    if count==1:
+        i=zero.index(True)
+        P=[0,0,0,0]
+        P[i]=1
+        yield tuple(P)
+    elif count==2:
+        i,j=[k for k,z in enumerate(zero) if z]
+        for t in range(p):
+            P=[0,0,0,0]
+            P[i]=1;P[j]=t
+            yield tuple(P)
+        P=[0,0,0,0]
+        P[j]=1
+        yield tuple(P)
+    elif count==0:
+        vals2=roots.get(a*pow(b,-1,p)%p,[])
+        vals3=roots.get(a*pow(c,-1,p)%p,[])
+        for u2,u3 in product(vals2,vals3):
+            yield (1,u2,u3,0)
+    else:
+        raise AssertionError("all three squareclass coefficients cannot vanish mod p")
+
+
+def linear_system_consistent(rows,rhs,p):
+    A=[[x%p for x in row]+[rhs[i]%p] for i,row in enumerate(rows)]
+    r=0
+    for col in range(4):
+        pivot=next((i for i in range(r,2) if A[i][col]%p),None)
+        if pivot is None:
             continue
-        return True
-    # Chart Z=0.  If one coefficient vanishes, its coordinate alone
-    # gives a nonzero projective solution.  Otherwise all d_i must be
-    # in the same squareclass; since d1*d2*d3 is a square, this means
-    # all three are squares.
-    if a==0 or b==0 or c==0:
-        return True
-    return a in sq and b in sq and c in sq
+        A[r],A[pivot]=A[pivot],A[r]
+        inv=pow(A[r][col],-1,p)
+        A[r]=[(x*inv)%p for x in A[r]]
+        for i in range(2):
+            if i!=r and A[i][col]:
+                q=A[i][col]
+                A[i]=[(x-q*y)%p for x,y in zip(A[i],A[r])]
+        r+=1
+        if r==2:
+            break
+    return not any(all(x%p==0 for x in row[:4]) and row[4]%p
+                   for row in A)
+
+
+def point_lifts_mod_p2(d1,d2,d3,p,P):
+    u1,u2,u3,z=P
+    mod=p*p
+    f1=(d1*u1*u1-d2*u2*u2-E2*z*z)%mod
+    f2=(d1*u1*u1-d3*u3*u3-E3*z*z)%mod
+    assert f1%p==0 and f2%p==0
+    rhs=(-f1//p,-f2//p)
+    jacobian=(
+        (2*d1*u1,-2*d2*u2,0,-2*E2*z),
+        (2*d1*u1,0,-2*d3*u3,-2*E3*z),
+    )
+    return linear_system_consistent(jacobian,rhs,p)
+
+
+def local_mod_p2(d1,d2,d3,p):
+    return any(point_lifts_mod_p2(d1,d2,d3,p,P)
+               for P in all_projective_points_mod_p(d1,d2,d3,p))
+
+
+def local_mod_8(d1,d2,d3):
+    for u1,u2,u3,z in product(range(8),repeat=4):
+        if u1%2==u2%2==u3%2==z%2==0:
+            continue
+        if (d1*u1*u1-d2*u2*u2-E2*z*z)%8==0 and \
+           (d1*u1*u1-d3*u3*u3-E3*z*z)%8==0:
+            return True
+    return False
 
 
 def main():
@@ -111,17 +182,36 @@ def main():
             if prime_support(d3).issubset(set(D3_SUPPORT)):
                 candidates.append((d1,d2,d3))
     assert len(candidates)==128
-    survivors=[t for t in candidates
-               if all(local_mod_p(*t,p) for p in BAD)]
-    assert all(d1 in FIRST_SELmer for d1,_,_ in survivors)
-    assert all(prime_support(d3).issubset(set(D3_SUPPORT))
-               for _,_,d3 in survivors)
+
+    survivors=[]
+    for triple in candidates:
+        if not local_mod_8(*triple):
+            continue
+        if all(local_mod_p2(*triple,p) for p in BAD_ODD):
+            survivors.append(triple)
+
+    expected=[
+        (1,1,1),(3842,1,3842),(5,1,5),(19210,1,19210),
+        (21131,671,117181),(12430,671,68930),(-113,-1,113),
+        (-110,-671,610),(22,671,122),(34,1,34),(935,671,5185),
+        (170,1,170),(565,1,565),(2486,671,13786),
+        (105655,671,585905),(187,671,1037),
+        (-187,-671,1037),(-105655,-671,585905),
+        (-2486,-671,13786),(-565,-1,565),(-170,-1,170),
+        (-935,-671,5185),(-34,-1,34),(-22,-671,122),
+        (110,671,610),(113,1,113),(-12430,-671,68930),
+        (-21131,-671,117181),(-19210,-1,19210),(-1,-1,1),
+        (-5,-1,5),(-3842,-1,3842),
+    ]
+    assert sorted(survivors)==sorted(expected), (survivors,expected)
+    assert len(survivors)==32
     print("Full E_H 2-Selmer candidate triples before local tests:",len(candidates))
-    print("Surviving triples after necessary F_p tests at",BAD,":",len(survivors))
-    print("These triples are a certified superset, not asserted to be all locally soluble.")
-    for triple in survivors:
+    print("Survivors after mod-8 and all odd bad-prime mod-p^2 tests:",len(survivors))
+    print("These 32 triples are a certified superset for Sel_2(E_H).")
+    print("The list is explicit and suitable as the E_H factor of a Stoll H0 upper bound.")
+    for triple in sorted(survivors):
         print(triple)
-    print("BOUNDARY: exact H_EH^2 set still requires p-adic tests for singular survivors.")
+    print("BOUNDARY: singular survivors are not asserted to be locally soluble at every place.")
 
 
 if __name__=="__main__":
