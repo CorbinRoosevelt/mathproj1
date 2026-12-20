@@ -4299,3 +4299,77 @@ For (p\equiv3\pmod4), the B3 root condition gives no per-prime restriction: the 
 Since every (p\equiv1\pmod4) factor has ((22/p)=1), the product of the ((22/p)^{v_p(P)}) contributions from (p\equiv3\pmod4) agrees exactly with ChatB's parity of opposite-side allocations. This is a cross-check between the common-v B3 identity and the Jacobi allocation invariant, not an additional contradiction.
 
 **Boundary:** the condition excludes no prime (p\equiv1\pmod4) by itself; both common character choices are allowed by quadratic reciprocity. It sharpens the factor-prime residual but leaves the global allocation and common-integer realization open.
+
+
+## Local synchronization of B3 square-root branches with the (P)-factor allocations
+Date: 2026-12-19 UTC  
+Evidence status: **PROVED**, conditional on the canonical B3/B4 equations, (61\mid Q), and ChatB's audited paired-square identity (U^2=s^2+121r^2). This is a new prime-by-prime coupling; it does not by itself close the global branch.
+
+Let p be any odd prime divisor of P. The already established support restrictions ensure
+\[
+p\notin\{2,3,5,7,11,19,61\}.
+\]
+Thus (m,n,r,s,u,v) are all p-units: (p\nmid Q) by (gcd(P,Q)=1), (p\nmid mn) from (11Q=2mn), (p\nmid rs) from (rs=11mn/61), and (p\nmid uv) from (uv=30Q). Since (p\mid P=m^2-n^2=r^2-s^2), there are signs (eta,	heta\in\{\pm1\}) with
+\[
+m\equiv\eta n\pmod p,\qquad r\equiv\theta s\pmod p.
+\]
+Define the nonzero squares
+\[
+X=(v/n)^2,\qquad Y=(u/n)^2\quad\text{in }\mathbb F_p.
+\]
+The B3 identities (v^2-u^2=m^2+n^2) and (uv=60mn/11) give
+\[
+X-Y=2,\qquad XY=(60/11)^2(m/n)^2=(60/11)^2.
+\]
+Therefore (X) is one of the two roots of
+\[
+X^2-2X-(60/11)^2=0,
+\]
+namely
+\[
+(X,Y)=(72/11,50/11)
+\quad\text{or}\quad
+(X,Y)=(-50/11,-72/11).
+\tag{L1}
+\]
+
+The paired B4 square (U^2=s^2+121r^2) gives, because (r^2\equiv s^2\pmod p),
+\[
+(U/s)^2\equiv122\pmod p,
+\]
+so
+\[
+\left(\frac{122}{p}\right)=1.
+\tag{L2}
+\]
+But (2684=4\cdot671=22\cdot122). Combining (L1) with (L2) gives
+\[
+\boxed{\left(\frac{22}{p}\right)=\left(\frac{671}{p}\right).}
+\tag{L3}
+\]
+Indeed both constants (72/11) and (50/11) have character ((22/p)); their negatives have character ((-1/p)(22/p)).
+
+Now compare this to the side allocation of (p^{v_p(P)}) in
+\[
+P=(m-n)(m+n)=(r-s)(r+s).
+\]
+The two factors in each pair are coprime, so the full prime power lies in exactly one factor of each pair. If the allocation is to the same sign side, then (rs/(mn)\equiv+1\pmod p); if to opposite sign sides, then (rs/(mn)\equiv-1\pmod p). Since
+\[
+\frac{rs}{mn}=\frac{11}{61},
+\]
+this yields the direct local rule
+\[
+\left(\frac{671}{p}\right)=
+\begin{cases}
+1,&\text{same-side allocation},\\
+\left(\frac{-1}{p}\right),&\text{opposite-side allocation}.
+\end{cases}
+\tag{L4}
+\]
+Together (L3)–(L4) synchronize the B3 root branch with the allocation:
+- If (p\equiv3\pmod4), same-side allocation occurs exactly when ((22/p)=1), and opposite-side allocation exactly when ((22/p)=-1). Correspondingly, (L1) selects ((X,Y)=(72/11,50/11)) in the same-side case and ((-50/11,-72/11)) in the opposite-side case.
+- If (p\equiv1\pmod4), opposite-side and same-side both give ((671/p)=1). Thus (L3) forces ((22/p)=1), and only the first pair in (L1) is possible, but the side allocation remains ambiguous.
+
+This is stronger than the aggregate Jacobi invariant: for every (p\equiv3\pmod4) dividing P, it identifies which B3 square-root branch occurs from the actual side allocation of the p-power, while preserving the genuine (p\equiv1\pmod4) ambiguity. It uses the U-square and B3 product/difference together, not a finite sieve.
+
+**Proof boundary.** The lemma does not yet force a contradiction. It links the per-prime allocation of each (p\equiv3\pmod4) factor of P to the B3 unit ratio (v/n) and (u/n), but does not connect these residues across distinct primes or force a global integer realization of the three Euclid pairs. No general perfect-cuboid conclusion is claimed.
