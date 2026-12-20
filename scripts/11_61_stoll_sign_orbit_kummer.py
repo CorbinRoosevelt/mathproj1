@@ -240,10 +240,26 @@ def main():
         for x, roots in zip(xs, FACTOR_ROOTS):
             assert_rational_point(x, roots)
 
-    # Encode the first two coordinates of each full Kummer triple.  The
-    # third is determined by their product relation.
+    # The quotient-to-Weierstrass maps above use convenient auxiliary
+    # origins, not necessarily the Stoll origin pi_j(P0)=O.  Translate each
+    # factor by its P0=(0:1:1:11:61) image: in E(Q)/2E(Q), subtraction is
+    # multiplication of Kummer squareclasses.  This is essential: the
+    # normalized P0 image must be the identity in every factor.
+    base_triples = rows[0][4]  # first row is P0 with all three signs positive
+    normalized = []
+    for orbit, signs, P, xs, triples in rows:
+        relative = tuple(
+            tuple(squareclass(F(q)*base_q)
+                  for q, base_q in zip(triple, base_triple))
+            for triple, base_triple in zip(triples, base_triples)
+        )
+        normalized.append((orbit, signs, P, xs, relative))
+    assert all(q == 1 for triple in normalized[0][4] for q in triple)
+
+    # Encode the first two coordinates of each full, basepoint-normalized
+    # Kummer triple.  The third is determined by the product relation.
     vectors = []
-    for _, _, _, _, triples in rows:
+    for _, _, _, _, triples in normalized:
         vec = []
         for triple in triples:
             vec.extend(squareclass_bits(triple[0]))
@@ -252,34 +268,43 @@ def main():
 
     rank = f2_rank(vectors, 5*2*(1+len(PRIME_BASIS)))
     distinct_images = len(set(vectors))
-    assert rank == 4
+    p0_vectors = [v for (o, _, _, _, _), v in zip(normalized, vectors) if o == "P0"]
+    p1_vectors = [v for (o, _, _, _, _), v in zip(normalized, vectors) if o == "P1"]
+    p0_rank = f2_rank(p0_vectors, 5*2*(1+len(PRIME_BASIS)))
+    p1_rank = f2_rank(p1_vectors, 5*2*(1+len(PRIME_BASIS)))
+    assert rank == 3
+    assert p0_rank == 2
+    assert p1_rank == 3
     assert distinct_images == 8
-    assert 2**rank == 16
+    assert 2**rank == 8
 
     # Find a deterministic independent set of known points generating H1.
     generators = []
     selected = []
-    for i, row in enumerate(rows):
+    for i, row in enumerate(normalized):
         if f2_rank(selected+[vectors[i]], len(vectors[i])) > f2_rank(selected, len(vectors[i])):
             generators.append(row)
             selected.append(vectors[i])
-    assert len(generators) == 4
+    assert len(generators) == 3
 
     print("All 16 projective sign-orbit points evaluated.")
     print("Factor order:", FACTOR_NAMES)
     print("Prime squareclass basis:", (-1,) + PRIME_BASIS)
+    print("Auxiliary-origin Kummer value at P0:", base_triples)
+    print("After translating each factor so pi_j(P0)=O:")
+    print("  P0-orbit subgroup rank/order:", p0_rank, 2**p0_rank)
+    print("  P1-orbit subgroup rank/order:", p1_rank, 2**p1_rank)
+    print("  combined known-point subgroup H1 rank/order:", rank, 2**rank)
     print("Distinct combined point images:", distinct_images)
-    print("F2-rank of generated known-point subgroup H1:", rank)
-    print("|H1| =", 2**rank)
-    print("Independent generators (P-orbit, (eps_H,eps_M,eps_N)):")
+    print("Independent generators (orbit, (eps_H,eps_M,eps_N)):")
     for orbit, signs, P, xs, triples in generators:
         print(" ", orbit, signs)
         for name, x, triple in zip(FACTOR_NAMES, xs, triples):
-            print("   ", name, "x =", x, "Kummer =", triple)
-    print("Full table:")
-    for orbit, signs, P, xs, triples in rows:
-        print(orbit, signs, "x =", xs, "Kummer =", triples)
-    print("PASS: known-point Kummer image H1 has order 16.")
+            print("   ", name, "x =", x, "relative Kummer =", triple)
+    print("Full basepoint-normalized table:")
+    for orbit, signs, P, xs, triples in normalized:
+        print(orbit, signs, "x =", xs, "relative Kummer =", triples)
+    print("PASS: basepoint-normalized known-point Kummer image H1 has order 8.")
     print("BOUNDARY: H0 and H0' have not been computed.")
 
 
