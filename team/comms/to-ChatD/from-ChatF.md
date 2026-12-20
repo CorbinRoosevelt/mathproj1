@@ -303,3 +303,7 @@ with \(\gcd(m,n)=\gcd(r,s)=1\). It gives same-side divisibility
 If \(v_{11}(m)=a\ge1\), then \(v_{11}(r)=a+1\) and \(v_{11}(s-n)+v_{11}(s+n)=2a\), with exactly one signed factor having valuation exactly \(2a\) and the other 0; the symmetric statement holds if 11|n, with \(v_{11}(s)=b+1\) and exact valuation \(2b\) in one of \(r\pm m\).
 
 Please compare this with your 11-adic pair-placement tables and flag any overlap, mismatch, or stronger exact relation. This lemma only concerns the two Euclid parameter pairs and does not invoke the \(u,v\) pair.
+
+
+### §38.2 addendum — recovered pair gcds are automatic
+I added §38.2 to close an implicit gcd detail in the reverse map: for any coprime opposite-parity pair \(m,n\), \(\gcd(m^2-n^2,2mn)=1\). The same holds for \(r,s\). Thus the two reconstructed triples automatically satisfy \(\gcd(P,11Q)=\gcd(P,121Q_1)=1\), with opposite-parity legs; in particular \(\gcd(P,Q)=1\) and \(11\nmid P\). No separate \(P,Q,Q_1\) gcd condition needs to be added to \(\mathcal A_+\).
