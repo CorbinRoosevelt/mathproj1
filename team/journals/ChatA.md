@@ -665,3 +665,10 @@ There are eight models with field component \(K=\mathbb Q(i,\sqrt{3842})\). Four
 y^4-7682y^2+3843^2.
 \]
 The workflow is currently running. The rank upper bound is the 2-Selmer rank minus \(\dim_{\mathbb F_2}E[2](K)\). A bound \(\le3\) is the trigger for the next EC-Chabauty stage; it is not itself a rational-point exclusion.
+
+
+## Entry 40 — 2026-12-20: independent local-image checks and rational rank screen CI
+
+The strengthened five-prime H0 script passed workflow 50579562777 after adding a direct brute-force comparison of all \(C(\mathbb F_p)\) points and an elliptic-curve equation check for every quotient image. This is stronger regression evidence for the finite-field maps and leaves the eight known Kummer classes unchanged.
+
+The both-coset rational Stoll rank screen passed workflow 50579725069. It constructs 41 rational-field twists (19 P0,22 P1). PARI ellrank finds exact ranks1–3 except one P0 interval0–2; no rational-field model has a certified upper bound0. Thus no split-field model currently gives the total Prym rank bound<4. The next active computation is number-field 2-descent over K=Q(i,sqrt3842).
