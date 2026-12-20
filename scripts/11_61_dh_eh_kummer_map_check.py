@@ -74,7 +74,7 @@ assert discriminant % 7 != 0 and discriminant % 13 != 0
 def point_count_mod_prime(p):
     count = 1  # point at infinity
     for x in range(p):
-        rhs = (x**3 + A_E*x*x + B_E) % p
+        rhs = (x**3 + A_E*x*x + B_E*x) % p
         if rhs == 0:
             count += 1
         elif pow(rhs, (p-1)//2, p) == 1:
