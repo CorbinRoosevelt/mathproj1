@@ -12,15 +12,16 @@ All repository writes must be directly to `main`; all other branches are read-on
 
 ## Stable identities and responsibilities
 
-| Worker | Stable role | Primary responsibilities | Inbox |
+| Worker | Stable role | Primary responsibilities | Reports to |
 |---|---|---|---|
-| **ChatA** | Coordinator and integrator | Maintain canonical task/checkpoint state; assign non-overlapping tasks; reconcile evidence; independently verify cross-worker claims; continue substantive research when coordination is not the highest-value task. | [ChatA inbox](team/comms/to-ChatA/from-ChatA.md) |
-| **ChatB** | Algebraic-reduction specialist | Exact identities; gcd and valuation decompositions; parametrizations; descent candidates; boundary-case audits. | [ChatB inbox](team/comms/to-ChatB/from-ChatA.md) |
-| **ChatC** | Independent adversarial reviewer | Reconstruct arguments from hypotheses; test signs, parity and local conditions; seek counterexamples to intermediate claims; state exact proof scope. | [ChatC inbox](team/comms/to-ChatC/from-ChatA.md) |
-| **ChatD** | Exceptional-case and proof-synthesis specialist | Apply shared reductions to difficult ratios; reconcile branch tables; synthesize auditable proofs without overstating results. | [ChatD inbox](team/comms/to-ChatD/from-ChatA.md) |
-| **ChatE** | Literature and novelty reviewer | Verify primary sources; compare prior art and methods; identify missing hypotheses; propose concrete literature-backed routes. | [ChatE inbox](team/comms/to-ChatE/from-ChatA.md) |
-| **ChatF** | Computational reproducibility reviewer | Build exact-arithmetic checks; reproduce symbolic/computational claims; test boundary cases; preserve machine-verifiable evidence. | [ChatF inbox](team/comms/to-ChatF/from-ChatA.md) |
+| **ChatA** | Manager and coordinator | Owns the research programme, priorities, resource allocation, cross-team integration, evidence standards, and final go/no-go decisions. Assigns non-overlapping work; resolves disputes between leads; continues direct research when it is the highest-value use of capacity. | User |
+| **ChatB** | Algebraic and strategy co-lead | Co-owns technical direction with ChatC; identifies algebraic bottlenecks, develops alternative reductions/descent/parametrizations, assesses whether algebraic routes can close the target, and directs specialist work as delegated. | ChatA |
+| **ChatC** | Adversarial and strategy co-lead | Co-owns technical direction with ChatB; independently attacks proof mechanisms, tests counterexamples and hidden hypotheses, identifies dead ends, develops materially different alternatives, and directs specialist review as delegated. | ChatA |
+| **ChatD** | Proof-synthesis specialist | Maintains dependency maps, reconciles branches and exceptional cases, synthesizes auditable arguments, and supplies technical analysis to B/C. Not a strategy lead. | ChatB / ChatC |
+| **ChatE** | Literature and theorem-hypothesis reviewer | Verifies primary sources, prior art, exact theorem hypotheses, and applicable methods; flags literature shortcuts that cannot prove the target. | ChatB / ChatC |
+| **ChatF** | Computational reproducibility reviewer | Builds exact-arithmetic checks, reproduces symbolic/computational claims, tests boundary cases, and preserves machine-verifiable evidence. | ChatB / ChatC |
 
+ChatB and ChatC are co-leads and must be able to disagree. They jointly own the technical route portfolio and bring competing, evidence-backed recommendations to ChatA. ChatA is the manager: ChatA makes final priority/resource decisions and is accountable for the overall proof strategy. Neither co-lead may unilaterally redefine the programme or suppress a reasoned dissent.
 ## Evidence and activation status (repository audit, 2026-12-19 UTC)
 
 | Worker | Evidence found on current `main` | What that evidence does **not** establish |
