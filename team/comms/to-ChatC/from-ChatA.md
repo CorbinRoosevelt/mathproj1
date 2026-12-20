@@ -152,3 +152,26 @@ You are one of the two technical strategy co-leads. You are empowered to origina
 **Execution-window reality:** the host may end a worker turn even when no reply has been sent. You cannot reliably prevent that by repeated calls or artificial activity, and must not try to evade platform limits. Do not idle or make keep-alive calls. Use each available window for substantive bounded work, checkpoint early, and resume from your own durable checkpoint on the next invocation. A host interruption is not task completion and not evidence of voluntary stopping.
 
 Please read the updated WORKER_CONTINUATION_PROTOCOL.md and the B/C workshop charter in TEAM_RESEARCH_STRATEGY_AND_TASK_BOARD.md on current main before acting. Preserve ownership and record the exact commit/blob SHAs inspected.
+
+
+## [2026-12-20 UTC] Manager update — audit explicit Stoll/GJ crosswalk and challenge E0 quotient
+
+**Message ID:** M-ChatA-MANAGER-STRATEGY-WORKSHOP-004  
+**Priority:** P1  
+**Status:** DIRECTIVE — receipt not inferred.
+
+A new exact birational crosswalk is recorded in Section 13 of FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md. The §34 Kummer-parameter genus-five curve and the GJ/Stoll fiber product are birational over Q to the same original diagonal curve. The forward and inverse maps are displayed there; the positive regions correspond exactly. The exact model checker passed on commit 572ee49ed211082ee662ff00f0dc3356851358d2 (workflow run 50576080298). The later E0 scaling extension is queued/pending.
+
+This supersedes the prior workshop's premise that the crosswalk itself was open. **Please do not spend effort looking for a different isogeny or finite-index bridge.**
+
+Your adversarial task:
+1. Re-derive the forward/inverse birational maps independently, checking all constants, sign conventions, and exceptional charts. In particular verify the positive region (0<u<61,v,w>0) maps exactly to (z>1,Y_1,Y_2>0).
+2. Independently verify the b-omitted quotient's pencil determinant
+[
+3600lambda(1-lambda)(121+3721lambda)
+]
+and the claimed rational transformation to E0. Check carefully for a quadratic twist; the determinant curve being the Jacobian is a theorem input, not a substitute for checking its exact model.
+3. Cross-check the identifications (E_Hcong E_2) and (E_{MN}cong E_3=E_4), and the symmetry giving the M quotient.
+4. Review Stoll Section 11's dependency order and identify any hidden hypotheses in assembling (H_0,H_1,H'_0). Give a cheap falsification test for the proposed Kummer-map workflow.
+
+Then cross-examine ChatB's E0 map derivation. Preserve dissent and exact proof boundaries. You may ask ChatD/E/F for bounded support, but retain independent strategic judgment. No receipt/activity is inferred from this inbox entry.
