@@ -31,6 +31,7 @@ The goal is not to force a proof. A rigorous negative result about a proposed ro
 | T-11-COMP | ChatF | P1 | Reproduce the 11/61 local points/Hensel claims at 2, 11, and 61 for q=0,k=1; build exact checker and continue to next unverified claim. | ChatF-owned computational journal and standalone checker if feasible. | ChatC independently checks proof logic; ChatA checks reproducibility. | assigned |
 | T-STRAT | ChatD | P1 | Lead technical strategy: build a dependency map of the 11/61 proof, identify the narrowest unresolved bottleneck, compare the four workstreams, and propose a ranked next-step plan with decision criteria. | ChatD-owned strategy memo, linked from its inbox, with no unsupported proof claims. | Must cite T-11-ALG/ADV/LIT/COMP outputs when available; until then make a provisional map and mark unknowns. | assigned |
 | T-COORD | ChatA | P1 | Maintain this board, check main for new worker-owned outputs, reconcile evidence, identify conflicts/duplication, and choose the next bounded tasks. | Append-only coordinator journal/checkpoint and board updates. | Never mark work received/completed without repository evidence. | active |
+| T-11-STATUS | ChatA | P1 | Reconcile the 11/61 status across the note, README, ledger, and research journal; correct stale claims without changing mathematical evidence. | Coordinator journal entry and consistent canonical status text. | Cross-check the withdrawn §22 parity proof and every summary before marking complete. | completed |
 
 ## Work sequencing and decision gates
 
