@@ -3933,3 +3933,45 @@ M^2=25\cdot1417,\qquad N^2=625\cdot97.
 These are four geometric points over \(\overline{\mathbb Q}\), all with \(a\ne0\). Since \(\ell_{21}=0\) was just shown to force \(a=0\), none lies on \(\ell_{21}=0\). Thus the two tangent divisors are geometrically disjoint, not only disjoint on \(C(\mathbb Q)\).
 
 Each tangent line is tangent to its conic and its pullback to \(C\) has degree eight, so the local order-two contributions at the four points account for the entire divisor of each line. The supports are disjoint. Consequently, in every endpoint ordering, a pole from the \(\ell_{21}\)-square-function factor and a pole from the \(\ell_{34}\)-factor can never occur at the same point; the simple zero of \(w_D\) cancels the corresponding simple pole of the individual multiplier without a hidden simultaneous-boundary case. This supplies the geometric support fact underlying the unified denominator-chart table above.
+
+
+### Complementary \(\ell_{34}=0\) projective chart: simple-pole cancellation in all orderings
+
+The geometric disjointness lemma above shows that \(\ell_{21}\ne0\) at every point of \(\ell_{34}=0\), so the first square-function multiplier \(h_1\) is regular there. To check the second factor directly, work on the \(H=5\) chart at the unique tangent point of \(Q_{34}\):
+\[
+a=3+u,\qquad b=\sqrt{25-a^2}
+=4-\frac34u-\frac{25}{128}u^2+O(u^3).
+\]
+Then
+\[
+\ell_{34}=3a+4b-25=-\frac{25}{32}u^2+O(u^3).
+\]
+Since \(\ell_{21}\) is nonzero at these points, the tangent-cover equation gives
+\[
+w_D^2=-\frac{25\,\ell_{21}(R_{34})}{32\gamma_D}u^2+O(u^3);
+\]
+on the smooth normalization, \(w_D\) has order one in \(u\).
+
+The four ordering-specific second parameters have the following exact expansions:
+\[
+\begin{array}{c|c|c|c}
+\text{ordering/component}&t_2\text{ at }u=0&
+\text{vanishing denominator}&h_2\text{ leading term}\\\hline
+A,C&\dfrac{a}{H+b}=\dfrac13+\dfrac5{36}u+O(u^2)&
+3t_2-1=\dfrac5{12}u+O(u^2)&
+\dfrac{12}{5}\Bigl(\dfrac13-i\Bigr)u^{-1}\\[7pt]
+B^+,D^+&\dfrac{b}{H+a}=\dfrac12-\dfrac5{32}u+O(u^2)&
+1-2t_2=\dfrac5{16}u+O(u^2)&
+\dfrac85u^{-1}\\[7pt]
+B^-,D^-&\dfrac{b}{H-a}=2+\dfrac58u+O(u^2)&
+t_2-2=\dfrac58u+O(u^2)&
+\dfrac{16}{5}u^{-1}
+\end{array}
+\]
+Thus \(h_2\) has a simple pole in every endpoint ordering/component. Multiplication by \(w_D\), which has a simple zero, gives a finite nonzero limit for \(h_1h_2w_D\). This verifies the local cancellation rather than merely invoking the abstract extension theorem. The \(\ell_{21}=0\) and \(\ell_{34}=0\) charts are separate because their supports are geometrically disjoint; there is no point at which both multiplier factors have a pole.
+
+At the four geometric points above \((a:b:H)=(3:4:5)\), the remaining coordinates are
+\[
+M=\pm5\sqrt{1417},\qquad N=\pm25\sqrt{97}.
+\]
+The formulas above are uniform in these independent signs: changing a sign only changes the finite, nonzero value of the regular first factor \(h_1\) and of \(\ell_{21}\), not the order of the cancellation. This completes the denominator-order audit for the \(\ell_{34}=0\) locus in A, B, C, and D. It makes no claim that any of these four algebraic points is rational (in fact none is rational) and no rank or rational-fiber conclusion is drawn.
