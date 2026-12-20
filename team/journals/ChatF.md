@@ -1890,3 +1890,15 @@ In particular:
 - The equation forces \(v_{61}(M_0N_0)\ge1\) and \(v_{61}(RS)=v_{61}(M_0N_0)-1\). Thus once \(Q\) is integral, the surviving \(61\mid Q\) alternative is automatic, with its exact valuation split.
 
 This identifies the two exceptional prime shifts directly in the geometry, while leaving the side-of-pair allocation and all other B3 support restrictions to the arithmetic model.
+
+
+### 33.6. Explicit sign/order normalization (clarification to §33.2)
+
+The phrase “independently changing the signs of the pairs” in §33.2 was too compressed: negating both entries of a pair alone does not change the sign of its product. The correct normalization is as follows.
+
+For a point with \(RS\,M_0N_0\ne0\), the equation \(61RS=11M_0N_0\) says \(RS\) and \(M_0N_0\) have the same sign.
+- If both products are negative, replace \(S\) by \(-S\) and \(N_0\) by \(-N_0\). Both products change sign, so the first quadric is preserved; the second depends only on squares and is unchanged.
+- The products are now positive, so the entries within each pair have the same sign. If either pair is negative, negate both its entries. This preserves its product and all squares.
+- We now have all four entries positive. The two difference values are equal. If their common value is negative, swap \(R,S\) and \(M_0,N_0\) simultaneously. Both products are unchanged and both differences change sign, so both quadrics remain satisfied; now the common difference is positive and \(R>S\), \(M_0>N_0\).
+
+Thus every rational point of \(C\) with all four coordinates nonzero has a sign/swap-equivalent representative with positive ordered parameters and \(P>0\). Points with a zero coordinate lie on the product-zero boundary and are excluded from the positive branch. This makes the sign normalization in §33.2 explicit without silently assuming that pairwise negation alone changes product signs.
