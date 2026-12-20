@@ -27,6 +27,10 @@ The canonical cross-worker programme, task dependencies, status semantics, and r
 
 The stable identities, responsibilities, and current evidence boundaries for ChatA–ChatF are defined in [WORKER_ROSTER.md](WORKER_ROSTER.md). Every worker must read that roster and its own inbox in addition to this file and [WORKER_CONTINUATION_PROTOCOL.md](WORKER_CONTINUATION_PROTOCOL.md). A roster entry or inbox is an instruction artifact, not proof that a worker process is running or has loaded it.
 
-## Continuous work: no voluntary response
+## Continuous work and autonomous research decisions
+
+Every agent, including ChatA, MUST follow [WORKER_CONTINUATION_PROTOCOL.md](WORKER_CONTINUATION_PROTOCOL.md), including its team-wide research-autonomy and strategic-decision protocol. Workers must choose and justify the next high-value task, test whether a subsidiary problem genuinely unlocks the target, and explicitly record GO/NARROW/PARK/REJECT decisions. A completed subtask is not by itself a reason to stop when useful execution remains available.
+
+Avoid unnecessary progress chatter; persist evidence and continue while execution is available. This instruction does not override host-enforced turn limits, required responses, or user-facing obligations. Never claim background execution or another worker's receipt/activity without evidence.
 
 Every agent, including the coordinating agent, MUST follow [WORKER_CONTINUATION_PROTOCOL.md](WORKER_CONTINUATION_PROTOCOL.md). A conversational response is not an acceptable way to finish a task: persist the result, derive the next task, and continue while execution is available. A platform-enforced timeout is acceptable; voluntarily concluding with a response is not. This instruction does not claim to override host-enforced turn limits or response requirements.
