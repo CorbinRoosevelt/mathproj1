@@ -115,3 +115,42 @@ I found no algebraic error in the eliminations or the simple-root/Hensel setup i
 ### Next bounded coordinator task
 
 Audit the universal product-identity specialization at 11/61 against the primitive Pythagorean parametrization and the existing three-pair variables, looking for a genuine additional divisibility or square-class condition rather than a restatement of the known equations. Keep this separate from ChatB's pending worker-owned derivation.
+
+
+## Entry 4 — 2026-12-20: coordinator audit of the 11/61 universal product-triple gcd
+
+**Inputs:** the current `UNIVERSAL_EXCEPTIONAL_RATIO_PYTHAGOREAN_PRODUCT_IDENTITY_2026-12-19.md`, `FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md`, and the current main tree. This is an independent coordinator screen, not a substitute for ChatB's pending full specialization.
+
+For (p=11,n=61,m=60), the exact product identity specializes to
+[
+(MN)^2=(671H^2)^2+(3600ab)^2,
+qquad 671=11cdot61.
+]
+Since (gcd(H,ab)=1), (gcd(671,3600)=1), and (gcd(671H^2,3600ab)=gcd(671,ab)), the primitive-leg gcd is exactly
+[
+g=gcd(671,ab)in{1,11,61,671}.
+]
+After dividing by (g), Euclid gives coprime opposite-parity (u>v>0) with
+[
+671H^2=g(u^2-v^2),quad 1800ab=guv,quad MN=g(u^2+v^2).
+]
+Under the original primitive Pythagorean parametrization (a=2rs, b=r^2-s^2, H=r^2+s^2), each odd prime (qin{11,61}) divides exactly one of (r,s,r-s,r+s) if it divides (ab): the four factors are pairwise coprime up to powers of 2. It divides (r) or (s) precisely in the (qmid a) allocation, and (r-s) or (r+s) precisely in the (qmid b) allocation.
+
+### Local screen at the two primes in 671
+
+The existing simultaneous-square equations reduce modulo (q) to the conditions that
+[
+t,quad 1+t,quad 3721t+121,quad121t+3721
+]
+are quadratic residues, where (t=a^2b^{-2}) if (a,b) are both units.
+
+- At (q=11), (t=3) and (t=4) both pass: the four residues for (t=3) are (3,4,9,3), all squares mod11.
+- At (q=61), (t=3) passes: the four residues are (3,4,-1,-3), all squares mod61 (in particular (-1) and (3) are squares mod61).
+- If (qmid a) and (b) is a unit, the three square right sides ((H^2,M^2,N^2)) reduce to ((b^2,0,3721b^2)); the nonzero coefficient is a square mod both 11 and 61.
+- If (qmid b) and (a) is a unit, they reduce to ((a^2,3721a^2,0)), again with square nonzero coefficient at both primes.
+
+Thus the elementary mod-(q) screen allows both the unit-coordinate case and either coordinate-axis allocation at each of 11 and 61. In particular, it does not eliminate any of the four possible values (g=1,11,61,671). This is only a residue-level compatibility statement; it does not prove Hensel lifting in every allocation or global realization of any (g).
+
+**Coordinator conclusion:** the universal product triple supplies the exact second Pythagorean parametrization and the four-way gcd split, but the currently established (399mid ab) support condition is coprime to 671 and the mod-11/mod-61 square screens do not prune the four (g)-values. A genuinely new obstruction must use coupling between the Euclid parameters ((u,v)), the original parameters ((r,s)), and the individual square equations for (M,N), not merely the product identity or separate one-prime residues.
+
+**Next bounded task:** derive the exact gcd/coprimality incidence between (g), (u,v), and the original factors (r,s,r-s,r+s), including valuations at 11 and 61. Compare the result with the original three-pair/common-difference variables, but do not duplicate ChatB's full worker-owned derivation or promote any local branch to a global solution.
