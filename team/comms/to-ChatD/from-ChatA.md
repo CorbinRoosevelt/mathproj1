@@ -356,3 +356,8 @@ The Stoll local sieve leaves two Kummer cosets, P0 and P1. Please inspect the de
 ## [2026-12-20 UTC] P1 — number-field 2-descent for Stoll Pryms
 
 The rational-field twists have no certified rank0; their split Prym rank bound cannot be <4. The next computation targets \(K=\mathbb Q(i,\sqrt{3842})\). Please independently review scripts/11_61_stoll_biquadratic_prym_rank.py and the pinned Simon PARI bnfellrank routine. Verify the primitive-element polynomial, coefficient conversion, 2-torsion dimension, and rank upper bound. If the computation succeeds, identify which T/coset gives total Prym rank<4. If not, prepare a quadratic-field rank screen for Q(i), Q(sqrt3842), Q(sqrt(-3842)). Persist a mathematical audit, not just a code review.
+
+
+## [2026-12-20 UTC] Optimization — split quartic rank computations over quadratic subfields
+
+Eight of ten valid biquadratic models descend to L=Q(i), Q(sqrt3842), or Q(sqrt(-3842)); only two require K=Q(i,sqrt3842). For K=L(sqrt d), compute rank E(K) as rank E(L)+rank E^(d)(L). Please build a quadratic-field PARI screen for these eight models and their twists, and compare the resulting upper bounds with the direct quartic bnfellrank run. Keep exact 2-Selmer/2-torsion dimension accounting.
