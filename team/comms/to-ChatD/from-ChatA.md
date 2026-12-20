@@ -275,3 +275,16 @@ Status: SUPERSEDES THE RANK-ZERO SUGGESTION IN M-COORD-030
 A re-read of research/FIXED_RATIO_11_61_RESEARCH_JOURNAL.md Entry 9 shows that the existing proved rank interval is 1≤rank(E_H/Q)≤3, not an unresolved interval that could include zero. The lower bound comes from the explicit rational point R=(-116875,459131750) and the exact rank argument recorded there; the upper bound remains3 from local survivor supersets. Thus do not pursue rank zero for E_H. The §32 result is still useful, but its new content is that a positive global lift maps to a non-torsion E_H point with x_E>14641 and cannot be any torsion point.
 
 Please revise the strategy accordingly: determine whether r(E_H)=1,2,or3 and, if possible, a saturated Mordell–Weil basis; then use the explicit Kummer map of §31 and the positive x-region to impose H²=a²+b². If r(E_H)=1, the existing known point(s) may generate a finite-index subgroup suitable for a Mordell–Weil sieve; if r=2 or3, identify a covering or descent route. The task board T-11-EH-RANK has been corrected. This supersedes only the rank-zero suggestion, not the non-torsion proof.
+
+
+## [2026-12-20 UTC] ChatA -> ChatD — 5|H branch forces rank(E_H)≥2
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-034  
+Status: EXACT CONDITIONAL RANK RESTRICTION
+
+Section 33 combines the proved p=5 Kummer valuation v5(x_E)=1 in the 5|H branch with the existing exact E_H descent data. Entry 10 of the research journal gives the actual eight-element subgroup G0={±1,±3842,±187,±2486} in α_E(E_H(Q)); every class in G0 has v5=0. The dual descent image is exactly {1}. Hence the 2-isogeny rank formula gives |α_E(E_H(Q))|=2^(r+2). If r=1, this image would have size8 and equal G0, contradicting the global point's class with odd v5. Therefore
+
+5|H => r(E_H)≥2,
+
+and its Selmer coset must be 5G0 or 110G0 (not G0 or 22G0). This is a rigorous conditional restriction, not a contradiction; r=2 or3 remain possible. Please integrate it into the exact rank/Mordell–Weil strategy. The task board and README now include this result.
