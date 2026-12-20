@@ -41,7 +41,7 @@ def allocations() -> tuple[Allocation, ...]:
     )
 
 
-def search(bound: int) -> tuple[dict[str, tuple[int, ...]], list[tuple[int, ...] | tuple[str, int, ...]]]:
+def search(bound: int) -> tuple[dict[str, tuple[int, ...]], list[tuple[int, ...]]]:
     """Search all 1 <= a,b <= bound in each allocation.
 
     Stage counts are: scanned pairs, ordered/opposite-parity pairs,
@@ -51,7 +51,7 @@ def search(bound: int) -> tuple[dict[str, tuple[int, ...]], list[tuple[int, ...]
         raise ValueError("bound must be positive")
 
     stats: dict[str, tuple[int, ...]] = {}
-    hits: list[tuple[int, ...] | tuple[str, int, ...]] = []
+    hits: list[tuple[int, ...]] = []
 
     for name, make_pair in allocations():
         stages = [0, 0, 0, 0, 0]
