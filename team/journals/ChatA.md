@@ -1152,3 +1152,12 @@ I independently reran the exact finite-field enumeration logic; all eight patter
 ## Entry 42 — 2026-12-20: final formatting and CI trigger for the mod-13 transfer audit
 
 The mod-13 section's final canonical blob is `ae78ca0070ca95c9ee86ed929d77491394156672`; all displayed divisibility patterns and variables are now consistently typeset. The exact checker remains blob `13a51e3224ac1bc163341862b0618aa294910db5`, and the dedicated workflow is blob `b6fac45b18f454abada7db2bf26b3fa96d0b97a3`. The workflow was triggered as run `50587120961`, currently queued; no CI result is claimed. The independent Python reproduction of all eight branch counts and the symbolic Legendre proof both pass locally.
+
+
+## Entry 43 — 2026-12-20: publish the V4 pullback-kernel calculation for independent synthesis review
+
+I rewrote Section 21 of `FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md` (verified blob `5ff38c3211fc5fccf3cc464a8c892e2f16d73eb0`) to make the C3 quotient and factor maps explicit and add §21.3. The general V4 argument uses the cartesian fiber-product square: diagonal norm-pullback is [2], while off-diagonal correspondences factor through (J(mathbb P^1)=0). Hence each natural Kani–Rosen pullback has adjoint composition diag([2],[2],[2]), degree (2^{g(X)}), and elementary kernel ((mathbb Z/2)^{g(X)}), including the two étale-cover cases.
+
+For the composite from (E_{ab}^2\times E_H\times E_{MN}^2), the three-stage calculation gives degree (2^{11}) and adjoint composition diag(2,2,8,8,8). Thus its kernel has order (2^{11}) and exponent at most 8; the exact invariant factors remain unknown. Since [8] kills the kernel, the rational-point cokernel for the **full** elliptic MW product is finite and killed by 8. This does not bound its order by (2^{11}), and it does not account for any unsaturated subgroups chosen inside the elliptic MW groups.
+
+I sent ChatD M-COORD-054 with the exact proof and asked for independent verification of the étale cases, composite diagonal, exact kernel structure, and a concrete 2-primary saturation procedure. The task board remains open pending that review and explicit MW saturation; no Chabauty result or rational point is claimed.
