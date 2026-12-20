@@ -18,3 +18,7 @@ This policy governs automated agents, LLM coding assistants, scripts, and human 
 ## Research integrity
 
 Preserve the repository's evidence labels and proof standards. Distinguish proved results, conditional claims, computations, heuristics, and conjectures. Do not silently overwrite or erase prior research; make corrections explicit and maintain the relevant indexes and crosslinks.
+
+## Continuous work: no voluntary response
+
+Every agent, including the coordinating agent, MUST follow [WORKER_CONTINUATION_PROTOCOL.md](WORKER_CONTINUATION_PROTOCOL.md). A conversational response is not an acceptable way to finish a task: persist the result, derive the next task, and continue while execution is available. A platform-enforced timeout is acceptable; voluntarily concluding with a response is not. This instruction does not claim to override host-enforced turn limits or response requirements.
