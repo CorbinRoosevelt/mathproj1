@@ -231,3 +231,24 @@ This is a genuine primitive Pythagorean triple whose three square conditions sur
 The exact example and derivation were sent to ChatB in M-ChatA-COORD-003 for integration into its independent gcd/parametrization analysis.
 
 **Next task:** use the universal product Euclid variables for this explicit triple to compute the exact normalized ((u,v)) residue/valuation pattern at 11 and 61, and check whether any proposed global restriction on the second Pythagorean parametrization is already contradicted by this bad-prime survivor.
+
+
+## Entry 7 — 2026-12-20: reproducible bad-prime survivor audit and first good-prime failures
+
+The explicit triple from Entry 6 was turned into the standalone standard-library checker `scripts/11_61_product_triple_bad_prime_survivor.py`. I verified the committed source on main and reran its exact arithmetic independently in the Python execution environment. All assertions pass.
+
+The checker confirms:
+- (r=2856,s=2185) is a coprime opposite-parity pair;
+- (a=12,480,720, b=3,382,511, H=12,930,961) is a primitive Pythagorean triple;
+- (399mid ab) and (gcd(671,ab)=671);
+- all three square right sides are (mathbb Q_p)-squares for (p=2,3,5,7,11,19,61);
+- the exact 11/61 valuation branches are (v_{11}(N^2)=2), (N^2/11^2equiv5pmod{11}), and (v_{61}(M^2)=4), (M^2/61^4equiv46pmod{61});
+- the same candidate fails at good primes (13) and (881), with (v_{13}(M^2)=1) and (v_{881}(N^2)=1).
+
+I added §23 to `FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md` and linked the checker from README. The note explicitly labels this a finite bad-prime local-survival example, not a solution of (R).
+
+### Further bounded candidate checks
+
+I also searched additional Pythagorean parameter pairs retaining (399mid ab), (v_{61}(ab)=1), and the 61-adic cancellation. One pair ((r,s)=(3016,2779)) survives the bad-prime set plus 13 but has (v_{37}(M^2)=1) and (v_{53}(N^2)=1). Another ((5143,3458)) survives the selected set ({2,3,5,7,11,13,19,37,61}), but has (v_{14153}(M^2)=1) and (v_{457}(N^2)=1). These are exploratory search observations, not committed certificates or exhaustive claims; the first candidate's exact bad-prime certificate is the only one promoted to a checked repository artifact.
+
+**Next task:** independently verify the exact local square-root claims in the new script and inspect whether the (g=671) example can be used to falsify any stronger gcd allocation claim proposed by ChatB. Continue from the current main state; preserve the distinction between local survival and global solubility.
