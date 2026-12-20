@@ -12,6 +12,7 @@ from importlib.util import spec_from_file_location,module_from_spec
 from io import StringIO
 from pathlib import Path
 from fractions import Fraction
+import argparse
 import subprocess,shutil
 import sympy as sp
 
@@ -21,6 +22,7 @@ GP_LIBRARY=Path("/tmp/ell.gp")
 D1=3842
 D2=-1
 THETA_POLY="y^4-7682*y^2+3843^2"
+MODEL_TIMEOUT=2400
 
 
 def load_helper():
@@ -54,6 +56,10 @@ def subfield_coefficients(a4,a6):
 
 
 def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--model-index",type=int,required=True,
+                        help="stable index 0..7 in the audited quadratic-subfield model table")
+    args=parser.parse_args()
     if not GP_LIBRARY.exists():raise RuntimeError("download /tmp/ell.gp first")
     gp=shutil.which("gp")
     if gp is None:raise RuntimeError("PARI/GP is required")
@@ -81,52 +87,58 @@ def main():
 
     counts={k:sum(1 for rec in records if rec[4]==k) for k in ("i","r","ir","K")}
     cosets={c:sum(1 for rec in records if rec[0]==c) for c in ("P0","P1")}
-    print("Degree-four twists:",len(records),"by field:",counts,"by coset:",cosets)
+    print("Degree-four quadratic-subfield twists:",len(records),"by field:",counts,"by coset:",cosets,flush=True)
     assert cosets=={"P0":3,"P1":5}
     assert counts=={"i":1,"r":5,"ir":2,"K":0}
-
+    if not 0 <= args.model_index < len(records):
+        raise ValueError(f"model index must be in 0..{len(records)-1}")
+    coset,kind,indices,P,key,d,a4,a6=records[args.model_index]
     field_data={
-        "i":("y^2+1","bnfi",D1),
-        "r":("y^2-3842","bnfr",D2),
-        "ir":("y^2+3842","bnfir",D2),
-        "K":(THETA_POLY,"bnfK",None),
+        "i":("y^2+1",D1),
+        "r":("y^2-3842",D2),
+        "ir":("y^2+3842",D2),
+        "K":(THETA_POLY,None),
     }
+    pol,complement=field_data[key]
+    a4p=gp_polynomial(a4)
+    a6p=gp_polynomial(a6)
     lines=[f'\\r {GP_LIBRARY}',
-           "default_ell(); default(parisizemax,2000000000); allocatemem(512000000);"]
-    for key,(pol,bnf,d) in field_data.items():
-        if counts[key]:
-            lines.append(f'pol_{key}={pol}; {bnf}=bnfinit(pol_{key}); if(!bnfcertify({bnf}),error("base field class group uncertified"));')
-    for i,rec in enumerate(records):
-        coset,kind,indices,P,key,d,a4,a6=rec
-        pol,bnf,_=field_data[key]
-        a4p=gp_polynomial(a4);a6p=gp_polynomial(a6)
+           "default_ell(); default(parisizemax,2000000000); allocatemem(512000000);",
+           f'pol={pol}; bnf=bnfinit(pol); if(!bnfcertify(bnf),error("base field class group uncertified"));',
+           f'E=[0,0,0,Mod({a4p},pol),Mod({a6p},pol)];',
+           'rank=bnfellrank(bnf,E);',
+           f'fac=nffactor(bnf.nf,x^3+Mod({a4p},pol)*x+Mod({a6p},pol));',
+           'n2=sum(j=1,matsize(fac)[1],poldegree(fac[j,1])==1);']
+    if key=="K":
+        lines.append(
+            f'if(type(rank)==t_VEC,print("RESULT {args.model_index} {coset} {kind} {indices} P={P} field=K: ",rank," n2=",n2," upper=",rank[2]-if(n2==3,2,if(n2==1,1,0))," method=",if(n2==0,"GRH generic 2-descent","2-torsion descent")),print("MODEL FAILED"));'
+        )
+    else:
+        d2=complement*complement
+        d3=complement*complement*complement
         lines += [
-            f'E{i}=[0,0,0,Mod({a4p},pol_{key}),Mod({a6p},pol_{key})];',
-            f'rank{i}=bnfellrank({bnf},E{i});',
-            f'fac{i}=nffactor({bnf}.nf,x^3+Mod({a4p},pol_{key})*x+Mod({a6p},pol_{key}));',
-            f'n2_{i}=sum(j=1,matsize(fac{i})[1],poldegree(fac{i}[j,1])==1);'
+            f'Et=[0,0,0,Mod(({gp_rational(d2)})*({a4p}),pol),Mod(({gp_rational(d3)})*({a6p}),pol)];',
+            'rankt=bnfellrank(bnf,Et);',
+            f'if(type(rank)==t_VEC && type(rankt)==t_VEC,print("RESULT {args.model_index} {coset} {kind} {indices} P={P} field={key}: E=",rank," Etwist=",rankt," n2=",n2," total upper=",rank[2]+rankt[2]-2*if(n2==3,2,if(n2==1,1,0))," method=",if(n2==0,"GRH generic 2-descent","2-torsion descent")),print("MODEL FAILED"));'
         ]
-        if key=="K":
-            lines.append(
-                f'if(type(rank{i})==t_VEC,print("MODEL {i} {coset} {kind} {indices}: ",rank{i},'
-                f'" n2=",n2_{i}," upper=",rank{i}[2]-if(n2_{i}==3,2,if(n2_{i}==1,1,0))," method=",if(n2_{i}==0,"GRH generic 2-descent","2-torsion descent")),print("MODEL {i} FAILED"));'
-            )
-        else:
-            d2=d*d;d3=d*d*d
-            lines += [
-                f'Et{i}=[0,0,0,Mod(({gp_rational(d2)})*({a4p}),pol_{key}),Mod(({gp_rational(d3)})*({a6p}),pol_{key})];',
-                f'rankt{i}=bnfellrank({bnf},Et{i});',
-                f'if(type(rank{i})==t_VEC && type(rankt{i})==t_VEC,print("MODEL {i} {coset} {kind} {indices} L={key}: E=",rank{i}," Etwist=",rankt{i}," n2=",n2_{i}," total upper=",rank{i}[2]+rankt{i}[2]-2*if(n2_{i}==3,2,if(n2_{i}==1,1,0))," method=",if(n2_{i}==0,"GRH generic 2-descent","2-torsion descent")),print("MODEL {i} FAILED"));'
-            ]
     lines.append("quit")
-    run=subprocess.run([gp,"-q","-s","512000000"],input="\n".join(lines)+"\n",
-                       text=True,capture_output=True,timeout=2400,check=True)
-    print(run.stdout)
+    print(f"START quadratic-subfield model {args.model_index}: {coset} {kind} {indices} P={P} field={key}",flush=True)
+    try:
+        run=subprocess.run([gp,"-q","-s","512000000"],input="\\n".join(lines)+"\\n",
+                           text=True,capture_output=True,timeout=MODEL_TIMEOUT,check=True)
+    except subprocess.TimeoutExpired as exc:
+        print(f"TIMEOUT model {args.model_index} after {MODEL_TIMEOUT}s; no rank bound",flush=True)
+        if exc.stdout:
+            print("partial GP stdout:",exc.stdout,flush=True)
+        if exc.stderr:
+            print("partial GP stderr:",exc.stderr,flush=True)
+        raise
+    print(run.stdout,flush=True)
     if run.stderr.strip():
-        print("PARI stderr:",run.stderr.strip())
+        print("PARI stderr:",run.stderr.strip(),flush=True)
         raise RuntimeError("PARI reported errors; no rank bound is certified")
-    if " FAILED" in run.stdout or run.stdout.count("MODEL ")!=len(records):
-        raise RuntimeError("Not all Stoll twists returned rank bounds")
+    if "MODEL FAILED" in run.stdout or f"RESULT {args.model_index} " not in run.stdout:
+        raise RuntimeError("Selected quadratic-subfield Stoll twist did not return a rank bound")
 
 
 if __name__=="__main__":
