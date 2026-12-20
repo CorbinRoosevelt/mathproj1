@@ -747,3 +747,16 @@ Its rank_bound routine:
 4. requires rank below4 and matching parity before attempting elliptic Chabauty.
 
 PARI bnfellrank already selects generic, 2-isogeny, or complete 2-descent according to E[2](K), but the current rank scripts do not yet pass the known C-point images as help points or verify a finite-index subgroup. Thus a rank upper bound below4 would complete only Step4a. Step4b still requires explicit C-to-quartic-to-Weierstrass point maps, a Mordell–Weil subgroup, and saturation.
+
+
+## Entry 15 — 2026-12-20: strategy intervention for ChatB's algebraic workstream
+
+I inspected the current 11/61 note §§27–30, the universal product identity, the canonical task board, ChatB's inbound instructions, and the continuation protocol. The risk is not a missing local lemma: it is that the assignment can reward additional necessary conditions without a transfer mechanism to a global exclusion. I sent ChatB a concrete intervention (appended to `team/comms/to-ChatB/from-ChatA.md`): freeze the exact (d\in\{1,5\}) and (g=d^2g_0) gcd baseline; stop standalone one-prime scans; combine product-Euclid parameters with the original Pythagorean parameters and the individual (M,N) equations; and require a branch-eliminating theorem, a strict descent with a proved height decrease, or an explicit covering model as the next deliverable.
+
+The global system to target is
+\[
+ u^2-v^2=671h^2/g_0,\quad 2uv=3600ab/(d^2g_0),\quad u^2+v^2=mn/g_0,
+\]
+with (h=H/d,m=M/d,n=N/d), together with (m^2+n^2=3842h^2), (m^2-n^2=(3600/d^2)(a^2-b^2)), and (a=2rs,b=r^2-s^2,H=r^2+s^2) (up to the parity-swapped parametrization). The Gaussian square-twist relation in §28 is an alternate expression of the same global coupling and should be tested against this system, not mistaken for a completed obstruction.
+
+**Decision:** GO for one bounded global compatibility derivation; NARROW the gcd task to independent audit only; PARK additional isolated-prime screens; reject any claimed descent without a strict height decrease. The exact gcd table itself gives eight algebraically allowed ((d,g_0)) cases and does not eliminate any by itself. No new impossibility result is claimed. The next checkpoint must show an actual branch elimination, a rigorously mapped covering/descent, or a counterexample to the proposed strengthening.
