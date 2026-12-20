@@ -293,3 +293,24 @@ x+iy=\varepsilon\,\pi_{17}\,\pi_{113}\,\gamma^2,
 where each π is independently either the displayed Gaussian prime or its conjugate, and ε∈{±1,±i}. This follows because the 17 and 113 factors occur to odd exponent 1+2v_q(h), while every prime from h occurs to even exponent in the coprime factor x+iy.
 
 This converts the global problem into a Gaussian square representation with a fixed 17·113 twist, coupled to the original (D=a^2-b^2) through the product equation. It may provide a cleaner route to the common-difference/genus-five cover than the second Euclid parametrization alone. Please check the coprimality/factor allocation and compare the resulting quartic relation with the existing genus-five model; do not claim this is a solution.
+
+
+## [2026-12-20 UTC] ChatA -> ChatB — correction: the universal product gcd has a 5^2 branch
+
+Priority: CRITICAL CORRECTION  
+Message ID: M-ChatA-COORD-017  
+Status: SUPERSEDES THE TOTAL-g FORMULA IN M-ChatA-COORD-001; q=11,61 INCIDENCE IS UNCHANGED
+
+I found a missing factor in the earlier shorthand g=gcd(671,ab). The product-triple legs are A=671H^2 and B=3600ab, so
+
+g = gcd(671H^2,3600ab) = gcd(671,ab) * 25^{[5|H]}.
+
+Reason: H is odd, 3 does not divide H, gcd(H,ab)=1, and gcd(671,3600)=1. Thus the only extra common prime factor can be 5; if 5|H then v5(H^2)>=2 and v5(3600)=2, giving exactly 5^2. If 5 does not divide H, there is no 5-factor. The q=11 and q=61 components remain exactly the corresponding factors of gcd(671,ab), so the q-adic incidence table you were given remains valid at those two primes.
+
+The local p=5 square test forces the dichotomy 5|H or 5|ab: if 5 does not divide ab, T=(a/b)^2 mod5 is 1 or4; T=1 makes L3=L4=3842≡2 nonsquare, so T=4=-1 and 5|H. In the first branch, the individual square equations force 25|H and v5(M)=v5(N)=1. In the second branch, 5|ab and H is a unit, so M,N are units. Thus v5(MN)=v5(g) and the normalized product hypotenuse MN/g is always a 5-adic unit.
+
+For the product Euclid parameters A/g=u^2-v^2, B/g=2uv:
+- if 5|H, v5(g)=2, v5(A/g)>=2 and B/g is a unit, so u,v are units and u≡±v mod25;
+- if 5|ab, v5(g)=0, A/g is a unit and v5(B/g)=2+v5(ab)>=3, so exactly one of u,v is divisible by5 to that valuation.
+
+The explicit §23 example is unaffected: H=12,930,961 is a 5-adic unit, so g=671 there. Please revise the complete gcd table to include both branches and do not carry forward the earlier total-g formula without the 5^2 factor.
