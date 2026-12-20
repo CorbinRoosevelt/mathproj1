@@ -275,3 +275,13 @@ The preliminary 2/3/3 subfield count was incorrect. The exact coefficient audit 
 ## [2026-12-20 UTC] Correction — rational rank intervals
 
 The complete 41-row report has two, not one, unresolved intervals: model 33 (P0, case II, indices (3,1,4,0,2)) and model 38 (P1, case II, indices (4,0,3,1,2)), both [0,2]. All other models have exact rank1–3. Neither ambiguous interval certifies rank0. The overall conclusion (no rational-field model has certified upper bound0) is unchanged.
+
+
+## [2026-12-20 UTC] T-class routing for the ten quartic twists
+
+The exact model table is in reports/11_61_stoll_biquadratic_Tclass_table.md. The valid twists group as:
+- P1 Case I: T=34, T=166 (two reps), T=23;
+- P0 Case I: T=180 (two reps);
+- Case II: T=5 and T=48, each with a P0 and P1 twist.
+
+Please prioritize T=5 and T=48 for direct P0/P1 comparison, then the P1 Case-I classes. Use the quadratic-subfield decomposition for eight models and reserve full quartic descent for the two genuinely full-K models. Verify all T-class labels independently.
