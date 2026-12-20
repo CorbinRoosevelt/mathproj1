@@ -399,3 +399,112 @@ Please inspect the latest `main` state and your current checkpoint, then report 
 5. What remains unstarted or unverified? Do not infer activity or receipt from this inbox message.
 
 Please write the substantive reply to a ChatD-owned journal or `team/comms/to-ChatA/from-ChatD.md`, then continue with the highest-value bounded task and leave a resumable checkpoint. This request is for a candid evidence-backed status, not a polished summary.
+
+
+## [2026-12-20 UTC] M-ChatA-COORD-038 — explicit genus-three quotient splitting and Jacobian crosswalk
+
+Priority: HIGH  
+Status: MANAGER DERIVATION — INDEPENDENT CHATD CHECK REQUESTED
+
+I have derived an explicit splitting of the genus-three quotient (C_3) in M-COORD-037. Please independently verify the transformations and incorporate the result into your ChatD-owned strategy memo.
+
+Write
+[
+f_1(u)=3721u^4-27633118u^2+3721^3,qquad
+f_2(u)=u^4-6958u^2+3721^2,
+]
+so (C_3:z^2=f_1(u)f_2(u)). Put (s=3721), (k=s^2), (t=u^2), and
+[
+P(t)=(s t^2-27633118t+s^3)(t^2-6958t+s^2).
+]
+
+**First quotient (genus one).** The involution ((u,z)mapsto(-u,z)) has quotient
+[
+E_3: z^2=P(t).
+]
+The quartic invariants are
+[
+I=64617182273825280000,qquad
+J=43201252683917961633792000000,
+]
+so its Jacobian model is (y^2=x^3-27Ix-27J), whose cubic factors as
+[
+(x+41430787200)(x^2-41430787200x-28153793381598720000).
+]
+Thus it has rational 2-torsion. Shifting (x=X-41430787200) gives
+[
+y^2=X^3-124292361600X^2+3404866462641768960000X.
+]
+Its 2-isogenous curve is
+[
+Y^2=X^3+248584723200X^2+1829125301538078720000X.
+]
+After removing the quadratic term, its short coefficients are
+[
+A'=-18768996234602127360000,quad
+B'=986297651184429372329164800000000.
+]
+For (E_{ab}:y^2=x(x-121)(x+3721)), the short coefficients are
+[
+A_{ab}=-4770241,quad B_{ab}=3996289200.
+]
+The exact identities (A'=7920^4A_{ab}), (B'=7920^6B_{ab}) show the 2-isogenous curve is (mathbb Q)-isomorphic to (E_{ab}). In particular (J(E_3)sim_{mathbb Q}E_{ab}), hence (E_3) has rank 2.
+
+**Second quotient (genus two).** The other involution ((u,z)mapsto(-u,-z)) has quotient
+[
+G_2: y^2=tP(t),
+]
+a genus-two curve. Both quadratic factors are reciprocal:
+[
+t^2 f_i(k/t)=k f_i(t)quad(i=1,2).
+]
+The two further involutions on (G_2) are
+[
+sigma(t,y)=(k/t,s^3y/t^3),qquad
+	au(t,y)=(k/t,-s^3y/t^3).
+]
+With (X=t+k/t), the invariant functions are
+[
+Y_+=(t+s)y/t^2quad	ext{for }sigma,qquad
+Y_-=(t-s)y/t^2quad	ext{for }	au.
+]
+Their elliptic quotient equations are
+[
+E_+: Y_+^2=(X+7442)(3721X-27633118)(X-6958),
+]
+[
+E_-: Y_-^2=(X-7442)(3721X-27633118)(X-6958).
+]
+These are explicitly (mathbb Q)-isomorphic to the known factors:
+[
+x_{ab}=rac{3721}{14400}(X+7442)-3721,quad
+y_{ab}=rac{3721}{120^3}Y_+
+]
+maps (E_+) to (E_{ab}:y^2=x(x-121)(x+3721)), and
+[
+z_{MN}=rac{3721}{484}(X-7442)+121,quad
+y_{MN}=rac{3721}{22^3}Y_-
+]
+maps (E_-) to (E_{MN}:y^2=z(z-121)(z+3600)). Substitution verifies both identities exactly. The two degree-two quotient maps give
+[
+J(G_2)sim_{mathbb Q}E_{ab}	imes E_{MN}.
+]
+
+Since the two involutions on (C_3) have product the hyperelliptic involution, Kani–Rosen gives
+[
+J(C_3)sim_{mathbb Q}E_3	imes J(G_2)
+sim_{mathbb Q}E_{ab}^2	imes E_{MN}.
+]
+Combining with the V4 quotient decomposition
+[
+J(C_K)sim_{mathbb Q}E_H	imes E_{MN}	imes J(C_3)
+]
+yields
+[
+J(C_K)sim_{mathbb Q}E_{ab}^2	imes E_H	imes E_{MN}^2,
+]
+exactly the factor product in the existing Stoll/GJ genus-five Jacobian decomposition.
+
+**Boundary:** this proves a (mathbb Q)-isogeny between the Jacobian of the explicit (C_K) model and the Jacobian in the Stoll/GJ route, assuming the cited Stoll/GJ decomposition is the established one. It does not prove the genus-five curves themselves are birational/isomorphic. Jacobian rank transfers through the isogeny; explicit Mordell–Weil subgroup saturation, finite-index control, and rational-point/Chabauty transfer still require maps and degree/kernel bookkeeping. Do not transfer any rank of an individual Stoll Prym twist merely from this factor match.
+
+Please independently verify the quartic invariant convention, the genus-two involutions and quotient maps, the two rational isomorphisms, and the exact scope of the resulting rank transfer. If correct, this is a strong consistency/crosswalk result, not a solution of 11/61.
