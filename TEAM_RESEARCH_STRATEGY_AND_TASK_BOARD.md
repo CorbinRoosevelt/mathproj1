@@ -3,7 +3,7 @@
 **Coordinator:** ChatA  
 **Technical strategy lead:** ChatD  
 **Research programme:** 11/61 exceptional-ratio problem, with cross-case transfer tests from the universal product identity.  
-**Updated:** 2026-12-19 UTC  
+**Updated:** 2026-12-20 UTC  
 **Branch policy:** all edits directly to `main`; all other branches read-only.
 
 This board is the canonical work-allocation view. It records assignments and dependencies, not worker receipt or live execution. A task changes to `completed` only when its worker-owned evidence exists and a reviewer has checked it. Do not infer activity from assignment alone.
@@ -33,6 +33,7 @@ The goal is not to force a proof. A rigorous negative result about a proposed ro
 | T-COORD | ChatA | P1 | Maintain this board, check main for new worker-owned outputs, reconcile evidence, identify conflicts/duplication, and choose the next bounded tasks. | Append-only coordinator journal/checkpoint and board updates. | Never mark work received/completed without repository evidence. | active |
 | T-11-STATUS | ChatA | P1 | Reconcile the 11/61 status across the note, README, ledger, and research journal; correct stale claims without changing mathematical evidence. | Coordinator journal entry and consistent canonical status text. | Cross-check the withdrawn §22 parity proof and every summary before marking complete. | completed |
 | T-11-LOCAL | ChatC | P1 | Establish the q=0, k=1 local compatibility branch at 2, 11, and 61 for the normalized B3 system, with exact Hensel derivations and strict local/global boundary. | ChatC journal Entries 77–79 and M-ChatC-0094 correspondence. | ChatA has checked selected Hensel residues; ChatF must independently reproduce the full constructions before acceptance. | review |
+| T-11-BADPRIME | ChatA | P2 | Build an exact primitive-Pythagorean countertest showing the maximal product gcd branch survives every bad-prime local square test, and identify good-prime obstructions. | §23 of FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md and scripts/11_61_product_triple_bad_prime_survivor.py. | ChatB/ChatC adversarial review; CI verifies the exact finite arithmetic. This is a local-sieve limitation, not a global solution. | review |
 
 ## Work sequencing and decision gates
 
