@@ -43,7 +43,7 @@ def rational(q):
 
 def field_coefficients(expr,r):
     """Return c0,c1,c2,c3 for c0+c1*r+c2*i+c3*i*r."""
-    poly=sp.Poly(sp.expand(expr),r,extension=sp.I)
+    poly=sp.Poly(sp.expand(sp.radsimp(expr)),r,extension=sp.I)
     assert poly.degree()<=1,poly
     a0=sp.expand(poly.coeff_monomial(1))
     a1=sp.expand(poly.coeff_monomial(r))
