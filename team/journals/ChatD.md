@@ -5025,3 +5025,11 @@ The 61 boundary is contained in this formula:
 - If (k_{61}\ge2) and (61\mid L), then (v_{61}(XY)=1), so the selected X or Y has valuation 1 and its paired A or B has valuation (2k_{61}-1).
 
 This is a stronger arithmetic residual than the unspecialized (XY=3660R^2): it reduces the B4 system to two coprime product decompositions (2R=lambdamu), (2L=hosigma), with crossed parity and the explicit recovery of the two (m,n) parameters. It does not yet determine (epsilon,delta) or rule out all four allocations. It is not a claim that the remaining integer system is soluble or contradictory.
+
+
+### Correction to the L-side (p\equiv3\pmod4) residue matching: t is the 11-unit member
+In the preceding L-side proof, the sentence “if t denotes the member of (m,n) divisible by 11” is a label error and is withdrawn. The actual two cases establish:
+- if (11\mid r), then (p\mid n) and (m\equiv\pm11R\pmod p);
+- if (11\mid s), then (p\mid m) and (n\equiv\pm11R\pmod p).
+
+Thus t in (L5) and the concluding (X/t,Y/t) ratios must denote the **member of (m,n) not divisible by 11**. Also (p=11) cannot divide L because (11\nmid L); the L-side lemma is therefore properly stated for (p\equiv3\pmod4), (p\ne3,11), (p\mid L). All displayed congruences and the root (	au=61/60) remain unchanged after this label/condition correction.
