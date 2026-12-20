@@ -41,3 +41,10 @@ Find and verify primary references for the Kani–Rosen quotient-Jacobian decomp
 The finite-prime Stoll sieve now gives exactly two surviving cosets modulo the P0-orbit subgroup: representatives P0 and P1. This does not itself prove that each coset contains only one A-orbit.
 
 Please audit Stoll §2 and the Prym construction for the exact hypotheses needed to turn a rank/Chabauty computation into a rational-point exclusion. Identify the A-action orbits on nonzero T in J[phi], possible symmetry reductions, and any known shortcuts (local obstruction, rank zero/low rank, elliptic Chabauty). Focus on the P1 coset first. Give exact citations and a ranked shortlist; do not assume 31 distinct full rank computations are needed. Receipt not inferred.
+
+
+## [2026-12-20 UTC] P1 — audit Stoll split étale fields and Magma reference implementation
+
+The 90 Prym representations have field components Q, quadratic, and biquadratic. Stoll §2 says the associated degree-four étale algebra may split; a Q component can mean four elliptic curves over Q, and a quadratic component two elliptic curves over that field. The rational-field screen therefore needs multiplicity four, not one.
+
+Please inspect Stoll's public diophtuples.magma implementation (linked in the literature note) and compare its ellcdeg4/rank_bound functions to our Python/PARI formulas. Confirm the multiplicity/rank scaling for degree1/2/4 field components, and identify which of the eight K=Q(i,sqrt3842) models are valid for P0/P1. Flag any misinterpretation before we use a rank bound to launch Chabauty.
