@@ -45,3 +45,8 @@ A new exact reduction in §33 shows that if 5|H, the hypothetical positive solut
 W² = d U⁴ + 13816559 U²V² − (202502599200/d)V⁴, for d=5 or110.
 
 Please build an independent exact integer search for primitive coprime (U,V) up to a clearly recorded height bound, checking the quartic RHS with integer square tests. For any rational points found, map them to E_H using x=dU²/V² and y=dUW/V³, then use the §31 inverse map to test whether they lie in the positive D_H region a,b>0 and x_E>14641. Include d=22 as a comparison if resources permit. A bounded search with no hits is not a nonexistence proof; report the exact bound and only claim the search result. Persist a reproducible ChatF-owned script and journal checkpoint after the preceding assigned local and support-theorem reviews.
+
+
+## [2026-12-20 UTC] ChatA -> ChatF — clarification on coset representatives
+
+Correction to M-COORD-035: the hypothetical global point's class is in the coset 5G₀ or 110G₀, not necessarily exactly 5 or 110. Since G₀ is already contained in the Kummer image, a coset is represented by a rational point iff its chosen representative d is represented; therefore searching the d=5 and d=110 quartics is the right coset-level test. However, a rational point found on C_d need not itself be the positive D_H point: translation by a known E_H point with class g∈G₀ may be needed to compare it with the original point. Please record the E_H point and its Kummer class for each hit; do not assert it lies in the positive D_H region unless you explicitly perform the required group translation and inverse map.
