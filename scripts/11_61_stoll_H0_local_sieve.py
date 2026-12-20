@@ -346,7 +346,8 @@ def main():
     print("P1 contributes one additional H1_P0 coset.")
     print("H0 intersected with local images at 13,19,23,29,31:",len(final))
     print("Exact equality with the two known sign-orbit images: PASS")
-    print("CONCLUSION: no further rational sign-orbits can occur on the genus-five curve.")
+    print("PASS: no further Kummer cosets survive the five-prime local sieve.")
+    print("BOUNDARY: additional rational points within these two cosets still require Prym-cover analysis.")
 
 
 if __name__=="__main__":
