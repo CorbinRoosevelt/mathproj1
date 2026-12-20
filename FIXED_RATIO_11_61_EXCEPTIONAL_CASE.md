@@ -1225,7 +1225,7 @@ The V₄ involutions give three explicit quotient curves. Flipping w gives the f
 \[
 E_L:\quad y^2=(x^2-7442^2)(x-6958),
 \]
-via X=(w+3721)/u², Z=u(X²−1), x=7442X, y=7442Z. Flipping both signs gives the genus-three quotient
+via X=(w+3721)/u², Z=u(X²−1), x=7442X, y=7442Z. This E_L is Q-isomorphic to the already-known E_{MN}: y²=z(z−121)(z+3600), by z=(x−6958)/4 and y=8y_{MN}. Thus J(𝒞_K)∼E_H×E_{MN}×J(C₃). Flipping both signs gives the genus-three quotient
 \[
 C_3:\quad z^2=f_1(u)f_2(u),
 \]
