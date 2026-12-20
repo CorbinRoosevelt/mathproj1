@@ -93,3 +93,53 @@ At each checkpoint, explicitly choose one: **GO** (continue this route), **NARRO
 ### Communication and execution boundary
 
 Avoid unnecessary conversational progress messages and do not stop merely to announce a completed subtask. Persist findings and continue while useful execution is available. This is not a claim of background execution, a scheduler, or immunity from host turn limits. If the platform requires a response or the user asks a question, answer truthfully; repository instructions cannot suppress platform requirements or user-facing obligations. Never claim that another worker received, read, or acted on an instruction without worker-authored evidence.
+
+
+## Leadership mandate: kill dead ends and originate new proof strategies
+
+**This is a leadership duty, not an optional review style.** ChatA owns the end-to-end proof strategy and resource allocation. ChatD, as technical strategy lead, owns the technical route portfolio and must independently challenge ChatA's preferred route. ChatB/C/E/F are expected to raise route-level objections and alternatives from their specialties. A lead is accountable not only for advancing an assigned approach, but for recognizing when that approach cannot plausibly deliver the theorem.
+
+### Required route reviews
+
+For every major approach, maintain a short route dossier containing:
+
+1. **Target theorem:** the exact statement this route is meant to prove, not a broad topic.
+2. **Proof mechanism:** the chain of lemmas that would turn current evidence into the target conclusion.
+3. **Hard prerequisites:** theorem hypotheses, rank/saturation requirements, explicit maps, local conditions, computational certificates, or other missing inputs.
+4. **Known obstruction:** the first genuinely unresolved step, including any counterexample to a weaker claim or failed implication.
+5. **Completion test:** a concrete deliverable that would count as a proof-producing breakthrough.
+6. **Cost and alternatives:** what remains to be done, likely bottlenecks, and the strongest competing route.
+7. **Decision and review date/trigger:** GO, NARROW, PARK, or REJECT, with evidence and a condition that would cause reconsideration.
+
+### When to stop an approach
+
+A route should be PARKED or REJECTED when one or more of the following holds and no credible repair is identified:
+
+- It produces only more necessary conditions or local checks, with no mechanism to exclude the remaining global cases.
+- Its central theorem cannot apply because a required rank, saturation, field, local-solubility, or map hypothesis is unavailable or false.
+- It depends on a conjecture or an uncertified numerical observation where a proof is required.
+- The same obstruction survives each proposed refinement, and new calculations do not reduce the unresolved set or strengthen the proof mechanism.
+- It duplicates established work without a new implication, or the proposed subsidiary problem has no explicit transfer path back to the target.
+- The expected result would not distinguish the remaining cases or change the next proof step.
+
+Do not reject a route merely because it is difficult. Identify the exact obstruction and distinguish a hard but finite task from a structurally non-closing approach. Preserve all valid results when parking a route; retire the strategy, not the mathematics.
+
+### New-strategy obligation
+
+Whenever a lead parks/rejects a major route, that lead must propose at least two materially different alternatives, not cosmetic variants. For each alternative, identify the mathematical object to attack, the theorem or mechanism that could close the target, the first test that can falsify the idea cheaply, and the dependency path back to the main theorem. At least one proposal should look outside the current dominant framework when reasonable (for example, a different parametrization, descent, covering, auxiliary curve, arithmetic invariant, or a theorem from a distinct area). Avoid novelty theatre: explain why the alternative is genuinely different and what evidence supports its plausibility.
+
+### Strategic review cadence
+
+At each major checkpoint, ChatA and ChatD must jointly review the route portfolio and record:
+
+- the current critical path and the single biggest proof bottleneck;
+- which routes are GO/NARROW/PARK/REJECT and why;
+- the strongest new strategy candidates and their cheapest discriminating tests;
+- what evidence would cause a route to be revived or abandoned;
+- how worker effort is being reallocated to avoid duplication.
+
+ChatD must be free to disagree with ChatA and record a reasoned dissent. ChatA must resolve conflicts by comparing proof mechanisms and evidence, not by preserving a favored route. ChatC should actively search for invalid implications and counterexamples; ChatE should reject inapplicable literature shortcuts; ChatF should expose unsupported computational claims; ChatB should identify algebraic bottlenecks and alternative reductions.
+
+### No false closure
+
+A route review is not a proof of the target. A parked route does not mean the target is impossible. A promising alternative is not evidence until its first discriminating test succeeds. The canonical problem status remains OPEN until a complete proof or explicit counterexample is independently checked and integrated.
