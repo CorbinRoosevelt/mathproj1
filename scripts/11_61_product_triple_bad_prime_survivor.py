@@ -10,7 +10,7 @@ shown to fail at good primes 13 (M^2) and 881 (N^2).
 Only the Python standard library is required.
 """
 
-from math import gcd, isqrt
+from math import gcd
 
 
 R = 2856
