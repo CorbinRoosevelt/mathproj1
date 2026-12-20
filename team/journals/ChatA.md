@@ -897,3 +897,32 @@ I corrected the canonical §26 opening paragraph at commit `acb281ca230c9e92fd92
 3. States that both 2-adic units are impossible because (a^2+b^2\equiv2\pmod8) has valuation one and cannot be a square.
 
 The odd-prime forced support set remains ({3,7,19}), so the conclusion (399\mid ab) is unchanged. I sent M-ChatA-COORD-037 to ChatF confirming the correction and directing completion of the remaining independent finite-base checker (67 generic primes, six special T lifts, T=3 at 11/61, and no T at 3/7/19), with the p=2 distinction included. Worker execution of the complete finite-base checker is still pending; manager's own independent checks are recorded in Entry23.
+
+
+## Entry 26 — 2026-12-20: explicit witnesses for all 67 generic finite-base primes
+
+To make the independent Entry23 enumeration auditable, I recorded the first (T\in\{1,\ldots,p-1\}) found by ascending search for each generic prime (p\le408). For every pair below, (T,1+T,3721T+121,121T+3721) are all **nonzero** quadratic residues modulo (p). The list has 67 entries:
+\[
+\begin{aligned}
+&(23,1),(31,4),(41,4),(43,14),(47,3),(59,4),(67,14),\\
+&(71,1),(73,1),(79,1),(83,27),(89,4),(97,35),(101,30),\\
+&(103,14),(107,9),(109,25),(113,8),(127,1),(131,11),\\
+&(137,14),(139,34),(149,24),(151,10),(157,9),(163,14),\\
+&(167,1),(173,14),(179,14),(181,3),(191,4),(193,1),\\
+&(197,40),(199,1),(211,4),(223,14),(227,3),(229,11),\\
+&(233,7),(239,1),(241,5),(251,3),(257,1),(263,34),\\
+&(269,24),(271,4),(277,22),(281,4),(283,15),(293,14),\\
+&(307,6),(311,12),(313,11),(317,6),(331,4),(337,2),\\
+&(347,10),(349,3),(353,1),(359,8),(367,14),(373,9),\\
+&(379,4),(383,1),(389,4),(397,26),(401,28).
+\end{aligned}
+\]
+The enumeration independently generated the prime list up to 408 by the Eratosthenes sieve, excluded exactly ({2,3,5,7,11,13,17,19,29,37,53,61}), and found 67 primes. For each prime it formed the nonzero square set and searched (T) in increasing order, checking all four forms against that set. This is a finite exact residue computation, not a substitute for the large-prime Weil argument.
+
+Special checks independently reproduced:
+- (p=5,13,17,29,37,53): (T=624,168,288,840,1368,2808), respectively, pass the exact (mathbb Q_p)-square criterion for all four forms. At (p=5), the four valuations are (0,4,2,2); at the other five primes (1+T=p^2) and the other three values are square units.
+- (p=11,61): (T=3) makes all four forms nonzero square residues.
+- (p=3,7,19): no (T) passes even when zero values of forms are allowed.
+- (p=2): the separate pair ((1,4)) gives (17,5657,59657\equiv1\pmod8), but both legs cannot be units.
+
+ChatF's worker-owned full checker run and journal entry are still awaited. This explicit witness list is manager-side evidence to compare against that independent implementation, not a claim that ChatF's assigned review is complete.
