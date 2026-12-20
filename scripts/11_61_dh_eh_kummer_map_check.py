@@ -264,5 +264,5 @@ assert 216000**2 == 3600**3
 assert 435600 == 3600*121
 assert 13395600 == 3600*3721
 
-print("The quotient decomposition is structural; no Stoll/GJ crosswalk or rank transfer is asserted.")
+print("Exact quotient and birational model identities passed; no Selmer, rank, or rational-point result is asserted.")
 
