@@ -798,3 +798,55 @@ The exact finite check is encoded in the standard-library checker linked in §23
 - For (p=3,7,19), it verifies that no (T) works even when zero values of the (L_i) are allowed.
 
 **Conclusion:** among odd primes, 3, 7, and 19 are exactly the primes forced to divide (ab) by the separate one-prime local tests. This proves the necessity of (399mid ab) and shows that no stronger product-of-primes support condition can come from a single prime in isolation. It does not solve the global problem: the (p)-adic witnesses for different primes need not arise from one common integer pair ((a,b)), and the individual square conditions at all primes remain coupled globally.
+
+
+## 27. Global gcd of the two face-diagonal roots
+
+Assume a global integer solution of (R), and put (D=a^2-b^2). Adding and subtracting the two individual square equations gives
+[
+M^2+N^2=3842H^2=2cdot1921H^2,qquad
+M^2-N^2=3600D.
+]
+For a primitive Pythagorean triple, (gcd(H,D)=1), (3
+mid H), and (M,N) are odd.
+
+Let (d=gcd(M,N)). If an odd prime (qmid d), then (q^2) divides both displayed identities.
+- If (qmid H), then (q
+mid D), so (q^2mid3600), whence (qin{3,5}). The case (q=3) is impossible because (3
+mid H).
+- If (q
+mid H), then (q^2mid1921=17cdot113), impossible because 1921 is squarefree.
+
+Since (v_5(3600)=2), this proves (dmid5). Moreover
+[
+5mid dquadLongleftrightarrowquad5mid H:
+]
+if (5mid H), then (M^2equiv N^2equiv H^2equiv0pmod5); conversely, if (5mid d), then (25mid M^2+N^2=3842H^2), and 3842 is a 5-adic unit. Therefore
+[
+oxed{gcd(M,N)=
+egin{cases}
+5,&5mid H,\
+1,&5
+mid H.
+end{cases}}
+]
+
+There is a sharper valuation statement in the first branch. If (5mid H), then (a,b) are 5-adic units and (D) is a 5-adic unit. Thus
+[
+v_5(M^2-N^2)=v_5(3600D)=2.
+]
+Write (x=v_5(M)), (y=v_5(N)), both at least 1. If (x
+e y), the sum and difference both have valuation 2, so (v_5(H)=1). Dividing the sum identity by 25 would then make ((M^2+N^2)/25) both a nonzero square residue (the term with smaller valuation dominates) and (3842(H/5)^2equiv2(H/5)^2pmod5), a nonsquare. Hence (x=y); the difference valuation forces (x=y=1). Now (m=M/5,n=N/5) are units. Modulo 5,
+[
+m^2-n^2=144Dequiv3a^2
+e0.
+]
+If (m^2+n^2) were 2 or 3 mod 5, the two unit squares would be equal and their difference would vanish. Thus (m^2+n^2equiv0pmod5), which by the sum identity forces (25mid H). Consequently
+[
+5mid HquadLongrightarrowquad
+25mid H,qquad v_5(M)=v_5(N)=1.
+]
+
+Finally, neither 17 nor 113 divides (D). If (qin{17,113}) divided (D), it would divide both (M^2-N^2) and (M^2+N^2), hence (M,N), contradicting (gcd(M,N)mid5).
+
+This is a global necessary gcd/valuation lemma, not a contradiction. It adds a second global coupling constraint beyond the one-prime support theorem: either (gcd(M,N)=1), or (25mid H) and both roots have exact 5-adic valuation 1. The exact 11/61 problem remains open.
