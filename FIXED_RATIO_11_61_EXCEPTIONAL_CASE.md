@@ -759,7 +759,9 @@ Thus the elementary all-unit residue screen yields no additional support prime u
 
 ## 26. Complete classification of one-prime support obstructions
 
-The support condition 399 | ab is not only necessary: it is the **complete set of odd primes forced by one-prime local solubility**. More precisely, for every prime p not in {3,7,19}, there exists a p-adic solution of the three square equations with a,b both p-adic units. This is a local existence statement prime by prime, not a single global pair (a,b).
+The support condition 399 | ab is not only necessary: it is the **complete set of odd primes forced by one-prime local solubility**. More precisely, for every **odd** prime p not in {3,7,19}, there exists a p-adic solution of the three square equations with a,b both p-adic units. This is a local existence statement prime by prime, not a single global pair (a,b).
+
+The prime p=2 is a separate local-solubility case. The pair (a,b)=(1,4) gives the three right sides 17, 5657, and 59657, all congruent to 1 modulo 8 and hence squares in Q_2. However, no 2-adic solution can have both a,b units: if both are odd, then a^2+b^2 is congruent to 2 modulo 8 and has 2-adic valuation 1, so it is not a square in Q_2. Thus the “both legs units” assertion is intentionally restricted to odd primes; p=2 does not belong to the odd-prime support set {3,7,19}.
 
 Put
 
