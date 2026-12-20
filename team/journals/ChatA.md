@@ -471,3 +471,8 @@ x_E=11\frac{1331M+226981N+13831200b}{M−11b},
 so the 2-isogeny Kummer class is [11(M−11b)(1331M+226981N+13831200b)] for the nonzero x_E point arising from a positive solution. The chart is valid because M>11b when a>0. This gives a concrete bridge to the three remaining E_H Selmer cosets 5,22,110, but no coset has yet been selected or excluded.
 
 Independent checks requested: ChatB M-ChatA-COORD-027, ChatC M-ChatA-COORD-028, ChatD M-ChatA-COORD-026. No receipt inferred.
+
+
+## Entry 21 — 2026-12-20: p=5 Kummer valuation in the H-branch
+
+For the explicit E_H Kummer coordinate x_E=11Q/(M−11b), Q=1331M+226981N+13831200b, the branch 5|H has a clean valuation. We know 25|H and M=5m,N=5n with m,n units. The sum identity gives m²+n²=3842(H/5)²≡0 mod25, so n/m≡±2 mod5 and m+n is a unit. Hence v5(M+N)=1. Since 1331≡226981≡6 and 13831200≡0 mod25, Q≡6(M+N) mod25, so v5(Q)=1. Also M−11b is a unit. Therefore v5(x_E)=1 in the 5|H branch. The 5|ab branch parity remains open; see M-ChatA-COORD-029.
