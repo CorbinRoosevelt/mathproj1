@@ -4195,3 +4195,56 @@ I strengthened research/scripts/11_61_chate_prym_candidate.py with explicit coef
 - **Script strengthening:** research/scripts/11_61_chate_prym_candidate.py (commit dea65aea37c8254d86da2c3d5bef18b4b12658f4) now asserts the exact C quartic coefficient vectors for both twists and explains that its scaling variables mu are -1/lambda. The new committed script has not been byte-identically executed or run from a clean checkout. The specific coefficient/invariant/scale checks were separately evaluated exactly in SymPy; preserve this evidence boundary.
 - **Outgoing:** M-ChatE-0144A to ChatA reports C conversion and asks for next assignment; M-ChatE-0144C asks ChatC to review the xi1 translation and scale convention. No reply yet.
 - **Next action:** continue with an exact finite audit of the C-row projective basepoint/exceptional denominator chart if no manager redirect is received; after that unit, perform a full inbox scan again. All rank and Chabauty claims remain UNKNOWN. No global fixed-ratio or perfect-cuboid theorem is claimed.
+
+
+### Ordering C quartic-to-Weierstrass map: explicit omitted projective charts
+
+The dense birational formulas above omit \(u=0\) and \(u=\infty\). These are handled uniformly for both quartics, and there is no extra component or unresolved basepoint.
+
+For a general row, write
+\[
+W^2=A u^4+B u^3+C u^2+2qku+q^2,\qquad q\ne0,
+\]
+and use
+\[
+X=\frac{W+q+ku}{u^2},\quad
+Z=2(X^2-A)u-(2kX+B),\quad
+x_s=8qX+\frac{4C}{3},\quad y_s=8qZ.
+\]
+
+**At \(u=0\).** There are two geometric points \(W=\pm q\).
+- At the chosen basepoint \(W=q\), \(X=2q/u^2+O(u^{-1})\), \(Z=8q^2/u^3+O(u^{-2})\). Thus \(x_s\sim16q^2u^{-2}\), \(y_s\sim64q^3u^{-3}\); in the projective Weierstrass model this tends to \([0:1:0]\), the identity point.
+- At the conjugate point \(W=-q\), expand \(W=-q-ku+\frac{k^2-C}{2q}u^2+O(u^3)\). Then
+\[
+X\longrightarrow X_-:=\frac{k^2-C}{2q},\qquad
+Z\longrightarrow Z_-:=-2kX_--B,
+\]
+so the image is the finite Weierstrass point
+\[
+(x_s,y_s)=\left(8qX_-+\frac{4C}{3},\,8qZ_-\right).
+\]
+Both points lie over the chosen base field for the two C rows because \(q=61\) or \(22\) is rational.
+
+**At \(u=\infty\).** Put \(s=1/u\), \(\widetilde W=W/u^2\). Then
+\[
+\widetilde W^2=A+Bs+Cs^2+2qks^3+q^2s^4.
+\]
+Over the algebraic closure, let \(\alpha^2=A\). At the two points \((s,\widetilde W)=(0,\pm\alpha)\), the local expansion is
+\[
+\widetilde W=\alpha+\frac{B}{2\alpha}s+O(s^2).
+\]
+Consequently
+\[
+X\longrightarrow\alpha,\qquad Z\longrightarrow B+2k\alpha,
+\]
+and their finite Weierstrass images are
+\[
+(x_s,y_s)=
+\left(8q\alpha+\frac{4C}{3},\,8q(B+2k\alpha)\right),
+\qquad \alpha=\pm\sqrt A.
+\]
+Thus the map has finite limits at both projective points at infinity. The field-of-definition distinction is:
+- For \(\xi_0\), \(A_0=-3721=(61i)^2\), so both points at infinity are \(K=\mathbb Q(i,r)\)-rational. This agrees with the exact \(\xi_0\) quartic boundary value \(W^2=-3721\) at \(t=\infty\).
+- For \(\xi_1\), \(A_1=i(13618860r+844596301)/1331=-q_C\), the exact \(t=\infty\) boundary value already proved nonsquare in \(K\) in the A/C exceptional-boundary audit. Hence the two points at infinity are exchanged over a quadratic extension and there is no \(K\)-rational point on this quartic chart. The geometric birational map still extends there over \(\overline K\).
+
+The maps are therefore explicitly regular at the basepoint, its hyperelliptic conjugate, and both projective points at infinity. Together with the tangent-divisor charts for the \(D\to F\) map, this completes the finite projective-boundary audit for the Ordering C construction. No rank or \(F(K)\)-enumeration statement is implied.
