@@ -157,6 +157,34 @@ def curve_points_mod_p(p):
     return points
 
 
+
+
+def checked_kummer_fp(x,roots,p):
+    raw=kummer_fp(x,roots,p)
+    assert raw[0]^raw[1]^raw[2]==0
+    if x is not None:
+        rhs=(x%p)*((x-roots[1])%p)*((x-roots[2])%p)%p
+        assert rhs in roots_mod_p(p), (p,x,roots,rhs)
+    return raw
+
+
+def curve_points_mod_p_direct(p):
+    """Independent brute-force enumeration in the a=1 chart."""
+    points=set()
+    for b,h,m,n in product(range(p),repeat=4):
+        t=b*b%p
+        if h*h%p!=(1+t)%p:continue
+        if m*m%p!=(3721+121*t)%p:continue
+        if n*n%p!=(121+3721*t)%p:continue
+        points.add((1,b,h,m,n))
+    roots=roots_mod_p(p)
+    for h in roots[1%p]:
+        for m in roots[121%p]:
+            for n in roots[3721%p]:
+                points.add((0,1,h,m,n))
+    return points
+
+
 def raw_factor_kummer(P,factor,p):
     a,b,H,M,N=P
     inv11=pow(11,-1,p)
@@ -172,7 +200,7 @@ def raw_factor_kummer(P,factor,p):
             B=61*(2662*N*D+7381*D*D)%p
             F0=(B-13395600*121*a*a)%p
             x=F0*pow((242*a*a)%p,-1,p)%p
-        return kummer_fp(x,E0_ROOTS,p)
+        return checked_kummer_fp(x,E0_ROOTS,p)
 
     if factor=="Ea":
         if b%p==0:
@@ -197,7 +225,7 @@ def raw_factor_kummer(P,factor,p):
         else:
             Q=(1331*M+226981*N+13831200*b)%p
             x=11*Q*pow(D,-1,p)%p
-        return kummer_fp(x,EH_ROOTS,p)
+        return checked_kummer_fp(x,EH_ROOTS,p)
 
     if factor=="EN":
         D=(M-11*b)%p
@@ -208,7 +236,7 @@ def raw_factor_kummer(P,factor,p):
             else:x=-3600 if h==1 else 121
         else:
             x=(40931*H+121*M+39600*b)*pow(D,-1,p)%p
-        return kummer_fp(x,E3_ROOTS,p)
+        return checked_kummer_fp(x,E3_ROOTS,p)
 
     if factor=="EM":
         D=(N-11*a)%p
@@ -232,6 +260,7 @@ def local_image_codes(p):
     base=basepoint_bits(p)
     image=set()
     points=curve_points_mod_p(p)
+    assert points==curve_points_mod_p_direct(p), p
     for P in points:
         code=0
         for j,f in enumerate(FACTORS):
