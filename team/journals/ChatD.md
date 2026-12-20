@@ -5575,3 +5575,51 @@ is the intended exact result. In the expanded display immediately above, the ter
 \gcd(\lambda,\sigma)=2.
 \]
 After dividing λ and σ by 2, this is exactly the pairwise-coprime statement in S17; no other gcd conclusion changes.
+
+
+### Halved squareclass factorization: the four coprime integers directly split ((R,L,m_1,m_2))
+Combining S12, S17 and S5 removes the repeated factors of 2 completely. Write
+\[
+\lambda=2\lambda_0,\qquad
+\sigma=2\sigma_0,
+\]
+where (lambda_0,sigma_0,mu,ho) are positive and pairwise coprime. Then S5 becomes the especially simple exact system
+\[
+\boxed{
+R=\lambda_0\mu,\qquad
+L=\rho\sigma_0,\qquad
+m_1=61^{\delta_{61}}\lambda_0\rho,\qquad
+m_2=61^{1-\delta_{61}}\mu\sigma_0.}
+\tag{S18}
+\]
+No factor has been absorbed into a unit: these are integer equalities.
+
+The 11-adic and 61-adic placements are transparent:
+\[
+v_{11}(\lambda_0)=q_{11}+1,quad
+11\nmid\mu\rho\sigma_0;
+\]
+[
+\begin{cases}
+v_{61}(\lambda_0)=v_{61}(R),v_{61}(\mu)=0,v_{61}(\rho)=v_{61}(L),v_{61}(\sigma_0)=0,&\delta_{61}=1,\\
+v_{61}(\lambda_0)=0,v_{61}(\mu)=v_{61}(R),v_{61}(\rho)=0,v_{61}(\sigma_0)=v_{61}(L),&\delta_{61}=0.
+\end{cases}
+\]
+For each (p\equiv3\pmod4), p odd:
+- if p|R then p is wholly in (lambda_0) and hence in m1;
+- if p|L then p is wholly in (sigma_0) and hence in m2.
+This recovers the p≡3 member-allocation lemma directly from the pairwise coprime factorization.
+
+The squareclass common-difference equation S6, after (lambda=2lambda_0,sigma=2sigma_0) and cancelling the common factor 4, becomes
+\[
+\boxed{
+\rho^2\bigl(61^{2\delta_{61}}\lambda_0^2+\sigma_0^2\bigr)
+=
+\mu^2\bigl(121\lambda_0^2+61^{2(1-\delta_{61})}\sigma_0^2\bigr).}
+\tag{S19}
+\]
+The original product relation (mn=61RL) is immediate from S18:
+[
+m_1m_2=61\lambda_0\mu\rho\sigma_0=61RL.
+]
+Thus S18–S19 are a much smaller exact Diophantine core: four pairwise coprime positive integers ((\lambda_0,\mu,\rho,\sigma_0)), with prescribed 2/5/11/61 valuations, satisfying one quartic-looking square relation and the two common-leg factorizations (R=\lambda_0\mu,L=\rho\sigma_0). No contradiction has yet been extracted.
