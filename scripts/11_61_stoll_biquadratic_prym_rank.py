@@ -128,8 +128,10 @@ def main():
     for kind,indices,A,B,r1,r2 in mod.models:
         d1,d2=mod.squareclass(r1),mod.squareclass(r2)
         if d1==1 or d2==1 or d1==d2:continue
-        if {d1,d2}!={D1,D2,-D1}:
-            raise ValueError(("unexpected quartic field",indices,d1,d2))
+        product_class=mod.squareclass(Fraction(d1*d2))
+        if product_class==1:continue
+        if {d1,d2,product_class}!={D1,D2,-D1}:
+            raise ValueError(("unexpected quartic field",indices,d1,d2,product_class))
         for coset,Pbase in (("P0",mod.P0),("P1",mod.P1)):
             model=build_stoll_curve(mod,kind,indices,A,B,r1,r2,Pbase,r)
             if model is None:continue
@@ -144,7 +146,7 @@ def main():
     print("Degree-four K=Q(i,sqrt(3842)) models:",len(records),counts)
     assert counts=={"P0":4,"P1":6}
 
-    lines=[f'\\\\r {GP_LIBRARY}',"default_ell();",
+    lines=[f'\\r {GP_LIBRARY}',"default_ell();",
            f'pol={THETA_POLY}; bnf=bnfinit(pol); Y=Mod(y,pol);']
     for i,rec in enumerate(records):
         coset,kind,indices,P,tP,I,J,a4,a6=rec
@@ -152,7 +154,7 @@ def main():
         lines += [
             f'E{i}=[0,0,0,Mod({a4p},pol),Mod({a6p},pol)];',
             f'rank{i}=bnfellrank(bnf,E{i});',
-            f'fac{i}=nffactor(bnf.nf,y^3+({a4p})*y+({a6p}));',
+            f'fac{i}=nffactor(bnf.nf,x^3+Mod({a4p},pol)*x+Mod({a6p},pol));',
             f'n2_{i}=sum(j=1,matsize(fac{i})[1],poldegree(fac{i}[j,1])==1);',
             f'print("MODEL {i} {coset} {kind} {indices} P={P}: ",rank{i},'
             f'" linear 2-torsion roots=",n2_{i},'
