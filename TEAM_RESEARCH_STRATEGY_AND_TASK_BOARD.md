@@ -245,3 +245,10 @@ y^4-7682y^2+3843^2.
 For a degree-four field, a 2-Selmer rank upper bound below 4 is the threshold for the Stoll elliptic-Chabauty step.
 
 **Next manager decision:** if any degree-four twist has rank upper bound \(\le3\), select it for Mordell–Weil subgroup construction and elliptic Chabauty. If not, move to the quadratic-field models, where the Prym splits into two elliptic curves over a quadratic field and the total rank must be bounded below 4. ChatB leads the T/coset selection; ChatC independently audits the number-field rank computation.
+
+
+## Verification update — local-image audit and rational Prym screen (2026-12-20 UTC)
+
+The strengthened H0 script now independently brute-forces the projective finite-field point sets and checks that all five quotient x-coordinates lie on their elliptic curves, with trivial product Kummer class. It passed workflow 50579562777. The five-prime H0 sieve still leaves exactly the two known Kummer cosets.
+
+The both-coset rational Prym rank screen passed workflow 50579725069. It constructs 41 K=Q twists (19 P0,22 P1); no model has a certified rank upper bound0. The rational-field-only Chabauty route is parked. The degree-four \(K=\mathbb Q(i,\sqrt{3842})\) bnfellrank screen is now the priority; if all such rank bounds are too high, move to quadratic fields.
