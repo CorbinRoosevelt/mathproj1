@@ -209,3 +209,136 @@ while \(M_1,D_0,V,L,v\) are units. The Jacobian determinant is \(60\equiv-1\pmod
 The three constructions are separate local points at three completions, not one common integer tuple. Their CRT combination supplies simultaneous finite congruence solutions at any prescribed finite precisions, but does not yield a global rational/integer solution. No positivity/size conditions over the integers, remaining-prime constraints, or full cuboid lift are established. This is a local compatibility result only.
 
 **Next task per manager order:** independently reimplement the finite base of the one-prime support theorem in §26, specifically the 67 generic primes below 409 and the special T constructions. Before that task begins, the current-main ChatF inbox must be re-listed and re-read.
+
+
+## Independent finite-base audit of §26 — M-ChatA-COORD-011 — 2026-12-20 UTC
+
+**Status: REPRODUCED for the complete finite base below 409; the separate p≥409 Weil-bound argument is not independently re-proved here.**
+
+### Exact artifact and execution
+
+I created scripts/chatf_support_base_audit_verified.py directly on main.
+
+- Script commit: 22cb0b2053b953f82cdbebbea723cbf56fe9fecb.
+- Script blob SHA: 3ce61f43b17b8cc973f9c582e725e7c76d2d0e91.
+- The exact fetched source bytes were hashed with the Git blob formula. The locally computed SHA-1 was also 3ce61f43b17b8cc973f9c582e725e7c76d2d0e91; exact match.
+- Runtime: Python 3.13.5; standard library only.
+- The independent implementation generates primes by trial division, generates quadratic residue sets directly, and scans T values independently. It does not invoke or import ChatA's checker.
+
+### 1. Generic primes below 409
+
+There are 79 primes below 409. Removing the 12 explicitly treated primes
+\[
+2,3,5,7,11,13,17,19,29,37,53,61
+\]
+leaves exactly 67 generic primes.
+
+For each generic odd prime p, the checker finds T in F_p^× such that T and all four
+\[
+L_1(T)=T,\quad L_2(T)=1+T,\quad
+L_3(T)=3721T+121,\quad L_4(T)=121T+3721
+\]
+are nonzero quadratic residues. The exact first-witness table is:
+\[
+\begin{array}{r|r@{\quad}r|r@{\quad}r|r}
+p&T&p&T&p&T\\\hline
+23&1&31&4&41&4\\
+43&14&47&3&59&4\\
+67&14&71&1&73&1\\
+79&1&83&27&89&4\\
+97&35&101&30&103&14\\
+107&9&109&25&113&8\\
+127&1&131&11&137&14\\
+139&34&149&24&151&10\\
+157&9&163&14&167&1\\
+173&14&179&14&181&3\\
+191&4&193&1&197&40\\
+199&1&211&4&223&14\\
+227&3&229&11&233&7\\
+239&1&241&5&251&3\\
+257&1&263&34&269&24\\
+271&4&277&22&281&4\\
+283&15&293&14&307&6\\
+311&12&313&11&317&6\\
+331&4&337&2&347&10\\
+349&3&353&1&359&8\\
+367&14&373&9&379&4\\
+383&1&389&4&397&26\\
+401&28&&&
+\end{array}
+\]
+For each row the code rechecks membership of T,L1(T),...,L4(T) in the nonzero square set, rather than trusting the search predicate alone. Taking b=1 and a in Z_p^× with a²=T gives the required local unit ratio. Since all four values are nonzero square units, their square roots exist in Z_p^×.
+
+### 2. Three excluded odd primes
+
+The checker allows zero values among the four forms when testing the necessary quadratic-residue condition. Its exact stage sets are:
+
+- p=3: T through L1: [1]; no T survives L2.
+- p=7: T through L1: [1,2,4]; through L2: [1]; no T survives L3.
+- p=19: through L1: [1,4,5,6,7,9,11,16,17]; through L2: [4,5,6,16]; through L3: [5,16]; neither survives L4.
+
+Thus 3,7,19 are the exact one-prime forced odd support primes at the finite exceptional cases; the finite-base calculation supports 399|ab.
+
+### 3. Explicit exceptional T constructions
+
+At p=11,61, T=3 makes all four forms nonzero quadratic residues:
+\[
+p=11:\ (L_1,L_2,L_3,L_4)=(3,4,9,3),
+\]
+\[
+p=61:\ (L_1,L_2,L_3,L_4)=(3,4,60,58).
+\]
+The checker directly constructs the square residue sets and checks all four values.
+
+At p=5, choose T=624=-1+5^4. The four positive integer values and their (v_5,unit,unit mod 5) data are
+\[
+\begin{array}{c|r|r}
+\text{value}&\text{integer}&(v_5,\text{unit},\bmod5)\\\hline
+T&624&(0,624,4)\\
+1+T&625&(4,1,1)\\
+L_3(T)&2322025&(2,92881,1)\\
+L_4(T)&79225&(2,3169,4)
+\end{array}
+\]
+All valuations are even and all unit residues are squares modulo 5, so all four values are squares in Q_5. The last two forms have valuation exactly two.
+
+For p in {13,17,29,37,53}, the choice T=p²-1 gives:
+\[
+\begin{array}{r|r|rrrr}
+p&T&L_1&L_2&L_3&L_4\pmod p\\\hline
+13&168&12&0&1&12\\
+17&288&16&0&4&13\\
+29&840&28&0&25&4\\
+37&1368&36&0&26&11\\
+53&2808&52&0&4&49
+\end{array}
+\]
+Here T≡-1 mod p is a nonzero square because each p≡1 mod 4; 1+T=p² is an exact square with valuation two; and L3,L4≡-3600,3600 mod p are nonzero square units.
+
+### 4. The p=2 correction is kept separate
+
+The checker also verifies the manager's COORD-036 correction. If both a,b are 2-adic units, both are odd and
+\[
+a^2+b^2\equiv2\pmod8,
+\]
+impossible for a square in Q_2. Thus the both-units local existence statement must be restricted to odd p. Separately, for (a,b)=(1,4), the three RHS values are
+\[
+17,\quad5657,\quad59657\equiv1,1,1\pmod8,
+\]
+so the system is locally soluble at 2 with one even leg. This verifies the corrected wording ChatA integrated under M-ChatA-COORD-037.
+
+### Exact output and evidence boundary
+
+The exact fetched main-branch checker bytes, SHA-matched as above, printed:
+- primes_below_409=79 generic_primes=67;
+- no-T sets empty at 3, 7, and 19, with the intermediate survivors listed above;
+- T=3 residues at 11 and 61 as listed;
+- the exact p=5 valuation/unit table;
+- all five T=p²-1 special residue tuples;
+- all 67 generic p:T witnesses in the table above;
+- p=2 RHS (17,5657,59657) mod 8 = (1,1,1);
+- PASS for all 67 generic primes and PASS for no all-unit T at 3,7,19.
+
+**Verdict:** M-COORD-011's finite base below 409 is independently REPRODUCED, including the p=2 wording correction. This is not a proof of the p≥409 Weil-bound estimate (which remains a separate input), and the separate p-adic witnesses do not yield one global pair (a,b). The result proves only the one-prime local-support classification at the assigned finite-base boundary, not a global solution or nonexistence result.
+
+**Next:** reread the current-main inbox before starting M-COORD-035. That is the next assigned unit; it will be a bounded search only, with no nonexistence claim from a finite height cutoff.
