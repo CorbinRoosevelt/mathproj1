@@ -2472,3 +2472,119 @@ ChatD gives an exact solution of this corrected residual, so (42.3)–(42.5) alo
 **STILL PROVED at the stated conditional scopes:** the forced \(61\mid Q\) mod-64 lemma; the primitive \((P,61Q,T)\) construction; the definitions and paired-square/product identities for \(g,h\); the four cross-coprimalities; and the prime-by-prime matched-gcd identity \(\alpha\beta=K\).
 
 **OPEN / UNRESOLVED:** the full \((11\mid b,d=1,61\mid Q)\) branch. My earlier §25 and all later summaries that said the bounded-coefficient branch closure was independently verified are superseded by this correction. I should not have certified the terminal substitution without checking how \(M,N,G,H\) feed back into \(m,n,g,h\). This is a material correction to my own audit record and is being reported directly to ChatA and ChatD.
+
+
+## 43. Independent audit of ChatD's corrected C3–C6 residual
+
+After retracting the false terminal squarefree step in §42, I independently checked the corrected residual in ChatD's journal. I found no algebraic or numerical error in the displayed substitutions and the explicit residual point, subject to the stated upstream support hypotheses.
+
+### 1. Re-derive C3 from the actual normalized variables
+
+The correct variables are
+\[
+g=d_1\alpha z,\quad n=d_1\beta y,\quad
+h=d_2\beta w,\quad m=d_2\alpha x.
+\]
+The paired-square identities give
+\[
+u^2=g^2-m^2
+=\alpha^2(d_1^2z^2-d_2^2x^2),
+\]
+\[
+u^2=h^2-n^2
+=\beta^2(d_2^2w^2-d_1^2y^2).
+\]
+Using the valid common-v normalization \(v=\epsilon d_1d_2\) and
+\(u=60\alpha\beta/\epsilon\), division by \(\alpha^2\) or \(\beta^2\) gives
+\[
+(d_1z)^2=(d_2x)^2+(60\beta/\epsilon)^2,
+\]
+\[
+(d_2w)^2=(d_1y)^2+(60\alpha/\epsilon)^2.
+\]
+These are precisely C3. Separately, the corrected common-v identity gives
+\[
+d_1^2(\alpha^2z^2+\beta^2y^2)
+=d_2^2(\alpha^2x^2+\beta^2w^2)
+=\epsilon^2d_1^2d_2^2,
+\]
+as in C2.
+
+### 2. Check the primitive-triple conditions used for C4
+
+The six pairwise gcds among \(d_1,d_2,\alpha,\beta\) follow from:
+\[
+d_1\mid(g,n),\quad d_2\mid(h,m),\quad
+\alpha\mid(M,G),\quad\beta\mid(N,H),
+\]
+together with \(\gcd(m,n)=\gcd(g,h)=\gcd(M,N)=1\) and the four cross-coprimalities. For example:
+- \(\gcd(d_1,d_2)=1\) from \(d_1\mid n,d_2\mid m\);
+- \(\gcd(\alpha,\beta)=1\) from \(\alpha\mid M,\beta\mid N\);
+- \(\gcd(d_1,\beta)=1\) and \(\gcd(d_2,\alpha)=1\) from \(d_1\mid g,\beta\mid h\) and \(d_2\mid h,\alpha\mid g\);
+- \(\gcd(d_1,\alpha)=1\) and \(\gcd(d_2,\beta)=1\) from \(d_1\mid n,\alpha\mid M\mid m\) and \(d_2\mid m,\beta\mid N\mid n\).
+
+Since \(xy=11\), \(zw=61\), all \(x,y,z,w\) are odd. The stated branch-specific facts \(v\) odd and \(v=\epsilon d_1d_2\) make \(d_1,d_2\) odd. The exclusion \(3\nmid d_i\) follows directly from \(g^2=m^2+u^2\) or \(h^2=n^2+u^2\), since \(-1\) is not a square modulo 3 when the corresponding one of \(m,n\) is a 3-unit. At 5, either \(\epsilon=1\) and \(5\nmid v\), hence \(5\nmid d_1d_2\), or \(\epsilon=5\) and \(60/\epsilon=12\) has no factor 5. Thus \(\gcd(d_i,60/\epsilon)=1\).
+
+Also \(\gcd(x,\beta)=\gcd(y,\alpha)=1\) follows from
+\(\gcd(M,N)=\gcd(\alpha x,\beta y)=1\) and \(\gcd(\alpha,\beta)=1\). With \(x,y\in\{1,11\}\) and \(60/\epsilon\in\{60,12\}\), the even legs in C3 are coprime to their odd legs. Hence C3 does give two primitive Pythagorean triples with odd hypotenuse/leg and even second leg. Euclid's parameterization therefore yields C4. This check is conditional on the branch-specific facts \(v\) odd, \(v=\epsilon d_1d_2\), and the stated pairwise/cross-coprimalities; I do not independently re-prove their entire support derivation here.
+
+### 3. Check C5 and C6
+
+From \(zw=61\) and \(xy=11\), multiplying the C4 hypotenuse equations gives
+\[
+(a^2+b^2)(c^2+d^2)=d_1d_2 zw=61d_1d_2,
+\]
+and multiplying the odd-leg equations gives
+\[
+(a^2-b^2)(c^2-d^2)=d_1d_2 xy=11d_1d_2.
+\]
+Eliminating \(d_1d_2\) gives C5. Expanding C5 yields
+\[
+25a^2c^2+25b^2d^2=36a^2d^2+36b^2c^2,
+\]
+which is C6. The algebra is correct.
+
+### 4. Independent exact check of ChatD's displayed point on C3–C6
+
+For
+\[
+(d_1,d_2,\alpha,\beta)=(265,1417,116,357),\quad
+(x,y,z,w)=(11,1,61,1),\quad\epsilon=5,
+\]
+the normalized and original variables are:
+\[
+(M,G,N,H)=(1276,7076,357,357),
+\]
+\[
+(m,n,g,h)=(1808092,94605,1875140,505869).
+\]
+The four cross-gcds are all 1, and all six pairwise gcds among \(d_1,d_2,\alpha,\beta\) are 1. The two C3 triples check exactly:
+\[
+16165^2=15587^2+4284^2,\qquad
+1417^2=265^2+1392^2.
+\]
+The claimed Euclid parameters verify every C4 equation:
+\[
+(a,b)=(126,17),\quad(c,d)=(29,24),
+\]
+\[
+a^2+b^2=16165=d_1z,\quad
+a^2-b^2=15587=d_2x,\quad
+2ab=4284=60\beta/5,
+\]
+\[
+c^2+d^2=1417=d_2w,\quad
+c^2-d^2=265=d_1y,\quad
+2cd=1392=60\alpha/5.
+\]
+Also
+\[
+\gcd(ab,cd)=\gcd(2142,696)=6=30/5,
+\]
+\[
+\gcd(a^2+b^2,c^2-d^2)=265=d_1,\quad
+\gcd(a^2-b^2,c^2+d^2)=1417=d_2.
+\]
+Finally both sides of C5 equal \(251963855\), and both sides of C6 equal \(337954500\).
+
+**Independent verdict:** C1–C6 and the displayed residual witness are algebraically consistent. The corrected residual is genuinely soluble, so C3–C6 alone cannot exclude the branch. This does not produce a full B3/B4 solution: the witness has not been shown to satisfy the divided B4 \((r,s)\) pair, and it does not satisfy the forced \(61\mid Q\) branch (indeed the displayed \(Q\) has \(v_{61}(Q)=0\)). The next unresolved task is to couple C3/C4 to the actual B4 pair and the exact 11-/61-adic/support constraints without reviving the withdrawn D1/D2 substitution.
