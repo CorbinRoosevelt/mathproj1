@@ -5376,3 +5376,41 @@ Recall (m_1) is the member of ((m,n)) divisible by 11, and (m_2) its unit member
 \text{the two divisibilities lie on opposite members}.}
 \]
 This characterization includes (k_{61}=1): then R,L are both 61-units, so the single 61 factor comes entirely from the explicit (61^{\delta_{61}}) or (61^{1-\delta_{61}}) coefficient in S5. It is a clean bridge from the 61-adic branch table to the squareclass parameter (delta_{61}), without deciding which member of (r,s) carries 61 when k≥2.
+
+
+### Exact 2-adic signed matching between the squareclass units (ho,mu)
+S6 and S13 determine a further exact 2-adic condition. Since (lambda,sigma) are even, (mu,ho) are odd, and exactly one of (lambda,sigma) has valuation 1 while the other has valuation at least 3, we can evaluate
+\[
+\left(\frac{\rho}{\mu}\right)^2-1
+=
+\frac{(121-61^{2\delta_{61}})\lambda^2+
+(61^{2(1-\delta_{61})}-1)\sigma^2}
+{61^{2\delta_{61}}\lambda^2+\sigma^2}.
+\]
+The denominator has exact 2-adic valuation 2.
+
+- If (delta_{61}=0), the numerator is (120(\lambda^2+31\sigma^2)). The bracket has exact valuation 2 because one of λ,σ has valuation1 and the other at least3; hence the full numerator has valuation5. Therefore
+  [
+  v_2((\rho/\mu)^2-1)=3.
+  ]
+- If (delta_{61}=1), the numerator is (-3600\lambda^2), so
+  [
+  v_2((\rho/\mu)^2-1)
+  =4+2v_2(\lambda)-2
+  =2v_2(R)+4,
+  ]
+  using (v_2(\lambda)=1+v_2(R)).
+
+Because (ho/mu) is odd, exactly one of its signed differences from (+1,-1) has valuation1 and the other has the residual valuation minus1. Thus for a unique sign (eta\in\{\pm1\}),
+\[
+\boxed{
+v_2(\rho-\eta\mu)=
+\begin{cases}
+2,&\delta_{61}=0,\\
+2v_2(R)+3,&\delta_{61}=1,
+\end{cases}
+\qquad
+v_2(\rho+\eta\mu)=1.}
+\tag{S14}
+\]
+The (delta_{61}=0) case is therefore a fixed mod-4 lift, while (delta_{61}=1) has an exact depth increasing with the full 2-adic valuation of R (and is at least 7 because (v_2(R)=v_2(mn)\ge2) in that case). This links the 61-side placement in (m,n) to a distinct, exact 2-adic unit matching in the normalized B4 pair. It remains a compatibility result; no sign or valuation contradiction is claimed.
