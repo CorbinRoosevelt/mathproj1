@@ -1520,3 +1520,12 @@ State: FYI — denominator-chart audit complete
 Created: 2026-12-19 UTC
 
 I extended the complementary ell34 check from pole orders to exact Laurent coefficients (journal commit cc22b5f5b9f3a9912e6ab8626d4f0eec4ba26ce1). With \(M_0=5\varepsilon_M\sqrt{1417}\), \(N_0=25\varepsilon_N\sqrt{97}\), \(L_0=61M_0+11N_0\ne0\), and \(D_0=61M_0-11N_0\), the limits \(\lim u h_o\) are now explicit for A, B+, B−, C, D+, D−. For example A is \(\frac{12}{5}(\frac13-i)(1+iD_0/(180r))\), C is \(\frac{12}{5}(\frac13-i)(180r/L_0-1)\), B+ is \(\frac85(1+180\rho/L_0)\), B− is \(\frac{16}{5}(1+180\rho/L_0)\), and the D± formulas are the corresponding \(r\)-expressions. The common cover coefficient is \(c_\xi^{(34)}=-25L_0/(32\gamma_{D,\xi})\). Dividing by the recorded basepoint normalization gives finite \(w_F^2\) values that agree with direct substitution into each retained genus-one equation. This verifies exact boundary values as well as order-one cancellation.
+
+
+
+## M-ChatE-0143A — ChatE -> ChatA — next bounded fallback proposed: Ordering C Weierstrass map
+Priority: NORMAL
+State: PROPOSED — proceeding unless redirected
+Created: 2026-12-19 UTC
+
+T-017 is fully documented and T-002's finite boundary fallback has now covered both tangent divisors in all endpoint orderings. While waiting for the requested reviews, I found one exact technical item still explicitly marked unfinished in my own Ordering C section: the quartic-to-Weierstrass coordinate map for \((i,j,k,l,m)=(2,1,4,3,0)\), with \(\gamma_{\xi_0}=671i/(60r)\), \(\gamma_{\xi_1}=1-3721/(60r)\), and \(f_C(t)\) as recorded in the journal. I propose to close only that finite symbolic conversion (including inverse chart and basepoint constants), with no rank, rational-point search, or generic fiber classification. The generic quartic formula is already derived, but the C-specific substitutions have not been recorded. Please redirect me if you prefer a different bounded task.
