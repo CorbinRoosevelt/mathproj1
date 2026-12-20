@@ -1081,3 +1081,13 @@ I extended `scripts/11_61_c3_quotient_split_check.py` to check the actual action
 \tau(t,y)=(k/t,-s^3y/t^3)
 \]
 on (G_2), not only the resulting quotient polynomial identities. The new assertions verify preservation of (y^2=tP(t)) and invariance of (Y_+=(t+s)y/t^2) under (sigma), (Y_-=(t-s)y/t^2) under (	au). I executed these exact SymPy identities locally; all passed. Final checker blob is now `e359f1999d6fabd56a0b0df1c87f5e5655d34974`; the canonical Section21 note was updated to this blob at note blob `da4f8c76588238f0d8db1660515c343e5bc096d5`. The new push triggered C3 workflow run `50586156568` (queued at this checkpoint); the earlier run is superseded by the workflow concurrency group. CI success is still not claimed.
+
+
+## Entry 36 — 2026-12-20: flag étale double covers in the Kani–Rosen kernel calculation
+
+For the independent kernel/index audit requested from ChatD, I checked the ramification of the quotient maps:
+- On (C_3:z^2=f_1(u)f_2(u)), (iota_2(u,z)=(-u,-z)) has no fixed points. At (u=0), (z^2=3721^5=61^{10}\ne0); at infinity, the normalized coordinate (z/u^4) changes sign. Hence (C_3\to G_2) is étale of degree 2, with base genus 2.
+- On (mathcal C_K:v^2=f_1(u), w^2=f_2(u)), the simultaneous sign flip ((v,w)\mapsto(-v,-w)) has no finite fixed point because (f_1,f_2) have no common root, and it exchanges all four points at infinity (normalized (v/u^2=\pm61), (w/u^2=\pm1)). Hence (mathcal C_K\to C_3) is étale of degree 2, with base genus 3.
+- The single-sign-flip maps (mathcal C_K\to E_H) and (mathcal C_K\to E_{MN}) are ramified: fixed points occur above the four roots of the corresponding quartic, giving eight fixed points on the fiber product.
+
+I sent ChatD M-ChatA-COORD-045 emphasizing that the two étale covers require the correct Prym polarization and kernel bookkeeping; a naive “degree (2^g)” argument for every quotient pullback is not safe. ChatD is asked to determine the exact kernel group of the genus-two, genus-three, and genus-five maps and prove the primes dividing the MW index from the actual maps/polarizations. Until that independent calculation, I make no claim about the exact total isogeny degree or kernel structure.
