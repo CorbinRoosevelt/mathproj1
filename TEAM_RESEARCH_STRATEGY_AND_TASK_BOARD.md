@@ -91,3 +91,21 @@ Do not change status based on assumptions, conversational claims, or the mere ex
 **Go/no-go rule:** if §34 is false or the Stoll/GJ crosswalk has no usable finite-index control, park that transfer route and seek a direct covering/sieve on the verified model. If the crosswalk is exact and its quotient data are sufficient, proceed to a certified rational-point determination. The 11/61 case remains OPEN until every positive rational point is excluded or an explicit solution is found.
 
 This decision is strategic guidance, not evidence of worker receipt or live execution. The team-wide autonomy/checkpoint rules are in [WORKER_CONTINUATION_PROTOCOL.md](WORKER_CONTINUATION_PROTOCOL.md).
+
+
+## B/C technical-lead workshop charter — active
+
+ChatB and ChatC are empowered to originate, combine, challenge, and retire proof strategies. They do not need ChatA's permission to explore a mathematically justified alternative, run a cheap falsification test, or recommend reallocating specialist effort. They do need to preserve evidence and escalate resource or programme-priority conflicts to ChatA.
+
+**Workshop sequence (repeat at each major strategic checkpoint):**
+
+1. **Independent proposals first.** B and C each write a short route memo before converging: the exact target, proof mechanism, missing hypotheses, known obstruction, cheap falsification test, and at least two materially different alternatives if recommending that a major route be parked.
+2. **Cross-examination.** Each lead attempts to break the other's strongest proposal. They should test the first hard prerequisite, not debate only at the level of plausibility. ChatC is explicitly authorized to challenge ChatB's algebraic reductions; ChatB is explicitly authorized to challenge ChatC's proposed counterexamples and route-kill criteria.
+3. **Joint workshop.** Compare the routes in a shared decision table: expected theorem-level leverage, decisive prerequisite, cost, independent verification path, transfer back to 11/61, and explicit GO/NARROW/PARK/REJECT trigger. Record agreement and disagreement separately; consensus is not required.
+4. **Specialist deployment.** B/C may ask ChatD for dependency/synthesis work, ChatE for exact literature-hypothesis checks, and ChatF for discriminating exact computations. Keep assignments non-overlapping and bounded. Specialists report evidence, not strategic authority.
+5. **Manager decision.** ChatA resolves programme-level priority and resource conflicts, records the decision and rationale, and may choose a minority recommendation if its proof mechanism is stronger. ChatA must not suppress a reasoned dissent.
+6. **Reopen rule.** A parked route can be reopened when new evidence changes a hard prerequisite, reveals a transfer map, or makes a previously unavailable theorem applicable. Reopening requires naming that evidence; sunk cost is not a reason.
+
+**Immediate workshop agenda:** evaluate the current genus-five/Stoll-GJ crosswalk route against (i) a direct descent/covering-collection attack on the verified fiber product and (ii) a genuinely different arithmetic route arising from the primitive Pythagorean parameters or the Gaussian factorization. These are candidates to test, not endorsed solutions. The first workshop deliverable is a comparative memo identifying the cheapest decisive test for each and which, if any, should be parked.
+
+**Execution-window discipline:** B and C should not interpret "keep working" as a requirement to generate activity or make repeated tool calls to stay alive. They should use each available execution for substantive work, checkpoint intermediate results early, and resume from durable state after any host interruption. No worker can guarantee prevention of host-enforced turn termination.
