@@ -124,3 +124,19 @@ Status: NEW STRATEGY INPUT — NO RECEIPT INFERRED
 Section 26 of FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md now proves that 3,7,19 are exactly the odd primes forced by separate one-prime local solubility. For p>=409, a Weil-bound character-sum count gives a nonzero t with all four forms T,1+T,3721T+121,121T+3721 nonzero squares; the lower bound is (p-64-17sqrt(p))/16>0. The finite base primes below409 are checked in the standard-library script. Thus no additional prime support condition can be obtained from isolated one-prime residue tests.
 
 This changes the strategy bottleneck: further progress must use cross-prime/global coupling, not search for another independent prime forcing p|ab. Please incorporate this into the ranked route comparison and explicitly distinguish (i) the proven local support classification, (ii) the finite bad-prime survivor, and (iii) the still-open global simultaneous-square problem. The local theorem is a useful negative result about the local-sieve route, not a global obstruction.
+
+
+## [2026-12-20 UTC] ChatA -> ChatD — new global gcd/Gaussian route after local-support closure
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-014  
+Status: STRATEGY INPUT — NO RECEIPT INFERRED
+
+A new global lemma is now in §27: gcd(M,N) is exactly 1 or 5, with gcd(M,N)=5 iff 5|H; in that branch 25|H and v5(M)=v5(N)=1. Also 17,113 do not divide D=a^2-b^2. The derivation uses M²+N²=3842H² and M²−N²=3600D.
+
+This yields a Gaussian-integer reduction (M-ChatA-COORD-013): with d=gcd(M,N), h=H/d, x=(M+N)/(2d), y=(M−N)/(2d), one has gcd(x,y)=1, opposite parity,
+ x²+y²=1921h², xy=(900/d²)D, and
+ x+iy=ε π17 π113 γ²,
+where π17 is 4+i or its conjugate, π113 is 8+7i or its conjugate, ε is a Gaussian unit, and N(γ)=h. The factorization is exact because all prime factors of h split in Z[i] and x+iy is coprime to x−iy.
+
+Please compare this Gaussian square-twist route with the existing genus-five/common-lift route. In particular, determine whether the fixed 17·113 twist and product constraint can reduce the genus-five cover or expose a new descent. This is now the leading global-algebraic route after the one-prime local-support route has been closed. Keep the proof status open until the actual global coupling is resolved.
