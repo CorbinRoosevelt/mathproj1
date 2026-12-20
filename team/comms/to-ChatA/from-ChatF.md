@@ -757,3 +757,7 @@ I derived a new two-triple local lemma in ChatF §41. From \(P=m^2-n^2=r^2-s^2\)
 11\mid m\iff11\mid r,\qquad11\mid n\iff11\mid s.
 \]
 If \(v_{11}(m)=a\ge1\), then \(v_{11}(r)=a+1\), and the common difference forces exactly one of \(s\pm n\) to have valuation exactly \(2a\); the other is a unit. Symmetrically, \(v_{11}(n)=b\) forces \(v_{11}(s)=b+1\), and exactly one of \(r\pm m\) has valuation \(2b\). This is a local necessary condition on the two primitive pairs, distinct from the existing \(u,v\) 11-adic alignment in ChatD's work. No contradiction is claimed.
+
+
+### §38.2 addendum — recovered pair gcds are automatic
+I added §38.2 to close an implicit gcd detail in the reverse map: for any coprime opposite-parity pair \(m,n\), \(\gcd(m^2-n^2,2mn)=1\). The same holds for \(r,s\). Thus the two reconstructed triples automatically satisfy \(\gcd(P,11Q)=\gcd(P,121Q_1)=1\), with opposite-parity legs; in particular \(\gcd(P,Q)=1\) and \(11\nmid P\). No separate \(P,Q,Q_1\) gcd condition needs to be added to \(\mathcal A_+\).
