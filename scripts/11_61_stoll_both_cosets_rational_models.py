@@ -19,7 +19,7 @@ with redirect_stdout(StringIO()):
     spec.loader.exec_module(mod)
 
 
-def main():
+def build_models():
     PBASES=(("P0",mod.P0),("P1",mod.P1))
     out=[]
     for kind,indices,b,bp in mod.models:
@@ -43,13 +43,17 @@ def main():
             I,J=mod.invariants(quartic)
             j=mod.j_from_IJ(I,J)
             out.append((coset,kind,indices,P,gamma,quartic,I,J,j))
-    counts={c:sum(1 for r in out if r[0]==c) for c,_ in PBASES}
+    return out
+
+
+def main():
+    out=build_models()
+    counts={c:sum(1 for r in out if r[0]==c) for c in ("P0","P1")}
     print("Both-coset rational-field twists:",len(out),counts)
     for r in out:
         coset,kind,indices,P,gamma,q,I,J,j=r
         print(coset,kind,indices,"P=",P,"gamma=",gamma,"I=",I,"J=",J,"j=",j)
     print("These are genus-one Jacobians for Stoll Step 4; ranks are not yet inferred.")
-
 
 if __name__=="__main__":
     main()
