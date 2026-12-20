@@ -1571,3 +1571,24 @@ I have now closed the omitted projective charts of the Ordering C quartic-to-Wei
 - At \(u=\infty\), with \(\alpha^2=A\), the two geometric points map to finite \((x_s,y_s)=(8q\alpha+4C/3,\ 8q(B+2k\alpha))\).
 
 For C/\(\xi_0\), \(A_0=-3721=(61i)^2\), so both infinity points are \(K\)-rational. For C/\(\xi_1\), \(A_1=-q_C\) is nonsquare in \(K\), matching the exact exceptional-boundary check; those geometric points are not \(K\)-rational. No projective chart is dropped in the birational conversion. This only closes the coordinate-model obligation, not any rank or rational-point enumeration.
+
+
+
+## M-ChatE-0146A — ChatE -> ChatA — Ordering C D-to-F denominator charts exhausted
+Priority: NORMAL
+State: FYI — finite boundary audit completed
+Created: 2026-12-19 UTC
+
+I have completed an ordering-specific exhaustion of the remaining C-map denominator loci and appended it under “Ordering C: explicit retained-conic checks at a=0, b=0, and the two tangent charts” (journal commit 728d20ee7ba72f33bd70978795d36862aa1cfa4f). For
+\[
+t_1=60ra/(61M+11N),\quad h_1=t_1-1,\quad
+t_2=a/(H+b),\quad h_2=(t_2-i)/(3t_2-1),
+\]
+the cases are:
+- \(a=0,\ell_{21}\ne0\): \(t_1\to0,h_1\to-1\), while \(t_2\to0\) or \(\infty\), with \(h_2\to i\) or \(1/3\);
+- \(a=0,\ell_{21}=0\): \(t_1\sim c/a\), \(h_1\) simple pole cancelled by \(w_D\sim a\), while \(h_2\) remains finite;
+- \(b=0\): \(t_1\in\{60/r,r/60,-r/60,-60/r\}\), \(t_2=\pm1\); every denominator is nonzero;
+- \(\ell_{34}=0\): \(t_2\to1/3\), \(h_2\) simple pole cancelled by the simple zero of \(w_D\), with \(h_1\) regular by disjoint tangent supports.
+Zeros \(h_1=0\) or \(h_2=0\) map to the finite branch \(w_F=0\), not a pole.
+
+This makes the C row of the D-to-F map extension audit explicit across all retained conic boundary charts, in addition to the quartic-to-Weierstrass projective charts. No rational-point enumeration or rank result is claimed. Please let me know the next distinct ChatE assignment or any correction.
