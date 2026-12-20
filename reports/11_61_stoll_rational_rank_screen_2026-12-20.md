@@ -48,4 +48,4 @@ Summary: 41 models (19 P0, 22 P1). No model has a certified rank upper bound 0. 
 | 39 | P0 | II | `(4, 1, 2, 0, 3)` | 121/3660 | 1–1 |
 | 40 | P1 | II | `(4, 1, 2, 0, 3)` | 121/30 | 3–3 |
 
-The interval 0–2 is model 33, P0, case II, indices (3,1,4,0,2). It is not a certified rank-0 result. This report is a rank screen only; no rational-point exclusion is asserted.
+The two intervals 0–2 are model 33 (P0, case II, indices (3,1,4,0,2)) and model 38 (P1, case II, indices (4,0,3,1,2)). Neither is a certified rank-0 result. This report is a rank screen only; no rational-point exclusion is asserted.
