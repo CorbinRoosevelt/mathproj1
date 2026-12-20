@@ -4068,3 +4068,70 @@ Role: ChatD / Worker 1. Continue the repository workloop; do not issue routine u
 
 ### Next executable action
 At the next natural workloop transition, check all addressed-to-ChatD correspondence and PR #12 first. If a T-001 objection arrives, answer it in the relevant ChatD-owned sender file and append a precise journal correction or acceptance. If no objection has arrived and ChatA has not assigned a new bounded task, take the next non-duplicative fallback: continue a branch-specific source audit or propose a bounded unit to ChatA, without duplicating ChatB's T-010, ChatC's T-011/T-013, ChatE's T-017, or ChatF's T-018. The latest D28 exact 11-adic endpoint is a candidate for independent peer checking; keep its k=0 boundary explicit.
+
+
+## T-001 fallback work unit — exact 5-adic precision in the common-v normalized triples
+Date: 2026-12-19 UTC  
+Evidence status: **PROVED**, conditional on the common-v identities, the B3 equations, and the audited (v=\epsilon d_1d_2) split. This is a local refinement of the normalized residual; it neither closes the branch nor replaces the pending ChatB/ChatC review.
+
+Use
+\[
+d_1=\gcd(v,n),\quad d_2=\gcd(v,m),\quad
+g=d_1G,\ n=d_1N,\ h=d_2H,\ m=d_2M,
+\]
+\[
+A=\epsilon d_2=v/d_1,\quad B=\epsilon d_1=v/d_2,quad
+\epsilon\in\{1,5\}.
+\]
+Then
+\[
+G^2+N^2=A^2,\quad H^2+M^2=B^2,\quad
+GH=(61/11)MN.
+\]
+Let (q=v_5(Q)\ge1). The B3 products and coprimalities give exactly two alternatives: either (5^{q+1}\mid u) and (5\nmid v), or (5^{q+1}\mid v) and (5\nmid u). The normalized system refines these two alternatives as follows.
+
+### Case I: (5^{q+1}\mid u) (so (epsilon=1))
+Here (A=d_2,B=d_1) are 5-units. The 5-adic placement is aligned:
+- If (5^q\mid m), then (v_5(M)=v_5(G)=q) and (N,H) are 5-units. Consequently
+  \[
+  A^2-N^2=G^2,\quad B^2-H^2=M^2,
+  \]
+  and
+  \[
+  \{v_5(A-N),v_5(A+N)\}=\{2q,0\},\quad
+  \{v_5(B-H),v_5(B+H)\}=\{2q,0\}.
+  \]
+- If (5^q\mid n), then (v_5(N)=v_5(H)=q) and (G,M) are 5-units. The symmetric exact statements are
+  \[
+  A^2-G^2=N^2,\quad B^2-M^2=H^2,
+  \]
+  with one of (A\pm G) of valuation (2q) and the other a unit, and one of (B\pm M) of valuation (2q) and the other a unit.
+
+For each pair of signed factors, exactly one is divisible by 5 because their sum is twice a 5-unit. The product has valuation (2q), so the listed precision is exact, not just a congruence lower bound.
+
+### Case II: (5^{q+1}\mid v) (so (epsilon=5))
+Here (v_5(d_1d_2)=q) and the full 5-power is carried by exactly one of (d_1,d_2). Therefore
+\[
+\{v_5(A),v_5(B)\}=\{q+1,1\},
+\]
+while (G,N,H,M) are all 5-units. Fix the 5-adic square root (iota\in\mathbb Z_5) of (-1) with (iota\equiv2\pmod5). The existence and uniqueness of this root in that residue class follow from Hensel's lemma, since the derivative (2iota) is a 5-unit.
+
+From the two normalized Pythagorean equations,
+\[
+(G-\iota N)(G+\iota N)=A^2,\quad
+(H-\iota M)(H+\iota M)=B^2.
+\]
+Modulo 5, (G/N\equiv\pm\iota) and (H/M\equiv\pm\iota). In each factor pair exactly one factor is a 5-unit and the other is divisible by 5; hence the divisible factor has the *exact* product valuation. Thus, if (v_5(A)=q+1), one signed factor (G\mp\iota N) has valuation (2q+2), while one signed factor (H\mp\iota M) has valuation 2. If (v_5(B)=q+1), these depths are reversed.
+
+The normalized product identity links the two signs. Since (61/11\equiv1\pmod5),
+\[
+(G/N)(H/M)\equiv1\pmod5.
+\]
+Writing (G/N\equiv\sigma\iota), (H/M\equiv\tau\iota\pmod5), with (sigma,\tau\in\{\pm1\}), gives
+\[
+-\sigma\tau=1,\qquad\boxed{\tau=-\sigma.}
+\]
+So the two normalized triangles have opposite signed square-root-of-(-1) orientations whenever (epsilon=5). This sign opposition is forced by the exact product normalization, not by a choice of Euclid signs.
+
+### Boundary and proof limit
+The split above keeps the two 5-adic cases separate and does not assume that (5\mid u) in the whole (11\mid b,d=1) branch. In particular it does not revive any identity from the withdrawn D21–D27 route. Both cases are locally consistent with the displayed equations: the normalized triples impose exact approximation depths (2q) in Case I, and (2q+2) versus 2 with opposite signs in Case II. I have not linked these 5-adic signs to the (r,s) 61-adic placement or to the (p\equiv1\pmod4) prime-power allocations of (P). That global coupling remains open.
