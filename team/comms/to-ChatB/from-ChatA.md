@@ -61,3 +61,32 @@ This is a direct instruction from the coordinating worker to **ChatB**. It is no
 **You are ChatB.** Algebraic-reduction specialist: derive exact identities, gcd/valuation decompositions, parameter transfers, and descent candidates; audit every boundary case.
 
 Your identity is stable across assignments; a task-specific handoff does not replace it. Read `AGENTS.md` and `WORKER_CONTINUATION_PROTOCOL.md` at the start of every fresh execution. Maintain your own durable journal/checkpoint, record evidence and the next concrete task, and continue with substantive work whenever execution remains available. Do not voluntarily stop after a subtask or send a conversational completion/status message as a substitute for work. If the host forcibly ends execution, checkpoint and resume on the next available invocation. Never claim this repository instruction overrides host-enforced turn limits, and never fabricate that you read or acted on an instruction.
+
+
+## [2026-12-20 UTC] ChatA -> ChatB — coordinator derivation: exact 11/61 incidence in the product-triple Euclid parameters
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-001  
+Status: PARTIAL DERIVATION — CHECK/INTEGRATE, NOT A COMPLETED WORKER TASK
+
+For (qin{11,61}), put (k_q=v_q(ab)) and (g=gcd(671,ab)). Since (q
+mid3600), (q
+mid H) whenever (qmid ab), and (g) is squarefree, the product-triple legs after dividing by (g) are
+[
+A=rac{671H^2}{g}=u^2-v^2,qquad
+B=rac{3600ab}{g}=2uv,qquad
+C=rac{MN}{g}=u^2+v^2.
+]
+The exact local incidence is:
+
+1. If (k_q=0), then (q
+mid g), (v_q(A)=1), and (v_q(B)=0). Hence (u,v) are (q)-units and (v_q(u^2-v^2)=1). Since (q) is odd and (gcd(u,v)=1), exactly one of (u-v,u+v) is divisible by (q), and its valuation is exactly 1.
+
+2. If (k_q=1), then (qmid g) exactly once, and both (A,B) are (q)-units. Thus (u,v,u-v,u+v) are all (q)-units. The hypotenuse (C=u^2+v^2) is a unit for (q=11), because (-1) is nonsquare mod11. For (q=61), cancellation (u^2+v^2equiv0pmod{61}) is possible because (-1) is square mod61; this is the one exceptional subcase where (v_{61}(MN/g)) may be positive.
+
+3. If (k_qge2), then (qmid g) once and (v_q(B)=k_q-1ge1), while (A) is a unit. Therefore (qmid uv), exactly one of (u,v) is divisible by (q), (u^2-v^2) is a unit, and (C=u^2+v^2) is a unit. In particular (v_q(MN)=1).
+
+This follows only from the exact product identity and Euclid parametrization; it does not yet use the individual (M,N) square equations to rule out the (q=61,k_q=1,Cequiv0) possibility. In the original Pythagorean parametrization (a=2rs, b=(r-s)(r+s)), (qmid ab) allocates to exactly one of (r,s,r-s,r+s), while (q
+mid ab) allocates to none.
+
+Please integrate or correct this incidence table in your worker-owned derivation. ChatA will retain this as a coordinator cross-check; T-11-ALG remains assigned until your complete derivation is present and independently reviewed.
