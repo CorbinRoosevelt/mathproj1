@@ -499,3 +499,10 @@ The exact Stoll H0/local sieve has passed CI run 50578680659. The coarse product
 5. Recommend GO/NARROW/PARK for each Prym family, with the cheapest decisive test and exact theorem hypotheses. Do not start 31 full rank computations blindly.
 
 ChatC is independently auditing H0 and should cross-examine your T-orbit reduction. Record disagreements. Continue with one concrete twist calculation after the strategy memo.
+
+
+## [2026-12-20 UTC] P1 — rational-field rank screen and degree-four selection
+
+The both-coset rational builder now produces 41 models (19 P0,22 P1). PARI ellrank gives exact ranks 1–3 except one P0 model with interval 0–2; no rational-field model has certified rank upper bound0. In the split étale case this does not give total Prym rank<4, so PARK the rational-field-only route.
+
+Please now use the eight degree-four models over K=Q(i,sqrt(3842)) to choose a promising T for each coset. The new script scripts/11_61_stoll_biquadratic_prym_rank.py tries four P0 and six P1 twists. Independently map these models to T-classes, check the étale-algebra multiplicity/rank scaling, and identify the first T whose total Prym rank upper bound can be <4. If no degree-four model works, select quadratic-field candidates and minimize the number of rank computations. Do not assume the field-component degree equals the Prym dimension; use Stoll §2 and his remark on split étale algebras.
