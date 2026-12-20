@@ -1183,3 +1183,42 @@ If r(E_H)=1, the image has size 8 and must equal G₀. But in the branch 5 | H, 
 \]
 
 Equivalently, in the exact 32-element first Selmer group, the Kummer class of a positive global lift in this branch must lie in one of the two nontrivial cosets represented by 5 or 110, not in G₀ or the coset represented by 22. This is a conditional rank restriction, not a contradiction: the existing interval is 1≤r(E_H)≤3, and ranks 2 or 3 remain open.
+
+
+## 34. A genus-five fiber-product model in the Kummer parameter u
+
+The extra lift condition H²=a²+b² has a simple expression in the same parameter u. Put
+\[
+t=\frac ab=\frac{22u}{3721-u^2},\qquad
+m=\frac Mb=\frac{11(3721+u^2)}{3721-u^2},\qquad
+n=\frac Nb=\frac{v}{3721-u^2}.
+\]
+If h=H/b and
+\[
+w=h(3721-u^2),
+\]
+then the condition h²=t²+1 is exactly
+\[
+w^2=(3721-u^2)^2+484u^2
+=u^4-6958u^2+3721^2.
+\]
+
+Consequently the full common-lift curve is birational, on the positive chart, to the fiber product
+
+\[
+\mathcal C_{\rm K}:\quad
+\begin{cases}
+v^2=3721u^4-27633118u^2+3721^3,\\
+w^2=u^4-6958u^2+3721^2.
+\end{cases}
+\]
+
+Conversely, from a rational point (u,v,w) with 3721−u²≠0, the displayed formulas recover t,m,n,h and hence the normalized common-lift system. The two quartics are squarefree and have no common root (their polynomial gcd is 1), so this is a smooth biquadratic cover of the u-line with eight distinct branch points. Riemann–Hurwitz gives genus 5.
+
+The positivity condition is especially simple:
+\[
+a,b,H,M,N>0\quad\Longrightarrow\quad 0<u<61,\quad v>0,\quad w>0.
+\]
+Indeed u=(M−11b)/a>0, and t=22u/(3721−u²)>0 forces u<61. Thus the original positive integer problem is equivalent to finding a rational point on \(\mathcal C_{\rm K}\) in this explicit real region, followed by clearing denominators.
+
+This is an alternate genus-five model built directly from the D_H-to-E_H map. Its relation to the previously recorded Stoll/GJ model and its quotient Jacobians should be checked before importing any rank or Chabauty result from that model.
