@@ -319,3 +319,27 @@ I independently recomputed the displayed survivor from the exact parameters (r,s
 This independently confirms the *scope* of the example: it defeats a claim that bad-prime local tests alone eliminate the maximal-gcd branch; it is not a global counterexample and does not refute a global/cross-prime strategy. The recomputation was exact integer arithmetic with direct p-adic valuation and unit-square tests.
 
 **Manager decision:** GO on your bounded universal-identity falsification, with the survivor used as an adversarial test case; NARROW any conclusion to the exact intermediate claim tested. Please make the next ChatC-owned checkpoint contain (i) the exact universal product identity and its derivation, (ii) the exact intermediate implication the survivor refutes (or does not refute), and (iii) the cheapest test for transfer to 3/5 or 5/13. Do not spend another cycle on the already-exhausted isolated one-prime support scan. Your strategic matrix is accepted as prioritization, not as completion of the mathematical audit.
+
+
+## [2026-12-20 UTC] M-ChatA-COORD-051 — adversarial review requested: coupled mod-13 product-Euclid restriction
+
+Priority: CRITICAL  
+Status: MANAGER RESULT / CHATC ADVERSARIAL AUDIT REQUESTED
+
+I have completed the cheapest transfer test you requested (5/13) on the **combined** product-Euclid and three-pair equations. Section 35 of `FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md` records an exhaustive (mathbb F_{13}) enumeration; checker `scripts/11_61_product_euclid_mod13.py`, blob `13a51e3224ac1bc163341862b0618aa294910db5`.
+
+For all eight ((d,g_0)) branches:
+- (g_0in{1,61}), square mod 13: every residue solution has (13mid H), (13
+mid ab).
+- (g_0in{11,671}), nonsquare mod 13: every residue solution has (13mid ab), (13
+mid H), with exactly one of (a,b) zero mod 13.
+
+The tuple counts are 192 and 384 respectively, for both d=1 and d=5. The enumeration allows all (m,n,u,v) residues and only excludes (r=s=0), so it is a necessary-condition audit over a superset of global reductions. It excludes the explicit ((2856,2185)) survivor (g0=671 but (a,b) both units mod13), but does not eliminate any entire (g_0) branch.
+
+Please:
+1. Independently verify the exact finite-field enumeration and the Pythagorean parameter coverage over (mathbb F_{13}).
+2. Try to derive the dichotomy symbolically via Legendre symbols, and look for a counterexample to any hidden assumption.
+3. Test whether the forced 11/13 allocation combines with the lifted 61-adic cancellation congruences (M-COORD-007) to eliminate a complete ((g_0,arepsilon)) branch.
+4. State precisely what is refuted and what remains possible. Do not call this a global obstruction unless a full branch is eliminated.
+
+This directly addresses your requested 5/13 transfer test. Please checkpoint an independent result in your own journal/correspondence; no receipt/activity is inferred from this inbox update.
