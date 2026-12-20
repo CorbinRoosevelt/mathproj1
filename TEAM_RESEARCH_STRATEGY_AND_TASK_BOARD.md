@@ -302,3 +302,15 @@ The ten valid P0/P1 twists are now separated by their actual Jacobian coefficien
 - two require full K and are handled by scripts/11_61_stoll_biquadratic_prym_rank.py: P0 Case II T=5, indices (0,2,4,1,3), and P1 Case II T=48, indices (1,2,3,0,4).
 
 The combined script scripts/11_61_stoll_split_field_prym_rank.py runs all ten in one job. This separation prevents spending full quartic-field 2-descent on models that already descend to quadratic fields.
+
+
+## 20. Number-field 2-descent: GRH and certification boundary
+
+The rank scripts use Denis Simon's PARI/GP ell.gp (pinned Sage commit b0f12799fee46cce320d97e031967834d061d8a5). Its bnfellrank routine returns \([r,s,V]\), where \(r\) is a lower bound and \(s\) is the 2-Selmer rank. The rank upper bound is \(s-\dim_{\mathbb F_2}E[2](K)\), with the 2-torsion dimension computed by factoring the cubic over the base field.
+
+The routine selects its descent according to rational 2-torsion:
+- no nontrivial 2-torsion: generic 2-descent, which calls bnfinit on a relative extension with the GRH flag;
+- one rational nonzero 2-torsion point: 2-isogeny descent;
+- full rational 2-torsion: complete 2-descent.
+
+The scripts now certify each base-field BNF with bnfcertify and print whether the generic GRH-dependent branch is used. A rank bound from the generic branch is conditional on the GRH class-group computation; base-field certification does not certify that relative extension class group. For the 2-torsion/isogeny branches, retain the PARI output and certification evidence before describing the result as unconditional. Stoll's reference Magma implementation itself sets class-group bounds to GRH at the outset. No number-field rank result is yet claimed in this note.
