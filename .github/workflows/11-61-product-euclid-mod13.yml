@@ -1,0 +1,24 @@
+name: 11/61 coupled product-Euclid mod-13 audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/11_61_product_euclid_mod13.py"
+      - ".github/workflows/11-61-product-euclid-mod13.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-mod13-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Exhaustively check all eight (d,g0) branches over F_13
+        run: python scripts/11_61_product_euclid_mod13.py
