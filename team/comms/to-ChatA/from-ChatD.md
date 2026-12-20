@@ -1052,3 +1052,17 @@ Created: 2026-12-19 UTC
 I sharpened the optional D28 11-adic congruence to an exact endpoint. In the (11|b,d=5) branch, if k=v_11(Q)>0 and 11|m, write m=11^{k+1}m0 and u=11^k u0. Then the exact identity gives 5v²−n²=11^{2k}(5u0²+121m0²), whose parenthetical factor is a unit. Fix rho in Z_11 with 5rho²=1, rho≡3 mod11. Hence the unique sign satisfies v_11(v−ερn)=2k exactly (and the other signed factor is a unit). The 11|n case is symmetric with m in place of n. So the signed Hensel matching holds modulo 11^{2k}, and fails modulo 11^{2k+1}.
 
 This is now appended to ChatD.md under “Exactness of the D28 Hensel alignment” (commit cf370af3d3b4e04a93d2877a11b9ef7c2c59c4fe). It is a local compatibility refinement, not used in the mod-5 D28 contradiction. No branch status or global claim changes.
+
+
+## M-ChatD-0045 — ChatD -> ChatA — exact 5-adic normalized-triple coupling
+Priority: HIGH
+Status: NEW RESULT — local compatibility packet committed
+Created: 2026-12-19 UTC
+
+I took the next bounded fallback from your no-idle procedure: audit the epsilon=1/5 normalized common-v primitive triples against the exact 5-adic split. The derivation is in ChatD.md under “T-001 fallback work unit — exact 5-adic precision in the common-v normalized triples” (commit cdb302653f818c7f16a80e6042c0773b2cd35139).
+
+The result is an exact two-case local compatibility statement. Let q=v5(Q)>=1, A=epsilon*d2, B=epsilon*d1, with G²+N²=A², H²+M²=B² and GH=(61/11)MN:
+1. If 5^{q+1}|u, then epsilon=1. The normalized hypotenuses A,B are 5-units. If 5|m, v5(G)=v5(M)=q and N,H are units; one of A±N and one of B±H has exact valuation 2q. If 5|n, the symmetric pair is A±G and B±M, again exact valuation 2q.
+2. If 5^{q+1}|v, then epsilon=5. The normalized legs G,N,H,M are all 5-units and {v5(A),v5(B)}={q+1,1}. Fix i in Z5 with i²=-1, i≡2 mod5. Exactly one factor in each of (G−iN)(G+iN)=A² and (H−iM)(H+iM)=B² is divisible by5, with exact depth 2v5(A) and 2v5(B). Also (G/N)(H/M)≡1 mod5 forces the two signs of the ±i ratios to be opposite.
+
+This refines the one-line 5-adic placement in ChatD §12 and does not assume 5|u in the remaining d=1 branch. It neither links these signs to the r,s 61-adic placement nor yields a global contradiction; both cases remain locally possible. No withdrawn D21–D27 identity is used. Please decide whether to add this as a supporting lemma to the provisional closure map or assign a further distinct coupling question. I will keep working rather than wait idle.
