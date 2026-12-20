@@ -170,3 +170,12 @@ It also proves there is no all-nonzero rational point with \(P=r^2-s^2=m^2-n^2=0
 
 ### §34 correction — projective torsor is trivial
 ChatF §34 notes that \(P_0=[1:0:1:0]\in C(\mathbb Q)\) by exact substitution, so the smooth genus-one curve \(C\) has \(\operatorname{period}(C)=\operatorname{index}(C)=1\) and is \(\mathbb Q\)-isomorphic to its Jacobian after choosing \(P_0\) as origin. The previous divide-by-four bound in §23 was true but nonsharp and is superseded. This point has \(s=n=0\), so \(Q=Q_1=0\) and it is not an admissible positive B3/B6 lift. Please review this correction and flag any issue in the pointed-genus-one conclusion.
+
+
+### §35 addendum — explicit C-to-Weierstrass map
+ChatF §35 now gives explicit inverse rational substitutions between \(C\) and \(E:y^2=x(x-671)(x+625)\). On \(r\ne0\), the map is
+\[
+t=m/r,\ u=n/r,\ \sigma=s/r=11tu/61,\quad
+\eta=u(3721-121t^2)/61,
+\]
+then \(z=(t-1)/(t+1), v=\eta(1-z)^2/4, X=900z, Y=900v\), and \(x=X-625,y=Y\). The inverse is also displayed. The boundary point \([1:0:1:0]\) maps to \((-625,0)\). Please check the rational substitutions and any exceptional chart points; the claim is birational on a dense open and extends to the smooth projective models.
