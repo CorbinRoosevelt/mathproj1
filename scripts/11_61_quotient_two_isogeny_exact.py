@@ -65,6 +65,124 @@ def verify_family(name, curve, expected_alpha, expected_dual, points, dual_point
     return alpha, dual, image, dual_image, rank
 
 
+
+
+def squareclass(q):
+    q=F(q)
+    if q==0:
+        raise ValueError("zero is not a squareclass")
+    def factors(n):
+        n=abs(int(n));out={};p=2
+        while p*p<=n:
+            while n%p==0:
+                out[p]=out.get(p,0)+1;n//=p
+            p=3 if p==2 else p+2
+        if n>1:out[n]=out.get(n,0)+1
+        return out
+    parity={}
+    for p,e in factors(q.numerator).items():parity[p]=parity.get(p,0)+e
+    for p,e in factors(q.denominator).items():parity[p]=parity.get(p,0)+e
+    d=1
+    for p,e in parity.items():
+        if e%2:d*=p
+    return -d if q<0 else d
+
+
+def kummer_x(x, roots):
+    if x in roots:
+        i=roots.index(x)
+        out=[]
+        for j,r in enumerate(roots):
+            if i==j:
+                k,l=[z for z in range(3) if z!=i]
+                out.append(squareclass((x-roots[k])*(x-roots[l])))
+            else:
+                out.append(squareclass(x-r))
+        return tuple(out)
+    return tuple(squareclass(x-r) for r in roots)
+
+
+def multiply_triples(a,b):
+    return tuple(squareclass(x*y) for x,y in zip(a,b))
+
+
+def span_triples(generators):
+    out={(1,1,1)}
+    for g in generators:
+        out |= {multiply_triples(x,g) for x in tuple(out)}
+    return out
+
+
+def triple_rank(generators):
+    prime_basis=(2,3,5,11,17,61,113)
+    rows=[]
+    for g in generators:
+        row=[]
+        for q in g[:2]:
+            q=squareclass(q)
+            fac={}
+            n=abs(q);p=2
+            while p*p<=n:
+                while n%p==0:
+                    fac[p]=fac.get(p,0)+1;n//=p
+                p=3 if p==2 else p+2
+            if n>1:fac[n]=fac.get(n,0)+1
+            row.append(int(q<0))
+            row.extend(fac.get(p,0)%2 for p in prime_basis)
+        rows.append(row)
+    rank=0
+    for col in range(len(rows[0])):
+        pivot=next((i for i in range(rank,len(rows)) if rows[i][col]),None)
+        if pivot is None:continue
+        rows[rank],rows[pivot]=rows[pivot],rows[rank]
+        for i in range(len(rows)):
+            if i!=rank and rows[i][col]:
+                rows[i]=[x^y for x,y in zip(rows[i],rows[rank])]
+        rank+=1
+        if rank==len(rows):break
+    return rank
+
+
+def verify_full_kummer_bases():
+    # E_ab: y^2=x(x-121)(x+3721), Q-isomorphic to E0.
+    Eab_roots=(F(0),F(121),F(-3721))
+    Eab_points=(
+        (F(0),F(0)),(F(121),F(0)),
+        (F(-671),F(40260)),
+        (F(93025,9),F(-32893640,27)),
+    )
+    Eab_rhs=lambda x:x*(x-121)*(x+3721)
+    Eab_triples=[]
+    for x,y in Eab_points:
+        assert y*y==Eab_rhs(x)
+        Eab_triples.append(kummer_x(x,Eab_roots))
+    assert Eab_triples==[
+        (-1,-1,1),(1,3842,3842),(-671,-22,122),(1,34,34)
+    ]
+    assert triple_rank(Eab_triples)==4
+    assert len(span_triples(Eab_triples))==16
+
+    # E_MN: y^2=x(x-121)(x+3600).  The first two points are
+    # independent rational 4-torsion classes; the third is non-torsion.
+    EMN_roots=(F(0),F(121),F(-3600))
+    EMN_points=(
+        (F(792),F(48312)),
+        (F(-550),F(33550)),
+        (F(4205,4),F(-539545,8)),
+    )
+    EMN_rhs=lambda x:x*(x-121)*(x+3600)
+    EMN_triples=[]
+    for x,y in EMN_points:
+        assert y*y==EMN_rhs(x)
+        EMN_triples.append(kummer_x(x,EMN_roots))
+    assert EMN_triples==[
+        (22,671,122),(-22,-671,122),(5,1,5)
+    ]
+    assert triple_rank(EMN_triples)==3
+    assert len(span_triples(EMN_triples))==8
+    return Eab_triples,EMN_triples
+
+
 def main():
     # E_ab is Q-isomorphic to the E0 quotient model by
     # x_E0=3600*x_ab, y_E0=216000*y_ab.
@@ -132,6 +250,9 @@ def main():
     assert P3[1]**2 == P3[0]**3 + A*P3[0]**2 + B*P3[0]
     assert P3[0] == F(5*29**2, 2**2)
 
+    Eab_triples, EMN_triples = verify_full_kummer_bases()
+    print("Full E0 Kummer group basis:", Eab_triples, "order", len(span_triples(Eab_triples)))
+    print("Full E3 Kummer group basis:", EMN_triples, "order", len(span_triples(EMN_triples)))
     print("E_ab / E0 quotient:")
     print("  exact alpha Selmer/global image:", Eab[0])
     print("  exact dual alpha Selmer/global image:", Eab[1])
