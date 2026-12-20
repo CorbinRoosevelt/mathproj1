@@ -817,3 +817,6 @@ A deterministic independent generating set is P_0:(+,+,-), P_0:(+,-,+), and P_1:
 
 
 **CI verification:** the complete sign-orbit audit and the preceding local/model audits passed in [workflow run 50577359778](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50577359778), on commit 64554be8587662f9a48ec6ca4d050dad74bd1ad7. The passing job explicitly includes the new five-factor sign-orbit Kummer step. This certifies the exact table and F2 subgroup computation, not H0 or H0'.
+
+
+**Basepoint-normalized CI verification:** the corrected script passed the full 11/61 workflow in [run 50577556820](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50577556820), on commit 78f255bb068fea9960bf7bcdab537f786753b8b7. The job explicitly ran the five-factor sign-orbit step successfully. This validates the corrected order-8 H_{1,known} computation and its encoded exceptional limits; it does not compute H_0 or H'_0.
