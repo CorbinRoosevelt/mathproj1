@@ -534,7 +534,9 @@ gamma1C_inv=K(F(-13831200,14641),0,F(-223260,14641),0)
 # xi0: t=0, W=61.
 fC0=[kmul(coeff,gamma0C_inv) for coeff in fC]
 a0C,b0C,c0C,d0C,e0C=fC0[4],fC0[3],fC0[2],fC0[1],fC0[0]
-assert e0C==K(3721)
+assert (a0C,b0C,c0C,d0C,e0C)==(
+    K(-3721), K(0,1342,120,0), K(0,0,0,F(-2640,61)),
+    K(0,1342,-120,0), K(3721))
 A20C,A40C,A60C,Ash0C,Bsh0C=quartic_to_short(a0C,b0C,c0C,d0C,61)
 
 # xi1: u=t-1, P1 at u=0, W=22.
@@ -544,7 +546,11 @@ for deg,coeff in enumerate(fC):
         shiftC[j0]=kadd(shiftC[j0],kscale(comb(deg,j0),coeff))
 fC1=[kmul(coeff,gamma1C_inv) for coeff in shiftC]
 a1C,b1C,c1C,d1C,e1C=fC1[4],fC1[3],fC1[2],fC1[1],fC1[0]
-assert e1C==K(484)
+assert (a1C,b1C,c1C,d1C,e1C)==(
+    K(0,F(844596301,1331),0,F(13618860,1331)),
+    K(F(27691682,121),F(1690978804,1331),F(446520,121),F(27237720,1331)),
+    K(F(27750246,121),4026,F(446520,121),0),
+    K(968,2684), K(484))
 A21C,A41C,A61C,Ash1C,Bsh1C=quartic_to_short(a1C,b1C,c1C,d1C,22)
 
 IC=K(F(123130810,1921))
@@ -562,6 +568,9 @@ assert Bsh0C==kmul(kmul(lambda0C3,lambda0C3),EC0B)
 assert Ash1C==kmul(kmul(lambda1C2,lambda1C2),EC1A)
 assert Bsh1C==kmul(kmul(lambda1C3,lambda1C3),EC1B)
 
+# The scale factors below are mu=-1/lambda, lambda=3*gamma/2.
+# Thus A_short=mu^4*A_target and B_short=mu^6*B_target exactly;
+# the birational map from E_short to E_target uses lambda^2,lambda^3.
 # Endpoint-C map limits at P0*,P1*.
 hP0_C=K(0,-1)
 hP0s_C=K(F(-1,3))
