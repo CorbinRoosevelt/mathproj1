@@ -5512,3 +5512,20 @@ v_2(m_2-\eta L)=v_2(L)+2v_2(R)+3.
 For (delta_{61}=0), the normalized ratio (m_1/R=\rho/\mu) is within exact 2-adic distance (2^{-2}) of (eta), and the reciprocal ratio (m_2/L=61\mu/\rho) is within the same exact depth of (61eta). For (delta_{61}=1), the ratios are within exact depth (2v_2(R)+3) of (61eta) and (eta), respectively.
 
 The valuations in S16 follow by multiplying the exact S14 unit difference by R or L, which have the specified v2. They preserve the (R,L) opposite-parity split: (v_2(R)+v_2(L)=v_2(mn)\ge2), with exactly one positive and equal to (e=v_2(mn)). This supplies a compact two-sided matching that can be compared directly with the B4 primitive ((r,s)) parameterization; no k61≥2 assumption is used.
+
+
+## Consolidated four-way local compatibility table for ((epsilon_5,delta_{61}))
+The preceding S4–S16 calculations can be summarized as a complete local table. The two binary choices remain independent in the current proof; no combination has been excluded.
+
+| (epsilon_5) | (delta_{61}) | 5-adic consequence | 2-adic consequence for (ho/mu) | 11-adic consequence |
+|---:|---:|---|---|---|
+| 0 | 0 | (lambda,sigma) are 5-units and (lambda^2+sigma^2) has exact valuation (t_5ge2); (F,G) have valuations (t_5,t_5+2q_5) in the order determined by (5\mid R) or L | unique signed (ho-etamu) has (v_2=2) | (ho\equiv\pm61mupmod{11}) |
+| 1 | 0 | (ho,mu) are units and (v_5(ho-etamu)=1) | (v_2(ho-etamu)=2) | (ho\equiv\pm61mupmod{11}) |
+| 0 | 1 | (lambda,sigma) are units; (sigma\equiv\pm2lambdapmod{25}); (F,G) have valuations (2,2q_5+2) in the order determined by (5\mid R) or L | (v_2(ho-etamu)=2v_2(R)+3) | (ho\equiv\pmmupmod{11}) |
+| 1 | 1 | (ho,mu) are units and (v_5(ho-etamu)=2+2v_5(R)) | (v_2(ho-etamu)=2v_2(R)+3) | (ho\equiv\pmmupmod{11}) |
+
+Here (q_5=v_5(Q)\ge1); (q_{11}=v_{11}(Q)\ge0); (v_2(R)+v_2(L)=v_2(mn)\ge2), with exactly one of R,L even. The (ho,mu) 2-adic sign is the same in the paired ratios (m_1/R) and (m_2/L) as given in S16. The 5-adic and 11-adic signs in different moduli are not asserted to be the same.
+
+The 61 exponent is also the exact alignment label: (delta_{61}=1) means the 61-divisible member of (m,n) is the 11-divisible member (m_1); (delta_{61}=0) means it is the 11-unit member (m_2). This remains true when (k_{61}=1), where R,L are both 61-units and the unique 61 factor is the explicit S5 coefficient.
+
+**Residual boundary:** the only unbounded local parameter in this table is (t_5) in the ((epsilon_5,delta_{61})=(0,0)) case. No separate lemma bounds (t_5), so it must not be described as controlled or finite. All four binary combinations are still compatible with the stated local equations at the recorded precisions.
