@@ -515,3 +515,8 @@ An exact coefficient audit shows 8 of the 10 valid biquadratic twists are define
 For E/L and K=L(sqrt d),
 rank E(K)=rank E(L)+rank E^(d)(L).
 Please use this to select a P1 T with total rank upper<4 using paired quadratic-field 2-descent; then do the analogous P0 calculation. The two full-K models are the fallback. Map each model to its T-class and preserve the multiplicity in the Prym decomposition.
+
+
+## [2026-12-20 UTC] Correction — exact quadratic subfield distribution
+
+The preliminary 2/3/3 subfield count was incorrect. The exact coefficient audit gives **1 model over Q(i), 5 over Q(sqrt(3842)), 2 over Q(sqrt(-3842)), and 2 full-K models**. The error was counting an invariant in Q as a separate field rather than recognizing Q as a subfield of the other invariant's quadratic field. The split-field script assertion is corrected. Please use this corrected distribution in your independent audit and T selection.
