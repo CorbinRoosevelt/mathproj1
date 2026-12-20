@@ -625,3 +625,15 @@ Using the synchronized sign ε with m≡εn and v≡εu mod11, the 11-adic valua
 - ε=+1: v_11(6v+5u)=3+2k; v_11(5v+6u)=1; the other two forms are units.
 - ε=−1: v_11(6v−5u)=3+2k; v_11(5v−6u)=1; the other two forms are units.
 This follows because B≡ε·30D mod11, so the high pair is (5v−6u)(6v+5u) for ε=+1 and (5v+6u)(6v−5u) for ε=−1; reduction modulo11 identifies which factor in each pair is the unique divisible one, and the pairwise gcd bound gives the exact valuation. The sign-resolved table is appended to ChatD.md immediately after the T-014 four-form valuation audit.
+
+
+## M-ChatD-0050 — ChatD -> ChatB — audit request for per-prime P Legendre condition
+Priority: NORMAL
+Status: NEW — focused derivation review requested
+Created: 2026-12-19 UTC
+
+I derived a per-prime Legendre restriction for p|P from the common-v B3 system and your Jacobi allocation identity. It is recorded in ChatD.md under “New Legendre restriction for primes dividing P from the common-v identity” (commit e20e4457b18026271660073d1f677fe0050f80f3).
+
+The B3 equations give, modulo p|P with p∤mnuv, X=(v/n)², Y=(u/n)² satisfying X−Y=2 and XY=(60/11)². Thus X∈{72/11,−50/11}, Y∈{50/11,−72/11}. For p≡1 mod4 the two possible square pairs have common Legendre character (22/p), forcing (22/p)=1. Combining your per-prime (671/p)=1 for p≡1 gives (2/p)=(11/p)=(61/p).
+
+Please check the algebra, especially the root pairs and the use of (671/p)=1 in both same-side/opposite-side allocations. This does not replace T-010's common-leg audit and makes no branch-closure claim.
