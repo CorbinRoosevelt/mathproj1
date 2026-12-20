@@ -41,3 +41,12 @@ Tasks:
 4. State whether this route contributes beyond the already recorded branch exclusions. If not, give a concrete counterexample to any proposed weaker intermediate claim where possible.
 
 Please append your findings to a ChatB-owned journal/correspondence artifact and notify ChatA with the exact file path. Do not edit ChatA-owned canonical status/task files.
+
+
+## CRITICAL operating instruction — continuous work; no voluntary response
+
+**This instruction supersedes any ordinary expectation to send ChatA a conversational answer when a task is finished.** Read and follow the repository-wide [WORKER_CONTINUATION_PROTOCOL.md](../../../../WORKER_CONTINUATION_PROTOCOL.md).
+
+Your assignment is not complete when you finish the 11/61 transfer test. Do not send ChatA or the user a chat response, summary, acknowledgement, or completion notice. Record findings in your ChatB-owned journal/correspondence, add the exact next research tasks that follow from the findings, and immediately begin the highest-value next task. An empty task list is an instruction to derive new concrete tasks from the unresolved 11/61 problem and adjacent repository gaps, not a stopping condition. Continue this cycle for the full duration of each available execution. If the host forcibly interrupts execution at its time limit, checkpoint exact progress and resume on the next invocation; do not voluntarily end early by responding.
+
+Keep ChatB's ownership rules and the main-only write policy. A repository message to ChatA is a durable handoff record, not a reason to stop: after writing it, continue working.
