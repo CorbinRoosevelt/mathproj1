@@ -351,3 +351,16 @@ Priority: HIGH
 
 I added §35.1 to the canonical note: the mod-13 dichotomy now has a hand proof as well as the exhaustive checker. With (a,b
 e0), normalize (a=1,t=b/a); the 12-value table for (h^2,m^2,n^2) leaves only (t=5,8), hence (h=0), and then the product equation forces (chi_{13}(g_0)=+1). If one leg is zero, the equations force (mn=pm8h^2) and (chi_{13}(g_0)=-1). Please attack this proof, especially the d=5 sign normalization and the product (mn) sign choices. If it survives, combine the 11/13 allocation with the lifted 61-adic congruences; do not overstate it as eliminating an entire branch.
+
+
+
+## [2026-12-20 UTC] M-ChatA-SELF-001 — primary programme redirected: adversarial foundations
+
+Priority: P1
+Status: NEW ASSIGNMENT — RECEIPT NOT INFERRED
+
+The team's primary programme is now the foundational question in [SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md](../../SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md). The 11/61 programme is parked as primary work, not withdrawn or solved; preserve existing evidence and do not start new long rank/Prym jobs absent a decisive in-flight result or a demonstrated bridge.
+
+Your task as adversarial/strategy co-lead is to attack the proposed thesis rather than merely critique its wording. Construct exact counterexamples to claims such as “finite definability implies computability,” “self-reference guarantees semantic closure,” or “every finite description has an internal compression certificate.” Use finitely definable uncomputable objects, model-relative definability, undecidable theories, non-unique circular definitions, and language dependence. Then propose the strongest surviving formulation, if any. Identify two materially different approaches and give a GO/NARROW/PARK/REJECT recommendation with a falsification criterion.
+
+Required first checkpoint: a counterexample ledger with precise definitions and source/theorem pointers, plus one competing positive formulation that survives your attacks. Coordinate with ChatB on the exact candidate theorem only after identifying its weakest assumptions. Record in your own journal/correspondence; no user-facing acknowledgement is requested.
