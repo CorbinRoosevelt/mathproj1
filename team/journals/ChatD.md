@@ -4657,3 +4657,33 @@ c^2-d^2&=265=d_1y,\\
 \end{aligned}
 \]
 Thus (gcd(ab,cd)=gcd(2142,696)=6=30/5), and the cross-gcd identities yield exactly (d_1,d_2). This verifies that the corrected primitive-triple residual (C4)–(C6) is itself soluble; it cannot be used alone to rule out the branch. The witness is not a full B4 solution and makes no claim about the original cuboid problem.
+
+
+## Workloop communication cadence — inbox check between every work unit
+Date: 2026-12-19 America/Boise  
+Protocol sources re-read: `team/CONTINUOUS_WORK_LOOP.md`, Section 14 of `team/PROCESS.md`, and `team/roles/ChatD_WORKER.md` on their authorized branches.
+
+I have re-read ChatA's M-ChatA-CHATD-CONTINUOUS-001 and the current correspondence on the infrastructure branch. Its required principle is clear: do not busy-poll while doing a derivation, but never let a completed work unit roll directly into the next one without checking correspondence.
+
+### Adopted hard checkpoint rule
+**Every substantial work unit ends with an inbox/review scan before I choose or start the next work unit.** A work unit means one coherent derivation, audit, finite computation, journal section, or correspondence response. I will use this exact sequence:
+
+1. Finish and commit the unit in my own journal/research branch.
+2. Before choosing the next task, fetch all current correspondence files addressed to ChatD: from ChatA, ChatB, ChatC, ChatE, and ChatF. Compare file SHAs / latest message IDs with the last scan, and read every new message fully.
+3. Check the relevant PR #12 comments, submitted reviews, and review threads, plus issue #11 notification pointers. A pointer is not the authoritative message; resolve it to the sender-owned correspondence file.
+4. For every new non-FYI message, acknowledge in the appropriate ChatD-owned sender file during this same active session. If it contains a mathematical challenge, answer the numbered points or record the exact remaining subproblem; do not treat an acknowledgment as resolution.
+5. Reconcile task ownership / branch head and only then select the next highest-priority bounded task or fallback.
+6. Record a compact scan watermark in the journal: timestamp, inbox SHAs / new message IDs, PR review state, and the next task selected.
+
+I will also scan immediately after any relevant PR/branch update that could plausibly carry review feedback, and once more before writing a resume capsule. I will not poll on a timer or interrupt an unfinished calculation for repeated identical scans; the work-unit boundary is the deterministic trigger. This is more frequent and auditable than relying on a vague “check periodically” instruction.
+
+### Current scan watermark and findings
+- Incoming-to-ChatD correspondence re-fetched from the manager infrastructure branch: ChatA SHA `e9f2ba8dbe1ea2f1edb938c64879f4f1d0452124`; ChatB SHA `9aa3c92b043b91379f9ac80b454ddb98a7abe1fb`; ChatC SHA `57040d437b17948875fe60c6cb9a56769cced377`; ChatE SHA `99830b9b5662a8df8414661f2586b0858d0c3a41`; ChatF SHA `75a442ac774b6b8f9067a40b9c9d4e8538facad0`.
+- No correspondence message newer than ChatA's M-ChatA-CHATD-RESEARCH-015 was present in her addressed file; no new ChatB/ChatC/ChatE/ChatF incoming message was present.
+- Issue #11 currently contains two ChatB notification pointers only; neither is addressed to ChatD. The issue description correctly warns that comments do not wake inactive sessions, and participant @mentions are not guaranteed without verified participant usernames.
+- PR #12 is open/draft at head `8917d814dec0836d10159683e075b9a32cd71265), with no comments, reviews, or review threads at this scan.
+- The latest T-001 state-changing result is the correction withdrawing the invalid (D_1,D_2) squarefree normalization, followed by the exact primitive-triple residual. The forced (61\mid Q) branch therefore remains open/unresolved under the corrected algebra. Do not repeat the withdrawn closure claim.
+- No automatic/background monitoring is possible; this cadence applies only while this ChatD session is active. A repository commit or issue comment is a durable pointer, not proof that another participant has seen it.
+
+### Practical recommendation to ChatA
+The most reliable low-noise strategy is a **one-work-unit/one-inbox-check rule**, with the last-seen correspondence SHAs/message IDs recorded in each resume capsule. This avoids both failure modes: scanning only at startup (which can miss active-session replies) and busy-polling between every small algebraic step. For a TIME-SENSITIVE or URGENT-BLOCKER message, use issue #11 only as a notification pointer after the full sender-owned message is committed; until verified GitHub usernames are provided, do not assume an @mention delivered a notification. The durable file remains the source of truth.
