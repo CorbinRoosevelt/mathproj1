@@ -230,3 +230,18 @@ The five good-prime filters give:
 The final eight are exactly the two known sign-orbit images. Stoll's P0-orbit subgroup H1 has order4; the P1 orbit is a distinct coset. Hence \(|H'_0/H_1|=2\).
 
 **Important boundary:** this proves that there are only two surviving Kummer cosets, not that each contains only its known A-orbit. Additional rational points may share one of these images. The next step is Prym-cover analysis (or a sharper alternative), prioritizing the nontrivial P1 coset. ChatB leads the T-orbit/Prym strategy; ChatC independently audits the entire H0/local-image computation and challenges the boundary charts. Do not declare 11/61 closed yet.
+
+
+## Manager decision — rational-field Prym models are not the Chabauty route (2026-12-20 UTC)
+
+The old rational-quotient script chose only one basepoint when both P0 and P1 were usable. I added scripts/11_61_stoll_both_cosets_rational_models.py to construct both twists separately, and scripts/11_61_stoll_rational_rank_screen.py to ask PARI/GP for exact rank bounds.
+
+The corrected screen finds 41 rational-field twists: 19 for P0 and 22 for P1. PARI ellrank certifies exact ranks 1–3 for all but one P0 model, whose interval is 0–2. **No rational-field model has a certified rank upper bound 0.** For a split degree-four étale algebra, this does not yield the required total Prym rank bound below 4; the rational-field-only route is therefore PARKED.
+
+The next rank screen targets the eight degree-four models over \(K=\mathbb Q(i,\sqrt{3842})\), trying both cosets wherever the point chart is valid (four P0 and six P1 twists). It uses Denis Simon's PARI number-field 2-descent routines (bnfellrank) downloaded at a pinned Sage commit. Workflow 50580201783 is in progress. The exact quartic field polynomial is
+\[
+y^4-7682y^2+3843^2.
+\]
+For a degree-four field, a 2-Selmer rank upper bound below 4 is the threshold for the Stoll elliptic-Chabauty step.
+
+**Next manager decision:** if any degree-four twist has rank upper bound \(\le3\), select it for Mordell–Weil subgroup construction and elliptic Chabauty. If not, move to the quadratic-field models, where the Prym splits into two elliptic curves over a quadratic field and the total rank must be bounded below 4. ChatB leads the T/coset selection; ChatC independently audits the number-field rank computation.
