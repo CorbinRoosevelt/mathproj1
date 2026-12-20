@@ -3847,3 +3847,33 @@ D^-&\varepsilon_M\varepsilon_H&
 These are the \(w_F^2\) values in the affine retained-coordinate chart \(b=1\) for A/C and \(H=\varepsilon_H\) for B/D. Passing from \(H=-1\) to the split chart \(H=1\) rescales the homogeneous \(w_F\) coordinate by \(-1\), so the displayed squares are unchanged. Every row is obtained by dividing the local \(a h_o\) coefficient by the actual basepoint normalizer \(h_o(P_o)w_D(P_o)\); in particular the split \(\xi_1\) denominators use \(w_D(P_1^*)=2\), not 1.
 
 **Audit result:** the tangent-cover local expansions and the ordering-specific \(D\to F\) multiplier limits are compatible in all four endpoint orderings. This provides a direct local check that each quotient map extends across the \(\ell_{21}=0\) divisor with the stated basepoint normalization. It does not change the nonsquare conclusion for rational points on \(D\), does not classify quotient \(F(K)\)-points, and does not add a rank result. The derivation is exact algebraic expansion in the local parameter; I have not represented this as a clean-checkout script run.
+
+
+**Independent equation-level confirmation of the quotient limits.** The \(w_F^2\) table above can be checked without the local map: substitute \(a=0,b=1,M=11\varepsilon_M,N=-61\varepsilon_M,H=\varepsilon_H\) into each ordering's retained genus-one equation. The exact right-hand sides are:
+\[
+\begin{array}{c|c|c}
+\text{ordering/component}&\xi_0:\ \mathrm{RHS}/\gamma_0&
+\xi_1:\ \mathrm{RHS}/\gamma_1\\\hline
+A&
+-\varepsilon_M&
+\displaystyle\varepsilon_M\frac{671}{60r-121i}\\[6pt]
+B^+&
+-\varepsilon_M\varepsilon_H&
+\displaystyle\varepsilon_M\varepsilon_H\frac{671}{2(60\rho-121)}\\[6pt]
+B^-&
+-\varepsilon_M\varepsilon_H&
+\displaystyle-\varepsilon_M\varepsilon_H\frac{671}{2(60\rho+121)}\\[6pt]
+C&
+\varepsilon_M&
+\displaystyle\varepsilon_M\frac{671i}{60r-3721}\\[6pt]
+D^+&
+\varepsilon_M\varepsilon_H&
+\displaystyle\varepsilon_M\varepsilon_H\frac{671}{2(60r+3721)}\\[6pt]
+D^-&
+\varepsilon_M\varepsilon_H&
+\displaystyle-\varepsilon_M\varepsilon_H\frac{671}{2(60r-3721)}.
+\end{array}
+\]
+This is exactly the multiplier-limit table, proving that the four maps land at the correct points of their stated quartic models, with the selected \(P_0/P_1\) or \(P_0/P_1^*\) normalization.
+
+One small precision correction to older local-boundary prose: since \(\ell_{34}=4-5\varepsilon_H+3a+O(a^2)\), the product \(\ell_{21}\ell_{34}\) generally has a cubic term. The safe expansion is \(w_D^2=c a^2+O(a^3)\), not \(O(a^4)\), unless the cubic coefficient is separately shown to vanish. The leading coefficients \(c\), their squareclasses, and all boundary conclusions are unchanged.
