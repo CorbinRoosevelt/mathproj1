@@ -85,6 +85,9 @@ def main() -> None:
     assert gcd(a, b) == 1
     assert (a * b) % 399 == 0
     assert gcd(671, a * b) == 671
+    assert h % 5 != 0
+    product_gcd = gcd(671 * h * h, 3600 * a * b)
+    assert product_gcd == 671
 
     h2 = a * a + b * b
     m2 = 3721 * a * a + 121 * b * b
@@ -93,6 +96,7 @@ def main() -> None:
     print(f"(r,s)=({R},{S})")
     print(f"(a,b,H)=({a},{b},{h})")
     print(f"gcd(a,b)={gcd(a,b)}, 399 | ab: yes, gcd(671,ab)={gcd(671,a*b)}")
+    print(f"5-adic branch: 5 does not divide H; exact product gcd={product_gcd}.")
     print("Local square tests:")
     for p in BAD_PRIMES:
         vals = (h2, m2, n2)
