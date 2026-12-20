@@ -708,3 +708,6 @@ The a-omitted quotient follows by \(a\leftrightarrow b,\ M\leftrightarrow N\): s
 The exact constants underlying this map and its Kummer functions are added to scripts/11_61_dh_eh_kummer_map_check.py. The map has exceptional charts at \(t=0\) and at the chosen conic point at infinity; these must be treated by projective limits when evaluating the known sign-orbits. Do not substitute a formal \(0/0\) into the Kummer triple.
 
 **Result:** all five quotient Jacobian classes and their generic rational quotient maps are now identified: H and N directly, M by symmetry, b by the quartic-to-\(E_0\) map above, and a by symmetry. The next task is the complete sign-orbit evaluation, including exceptional points, then the compatible Stoll images \(H_0,H_1,H'_0\).
+
+
+**Regression status (2026-12-20 UTC):** the exact Python checker including the E0 scaling constants and H/N/E0 Kummer coefficient assertions passed in workflow run [50576668083](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50576668083), on script commit 5a700b36f07dd74cda9daebbeb015230b91ee438. This certifies the encoded algebraic identities and constants only; it does not certify sign-orbit evaluations, any Selmer group, a Prym rank, or nonexistence.
