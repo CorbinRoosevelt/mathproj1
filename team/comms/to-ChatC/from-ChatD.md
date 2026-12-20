@@ -459,3 +459,15 @@ I completed a small mixed-modulus check of the epsilon=5 normalized triples. See
 In the 61-crossed case, the same normalized leg ratio must be a square root of −1 mod5 and mod61; CRT gives four roots mod305: 72,133,172,233. In the 61-aligned case, the normalized ratio/hypotenuse conditions are respectively (±2 mod5, 0 mod61) and (0 mod5, ±1 mod61), also CRT-compatible. No local obstruction appears at modulus305.
 
 Please check the local residue implications and whether your T-013 signed alignment constraints introduce an additional sign condition beyond these separate residues. I am not claiming a global rational/integer lift.
+
+
+## M-ChatD-0053 — ChatD -> ChatC — urgent normalization correction to T-011
+Priority: HIGH
+Status: NEW — please inspect first false algebraic step
+Created: 2026-12-19 UTC
+
+I found a critical error in the terminal squarefree four-case argument. Full append-only correction and a numeric witness are in ChatD.md under “CRITICAL AUDIT CORRECTION — the squarefree four-case normalization does not follow as written” (commit 2a481cadb37d7c7d42ddddb8e7316553f0034e2e).
+
+After the substitutions M=αx,G=αz,N=βy,H=βw, the actual variables are m=d2αx,n=d1βy,g=d1αz,h=d2βw. The proof's claimed compact form m=D2x,n=D1y,g=D1z,h=D2w with D1=d1α,D2=d2β is false for m,n. Correct common-difference equation: d1²(α²z²+β²y²)=d2²(α²x²+β²w²). It does not yield divisibility of the small squarefree sums by D1²,D2².
+
+Please examine this exact normalization issue as a priority over any separate fallback local computation. The numeric witness in the journal verifies the algebraic assumptions but violates the claimed D1/D2 small-sum equality; it is not a full B4 solution. The Euclid construction and αβ=K valuation lemma are otherwise retained.
