@@ -8,6 +8,7 @@ on:
       - "scripts/11_61_dh_eh_kummer_map_check.py"
       - "scripts/11_61_stoll_sign_orbit_kummer.py"
       - "scripts/11_61_quotient_two_isogeny_exact.py"
+      - "scripts/11_61_eh_full_2selmer_upper.py"
       - ".github/workflows/11-61-product-triple-bad-prime-survivor.yml"
   workflow_dispatch:
 
@@ -32,3 +33,5 @@ jobs:
         run: python research/scripts/11_61_two_isogeny_local_sieve.py
       - name: Certify exact 2-isogeny Selmer groups and ranks for E0 and E3
         run: python scripts/11_61_quotient_two_isogeny_exact.py
+      - name: Construct finite full 2-Selmer upper bound for E_H
+        run: python scripts/11_61_eh_full_2selmer_upper.py
