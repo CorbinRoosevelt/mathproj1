@@ -23,7 +23,7 @@ The ratio \(11/61\) is an exceptional square-gap case because \(61^2-11^2=60^2\)
 a^2+b^2=H^2,\quad M^2=3721a^2+121b^2,\quad
 N^2=121a^2+3721b^2,\quad \gcd(a,b)=1.
 \]
-A direct residue calculation proves the necessary condition \(399\mid ab\); §26 of the detailed note proves that \(3,7,19\) are exactly the odd primes forced by separate one-prime local solubility (Weil bound plus exact finite base cases). §§27–28 derive \(\gcd(M,N)\in\{1,5\}\) and a Gaussian square-twist reformulation; §29 corrects the total product gcd to \(g=\gcd(M,N)^2\gcd(671,ab)\). §30 adds the finite allocation \(5\cdot13\cdot17\cdot29\cdot37\cdot53\mid H ab\). These are rigorous necessary reductions, **not** an impossibility proof.
+A direct residue calculation proves the necessary condition \(399\mid ab\); §26 of the detailed note proves that \(3,7,19\) are exactly the odd primes forced by separate one-prime local solubility (Weil bound plus exact finite base cases). §§27–28 derive \(\gcd(M,N)\in\{1,5\}\) and a Gaussian square-twist reformulation; §29 corrects the total product gcd to \(g=\gcd(M,N)^2\gcd(671,ab)\). §30 adds the finite allocation \(5\cdot13\cdot17\cdot29\cdot37\cdot53\mid H ab\). §31 gives an explicit Kummer map from the \(D_H\) quotient to \(E_H\). These are rigorous necessary reductions, **not** an impossibility proof.
 
 - [Detailed derivation and audit boundary](FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md)
 - [Fixed-ratio ledger](FIXED_RATIO_LEDGER.md)
