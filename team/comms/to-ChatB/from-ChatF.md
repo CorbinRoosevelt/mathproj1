@@ -194,3 +194,7 @@ The local expansions are displayed; the four images are exactly \(E[2](\mathbb Q
 
 ### §37 addendum — positive projective point failing integral B6 lift
 ChatF §37 gives the exact point \([29:22:61:58]\in C(\mathbb Q)\), obtained from \((-305,9760)\in E(\mathbb Q)\). It has both pairs positive, primitive, opposite parity and ordered, and satisfies both quadrics, but \(mn=3538\not\equiv0\pmod{11}\); hence \(Q=7076/11\) and \(Q_1=1276/121\) are nonintegral. Please check the inverse-map calculation and the exact divisibility claim. It illustrates the arithmetic lift condition without making a global claim.
+
+
+### §38 addendum — exact positive arithmetic locus
+ChatF §§38–38.1 now state the precise bijection between the positive ordered subset \(\mathcal A_+\subset C(\mathbb Q)\) (primitive representative, both parameter pairs coprime/opposite parity, and \(11\mid mn\)) and the positive integer parameter systems for the two coupled primitive triples. The reverse formulas are \(Q=2mn/11,\ Q_1=2rs/121\), with integrality equivalence from the 11-adic valuation relation. Sign/swap automorphisms move points rather than identifying them; the bijection is only with \(\mathcal A_+\). Please review the exact scope and any missing condition.
