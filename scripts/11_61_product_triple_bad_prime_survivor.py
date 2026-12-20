@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Exact bad-prime local-survivor audit for the 11/61 product-triple system.
+
+This is deliberately a countertest, not a search for a global solution.
+It verifies one primitive Pythagorean triple satisfying 399 | a*b and
+gcd(671, a*b) = 671.  The three square right sides are locally soluble
+at every prime in {2, 3, 5, 7, 11, 19, 61}, including the 61-adic
+product-hypotenuse cancellation branch.  The same candidate is then
+shown to fail at good primes 13 (M^2) and 881 (N^2).
+Only the Python standard library is required.
+"""
+
+from math import gcd, isqrt
+
+
+R = 2856
+S = 2185
+BAD_PRIMES = (2, 3, 5, 7, 11, 19, 61)
+
+
+def valuation_unit(n: int, p: int) -> tuple[int, int]:
+    """Return v_p(n) and the p-adic unit after removing that power."""
+    if n <= 0:
+        raise ValueError("valuation_unit expects a positive integer")
+    v = 0
+    while n % p == 0:
+        n //= p
+        v += 1
+    return v, n
+
+
+def is_local_square(n: int, p: int) -> bool:
+    """Exact criterion for a positive rational integer to be a Q_p square."""
+    v, unit = valuation_unit(n, p)
+    if v % 2:
+        return False
+    if p == 2:
+        return unit % 8 == 1
+    return pow(unit % p, (p - 1) // 2, p) == 1
+
+
+def main() -> None:
+    a = 2 * R * S
+    b = R * R - S * S
+    h = R * R + S * S
+    assert gcd(R, S) == 1 and (R - S) % 2 == 1
+    assert h * h == a * a + b * b
+    assert gcd(a, b) == 1
+    assert (a * b) % 399 == 0
+    assert gcd(671, a * b) == 671
+
+    h2 = a * a + b * b
+    m2 = 3721 * a * a + 121 * b * b
+    n2 = 121 * a * a + 3721 * b * b
+
+    print(f"(r,s)=({R},{S})")
+    print(f"(a,b,H)=({a},{b},{h})")
+    print(f"gcd(a,b)={gcd(a,b)}, 399 | ab: yes, gcd(671,ab)={gcd(671,a*b)}")
+    print("Local square tests:")
+    for p in BAD_PRIMES:
+        vals = (h2, m2, n2)
+        checks = tuple(is_local_square(value, p) for value in vals)
+        assert all(checks)
+        print(f"  p={p}: valuations/units="
+              f"{tuple(valuation_unit(value, p) for value in vals)}; PASS")
+
+    # The q=11 and q=61 factors both occur to exponent exactly one in ab.
+    assert valuation_unit(a * b, 11)[0] == 1
+    assert valuation_unit(a * b, 61)[0] == 1
+
+    # At 11, N^2 has valuation 2 and square unit part 5 mod 11.
+    vn, un = valuation_unit(n2, 11)
+    assert vn == 2 and un % 11 == 5
+    assert is_local_square(n2, 11)
+
+    # At 61, b=61*beta and M^2=61^2*(a^2+121*beta^2).
+    beta = b // 61
+    local_factor = a * a + 121 * beta * beta
+    vf, uf = valuation_unit(local_factor, 61)
+    vm, um = valuation_unit(m2, 61)
+    assert vf == 2 and uf % 61 == 46
+    assert vm == 4 and um % 61 == 46
+    assert is_local_square(m2, 61)
+
+    # The candidate is not a global solution: two good-prime obstructions.
+    v13, _ = valuation_unit(m2, 13)
+    v881, _ = valuation_unit(n2, 881)
+    assert v13 == 1 and v881 == 1
+    assert not is_local_square(m2, 13)
+    assert not is_local_square(n2, 881)
+
+    print("61-adic cancellation: v_61(a*b)=1, v_61(M^2)=4, "
+          "M^2/61^4 mod 61=46 (a square).")
+    print("11-adic branch: v_11(a*b)=1, v_11(N^2)=2, "
+          "N^2/11^2 mod 11=5 (a square).")
+    print("Good-prime obstructions: v_13(M^2)=1 and v_881(N^2)=1.")
+    print("Conclusion: all listed bad-prime tests pass, but this is not "
+          "a global solution of the simultaneous-square system.")
+
+
+if __name__ == "__main__":
+    main()
