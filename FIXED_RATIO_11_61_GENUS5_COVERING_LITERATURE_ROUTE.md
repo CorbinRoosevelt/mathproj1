@@ -473,3 +473,75 @@ The authoritative run-by-run handoff and user expectations are recorded in resea
 **Immediate mathematical task:** derive and verify the five quotient maps C -> F_j -> E_j and their Kummer squareclass functions; evaluate them on both known eight-point sign-orbits; compute the three distinct quotient elliptic curves' exact 2-Selmer data; assemble the compatible global H_0, then local H'_0 and H_1. Only surviving classes in H'_0/H_1 justify Prym rank computations. The 12 rational Prym Jacobians are not the next task.
 
 **Status boundary:** the 90-model enumeration, five-field discriminant screen, and 22 rational quartics/12 rational Jacobians are completed exact precomputations. No quotient-map Kummer image, complete quotient Selmer group, H_0/H_1/H'_0, Prym rank bound, Chabauty result, or 11/61 impossibility proof has yet been established. Exploratory rank/torsion and finite local sieves are not certificates. No Magma.
+
+
+## 13. Explicit birational crosswalk with the §34 Kummer-parameter model
+
+The genus-five curve C_K in §34 of FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md is not a different curve requiring an unknown isogeny. It and the fiber product (FP) in Section 1 are both birational over Q to the same original diagonal curve
+[
+H^2=a^2+b^2,quad M^2=3721a^2+121b^2,quad N^2=121a^2+3721b^2.
+]
+
+To make the coordinate change explicit, write A=3721, d=A-u^2. In §34 the coordinates are
+[
+t_K=a/b=22u/d,quad h_K=H/b=w/d,quad
+m_K=M/b=11(A+u^2)/d,quad n_K=N/b=v/d.
+]
+In the literature model the coordinates are t=b/a, h=H/a, m=M/a, n=N/a, with z=h+t, Y_1=2zm, Y_2=2zn. The exact forward map is
+[
+oxed{
+z=rac{w+A-u^2}{22u},quad
+Y_1=rac{(w+A-u^2)(A+u^2)}{22u^2},quad
+Y_2=rac{v(w+A-u^2)}{242u^2}.
+}
+	ag{13.1}
+]
+The inverse map on the dense chart z≠0 is
+[
+oxed{
+u=rac{Y_1-11(z^2-1)}{2z},quad
+v=rac{11uY_2}{z},quad
+w=rac{11u(z^2+1)}{z}.
+}
+	ag{13.2}
+]
+
+Here is a direct derivation, including the identities needed to check both directions. Put d=A-u^2. The second §34 quartic says
+[
+w^2-d^2=484u^2.
+]
+Thus, for z=(w+d)/(22u), its reciprocal is z^{-1}=(w-d)/(22u), and
+[
+t=rac{z-z^{-1}}2=rac{d}{22u},qquad
+h=rac{z+z^{-1}}2=rac{w}{22u}.
+]
+The first §34 quartic is equivalently
+[
+v^2=A d^2+484cdot121,u^2.
+]
+Consequently m=(A+u^2)/(2u) and n=v/(22u) satisfy
+[
+m^2=A+121t^2,qquad n^2=121+A t^2.
+]
+Setting Y_1=2zm and Y_2=2zn gives (13.1). The identities
+[
+4z^2(A+121t^2)=(z^2+121)(121z^2+1),
+]
+[
+4z^2(121+A t^2)
+=(61z^2+120z+61)(61z^2-120z+61)
+]
+are exactly the two equations (FP).
+
+Conversely, from (FP), define t=(z-z^{-1})/2, h=(z+z^{-1})/2, m=Y_1/(2z), n=Y_2/(2z), and u=m-11t. The two equations (FP) give m^2=A+121t^2, n^2=121+A t^2. Hence
+[
+u(m+11t)=A,quad t=rac{A-u^2}{22u},quad
+v=22un,quad w=22uh.
+]
+These are precisely the inverse §34 coordinates and recover its two quartics. Thus (13.1) and (13.2) are inverse on dense open charts. The smooth projective genus-five models are Q-isomorphic, and so are their Jacobians; no finite-index ambiguity or isogeny-kernel calculation is needed for transferring results between these two models.
+
+**Positive-region correspondence.** If 0<u<61, v,w>0, then d>0, w>d, and (13.1) gives z>1, Y_1,Y_2>0. Conversely, if z>1, Y_1,Y_2>0, then m,t>0, u=m-11t>0 because m^2-121t^2=A>0, and t=(A-u^2)/(22u)>0 forces u<61; (13.2) gives v,w>0. Therefore the positive real regions used in the two notes correspond exactly.
+
+The exact coefficient identities for both §34 quotient maps, the E_L-to-E_MN change, and the branch loci are checked by scripts/11_61_dh_eh_kummer_map_check.py. The crosswalk itself is the displayed function-field derivation above; the checker is an independent arithmetic regression audit, not a rational-point computation.
+
+**Strategic consequence:** the earlier instruction to discover a Stoll/GJ crosswalk is superseded. The next task is to execute the Stoll dependency order already set out in Section 11: construct the five quotient maps and Kummer functions, evaluate the known sign-orbit points, assemble the compatible H_0, determine H_1 and H'_0, and rank only Prym twists that survive. The §34 E_H and E_MN factors are useful quotient checks, but they do not replace the five-quotient Stoll Selmer computation.
