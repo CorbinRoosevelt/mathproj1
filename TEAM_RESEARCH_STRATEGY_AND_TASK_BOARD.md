@@ -21,7 +21,7 @@ The current highest-value common target is the unresolved 11/61 case. Split it i
 
 The goal is not to force a proof. A rigorous negative result about a proposed route, a corrected computation, or a sharply delimited obstruction is useful progress.
 
-**New coordinator result (2026-12-20):** §26 proves that 3, 7, and 19 are exactly the odd primes forced by isolated one-prime local solubility. The independent local-residue route is therefore exhausted: any further obstruction must use cross-prime/global coupling. The maximal product-gcd branch g=671 also survives every bad-prime screen at 2,3,5,7,11,19,61, although the explicit candidate is obstructed at good primes 13 and 881. Both findings are local/finite evidence only; the global 11/61 problem remains open.
+**New coordinator results (2026-12-20):** §26 proves that 3, 7, and 19 are exactly the odd primes forced by isolated one-prime local solubility. Section 30 adds the allocation condition 5·13·17·29·37·53 | H·ab, with p=17's T=1 branch ruled out by incompatible Hensel digits. The independent local-residue route is therefore exhausted; further progress must use cross-prime/global coupling. The explicit maximal-gcd survivor has g=671 (its H is a 5-adic unit) and survives the listed bad-prime screens, but is obstructed at good primes 13 and 881. The total product gcd is g=gcd(671,ab)·25^[5|H]. These are local/finite necessary results only; the global 11/61 problem remains open.
 
 ## Active assignments
 
