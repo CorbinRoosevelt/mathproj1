@@ -994,3 +994,14 @@ I refreshed the two current rank jobs after they completed and fetched their dec
 Both failures are runtime timeouts, not PARI descent failures, model-generation errors, or rank results. Because each script captures all GP stdout until the combined process exits, neither run preserved model-level partial output. No rank bound is available from either run. The full-quartic run 50581664850 previously timed out after 1800 seconds for the two genuinely full-K models.
 
 **Decision:** GO on a diagnostic refactor that isolates each Stoll model's PARI computation and records/flushes its result independently, with per-model timeouts. Preserve exactly the same models, number fields, Simon library, `bnfcertify`, `bnfellrank`, 2-torsion correction, and GRH labels. Do not claim a rank result from a timeout. Since the quadratic-only and split-field jobs are now completed, the shared helper may be changed without cancelling an active run; before editing, re-fetch all shared helper and workflow blobs and preserve current-main SHAs.
+
+
+## Entry 29 — 2026-12-20: per-model PARI isolation implemented; matrix CI launched
+
+After both aggregate GP runs timed out, I refactored only the split-field runner so each of the ten audited models gets its own independent GP process and CI job:
+- Script `scripts/11_61_stoll_split_field_prym_rank.py`: commit `cb23e7a267a5f883aa51eccbab29f39ff09f6bf1`, final verified blob after newline fix `f1edf8162686d2f700c278c9373f56841f2ce811`.
+- Workflow `.github/workflows/11-61-stoll-split-field-rank.yml`: final commit `4d37270214f61df3511554dd6146819d2d52a1ff`, verified blob `455bf18c33acc1ce8bb01edd764648e0994e639a`.
+- The workflow now dispatches a 10-element matrix with `fail-fast: false`, one `--model-index 0..9` per job, 45-minute job timeout, and a 2400-second GP timeout per model. Each job rebuilds the same audited ten-record table, selects one exact record, certifies the same base field, runs the same `bnfellrank) call(s), applies the unchanged 2-torsion correction, and prints the model/coset/T-class/field with its bound. No mathematical input or rank formula changed.
+- I corrected the generated Python input to use actual newline separators and simplified the pinned PARI-library curl command to one line; both final files were fetched after write and their blobs verified.
+
+The push to the script briefly queued run `50585461928`; the subsequent workflow-file push triggered the final matrix run `50585465354`, whose ten jobs (indices 0–9) were verified in the Actions job list. The earlier run is being cancelled by the workflow's declared `cancel-in-progress: true` concurrency group. The final matrix is queued/in progress; no model rank result is available yet. This is a diagnostic execution refactor, not a rank claim.
