@@ -5623,3 +5623,51 @@ The original product relation (mn=61RL) is immediate from S18:
 m_1m_2=61\lambda_0\mu\rho\sigma_0=61RL.
 ]
 Thus S18–S19 are a much smaller exact Diophantine core: four pairwise coprime positive integers ((\lambda_0,\mu,\rho,\sigma_0)), with prescribed 2/5/11/61 valuations, satisfying one quartic-looking square relation and the two common-leg factorizations (R=\lambda_0\mu,L=\rho\sigma_0). No contradiction has yet been extracted.
+
+
+### Prime-by-prime alternatives for every (p\mid R) or (p\mid L) from S19
+The halved squareclass equation
+\[
+\rho^2(61^{2\delta}\lambda_0^2+\sigma_0^2)
+=\mu^2(121\lambda_0^2+61^{2(1-\delta)}\sigma_0^2)
+\tag{S19}
+\]
+determines the complete local alternatives for any odd prime (p\notin\{3,5,11,61\}) dividing R or L. The four base parameters (lambda_0,mu,ho,sigma_0) are pairwise coprime.
+
+**If (p\mid R):**
+- If (p\mid\lambda_0), then (mu) is a unit and reduction of S19 gives
+  [
+  \boxed{\rho\equiv\pm61^{1-\delta}\mu\pmod p.}
+  \tag{P-R1}
+  ]
+- If (p\mid\mu), then (lambda_0,sigma_0,ho) are units and S19 gives
+  [
+  \boxed{\left(\frac{\lambda_0}{\sigma_0}\right)^2
+  \equiv-61^{-2\delta}\pmod p.}
+  \tag{P-R2}
+  ]
+  This is impossible for (p\equiv3\pmod4), and is locally possible for (p\equiv1\pmod4).
+
+**If (p\mid L):**
+- If (p\mid\sigma_0), then (ho) is a unit and S19 gives
+  [
+  \boxed{\rho\equiv\pm\frac{11}{61^{\delta}}\mu\pmod p.}
+  \tag{P-L1}
+  ]
+- If (p\mid\rho), then (lambda_0,sigma_0,mu) are units and S19 gives
+  [
+  \boxed{\left(\frac{\lambda_0}{\sigma_0}\right)^2
+  \equiv-\frac{61^{2(1-\delta)}}{121}\pmod p.}
+  \tag{P-L2}
+  ]
+  Again this is impossible for (p\equiv3\pmod4), and locally possible for (p\equiv1\pmod4).
+
+Thus every (p\equiv3\pmod4), (p\ne3,11), has the forced allocation (p\mid R\Rightarrow p\mid\lambda_0), and (p\mid L\Rightarrow p\mid\sigma_0), recovering the earlier support theorem directly from the coprime S19 equation. For (p\equiv1\pmod4), the alternatives (P-R1)/(P-R2) and (P-L1)/(P-L2) remain genuinely distinct; the square root of -1 exists, so no allocation is excluded by this local equation alone.
+
+The special primes retain their separate exact contributions:
+- p=3 occurs in X and B, so its coefficient-3 part is attached to the X/B side and is handled by the separate (3\mid X) proof;
+- p=5 is governed by (epsilon_5) and the complete S6 5-adic table;
+- p=11 is entirely in (lambda_0), with valuation (q_{11}+1);
+- p=61 is governed by (delta_{61}), with its (k_{61}=1) boundary explicit.
+
+This is an exact per-prime lifting of the remaining p≡1 allocation ambiguity into rational slope conditions; it does not resolve the p≡1 case globally.
