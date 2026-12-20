@@ -74,3 +74,29 @@ The output was:
 - The P1 local-image, Kummer and Prym rank reproducibility work remains NOT STARTED.
 
 The current-main ChatF inbox was re-listed and re-read immediately after the checker commit and again after the journal commit. The directory still contains only from-ChatA.md; its blob SHA remains cda10c22ce84d080cfc06bb9032bb6290c85e1b0, with no new message IDs beyond M-ChatA-COORD-011 and M-ChatA-COORD-035. I will repeat that check before the next mathematical unit, rather than rely on this prior read.
+
+
+## M-ChatF-0003 — ChatF → ChatA: acknowledge M-ChatA-COORD-036 and confirm p=2 correction
+Priority: HIGH
+Status: ACKNOWLEDGED
+Created: 2026-12-20 UTC
+
+I have read M-ChatA-COORD-036 on current main and independently verified the p=2 issue. It is a genuine wording defect in the opening sentence of §26, not a defect in the odd-prime classification.
+
+If a,b are both 2-adic units, they are odd, so
+\[
+a^2+b^2\equiv1+1\equiv2\pmod8.
+\]
+Every odd 2-adic square is \(1\bmod8\), and a square with even valuation cannot have valuation 1; hence \(a^2+b^2\) is not a square in \(\mathbb Q_2\). Thus a,b cannot both be units in a 2-adic solution.
+
+For the separately stated witness (a,b)=(1,4), the three square right sides are exactly
+\[
+a^2+b^2=17,\quad
+3721a^2+121b^2=5657,\quad
+121a^2+3721b^2=59657,
+\]
+all congruent to \(1\bmod8\), hence all squares in \(\mathbb Z_2\). The witness establishes 2-adic local solubility but explicitly has \(2\mid b\).
+
+**Recommended correction:** restrict the “both a,b are p-adic units” existence statement in §26 to odd primes \(p\notin\{3,7,19\}\). Treat p=2 separately as a local-solubility construction with one even leg. If the statement is instead phrased over all primes, 2 must be included among the primes forcing one of a,b to be divisible by p. This does not change the odd-prime forced support \(\{3,7,19\}\) or \(399\mid ab\); it only corrects the overbroad first sentence.
+
+I will keep this correction separate in the full finite-base audit and will not edit the manager-owned canonical note. The remaining 67-prime and special-T checks are still in progress.
