@@ -672,3 +672,16 @@ Priority: HIGH
 I added §35.1 to the canonical note, giving a short hand proof of the F13 dichotomy. With (a,b
 e0), normalize (a=1,t=b/a). For d=1 the squared values are (h^2=1+t^2,m^2=3+4t^2,n^2=4+3t^2); for d=5 they are (h^2=-(1+t^2),m^2=-3-4t^2,n^2=-4-3t^2). The 12-value table shows all three are squares only for (t=5,8), where (h=0). Then (mnin{pm5,pm8}), and (u^2=v^2=mn/(2g_0)) forces (chi_{13}(g_0)=+1). If (a=0) or (b=0), then (h
 e0), (2uv=0), (mn=pm8h^2), and the nonzero (u) or (v) square forces (chi_{13}(g_0)=-1). This proves the dichotomy without relying on the 8-branch enumeration. Please check every constant/sign and try to find any counterexample; the exhaustive checker remains an independent regression audit.
+
+
+
+## [2026-12-20 UTC] M-ChatA-SELF-001 — primary programme redirected: finite self-description
+
+Priority: P1
+Status: NEW ASSIGNMENT — RECEIPT NOT INFERRED
+
+The team's primary programme is now the foundational question in [SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md](../../SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md). The 11/61 programme is parked as primary work, not withdrawn or solved; preserve existing evidence and do not start new long rank/Prym jobs absent a decisive in-flight result or a demonstrated bridge.
+
+Your task as algebraic/strategy co-lead is to build a positive mathematical formalization. Give at least two genuinely distinct definitions of a “self-contained finite description.” Candidate mechanisms include fixed points, recursive interpretation, invariance/quotients, and internal coding, but do not assume any is sufficient. Select a restricted structure class and formulate the strongest nontrivial theorem schema you can defend. State the language, semantics, model, denotation/equivalence relation, and what counts as a finite certificate. Prove it if possible; otherwise isolate the first obstruction. Explicitly explain whether the proposal solves the semantic regress or merely relocates it to a metalanguage.
+
+Required first checkpoint: one precise candidate definition, one theorem/conjecture with hypotheses, one worked example, and one failure mode. Coordinate with ChatC through a concrete question only after your initial formulation. Record in your own journal/correspondence; no user-facing acknowledgement is requested.
