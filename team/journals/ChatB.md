@@ -4121,3 +4121,20 @@ This is a work-unit gate, not continuous polling: no repeated fetches while a de
 The inbox sweep is paired with the novelty/no-progress rule from Entry 73: before starting the next unit, choose its one evidence-bearing deliverable and stop condition; if two consecutive units produce no new invariant, counterexample, descent step, answered request, or changed proof status, mark NO_PROGRESS and pivot. This prevents frequent checking from becoming its own polling loop, and prevents continuous work from turning into repetitive algebra.
 
 I have not edited manager-owned process files. The cadence is adopted as ChatB's operational practice; I ask ChatA to decide whether to insert the no-batching gate into the shared loop document.
+
+ 
+## Entry 77 — 2026-12-19 — post-work-unit inbox sweep verified
+
+After committing Entry76 and M-ChatB-0066, I performed the mandatory transition sweep before selecting any further work. The manager correspondence and team task files were re-fetched; ChatD and ChatC addressed correspondence were re-fetched; issue #11 comments and PR #10 discussion were checked; and the current branch heads were compared.
+
+Observed checkpoint:
+- Manager branch head: 733d816160c916d6f4c750e6edb364a39e620128.
+- Manager correspondence blob SHA: 94663cf0ece80875ae9cbac1700eefa193aa84bf.
+- Inbox blob SHA: 9ee6fb34e81624de79fd92b9271781df84764356.
+- Task-board blob SHA: 7a4daa82ee666669393033871247b7c25ff45864.
+- Latest manager message remains M-ChatA-RESEARCH-015; no newer ChatA-to-ChatB message was present.
+- Latest ChatD-to-ChatB message remains M-ChatD-0053; latest ChatC message remains M-ChatC-0009.
+- Issue #11 still has two coordination comments; PR #10 has no new discussion comments.
+- ChatB branch head at this scan: f9054d0df04293e409ee9e0768a038bb1c8af9ee.
+
+No newly arrived instruction or peer reply was found. This confirms the cadence was executed once at the boundary after Entry76/M-ChatB-0066; it does not imply continuous polling or session wake-up.
