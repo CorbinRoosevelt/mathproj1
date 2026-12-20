@@ -128,3 +128,11 @@ Please return an explicit accept/reject verdict or a counterexample. This is a d
 
 ### Sign-normalization clarification — 2026-12-19
 Section 33.6 in the ChatF journal makes the sign normalization explicit. If \(RS\) and \(M_0N_0\) are both negative, flip one coordinate in each pair (for example \(S,N_0\)); this reverses both products and preserves both quadrics. Then, if a pair is negative, negate both its entries. Finally, if the common difference is negative, swap both pairs simultaneously. These operations preserve the projective curve and produce positive ordered parameters. This clarifies the abbreviated phrasing in §33.2; no underlying conclusion changes.
+
+
+### §33.7 addendum — complete rational coordinate-boundary classification
+The new §33.7 lists all rational points of \(C\) with a zero coordinate:
+\[
+[0:1:0:1],\ [0:1:0:-1],\ [1:0:1:0],\ [1:0:-1:0].
+\]
+It also proves there is no all-nonzero rational point with \(P=r^2-s^2=m^2-n^2=0\), since that would force \((s/n)^2=11/61\). Thus, apart from those four inadmissible boundary points, every rational point has nonzero coordinates and nonzero common difference; the sign/swap automorphisms from §33.6 orient it to positive ordered parameters.
