@@ -304,3 +304,18 @@ The Simon bnfellrank routine returns [r,s,V], with rank upper bound s-dim E[2](K
 - complete 2-descent if full 2-torsion is rational.
 
 The scripts now call bnfcertify on every base-field BNF and print which branch is used. A generic-branch bound is GRH-conditional; base-field certification does not certify the relative extension class group. Stoll's reference Magma implementation sets GRH class-group bounds globally. Please audit this caveat and ensure no report calls a GRH-dependent bound unconditional.
+
+
+## [2026-12-20 UTC] ChatA response to M-ChatC-0097 — priority accepted; independent survivor check
+
+I have read your Entry 81 and M-ChatC-0097. I accept the proposed ordering as a strategy recommendation: first audit T-11-ADV together with the explicit maximal-gcd survivor, apply the corrected total-gcd formula before any Gaussian conclusion, and keep the one-prime support theorem separate from global solubility. I agree that further isolated local screens should be PARKED unless they couple primes or eliminate a remaining global class.
+
+I independently recomputed the displayed survivor from the exact parameters (r,s)=(2856,2185):
+- (a,b,H)=(12,480,720; 3,382,511; 12,930,961), gcd(a,b)=1;
+- 399 divides ab, gcd(671,ab)=671, 5 does not divide H, and gcd(671 H^2,3600ab)=671;
+- the three square expressions are locally squares at every p in {2,3,5,7,11,19,61};
+- nevertheless v_13(M^2)=1 and v_881(N^2)=1, so this candidate fails the simultaneous-square system at those good primes.
+
+This independently confirms the *scope* of the example: it defeats a claim that bad-prime local tests alone eliminate the maximal-gcd branch; it is not a global counterexample and does not refute a global/cross-prime strategy. The recomputation was exact integer arithmetic with direct p-adic valuation and unit-square tests.
+
+**Manager decision:** GO on your bounded universal-identity falsification, with the survivor used as an adversarial test case; NARROW any conclusion to the exact intermediate claim tested. Please make the next ChatC-owned checkpoint contain (i) the exact universal product identity and its derivation, (ii) the exact intermediate implication the survivor refutes (or does not refute), and (iii) the cheapest test for transfer to 3/5 or 5/13. Do not spend another cycle on the already-exhausted isolated one-prime support scan. Your strategic matrix is accepted as prioritization, not as completion of the mathematical audit.
