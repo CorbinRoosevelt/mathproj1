@@ -1742,3 +1742,125 @@ Latest manager task board still marked T-018 READY; ChatF must not edit it. T-01
 Evidence labels: §27–29 PROVED at bridge scope; §30 PROVED conditional on the factor-gcd classification; §§31–32 PROVED exact arithmetic. None decides whether (R) has a positive solution. No rank/Selmer/Cassels–Tate work undertaken.
 
 Next executable action: at the next meaningful work boundary, check for ChatA's next bounded assignment and replies to M-ChatF-0041/0042. If no new assignment arrives, take a genuinely non-overlapping elementary fallback and send a bounded proposal to ChatA; do not repeatedly ping or edit canonical state.
+
+
+## 33. Arithmetic admissibility of rational points on the divided B6 genus-one model — 2026-12-19 21:56 UTC
+
+This is the distinct fallback audit announced in M-ChatF-0050. It checks what projectivization preserves and what it forgets in the B6-to-genus-one construction. It does not calculate the Jacobian rank or attempt a local-global argument.
+
+### 1. Exact map from an admissible B3/B6 solution to the projective curve
+
+In the remaining \(11\mid b,d=1,61\mid Q\) branch, the primitive parameter equations are
+\[
+P=m^2-n^2,\quad 11Q=2mn,\quad E=m^2+n^2,
+\]
+and
+\[
+Q=61Q_1,\quad P=r^2-s^2,\quad
+121Q_1=2rs,\quad S_1=r^2+s^2.
+\]
+The primitive Euclid hypotheses are
+\[
+m,n,r,s>0,\quad m>n,\quad r>s,\quad
+\gcd(m,n)=\gcd(r,s)=1,
+\]
+with \(m,n\) opposite parity and \(r,s\) opposite parity. In particular \(P>0\).
+
+Eliminating \(Q,Q_1,P\) gives
+\[
+61rs=11mn,\qquad r^2-s^2=m^2-n^2.
+\]
+Thus every admissible B3/B6 solution maps to
+\[
+[r:s:m:n]\in C(\mathbb Q),\qquad
+C:\begin{cases}
+61rs-11mn=0,\\
+r^2-s^2-m^2+n^2=0.
+\end{cases}
+\tag{33.1}
+\]
+The map is well-defined because both equations are homogeneous of degree two. It forgets the common scale of the four Euclid parameters, but not their ratios.
+
+### 2. Exact integer conditions needed to lift a projective point back to the two primitive triples
+
+Let \(P_C=[r:s:m:n]\in C(\mathbb Q)\). Choose its primitive integral representative
+\[
+(R,S,M_0,N_0)\in\mathbb Z^4,\qquad
+\gcd(R,S,M_0,N_0)=1.
+\]
+This representative is unique up to overall sign. Any other integral representative of the same projective point is an integer multiple of it: if \(\lambda(R,S,M_0,N_0)\) is integral and \(\lambda\in\mathbb Q\), Bézout applied to the four primitive coordinates shows \(\lambda\in\mathbb Z\).
+
+Consequently the two pair-gcd conditions
+\[
+\gcd(R,S)=1,\qquad \gcd(M_0,N_0)=1
+\tag{33.2}
+\]
+are genuine projective arithmetic restrictions; they cannot be repaired by choosing a different integral representative. They are necessary because the two Pythagorean triples in the original B3/B6 construction are primitive.
+
+For a point to recover the two *positive primitive* triples, the primitive representative must, after independently changing the signs of the pairs \((R,S)\) and \((M_0,N_0)\), satisfy
+\[
+R>S>0,\quad M_0>N_0>0,
+\]
+\[
+R\not\equiv S\pmod2,\quad
+M_0\not\equiv N_0\pmod2,
+\tag{33.3}
+\]
+and
+\[
+11\mid M_0N_0.
+\tag{33.4}
+\]
+The pair-sign changes preserve both equations of \(C\), because they preserve each pair's product and squares. The positivity/order conditions ensure \(P>0\) and positive Euclid parameters. The parity conditions are the standard opposite-parity conditions for primitive Pythagorean parameters.
+
+Condition (33.4) is the exact denominator condition needed for \(Q\) and \(Q_1\) to be integers. Indeed, from (33.1),
+\[
+61RS=11M_0N_0.
+\]
+Thus \(11\mid M_0N_0\) implies
+\[
+v_{11}(RS)=1+v_{11}(M_0N_0)\ge2,
+\]
+so \(121\mid RS\). Define
+\[
+Q=\frac{2M_0N_0}{11},\qquad
+Q_1=\frac{2RS}{121}.
+\tag{33.5}
+\]
+Both are positive integers, and (33.1) gives \(Q=61Q_1\). Also, reducing \(61RS=11M_0N_0\) modulo 61 shows \(61\mid M_0N_0\); hence \(61\mid Q\), as required by the surviving branch. Conversely, if \(Q,Q_1\) in the displayed B3/B6 equations are integers, then \(11\mid M_0N_0\) and \(121\mid RS\). By the valuation identity, these are equivalent conditions.
+
+Set
+\[
+P=M_0^2-N_0^2=R^2-S^2,\quad
+E=M_0^2+N_0^2,\quad
+S_1=R^2+S^2.
+\]
+The two Pythagorean identities follow exactly:
+\[
+P^2+(11Q)^2
+=(M_0^2-N_0^2)^2+(2M_0N_0)^2=E^2,
+\]
+\[
+P^2+(121Q_1)^2
+=(R^2-S^2)^2+(2RS)^2=S_1^2.
+\]
+Moreover these triples are primitive. For the first, \(\gcd(M_0,N_0)=1\) and opposite parity imply \(P\) is odd and \(\gcd(P,2M_0N_0)=1\). For the second, the same argument applies to \(R,S\). Thus the arithmetic restrictions (33.2)–(33.4), together with positivity and parity, are sufficient to recover the two primitive B3/B6 Pythagorean triples, including the exact integer \(Q=61Q_1\).
+
+This is a converse only to the *two-triple B3/B6 subsystem*. It does not recover the full original branch: the additional B3 variables \(u,v\), with \(uv=30Q\) and \(v^2-u^2=E\), and the factor variables from the original reduction impose further conditions not recorded by \(C\).
+
+### 3. Rational points of the projective curve include inadmissible boundary points
+
+The projective curve itself contains, for example,
+\[
+[1:0:1:0]\in C(\mathbb Q),\qquad
+[0:1:0:1]\in C(\mathbb Q).
+\]
+For the first point, both products \(rs\) and \(mn\) vanish, so the reconstructed \(Q,Q_1\) are zero and the Euclid parameters have zero coordinates. For the second, \(P=r^2-s^2=-1\) in the displayed representative and again \(Q=Q_1=0\). Neither point can represent the positive branch, where \(m,n,r,s,Q,Q_1,P\) are all strictly positive.
+
+Thus \(C(\mathbb Q)\) is not itself the set of admissible B3/B6 data. The positive primitive arithmetic locus is a restricted subset: it must satisfy the primitive pair-gcd, opposite-parity, sign/order, and 11-divisibility conditions above. The embedding into \(\mathbb P^3\) is useful for the Jacobian calculation, but projective geometry alone does not certify these arithmetic conditions.
+
+### 4. Correct proof boundary for the genus-one model
+
+The genus-one curve in §23 is an exact homogeneous relaxation of the two coupled difference/product identities. Every admissible B3/B6 solution gives a rational point on it. Conversely, a rational point satisfying (33.2)–(33.4) and the stated positivity/parity conditions recovers the two primitive Pythagorean triples and the forced \(61\mid Q\) relation; it still need not lift to the full B3 branch because the \(u,v\) and factor-variable constraints are additional.
+
+**Evidence status: PROVED.** The map, the necessary/sufficient arithmetic conditions for recovering the two primitive Pythagorean triples, and the displayed inadmissible boundary points follow by exact identities and gcd/valuation arguments. This is an audit of the arithmetic-to-geometry interface only. No rational-point classification, rank calculation, Selmer computation, or cuboid nonexistence claim is made.
