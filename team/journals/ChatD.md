@@ -4827,3 +4827,51 @@ X_1Y=4\cdot5\cdot61\cdot2^{2e}R_+²
 The coprimalities follow from (gcd(X,Y)=1) and from the full p-adic allocation just proved.
 
 Thus the remaining odd prime support on the product (X_1Y) consists only of 5, 61, and primes (1\pmod4). The (2)-part is (2^{2e+2}) and, since X,Y are coprime, is wholly on one side; the current equations do not determine which side. Likewise the squarefree 5 and 61 factors and the (1\pmod4) prime powers remain allocated between (X_1) and Y. This isolates exactly the part of the B4-XY factorization not settled by the nonsquare (-1) argument.
+
+
+### Exact (p\equiv3\pmod4) residue matching when p divides L rather than R
+The preceding prime allocation splits the p-support of (mn=61RL) into two distinct local regimes. For every prime (p\equiv3\pmod4), (p\ne3), with (p\mid L), we get an exact residue matching between the 11-divisible parameter, R, and the normalized B4 pair X,Y.
+
+First assume (11\mid r), so (r=11R,s=L) and (P=121R^2-L^2). Since (p\mid L), (P\equiv121R^2\pmod p), a nonzero square. The prime p divides exactly one of m,n because (mn=61RL) and (gcd(m,n)=1). It cannot divide m, since then (P=m^2-n^2\equiv-n^2) would be a nonsquare. Thus (p\mid n), and
+\[
+m^2\equiv P\equiv121R^2\pmod p.
+\]
+So (m\equiv\pm11R\pmod p), and (E=m^2+n^2\equiv121R^2\pmod p).
+
+If (11\mid s), so (s=11R,r=L), then (P=L^2-121R^2\equiv-121R^2\pmod p), a nonsquare. Hence p cannot divide n (which would make (P\equiv m^2) a square); it must divide m. Then (E\equiv n^2\equiv121R^2\pmod p), and (n\equiv\pm11R\pmod p).
+
+Thus, in either case, if (t) denotes the member of ((m,n)) divisible by 11, then
+\[
+\boxed{t\equiv\pm11R\pmod p,\qquad E\equiv121R^2\pmod p.}
+\tag{L5}
+\]
+For p=3 the denominator below is not invertible; that case is already handled by (3\mid X). For any other (p\equiv3\pmod4) dividing L, p is coprime to (3660=2^2\cdot3\cdot5\cdot61), and (X,Y) are units modulo p because (XY=3660R^2), (gcd(L,R)=1).
+
+Set (	au=Y/X\in\mathbb F_p^\times). Since (E=Y^2-X^2) and (XY=3660R^2), (L5) gives
+\[
+\tau-\tau^{-1}=\frac{E}{XY}
+\equiv\frac{121}{3660}\pmod p.
+\]
+Thus (	au) solves
+\[
+\tau^2-\frac{121}{3660}\tau-1=0.
+\]
+The discriminant is
+\[
+\left(\frac{121}{3660}\right)^2+4
+=\left(\frac{7321}{3660}\right)^2,
+\]
+so the two roots are (61/60) and (-60/61). The second root would imply
+\[
+X^2=\frac{3660R^2}{\tau}=-3721R^2=-(61R)^2,
+\]
+impossible because (-1) is a nonsquare modulo p. Therefore
+\[
+\boxed{Y/X\equiv61/60\pmod p,quad
+X\equiv\pm60R\pmod p,quad
+Y\equiv\pm61R\pmod p.}
+\tag{L6}
+\]
+The same sign applies in the last two congruences. Combining with (L5), the unit member t of (m,n) satisfies (X/t\equiv\pm60/11) and (Y/t\equiv\pm61/11\pmod p), with signs synchronized.
+
+This is a precise per-prime refinement for (p\equiv3\pmod4), p|L, p≠3. It is compatible with the prior (p\mid R\Rightarrow p^{2v_p(R)}\mid X) allocation, since (gcd(R,L)=1). It does not decide whether p divides L or R, nor does it close the global branch.
