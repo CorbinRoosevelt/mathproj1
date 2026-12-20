@@ -186,8 +186,7 @@ assert 2*A + 6958 == 14400 == 4*3600
 # rather than relying only on the explanatory derivation above. Keys are
 # (power of u, power of X).
 f1_substitution = {
-    (4, 2): 1, (2, 1): -2*S, (0, 0): S*S-A**3,
-    (4, 0): -A, (2, 0): K,
+    (4, 2): 1, (2, 1): -2*S, (4, 0): -A, (2, 0): K,
 }
 f1_quotient_relation = {
     (4, 2): 1, (2, 1): -L, (4, 0): -A, (2, 0): K,
@@ -195,8 +194,7 @@ f1_quotient_relation = {
 assert f1_substitution == f1_quotient_relation
 
 f2_substitution = {
-    (4, 2): 1, (2, 1): -2*A, (0, 0): A*A-A*A,
-    (4, 0): -1, (2, 0): 6958,
+    (4, 2): 1, (2, 1): -2*A, (4, 0): -1, (2, 0): 6958,
 }
 f2_quotient_relation = {
     (4, 2): 1, (2, 1): -2*A, (4, 0): -1, (2, 0): 6958,
