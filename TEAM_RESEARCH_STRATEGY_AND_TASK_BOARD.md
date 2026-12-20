@@ -293,3 +293,12 @@ The exact T-class table is now saved at reports/11_61_stoll_biquadratic_Tclass_t
 - P0 Case I: T=180 (two representations).
 - Case II: T=5 and T=48, each represented in both P0 and P1 cosets.
 This makes T=5 and T=48 immediate cross-coset comparison candidates. Rank bounds are still pending; do not select a Chabauty route until the field-rank sums are verified.
+
+
+## Execution split — quadratic and genuinely quartic rank bounds
+
+The ten valid P0/P1 twists are now separated by their actual Jacobian coefficient fields:
+- eight descend to quadratic subfields and are handled by scripts/11_61_stoll_quadratic_only_prym_rank.py (paired E/L and E^(d)/L descents);
+- two require full K and are handled by scripts/11_61_stoll_biquadratic_prym_rank.py: P0 Case II T=5, indices (0,2,4,1,3), and P1 Case II T=48, indices (1,2,3,0,4).
+
+The combined script scripts/11_61_stoll_split_field_prym_rank.py runs all ten in one job. This separation prevents spending full quartic-field 2-descent on models that already descend to quadratic fields.
