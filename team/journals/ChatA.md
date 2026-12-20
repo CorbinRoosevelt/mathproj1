@@ -554,3 +554,10 @@ The second quartic gives (w^2-(3721-u^2)^2=484u^2); the first gives (v^2=3721(37
 I added the full derivation to Section 13 of the literature-route note, updated §34, and added executable coefficient identities to the checker. The earlier manager note's “crosswalk remains unproved” conclusion is superseded. The correct next strategy is the Stoll dependency order in Section 11: five quotient maps/Kummer functions, known sign-orbit images, compatible H0, H1 and local H0', then only the surviving Prym twists. Park E_H rank computation in isolation.
 
 The 11/61 CI workflow failed once on the first version of the coefficient-dictionary audit because zero coefficients were represented by explicit dictionary entries on only one side. I removed those zero entries and pushed a correction; the corrected run must be checked before calling the script verified. The earlier run at commit 83f076c passed before the new crosswalk assertions; it does not certify the final script.
+
+
+## Entry 32 — 2026-12-20: five Stoll quotient classes identified
+
+The five coordinate-sign quotient Jacobians are now accounted for: H-omitted gives E2 via E_H and translation x=X+14641; N-omitted gives E3 via E_MN and translation z=X+121; M-omitted is the symmetric E4=E3; a- and b-omitted are symmetric E0=E1. For b omitted, the intersection of quadrics is M²=121H²+3600a², N²=3721H²−3600a². Its pencil determinant is 3600λ(1−λ)(121+3721λ); with x=−3721λ, y'=(3721/60)y and then X=3600x,Y=216000y', this gives E0 exactly.
+
+I recorded the full factor identification in Section 14 of the literature note and added the exact scaling constants to the checker. Remaining quotient-map task: identify the b-omitted genus-one torsor with E0 using its rational point P0, write the explicit Weierstrass functions, then use a↔b,M↔N for the other quotient. Then derive the two Kummer functions on all five quotients and evaluate the two known sign-orbits. This is the first direct input to Stoll's H0/H1/H0' calculation.
