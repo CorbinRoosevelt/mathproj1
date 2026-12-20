@@ -4236,3 +4236,66 @@ Therefore the exact support used by the common-v gcd audit is indeed
 \boxed{3,7,19\mid u,\qquad 3,7,19\nmid v.}
 \]
 Its dependencies are explicit: it is not a consequence of (399\mid PQ) and B3 alone; it also uses the divided B4 pair (r,s), the audited U-square, and the g,h paired-square/product identities. No D19 F/G transfer or D21–D27 identity is involved.
+
+
+## New Legendre restriction for primes dividing P from the common-v identity
+Date: 2026-12-19 UTC  
+Evidence status: **PROVED**, conditional on the canonical B3 equations, the forced (61\mid Q) branch, and ChatB's audited Jacobi allocation identity. This adds a per-prime restriction for (p\equiv1\pmod4); it does not produce a branch contradiction.
+
+Let p be an odd prime dividing (P=m^2-n^2=r^2-s^2=g^2-h^2). Since (gcd(P,Q)=1), (p\nmid Q). In the remaining branch (11\nmid P), (61\nmid P); also p is not 2,3,5,7,19 (the latter support primes are excluded from P by the U-square/direct-5 support results). Thus (p\nmid mnuv). Since (p\mid P), we have (m/n\equiv\pm1\pmod p), and hence
+\[
+E=m^2+n^2\equiv2n^2\pmod p.
+\]
+Put
+\[
+X=(v/n)^2,\qquad Y=(u/n)^2\quad\text{in }\mathbb F_p^\times.
+\]
+Using (v^2-u^2=E) and (uv=60mn/11), we obtain
+\[
+X-Y=2,\qquad XY=(60/11)^2.
+\]
+Therefore X is a root of
+\[
+X^2-2X-(60/11)^2=0,
+\]
+whose two roots are
+\[
+X=1\pm61/11\in\left\{72/11,-50/11\right\}.
+\]
+The corresponding Y values are respectively (50/11) and (-72/11). Since both X and Y are nonzero squares in (mathbb F_p), at least one of the two pairs
+\[
+(72/11,50/11),\qquad(-50/11,-72/11)
+\]
+must consist of quadratic residues.
+
+If (p\equiv1\pmod4), then ((-1/p)=1). The four constants above all have the same quadratic character:
+\[
+\left(\frac{72/11}{p}\right)
+=\left(\frac{50/11}{p}\right)
+=\left(\frac{22}{p}\right),
+\]
+and their negatives have the same character as well. Consequently
+\[
+\boxed{p\equiv1\pmod4,\ p\mid P\quad\Longrightarrow\quad
+\left(\frac{22}{p}\right)=1.}
+\]
+In particular ((2/p)=(11/p)).
+
+ChatB's independently audited Jacobi allocation identity gives, for every (p\equiv1\pmod4) dividing P, ((671/p)=1), regardless of whether the p-power is allocated to the same or opposite sign side in the ((m\pm n)) and ((r\pm s)) factorizations. Since (671=11\cdot61), this says ((11/p)=(61/p)). Combining the two restrictions yields the sharper common character condition
+\[
+\boxed{(2/p)=(11/p)=(61/p)\in\{\pm1\}
+\qquad(p\equiv1\pmod4,\ p\mid P).}
+\]
+By quadratic reciprocity this means:
+- if (p\equiv1\pmod8), then p is a quadratic residue modulo both 11 and 61;
+- if (p\equiv5\pmod8), then p is a quadratic nonresidue modulo both 11 and 61.
+
+For (p\equiv3\pmod4), the B3 root condition gives no per-prime restriction: the two root pairs have opposite quadratic characters because ((-1/p)=-1), so exactly one pair is locally a pair of squares. The global Jacobi check is nevertheless consistent. Indeed (v_2(mn)\ge2) makes the even parameter divisible by 4, so (P\equiv\pm1\pmod8) and ((2/P)=1). Also ((P/61)=1) because (61\mid mn) and (-1) is a square modulo61. Thus
+\[
+\left(\frac{22}{P}\right)
+=\left(\frac{11}{P}\right)
+=\left(\frac{671}{P}\right).
+\]
+Since every (p\equiv1\pmod4) factor has ((22/p)=1), the product of the ((22/p)^{v_p(P)}) contributions from (p\equiv3\pmod4) agrees exactly with ChatB's parity of opposite-side allocations. This is a cross-check between the common-v B3 identity and the Jacobi allocation invariant, not an additional contradiction.
+
+**Boundary:** the condition excludes no prime (p\equiv1\pmod4) by itself; both common character choices are allowed by quadratic reciprocity. It sharpens the factor-prime residual but leaves the global allocation and common-integer realization open.
