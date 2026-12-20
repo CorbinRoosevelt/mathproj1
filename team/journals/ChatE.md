@@ -3607,3 +3607,63 @@ gives \(p\mid b,H\) for any prime \(p\notin\{2,3,5,11\}\), contradicting \(\gcd(
 \]
 
 **Unit 1 verdict:** the source support argument is valid, with the required use of \(\gcd(a,b)=1\) made explicit through \(\gcd(a,H)=\gcd(b,H)=1\). In particular the primes dividing 900 are completely handled: 2 and 3 are excluded, 5 is retained; the prime 11 outside 900 is a separate retained exception; all other primes are excluded. Exact exponents and equivalences are the next work unit; no square-extraction or branch conclusion is being inferred from support alone.
+
+
+### Unit 2: exact 5- and 11-adic exponents and divisibility equivalences
+
+The support result from Unit 1 leaves only \(5\) and \(11\). I now establish the exponent bounds and both directions of each characterization; the argument uses the two original square equations, not merely the factor-product identities.
+
+**The 5-adic exponent in \(g_a\).** Suppose \(25\mid g_a\). Then \(25\mid X_-,X_+\), whence
+\[
+25\mid M=X_-+X_+,\qquad 25\mid 11H=X_+-X_-.
+\]
+Since \(5\nmid11\), this implies \(25\mid H\). Both \(M\) and \(11H\) are divisible by \(25\), so
+\[
+625\mid M^2-(11H)^2=3600a^2.
+\]
+As \(v_5(3600)=2\), we obtain \(2+2v_5(a)\ge4\), hence \(5\mid a\). Together with \(5\mid H\), the Pythagorean equation gives \(5\mid b\), contradicting \(\gcd(a,b)=1\). Thus \(v_5(g_a)\le1\).
+
+**The 11-adic exponent in \(g_a\).** Suppose \(121\mid g_a\). Then \(121\mid X_-,X_+\), so \(121\mid M\) and \(121\mid11H\), the latter implying \(11\mid H\). Therefore
+\[
+11^4=121^2\mid M^2-(11H)^2=3600a^2.
+\]
+Because \(11\nmid3600\), this forces \(2v_{11}(a)\ge4\), in particular \(11\mid a\). The Pythagorean equation with \(11\mid H,a\) then gives \(11\mid b\), again contradicting \(\gcd(a,b)=1\). Hence \(v_{11}(g_a)\le1\).
+
+**The same exponent bounds for \(g_b\).** If \(25\mid g_b\), then \(25\mid N\) and \(25\mid11H\), so \(25\mid H\) and
+\[
+625\mid N^2-(11H)^2=3600b^2.
+\]
+Thus \(5\mid b,H\), and \(H^2=a^2+b^2\) forces \(5\mid a\), a contradiction. If \(121\mid g_b\), then \(121\mid N\), \(11\mid H\), and \(11^4\mid3600b^2\); hence \(11\mid b,H\), forcing \(11\mid a\), also a contradiction. Thus \(v_5(g_b),v_{11}(g_b)\le1\).
+
+**Exact 5-divisibility equivalences.** If \(5\mid g_a\), then \(5\mid X_+-X_-=11H\), so \(5\mid H\). Conversely, if \(5\mid H\), then
+\[
+M^2=(11H)^2+3600a^2\equiv0\pmod{25},
+\]
+because \(25\mid3600\). Thus \(5\mid M\), and both \(M-11H\) and \(M+11H\) are divisible by \(5\). Since \(2\) is invertible modulo \(5\), \(5\mid X_-,X_+\), so \(5\mid g_a\). Replacing \(M,a\) with \(N,b\) gives the identical result for \(g_b\). Therefore
+\[
+5\mid g_a\iff5\mid H\iff5\mid g_b.
+\]
+
+**Exact 11-divisibility equivalences.** If \(11\mid g_a\), then \(11\mid X_-,X_+\), so \(11\mid M\). Consequently \(121\mid M^2-(11H)^2=3600a^2\); as \(11\nmid3600\), this gives \(11\mid a\). Conversely, if \(11\mid a\), then
+\[
+M^2=(11H)^2+3600a^2\equiv0\pmod{121},
+\]
+so \(11\mid M\); with \(11\mid11H\), this implies \(11\mid X_-,X_+\), hence \(11\mid g_a\). Applying the same argument to the \(N,b\) square equation yields
+\[
+11\mid g_a\iff11\mid a,\qquad
+11\mid g_b\iff11\mid b.
+\]
+
+Combining Unit 1 and Unit 2, the complete gcd classification is therefore
+\[
+g_a=5^\epsilon11^{\delta_a},\qquad
+g_b=5^\epsilon11^{\delta_b},
+\]
+where \(\epsilon\in\{0,1\}\) is characterized by \(5\mid H\), and
+\(\delta_a,\delta_b\in\{0,1\}\) are characterized by \(11\mid a\) and \(11\mid b\), respectively. Since \(\gcd(a,b)=1\), \(\delta_a+\delta_b\le1\). Equivalently,
+\[
+g_a,g_b\in\{1,5,11,55\},
+\]
+their 5-parts are identical, and at most one has an 11-factor.
+
+**Unit 2 verdict:** all stated exponents and both directions of all four equivalences are proved. The argument does not assume either leg is 11-divisible; it gives the equivalences unconditionally from the original square equations and \(\gcd(a,b)=1\). The next work unit is the exact square extraction and parity consequences after dividing these gcds out.
