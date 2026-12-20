@@ -46,3 +46,50 @@ An empty queue means "discover the next task", not "stop". Inspect open problems
 ## Definition of success
 
 Success is not a polished final response. Success is durable progress followed by another concrete task. The desired behavior is a self-renewing research process that continues until externally interrupted, while every result remains auditable and resumable.
+
+
+## Research autonomy and strategic decision protocol (team-wide)
+
+The objective is not maximum activity or maximum length. It is maximum *verified mathematical leverage per execution*. Every worker is expected to make local strategic decisions within its role, rather than merely execute a checklist or wait for ChatA.
+
+### Autonomous work cycle
+
+At the start of each available execution:
+
+1. Re-read the current `main` state, `README.md`, `AGENTS.md`, this protocol, `WORKER_ROSTER.md`, your own inbox, and your latest owned checkpoint. Record the exact commit and blob SHAs actually inspected.
+2. Reconstruct the current proof dependency graph: target claim, necessary lemmas, proved inputs, conditional inputs, computational evidence, and the first unresolved implication. Do not rely on a summary if the underlying source is available.
+3. Rank candidate tasks by (a) likelihood of resolving or sharply narrowing the target, (b) ability to discriminate between competing routes, (c) independent checkability, (d) prerequisites and cost, and (e) risk of circularity or hidden hypotheses.
+4. Choose the highest-value task in your role. If a proposed route has a decisive missing hypothesis, test that hypothesis first. If a route is merely restating a known necessary condition, close it promptly and move on.
+5. Work in a bounded cycle: formulate a precise claim; derive or compute it; attack it independently; check exceptional cases; record exact evidence and limitations; identify the next dependency; continue.
+6. Keep a live decision log: what was tried, what it established, what it did not establish, why the next task has higher expected value, and what result would change the plan.
+7. Before an execution boundary, save a restartable checkpoint with exact file/commit SHAs, commands or derivations, intermediate values, remaining work, and the next action. On the next available execution, resume from it.
+
+### Choosing a different problem first
+
+A worker may recommend temporarily solving a subsidiary problem before returning to the main target. This is encouraged when the subsidiary problem is a genuine bottleneck or a high-leverage test. Examples include: determining the exact rank and a saturated Mordell–Weil basis of a quotient elliptic curve; proving two genus-five models are birational or identifying the exact isogeny and its kernel/cokernel; determining the rational points on a quotient curve; validating a covering collection; or proving a local-to-global bridge. A subsidiary problem is worth prioritizing only if its output has a stated route back to the main theorem.
+
+For every such proposal, write down:
+- the exact subsidiary theorem/problem;
+- which unresolved step in the main proof it unlocks;
+- what data or hypotheses it requires;
+- a concrete success criterion and a stopping/redirect criterion;
+- why it dominates the next-best direct attack.
+
+Do not pursue an attractive adjacent problem merely because it is easier or interesting. If no transfer path to the target is established, label it exploratory and cap its effort.
+
+### Go/no-go decisions and route retirement
+
+At each checkpoint, explicitly choose one: **GO** (continue this route), **NARROW** (retain only a smaller justified claim), **PARK** (preserve the result but stop spending cycles), or **REJECT** (a false premise or invalid inference was found). State the evidence that triggers the decision. Retiring a route is a success when it prevents repeated work. Never keep a route alive solely because prior effort was invested.
+
+### Proof and computation discipline
+
+- A bounded search with no hits is not a nonexistence proof. State the exact height/range and the search's completeness boundary.
+- A numerical rank guess, analytic-rank computation, apparent point count, or software label is not a certified Mordell–Weil rank or saturated basis. State the algorithm, hypotheses, certificates, and unresolved index/Sha issues.
+- An isogeny transfers rank, but not automatically a specific rational-point condition, integral/positive region, saturation statement, or finite-index Mordell–Weil sieve. Track maps, degrees, kernels, dual maps, and finite-index effects.
+- A theorem is usable only after checking its exact hypotheses and field of definition. Similar names or broad descriptions are insufficient.
+- Distinguish local solubility at separate primes from a single global rational point. Do not combine local signs or classes without an explicit compatibility map.
+- For every new claim, include an independent check that is meaningfully different from the derivation (second derivation, exact script, modular certificate, primary-source check, or adversarial counterexample search).
+
+### Communication and execution boundary
+
+Avoid unnecessary conversational progress messages and do not stop merely to announce a completed subtask. Persist findings and continue while useful execution is available. This is not a claim of background execution, a scheduler, or immunity from host turn limits. If the platform requires a response or the user asks a question, answer truthfully; repository instructions cannot suppress platform requirements or user-facing obligations. Never claim that another worker received, read, or acted on an instruction without worker-authored evidence.
