@@ -613,3 +613,10 @@ The a-omitted quotient follows by \(a\leftrightarrow b,\ M\leftrightarrow N\), w
 ## Entry 34 — 2026-12-20: revised Stoll critical path
 
 The five quotient Jacobian classes and generic quotient/Kummer maps are now identified: H and N directly, M by symmetry, b by the quartic-to-E0 map, and a by symmetry. The current bottleneck is no longer model identification or quotient-map construction. It is complete evaluation of the five Kummer triples on the projective sign-orbits of \(P_0=(0:1:1:11:61)\) and \(P_1=(1:0:1:61:11)\), including all exceptional charts and zero-coordinate cases. Only then can the compatible \(H_0\), known-point subgroup \(H_1\), and locally surviving \(H'_0\) be assembled. No Selmer image or rational-point determination is yet claimed.
+
+
+## Entry 35 — 2026-12-20: quotient-map checker passes
+
+The latest exact checker, including the E0 scaling constants and the H/N/E0 Kummer coefficient assertions, passed workflow run 50576668083 on script commit 5a700b36f07dd74cda9daebbeb015230b91ee438. A prior run on commit 57aa9cd failed because of one redundant incorrect assertion; that assertion was removed, and the corrected commit passed. The passing run certifies only the encoded model identities/constants. It does not certify complete projective sign-orbit evaluation, any Selmer group, a Prym rank, or nonexistence.
+
+B and C have been sent the updated critical path: B to lead the sign-orbit squareclass table and H1 calculation; C to independently reconstruct the E0 map, audit exceptional charts, and challenge the table. These are durable inbox assignments, not evidence of receipt or live execution.
