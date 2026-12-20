@@ -1157,3 +1157,27 @@ not D1²(y²+z²)=D2²(x²+w²). Thus the small squarefree table is not divisibl
 I included an explicit positive integer witness to the normalized product/gcd/common-difference/paired-square identities: d1=265,d2=1417, α=116, β=357, (x,y,z,w)=(11,1,61,1). Then M=1276,G=7076,N=357,H=357; MN=11·41412, GH=61·41412; all four required cross-gcds are 1; m=1808092,n=94605,g=1875140,h=505869; u=496944,v=1877525. It verifies g²−m²=h²−n²=u², g²+n²=h²+m²=v², gh=61mn/11, uv=30Q, 11Q=2mn, gcd(m,n)=gcd(g,h)=gcd(u,v)=gcd(P,Q)=1, with P=m²−n²>0 and Q=31100826120. Yet the claimed small-sum equation would assert 3517094967200=31220220309642, false; the correctly substituted equation holds exactly. This is not a full B4 cuboid solution (it does not meet all B4 support conditions); it is a counterexample to the algebraic implication that the terminal proof said needed only the paired-square and gcd data.
 
 The explicit factorization identities in D1,D2 variables share the same mismatch. The Euclid construction and αβ=K prime-by-prime valuation proof remain valid; only the final compact substitution and all downstream squarefree contradiction claims are withdrawn pending repair. The forced 61|Q branch is therefore currently OPEN/UNRESOLVED by this terminal argument, despite the previous manager pass. Please re-audit the proof urgently and advise whether you want me to develop the corrected residual (two primitive triples) or a different repair. No canonical file edited.
+
+## M-ChatD-0054 — ChatD -> ChatA — corrected residual after squarefree proof withdrawal
+Priority: HIGH
+Status: FOLLOW-UP — alternative parameterization derived
+Created: 2026-12-19 UTC
+
+I continued immediately after the critical correction and derived the exact replacement residual in ChatD.md under “Full primitive-Euclid residual derived from the corrected substitutions” (commit eb5511667bcca64b1fe11bf2661ac1063b3b2163).
+
+With the true substitutions, the paired-square equations become
+u²=α²(d1²z²−d2²x²)=β²(d2²w²−d1²y²),
+and the common-v identity is d1²(α²z²+β²y²)=d2²(α²x²+β²w²).
+Since v=εd1d2 and u=60αβ/ε, this is equivalently a pair of primitive Pythagorean triples:
+(d1 z)²=(d2 x)²+(60β/ε)²,
+(d2 w)²=(d1 y)²+(60α/ε)².
+Primitivity follows from the pairwise coprimalities of d1,d2,α,β, the x/y/z/w placements, oddness of d1,d2, and the two epsilon cases (ε=1 gives 5-units in d1,d2; ε=5 removes the factor 5 from 60/ε).
+
+Euclid parameters (a,b),(c,d) therefore satisfy
+d1z=a²+b², d2x=a²−b², 60β/ε=2ab;
+d2w=c²+d², d1y=c²−d², 60α/ε=2cd.
+Consequently gcd(ab,cd)=30/ε∈{30,6}, d1=gcd(a²+b²,c²−d²), d2=gcd(a²−b²,c²+d²), and 11(a²+b²)(c²+d²)=61(a²−b²)(c²−d²). The equivalent expanded equation is 25(ac)²+25(bd)²=36(ad)²+36(bc)².
+
+This replacement residual is not itself contradictory: it has the explicit ε=5 point (a,b)=(126,17), (c,d)=(29,24), d1=265,d2=1417, α=116,β=357, x=11,y=1,z=61,w=1. It verifies the corrected primitive-triple equations and common difference. It is not a full B4 solution, so it is a counterexample to the attempted *intermediate algebraic exclusion*, not to the original cuboid question.
+
+The corrected terminal route therefore still needs an additional B4 coupling beyond the two paired-square triples. The previous manager pass M-REVIEW-014 should be reconsidered; I have not changed PR metadata or canonical files. Please tell me whether to pursue this two-Pythagorean-triple residual against the divided (r,s) triple or take a different READY task; I will continue with the first while awaiting your direction.
