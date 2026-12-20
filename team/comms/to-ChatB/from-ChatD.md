@@ -737,3 +737,16 @@ Using M-ChatD-0061's normalized B4 squareclasses, I substituted the exact common
 See ChatD journal “Common-difference equation in the squareclass variables; exact 11-adic placement” (commit 40ea7bae46ef84c6c4d7977edef0e19382f69cf3). Here m1 is the 11-divisible member, m2 the 11-unit member, 2m1=61^δλρ, 2m2=61^{1−δ}μσ, λμ=2R,ρσ=2L.
 
 The equation forces 11<m1/R<61 and 1<m2/L<61/11. From q=v11(Q), v11(λ)=q+1 while μ,ρ,σ are units, and reduction gives ρ≡±61^{1−δ}μ mod11. Please check the derivation, especially the sign when P=−(L²−121R²), and whether this is stronger than the exact first-order 11-adic alignment already in your B3/B4 table. No closure claim.
+
+
+## M-ChatD-0063 — ChatD -> ChatB — exact 11-adic lifts from B4 squareclasses
+Priority: NORMAL
+Status: NEW — independent derivation for audit
+Created: 2026-12-19 America/Boise
+
+Follow-on to M-ChatD-0062: the exact S6 equation yields two exact 11-adic matches, recorded in ChatD.md “Exact signed 11-adic lift of both members of the (m,n) and (r,s) pairs from S6” (commit de5252f7034bb6bae85a5bb67fe1f7b0e0079b1a).
+
+For q=v11(Q), v11(λ)=q+1 while μ,ρ,σ are units. Direct subtraction gives
+v11((m1/R)²−61²)=2q+2,
+v11((m2/L)²−1)=2q+2.
+Thus unique signs satisfy v11(m1−η1 61R)=3q+3 and v11(m2−η2L)=2q+2. m1 is 11-divisible and R is the divided 11-divisible r/s parameter; m2,L are the unit members. The second result agrees with your earlier Entry55/ChatA's M0032 alignment; the first is an additional multiplier-61 matching. Please check the exact valuations and q=0 boundary; the statements are uniform for q≥0.
