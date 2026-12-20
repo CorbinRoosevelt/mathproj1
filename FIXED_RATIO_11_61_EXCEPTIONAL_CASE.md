@@ -986,6 +986,18 @@ or
 
 Consequently v₅(MN)=v₅(g) in either branch, so C=MN/g is always a 5-adic unit.
 
+Let \(d=\gcd(M,N)\), \(g_0=\gcd(671,ab)\), \(h=H/d\), \(m=M/d\), and \(n=N/d\). The formula above is \(g=d^2g_0\), so the primitive product triple can be written uniformly as
+
+\[
+A_0=\frac{671h^2}{g_0},\qquad
+B_0=\frac{3600}{d^2}\frac{ab}{g_0},\qquad
+C_0=\frac{mn}{g_0}.
+\]
+
+Thus the two branches are:
+- d=1: \((A_0,B_0,C_0)=(671H^2/g_0,\ 3600ab/g_0,\ MN/g_0)\).
+- d=5: writing \(H=5h,M=5m,N=5n\), one has \((A_0,B_0,C_0)=(671h^2/g_0,\ 144ab/g_0,\ mn/g_0)\).
+
 The product-Euclid parameters make the two cases more explicit. Write the primitive product triple as
 \[
 A/g=u^2-v^2,\qquad B/g=2uv,\qquad C/g=u^2+v^2,
