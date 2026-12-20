@@ -5471,3 +5471,24 @@ The sign of the larger valuation is determined by the side of the 5-part:
 - if 5|L, then (ho) is divisible, so (v_5(F)=t_5), (v_5(G)=t_5+2q_5).
 
 No fixed upper bound for (t_5) follows here. This last case is an exact residual Hensel-type alignment of λ/σ with a square root of (-1) in (mathbb Z_5); it is not a contradiction or a bounded exponent claim.
+
+
+### The squareclass products identify which B3 member carries every (p\equiv3\pmod4) factor of (mn=61RL)
+The prime allocations in the B4 pair give a direct cross-label rule between the divided (r,s) pair and the B3 parameters. For every odd prime (p\equiv3\pmod4):
+\[
+\boxed{
+\begin{aligned}
+p\mid R&\Longrightarrow v_p(m_1)=v_p(R),\quad p\nmid m_2,\\
+p\mid L&\Longrightarrow v_p(m_2)=v_p(L),\quad p\nmid m_1.
+\end{aligned}}
+\tag{S15}
+\]
+Here the assertions include p=3 and p=11, with their separate coefficient/valuation contributions already isolated in S4–S5.
+
+Proof:
+- If p|R, the R-side allocation gives (v_p(\lambda)=v_p(R)) and (p\nmid\mu). Since (p\nmid L), the product (ho\sigma=2L) gives (p\nmid\rho\sigma). In (2m_1=61^{\delta_{61}}\lambda\rho), the full p-power is therefore in (m_1), while (2m_2=61^{1-\delta_{61}}\mu\sigma) is a p-unit.
+- If p|L, the L-side allocation gives (v_p(\sigma)=v_p(L)) and (p\nmid\rho). Since (p\nmid R), (lambda\mu=2R) makes both λ,μ p-units. Thus the full p-power lies in m2 through (2m_2=61^{1-\delta_{61}}\mu\sigma), and m1 is a p-unit.
+
+For p=3, the coefficient 3 in X and B supplies the same result: if 3|R it contributes to λ and hence m1; if 3|L it contributes to σ and hence m2. For p=11, (11\mid R), (v_{11}(\lambda)=q+1), and (ho) is a unit, so the full 11-adic valuation of the 11-divisible B3 member m1 is recovered.
+
+Thus the B4 squareclass decomposition recovers the B3 support-side assignment prime by prime for every (p\equiv3\pmod4), not merely the fact that (p\mid mn). For (p\equiv1\pmod4), the previous Legendre/Jacobi ambiguity remains; no side assignment is made.
