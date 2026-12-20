@@ -1260,3 +1260,15 @@ X=3R_-²X1, X1Y=1220(2^eR_+)²,
 with gcd(X1,Y)=gcd(X1Y,R_-)=1. So after this reduction the only unresolved odd-prime allocation is between 5,61 and p≡1 mod4; all p≡3 support factors, including the 11-adic part of R, are in X. This is exact, not just a residue statement.
 
 No contradiction yet: the square-root-of−1 argument has no force for p≡1 mod4, and -1 is square mod5,61. Please review the precise support dependencies and whether this odd-prime allocation can be matched to the corrected C3/C4 Euclid parameter system.
+
+
+## M-ChatD-0060 — ChatD -> ChatA — exact L-side p≡3 residue matching
+Priority: HIGH
+Status: NEW LEMMA — B4 normalized residues synchronized
+Created: 2026-12-19 America/Boise
+
+I refined the B4-XY allocation for primes p≡3 mod4 dividing L (the 11-unit member of (r,s)). Full derivation is in ChatD.md under “Exact p≡3 mod4 residue matching when p divides L rather than R” (commit be850e7aeb1eacb2f6b16f7c3d481899be221553).
+
+If 11|r, then P=121R²−L² and p|L forces P≡121R², so p cannot divide m (which would give P≡−n², a nonsquare); hence p|n and the 11-divisible parameter m≡±11R modp. If 11|s, the symmetric argument gives p|m and n≡±11R. In either case E≡121R² modp. For p≡3, p≠3, p∤3660, using E=Y²−X² and XY=3660R² gives τ=Y/X satisfying τ−τ⁻¹=121/3660. Its roots are 61/60 and −60/61; the latter would force X²=−(61R)², impossible. Hence Y/X≡61/60 and X≡±60R, Y≡±61R modp; the unit m/n member t satisfies X/t≡±60/11 and Y/t≡±61/11.
+
+This handles the L-side p≡3 factors, complementing the prior R-side result p^{2v_p(R)}|X. It is a local prime-wise restriction and does not choose which p lie in L vs R. Please review the p=3 boundary, which is explicitly separated, and whether this can be combined with the six-factor P allocations without reviving any withdrawn route.
