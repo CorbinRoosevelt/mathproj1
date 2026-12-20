@@ -2071,3 +2071,48 @@ For \([0:1:0:-1]\), use the chart \(n=-1\). The same equation for \(s^2\) holds,
 These are precisely \(O\) and the three nonzero rational 2-torsion points of \(E\). In particular the four boundary points are not arbitrary extraneous points: under the explicit genus-one isomorphism they form \(E[2](\mathbb Q)\). They remain inadmissible for the positive B3/B6 branch because at least one Euclid parameter in each has vanished.
 
 **Evidence status: PROVED** by the explicit map and local expansions above. No claim is made about whether \(E(\mathbb Q)\) has any other rational points, or whether any such point meets the positive primitive B3/B6 conditions.
+
+
+## 37. Explicit positive rational point on \(C\) excluded only by the 11-denominator condition
+
+The arithmetic distinction in §33 can be illustrated by a non-boundary rational point with all four coordinates positive, both Euclid pairs primitive, and both pairs of opposite parity.
+
+The Weierstrass point
+\[
+(x,y)=(-305,9760)
+\]
+lies on \(E:y^2=x(x-671)(x+625)\), since
+\[
+(-305)(-976)(320)=95\,257\,600=9760^2.
+\]
+Applying the inverse map of §35 gives
+\[
+t=\frac{61}{29},\qquad u=2,\qquad
+[r:s:m:n]=\left[1:\frac{22}{29}:\frac{61}{29}:2\right]
+=[29:22:61:58].
+\]
+Direct verification:
+\[
+61\cdot29\cdot22=11\cdot61\cdot58=38\,918,
+\]
+\[
+29^2-22^2=841-484=357=3721-3364=61^2-58^2.
+\]
+Also
+\[
+\gcd(29,22)=\gcd(61,58)=1,
+\]
+and both parameter pairs have opposite parity with the positive orderings \(29>22\), \(61>58\). The common difference is \(P=357>0\).
+
+However,
+\[
+mn=61\cdot58=3538=11\cdot321+7,
+\]
+so \(11\nmid mn\). The reconstructed parameters are therefore
+\[
+Q=\frac{2mn}{11}=\frac{7076}{11}\notin\mathbb Z,\qquad
+Q_1=\frac{2rs}{121}=\frac{1276}{121}\notin\mathbb Z.
+\]
+Indeed \(rs=638=11\cdot58\) has exactly one factor of 11, as predicted by §33.5 when \(11\nmid mn\).
+
+Thus \(C(\mathbb Q)\) contains a strictly positive, primitive-pair, opposite-parity, ordered point that still does not lift to integral B3/B6 data. This is an exact example of why the 11-divisibility condition cannot be omitted from the projective arithmetic lifting criterion. It is not an admissible solution of the original branch and is not a counterexample to any cuboid exclusion.
