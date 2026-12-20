@@ -18,6 +18,7 @@ from importlib.util import spec_from_file_location,module_from_spec
 from io import StringIO
 from pathlib import Path
 from fractions import Fraction
+import argparse
 import subprocess,shutil
 import sympy as sp
 
@@ -27,6 +28,7 @@ GP_LIBRARY=Path("/tmp/ell.gp")
 D1=3842
 D2=-1
 THETA_POLY="y^4-7682*y^2+3843^2"
+MODEL_TIMEOUT=2400
 
 
 def load_source():
@@ -129,6 +131,10 @@ def descends_to_quadratic(a4,a6):
 
 
 def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--model-index",type=int,required=True,
+                        help="stable index 0 or 1 in the audited full-K model table")
+    args=parser.parse_args()
     if not GP_LIBRARY.exists():raise RuntimeError("download /tmp/ell.gp first")
     gp=shutil.which("gp")
     if gp is None:raise RuntimeError("PARI/GP is required")
@@ -155,29 +161,40 @@ def main():
             records.append((coset,kind,indices,P,tP,I,J,a4theta,a6theta))
 
     counts={c:sum(1 for rec in records if rec[0]==c) for c in ("P0","P1")}
-    print("Degree-four K=Q(i,sqrt(3842)) models:",len(records),counts)
+    print("Degree-four K=Q(i,sqrt(3842)) models:",len(records),counts,flush=True)
     assert counts=={"P0":1,"P1":1}
-
+    if not 0 <= args.model_index < len(records):
+        raise ValueError(f"model index must be in 0..{len(records)-1}")
+    coset,kind,indices,P,tP,I,J,a4,a6=records[args.model_index]
+    a4p=gp_polynomial(a4)
+    a6p=gp_polynomial(a6)
     lines=[f'\\r {GP_LIBRARY}',
            "default_ell(); default(parisizemax,2000000000); allocatemem(512000000);",
-           f'pol={THETA_POLY}; bnf=bnfinit(pol); if(!bnfcertify(bnf),error("base field class group uncertified")); Y=Mod(y,pol);']
-    for i,rec in enumerate(records):
-        coset,kind,indices,P,tP,I,J,a4,a6=rec
-        a4p=gp_polynomial(a4);a6p=gp_polynomial(a6)
-        lines += [
-            f'E{i}=[0,0,0,Mod({a4p},pol),Mod({a6p},pol)];',
-            f'rank{i}=bnfellrank(bnf,E{i});',
-            f'if(type(rank{i})==t_VEC,fac{i}=nffactor(bnf.nf,x^3+Mod({a4p},pol)*x+Mod({a6p},pol));n2_{i}=sum(j=1,matsize(fac{i})[1],poldegree(fac{i}[j,1])==1);print("MODEL {i} {coset} {kind} {indices} P={P}: ",rank{i}," linear 2-torsion roots=",n2_{i}," rank upper=",rank{i}[2]-if(n2_{i}==3,2,if(n2_{i}==1,1,0))," method=",if(n2_{i}==0,"GRH generic 2-descent","2-torsion descent")),print("MODEL {i} FAILED"));'
-        ]
-    lines.append("quit")
-    run=subprocess.run([gp,"-q","-s","512000000"],input="\n".join(lines)+"\n",
-                       text=True,capture_output=True,timeout=1800,check=True)
-    print(run.stdout)
+           f'pol={THETA_POLY}; bnf=bnfinit(pol); if(!bnfcertify(bnf),error("base field class group uncertified"));',
+           f'E=[0,0,0,Mod({a4p},pol),Mod({a6p},pol)];',
+           'rank=bnfellrank(bnf,E);',
+           f'fac=nffactor(bnf.nf,x^3+Mod({a4p},pol)*x+Mod({a6p},pol));',
+           'n2=sum(j=1,matsize(fac)[1],poldegree(fac[j,1])==1);',
+           f'if(type(rank)==t_VEC,print("RESULT {args.model_index} {coset} {kind} {indices} P={P}: ",rank," linear 2-torsion roots=",n2," rank upper=",rank[2]-if(n2==3,2,if(n2==1,1,0))," method=",if(n2==0,"GRH generic 2-descent","2-torsion descent")),print("MODEL FAILED"));',
+           "quit"]
+    print(f"START full-K model {args.model_index}: {coset} {kind} {indices} P={P}",flush=True)
+    try:
+        run=subprocess.run([gp,"-q","-s","512000000"],input="\\n".join(lines)+"\\n",
+                           text=True,capture_output=True,timeout=MODEL_TIMEOUT,check=True)
+    except subprocess.TimeoutExpired as exc:
+        print(f"TIMEOUT model {args.model_index} after {MODEL_TIMEOUT}s; no rank bound",flush=True)
+        if exc.stdout:
+            print("partial GP stdout:",exc.stdout,flush=True)
+        if exc.stderr:
+            print("partial GP stderr:",exc.stderr,flush=True)
+        raise
+    print(run.stdout,flush=True)
     if run.stderr.strip():
-        print("PARI stderr:",run.stderr.strip())
+        print("PARI stderr:",run.stderr.strip(),flush=True)
         raise RuntimeError("PARI reported errors; no rank bound is certified")
-    if " FAILED" in run.stdout or run.stdout.count("MODEL ")!=len(records):
-        raise RuntimeError("Not all degree-four models returned a rank bound")
+    if "MODEL FAILED" in run.stdout or f"RESULT {args.model_index} " not in run.stdout:
+        raise RuntimeError("Selected full-K Stoll twist did not return a rank bound")
+
 
 if __name__=="__main__":
     main()
