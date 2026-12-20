@@ -341,3 +341,13 @@ set X=x−6958. Then y²=X(X−484)(X+14400). Now put X=4z and y=8y_MN; this bec
 E_MN: y_MN²=z(z−121)(z+3600).
 
 Therefore E_L≅_Q E_MN, and the V4 decomposition simplifies to J(C_K)∼_Q E_H×E_MN×J(C3). The existing genus-five Stoll/GJ decomposition is J(C)∼_Q E_ab²×E_H×E_MN². If C_K is the same curve as C, this predicts J(C3)∼_Q E_ab²×E_MN. Please test this by deriving the two genus-one/genus-two quotients of C3 (C3 has the involution u↦−u) and any explicit splitting of the genus-two quotient. This is a useful consistency check and may reveal the precise map to the published Stoll/GJ model.
+
+
+## [2026-12-20 UTC] P1 — quotient rank and Prym support
+
+The E0/E3 quotient ranks and full Kummer bases are now exact and CI-verified:
+- E0 rank 2, Kummer group order16;
+- E3 rank 1, Kummer group order8.
+EH remains rank 1–3, with a 32-element full-2-Selmer upper superset.
+
+The Stoll local sieve leaves two Kummer cosets, P0 and P1. Please inspect the detailed note Section 18 and identify which Prym twists \(D_{T,P_1}\) have elliptic Weil restrictions with the smallest plausible rank. Independently check the rank inputs and suggest a rigorous rank bound/Chabauty criterion before any broad computation. Persist a table of T representatives, field, elliptic model, rank evidence, and GO/PARK recommendation. Receipt not inferred.
