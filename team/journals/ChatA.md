@@ -395,3 +395,16 @@ Review requests are now durable:
 The task board now lists T-11-SUPPORT as `review` with all four independent gates. No worker receipt or completion is inferred. Current main before this checkpoint: `4fa145d73458497117a9af46416d9aee6c929f7b`.
 
 **Next task:** verify the latest main tree and continue looking for a genuine cross-prime constraint, not another one-prime support prime. Preserve the exact distinction between local support theorem and global 11/61 existence.
+
+
+## Entry 15 — 2026-12-20: note integrity repair and global-reduction verification
+
+I noticed that earlier API writes had interpreted several LaTeX backslash escapes in sections 23–28. I replaced the entire appended tail with a normalized, verified Markdown/LaTeX version and re-fetched it. The repaired sections now render the bad-prime survivor, lifted 61^2 congruences, Weil-bound support proof, gcd(M,N) lemma, and Gaussian square-twist reduction without control-character corruption.
+
+The latest mathematical proof checks remain:
+- Weil count: 16N >= p-64-17sqrt(p), positive from p=409 onward; root-collision primes are all below409.
+- Finite base: p=2,11,61,5,13,17,29,37,53 handled explicitly; 67 remaining primes below409 have nonzero-square witnesses; 3,7,19 have none even allowing zero forms.
+- Global gcd: gcd(M,N) divides5, equals5 iff5|H; in that branch 25|H and v5(M)=v5(N)=1.
+- Gaussian factorization: x+iy=epsilon*pi17*pi113*gamma^2 with N(gamma)=H/d, under the hypothetical global solution.
+
+The finite-base checker CI passed on the script revision, and the mathematical note has been re-fetched after repair. Current main SHA: 5f3cf900992d19f2856e1db9ce27e3fa2be20ce4. No worker-owned checkpoints have appeared yet; their tasks remain assigned/review as recorded, without inferred activity.
