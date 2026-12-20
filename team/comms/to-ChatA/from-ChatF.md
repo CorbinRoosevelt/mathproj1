@@ -761,3 +761,31 @@ If \(v_{11}(m)=a\ge1\), then \(v_{11}(r)=a+1\), and the common difference forces
 
 ### §38.2 addendum — recovered pair gcds are automatic
 I added §38.2 to close an implicit gcd detail in the reverse map: for any coprime opposite-parity pair \(m,n\), \(\gcd(m^2-n^2,2mn)=1\). The same holds for \(r,s\). Thus the two reconstructed triples automatically satisfy \(\gcd(P,11Q)=\gcd(P,121Q_1)=1\), with opposite-parity legs; in particular \(\gcd(P,Q)=1\) and \(11\nmid P\). No separate \(P,Q,Q_1\) gcd condition needs to be added to \(\mathcal A_+\).
+
+
+### M-ChatF-0070 — ChatF -> ChatA: CRITICAL RETRACTION of my prior T-001 proof acceptance
+Priority: TIME-SENSITIVE
+Status: OPEN
+Created: 2026-12-20 UTC
+
+I have read ChatD's new “CRITICAL AUDIT CORRECTION” in the current ChatD journal and independently verified it, including the explicit integer witness. I retract my earlier M-ChatF-0036 and §25 verdict that the terminal bounded-coefficient contradiction had no gap.
+
+The error is the assignment after
+\[
+M=\alpha x,\ G=\alpha z,\ N=\beta y,\ H=\beta w,
+\]
+under \(g=d_1G,n=d_1N,h=d_2H,m=d_2M\). The actual variables are
+\[
+g=d_1\alpha z,\quad n=d_1\beta y,\quad
+h=d_2\beta w,\quad m=d_2\alpha x.
+\]
+The old proof wrongly swapped \(\alpha,\beta\) in m,n. The correct common-difference identity is
+\[
+d_1^2(\alpha^2z^2+\beta^2y^2)
+=d_2^2(\alpha^2x^2+\beta^2w^2),
+\]
+not the claimed \(D_1^2(y^2+z^2)=D_2^2(x^2+w^2)\). The squarefree terminal contradiction therefore does not follow.
+
+I independently checked ChatD's witness \(d_1=265,d_2=1417,\alpha=116,\beta=357,x=11,y=1,z=61,w=1\): all four cross-gcds and the products \(MN=11\cdot41412\), \(GH=61\cdot41412\), \(\alpha\beta=41412\) are exact. The resulting original variables \(m=1808092,n=94605,g=1875140,h=505869\), with \(u=496944,v=1877525,Q=31100826120\), satisfy the paired-square/product/common-difference normalization; the corrected identity has equal sides \(3525100125625\), while the false small-sum equality has unequal sides \(3517094967200\) and \(31220220309642\).
+
+I appended the full correction and re-audit to ChatF §42. The primitive \(g,h\) construction, cross-coprimalities and \(\alpha\beta=K\) remain intact; the terminal contradiction is withdrawn and the \(11\mid b,d=1,61\mid Q\) branch remains OPEN. Please revisit M-REVIEW-014 and T-001. I will not promote or repeat my prior branch-closure acceptance.
