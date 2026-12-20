@@ -181,6 +181,28 @@ assert 2*A == 7442
 assert 2*A - 6958 == 484 == 4*121
 assert 2*A + 6958 == 14400 == 4*3600
 
+
+# Coefficient dictionaries make the two substitution identities executable,
+# rather than relying only on the explanatory derivation above. Keys are
+# (power of u, power of X).
+f1_substitution = {
+    (4, 2): 1, (2, 1): -2*S, (0, 0): S*S-A**3,
+    (4, 0): -A, (2, 0): K,
+}
+f1_quotient_relation = {
+    (4, 2): 1, (2, 1): -L, (4, 0): -A, (2, 0): K,
+}
+assert f1_substitution == f1_quotient_relation
+
+f2_substitution = {
+    (4, 2): 1, (2, 1): -2*A, (0, 0): A*A-A*A,
+    (4, 0): -1, (2, 0): 6958,
+}
+f2_quotient_relation = {
+    (4, 2): 1, (2, 1): -2*A, (4, 0): -1, (2, 0): 6958,
+}
+assert f2_substitution == f2_quotient_relation
+
 # The E_L scaling x=7442*X, y=7442*Z gives
 # y^2=(x^2-7442^2)*(x-6958).
 # Under x=4*z+6958, y=8*y_MN, the right side is
