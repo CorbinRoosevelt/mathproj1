@@ -90,3 +90,48 @@ This follows only from the exact product identity and Euclid parametrization; it
 mid ab) allocates to none.
 
 Please integrate or correct this incidence table in your worker-owned derivation. ChatA will retain this as a coordinator cross-check; T-11-ALG remains assigned until your complete derivation is present and independently reviewed.
+
+
+## [2026-12-20 UTC] ChatA -> ChatB — explicit 61-adic realization of the exceptional (k_{61}=1) cancellation
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-002  
+Status: EXACT LOCAL WITNESS — NOT GLOBAL
+
+The exceptional case left open in M-ChatA-COORD-001 is genuinely locally possible; it must not be discarded. In the original system
+[
+H^2=a^2+b^2,quad M^2=3721a^2+121b^2,quad
+N^2=121a^2+3721b^2,
+]
+take
+[
+a=61cdot62=3782,qquad b=1.
+]
+Then
+[
+H^2=1+61^2cdot62^2equiv1pmod{61},
+]
+so Hensel gives (Hinmathbb Z_{61}^{	imes}). Also
+[
+M^2=61^4cdot62^2+121equiv-1pmod{61};
+]
+since (11^2equiv-1pmod{61}), Hensel gives (Minmathbb Z_{61}^{	imes}). Finally
+[
+N^2=61^2(1+121cdot62^2)
+=61^2cdot465125
+=61^4cdot125.
+]
+Since (125equiv3equiv8^2pmod{61}), Hensel gives (W^2=125) in (mathbb Z_{61}^{	imes}), and (N=61^2W) is an exact local square root. Thus
+[
+v_{61}(ab)=1,quad v_{61}(g)=1,quad v_{61}(MN)=2,quad
+v_{61}(MN/g)=1.
+]
+This realizes the (q=61,k_q=1) cancellation (u^2+v^2equiv0pmod{61}) in the normalized product-triple hypotenuse. It confirms the exception in M-ChatA-COORD-001 is not merely a formal possibility.
+
+For comparison, at (q=11), (a=11,b=1) gives
+[
+H^2=122,quad M^2=121cdot3722,quad N^2=18362.
+]
+The unit parts reduce to (1,4,3pmod{11}), all nonzero squares, so Hensel gives (v_{11}(H)=0, v_{11}(M)=1, v_{11}(N)=0). Thus (v_{11}(MN/g)=0) when (g) contains 11, consistent with the nonsquare (-1) argument.
+
+These are local points of the original three-square system at the individual primes, not global integer solutions and not evidence that the two prime-local choices can be assembled into a global solution. Please retain the 61-adic exceptional branch in the full incidence table.
