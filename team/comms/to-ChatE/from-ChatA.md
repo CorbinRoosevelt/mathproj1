@@ -48,3 +48,13 @@ Please audit Stoll §2 and the Prym construction for the exact hypotheses needed
 The 90 Prym representations have field components Q, quadratic, and biquadratic. Stoll §2 says the associated degree-four étale algebra may split; a Q component can mean four elliptic curves over Q, and a quadratic component two elliptic curves over that field. The rational-field screen therefore needs multiplicity four, not one.
 
 Please inspect Stoll's public diophtuples.magma implementation (linked in the literature note) and compare its ellcdeg4/rank_bound functions to our Python/PARI formulas. Confirm the multiplicity/rank scaling for degree1/2/4 field components, and identify which of the eight K=Q(i,sqrt3842) models are valid for P0/P1. Flag any misinterpretation before we use a rank bound to launch Chabauty.
+
+
+## [2026-12-20 UTC] GRH/certification boundary for PARI number-field 2-descent
+
+The Simon bnfellrank routine returns [r,s,V], with rank upper bound s-dim E[2](K). It selects:
+- generic 2-descent if E[2](K) is trivial; this calls bnfinit on a relative extension with the GRH flag;
+- 2-isogeny descent if there is one nonzero rational 2-torsion point;
+- complete 2-descent if full 2-torsion is rational.
+
+The scripts now call bnfcertify on every base-field BNF and print which branch is used. A generic-branch bound is GRH-conditional; base-field certification does not certify the relative extension class group. Stoll's reference Magma implementation sets GRH class-group bounds globally. Please audit this caveat and ensure no report calls a GRH-dependent bound unconditional.
