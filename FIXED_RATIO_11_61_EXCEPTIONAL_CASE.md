@@ -733,3 +733,68 @@ are quadratic residues modulo (p). The only primes in this range for which no su
 oxed{3,7,19.}
 ]
 Thus the elementary all-unit residue screen yields no additional support prime up to 5000. This is a finite computation only; it does not prove that no further obstructing prime exists above 5000. The bounded scan is included in the same standard-library checker linked in §23.
+
+
+## 26. Complete classification of one-prime support obstructions
+
+The support condition (399mid ab) is not only necessary: it is the **complete set of odd primes forced by one-prime local solubility**. More precisely, for every prime (p\notin\{3,7,19\}), there exists a (p)-adic solution of the three square equations with (a,b) both (p)-adic units. This is a local existence statement prime by prime, not a single global pair ((a,b)).
+
+Put
+[
+L_1(T)=T,quad L_2(T)=1+T,quad
+L_3(T)=3721T+121,quad L_4(T)=121T+3721.
+]
+When (a,b) are units, (T=(a/b)^2) must be a nonzero square and the four (L_i(T)) must be quadratic residues (zero is allowed for this necessary test).
+
+### The three forced primes
+
+Direct finite-field checks give:
+- (p=3): the only nonzero square (T) is 1, but (L_2(1)=2) is a nonsquare.
+- (p=7): the only nonzero square (T) passing (L_1,L_2) is 1, but (L_3(1)=3842equiv6pmod7) is a nonsquare.
+- (p=19): the only nonzero squares passing (L_1,L_2,L_3) are (T=5,16); the corresponding (L_4) residues are 13 and 14, both nonsquares.
+
+Thus a primitive global solution must have (3cdot7cdot19mid ab).
+
+### All primes (pge409)
+
+For (pge409), the four linear polynomials (L_i) have distinct roots modulo (p). The possible collision primes divide one of
+[
+121,quad3721,quad3600,quad3600cdot3842,
+]
+whose prime factors are all below 409.
+
+Let (chi) be the quadratic character and let (R) be the four roots. For each nonempty subset (Ssubseteq{1,2,3,4}), the product (F_S=prod_{iin S}L_i) is squarefree of degree (k=|S|). The Weil bound gives
+[
+left|sum_{tinmathbb F_p}chi(F_S(t))ight|
+le (k-1)sqrt p.
+]
+The number (N) of (t
+otin R) for which all four (L_i(t)) are nonzero squares is
+[
+16N=sum_{t
+otin R}prod_{i=1}^4(1+chi(L_i(t))).
+]
+Expanding, removing the four roots costs at most 4 in each of the 15 nonempty character sums. Since
+[
+sum_{arnothing
+e Ssubseteq{1,2,3,4}}(|S|-1)
+=6+8+3=17,
+]
+we obtain
+[
+16Nge p-4-60-17sqrt p
+=p-64-17sqrt p.
+]
+This is positive for every (pge409): at (p=409), (345^2=119025>289cdot409=118201), and the lower-bound expression increases thereafter. Hence such a (t) exists. Taking (b=1), a (p)-adic square root (a^2=t), and Hensel-lifting the three nonzero square residues gives a local solution with (a,b) units.
+
+### The finite base primes below 409
+
+The exact finite check is encoded in the standard-library checker linked in §23:
+- (p=2): ((a,b)=(1,4)) gives all three right sides (1mod8).
+- (p=11,61): (T=3) makes all four (L_i(T)) nonzero square residues.
+- (p=5): (T=624=-1+5^4) makes (T,1+T,L_3(T),L_4(T)) all squares in (mathbb Q_5); the last two have valuation 2 and square unit parts.
+- (pin{13,17,29,37,53}): (T=p^2-1). Here (Tequiv-1pmod p), (1+T=p^2), and (L_3(T),L_4(T)equiv-3600,3600pmod p); since each such (pequiv1pmod4), these are square units.
+- For the remaining 67 primes below 409, exhaustive finite enumeration finds a (T) for which all four (L_i(T)) are nonzero square residues. The checker verifies this finite base list exactly.
+- For (p=3,7,19), it verifies that no (T) works even when zero values of the (L_i) are allowed.
+
+**Conclusion:** among odd primes, 3, 7, and 19 are exactly the primes forced to divide (ab) by the separate one-prime local tests. This proves the necessity of (399mid ab) and shows that no stronger product-of-primes support condition can come from a single prime in isolation. It does not solve the global problem: the (p)-adic witnesses for different primes need not arise from one common integer pair ((a,b)), and the individual square conditions at all primes remain coupled globally.
