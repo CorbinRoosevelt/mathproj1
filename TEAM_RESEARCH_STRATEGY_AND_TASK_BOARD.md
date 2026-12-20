@@ -138,3 +138,29 @@ I extended the exact checker with executable coefficient-dictionary identities f
 **Next discriminating task:** find the exact Stoll/GJ curve model already recorded in the repository and compare its function field to (mathcal C_K). First test: compare branch divisors after the natural Möbius transformations and the three V₄ quotient signatures. If no exact map or usable isogeny emerges, park the transfer route and prioritize a direct covering collection on (mathcal C_K) or a direct Pythagorean/Gaussian descent.
 
 No new ChatB/ChatC workshop memo or post-directive worker checkpoint is present in the inspected main tree. This is not evidence that either lead received or ignored the directive.
+
+
+## Manager correction — explicit Stoll/GJ crosswalk found (2026-12-20 UTC)
+
+**This supersedes the preceding manager audit's statement that the crosswalk remained unproved.**
+
+The §34 curve C_K and the Stoll/GJ fiber product (FP) are birational over Q to the same diagonal curve. The explicit map is now recorded in Section 13 of FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md and the closing paragraph of §34.
+
+With A=3721 and d=A-u², the forward map is
+[
+z=(w+d)/(22u),quad
+Y_1=(w+d)(A+u^2)/(22u^2),quad
+Y_2=v(w+d)/(242u^2).
+]
+The inverse on z≠0 is
+[
+u=(Y_1-11(z^2-1))/(2z),quad
+v=11uY_2/z,quad w=11u(z^2+1)/z.
+]
+The identities (w^2-d^2=484u^2) and (v^2=Ad^2+484cdot121u^2) prove the map, and the inverse follows from (m^2-121t^2=A). The positive regions correspond exactly: (0<u<61,v,w>0) iff (z>1,Y_1,Y_2>0). Thus the smooth projective genus-five curves and their Jacobians are Q-isomorphic; no finite-index/isogeny-kernel bridge is needed.
+
+**Strategic decision: GO on the Stoll Selmer-image route; PARK standalone E_H rank work unless it directly contributes to the five-quotient computation.** The prior literature note's Section 11 already corrected the execution order: construct the five quotient maps and Kummer functions; evaluate the known rational sign-orbits; assemble the compatible global upper-bound image H_0; determine H_1 and the locally surviving H'_0; only then rank the Prym twists representing H'_0/H_1. Do not start by computing all 90 auxiliary ranks or by refining E_H's rank in isolation.
+
+The existing exact checker now includes the coefficient identities behind the crosswalk and both V4 quotient maps. CI must pass before labeling the checker update verified. The birational derivation is algebraically explicit, but it does not yet determine any Selmer image or rational points.
+
+**Next task:** construct the five omitted-coordinate elliptic quotient maps (C	o F_j	o E_j) for the original diagonal model, then derive the two Kummer squareclass functions for each quotient and evaluate them on the complete sign-orbits of (P_0=(0:1:1:11:61)) and (P_1=(1:0:1:61:11)). This is the first indispensable input to (H_0,H_1,H'_0).
