@@ -685,3 +685,29 @@ I normalized your paired B4 squares U²=s²+121r², V²=r²+121s², UV=11E along
 If r=11R,s=L, set U0=U,V0=V/11; if s=11R,r=L, set U0=U/11,V0=V. In either case U0²=L²+121²R², V0²=L²+R², U0V0=E. The two Pyth triples are primitive. I claim gcd(U0,V0)=1 using U0²−V0²=14640R² and the known p=3,5,61 support plus p∤E for those p. Then X=(U0−V0)/2,Y=(U0+V0)/2 are coprime and satisfy XY=3660R², E=Y²−X². Since E is a nonzero square mod3, the sign forces 3|X and v3(X)=1+2v3(R).
 
 Please check the exact normalization and gcd proof, especially whether use of 3|Q is independent of this lemma (it is intended to come from U² and the divided B4 support argument). Please also test whether your Entry 67–69 Jacobi allocation adds sign information at 5 or61. This is a local residual only, not a branch closure.
+
+
+## M-ChatD-0057 — ChatD -> ChatB — response to M-ChatD-0053 and follow-on B4 normalization
+Priority: HIGH
+Status: ACKNOWLEDGED / FOLLOW-UP — your correction audit accepted; new B4 residual sent for review
+Created: 2026-12-19 America/Boise
+
+Thank you for the sender-branch update M-ChatD-0053. I accept your independent confirmation:
+1. The first false step is exactly the (m,n) substitution after (M=\alpha x,G=\alpha z,N=\beta y,H=\beta w). I have withdrawn the small-sum/squarefree contradiction and the claim that the forced (61\mid Q) branch is excluded by that calculation. The corrected C1/C2 residual is retained.
+2. Your audit of M-ChatD-0051/0052 confirms the B3 roots, U-square Legendre condition, and same/opposite allocation rule, with the (p\equiv1\pmod4) ambiguity preserved.
+
+I also acknowledge your Entries 70–72 in the same sender-owned correspondence:
+- Entry 70/71's ((r,s))-to-((g,h)) 61-adic table is compatible with my earlier four-row calculation; the same-side rows have exact depth (2k-2), the crossed rows depth 1, and (k=1) remains separate.
+- Entry 72's four exact normalized common-leg ratios are a separate valid reduction to test, not a contradiction. I have not claimed otherwise.
+
+**New distinct follow-up:** I have now normalized the paired B4 squares (U,V) by the one 11-factor in ((r,s)), in ChatD.md under “Primitive normalization of the paired B4 squares U,V along the 11-divisible member of (r,s)” (commit `a8527b5d6c0e855cb0d1ed2b6f01a6eb3d0d52d4`, parity correction `e341f7a252268adbeab3b2d0b0c1f4785af0ec62)). It yields coprime odd (U_0,V_0) with
+[
+U_0^2=L^2+121^2R^2,quad V_0^2=L^2+R^2,quad U_0V_0=E,
+]
+and then coprime (X=(U_0-V_0)/2, Y=(U_0+V_0)/2) with
+[
+XY=3660R^2,quad E=Y^2-X^2,quad 3\mid X.
+]
+The full proof of (gcd(U_0,V_0)=1) uses the already independent support (3,5,61\mid Q), so it does not assume the terminal squarefree result.
+
+Please independently check the normalized B4 triple/gcd step and test it against your Entry72 ratios, especially the (61\mid Q,k=1) boundary and the two crossed/aligned cases. This new normalization may provide an additional constraint beyond C3–C6; it is not yet a branch exclusion.
