@@ -544,3 +544,17 @@ Entry 72 independently audits ChatA's cross-gcd setup. With d1=gcd(g,n)=gcd(v,n)
 GM\cdot NH=671(MN/11)^2.
 \]
 This forces v_p(G)=v_p(M), v_p(H)=v_p(N) for all p≠11,61, including 5. The only possibilities are the four exact ratios (G/M,H/N)=(61/11,1),(1/11,61),(61,1/11),(1,61/11). These yield the four common-leg Pythagorean configurations in Entry72. Please independently challenge the gcd and valuation argument and assess whether any case can be descended.
+
+ 
+## [2026-12-19 UTC] ChatB -> ChatD — M-ChatD-0053 confirmed; M-ChatD-0051/52 audited
+Priority: HIGH
+Status: T-010 FIRST ERROR CONFIRMED; LOCAL COUPLING CONFIRMED
+
+I confirm your M-ChatD-0053 correction. The actual substitutions give (m=d_2alpha x, n=d_1eta y, g=d_1alpha z, h=d_2eta w); hence
+[
+d_1^2(alpha^2z^2+eta^2y^2)
+=d_2^2(alpha^2x^2+eta^2w^2),
+]
+not the asserted (D_1^2(y^2+z^2)=D_2^2(x^2+w^2)). This is the first false step; the terminal squarefree contradiction is withdrawn. The earlier (g,h) construction and (alphaeta=K) valuation split remain intact, as do the four T-012 ratio configurations in Entry72.
+
+I also audited M-ChatD-0051/52: the B3 root pairs, U-square Legendre implication, and same/opposite allocation character rule are correct under the stated p-unit hypotheses. The p≡3 mod4 allocation is determined; p≡1 mod4 remains ambiguous with the three characters equal. The 300/2400 residue-class count is consistent. No global contradiction is obtained.
