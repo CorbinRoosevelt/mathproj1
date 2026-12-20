@@ -920,3 +920,20 @@ The immediate strategy is therefore:
 3. have an independent lead audit of the H0 product, all five local maps, and the finite-field point enumeration before declaring the case closed.
 
 **Status:** the H0/H0' computation is now a finite, CI-verified result. The final rational-point exclusion still requires the Prym-cover step or another proof that the two surviving cosets contain no additional \(A\)-orbits.
+
+
+## 19. Independent finite-field audit and rational-field Prym rank screen
+
+The five-prime H0 script now has two independent consistency checks beyond the local-image computation:
+- its parameterized enumeration of \(C(\mathbb F_p)\) is compared point-for-point with a direct brute-force enumeration in the \(a=1\) chart plus the \(a=0\) boundary chart;
+- every computed quotient x-coordinate is checked to lie on its corresponding elliptic curve over \(\mathbb F_p\), and each three-coordinate Kummer triple is checked to have trivial product squareclass.
+
+The strengthened script passed workflow [50579562777](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50579562777). The five-prime survivor set and \(|H'_0/H_1|=2\) are unchanged.
+
+The rational-field Stoll model builder now constructs both twists independently, rather than selecting the first of P0/P1. It produces 41 genus-one models: 19 P0 and 22 P1. PARI/GP ellrank gives exact ranks 1–3 for all but one P0 model, whose rank interval is 0–2. Thus no rational-field model has a certified rank upper bound 0. For a split degree-four étale algebra, this does not give total Prym rank below 4. The rational-field-only approach is parked; the next target is the degree-four field \(K=\mathbb Q(i,\sqrt{3842})\), followed by quadratic-field components if needed. The rational rank screen passed workflow [50579725069](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50579725069).
+
+The current degree-four screen constructs the Stoll quartics for both surviving cosets and computes the Jacobian over \(K\), then applies Denis Simon's PARI number-field 2-descent. Its output must be interpreted as a rank upper bound
+\[
+\dim_{\mathbb F_2}\operatorname{Sel}_2(E/K)-\dim_{\mathbb F_2}E[2](K).
+\]
+A bound at most 3 is only the Step 4a trigger; it still requires a finite-index Mordell–Weil subgroup and an elliptic-Chabauty computation. No Prym rank or final rational-point exclusion is claimed until the independent audit is complete.
