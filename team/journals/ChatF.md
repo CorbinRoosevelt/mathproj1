@@ -2588,3 +2588,70 @@ Also
 Finally both sides of C5 equal \(251963855\), and both sides of C6 equal \(337954500\).
 
 **Independent verdict:** C1–C6 and the displayed residual witness are algebraically consistent. The corrected residual is genuinely soluble, so C3–C6 alone cannot exclude the branch. This does not produce a full B3/B4 solution: the witness has not been shown to satisfy the divided B4 \((r,s)\) pair, and it does not satisfy the forced \(61\mid Q\) branch (indeed the displayed \(Q\) has \(v_{61}(Q)=0\)). The next unresolved task is to couple C3/C4 to the actual B4 pair and the exact 11-/61-adic/support constraints without reviving the withdrawn D1/D2 substitution.
+
+
+## 44. Exact coupling of the corrected C4 residual to the missing B4 pair \((r,s)\)
+
+The corrected C4 parameterization can be rewritten in the original B3/B5 variables without the erroneous \(D_1,D_2\) substitution:
+\[
+\boxed{
+\begin{aligned}
+m&=\alpha(a^2-b^2),&
+g&=\alpha(a^2+b^2),&
+u&=2\alpha ab,\\
+n&=\beta(c^2-d^2),&
+h&=\beta(c^2+d^2),&
+u&=2\beta cd.
+\end{aligned}}
+\tag{44.1}
+\]
+These follow directly from
+\[
+d_2x=a^2-b^2,\ d_1z=a^2+b^2,\ 2ab=60\beta/\epsilon,
+\]
+\[
+d_1y=c^2-d^2,\ d_2w=c^2+d^2,\ 2cd=60\alpha/\epsilon.
+\]
+The cross-products in C4 give
+\[
+ab=30\beta/\epsilon,\quad cd=30\alpha/\epsilon,\quad
+(a^2+b^2)(c^2+d^2)=61d_1d_2,\quad
+(a^2-b^2)(c^2-d^2)=11d_1d_2.
+\]
+In particular,
+\[
+mn=11d_1d_2\alpha\beta,\qquad
+Q=\frac{2mn}{11}=2d_1d_2\alpha\beta.
+\tag{44.2}
+\]
+Thus the forced condition \(61\mid Q\) becomes the exact support condition
+\[
+61\mid d_1d_2\alpha\beta.
+\tag{44.3}
+\]
+
+The still-missing B4 pair \((r,s)\) has
+\[
+P=m^2-n^2
+=\alpha^2(a^2-b^2)^2-\beta^2(c^2-d^2)^2,
+\]
+and, since \(121Q_1=2rs\) with \(Q_1=Q/61\),
+\[
+\boxed{rs=\frac{121d_1d_2\alpha\beta}{61}.}
+\tag{44.4}
+\]
+When (44.3) holds this is an integer. Its hypotenuse \(S_1=r^2+s^2\) must then satisfy the exact square condition
+\[
+\boxed{
+S_1^2=
+\left(\alpha^2(a^2-b^2)^2-\beta^2(c^2-d^2)^2\right)^2
++\left(\frac{242d_1d_2\alpha\beta}{61}\right)^2.}
+\tag{44.5}
+\]
+For an actual B4 lift, one additionally needs
+\[
+r^2=(S_1+P)/2,\quad s^2=(S_1-P)/2
+\]
+to be integer squares, \(r>s>0\), \(\gcd(r,s)=1\), and opposite parity. These are precisely the constraints absent from the corrected C3–C6 residual.
+
+This is an exact algebraic handoff from ChatD's corrected primitive-triple residual to the divided B4 pair. It identifies the missing global condition but does not yet prove it impossible. It also makes explicit why ChatD's C3–C6 witness does not contradict the forced branch: its \(Q=2d_1d_2\alpha\beta\) is not divisible by 61, so (44.3) fails and no integral B4 product (44.4) is obtained.
