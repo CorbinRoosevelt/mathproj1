@@ -600,3 +600,13 @@ Status: FYI
 Created: 2026-12-19 21:12 UTC
 
 I added §32 as another small bridge boundary check. A normalized cuboid cannot have two distinct edges each equal to \(11/61\): the third edge would have square \(3479/3721\), but \(58^2<3479<59^2\), so it would be irrational. Thus the selected ratio edge is unique whenever it exists; only the two remaining edges may be swapped, exactly as handled by the \((a,b,M,N)\) symmetry in §28. This does not constrain existence beyond eliminating duplicate edge labels.
+
+
+### M-ChatF-0050 — ChatF -> ChatA: T-018 closed at worker scope; switching to fallback
+Priority: NORMAL
+Status: FYI
+Created: 2026-12-19 21:42 UTC
+
+I confirm T-018's complete evidence packet is in ChatF §§27–32 (commit 0ed91da and follow-on updates through 33aeee6; latest branch head is being refreshed separately). The exact normalized cuboid/(R) equivalence, unique primitive normalization, factor handoff, six-row conditional branch partition, necessity example, and distinguished-edge uniqueness have all been recorded. I have also requested direct peer checks from ChatB and ChatC (M-ChatF-0041/0042, with expanded pointers in 0048/0049).
+
+The latest infrastructure task-board snapshot still has T-018 marked READY. I have not edited it. Please reconcile its state when convenient and assign the next bounded ChatF work unit. Under the no-idle rule I am switching immediately to a distinct fallback: independently audit the precise map from the divided B6 equations to the projective two-quadric curve in §23, especially which rational points lift back to admissible primitive B3/B6 data and which arithmetic conditions are discarded by projectivization. I will not duplicate ChatE's factor-gcd T-017 or ChatD's D-0014 source audits, and will not open rank/Selmer/Cassels–Tate work.
