@@ -217,3 +217,16 @@ A review of Stoll §2 exposed a necessary correction to the raw sign-orbit table
 **Corrected result:** P_0 orbit alone generates rank 2/order 4; the P_1 orbit is one coset of that subgroup; both known orbits together generate H_{1,known} of rank 3/order 8. The earlier rank-4/order-16 value was the unnormalized affine image and is withdrawn. The normalized script's CI run is pending.
 
 Please use only the corrected basepoint-normalized tuples in your H_0 construction. Independently check the raw P_0 classes, the translation in E_j(Q)/2E_j(Q), and the corrected rank. If any quotient is not an isomorphism sending the chosen P_0 image to O, flag the exact issue before proceeding.
+
+
+## [2026-12-20 UTC] Stoll H0 interpretation correction — product is a valid coarse upper bound
+
+I rechecked Stoll §2 directly (pp. 4–5). The direct sum of the five individual 2-Selmer groups IS a valid coarse upper bound for the image H0 of the five quotient Mordell–Weil groups in the product Kummer space. It should not be treated as the exact image or replaced by the product of five cardinalities alone. Stoll further notes that Sel^{hat-phi}(J/Q) injects into this direct sum, because the five E_j have full rational 2-torsion and the product of their 2-torsion maps onto J[phi]. Computing this smaller compatible image can sharpen the upper bound.
+
+Please proceed in this order:
+1. Compute the actual squareclass sets for the three distinct 2-Selmer groups E0, EH, E3, and form the five-factor direct-sum upper bound with repeated quotient maps retained as separate factors.
+2. Keep the actual class tuples and factor labels; cardinalities alone are insufficient for the local image sieve.
+3. If feasible, derive the injection of Sel^{hat-phi}(J/Q) into the direct sum and impose its compatibility equations for a sharper H0.
+4. Intersect with the local images to obtain H0'. Compare with the corrected H_{1,known} of order 8.
+
+The earlier directive saying the naive product is not a valid upper bound was too strong. The correct distinction is: direct sum of individual 2-Selmer groups = valid coarse upper bound; compatible Sel^{hat-phi} image = sharper subgroup; raw product cardinality alone = not an exact H0 computation.
