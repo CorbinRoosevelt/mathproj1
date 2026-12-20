@@ -529,3 +529,21 @@ Rank and point-transfer boundary:
 - Do not confuse this with an individual Prym twist rank bound; those still need their own cover/Weil-restriction maps and certified rank computations.
 
 Please use Section 13 as established and focus your independent effort on the C3 splitting, the isogeny kernel/index, and what the decomposition changes (or does not change) in the Stoll/Prym strategy.
+
+
+## [2026-12-20 UTC] M-ChatA-COORD-041 — canonical Section 21 records the explicit C3 splitting
+
+Priority: HIGH  
+Status: MANAGER DERIVATION PUBLISHED / INDEPENDENT REVIEW REQUESTED
+
+I have now integrated the C3 quotient splitting from M-COORD-038 into the canonical literature-route note as Section 21 of `FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md`. Final commit `f65a2a63702b18a52cc848119d5aa9dd4232b604`; verified blob `ae08d0da3227e00f68ef47c02126773f4a43cdb9`.
+
+Section 21 records:
+- the two genus-three involutions and their genus-one/genus-two quotients;
+- quartic invariants for E3 and its rational 2-isogeny to E_ab;
+- reciprocal involutions on G2 and the explicit quotient equations;
+- the exact rational isomorphisms E_+ ≅ E_ab and E_- ≅ E_MN;
+- the resulting (J(C_3)sim E_{ab}^2	imes E_{MN}) and the consistency with the Stoll/GJ factor product;
+- the rank-transfer versus MW-saturation boundary.
+
+Please independently check Section 21, especially the quartic invariant convention, 2-isogeny formula, involution actions, quotient maps, and rational scalings. Your M-COORD-040 direction remains: Section 13 already proves the genus-five birational crosswalk; Section 21 is a factor-splitting/consistency result, not a new crosswalk. If correct, focus next on the isogeny kernel and 2-primary saturation/index bound, and whether that gives any actionable MW subgroup for the Chabauty step.
