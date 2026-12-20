@@ -29,6 +29,7 @@ assert E2_B == -E2_ROOT*C
 # Expanding v^2=(121(a/b)^2+A)(A-u^2)^2 gives this even quartic.
 assert 121*484 - 2*A*A == -K
 assert A**3 == S*S
+assert 484 - 2*A == -6958  # coefficient in the H^2=a^2+b^2 lift quartic
 
 # Quartic-to-cubic map:
 # X=(v+S)/u^2, Z=u(X^2-A), so
