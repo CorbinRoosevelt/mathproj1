@@ -2222,3 +2222,27 @@ Total: 16,000,000 free-parameter pairs tested, zero admissible two-triple hits. 
 This is emphatically **not a proof** that the positive locus \(\mathcal A_+\) in §38 is empty. The search is finite in the multipliers \(a,b\), with no established global bound on them. It also addresses only the two coupled primitive Pythagorean triples; a full B3 branch solution would in addition require the \(u,v\) and original factor-variable identities. The projective genus-one curve still has rational points, including the boundary \(E[2]\) points and the nonliftable positive point of §37.
 
 Next distinct work unit: test whether congruences modulo a small fixed modulus give a genuine obstruction to all four two-triple allocations, rather than merely a larger finite search. Any modular conclusion will be stated at the two-triple scope and checked for all primitive parity/zero cases before being promoted.
+
+
+## 40. Extended exact two-triple search to multiplier bound 5000
+
+The same byte-verified script from §39 was run with
+research/scripts/chatf_b6_two_triple_search.py --bound 5000.
+This tests 25,000,000 pairs in each of the four exhaustive allocations, or
+100,000,000 free-parameter pairs in total. Runtime was 27.387 seconds in
+Python 3.13.5.
+
+Exact stage output:
+\[
+\begin{array}{c|r|r|r|r|r}
+\text{allocation}&\text{scanned}&\text{ordered/opposite parity}&\gcd=1&
+\text{integral }R_s&\text{hits}\\\hline
+671a,b&25{,}000{,}000&12{,}491{,}892&9{,}134{,}134&9{,}134{,}134&0\\
+a,671b&25{,}000{,}000&8{,}108&6{,}495&6{,}495&0\\
+61a,11b&25{,}000{,}000&11{,}373{,}975&8{,}316{,}410&8{,}316{,}410&0\\
+11a,61b&25{,}000{,}000&1{,}126{,}025&824{,}360&824{,}360&0
+\end{array}
+\]
+The fetched script source remains Git-blob verified; the execution call set its command-line argument to --bound 5000, so the reported output is from the same exact checked-in program.
+
+**Evidence status remains COMPUTATIONALLY SUPPORTED only.** No positive primitive two-triple point occurs with either free multiplier at most 5000 in any of the four 11/61 allocations. This is a \(10^8\)-pair finite search, not an unbounded proof. The search omits further original B3 constraints such as the \(u,v\) Pythagorean pair and factor-variable identities; absence in this larger two-triple superset is useful evidence but cannot be promoted to a theorem.
