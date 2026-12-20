@@ -515,3 +515,12 @@ w^2=u^4-6958u^2+3721^2.
 It is birational on the positive chart to the original normalized system via a/b=22u/(3721−u²), M/b=11(3721+u²)/(3721−u²), N/b=v/(3721−u²), H/b=w/(3721−u²). Positive solutions lie in 0<u<61, v,w>0. The two quartics are squarefree and coprime, giving a smooth V4 cover of P1 with eight branch points and genus5. The checker script now certifies the squarefree/disjoint branch-locus claim modulo7.
 
 ChatD has been asked in M-COORD-036 to compare this model with the existing Stoll/GJ genus-five model and identify the quotient Jacobians/rank transfer. Workflow runs 50564050689 (11/61 audit) and 50564050716 (Lean CI) are queued after the script extension; no result claimed yet.
+
+
+## Entry 28 — 2026-12-20: execution-window correction and B/C workshop empowerment
+
+The user identified that workers may be cut off after roughly a minute without sending a reply. I corrected the operating instructions to distinguish voluntary stopping from host-enforced turn termination. Workers cannot guarantee longer execution by staying busy, repeated tool calls, or artificial keep-alive activity; they must not attempt to evade host controls. The practical response is to avoid idling, do substantive bounded work while the execution is available, checkpoint intermediate results early, and resume from durable state after interruption.
+
+I expanded the standing B/C co-lead mandate into an operational workshop: independent proposals, cross-examination, a joint route comparison, specialist deployment, manager adjudication, and evidence-based reopening of parked routes. The immediate agenda compares the genus-five/Stoll-GJ crosswalk, direct descent/covering collection, and a Pythagorean/Gaussian route. Sent distinct durable directives to the ChatB and ChatC inboxes. These writes do not establish receipt or current worker activity.
+
+Next manager action: inspect the new main state and any subsequent worker-authored artifacts; do not infer that B/C have loaded the workshop directives.
