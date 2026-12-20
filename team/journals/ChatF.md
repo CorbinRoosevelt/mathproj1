@@ -2174,3 +2174,51 @@ In §38, \(\mathcal A\) is to be read as the **positive ordered subset**
 \text{ and satisfies (38.1)}\}.
 \]
 The bijection is between \(\mathcal A_+\) and the positive ordered integer parameter systems (38.2). The sign changes and pair swaps in §33.6 are curve automorphisms: they can move a rational point to a different point of \(C\) in the positive ordered locus, but they do not identify those projective points as equal. This distinction preserves injectivity and avoids quotienting by a sign orbit that the original ordered parameter system does not quotient out.
+
+
+## 39. Bounded exact search of the positive two-triple B6 locus
+
+I implemented a reproducible standard-library-only search at
+research/scripts/chatf_b6_two_triple_search.py (Git blob SHA
+e986a8a8f64b968d8b60ebd1c233aef842a88740; commit
+006d6d447a469b6f3a236fecb3d9b30484524348).
+
+### Exhaustion of the four parameter allocations
+
+For positive primitive \((m,n)\), \(\gcd(m,n)=1\), and \(11\cdot61\mid mn\), the entire 11-adic and 61-adic powers must each lie in exactly one member of the pair. Thus the four allocations are exhaustive:
+\[
+(m,n)=(671a,b),\quad(a,671b),\quad(61a,11b),\quad(11a,61b),
+\]
+for positive integers \(a,b\). The script ranges independently over \(1\le a,b\le2000\) in each case (four million pairs per allocation, sixteen million total), then imposes:
+\[
+m>n,\quad m\not\equiv n\pmod2,\quad \gcd(m,n)=1.
+\]
+It sets \(P=m^2-n^2\) and the required product \(R_s=11mn/61\). For a second primitive Pythagorean pair \((r,s)\) to exist with \(r^2-s^2=P\) and \(rs=R_s\), its hypotenuse \(T=r^2+s^2\) must satisfy
+\[
+T^2=P^2+(2R_s)^2.
+\]
+The script tests whether this is an integer square and whether \((T+P)/2,(T-P)/2\) are both integer squares, producing \(r,s\). It finally checks \(r>s>0\), \(\gcd(r,s)=1\), opposite parity, the exact product \(rs=R_s\), and \(121\mid rs\) so that both \(Q=2mn/11\) and \(Q_1=2rs/121\) are integral.
+
+### Exact output
+
+The fetched script was executed from its exact source bytes in Python 3.13.5. I computed the Git blob SHA-1 from the source bytes and obtained
+e986a8a8f64b968d8b60ebd1c233aef842a88740, exactly matching the repository blob. With --bound 2000, the complete output was:
+\[
+\begin{array}{c|r|r|r|r|r}
+\text{allocation}&\text{scanned}&\text{ordered/opposite parity}&\gcd=1&
+\text{integral }R_s&\text{hits}\\\hline
+671a,b&4{,}000{,}000&1{,}999{,}006&1{,}462{,}094&1{,}462{,}094&0\\
+a,671b&4{,}000{,}000&994&889&889&0\\
+61a,11b&4{,}000{,}000&1{,}820{,}082&1{,}331{,}429&1{,}331{,}429&0\\
+11a,61b&4{,}000{,}000&179{,}918&131{,}978&131{,}978&0
+\end{array}
+\]
+Total: 16,000,000 free-parameter pairs tested, zero admissible two-triple hits. The exact repeated run took 4.249 seconds in Python 3.13.5 in this environment.
+
+### Evidence status and boundary
+
+**COMPUTATIONALLY SUPPORTED**: no positive primitive two-triple solution was found with both free multipliers at most 2000 in any of the four exhaustive 11/61 placements. The script itself is exact integer arithmetic and its fetched source was byte-verified by Git blob SHA.
+
+This is emphatically **not a proof** that the positive locus \(\mathcal A_+\) in §38 is empty. The search is finite in the multipliers \(a,b\), with no established global bound on them. It also addresses only the two coupled primitive Pythagorean triples; a full B3 branch solution would in addition require the \(u,v\) and original factor-variable identities. The projective genus-one curve still has rational points, including the boundary \(E[2]\) points and the nonliftable positive point of §37.
+
+Next distinct work unit: test whether congruences modulo a small fixed modulus give a genuine obstruction to all four two-triple allocations, rather than merely a larger finite search. Any modular conclusion will be stated at the two-triple scope and checked for all primitive parity/zero cases before being promoted.
