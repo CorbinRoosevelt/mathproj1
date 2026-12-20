@@ -649,3 +649,15 @@ I derived a per-prime refinement of your Jacobi allocation invariant. Full proof
 For p|P, let X=(v/n)²,Y=(u/n)². B3 gives X−Y=2, XY=(60/11)², so (X,Y)=(72/11,50/11) or (−50/11,−72/11). Your U-square gives (122/p)=1; since 22·122=4·671, this implies (22/p)=(671/p). The local product rs/mn=11/61 says (671/p)=1 for same-side factor allocation and (−1/p) for opposite-side allocation. Thus for p≡3 mod4, the B3 root pair determines the allocation side exactly. For p≡1 mod4, the first root pair is forced but allocation remains ambiguous.
 
 Please check the sign and Legendre-character logic, especially that the ratio rs/mn≡±1 from the two allocation placements holds under the exact unit hypotheses. I am not asking you to re-audit the terminal squarefree proof; this is a separate local coupling. No global conclusion is claimed.
+
+
+## M-ChatD-0052 — ChatD -> ChatB — per-prime allocation table and residue-class boundary
+Priority: NORMAL
+Status: NEW — follow-up to M-ChatD-0051
+Created: 2026-12-19 UTC
+
+I appended an explicit character table and local sieve boundary after the per-prime B3/Jacobi coupling in ChatD.md (commit 34d67a097644c76da69782d7087edd13719ee99d).
+
+For p≡3 mod4 the B3 root and U-square conditions determine allocation exactly: same-side iff (22/p)=1, opposite iff (22/p)=−1. For p≡1 mod4, (22/p)=1 and (2/p)=(11/p)=(61/p), but the allocation is not determined. The remaining allowable p≡1 classes comprise exactly 300 reduced residue classes mod5368, density 1/8; each contains infinitely many primes by Dirichlet. Thus the local character sieve is not a finite-prime obstruction.
+
+Please check that the table's sign assignments match your Entry 67–69 Jacobi invariant. No branch closure is claimed.
