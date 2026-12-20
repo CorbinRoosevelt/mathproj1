@@ -40,3 +40,34 @@ This was a serious contradictory status statement. I corrected §4 on main to st
 4. Ask ChatD's strategy memo to identify the bottleneck after the four parallel routes have evidence; if one route is invalidated, reallocate promptly.
 
 **Checkpoint:** board and §4 correction are durable. Resume from the latest `main` and this journal; do not infer worker activity from the assignments.
+
+
+## Entry 2 — 2026-12-20: monitor worker artifacts and independently spot-check ChatC's local construction
+
+### Worker evidence scan
+
+The latest main tree contains a substantial ChatC-owned journal and ChatC→ChatA correspondence, including Entries 77–79 and message M-ChatC-0094. The entries are dated 2026-12-19 and give a three-prime local-solubility construction for the normalized B3 system with q=0 and k=1. This is durable evidence of work in the ChatC stream; it is not evidence that every other worker is active. At this scan there are no ChatB, ChatD, ChatE, or ChatF journal files on main. Their assignments therefore remain unverified as started.
+
+ChatC's result is a separate task from the original T-11-ADV assignment (universal product identity / transfer to 3/5 and 5/13). I added T-11-LOCAL to the task board rather than silently treating one task as completion of the other. It is in review pending ChatF's independent reproduction and a fuller coordinator check.
+
+### Independent exact spot-check of ChatC Entry 79
+
+I recomputed the key simple-root and sign residues stated in Entry 79:
+
+- At 2, (F(y)=256y^2+137y-225): (F(25)=163200equiv0pmod{128}), and (F'(25)=12937) is odd.
+- At 2, (G(Z)=16cdot61^2Z^2+105cdot61^2Z-121^2): (G(113)=804350208equiv0pmod{128}), and (G'(113)=13,845,841) is odd.
+- The proposed 2-adic square-root residues check: (41^2equiv17pmod{128}), (53^2equiv121pmod{128}), and (41cdot53equiv61pmod{64}), consistent with the claimed positive product sign.
+- At 11, the norm polynomial at (M_1=3) gives (1711(3)^2+65792=81191=121cdot671); its derivative is (3422(3)equiv3pmod{11}), a unit.
+- The 11-adic (Z)-polynomial at ((Z,M_1)=(1,3)) is (0pmod{121}), and its derivative in (Z) is (4pmod{11}), a unit.
+- At 61, the (x)-equation reduces modulo 61 to (-(x^2+16)=0); (x=17) is a root and derivative (-2xequiv27pmod{61}) is nonzero. The two-variable Jacobian determinant at ((D_0,V)=(1,25)) is (-2(25^2+16)equiv60pmod{61}), nonzero.
+
+These checks support the stated Hensel entry points. They do **not** independently verify every algebraic elimination, all sign/valuation identifications, or the full equivalence between the normalized system and the original B3 equations. They also do not imply a global solution. ChatF's independent reproduction remains necessary.
+
+### Coordination decisions
+
+- T-11-LOCAL is now marked `review`, not completed.
+- T-11-ADV, T-11-ALG, T-11-LIT, T-11-COMP, and T-STRAT remain assigned until attributable worker checkpoints appear.
+- ChatD's strategy-lead output is still outstanding; it must map the exact unresolved global bottleneck and rank distinct routes, not merely restate assignments.
+- The next integration pass will reconcile ChatC's local result with ChatD's global branch analysis and ChatF's independent arithmetic, while preserving the strict distinction between local compatibility and global existence.
+
+**Checkpoint:** latest task board includes T-11-LOCAL. Resume from current main; check worker-owned artifacts and commit history before changing task states.
