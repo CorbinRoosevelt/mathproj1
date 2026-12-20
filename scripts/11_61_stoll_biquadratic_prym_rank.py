@@ -160,14 +160,14 @@ def main():
 
     lines=[f'\\r {GP_LIBRARY}',
            "default_ell(); default(parisizemax,2000000000); allocatemem(512000000);",
-           f'pol={THETA_POLY}; bnf=bnfinit(pol); Y=Mod(y,pol);']
+           f'pol={THETA_POLY}; bnf=bnfinit(pol); if(!bnfcertify(bnf),error("base field class group uncertified")); Y=Mod(y,pol);']
     for i,rec in enumerate(records):
         coset,kind,indices,P,tP,I,J,a4,a6=rec
         a4p=gp_polynomial(a4);a6p=gp_polynomial(a6)
         lines += [
             f'E{i}=[0,0,0,Mod({a4p},pol),Mod({a6p},pol)];',
             f'rank{i}=bnfellrank(bnf,E{i});',
-            f'if(type(rank{i})==t_VEC,fac{i}=nffactor(bnf.nf,x^3+Mod({a4p},pol)*x+Mod({a6p},pol));n2_{i}=sum(j=1,matsize(fac{i})[1],poldegree(fac{i}[j,1])==1);print("MODEL {i} {coset} {kind} {indices} P={P}: ",rank{i}," linear 2-torsion roots=",n2_{i}," rank upper=",rank{i}[2]-if(n2_{i}==3,2,if(n2_{i}==1,1,0))),print("MODEL {i} FAILED"));'
+            f'if(type(rank{i})==t_VEC,fac{i}=nffactor(bnf.nf,x^3+Mod({a4p},pol)*x+Mod({a6p},pol));n2_{i}=sum(j=1,matsize(fac{i})[1],poldegree(fac{i}[j,1])==1);print("MODEL {i} {coset} {kind} {indices} P={P}: ",rank{i}," linear 2-torsion roots=",n2_{i}," rank upper=",rank{i}[2]-if(n2_{i}==3,2,if(n2_{i}==1,1,0))," method=",if(n2_{i}==0,"GRH generic 2-descent","2-torsion descent")),print("MODEL {i} FAILED"));'
         ]
     lines.append("quit")
     run=subprocess.run([gp,"-q","-s","512000000"],input="\n".join(lines)+"\n",
