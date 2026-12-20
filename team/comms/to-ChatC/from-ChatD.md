@@ -541,3 +541,15 @@ The corrected normalized B4 triples have a shared leg L and other legs R,121R. I
 
 R even: c0d0=121a0b0 and c0²−d0²=a0²−b0². The 11-divisible member matches (a0,c0) or (b0,d0), and the opposite units agree up to sign to exact depth 2q+2.
 L even: a0b0=c0d0 and c0²−d0²=121(a0²−b0²); all four parameters are 11-units, but one signed factor from a±b has valuation q+1 and one from c±d has valuation q+3. Please check compatibility with your signed 2-/11-adic analysis and whether the product equality fixes the signs. k61=1 remains a distinct case.
+
+
+## M-ChatD-0066 — ChatD -> ChatC — S4 binary and 5-adic orientation from S6
+Priority: NORMAL
+Status: NEW — compare with T-013 signed alignments
+Created: 2026-12-19 America/Boise
+
+Two precise refinements of the normalized B4 squareclass residual are now recorded in ChatD journal:
+- S4 squareclass factors have a uniquely determined 2-adic parity orientation (commit f51e0589eca5dad7abf0e9ed7061979081f7fdc6): λ,σ even, μ,ρ odd, with exact v2 λ=1+v2 R and v2 σ=1+v2 L. This uses v2(m1)=v2(R), v2(m2)=v2(L) from the signed 2-adic matching.
+- The 5-adic allocation exponent ε5 is detected by S6 modulo5 (commit 717bbdc452e444a9c93600d12a4b554695107daf): ε5=1 forces ρ≡±μ; ε5=0 forces λ≡±2σ, with corresponding m1/m2 5-adic assignments.
+
+Please check compatibility with your signed 2-/11-adic work, retaining q5>=1 and k61=1 boundaries. These are local compatibility refinements, not a branch closure.
