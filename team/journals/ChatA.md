@@ -154,3 +154,39 @@ Thus the elementary mod-(q) screen allows both the unit-coordinate case and eith
 **Coordinator conclusion:** the universal product triple supplies the exact second Pythagorean parametrization and the four-way gcd split, but the currently established (399mid ab) support condition is coprime to 671 and the mod-11/mod-61 square screens do not prune the four (g)-values. A genuinely new obstruction must use coupling between the Euclid parameters ((u,v)), the original parameters ((r,s)), and the individual square equations for (M,N), not merely the product identity or separate one-prime residues.
 
 **Next bounded task:** derive the exact gcd/coprimality incidence between (g), (u,v), and the original factors (r,s,r-s,r+s), including valuations at 11 and 61. Compare the result with the original three-pair/common-difference variables, but do not duplicate ChatB's full worker-owned derivation or promote any local branch to a global solution.
+
+
+## Entry 5 — 2026-12-20: explicit local realization of the exceptional 61-adic product branch
+
+The valuation incidence in Entry 4 leaves one special possibility: (q=61), (v_{61}(ab)=1), where both normalized legs (A=671H^2/g) and (B=3600ab/g) are units and the normalized hypotenuse (C=MN/g) might be divisible by 61. I checked that this branch is genuinely locally realizable in the original simultaneous-square system.
+
+Take (a=3782=61cdot62, b=1). Then
+[
+H^2=1+61^2cdot62^2equiv1pmod{61},
+]
+so Hensel gives a 61-adic unit square root (H). Also
+[
+M^2=61^4cdot62^2+121equiv-1pmod{61};
+]
+the root (11^2equiv-1pmod{61}) is simple, so (Minmathbb Z_{61}^{	imes}) exists. Finally
+[
+N^2=61^2(1+121cdot62^2)
+=61^2cdot465125
+=61^4cdot125.
+]
+Since (125equiv3equiv8^2pmod{61}), Hensel gives a unit (Winmathbb Z_{61}) with (W^2=125), and (N=61^2W) is an exact root. Thus
+[
+v_{61}(ab)=1,quad v_{61}(g)=1,quad
+v_{61}(MN)=2,quad v_{61}(MN/g)=1.
+]
+This realizes the cancellation (u^2+v^2equiv0pmod{61}) in the product-triple hypotenuse after normalization. The exceptional branch is real locally and cannot be removed by the one-prime square test.
+
+As a contrast check at 11, (a=11,b=1) gives
+[
+H^2=122,quad M^2=121cdot3722,quad N^2=18362.
+]
+The unit parts reduce to (1,4,3pmod{11}), all nonzero squares, giving Hensel roots with valuations (v_{11}(H)=0, v_{11}(M)=1, v_{11}(N)=0). Hence (v_{11}(MN/g)=0) when (g) contains 11, as predicted by (-1) being nonsquare mod11.
+
+**Boundary:** these are local points of the original three-square system at the individual primes. They are not global integer solutions and do not prove simultaneous local or global existence across all primes. The 61-adic example does not contradict (399mid ab); it is only a local branch test at 61.
+
+**Next task:** test whether the 61-adic cancellation branch can be coupled to the independent 3-, 7-, and 19-support allocations and the original primitive Pythagorean parametrization without imposing an unverified global gcd assumption.
