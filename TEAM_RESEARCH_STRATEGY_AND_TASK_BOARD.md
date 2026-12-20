@@ -269,3 +269,8 @@ For a curve \(E/L\) with \(K=L(\sqrt d)\), the rank identity is
 \operatorname{rank}E^{(d)}(L).
 \]
 Thus the eight models can be bounded using pairs of quadratic-field 2-descent computations; only the two full-K models need quartic-field bnfellrank. This is the preferred optimization if the direct quartic run is slow. It also gives an independent cross-check of the quartic calculation.
+
+
+## Correction — exact subfield counts for the ten quartic twists (2026-12-20 UTC)
+
+A finer coefficient audit corrects the preliminary count above. The ten valid P0/P1 twists split as **1 over Q(i), 5 over Q(sqrt(3842)), 2 over Q(sqrt(-3842)), and 2 genuinely over K=Q(i,sqrt(3842))**. The earlier 2/3/3 count was a misclassification of models whose I or J invariant was rational (Q is contained in the relevant quadratic field). The split-field rank script's assertion has been corrected accordingly. The rank decomposition itself is unchanged.
