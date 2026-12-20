@@ -6,6 +6,7 @@ on:
     paths:
       - "scripts/11_61_stoll_rational_rank_screen.py"
       - "research/scripts/5_13_stoll_rational_quotients.py"
+      - ".github/workflows/11-61-stoll-rank-screen.yml"
   workflow_dispatch:
 
 jobs:
