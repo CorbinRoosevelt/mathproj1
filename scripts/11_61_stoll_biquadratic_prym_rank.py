@@ -78,45 +78,42 @@ def square_root_in_K(mod,q,r):
     raise ValueError(("unexpected squareclass",q,d))
 
 
+def poly_expr(coeffs,t):
+    return sp.expand(sum(sp.Rational(c.numerator,c.denominator)*t**i
+                         for i,c in enumerate(coeffs)))
+
+
 def build_stoll_curve(mod,kind,indices,A,B,r1,r2,Pbase,r):
     P=(mod.choose_case1_point(indices,A,B,Pbase) if kind=="I"
        else mod.choose_case2_point(indices,A,B,Pbase))
     if P is None:return None
     i,j,k,l,m=indices
-    if kind=="I":
-        triple=(j,l,m)
-        idx=(j,l,m)
-    else:
-        triple=(i,l,m)
-        idx=(i,l,m)
-    cfs=mod.conic_coefficients(triple)
-    aa=sp.Rational(cfs[idx[0]].numerator,cfs[idx[0]].denominator)
-    bb=sp.Rational(cfs[idx[1]].numerator,cfs[idx[1]].denominator)
-    cc=sp.Rational(cfs[idx[2]].numerator,cfs[idx[2]].denominator)
+    s1=square_root_in_K(mod,r1,r)
+    s2=square_root_in_K(mod,r2,r)
     t=sp.symbols("t")
-    par1=sp.expand(bb*(t+1)**2+cc*t**2)
-    par2=sp.expand(cc+aa*(t+1)**2)
-    par3=sp.expand(aa*t**2+bb)
     if kind=="I":
-        tP=sp.factor((bb/aa)*(sp.Rational(P[l])+sp.Rational(P[m]))/
-                     (sp.Rational(P[j])+sp.Rational(P[m])))
-        pol=sp.expand((par3-square_root_in_K(mod,r1,r)*par2)*
-                      (par3-square_root_in_K(mod,r2,r)*par1))
+        X,Z,Y=mod.parameterized_conic(A,B,P[l],P[j],P[m])
+        gamma=(sp.Rational(P[m].numerator,P[m].denominator)
+               -s1*sp.Rational(P[l].numerator,P[l].denominator))*(
+               sp.Rational(P[m].numerator,P[m].denominator)
+               -s2*sp.Rational(P[j].numerator,P[j].denominator))
+        Xp,Zp,Yp=poly_expr(X,t),poly_expr(Z,t),poly_expr(Y,t)
+        quartic=sp.expand((Yp-s1*Xp)*(Yp-s2*Zp)/gamma)
     else:
-        tP=sp.factor((bb/aa)*(sp.Rational(P[l])+sp.Rational(P[m]))/
-                     (sp.Rational(P[i])+sp.Rational(P[m])))
-        pol=sp.expand((par2-square_root_in_K(mod,r1,r)*par3)*
-                      (par2-square_root_in_K(mod,r2,r)*par3))
-    polpt=sp.simplify(pol.subs(t,tP))
-    assert polpt!=0,(kind,indices,P)
-    quart=sp.Poly(sp.expand(polpt*pol),t)
-    coeff=quart.all_coeffs()
+        X,Z,Y=mod.parameterized_conic(A,B,P[i],P[m],P[l])
+        gamma=(sp.Rational(P[l].numerator,P[l].denominator)
+               -s1*sp.Rational(P[m].numerator,P[m].denominator))*(
+               sp.Rational(P[l].numerator,P[l].denominator)
+               -s2*sp.Rational(P[m].numerator,P[m].denominator))
+        Xp,Zp,Yp=poly_expr(X,t),poly_expr(Z,t),poly_expr(Y,t)
+        quartic=sp.expand((Yp-s1*Zp)*(Yp-s2*Zp)/gamma)
+    q=sp.Poly(quartic,t)
+    coeff=q.all_coeffs()
     coeff=[sp.Rational(0)]*(5-len(coeff))+coeff
     I=sp.factor(12*coeff[0]*coeff[4]-3*coeff[1]*coeff[3]+coeff[2]**2)
     J=sp.factor(72*coeff[0]*coeff[2]*coeff[4]+9*coeff[1]*coeff[2]*coeff[3]
                 -27*coeff[0]*coeff[3]**2-27*coeff[1]**2*coeff[4]-2*coeff[2]**3)
-    return P,tP,I,J
-
+    return P,sp.Integer(0),I,J
 
 def main():
     if not GP_LIBRARY.exists():raise RuntimeError("download /tmp/ell.gp first")
