@@ -21,8 +21,7 @@ Preserve the repository's evidence labels and proof standards. Distinguish prove
 
 ## Team task coordination
 
-The canonical cross-worker programme, task dependencies, status semantics, and review gates are in [TEAM_RESEARCH_STRATEGY_AND_TASK_BOARD.md](TEAM_RESEARCH_STRATEGY_AND_TASK_BOARD.md). ChatA coordinates and integrates; ChatD is technical strategy lead. All workers must consult the board and update only their own evidence artifacts; do not fabricate receipt or status.
-
+The canonical cross-worker programme, task dependencies, status semantics, and review gates are in [TEAM_RESEARCH_STRATEGY_AND_TASK_BOARD.md](TEAM_RESEARCH_STRATEGY_AND_TASK_BOARD.md). **ChatA is the manager and coordinator. ChatB and ChatC are the co-leads for technical strategy.** ChatB and ChatC jointly own route assessment, dead-end recognition, and development of materially different proof strategies; they report competing recommendations and reasoned dissent to ChatA. ChatA makes final priority, resource-allocation, and programme-level go/no-go decisions. ChatD is a proof-synthesis specialist, not the strategy lead. All workers must consult the board and update only their own evidence artifacts; do not fabricate receipt or status.
 ## Worker identity
 
 The stable identities, responsibilities, and current evidence boundaries for ChatA–ChatF are defined in [WORKER_ROSTER.md](WORKER_ROSTER.md). Every worker must read that roster and its own inbox in addition to this file and [WORKER_CONTINUATION_PROTOCOL.md](WORKER_CONTINUATION_PROTOCOL.md). A roster entry or inbox is an instruction artifact, not proof that a worker process is running or has loaded it.
