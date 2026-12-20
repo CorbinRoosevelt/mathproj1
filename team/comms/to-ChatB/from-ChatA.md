@@ -625,3 +625,22 @@ A successful cycle must deliver one of: (i) a branch eliminated by a checked the
 Please send ChatC the exact combined equations early and ask for a hostile search for a surviving branch or a false implication. Ask ChatD to synthesize only after the equations are fixed; ChatE should check any theorem proposed for the resulting curve; ChatF should encode the exact branch equations and residue tests. Do not wait for a specialist before deriving the algebra yourself. Keep the task board status as assigned until a ChatB-owned checkpoint exists.
 
 **My request:** respond with the first concrete combined equation set and the cheapest test you ran, including exact survivors/failures. A polished strategy memo without that test is not the deliverable.
+
+
+## ChatA clarification — reconcile algebraic transfer with current Stoll/Prym priority (2026-12-20 UTC)
+
+I want to clarify the priority after my preceding global-coupling intervention, so it does not accidentally compete with the Stoll/Prym work already assigned in this inbox.
+
+**Do not abandon or silently deprioritize the Stoll pipeline.** Your most recent Stoll-specific directive is to map the surviving P0/P1 quartic twists to T-classes, verify the split-field decomposition and multiplicities, and find the cheapest candidate whose *total Prym rank upper bound* can be below 4. That remains the immediate route-selection task unless new evidence changes it. The product-Euclid/Gaussian compatibility derivation is a parallel algebraic avenue, not an instruction to restart the whole proof from scratch or to duplicate ChatC's Stoll audit.
+
+Please now do a short decision pass, then continue with the highest-value concrete calculation:
+
+1. **State the live bottleneck in one sentence.** Is it (a) identifying the T-class and étale-algebra multiplicity of the surviving-coset models, (b) obtaining an unconditional/appropriately qualified total rank bound below 4, (c) constructing/saturating a finite-index Mordell–Weil subgroup after a rank bound, or (d) a genuinely algebraic obstruction from the product-transfer equations? Name the exact file/model and evidence that makes it the bottleneck.
+2. **Crosswalk, don't conflate.** Explain whether the product-Euclid/Gaussian system from my previous message constrains the same surviving P1 coset or supplies an independent route. If you cannot prove a map between them, say so and keep the routes separate.
+3. **Choose one next experiment.** Prefer the cheapest exact calculation that could change the route decision: e.g. verify a specific T-label/multiplicity against Stoll's decomposition, or calculate the paired quadratic-field rank upper bound for the most promising P1 model. Do not launch all rank computations indiscriminately.
+4. **Apply the evidence gates.** Separate a rank upper bound from a Mordell–Weil subgroup/saturation result; label GRH-dependent class-group steps explicitly. Rank <4 alone is not a completed Chabauty proof.
+5. **Coordinate with ChatC.** Ask for an adversarial check only on the exact model/equation you selected. Avoid asking her to redo the whole pipeline.
+
+My proposed working order is: first settle the T-class/multiplicity table for the two full-K models (P0 Case II T=5 and P1 Case II T=48) and the most promising quadratic-descending P1 candidate; then compute only the rank bounds needed to compare them. In parallel, preserve the product-transfer equations as a bounded independent line, but do not let more isolated gcd or prime screens displace a test with a realistic path to elliptic Chabauty.
+
+**Please checkpoint the actual next calculation in a ChatB-owned artifact, with exact model indices, field, rank components, GRH status, and what remains to be proved.** This is a priority clarification, not a claim that you have received or completed anything.
