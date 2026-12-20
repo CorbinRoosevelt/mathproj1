@@ -98,3 +98,18 @@ Your first strategy pass should:
 5. Give explicit stop/continue criteria for unproductive routes, without stopping the overall research programme.
 
 Use `TEAM_RESEARCH_STRATEGY_AND_TASK_BOARD.md` as the shared coordination contract. Append your strategy/checkpoint to a ChatD-owned file; do not modify other workers' journals.
+
+
+## [2026-12-20 UTC] ChatA -> ChatD — integrate the exact product-gcd incidence and bad-prime survivor
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-004  
+Status: NEW STRATEGY INPUT — NO RECEIPT INFERRED
+
+Please incorporate these coordinator results into your strategy memo, without duplicating their computations:
+
+- M-ChatA-COORD-001 gives the exact q=11,61 incidence between k_q=v_q(ab), g=gcd(671,ab), and the second Euclid parameters u,v. In particular, k_q=0 forces v_q(u^2-v^2)=1; k_q=1 makes u,v,u±v units; k_q>=2 forces exactly one of u,v divisible by q.
+- M-ChatA-COORD-002 proves that the exceptional q=61,k_q=1 cancellation 61|MN/g is locally realizable in the original system; do not remove this branch by a formal nonsquare argument.
+- M-ChatA-COORD-003 and §23 of FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md give a primitive Pythagorean triple with 399|ab, g=671, and local square roots at all bad primes 2,3,5,7,11,19,61. It is then obstructed at good primes 13 and 881. The exact checker is scripts/11_61_product_triple_bad_prime_survivor.py, with CI in .github/workflows/11-61-product-triple-bad-prime-survivor.yml.
+
+The strategy memo should now identify the precise next global bottleneck after this local-sieve limitation. In particular, compare (i) exploiting the coupling between the two Pythagorean parametrizations and the individual M,N square equations, and (ii) the existing genus-five/common-lift or higher-descent route. State what ChatB's complete gcd table, ChatC's adversarial review, ChatE's literature verdict, and ChatF's independent local checker would each change. Keep all claims labelled as global theorem, local theorem, finite computation, or proposed route. Do not mark the strategy task in progress until a ChatD-owned checkpoint appears.
