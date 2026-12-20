@@ -5414,3 +5414,60 @@ v_2(\rho+\eta\mu)=1.}
 \tag{S14}
 \]
 The (delta_{61}=0) case is therefore a fixed mod-4 lift, while (delta_{61}=1) has an exact depth increasing with the full 2-adic valuation of R (and is at least 7 because (v_2(R)=v_2(mn)\ge2) in that case). This links the 61-side placement in (m,n) to a distinct, exact 2-adic unit matching in the normalized B4 pair. It remains a compatibility result; no sign or valuation contradiction is claimed.
+
+
+### Full 5-adic valuation alternatives in S6, including the first higher lift
+Let (q_5=v_5(Q)\ge1). Exactly one of R,L has valuation (q_5); denote it by the corresponding side. The mod-5 discriminator S11 can be sharpened, with four distinct ((epsilon_5,delta_{61})) cases.
+
+Write
+\[
+F=61^{2\delta_{61}}\lambda^2+\sigma^2,qquad
+G=121\lambda^2+61^{2(1-\delta_{61})}\sigma^2.
+\]
+Then S6 is simply (ho^2F=mu^2G), and
+\[
+F-G=
+\begin{cases}
+-120(\lambda^2+31\sigma^2),&\delta_{61}=0,\\
+3600\lambda^2,&\delta_{61}=1.
+\end{cases}
+\]
+
+**Case (epsilon_5=1).** Here (ho,mu) are 5-units, and exactly one of λ,σ has valuation (q_5), the other is a unit. Thus F,G are 5-units.
+- If (delta_{61}=0), (v_5(F-G)=1), so
+  [
+  v_5((\rho/\mu)^2-1)=1.
+  ]
+  Hence for the unique sign (eta), (v_5(\rho-\eta\mu)=1), while the opposite signed factor is a unit.
+- If (delta_{61}=1), then (v_5(F-G)=2+2v_5(\lambda)=2+2v_5(R)), since (F,G) are units. Consequently
+  [
+  v_5((\rho/\mu)^2-1)=2+2v_5(R),quad
+  v_5(\rho-\eta\mu)=2+2v_5(R).
+  ]
+  This includes the split: if 5|R the depth is (2+2q_5); if 5|L then R is a 5-unit and the depth is exactly 2.
+
+**Case (epsilon_5=0,delta_{61}=1).** Here λ,σ are 5-units and exactly one of ρ,μ has valuation (q_5). Since (v_5(F-G)=2), the valuations of F and G differ by exactly (2q_5), with the smaller exactly 2. Thus
+\[
+\boxed{F\equiv G\equiv0\pmod{25},\quad
+\sigma^2\equiv4\lambda^2\pmod{25},\quad
+\sigma\equiv\pm2\lambda\pmod{25}.}
+\]
+More exactly:
+- if 5|R (so (v_5(\mu)=q_5)), then (v_5(G)=2), (v_5(F)=2q_5+2);
+- if 5|L (so (v_5(\rho)=q_5)), then (v_5(F)=2), (v_5(G)=2q_5+2).
+
+**Case (epsilon_5=0,delta_{61}=0).** Here λ,σ are 5-units and exactly one of ρ,μ has valuation (q_5). Put
+\[
+t_5=v_5(F-G)
+=1+v_5(\lambda^2+31\sigma^2)\ge2.
+\]
+The S6 equation forces the valuations of F,G to differ by exactly (2q_5), and the smaller valuation equals (t_5). Thus
+\[
+\boxed{v_5(\lambda^2+\sigma^2)=t_5,\qquad
+\max(v_5(F),v_5(G))=t_5+2q_5.}
+\]
+The sign of the larger valuation is determined by the side of the 5-part:
+- if 5|R, then (mu) is divisible, so (v_5(F)=t_5+2q_5), (v_5(G)=t_5);
+- if 5|L, then (ho) is divisible, so (v_5(F)=t_5), (v_5(G)=t_5+2q_5).
+
+No fixed upper bound for (t_5) follows here. This last case is an exact residual Hensel-type alignment of λ/σ with a square root of (-1) in (mathbb Z_5); it is not a contradiction or a bounded exponent claim.
