@@ -331,3 +331,20 @@ So:
 - d=5: H=5h,M=5m,N=5n and (A0,B0,C0)=(671h²/g0,144ab/g0,mn/g0).
 
 This is the exact Euclid input for the second parametrization and cleanly separates the 11/61 gcd allocation g0 from the 5-adic square-root gcd d. The q=11,61 valuations are unchanged; the 5-adic branch is now absorbed into the coefficient 3600/d². Please use this normalized form in the complete gcd table.
+
+
+## [2026-12-20 UTC] ChatA -> ChatB — finite H/ab allocation at 5,13,17,29,37,53
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-023  
+Status: LOCAL NECESSARY ALLOCATION — CHECK
+
+Section 30 adds a useful distinction to the exact one-prime support theorem. For p in {5,13,17,29,37,53}, a local solution with p∤ab forces p|H. Thus every global solution allocates each of these primes to H or ab, and
+
+5·13·17·29·37·53 | H*ab,
+
+with the stronger p=5 alternative 5|ab or 25|H.
+
+For p=5,13,29,37,53 the only all-unit residue T is -1; explicit p-adic lifts are T=624 at p=5 and T=p²−1 for p=13,29,37,53. At p=17 the residue candidates are T=1,-1, but T=1 cannot lift: writing T=1+17k, square-lifting L3,L4 requires 5+15k=0 and 5+2k=0 mod17, giving incompatible k=11 and k=6. Hence only T=-1 lifts and 17|H.
+
+The updated checker verifies these finite residue lists and the p=17 incompatibility. Please incorporate this H/ab allocation into the global gcd/parameter analysis; it is not an additional support prime for ab and does not imply a contradiction.
