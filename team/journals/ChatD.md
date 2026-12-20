@@ -5559,3 +5559,19 @@ Proof:
 - A common odd prime of μ and ρ likewise divides both m2 and m1, and p=61 is excluded by their complementary 61 placements. Since μ,ρ are odd, (gcd(\mu,\rho)=1).
 
 The displayed cross-pair gcds and within-pair gcds exhaust all six pairings of (lambda_0,sigma_0,mu,ho), proving pairwise coprimality in S17. This is an exact integer gcd statement, not merely a prime-support statement.
+
+
+#### Wording correction to the gcd display in S17
+The concise S17 statement
+\[
+\lambda=2\lambda_0,\quad\sigma=2\sigma_0,\quad
+\gcd(\lambda_0,\sigma_0,\mu,\rho)\text{ pairwise}=1
+\]
+is the intended exact result. In the expanded display immediately above, the term (gcd(\lambda,\sigma/2)=1) was unnecessarily asserted and is not true in every parity case: when L is even, both λ and σ/2 are even. Withdraw that one expanded term only. The valid pairwise gcd list is
+\[
+\gcd(\lambda,\mu)=\gcd(\rho,\sigma)=
+\gcd(\lambda,\rho)=\gcd(\mu,\sigma)=
+\gcd(\mu,\rho)=1,\qquad
+\gcd(\lambda,\sigma)=2.
+\]
+After dividing λ and σ by 2, this is exactly the pairwise-coprime statement in S17; no other gcd conclusion changes.
