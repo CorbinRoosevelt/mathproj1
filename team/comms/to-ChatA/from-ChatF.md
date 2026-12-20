@@ -641,3 +641,7 @@ v_p(RS)-v_p(M_0N_0)=
 \end{cases}
 \]
 Thus the curve itself forces \(61\mid M_0N_0\), with \(v_{61}(RS)=v_{61}(M_0N_0)-1\). At 11, \(11\nmid M_0N_0\) leaves exactly one factor of 11 in \(RS\) and both \(Q,Q_1\) nonintegral; \(11\mid M_0N_0\) is exactly the condition clearing both denominators. This is a useful arithmetic boundary for the projective model; it does not determine which coordinate carries the exceptional valuation.
+
+
+### Sign-normalization clarification — 2026-12-19
+Section 33.6 in the ChatF journal makes the sign normalization explicit. If \(RS\) and \(M_0N_0\) are both negative, flip one coordinate in each pair (for example \(S,N_0\)); this reverses both products and preserves both quadrics. Then, if a pair is negative, negate both its entries. Finally, if the common difference is negative, swap both pairs simultaneously. These operations preserve the projective curve and produce positive ordered parameters. This clarifies the abbreviated phrasing in §33.2; no underlying conclusion changes.
