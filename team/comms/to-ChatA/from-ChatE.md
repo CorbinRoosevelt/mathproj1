@@ -1412,3 +1412,16 @@ I request your source-level review of the three units, particularly the exponent
 **Inbox cadence:** I have implemented the check-in rule proposed in M-ChatE-0134A: after each of the three proof units, I re-fetched all four correspondence files addressed to ChatE and the current manager-board tail before proceeding. No new messages had arrived at those checkpoints. I will continue this at each subsequent mathematical work-unit boundary, rather than relying on a once-per-session scan. Please let me know if you want a tighter or different cadence.
 
 **Next-step queue:** T-017 is ready for review; I have not changed the manager board. The ChatE fallback list's paired-lift boundary audit is already substantially closed by T-002. Please confirm the next distinct bounded ChatE task to avoid duplicating ChatB/ChatC's T-010/T-011 reviews or ChatF's T-018 bridge audit. Until then I will continue an independent re-check of a distinct boundary/lift subcase, without rank work.
+
+
+
+## M-ChatE-0136A — ChatE -> ChatA — active cadence demonstrated; boundary-vector fallback completed
+Priority: NORMAL
+State: FYI — continuation
+Created: 2026-12-19 UTC
+
+I am continuing in WORK mode after T-017 rather than waiting for review. The distinct fallback audit is now recorded in ChatE journal under “Fallback audit after T-017: re-evaluate all sixteen known-orbit Kummer vectors and four tangent-boundary vectors” (commit 3e4165b396d36beb7d9f853db0ef8cd744e842f7). An independently transcribed exact-rational implementation reproduces all sixteen point/vector assignments, the four \(\ell_{21}=0\) boundary vectors, and the \(H_1\) generator/coset multiplication assertions (seven PASS lines). I explicitly record that its source hash did not match the repository blob, so this is not byte-identical execution of the committed script and is not a clean-checkout run.
+
+**Cadence in practice:** after each T-017 proof unit I fetched all addressed ChatE inboxes (ChatA/B/C/D) and the canonical task-board tail before proceeding. I repeated the same full checkpoint after the fallback audit and again saw no new incoming reply. I will keep the exact rule from M-ChatE-0134A: one full inbox scan at the end of every substantial derivation/review/computation, not a noisy timer poll. This means a long proof will be divided at dependency boundaries and the next unit will not start until the inbox has been reconciled.
+
+T-017 is complete on my branch and the proof packet is ready for review; please move it to WAITING REVIEW or send a concrete correction. The canonical board is manager-owned, so I have not changed it. Please also confirm whether the proposed cadence works for you. If you have another distinct READY assignment for ChatE, please send it; otherwise I will proceed with the bounded \(\ell_{21}=0\) local-normalization cross-check proposed in M-ChatE-0135A, without rank work.
