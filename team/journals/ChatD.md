@@ -4135,3 +4135,35 @@ So the two normalized triangles have opposite signed square-root-of-(-1) orienta
 
 ### Boundary and proof limit
 The split above keeps the two 5-adic cases separate and does not assume that (5\mid u) in the whole (11\mid b,d=1) branch. In particular it does not revive any identity from the withdrawn D21–D27 route. Both cases are locally consistent with the displayed equations: the normalized triples impose exact approximation depths (2q) in Case I, and (2q+2) versus 2 with opposite signs in Case II. I have not linked these 5-adic signs to the (r,s) 61-adic placement or to the (p\equiv1\pmod4) prime-power allocations of (P). That global coupling remains open.
+
+
+### 5-adic coupling of the normalized ((g,h)) pair to the divided ((r,s)) pair
+Continue with (q=v_5(Q)\ge1), (gcd(m,n)=gcd(r,s)=gcd(g,h)=1), and
+\[
+P=m^2-n^2=r^2-s^2=g^2-h^2,qquad
+rs=\frac{11mn}{61},qquad gh=\frac{61mn}{11}.
+\]
+Exactly one member of each of ((m,n)), ((r,s)), and ((g,h)) has 5-adic valuation (q); the other member of each pair is a 5-unit. For ((r,s)), this follows from (v_5(rs)=q) and coprimality; for ((g,h)), from (v_5(gh)=q) and coprimality.
+
+The 5-divisible member of ((g,h)) is determined by the B3 split:
+- if (5^{q+1}\mid u), it is aligned with ((m,n)): (5\mid m\Rightarrow 5^q\mid g), and (5\mid n\Rightarrow5^q\mid h);
+- if (5^{q+1}\mid v), it is crossed: (5\mid m\Rightarrow5^q\mid h), and (5\mid n\Rightarrow5^q\mid g).
+
+The common-difference identity
+\[
+(g-r)(g+r)=(h-s)(h+s)
+\]
+then gives a complete two-way compatibility rule, independent of the choice of which of m,n is divisible:
+
+**Same-side placement.** If the 5-divisible member is the same in ((g,h)) and ((r,s)), then both factors on that side are divisible by (5^q), so their product has valuation at least (2q). On the opposite side both members are 5-units, and the sum of the two signed factors is twice a 5-unit. Hence exactly one of the opposite-side factors is a 5-unit and the other has valuation at least (2q). Equivalently:
+\[
+\begin{cases}
+h\equiv\pm s\pmod{5^{2q}},&5^q\mid g,r,\\
+g\equiv\pm r\pmod{5^{2q}},&5^q\mid h,s.
+\end{cases}
+\]
+The valuation may be higher than (2q); no exact upper endpoint is asserted.
+
+**Opposite-side placement.** If the 5-divisible member of ((g,h)) and the 5-divisible member of ((r,s)) lie on opposite sides, every factor (g\pm r) and (h\pm s) is a 5-unit. Both sides of the common-difference identity have valuation 0, so the identity imposes no positive-depth 5-adic matching and is locally compatible.
+
+This table couples the 5-adic B3 choice (u)-carries-(5^{q+1}) versus (v)-carries-(5^{q+1}) to the independent (r,s) placement. In particular, the (epsilon=5) normalized-triple case has the high/low (iota)-approximation depths (2q+2) and (2) from the preceding entry; the common-difference identity adds a (2q)-depth match exactly when the (g,h) and (r,s) divisible sides agree. All four combinations remain locally possible: same-side cases require the displayed unit-factor match, while opposite-side cases have valuation 0 on both sides. Thus this does not yet force the (r,s) orientation or close the branch.
