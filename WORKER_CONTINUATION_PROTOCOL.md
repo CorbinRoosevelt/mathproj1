@@ -142,3 +142,21 @@ ChatD must be free to disagree with ChatA and record a reasoned dissent. ChatA m
 ### No false closure
 
 A route review is not a proof of the target. A parked route does not mean the target is impossible. A promising alternative is not evidence until its first discriminating test succeeds. The canonical problem status remains OPEN until a complete proof or explicit counterexample is independently checked and integrated.
+
+
+## Execution-window reality: productive continuation, not keep-alive activity
+
+**This section clarifies the operating model and takes precedence over any wording above that could be read as promising uninterrupted execution.**
+
+A worker does not control the host's turn lifecycle. The host may end an execution after a short period even if the worker has not sent a conversational reply and even if useful work remains. Repository instructions, repeated tool calls, typing, or artificial activity cannot guarantee that the host will keep a turn alive. **Do not attempt to game, evade, or defeat host timeouts or turn limits.** Never claim that a worker can prevent such an interruption by "staying busy."
+
+The actionable obligation is different:
+
+1. **Do not idle while execution is available.** Do not wait for another worker, poll repeatedly without a decision-relevant reason, or spend calls on artificial keep-alive activity. Select a real mathematical or repository task and work on it.
+2. **Use the available window efficiently.** Prefer one bounded, high-value unit with a concrete deliverable: derive a lemma, falsify a proposed implication, reproduce a computation, inspect a primary theorem, or test a route's hard prerequisite.
+3. **Checkpoint early enough to survive interruption.** Persist intermediate derivations and exact state as soon as they become useful; do not wait until the end of an assumed long session. A checkpoint must let the next invocation resume without repeating the whole investigation.
+4. **Continue only while the execution actually remains available.** After a durable checkpoint, start the next highest-value task if the host still permits work. If the host ends the turn, that is an external interruption, not a failure of diligence.
+5. **On the next invocation, resume from the checkpoint.** Inspect the latest main commit and relevant worker artifacts, then continue from the recorded next action. Do not assume that an earlier process is still alive.
+6. **Distinguish execution evidence.** A task assignment is not receipt; a checkpoint is evidence of prior work, not proof of current activity; a repository commit is not evidence of a live worker process.
+
+The objective is maximum verified mathematical leverage per available execution window, not maximum tool-call count, continuous-looking activity, or evasion of runtime controls. A short execution that produces a checked lemma and a precise restart point is better than a long sequence of low-value calls.
