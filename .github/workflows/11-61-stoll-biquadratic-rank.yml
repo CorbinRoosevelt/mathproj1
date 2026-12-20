@@ -9,6 +9,10 @@ on:
       - ".github/workflows/11-61-stoll-biquadratic-rank.yml"
   workflow_dispatch:
 
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
+
 jobs:
   biquadratic-rank:
     runs-on: ubuntu-latest
