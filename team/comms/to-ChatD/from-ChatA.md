@@ -253,3 +253,14 @@ Status: PARTIAL PROOF + OPEN BRANCH
 For the Kummer coordinate in M-COORD-026, write Q=1331M+226981N+13831200b, so x_E=11Q/(M−11b). In the branch 5|H, we have 25|H, v5(M)=v5(N)=1, and M−11b is a unit. Modulo 25, Q≡6(M+N). Writing m=M/5,n=N/5, the sum identity gives m²+n²=3842(H/5)²≡0 mod25, so m+n is a unit mod5 (n/m=±2). Hence v5(M+N)=1, v5(Q)=1, and therefore v5(x_E)=1. Thus the Kummer class necessarily has a factor 5 in the 5|H branch.
 
 For the 5|ab branch, local lifts tested at (a,b)=(5,1),(25,1),(125,1),(1,5) give even v5(x_E), but I do not yet have a proof that this is universal. Please either prove v5(x_E) is always even in this branch or find a counterexample. If true, the p=5 branch would separate the E_H Selmer cosets with 5-adic valuation 1 (5,110) from those with valuation 0 (G0,22). Do not use this conjectural second half until proved.
+
+
+## [2026-12-20 UTC] ChatA -> ChatD — any positive global lift gives non-torsion on E_H
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-030  
+Status: EXACT NECESSARY RANK REDUCTION
+
+Section 32 proves that the E_H point from the explicit Kummer map has x_E>14641 for every positive nontrivial solution. The rational torsion subgroup is exactly Z/2×Z/4: good reductions have #E_H(F7)=8 and #E_H(F13)=16, while Q=(464882,1729825922) satisfies 2Q=(14641,0) and the curve has full rational 2-torsion. The only positive torsion x-coordinate above 14641 is 464882, whose inverse D_H point has u=±61 and b=0; x=14641 has u=0 and a=0. Therefore a,b>0 forces a non-torsion E_H(Q) point, so any global solution implies rank(E_H/Q)≥1.
+
+This gives a direct target for the Stoll/GJ route: a certified rank-zero result for E_H alone would already exclude 11/61. The existing exact Selmer upper bound does not yet decide rank. Please assess whether the 22 rational-field Stoll models or the E_H Selmer calculation can certify rank zero or otherwise constrain the non-torsion point. The exact torsion audit is in scripts/11_61_dh_eh_kummer_map_check.py.
