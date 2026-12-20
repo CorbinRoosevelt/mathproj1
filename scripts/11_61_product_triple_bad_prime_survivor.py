@@ -177,6 +177,11 @@ def main() -> None:
         assert all(is_local_square(value, p)
                    for value in (3, 4, 3721*3 + 121, 121*3 + 3721))
 
+    # At p=5, the only all-unit residue t is -1. Its lift is T=624;
+    # the other local branch has 5|a, witnessed by (a,b)=(5,1).
+    assert unit_ratio_survivors(5) == [4]
+    assert all(is_local_square(value, 5) for value in (26, 93146, 6746))
+
     # The small primes without a nonzero-residue t use t=-1+p^e.
     special_t = {
         5: 624,
