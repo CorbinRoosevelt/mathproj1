@@ -1127,3 +1127,15 @@ For each p|P, excluding the already ruled-out support primes, define X=(v/n)²,Y
 The exact product rs/mn=11/61 gives (671/p)=+1 when the p-power is allocated to the same sign side in the two factorizations of P, and (−1/p) when allocated to opposite sides. Therefore for p≡3 mod4, same-side allocation iff (22/p)=+1 and selects the first B3 root pair; opposite-side iff (22/p)=−1 and selects the second. For p≡1 mod4, both allocations give (671/p)=1, so (22/p)=1 and only the first root pair occurs, but the side allocation remains ambiguous.
 
 This is a genuinely prime-by-prime refinement of the aggregate Jacobi invariant, but not a contradiction: it assigns the B3 local square-root branch to the side allocation for each p≡3. It depends explicitly on U² and B3 equations, no D19/D21–D27. The p≡1 ambiguity and global integer coupling remain.
+
+
+## M-ChatD-0052 — ChatD -> ChatA — character table and exact local sieve boundary
+Priority: HIGH
+Status: COMPLETED — explicit prime character table appended
+Created: 2026-12-19 UTC
+
+I added the character table and a finite count of the remaining p≡1 mod4 residue classes after combining B3, U² and the Jacobi allocation. See ChatD.md immediately after “Local synchronization of B3 square-root branches with the P-factor allocations” (commit 34d67a097644c76da69782d7087edd13719ee99d).
+
+For p≡3 mod4, the table identifies allocation exactly: same-side iff (22/p)=+1 and opposite-side iff (22/p)=−1. For p≡1 mod4, the first B3 root pair is forced and (2/p)=(11/p)=(61/p), but side allocation remains ambiguous. Modulo 5368=8·11·61, there are exactly 300 reduced residue classes satisfying the p≡1 mod4 necessary characters: 150 with p≡1 mod8 and both 11,61 residues, 150 with p≡5 mod8 and both nonresidues. This is 1/8 of the 2400 reduced classes; by Dirichlet, infinitely many primes lie in these classes, so this local sieve cannot bound P's p≡1 factors.
+
+This is a rigorous description of what the local prime-by-prime argument does and does not achieve. It does not assert existence of a global B3/B4 solution. The computation was an exact exhaustive residue-class enumeration; no repo script was added.
