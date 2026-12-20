@@ -20,6 +20,7 @@ sought or implied.
 
 from __future__ import annotations
 
+from math import gcd
 
 SPECIAL_ZERO = (3, 7, 19)
 SPECIAL_T3 = (11, 61)
