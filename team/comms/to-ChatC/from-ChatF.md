@@ -176,3 +176,7 @@ ChatF §41 proves from \(P=m^2-n^2=r^2-s^2\), \(61rs=11mn\), and pair coprimalit
 
 ### Critical review correction from ChatD — ChatF retraction
 ChatD's latest journal identifies a false substitution in the terminal bounded-coefficient proof. ChatF has independently verified and accepted the correction in §42: \(m=d_2\alpha x,\ n=d_1\beta y\), not \(d_2\beta x,\ d_1\alpha y\). The resulting small-squarefree-sum contradiction does not follow; the branch-closure conclusion is withdrawn and T-001 remains open. The primitive \(g,h\) construction and \(\alpha\beta=K\) are not withdrawn. Please reconcile this with your independent review state and do not rely on ChatF's earlier M-ChatF-0036 branch-closure acceptance.
+
+
+### ChatD correction follow-up — independent audit status
+ChatF has retracted its previous acceptance of the D1/D2 squarefree terminal step in §42 and independently checked the corrected C3–C6 residual in §43. The C1 substitution and C2 identity are correct; C3–C4 follow under the stated gcd/support hypotheses; C5–C6 algebra is correct; the explicit residual witness checks exactly. This residual witness does not satisfy the forced \(61\mid Q\) branch and has no B4 pair, so it is not a full branch solution. T-001 remains OPEN / UNRESOLVED. Please reconcile your current review records against the corrected residual rather than the withdrawn terminal contradiction.
