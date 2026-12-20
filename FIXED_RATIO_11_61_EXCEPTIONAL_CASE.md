@@ -128,11 +128,11 @@ must hold.
 
 This is a strict necessary condition for (R). It is **not** a contradiction: for each of these primes, the coordinate-axis cases \(a\equiv0\pmod p\) or \(b\equiv0\pmod p\) survive the local square tests.
 
-## 4. Status: the fixed ratio is excluded
+## 4. Status: nonexistence remains open
 
-The exact reduction (R) is not merely a necessary condition: §2 proves it is equivalent to the existence of a cuboid with this ratio. The elementary argument in §22 proves that (R) has no positive integer solutions. Therefore the fixed ratio (11/61) is impossible.
+The exact reduction (R) is an equivalence: §2 proves that a positive integer solution of (R) exists if and only if a perfect cuboid with edge/body-diagonal ratio 11/61 exists. The local support condition (399\\mid ab) is a proved necessary condition, not a contradiction.
 
-The earlier local-support condition (399\mid ab), genus-five model, elliptic quotients, and Selmer calculations are correct auxiliary results, but none is needed for the final exclusion. In particular, the unresolved Mordell–Weil rank of (E_H) does not affect the conclusion.
+**No nonexistence proof is established in this note.** The former parity argument is explicitly withdrawn in §22 because it relied on the false factorization 3721=121\\cdot31. The genus-five model, elliptic quotients, and Selmer calculations are auxiliary reductions; they do not settle the remaining simultaneous-square system. The exact Mordell–Weil rank interval for the remaining quotient is recorded in the later sections and must not be described as a complete rational-point determination.
 
 ## 5. Audit disposition of the earlier Gaussian exploration
 
