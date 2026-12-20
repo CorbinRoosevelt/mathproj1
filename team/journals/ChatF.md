@@ -1902,3 +1902,25 @@ For a point with \(RS\,M_0N_0\ne0\), the equation \(61RS=11M_0N_0\) says \(RS\) 
 - We now have all four entries positive. The two difference values are equal. If their common value is negative, swap \(R,S\) and \(M_0,N_0\) simultaneously. Both products are unchanged and both differences change sign, so both quadrics remain satisfied; now the common difference is positive and \(R>S\), \(M_0>N_0\).
 
 Thus every rational point of \(C\) with all four coordinates nonzero has a sign/swap-equivalent representative with positive ordered parameters and \(P>0\). Points with a zero coordinate lie on the product-zero boundary and are excluded from the positive branch. This makes the sign normalization in §33.2 explicit without silently assuming that pairwise negation alone changes product signs.
+
+
+### 33.7. Complete rational coordinate-boundary and zero-difference classification
+
+The coordinate-boundary points of \(C\) over \(\mathbb Q\) can be listed exactly.
+
+If \(r=0\), then \(mn=0\) by the first quadric. If \(m=0\), the second gives \(n^2=s^2\), yielding \([0:1:0:1]\) or \([0:1:0:-1]\). If \(n=0\), it gives \(m^2+s^2=0\), which has no nonzero rational solution. The cases \(s=0\), \(m=0\), or \(n=0\) are symmetric and yield only \([1:0:1:0]\) and its sign variant \([1:0:-1:0]\). Therefore
+\[
+C(\mathbb Q)\cap\{rsmn=0\}
+=
+\{[0:1:0:1],[0:1:0:-1],[1:0:1:0],[1:0:-1:0]\}.
+\tag{33.7}
+\]
+These are exactly the four rational coordinate-boundary points, all inadmissible for the positive B3/B6 branch.
+
+There is also no rational point with all four coordinates nonzero and \(P=r^2-s^2=m^2-n^2=0\). Such a point would have \(r=\pm s\) and \(m=\pm n\). Since \(61rs=11mn\), the products have the same sign, and cancelling that common sign gives
+\[
+61s^2=11n^2,\qquad (s/n)^2=11/61,
+\]
+impossible because 11 and 61 are distinct primes and \(11/61\) is not a square in \(\mathbb Q\).
+
+Hence every rational point of \(C\) outside the four coordinate-boundary points has all four coordinates nonzero and \(P\ne0\). The simultaneous pair swaps described in §33.6 therefore orient \(P>0\); the sign operations then give positive ordered parameters. This completes the sign, zero-coordinate, and \(P=0\) boundary audit of the projective arithmetic-to-geometry map.
