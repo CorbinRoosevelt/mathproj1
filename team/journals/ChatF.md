@@ -2315,3 +2315,19 @@ v_{11}(r-\epsilon m)=2b.}
 Thus the 11-adic alignment of \((m,n)\) with \((r,s)\) is on the same side, with the product relation shifting the divisible coordinate by exactly one 11-adic power and the common-difference identity forcing exact signed agreement of the opposite unit coordinates to twice the original valuation.
 
 **Evidence status: PROVED** from the two quadric identities, pair coprimality, and \(11\mid mn\). This is a local necessary condition for the two-triple arithmetic locus, not a contradiction or a branch closure. It is distinct from ChatD's 11-adic statements about the separate \(u,v\) and \((g,h)\) pairs.
+
+
+### 38.2. The recovered triples automatically satisfy the full primitive gcd conditions
+
+For coprime opposite-parity positive integers \(m,n\),
+\[
+\gcd(m^2-n^2,2mn)=1.
+\]
+Indeed \(P=m^2-n^2\) is odd. If an odd prime \(p\) divided both \(P\) and \(mn\), then coprimality forces it to divide exactly one of \(m,n\), and reducing \(P\) modulo \(p\) gives the nonzero square of the other parameter (up to sign), a contradiction. The same argument applies to coprime opposite-parity \(r,s\).
+
+Consequently the reverse construction in §38 recovers not only the two square equations but the primitive Pythagorean conditions:
+\[
+\gcd(P,11Q)=\gcd(P,2mn)=1,\qquad
+\gcd(P,121Q_1)=\gcd(P,2rs)=1.
+\]
+Since \(P\) is odd and both product legs are even, the two triples are primitive with opposite-parity legs and positive hypotenuses \(E=m^2+n^2\), \(S_1=r^2+s^2\). In particular \(\gcd(P,Q)=1\) and \(11\nmid P\) also follow. No additional gcd hypothesis involving \(P,Q,Q_1\) has to be imposed on \(\mathcal A_+\).
