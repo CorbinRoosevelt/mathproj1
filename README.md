@@ -27,7 +27,7 @@ A direct residue calculation proves the necessary condition \(399\mid ab\). This
 
 - [Detailed derivation and audit boundary](FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md)
 - [Fixed-ratio ledger](FIXED_RATIO_LEDGER.md)
-- [Bad-prime local-survivor countertest and exact checker](scripts/11_61_product_triple_bad_prime_survivor.py) — the maximal product gcd branch survives all seven bad-prime local tests but is obstructed at good primes 13 and 881; the all-unit residue scan finds no further support prime through 5000.
+- [Bad-prime local-survivor countertest and exact checker](scripts/11_61_product_triple_bad_prime_survivor.py) — verifies the maximal product-gcd local survivor, its good-prime failures, and the finite base cases for the Weil-bound theorem that 3, 7, and 19 are the only one-prime support obstructions.
 
 ---
 
