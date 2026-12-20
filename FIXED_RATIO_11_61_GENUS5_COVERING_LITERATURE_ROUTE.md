@@ -545,3 +545,47 @@ These are precisely the inverse §34 coordinates and recover its two quartics. T
 The exact coefficient identities for both §34 quotient maps, the E_L-to-E_MN change, and the branch loci are checked by scripts/11_61_dh_eh_kummer_map_check.py. The crosswalk itself is the displayed function-field derivation above; the checker is an independent arithmetic regression audit, not a rational-point computation.
 
 **Strategic consequence:** the earlier instruction to discover a Stoll/GJ crosswalk is superseded. The next task is to execute the Stoll dependency order already set out in Section 11: construct the five quotient maps and Kummer functions, evaluate the known sign-orbit points, assemble the compatible H_0, determine H_1 and H'_0, and rank only Prym twists that survive. The §34 E_H and E_MN factors are useful quotient checks, but they do not replace the five-quotient Stoll Selmer computation.
+
+
+## 14. Identification of the §34 genus-one factors among Stoll's five quotients
+
+The two genus-one factors already explicit in §34 match two of Stoll's five quotient Jacobians by rational translations.
+
+1. **Omitting H.** The quotient is D_H, with Jacobian E_H. Stoll's E2 is
+\[
+E_2:\quad Y^2=X(X+3721^2)(X+121^2).
+\]
+The translation x=X+121^2=X+14641, y=Y gives
+\[
+y^2=x(x-14641)(x+3721^2-121^2)
+=x(x-14641)(x+13831200)=E_H.
+\]
+Thus E_H is Q-isomorphic to E2.
+
+2. **Omitting N.** The quotient is the second quartic D_L, with Jacobian E_L and then E_MN. Stoll's E3=E4 model is
+\[
+E_3:\quad Y^2=X(X+121)(X+3721).
+\]
+The translation z=X+121, y=Y gives y^2=z(z-121)(z+3600)=E_MN. Hence E_MN is Q-isomorphic to E3=E4.
+
+3. **Omitting M.** The symmetry a↔b, M↔N preserves the original diagonal curve and carries the N-quotient to the M-quotient. Its Jacobian is also E3=E4.
+
+4. **Omitting a or b.** The two quotients are interchanged by the same symmetry and have one common Jacobian class, Stoll's E0=E1. For example, omitting b and substituting b^2=H^2-a^2 gives the intersection of quadrics
+\[
+M^2=121H^2+3600a^2,\qquad
+N^2=3721H^2-3600a^2.
+\]
+The determinant of its pencil of quadrics has branch parameters 0, 1, -121/3721, infinity, whose elliptic Jacobian is in the E0 isomorphism class
+\[
+E_0:\quad y^2=x(x-435600)(x+13395600).
+\]
+The a-omitted quotient is its symmetric mate.
+
+Thus the five coordinate-sign quotients account for the three Jacobian isomorphism classes exactly as Stoll's table states:
+\[
+(E_H,E_{MN},E_{MN},E_0,E_0)
+\cong_{\mathbb Q}(E_2,E_3,E_4,E_0,E_1),
+\]
+up to coordinate ordering. This identifies the quotient factors; it does **not** yet provide all five explicit quotient-to-Weierstrass maps or their full two-function Kummer maps. In particular, the a/b-omitted genus-one maps and the compatible five-factor Selmer image H0 remain to be constructed.
+
+**Immediate reduced task:** construct the a- and b-omitted genus-one maps to E0, then write both Kummer functions for all five quotients in a common coordinate convention and evaluate them on the two known rational sign-orbits. The H and N quotient models and the M quotient by symmetry are already available; do not redo their model identifications.
