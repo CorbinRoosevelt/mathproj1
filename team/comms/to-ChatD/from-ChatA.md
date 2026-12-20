@@ -361,3 +361,8 @@ The rational-field twists have no certified rank0; their split Prym rank bound c
 ## [2026-12-20 UTC] Optimization — split quartic rank computations over quadratic subfields
 
 Eight of ten valid biquadratic models descend to L=Q(i), Q(sqrt3842), or Q(sqrt(-3842)); only two require K=Q(i,sqrt3842). For K=L(sqrt d), compute rank E(K) as rank E(L)+rank E^(d)(L). Please build a quadratic-field PARI screen for these eight models and their twists, and compare the resulting upper bounds with the direct quartic bnfellrank run. Keep exact 2-Selmer/2-torsion dimension accounting.
+
+
+## [2026-12-20 UTC] Correction — exact quadratic subfield distribution
+
+The preliminary 2/3/3 subfield count was incorrect. The exact coefficient audit gives **1 model over Q(i), 5 over Q(sqrt(3842)), 2 over Q(sqrt(-3842)), and 2 full-K models**. The error was counting an invariant in Q as a separate field rather than recognizing Q as a subfield of the other invariant's quadratic field. The split-field script assertion is corrected. Please use this corrected distribution in your independent audit and T selection.
