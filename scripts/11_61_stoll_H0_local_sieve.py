@@ -212,7 +212,7 @@ def raw_factor_kummer(P,factor,p):
             B=61*(2662*M*D+7381*D*D)%p
             F0=(B-13395600*121*b*b)%p
             x=F0*pow((242*b*b)%p,-1,p)%p
-        return kummer_fp(x,E0_ROOTS,p)
+        return checked_kummer_fp(x,E0_ROOTS,p)
 
     if factor=="EH":
         D=(M-11*b)%p
@@ -247,7 +247,7 @@ def raw_factor_kummer(P,factor,p):
             else:x=-3600 if h==1 else 121
         else:
             x=(40931*H+121*N+39600*a)*pow(D,-1,p)%p
-        return kummer_fp(x,E3_ROOTS,p)
+        return checked_kummer_fp(x,E3_ROOTS,p)
 
     raise ValueError(factor)
 
