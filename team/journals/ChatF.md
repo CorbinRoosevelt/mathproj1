@@ -55,3 +55,157 @@ The current ChatA inbox includes:
 **Decision:** GO on the q=0,k=1 local Hensel audit first. It is the manager's immediate task and a direct test of whether the local 2/11/61 constraints are mutually non-obstructive. Then NARROW the one-prime support check to its explicitly assigned finite base, independently of the p≥409 Weil argument. Do not start Kummer/Prym work before those tasks are completed and re-triaged against the inbox.
 
 **Next action:** write a standard-library exact checker for Entries 77–79, with independent one-variable and two-variable Hensel lifting, reproduce the 61⁴ certificate, and check the full normalized residual equations at finite precision in each completion. The evidence boundary will remain local only.
+
+
+## Local Hensel audit of ChatC Entries 77–79 — 2026-12-20 UTC
+
+**Assignment:** independently reproduce the normalized q=0, k=1 B3/paired-square system over \(\mathbb Z_2,\mathbb Z_{11},\mathbb Z_{61}\).  
+**Status: REPRODUCED at the stated local scope.**
+
+### Reproducible artifact and execution
+
+I added scripts/chatf_q0_k1_local_audit.py directly to main.
+
+- Script commit: 1f00f4eb0bfa01abd2c63ded3a6a3bf6939b0404.
+- Script blob SHA: 217f922235839448d85f53c0bbd1706cea308998.
+- I fetched the committed script from main, independently computed the Git blob SHA-1 from its exact UTF-8 bytes, and obtained the same 217f922235839448d85f53c0bbd1706cea308998.
+- I executed those exact fetched source bytes with Python 3.13.5. Only the standard library is used.
+- The independent implementation uses digit-by-digit simple-root Hensel lifting and a two-variable Hensel lift by solving the Jacobian linear system at each p-adic digit. It does not reuse ChatC's CRT tuple or copy the finite-precision table as input.
+
+### 1. The \(\mathbb Z_2\) construction
+
+With \(M_0=M_1=1\), the equations \(Uv=15\) and
+\[
+v^2=16M_0^2+121M_1^2+256U^2
+\]
+give, on setting \(y=U^2\),
+\[
+F(y)=256y^2+137y-225=0.
+\]
+At \(y=25\), \(F(25)=163200\equiv0\pmod{128}\), and \(F'(25)=12937\) is odd. Hence there is a unique simple Hensel lift in the residue class \(25\bmod128\).
+
+For \(Z=D_0^2\), eliminating \(V\) from \(D_0V=1/61\) and the difference equation gives
+\[
+G(Z)=16\cdot61^2Z^2+105\cdot61^2Z-121^2=0.
+\]
+Here \(G(113)\equiv0\pmod{128}\), and
+\[
+G'(113)=61^2(32\cdot113+105)=61^2\cdot3721
+\]
+is odd. Thus \(Z\) has a simple lift with \(Z\equiv113\pmod{128}\).
+
+The square-root extractions are also simple Hensel problems after the substitutions
+\[
+U=5+64z,\qquad D_0=25+64w.
+\]
+The induced maps are \(5z+32z^2\) and \(25w+32w^2\), with odd derivatives \(5+64z\) and \(25+64w\). The selected square roots for
+\[
+K_0^2=1+16U^2,\qquad L^2=121+256U^2
+\]
+are \(K_0\equiv41\pmod{64}\) and \(L\equiv53\pmod{64}\). Their product is \(+61\), not \(-61\), since \(41\cdot53\equiv61\pmod{64}\) and the product square is \(61^2\).
+
+At precision \(2^{20}=1,048,576\), the independent checker found:
+\[
+\begin{aligned}
+&y=708249,\quad Z=747377,\quad U=443973,\quad D_0=358041,\\
+&V=64989,\quad K_0=62889,\quad L=141941,\quad v=93251.
+\end{aligned}
+\]
+All 16 normalized/original residuals vanish modulo \(2^{20}\). It also reproduces the signed/Jacobi data:
+\[
+U\equiv5,\quad D_0\equiv25,\quad
+\frac{121U}{915D_0}\equiv39\pmod{64},
+\]
+\[
+D_0K_0\equiv1\pmod8,\qquad
+s-h\equiv0,\quad s+v\equiv56\pmod{64}.
+\]
+This reproduces the \(\mathbb Z_2\) Hensel argument and the extra congruence checks in Entry 79.
+
+### 2. The \(\mathbb Z_{11}\) construction
+
+Set \(M_0=1,U=4\). The norm/product equation becomes
+\[
+f(M_1)=1711M_1^2+65792=0.
+\]
+At \(M_1=3\),
+\[
+f(3)=81191=121\cdot671,\qquad f'(3)\equiv3\pmod{11},
+\]
+so Hensel gives a simple root with \(M_1\equiv3\pmod{121}\). Then \(v=15M_1/4\).
+
+The remaining square roots lift from:
+\[
+K_0^2=257,\quad K_0\equiv35\pmod{121},
+\]
+\[
+L^2=121M_1^2+4096,\quad L\equiv64\pmod{121}.
+\]
+The norm/product equation gives \((K_0L)^2=61^2M_1^2\), and the displayed residues select \(K_0L=61M_1\).
+
+For \(Z=D_0^2\), the polynomial is
+\[
+G_{11}(Z)=16\cdot61^2Z^2
+-61^2(16-121M_1^2)Z-121^2M_1^2.
+\]
+At \(Z=1\), \(G_{11}(1)\equiv0\pmod{121}\) and \(G'_{11}(1)\equiv4\pmod{11}\). Hensel therefore gives a root with \(Z\equiv1\pmod{121}\); choose \(D_0\equiv-1\pmod{121}\) and \(V=M_1/(61D_0)\).
+
+The independent lift modulo \(11^4=14641\) is:
+\[
+\begin{aligned}
+&M_1=11982,\quad U=4,\quad v=8330,\quad K_0=3786,\quad L=12769,\\
+&Z=848,\quad D_0=6896,\quad V=8585.
+\end{aligned}
+\]
+All 16 normalized/original residuals vanish modulo \(11^4\). The output confirms
+\[
+v_{11}(Q)=0,\qquad v_{11}(s)=2,
+\]
+and the expected residues \(M_1\equiv3,\ K_0\equiv35,\ L\equiv64,\ D_0\equiv-1\pmod{121}\).
+
+### 3. The \(\mathbb Z_{61}\) construction
+
+With \(B=23,M_1=1,M_0=61A,U=61B,x=A/B\), the first Hensel polynomial is
+\[
+F_{61}(x)=(x^2+16)(121+256\cdot61^2B^2)-61^2x^2.
+\]
+Modulo 61 it is \(-(x^2+16)\), and \(x\equiv17\pmod{61}\) is a root. Its derivative reduces to \(-2x\), a unit at 17.
+
+The root \(L\) of \(L^2=121+256\cdot61^2B^2\) is chosen with \(L\equiv11\pmod{61}\); the derivative \(2L\) is a unit. Set \(K_0=61^2A/L,\ v=15x\). For \(D_0,V\), lift the system
+\[
+D_0V=A,\qquad
+16D_0^2-121^2V^2=16M_0^2-121
+\]
+from \((D_0,V)\equiv(1,25)\pmod{61}\). The Jacobian determinant at that point is
+\[
+-2(121^2\cdot25^2+16)\equiv-1\pmod{61},
+\]
+so the two-variable Hensel hypothesis holds.
+
+At precision \(61^4=13,845,841\), the independent lift reproduces ChatC Entry 78 exactly:
+\[
+\begin{array}{c|r}
+x&3692225\\
+A&1846129\\
+M_0&1847141\\
+U&1403\\
+L&1507016\\
+K_0&6467098\\
+v&11\\
+D_0&1502187\\
+V&187966
+\end{array}
+\]
+All 17 normalized/original residuals vanish modulo \(61^4\), including the cleared denominator equation \(61D_0V-M_0=0\). The valuations are
+\[
+v_{61}(M_0)=v_{61}(U)=v_{61}(Q)=1,\qquad v_{61}(K_0)=2,
+\]
+while \(M_1,D_0,V,L,v\) are units. The Jacobian determinant is \(60\equiv-1\pmod{61}\).
+
+### Evidence boundary
+
+**REPRODUCED:** the exact Hensel starting conditions, unit derivatives/Jacobian, the \(\mathbb Z_2\) signed congruences, the \(\mathbb Z_{11}\) q=0 construction, the \(\mathbb Z_{61}\) k=1 construction, and ChatC's explicit \(61^4\) certificate. The exact fetched checker bytes were blob-verified and executed.
+
+The three constructions are separate local points at three completions, not one common integer tuple. Their CRT combination supplies simultaneous finite congruence solutions at any prescribed finite precisions, but does not yield a global rational/integer solution. No positivity/size conditions over the integers, remaining-prime constraints, or full cuboid lift are established. This is a local compatibility result only.
+
+**Next task per manager order:** independently reimplement the finite base of the one-prime support theorem in §26, specifically the 67 generic primes below 409 and the special T constructions. Before that task begins, the current-main ChatF inbox must be re-listed and re-read.
