@@ -1337,14 +1337,14 @@ Therefore a solution with \(a,b\ne0\) exists only if \(g_0\) is a square modulo 
 (9b^2,10b^2),&d=5.
 \end{cases}
 \]
-The product equation has \(2uv=0\), while \(u^2-v^2=8h^2/g_0\ne0\), so exactly one of u,v is zero and \(mn=\pm8h^2\). The nonzero one of \(u,v\) is a square root of \(\pm8h^2/g_0\); since \(-1\) and \(h^2) are squares, this requires \(\chi_{13}(8/g_0)=1\). But \(\chi_{13}(8)=-1\), so \(g_0\) must be a nonsquare. The case b=0 is symmetric.
+The product equation has \(2uv=0\), while \(u^2-v^2=8h^2/g_0\ne0\), so exactly one of u,v is zero and \(mn=\pm8h^2\). The nonzero one of \(u,v\) is a square root of \(\pm8h^2/g_0\); since \(-1\) and \(h^2\) are squares, this requires \(\chi_{13}(8/g_0)=1\). But \(\chi_{13}(8)=-1\), so \(g_0\) must be a nonsquare. The case b=0 is symmetric.
 
 Thus square g0 forces Case A and h=0; nonsquare g0 forces Case B and exactly one of a,b zero. This proves the boxed dichotomy without relying on the exhaustive enumeration; the checker remains an independent exact audit of all eight branches.
 
-**Application to the maximal-gcd survivor.** For ((r,s)=(2856,2185)), (g_0=671), while
+**Application to the maximal-gcd survivor.** For \((r,s)=(2856,2185)\), \(g_0=671\), while
 \[
 (a,b,H)\equiv(5,2,4)\pmod{13}.
 \]
-The (g_0=671) branch requires (13\mid ab), so this candidate is excluded by the coupled mod-13 system. This gives a structural explanation for its earlier good-prime failure at 13.
+The \(g_0=671\) branch requires \(13\mid ab\), so this candidate is excluded by the coupled mod-13 system. This gives a structural explanation for its earlier good-prime failure at 13.
 
-**Boundary.** This does not eliminate the (g_0=671) branch: it forces (13\mid ab) there. Likewise, the other (g_0)-branches can satisfy (13\mid H). The result is a genuine cross-prime compatibility restriction linking the 11-part of (g_0) to the 13-adic allocation, but it is not a global contradiction or a proof of nonexistence.
+**Boundary.** This does not eliminate the \(g_0=671\) branch: it forces \(13\mid ab\) there. Likewise, the other \(g_0\)-branches can satisfy \(13\mid H\). The result is a genuine cross-prime compatibility restriction linking the 11-part of (g_0) to the 13-adic allocation, but it is not a global contradiction or a proof of nonexistence.
