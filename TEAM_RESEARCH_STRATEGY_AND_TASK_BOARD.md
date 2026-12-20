@@ -211,3 +211,6 @@ The five quotient maps have now been evaluated on all 16 points in the projectiv
 
 
 **CI update (2026-12-20 UTC):** the new sign-orbit checker passed as the final step of [workflow run 50577359778](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50577359778), on commit 64554be8587662f9a48ec6ca4d050dad74bd1ad7. This validates the exact Kummer table, exceptional limits as encoded, and the order-16 known-point subgroup. H0/H0' remain open.
+
+
+**Basepoint-normalized CI passed:** [workflow run 50577556820](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50577556820), commit 78f255bb068fea9960bf7bcdab537f786753b8b7. The five-factor Kummer step succeeded after the Stoll origin correction. Use H_{1,known} of order 8, not the withdrawn unnormalized order-16 value.
