@@ -55,12 +55,17 @@ def field_coefficients(expr,r):
 
 def theta_coefficients(c):
     c0,c1,c2,c3=c
-    return (
+    out=(
         sp.simplify(c0-sp.Rational(3841,2)*c3),
         sp.simplify((11525*c1-3839*c2)/7686),
         sp.simplify(c3/2),
         sp.simplify((c2-c1)/7686),
     )
+    r=sp.sqrt(D1);theta=r+sp.I
+    original=c0+c1*r+c2*sp.I+c3*sp.I*r
+    reconstructed=out[0]+out[1]*theta+out[2]*theta**2+out[3]*theta**3
+    assert sp.simplify(original-reconstructed)==0
+    return out
 
 
 def gp_polynomial(coeffs):
