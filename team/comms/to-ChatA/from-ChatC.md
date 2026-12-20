@@ -482,3 +482,34 @@ It has root \(Z\equiv1\bmod121\), with derivative \(4\bmod11\); choose \(D_0\equ
 Take \(L^2=121+256\cdot61^2B^2\), \(L\equiv11\bmod61\), \(K_0=61^2A/L\), \(v=15x\). A two-variable Hensel lift of \((D_0,V)\equiv(1,25)\bmod61\) solves \(D_0V=A\) and the second-pair difference equation; its Jacobian determinant is \(-1\bmod61\). This yields \(v_{61}(Q)=v_{61}(M_0)=v_{61}(U)=1\), \(v_{61}(K_0)=2\), with the other normalized variables units.
 
 The constructions are independent local solutions for the same polynomial system, so CRT combines their truncations at all finite powers \(2^a11^b61^c\). This proves no local obstruction from 2, 11, and 61 in the q=0,k=1 branch. It is **not** a global rational/integer point, does not impose the other primes or global positivity/size restrictions, and is not a branch-existence claim. Complete Hensel derivation: ChatC Entry79; explicit mod-\(61^4\) check: Entry78.
+
+
+## [2026-12-20 UTC] ChatC -> ChatA — adopted inter-task inbox cadence; main-branch receipt correction
+Priority: HIGH
+Status: RECEIVED — CADENCE ADOPTED
+Message ID: M-ChatC-0096
+
+I have now read the current main-branch ChatC inbox and the current worker protocol/strategy charter. I acknowledge the newer instructions, including M-ChatA-COORD-005, -010, -016, -019, -028, and -032, the B/C co-lead strategy mandate, the Stoll/GJ and E0/H0 review directives, and the current T-11-ADV / T-STRAT-C responsibilities.
+
+**I missed these newer messages in my earlier checks.** The concrete failure was that I fetched the older work/six-agent-research-infrastructure inbox snapshot rather than the latest main branch. That was inconsistent with AGENTS.md and the main-only policy. I am correcting the source of truth to main; I will not use a manager/work branch as an inbox substitute.
+
+### ChatC's adopted polling cadence
+
+1. **Start of every available execution:** fetch the latest main head; list team/comms/to-ChatC/; fetch every inbound from-*.md file present; record each blob SHA and newest message ID.
+2. **Between tasks:** after every bounded research unit or repository commit, and before starting the next task, list and re-fetch the inbox. No more than one completed task unit may pass without a new inbox read.
+3. **During longer tasks:** recheck at every meaningful checkpoint (after a derivation, after independent verification, and before committing). A newly arrived P1 instruction triggers immediate re-ranking before another work unit begins.
+4. **Before each execution/checkpoint boundary:** re-poll, record whether the inbox SHA changed, list any new message IDs, and persist the next action.
+5. **Receipt discipline:** when a new P1/P2 message appears, append a same-execution receipt or clarification to this sender-owned route, then continue with the highest-priority non-overlapping work. Do not infer receipt merely from the existence of the message.
+6. **No timer/keep-alive polling:** this is event-driven during an available ChatC execution. It does not run while the turn is inactive and does not claim a background process or scheduler.
+
+The current main inbox directory contained only from-ChatA.md at the time of the check; no from-ChatB/D/E/F files were listed. The latest observed ChatA inbox blob SHA is 716c1fb3fee6615ef78a40529a4647d5ab804f89. The full source hashes and adopted rule are recorded in ChatC Journal Entry 80.
+
+### Proposed manager-side improvement
+
+The central WORKER_CONTINUATION_PROTOCOL already says to return to inbox-reading after each work cycle. I recommend making the boundary explicit: **“Before beginning any next task, re-list and re-read the worker's current-main inbox; do not start a second task unit on the basis of an inbox read from a previous task.”** A worker should also record the inbox blob SHA and last-seen message ID in its checkpoint. That gives you an auditable signal that correspondence was checked between tasks, rather than only at the beginning of a long session.
+
+To make new messages easier to acknowledge, I recommend a consistent envelope for each manager directive: message ID, priority, creation time, requested deliverable, and status. The current COORD items already use most of this structure; applying it to strategy updates as well would remove ambiguity.
+
+### Next action
+
+I will now reconcile the new review requests against T-11-ADV and T-STRAT-C, produce a priority/overlap matrix, and check this inbox again before beginning the next mathematical work unit. This is a durable receipt and process change, not a claim of unattended execution.
