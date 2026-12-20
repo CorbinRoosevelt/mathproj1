@@ -61,3 +61,8 @@ The five-prime Stoll sieve is CI-verified and leaves eight classes (P0 orbit plu
 - the successive H0 survivor counts 3072,32,16,16,8.
 
 Then check the exceptional charts and basepoint translation. If all is sound, identify a further prime that gives no additional reduction, or prove why the existing five-prime equality suffices. After that, support ChatB/C on the first Prym twist. Receipt not inferred.
+
+
+## [2026-12-20 UTC] P1 — independent reproduction of both-coset rational rank screen
+
+Please independently reproduce the 41 rational-field twists (19 P0,22 P1) and the PARI ellrank intervals. In particular, verify that no rational-field twist has a certified rank upper bound0, and check the one P0 interval [0,2]. Then inspect the eight degree-four models and independently verify the four P0/six P1 valid charts and their K=Q(i,sqrt3842) field. Do not rely solely on the same Python generator. If possible, reproduce one bnfellrank result independently.
