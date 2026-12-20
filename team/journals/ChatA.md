@@ -699,3 +699,8 @@ A finer coefficient audit corrects the preliminary count above. The ten valid P0
 ## Rank-workflow correction — first quartic PARI attempt was not a result (2026-12-20 UTC)
 
 Workflow 50580445579 exited with process status success, but its logs show PARI stack overflows in bnfellrank and subsequent vector-indexing errors. The script at that commit did not detect PARI diagnostics, so **no rank bound was produced**; do not treat that run as a pass. The script now allocates a 512 MB initial PARI stack (2 GB maximum), guards failed rank calls, and fails CI if PARI reports errors. A separate optimized split-field script computes eight models by paired quadratic-field descents and only two over the full quartic field. The corrected direct-quartic run 50580744455 and split-field run 50580972094 are pending.
+
+
+## Correction — two rational-field models have interval 0–2, not one (2026-12-20 UTC)
+
+The saved 41-row report (reports/11_61_stoll_rational_rank_screen_2026-12-20.md) shows **two** unresolved rank intervals: model 33 (P0, case II, indices (3,1,4,0,2)) and model 38 (P1, case II, indices (4,0,3,1,2)), both [0,2]. All other models have exact rank 1–3. Neither ambiguous model has certified upper bound0, so the conclusion is unchanged: no rational-field model supplies the required total Prym rank bound below4. Earlier notes saying there was one P0 interval are superseded.
