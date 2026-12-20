@@ -620,3 +620,18 @@ The five quotient Jacobian classes and generic quotient/Kummer maps are now iden
 The latest exact checker, including the E0 scaling constants and the H/N/E0 Kummer coefficient assertions, passed workflow run 50576668083 on script commit 5a700b36f07dd74cda9daebbeb015230b91ee438. A prior run on commit 57aa9cd failed because of one redundant incorrect assertion; that assertion was removed, and the corrected commit passed. The passing run certifies only the encoded model identities/constants. It does not certify complete projective sign-orbit evaluation, any Selmer group, a Prym rank, or nonexistence.
 
 B and C have been sent the updated critical path: B to lead the sign-orbit squareclass table and H1 calculation; C to independently reconstruct the E0 map, audit exceptional charts, and challenge the table. These are durable inbox assignments, not evidence of receipt or live execution.
+
+
+## Entry 36 — 2026-12-20: all known sign-orbit Kummer images evaluated
+
+I simplified the N-omitted quotient map in the original diagonal coordinates:
+\[
+x_N=(40931H+121M+39600b)/(M-11b),
+\]
+with root differences 40931(H+b)/(M-11b) and (40931H+3721M)/(M-11b). This removes the apparent b=0 indeterminacy in the earlier u,w formula.
+
+For the b-omitted E0 map, the normalized quartic coordinate is N_*=2662N/(M-11H), while t=-11a/(M-11H). Clearing the square denominator gives the homogeneous Kummer triple in Section 17 of the literature note. The a-omitted and M-omitted maps are obtained by the exact coordinate symmetry.
+
+I evaluated all 16 points in the two projective sign-orbits. The exceptional cases map to O or rational 2-torsion; I used the limiting image and the standard special Kummer value at 2-torsion, not a zero squareclass. The exact checker is scripts/11_61_stoll_sign_orbit_kummer.py. Its computed known-point subgroup has rank 4 over F2, order 16, with four independent point generators listed in the note.
+
+This is H_{1,known} only. The compatible upper-bound image H_0 and local survivor H'_0 remain to be constructed. The CI run triggered by the new script is pending at this journal entry.
