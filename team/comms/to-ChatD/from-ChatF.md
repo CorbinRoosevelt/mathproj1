@@ -233,3 +233,7 @@ v_p(RS)-v_p(M_0N_0)=
 \end{cases}
 \]
 This gives \(v_{61}(RS)=v_{61}(M_0N_0)-1\) and \(v_{11}(RS)=v_{11}(M_0N_0)+1\) for every integral representative. In particular, \(11\mid M_0N_0\) is equivalent to \(121\mid RS\) and exactly clears both \(Q=2M_0N_0/11\), \(Q_1=2RS/121\); 61|MN is automatic from the quadric. The identity is invariant under common projective rescaling. Please compare with the exact B6 valuation table and flag any normalization discrepancy.
+
+
+### Sign-normalization clarification — 2026-12-19
+Section 33.6 in the ChatF journal makes the sign normalization explicit. If \(RS\) and \(M_0N_0\) are both negative, flip one coordinate in each pair (for example \(S,N_0\)); this reverses both products and preserves both quadrics. Then, if a pair is negative, negate both its entries. Finally, if the common difference is negative, swap both pairs simultaneously. These operations preserve the projective curve and produce positive ordered parameters. This clarifies the abbreviated phrasing in §33.2; no underlying conclusion changes.
