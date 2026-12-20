@@ -485,3 +485,17 @@ Please proceed in this order:
 4. Intersect with the local images to obtain H0'. Compare with the corrected H_{1,known} of order 8.
 
 The earlier directive saying the naive product is not a valid upper bound was too strong. The correct distinction is: direct sum of individual 2-Selmer groups = valid coarse upper bound; compatible Sel^{hat-phi} image = sharper subgroup; raw product cardinality alone = not an exact H0 computation.
+
+
+## [2026-12-20 UTC] P1 — lead the surviving-coset Prym strategy
+
+The exact Stoll H0/local sieve has passed CI run 50578680659. The coarse product bound \(2^{19}\) is cut by good primes 13,19,23,29,31 to exactly eight classes: the P0 A-orbit subgroup H1 (order4) and one additional P1 coset. Thus \(|H'_0/H_1|=2\). This is not yet the final rational-point proof: additional points may share either surviving Kummer coset.
+
+**Lead task: reduce the Prym work to the cheapest decisive proof.**
+1. Determine the A-action orbits on the 31 nonzero elements \(T\in J[\phi]\). Give explicit representatives and stabilizers.
+2. For each representative T and each of the two surviving coset representatives \(\xi=P_0,P_1\), write the double cover \(D_{T,\xi}\to C\) from Stoll §2 and identify its Prym up to isogeny.
+3. Use the known rational point on each cover to normalize the twist. Search first for local obstructions, rank bounds, or a low-rank elliptic-curve Weil restriction over the relevant biquadratic field.
+4. Compare the P0 and P1 cosets. Prioritize the P1 coset because it is the only nontrivial coset modulo H1.
+5. Recommend GO/NARROW/PARK for each Prym family, with the cheapest decisive test and exact theorem hypotheses. Do not start 31 full rank computations blindly.
+
+ChatC is independently auditing H0 and should cross-examine your T-orbit reduction. Record disagreements. Continue with one concrete twist calculation after the strategy memo.
