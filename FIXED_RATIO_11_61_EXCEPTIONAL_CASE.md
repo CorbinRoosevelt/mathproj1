@@ -677,3 +677,46 @@ v_{13}(M_2)=1,qquad v_{881}(N_2)=1,
 so it fails to be a square in (mathbb Q_{13}) and (mathbb Q_{881}), respectively. This explicitly shows why the bad-prime screens cannot replace the full local/global analysis.
 
 The exact standard-library checker is [`scripts/11_61_product_triple_bad_prime_survivor.py`](scripts/11_61_product_triple_bad_prime_survivor.py). It verifies the Pythagorean identity, gcd and support data, all seven local square conditions, the 11/61 valuations, and the two good-prime obstructions. No nonexistence or existence conclusion for 11/61 follows from this test case.
+
+
+## 24. Lifted Pythagorean-parameter congruences for the exceptional 61-adic cancellation
+
+Assume (v_{61}(ab)=1), so exactly one of (a,b) is divisible by 61. The exceptional product-hypotenuse branch (61mid MN/g) requires the square root carrying the factor 61 to have valuation at least 2.
+
+If (61mid a), write the divisible one of (r,s) as (61d), and the other as (R). Then
+[
+a/61=2dR,qquad bequivpm R^2pmod{61^2}.
+]
+The relevant square bracket is
+[
+S=121(a/61)^2+b^2
+equiv R^2(R^2+484d^2)pmod{61^2}.
+]
+Therefore cancellation requires
+[
+1+484(d/R)^2equiv0pmod{3721}.
+]
+Its two roots are
+[
+oxed{d/Requiv31, 3690pmod{3721}.}
+]
+
+If (61mid b), write the divisible one of (r-s,r+s) as (61d), and set (R=r). In either sign placement,
+[
+rac{a^2+121(b/61)^2}{4R^4}
+equiv P(d/R)pmod{3721},qquad
+P(X)=1-122X+121X^2+61X^3.
+]
+The two roots of (P) modulo 3721 are
+[
+oxed{d/Requiv1768, 1892pmod{3721}.}
+]
+They are the unique lifts of the simple roots (Xequiv-1,+1pmod{61}).
+
+For the primitive Pythagorean survivor in §23, (r-s=671=61cdot11), and
+[
+rac{(r-s)/61}{r}equiv1768pmod{3721}.
+]
+Thus the explicit maximal-gcd survivor lies on one of the lifted exceptional branches. The updated checker verifies both root sets and this exact parameter residue.
+
+These are necessary congruences for the exceptional local branch, not sufficient square conditions: the bracket must still have even valuation and square unit part. They do not eliminate the branch or imply a global point.
