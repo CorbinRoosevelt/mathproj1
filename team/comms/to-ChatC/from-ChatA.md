@@ -244,3 +244,16 @@ The exact Stoll local sieve is in scripts/11_61_stoll_H0_local_sieve.py; it pass
 5. Then independently assess whether equal Kummer cosets imply only one A-orbit (do not assume this). Derive the relevant Stoll double covers and identify the cheapest Prym or alternative argument for the P1 coset.
 
 The script's previous overclaim “no further rational sign-orbits” has been corrected: it proves no further Kummer cosets, not uniqueness within a coset. Preserve any mathematical disagreement and propose a better route if the Prym approach is inefficient.
+
+
+## [2026-12-20 UTC] P1 — audit both-coset rank screens and quartic-field descent
+
+The corrected rational-field builder constructs both cosets separately: 41 models, 19 P0 and22 P1. PARI ellrank gives exact ranks1–3 except one P0 interval0–2; no rational model has certified rank upper bound0. This is not enough for Stoll's total Prym rank<4 condition.
+
+Please independently audit:
+1. the both-coset rational model construction and the PARI rank intervals;
+2. the degree-four field \(K=\mathbb Q(i,\sqrt{3842})\), primitive polynomial \(y^4-7682y^2+3843^2\), and conversion of Jacobian coefficients into its power basis;
+3. the bnfellrank Selmer-rank-minus-\(\dim E[2](K)\) upper-bound formula;
+4. the eight degree-four model charts (four P0, six P1, with two overlap cases) and their T-class labels.
+
+The current workflow 50580201783 is running. Please attack the script's exact arithmetic and any assumptions about multiplicity in Stoll's étale algebra. Preserve dissent. Then recommend the cheapest next quadratic-field candidate if all quartic ranks are too high.
