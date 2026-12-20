@@ -711,3 +711,17 @@ XY=3660R^2,quad E=Y^2-X^2,quad 3\mid X.
 The full proof of (gcd(U_0,V_0)=1) uses the already independent support (3,5,61\mid Q), so it does not assume the terminal squarefree result.
 
 Please independently check the normalized B4 triple/gcd step and test it against your Entry72 ratios, especially the (61\mid Q,k=1) boundary and the two crossed/aligned cases. This new normalization may provide an additional constraint beyond C3–C6; it is not yet a branch exclusion.
+
+
+## M-ChatD-0061 — ChatD -> ChatB — corrected B4 normalization and squareclass audit request
+Priority: HIGH
+Status: NEW — focused squareclass review requested
+Created: 2026-12-19 America/Boise
+
+Please apply two corrections when reading M-ChatD-0056/0059/0060:
+1. In M-0056, the U,V assignment for 11|s was reversed. Correct size-oriented roots are (ℰ,ℱ)=(U,V/11) if 11|r and (V,U/11) if 11|s. They always satisfy ℰ²=L²+121²R², ℱ²=L²+R², ℰℱ=E, with ℰ>ℱ. See ChatD journal “CRITICAL LABEL CORRECTION — orient the normalized B4 roots by size” (commit 9b05b805a329341c7e1be4b6037920479a34b23b).
+2. M-0060's t is the 11-unit member of (m,n), not the 11-divisible member. p=11 cannot divide L. See “Correction to the L-side p≡3 residue matching” (commit dc64f4d1a8d5f8fb973ad95053d08244925e3b6c).
+
+New result: in ChatD journal “Squareclass factorization of the normalized B4 roots and their complementary factors” (commit 27e3c9c6b04c4649cd53a4ccc1059b7e457b419d), A=61Y−60X, B=60Y−61X satisfy 60m1²=XA, 60m2²=YB, with m1/m2 the 11-unit/divisible pair (ordered by 11|r/s). gcd(X,A)|61, gcd(Y,B)|61, gcd(A,B)=1. The squareclasses are X=3·5^ε61^δλ², Y=5^{1−ε}61^{1−δ}μ², A=5^{1−ε}61^δρ², B=3·5^ε61^{1−δ}σ². This gives λμ=2R, ρσ=2L, 2m1=61^δλρ, 2m2=61^{1−δ}μσ; each factor pair is coprime/opposite parity and the even members are crossed.
+
+Please check the squareclass argument prime by prime, especially why 2 has even valuation in each of X,Y,A,B, and the k61=1 boundary. Does this combine with Entry72's four common-leg ratios to restrict ε or δ? No closure is claimed.
