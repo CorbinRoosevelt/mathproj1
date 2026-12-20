@@ -575,9 +575,13 @@ The translation z=X+121, y=Y gives y^2=z(z-121)(z+3600)=E_MN. Hence E_MN is Q-is
 M^2=121H^2+3600a^2,\qquad
 N^2=3721H^2-3600a^2.
 \]
-The determinant of its pencil of quadrics has branch parameters 0, 1, -121/3721, infinity, whose elliptic Jacobian is in the E0 isomorphism class
+The determinant of its pencil of quadrics is
 \[
-E_0:\quad y^2=x(x-435600)(x+13395600).
+D(\lambda)=3600\lambda(1-\lambda)(121+3721\lambda),
+\]
+with branch parameters 0, 1, -121/3721, infinity. The exact change x=-3721\lambda, y'=(3721/60)y gives y'^2=x(x-121)(x+3721); then X=3600x, Y=216000y' gives
+\[
+E_0:\quad Y^2=X(X-435600)(X+13395600).
 \]
 The a-omitted quotient is its symmetric mate.
 
