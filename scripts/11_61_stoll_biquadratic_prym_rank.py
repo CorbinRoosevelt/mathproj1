@@ -179,7 +179,7 @@ def main():
            "quit"]
     print(f"START full-K model {args.model_index}: {coset} {kind} {indices} P={P}",flush=True)
     try:
-        run=subprocess.run([gp,"-q","-s","512000000"],input="\\n".join(lines)+"\\n",
+        run=subprocess.run([gp,"-q","-s","512000000"],input="\n".join(lines)+"\n",
                            text=True,capture_output=True,timeout=MODEL_TIMEOUT,check=True)
     except subprocess.TimeoutExpired as exc:
         print(f"TIMEOUT model {args.model_index} after {MODEL_TIMEOUT}s; no rank bound",flush=True)
