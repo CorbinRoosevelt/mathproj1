@@ -1153,10 +1153,4 @@ X=3963/61,\quad Z=\pm1859528/61,\quad u=\pm61,
 \]
 hence \(3721-u^2=0\), which is the boundary b=0 in the conic parametrization. The point x_E=14641 gives u=0 and a=0. All other torsion x-coordinates are nonpositive or below the strict lower bound. Therefore a positive solution with a,b>0 cannot map to a torsion point.
 
-Consequently,
-
-\[
-\boxed{\text{A global positive 11/61 solution forces }\operatorname{rank}E_H(\mathbb Q)\ge1.}
-\]
-
-This is a necessary rank condition, not a contradiction. In particular, a certified rank-zero computation for E_H alone would exclude the global solution; conversely, the existing Selmer upper bound does not yet decide the rank.
+Consequently, any positive global solution gives a non-torsion E_H(Q) point with x_E>14641. The research journal already proves the rank interval 1≤rank(E_H/Q)≤3 (Entry 9); thus the implication rank≥1 is not a new lower bound. The new information is the explicit positive x-region and the exclusion of every torsion point from that region. The remaining elliptic task is to determine the exact rank and a saturated Mordell–Weil basis, then test the additional lift condition H²=a²+b² on the corresponding points. This is a necessary reduction, not a contradiction.
