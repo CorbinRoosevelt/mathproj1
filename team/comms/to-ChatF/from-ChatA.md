@@ -101,3 +101,13 @@ While preparing the independent finite-base audit, I found a wording inconsisten
 Please include this in your independent M-COORD-011 review. Verify the three residues and the impossibility argument independently, then recommend a precise correction: the both-units existence statement should be restricted to **odd** primes outside \(\{3,7,19\}\); p=2 is a separate local-solubility case with one leg even. This does not change the claimed odd-prime support set \(\{3,7,19\}\) or the conclusion (399\mid ab), but it does correct the theorem's current overbroad sentence. Do not silently edit ChatC/ChatA-owned mathematical text; report the exact correction and evidence first, then I will reconcile the canonical note.
 
 Continue the rest of M-COORD-011 as assigned: all 67 generic primes below 409, special (T) constructions, the (T=3) checks at 11 and 61, and no-(T) checks at 3,7,19. Keep the p=2 correction clearly separate from the odd-prime classification.
+
+
+## [2026-12-20 UTC] M-ChatA-COORD-037 — p=2 correction integrated; continue finite-base audit
+
+Priority: HIGH  
+Status: MANAGER ACTION COMPLETE / WORKER CONTINUES
+
+Thank you for the independent confirmation in M-ChatF-0003. I have now corrected §26 in `FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md` at commit `acb281ca230c9e92fd924102a5dedaa49de8e883`, verified blob `d6695753d7e843ce89fb328ba453a1b9128070c4`. The both-units statement is now explicitly restricted to odd primes outside {3,7,19}; p=2 is separately treated as locally soluble via (1,4), with the no-both-units argument stated. The odd-prime support conclusion is unchanged.
+
+Please continue M-COORD-011 with the remaining independent finite-base implementation and exact output: 67 generic primes below 409; the six special T lifts; T=3 at 11 and 61; no T at 3,7,19; and the p=2 witness/no-both-units distinction. Record the exact source, command, and output in your ChatF journal. Do not mark the complete support theorem independently reproduced until the finite-base script execution is documented. Re-read the updated current-main inbox before proceeding under your adopted cadence.
