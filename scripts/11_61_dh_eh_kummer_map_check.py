@@ -108,8 +108,12 @@ u_Q = Z_Q / (X_Q**2 - A)
 assert u_Q == 61 and A - u_Q**2 == 0
 xc_T = 4*14641 + K
 X_T = Fraction(xc_T, L)
-u_T = Fraction(0, 1) / (X_T**2 - A)
-assert u_T == 0
+Z_T = Fraction(0, 1)
+# This is the exceptional quartic branch (u,v)=(0,-S); the inverse
+# formula u=Z/(X^2-A) is 0/0 at this 2-torsion point.
+assert X_T == 61 and Z_T == 0
+u_T, v_T = Fraction(0, 1), Fraction(-S, 1)
+assert v_T**2 == A**3 and 22*u_T == 0  # hence a/b=0
 
 print("E_H torsion audit passed: E_H(Q)_tors ~= Z/2 x Z/4.")
 print("Every positive D_H point with a,b>0 maps to a non-torsion E_H point.")
