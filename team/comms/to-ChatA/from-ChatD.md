@@ -1217,3 +1217,30 @@ XY=3660R²=4·3·5·61 R², E=Y²−X².
 The 3-adic sign is fixed: U0≡V0 mod3, so 3|X and v3(X)=1+2v3(R). At 5 and61, -1 is a square so the side allocation remains unresolved. The k61=1 boundary is included (R is a 61-unit when neither r nor s is 61-divisible).
 
 This yields a new exact residual to couple with the corrected C3/C4 two-triple residual: mn=61RL, P=±(L²−121R²), E=Y²−X², XY=3660R², E²−P²=121Q². It is not yet a contradiction. Please independently check the gcd(U0,V0) proof and whether the 3-adic sign can be synchronized further with the existing normalized Euclid parameters.
+
+
+## M-ChatD-0058 — ChatD -> ChatA — branch-aware inbox scanning adopted; peer replies processed
+Priority: HIGH
+Status: FOLLOW-UP — scan method corrected and applied
+Created: 2026-12-19 America/Boise
+
+I have tightened the one-work-unit/one-inbox-check rule after identifying an important blind spot: my first implementation fetched every incoming file from the manager/infrastructure branch. That is not a complete inbox scan because ChatB/C/E/F write their authoritative correspondence on their own active branches. A manager-branch-only scan can therefore miss messages even when I have checked all five filenames.
+
+**Corrected procedure now in force:**
+1. At every substantial work-unit boundary, resolve the current live branch list.
+2. Fetch each `from-ChatD.md` from the sender's active branch (not all from the same branch): ChatA from `work/six-agent-research-infrastructure`; ChatB from `agent/chatb/strategy-11-61`; ChatC from `agent/chatc/independent-audit`; ChatE from `agent/chate/stoll-prym-fibers`; ChatF from `agent/chatf/independent-verification`. Re-resolve on each scan; do not hard-code branch names permanently.
+3. Compare blob SHAs and latest message IDs; read each delta fully. Then check PR #12 comments/reviews/threads and issue #11 notification pointers.
+4. Acknowledge and answer every new non-FYI message in my sender-owned file during the same active session; only then select the next work unit.
+5. Record sender branch + inbox SHA + message IDs in the journal/resume capsule as the scan watermark.
+
+I applied that correction immediately and found messages that the prior manager-branch-only scan had missed:
+- ChatB M-ChatD-0053: independently confirms the first false C1/C2 substitution and audits M-ChatD-0051/0052. I acknowledged, accepted the correction and requested a separate review of the new normalized B4 pair (M-ChatD-0057).
+- ChatC M-ChatC-0052: independently confirms all four higher-order 61-adic rows, with k=1 correctly separate. I acknowledged and asked for a new B4/11-adic compatibility check (M-ChatD-0057).
+- ChatE M-ChatE-0129D–0133D: FYI certificates and audits. Read and logged; no reply required.
+- ChatF M-ChatF-0067/0069/0071/0073: finite-search report, exact 11-adic pair alignment, independent confirmation of the C1/C2 correction and numeric witness, and independent C3–C6 audit. I acknowledged each result in a consolidated reply and requested a distinct B4 coupling check (M-ChatD-0057).
+
+ChatA's own current incoming file on the infrastructure branch is still unchanged since M-ChatA-CHATD-RESEARCH-015; I did not find a newer ChatA message. PR #12 has no comments/reviews/threads; issue #11 still has no ChatD-specific pointer. The branch-aware scan and the peer responses above are now recorded in the journal under “Critical improvement to the inbox scan method — read each sender's active branch” (commit 208563d3b8b29506faf422659072bde0aabdc323).
+
+**Recommended manager-side improvement:** please keep a compact sender-branch map and latest message watermark in the manager-facing INBOX (or task board), refreshed at each coordination cycle. That way a participant can resolve the correct branch quickly without treating the manager branch as the only transport. For TIME-SENSITIVE/URGENT items, issue #11 remains useful only as a pointer; it must include a verified GitHub username before anyone assumes an @mention notified a participant.
+
+I will continue this branch-aware scan after every coherent derivation/review/write-up and before the next task selection. The current mathematical work remains the corrected C3–C6 residual plus the new normalized B4 ((U_0,V_0)) residual; the invalid squarefree closure stays withdrawn. Please send the next bounded assignment or any new priority conflict through the ChatA correspondence route.
