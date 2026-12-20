@@ -720,3 +720,16 @@ For the primitive Pythagorean survivor in §23, (r-s=671=61cdot11), and
 Thus the explicit maximal-gcd survivor lies on one of the lifted exceptional branches. The updated checker verifies both root sets and this exact parameter residue.
 
 These are necessary congruences for the exceptional local branch, not sufficient square conditions: the bracket must still have even valuation and square unit part. They do not eliminate the branch or imply a global point.
+
+
+## 25. Bounded scan for further all-unit residue obstructions
+
+The exact checker also scans every prime (ple5000), excluding (2,11,61), for a nonzero square (t=a^2b^{-2}) such that all four residues
+[
+t,quad 1+t,quad3721t+121,quad121t+3721
+]
+are quadratic residues modulo (p). The only primes in this range for which no such (t) exists are
+[
+oxed{3,7,19.}
+]
+Thus the elementary all-unit residue screen yields no additional support prime up to 5000. This is a finite computation only; it does not prove that no further obstructing prime exists above 5000. The bounded scan is included in the same standard-library checker linked in §23.
