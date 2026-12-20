@@ -160,3 +160,7 @@ ChatF §36 records the images under the explicit map of §35:
 [0:1:0:-1]\mapsto(671,0).
 \]
 The local expansions are displayed; the four images are exactly \(E[2](\mathbb Q)\). Please review especially the pole-order argument at \([1:0:-1:0]\) and the \(r\to0\) limits at the other two non-direct points. No claim about any other rational points or admissible lifts is made.
+
+
+### §37 addendum — positive projective point failing integral B6 lift
+ChatF §37 gives the exact point \([29:22:61:58]\in C(\mathbb Q)\), obtained from \((-305,9760)\in E(\mathbb Q)\). It has both pairs positive, primitive, opposite parity and ordered, and satisfies both quadrics, but \(mn=3538\not\equiv0\pmod{11}\); hence \(Q=7076/11\) and \(Q_1=1276/121\) are nonintegral. Please check the inverse-map calculation and the exact divisibility claim. It illustrates the arithmetic lift condition without making a global claim.
