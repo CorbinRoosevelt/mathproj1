@@ -1924,3 +1924,33 @@ There is also no rational point with all four coordinates nonzero and \(P=r^2-s^
 impossible because 11 and 61 are distinct primes and \(11/61\) is not a square in \(\mathbb Q\).
 
 Hence every rational point of \(C\) outside the four coordinate-boundary points has all four coordinates nonzero and \(P\ne0\). The simultaneous pair swaps described in §33.6 therefore orient \(P>0\); the sign operations then give positive ordered parameters. This completes the sign, zero-coordinate, and \(P=0\) boundary audit of the projective arithmetic-to-geometry map.
+
+
+## 34. Correction to the B6 genus-one period/index conclusion: the projective curve has rational boundary points
+
+The four explicit coordinate-boundary points found in §33.7 are not merely bookkeeping artifacts: they are actual \(\mathbb Q\)-points on the smooth projective genus-one curve \(C\) of §23. For example,
+\[
+P_0=[1:0:1:0]
+\]
+satisfies
+\[
+61rs-11mn=0,\qquad r^2-s^2-m^2+n^2=1-0-1+0=0.
+\]
+Therefore \(C(\mathbb Q)\ne\varnothing\).
+
+A smooth genus-one curve over \(\mathbb Q\) with a rational point is an elliptic curve after choosing that point as origin, and its map to its Jacobian \(x\mapsto[x-P_0]\) identifies it with \(\operatorname{Pic}^0(C)\) over \(\mathbb Q\). Hence its torsor class is trivial. In particular,
+\[
+\boxed{\operatorname{period}(C)=\operatorname{index}(C)=1.}
+\tag{34.1}
+\]
+This is stronger than the earlier degree-four bound \(\operatorname{period}(C)\mid\operatorname{index}(C)\mid4\). That bound remains formally correct, but the statement in §23 that the exact period/index were undetermined is superseded by (34.1).
+
+There is no contradiction with the arithmetic lifting restrictions in §33. The point \(P_0=[1:0:1:0]\) has \(s=n=0\), so the reconstructed products are \(Q=Q_1=0\); it is not an admissible positive B3/B6 parameter point. The other three rational boundary points are likewise inadmissible. Thus \(C\) is a *trivial genus-one torsor as a projective curve*, but its rational points must still be tested against the primitive-pair, parity, positivity, 11-divisibility, and remaining \(u,v\)/factor-variable lift conditions. The existence of the boundary point does not produce a positive solution of (R) or a perfect cuboid.
+
+The Jacobian model
+\[
+y^2=x(x-671)(x+625)
+\]
+from §23 is therefore \(\mathbb Q\)-isomorphic to \(C\) after choosing \(P_0\) as the identity. This conclusion uses only the smooth genus-one structure and the explicit rational point; no rank, Selmer, or rational-point classification is asserted.
+
+**Evidence status: PROVED.** The rational point is checked by exact substitution, and the period/index conclusion is the standard pointed-genus-one identification with the Jacobian. The prior weaker period/index wording is explicitly superseded.
