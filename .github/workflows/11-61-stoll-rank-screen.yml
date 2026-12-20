@@ -1,0 +1,25 @@
+name: 11/61 Stoll rational Prym rank screen
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/11_61_stoll_rational_rank_screen.py"
+      - "research/scripts/5_13_stoll_rational_quotients.py"
+  workflow_dispatch:
+
+jobs:
+  pari-rank-screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install PARI/GP
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pari-gp
+      - name: Compute rigorous rank bounds for all rational Stoll twists
+        run: python scripts/11_61_stoll_rational_rank_screen.py
