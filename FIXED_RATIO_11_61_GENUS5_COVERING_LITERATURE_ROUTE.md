@@ -475,102 +475,102 @@ The authoritative run-by-run handoff and user expectations are recorded in resea
 **Status boundary:** the 90-model enumeration, five-field discriminant screen, and 22 rational quartics/12 rational Jacobians are completed exact precomputations. No quotient-map Kummer image, complete quotient Selmer group, H_0/H_1/H'_0, Prym rank bound, Chabauty result, or 11/61 impossibility proof has yet been established. Exploratory rank/torsion and finite local sieves are not certificates. No Magma.
 
 
+
 ## 13. Explicit birational crosswalk with the §34 Kummer-parameter model
 
-The genus-five curve C_K in §34 of FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md is not a different curve requiring an unknown isogeny. It and the fiber product (FP) in Section 1 are both birational over Q to the same original diagonal curve
-[
-H^2=a^2+b^2,quad M^2=3721a^2+121b^2,quad N^2=121a^2+3721b^2.
-]
+The genus-five curve \(\mathcal C_{\rm K}\) in §34 of FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md and the fiber product (FP) in Section 1 are birational over \(\mathbb Q\) to the same original diagonal curve
+\[
+H^2=a^2+b^2,\quad M^2=3721a^2+121b^2,\quad N^2=121a^2+3721b^2.
+\]
 
-To make the coordinate change explicit, write A=3721, d=A-u^2. In §34 the coordinates are
-[
-t_K=a/b=22u/d,quad h_K=H/b=w/d,quad
-m_K=M/b=11(A+u^2)/d,quad n_K=N/b=v/d.
-]
-In the literature model the coordinates are t=b/a, h=H/a, m=M/a, n=N/a, with z=h+t, Y_1=2zm, Y_2=2zn. The exact forward map is
-[
-oxed{
-z=rac{w+A-u^2}{22u},quad
-Y_1=rac{(w+A-u^2)(A+u^2)}{22u^2},quad
-Y_2=rac{v(w+A-u^2)}{242u^2}.
+Write \(A=3721\), \(d=A-u^2\). In §34 the coordinates are
+\[
+t_K=a/b=22u/d,\quad h_K=H/b=w/d,\quad
+m_K=M/b=11(A+u^2)/d,\quad n_K=N/b=v/d.
+\]
+In the literature model the coordinates are \(t=b/a,\ h=H/a,\ m=M/a,\ n=N/a\), with \(z=h+t\), \(Y_1=2zm\), \(Y_2=2zn\). The exact forward map is
+\[
+\boxed{
+z=\frac{w+A-u^2}{22u},\quad
+Y_1=\frac{(w+A-u^2)(A+u^2)}{22u^2},\quad
+Y_2=\frac{v(w+A-u^2)}{242u^2}.
 }
-	ag{13.1}
-]
-The inverse map on the dense chart z≠0 is
-[
-oxed{
-u=rac{Y_1-11(z^2-1)}{2z},quad
-v=rac{11uY_2}{z},quad
-w=rac{11u(z^2+1)}{z}.
+\tag{13.1}
+\]
+The inverse map on the dense chart \(z\ne0\) is
+\[
+\boxed{
+u=\frac{Y_1-11(z^2-1)}{2z},\quad
+v=\frac{11uY_2}{z},\quad
+w=\frac{11u(z^2+1)}{z}.
 }
-	ag{13.2}
-]
+\tag{13.2}
+\]
 
-Here is a direct derivation, including the identities needed to check both directions. Put d=A-u^2. The second §34 quartic says
-[
+For a direct derivation, put \(d=A-u^2\). The second §34 quartic says
+\[
 w^2-d^2=484u^2.
-]
-Thus, for z=(w+d)/(22u), its reciprocal is z^{-1}=(w-d)/(22u), and
-[
-t=rac{z-z^{-1}}2=rac{d}{22u},qquad
-h=rac{z+z^{-1}}2=rac{w}{22u}.
-]
+\]
+Thus, for \(z=(w+d)/(22u)\), its reciprocal is \(z^{-1}=(w-d)/(22u)\), and
+\[
+t=\frac{z-z^{-1}}2=\frac{d}{22u},\qquad
+h=\frac{z+z^{-1}}2=\frac{w}{22u}.
+\]
 The first §34 quartic is equivalently
-[
-v^2=A d^2+484cdot121,u^2.
-]
-Consequently m=(A+u^2)/(2u) and n=v/(22u) satisfy
-[
-m^2=A+121t^2,qquad n^2=121+A t^2.
-]
-Setting Y_1=2zm and Y_2=2zn gives (13.1). The identities
-[
+\[
+v^2=A d^2+484\cdot121\,u^2.
+\]
+Consequently \(m=(A+u^2)/(2u)\) and \(n=v/(22u)\) satisfy
+\[
+m^2=A+121t^2,\qquad n^2=121+A t^2.
+\]
+Setting \(Y_1=2zm\), \(Y_2=2zn\) gives (13.1), because
+\[
 4z^2(A+121t^2)=(z^2+121)(121z^2+1),
-]
-[
+\]
+\[
 4z^2(121+A t^2)
-=(61z^2+120z+61)(61z^2-120z+61)
-]
-are exactly the two equations (FP).
+=(61z^2+120z+61)(61z^2-120z+61).
+\]
+These are exactly the two equations (FP).
 
-Conversely, from (FP), define t=(z-z^{-1})/2, h=(z+z^{-1})/2, m=Y_1/(2z), n=Y_2/(2z), and u=m-11t. The two equations (FP) give m^2=A+121t^2, n^2=121+A t^2. Hence
-[
-u(m+11t)=A,quad t=rac{A-u^2}{22u},quad
-v=22un,quad w=22uh.
-]
-These are precisely the inverse §34 coordinates and recover its two quartics. Thus (13.1) and (13.2) are inverse on dense open charts. The smooth projective genus-five models are Q-isomorphic, and so are their Jacobians; no finite-index ambiguity or isogeny-kernel calculation is needed for transferring results between these two models.
+Conversely, from (FP), define \(t=(z-z^{-1})/2\), \(h=(z+z^{-1})/2\), \(m=Y_1/(2z)\), \(n=Y_2/(2z)\), and \(u=m-11t\). The two equations (FP) give \(m^2=A+121t^2\), \(n^2=121+A t^2\). Hence
+\[
+u(m+11t)=A,\quad t=\frac{A-u^2}{22u},\quad
+v=22un,\quad w=22uh.
+\]
+These are precisely the inverse §34 coordinates and recover its two quartics. Thus (13.1) and (13.2) are inverse on dense open charts. The smooth projective genus-five models are \(\mathbb Q\)-isomorphic, and so are their Jacobians; no finite-index ambiguity or isogeny-kernel calculation is needed to transfer results between these two models.
 
-**Positive-region correspondence.** If 0<u<61, v,w>0, then d>0, w>d, and (13.1) gives z>1, Y_1,Y_2>0. Conversely, if z>1, Y_1,Y_2>0, then m,t>0, u=m-11t>0 because m^2-121t^2=A>0, and t=(A-u^2)/(22u)>0 forces u<61; (13.2) gives v,w>0. Therefore the positive real regions used in the two notes correspond exactly.
+**Positive-region correspondence.** If \(0<u<61\), \(v,w>0\), then \(d>0\), \(w>d\), and (13.1) gives \(z>1\), \(Y_1,Y_2>0\). Conversely, if \(z>1\), \(Y_1,Y_2>0\), then \(m,t>0\), \(u=m-11t>0\) because \(m^2-121t^2=A>0\), and \(t=(A-u^2)/(22u)>0\) forces \(u<61\); (13.2) gives \(v,w>0\). Therefore the positive real regions used in the two notes correspond exactly.
 
-The exact coefficient identities for both §34 quotient maps, the E_L-to-E_MN change, and the branch loci are checked by scripts/11_61_dh_eh_kummer_map_check.py. The crosswalk itself is the displayed function-field derivation above; the checker is an independent arithmetic regression audit, not a rational-point computation.
+The exact coefficient identities for both §34 quotient maps, the \(E_L\)-to-\(E_{MN}\) change, the branch loci, and the displayed crosswalk constants are checked by scripts/11_61_dh_eh_kummer_map_check.py. The checker is an arithmetic regression audit, not a rational-point computation.
 
-**Strategic consequence:** the earlier instruction to discover a Stoll/GJ crosswalk is superseded. The next task is to execute the Stoll dependency order already set out in Section 11: construct the five quotient maps and Kummer functions, evaluate the known sign-orbit points, assemble the compatible H_0, determine H_1 and H'_0, and rank only Prym twists that survive. The §34 E_H and E_MN factors are useful quotient checks, but they do not replace the five-quotient Stoll Selmer computation.
-
+**Strategic consequence:** the earlier instruction to discover a Stoll/GJ crosswalk is superseded. The next task is to execute the Stoll dependency order already set out in Section 11: construct the five quotient maps and Kummer functions, evaluate the known sign-orbit points, assemble the compatible \(H_0\), determine \(H_1\) and \(H'_0\), and rank only Prym twists that survive.
 
 ## 14. Identification of the §34 genus-one factors among Stoll's five quotients
 
-The two genus-one factors already explicit in §34 match two of Stoll's five quotient Jacobians by rational translations.
+The §34 genus-one factors match two of Stoll's five quotient Jacobians by rational translations.
 
-1. **Omitting H.** The quotient is D_H, with Jacobian E_H. Stoll's E2 is
+1. **Omitting H.** The quotient is \(D_H\), with Jacobian \(E_H\). Stoll's \(E_2\) is
 \[
 E_2:\quad Y^2=X(X+3721^2)(X+121^2).
 \]
-The translation x=X+121^2=X+14641, y=Y gives
+The translation \(x=X+121^2=X+14641,\ y=Y\) gives
 \[
 y^2=x(x-14641)(x+3721^2-121^2)
 =x(x-14641)(x+13831200)=E_H.
 \]
-Thus E_H is Q-isomorphic to E2.
+Thus \(E_H\cong_{\mathbb Q}E_2\).
 
-2. **Omitting N.** The quotient is the second quartic D_L, with Jacobian E_L and then E_MN. Stoll's E3=E4 model is
+2. **Omitting N.** The quotient is the second quartic \(D_L\), with Jacobian \(E_L\) and then \(E_{MN}\). Stoll's \(E_3=E_4\) model is
 \[
 E_3:\quad Y^2=X(X+121)(X+3721).
 \]
-The translation z=X+121, y=Y gives y^2=z(z-121)(z+3600)=E_MN. Hence E_MN is Q-isomorphic to E3=E4.
+The translation \(z=X+121,\ y=Y\) gives \(y^2=z(z-121)(z+3600)=E_{MN}\). Hence \(E_{MN}\cong_{\mathbb Q}E_3=E_4\).
 
-3. **Omitting M.** The symmetry a↔b, M↔N preserves the original diagonal curve and carries the N-quotient to the M-quotient. Its Jacobian is also E3=E4.
+3. **Omitting M.** The symmetry \(a\leftrightarrow b,\ M\leftrightarrow N\) preserves the original diagonal curve and carries the N-quotient to the M-quotient. Its Jacobian is also \(E_3=E_4\).
 
-4. **Omitting a or b.** The two quotients are interchanged by the same symmetry and have one common Jacobian class, Stoll's E0=E1. For example, omitting b and substituting b^2=H^2-a^2 gives the intersection of quadrics
+4. **Omitting a or b.** The two quotients are interchanged by the same symmetry and have one common Jacobian class, Stoll's \(E_0=E_1\). For example, omitting b and substituting \(b^2=H^2-a^2\) gives the intersection of quadrics
 \[
 M^2=121H^2+3600a^2,\qquad
 N^2=3721H^2-3600a^2.
@@ -579,73 +579,132 @@ The determinant of its pencil of quadrics is
 \[
 D(\lambda)=3600\lambda(1-\lambda)(121+3721\lambda),
 \]
-with branch parameters 0, 1, -121/3721, infinity. The exact change x=-3721\lambda, y'=(3721/60)y gives y'^2=x(x-121)(x+3721); then X=3600x, Y=216000y' gives
+with branch parameters \(0,1,-121/3721,\infty\). The exact change \(x=-3721\lambda,\ y'=(3721/60)y\) gives \(y'^2=x(x-121)(x+3721)\); then \(X=3600x,\ Y=216000y'\) gives
 \[
 E_0:\quad Y^2=X(X-435600)(X+13395600).
 \]
 The a-omitted quotient is its symmetric mate.
 
-Thus the five coordinate-sign quotients account for the three Jacobian isomorphism classes exactly as Stoll's table states:
+Thus the five coordinate-sign quotients account for the three Jacobian isomorphism classes:
 \[
 (E_H,E_{MN},E_{MN},E_0,E_0)
 \cong_{\mathbb Q}(E_2,E_3,E_4,E_0,E_1),
 \]
-up to coordinate ordering. This identifies the quotient factors; it does **not** yet provide all five explicit quotient-to-Weierstrass maps or their full two-function Kummer maps. In particular, the a/b-omitted genus-one maps and the compatible five-factor Selmer image H0 remain to be constructed.
-
-**Immediate reduced task:** construct the a- and b-omitted genus-one maps to E0, then write both Kummer functions for all five quotients in a common coordinate convention and evaluate them on the two known rational sign-orbits. The H and N quotient models and the M quotient by symmetry are already available; do not redo their model identifications.
-
+up to coordinate ordering. This identifies the quotient factors, but the a/b quotient-to-Weierstrass maps and their Kummer functions still need to be written explicitly.
 
 ## 15. Full 2-descent Kummer functions for the H and N quotient factors
 
-The two explicit genus-one quotients now have their full three-coordinate 2-descent Kummer functions (with one squareclass relation among the three coordinates).
+The two explicit genus-one quotients have full three-coordinate 2-descent Kummer functions, with one squareclass relation among the three coordinates.
 
-### H-omitted quotient E_H ≅ E2
+### H-omitted quotient \(E_H\cong E_2\)
 
 On the positive chart of §31 put
-[
-D=M-11b,qquad Q=1331M+226981N+13831200b.
-]
-The elliptic coordinate is (x_H=11Q/D), and the three roots of E_H are (0,14641,-13831200). Direct numerator expansion gives
-[
-x_H-14641=rac{11cdot61^3(N+61b)}{D},qquad
-x_H+13831200=rac{61^3(61M+11N)}{D}.
-]
-Therefore the full Kummer triple for the rational 2-torsion roots is
-[
-oxed{
-delta_H(P)=
-left(
-[11DQ],[11cdot61^3D(N+61b)],[61^3D(61M+11N)]
-ight)
+\[
+D=M-11b,\qquad Q=1331M+226981N+13831200b.
+\]
+The elliptic coordinate is \(x_H=11Q/D\), and the three roots of \(E_H\) are \(0,14641,-13831200\). Direct numerator expansion gives
+\[
+x_H-14641=\frac{11\cdot61^3(N+61b)}{D},\qquad
+x_H+13831200=\frac{61^3(61M+11N)}{D}.
+\]
+Therefore the full Kummer triple is
+\[
+\boxed{
+\delta_H(P)=
+\left(
+[11DQ],\
+[11\cdot61^3D(N+61b)],\
+[61^3D(61M+11N)]
+\right).
 }
-]
-in ((mathbb Q^	imes/mathbb Q^{	imes2})^3). The product of the three classes is trivial because the point lies on E_H. The first coordinate is the 2-isogeny class already used in §31; the other two complete the full 2-descent data needed by Stoll's five-factor construction.
+\]
+The product of the three classes is trivial because the point lies on \(E_H\).
 
-### N-omitted quotient E_MN ≅ E3
+### N-omitted quotient \(E_{MN}\cong E_3\)
 
 Use the §34 coordinates
-[
-u=(M-11b)/a,qquad w=H(3721-u^2)/b.
-]
-The map to E_MN is obtained from (X=(w+3721)/u^2), (x_N=(7442X-6958)/4), giving
-[
-x_N=rac{3721(w+3721)-3479u^2}{2u^2},
-]
-[
-x_N-121=rac{3721(w+3721-u^2)}{2u^2},qquad
-x_N+3600=rac{3721(w+3721+u^2)}{2u^2}.
-]
-Since (3721=61^2), the Kummer triple is
-[
-oxed{
-delta_N(P)=
-left(
-[2(3721(w+3721)-3479u^2)],[2(w+3721-u^2)],[2(w+3721+u^2)]
-ight).
+\[
+u=(M-11b)/a,\qquad w=H(3721-u^2)/b.
+\]
+The map to \(E_{MN}\) is obtained from \(X=(w+3721)/u^2\), \(x_N=(7442X-6958)/4\), giving
+\[
+x_N=\frac{3721(w+3721)-3479u^2}{2u^2},
+\]
+\[
+x_N-121=\frac{3721(w+3721-u^2)}{2u^2},\qquad
+x_N+3600=\frac{3721(w+3721+u^2)}{2u^2}.
+\]
+Since \(3721=61^2\), the Kummer triple is
+\[
+\boxed{
+\delta_N(P)=
+\left(
+[2(3721(w+3721)-3479u^2)],\
+[2(w+3721-u^2)],\
+[2(w+3721+u^2)]
+\right).
 }
-]
-The M-omitted quotient has the same formula after the symmetry (aleftrightarrow b, Mleftrightarrow N).
+\]
+The M-omitted quotient has the same formula after the symmetry \(a\leftrightarrow b,\ M\leftrightarrow N\).
 
-The exact coefficient expansions for (delta_H), and the constants in (delta_N), are included in scripts/11_61_dh_eh_kummer_map_check.py. The map and Kummer triples are stated on their dense positive charts; exceptional boundary points must be handled separately when evaluating complete projective sign-orbits.
+The exact coefficient expansions for \(\delta_H\), and the constants in \(\delta_N\), are included in scripts/11_61_dh_eh_kummer_map_check.py. Exceptional boundary points must be handled separately when evaluating complete projective sign-orbits.
 
-**Remaining:** construct the a- and b-omitted maps to E0 and their full Kummer triples. Then evaluate all five Kummer triples on the complete sign-orbits of P0 and P1, respecting points where a coordinate vanishes and the corresponding quotient map is on an exceptional chart. Only after those evaluations can the compatible global H0, known-point subgroup H1, and locally surviving H0' be assembled.
+## 16. Explicit E0 quotient map and Kummer triple for the b-omitted factor
+
+The b-omitted quotient is the genus-one intersection
+\[
+M^2=121H^2+3600a^2,\qquad N^2=3721H^2-3600a^2.
+\]
+Parametrize the first conic by
+\[
+H=3600t^2-121,\quad a=-242t,\quad M=11(3600t^2+121).
+\]
+Then
+\[
+N^2=219600^2t^4-3452565600t^2+7381^2,\qquad
+t=-\frac{11a}{M-11H}.
+\]
+Choose the rational point \(t=0,N=-7381\). Put
+\[
+X=\frac{N+7381}{t^2},\qquad Y=t(X^2-219600^2).
+\]
+Substitution into the quartic gives
+\[
+Y^2=(X^2-219600^2)(14762X-3452565600).
+\]
+The exact affine change
+\[
+x_0=\frac{61}{2}(X-219600),\qquad y_0=\frac{61}{44}Y
+\]
+gives
+\[
+E_0:\quad y_0^2=x_0(x_0-435600)(x_0+13395600).
+\]
+This is the b-omitted quotient map to the Stoll \(E_0\) model. The formulas are on the dense chart \(t\ne0\); the point \(t=0,N=-7381\) has the finite limit \(X=14266800/61\) and maps to \((435600,0)\), while \(t=0,N=+7381\) maps to the point at infinity. The map extends to the smooth projective genus-one curve.
+
+The three rational 2-torsion roots give
+\[
+x_0=\frac{61(N+7381)-13395600t^2}{2t^2},
+\]
+\[
+x_0-435600=\frac{61(N+7381)-14266800t^2}{2t^2},
+\]
+\[
+x_0+13395600=\frac{61(N+7381)+13395600t^2}{2t^2}.
+\]
+Thus the full Kummer triple is
+\[
+\boxed{
+\delta_b(P)=
+\left(
+[2(61(N+7381)-13395600t^2)],\
+[2(61(N+7381)-14266800t^2)],\
+[2(61(N+7381)+13395600t^2)]
+\right).
+}
+\]
+The a-omitted quotient follows by \(a\leftrightarrow b,\ M\leftrightarrow N\): set \(t_a=-11b/(N-11H)\) and replace the quartic coordinate \(N\) by \(M\) in the displayed triple.
+
+The exact constants underlying this map and its Kummer functions are added to scripts/11_61_dh_eh_kummer_map_check.py. The map has exceptional charts at \(t=0\) and at the chosen conic point at infinity; these must be treated by projective limits when evaluating the known sign-orbits. Do not substitute a formal \(0/0\) into the Kummer triple.
+
+**Result:** all five quotient Jacobian classes and their generic rational quotient maps are now identified: H and N directly, M by symmetry, b by the quartic-to-\(E_0\) map above, and a by symmetry. The next task is the complete sign-orbit evaluation, including exceptional points, then the compatible Stoll images \(H_0,H_1,H'_0\).
