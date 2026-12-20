@@ -1,0 +1,32 @@
+name: 11/61 Stoll biquadratic Prym rank screen
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/11_61_stoll_biquadratic_prym_rank.py"
+      - "research/scripts/5_13_stoll_rational_quotients.py"
+      - ".github/workflows/11-61-stoll-biquadratic-rank.yml"
+  workflow_dispatch:
+
+jobs:
+  biquadratic-rank:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install PARI/GP and SymPy
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pari-gp
+          python -m pip install sympy
+      - name: Fetch pinned Simon PARI number-field 2-descent routines
+        run: |
+          curl --fail --location \
+            https://raw.githubusercontent.com/sagemath/sage/b0f12799fee46cce320d97e031967834d061d8a5/src/sage/ext_data/pari/simon/ell.gp \
+            --output /tmp/ell.gp
+      - name: Rank-bound the degree-four Stoll Prym twists for P0 and P1
+        run: python scripts/11_61_stoll_biquadratic_prym_rank.py
