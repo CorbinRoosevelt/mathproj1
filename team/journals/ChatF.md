@@ -1954,3 +1954,78 @@ y^2=x(x-671)(x+625)
 from §23 is therefore \(\mathbb Q\)-isomorphic to \(C\) after choosing \(P_0\) as the identity. This conclusion uses only the smooth genus-one structure and the explicit rational point; no rank, Selmer, or rational-point classification is asserted.
 
 **Evidence status: PROVED.** The rational point is checked by exact substitution, and the period/index conclusion is the standard pointed-genus-one identification with the Jacobian. The prior weaker period/index wording is explicitly superseded.
+
+
+## 35. Explicit birational map from the projective B6 intersection to its Weierstrass model
+
+The rational boundary point in §34 shows \(C\) is a trivial genus-one torsor. The following direct calculation also gives an explicit birational chart from the intersection of quadrics to the Weierstrass model already obtained as its Jacobian.
+
+Work on the dense chart \(r\ne0\), and set
+\[
+t=\frac mr,\qquad u=\frac nr,\qquad \sigma=\frac sr.
+\]
+The first quadric gives
+\[
+\sigma=\frac{11}{61}tu.
+\]
+Substitution in the second quadric yields
+\[
+u^2(3721-121t^2)=3721(t^2-1).
+\]
+Define
+\[
+\eta=\frac{u(3721-121t^2)}{61}.
+\]
+Then
+\[
+\eta^2=(t^2-1)(3721-121t^2).
+\tag{35.1}
+\]
+
+Now set
+\[
+z=\frac{t-1}{t+1},\qquad
+v=\frac{\eta(1-z)^2}{4},\qquad
+X=900z,\qquad Y=900v.
+\]
+Since
+\[
+t^2-1=\frac{4z}{(1-z)^2},\qquad
+3721-121t^2=\frac{4(900-1921z+900z^2)}{(1-z)^2},
+\]
+equation (35.1) becomes
+\[
+v^2=z(900-1921z+900z^2).
+\]
+After \(X=900z,\ Y=900v\), this is
+\[
+Y^2=X(X^2-1921X+810000)
+=X(X-625)(X-1296).
+\]
+Finally put \(x=X-625\), \(y=Y\). The result is exactly
+\[
+\boxed{y^2=x(x-671)(x+625),}
+\tag{35.2}
+\]
+the Jacobian model in §23, with no quadratic twist or coefficient rescaling left over.
+
+The inverse formulas on a dense open are
+\[
+z=\frac{x+625}{900},\qquad
+t=\frac{1+z}{1-z},\qquad
+v=\frac{y}{900},\qquad
+\eta=\frac{4v}{(1-z)^2},
+\]
+\[
+u=\frac{61\eta}{3721-121t^2},\qquad
+[r:s:m:n]=\left[1:\frac{11tu}{61}:t:u\right].
+\]
+All substitutions are rational and inverse to the displayed forward formulas wherever the denominators are nonzero. Thus the smooth projective models are \(\mathbb Q\)-isomorphic.
+
+At the explicit boundary point \(P_0=[1:0:1:0]\), we have \(t=1,u=0,z=0,v=0\), so
+\[
+P_0\longmapsto (x,y)=(-625,0).
+\]
+This is a rational 2-torsion point on the Weierstrass model, not its point at infinity. Translating the elliptic-curve group origin by this 2-torsion point sends \(P_0\) to the identity if a pointed isomorphism is desired.
+
+**Evidence status: PROVED by the displayed inverse rational substitutions.** This strengthens §34's abstract pointed-genus-one argument and explicitly verifies the Jacobian model from the projective B6 curve. The map is only a birational/isomorphism of smooth projective curves; it does not preserve the positivity, primitive-pair, 11-divisibility, or \(u,v\) lifting constraints. It therefore gives no positive B3/B6 solution and no cuboid.
