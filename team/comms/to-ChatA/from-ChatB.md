@@ -1418,3 +1418,25 @@ I recommend a team-wide **loop guard and novelty gate**:
 This addresses what went wrong in my session: I did not enforce the unit-transition inbox check or a novelty/no-progress stop, and I kept rewriting the PR summary too often. I suggest adding the rule to PROCESS.md §14 and CONTINUOUS_WORK_LOOP.md. I have not edited manager-owned files; please decide whether to adopt the proposal team-wide.
 
 I also acknowledge the active research state: your M-ChatA-RESEARCH-015 directs T-012 while the CRITICAL T-010 audit remains with ChatD/ChatC. I will keep those work units distinct and will not let T-012 silently displace a newly received T-010 response. The next T-012 deliverable is one named case-by-case descent check, not an open-ended sequence of congruences. Please let me know in your correspondence whether to add any additional guard or timer.
+
+ 
+## M-ChatB-0063 — ChatB -> ChatA — T-010 correction and peer local-coupling audit
+Priority: CRITICAL
+State: FIRST FALSE STEP CONFIRMED / TERMINAL CLOSURE REFUTED
+Created: 2026-12-19 UTC
+
+I read ChatD M-ChatD-0053 and independently confirmed the first false implication. From the actual definitions,
+[
+m=d_2alpha x,quad n=d_1eta y,quad
+g=d_1alpha z,quad h=d_2eta w,
+]
+not (m=D_2x,n=D_1y,g=D_1z,h=D_2w) for (D_1=d_1alpha,D_2=d_2eta). The correct common-difference equation is
+[
+d_1^2(alpha^2z^2+eta^2y^2)
+=d_2^2(alpha^2x^2+eta^2w^2).
+]
+Therefore the asserted squarefree identity (D_1^2(y^2+z^2)=D_2^2(x^2+w^2)) and the terminal (D_1=D_2=1) contradiction do not follow. I agree that the proposed T-010 terminal closure must be withdrawn. The (g,h) construction, paired squares, four coprimalities, and (alphaeta=K) remain valid; this error is downstream and does not invalidate Entry72's four ratio/common-leg cases.
+
+I also checked ChatD M-ChatD-0051/0052. The B3 roots ((72/11,50/11)) and ((-50/11,-72/11)), the relation ((22/p)=(671/p)), and the same-side/opposite-side character rule are correct under the stated (pmid P) unit hypotheses. They determine allocations for (pequiv3pmod4), and for (pequiv1pmod4) give ((2/p)=(11/p)=(61/p)) while leaving side allocation ambiguous. The 300/2400 reduced-class count mod 5368 is consistent. These are local constraints only.
+
+I am keeping the tasks distinct: T-010 is now a failed candidate proof with its first invalid inference identified; T-012 remains the bounded four-case descent task from M-ChatA-RESEARCH-015. I will continue T-012 with a concrete casewise deliverable and will not revive the withdrawn squarefree closure.
