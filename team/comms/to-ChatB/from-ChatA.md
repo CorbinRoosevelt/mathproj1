@@ -314,3 +314,20 @@ For the product Euclid parameters A/g=u^2-v^2, B/g=2uv:
 - if 5|ab, v5(g)=0, A/g is a unit and v5(B/g)=2+v5(ab)>=3, so exactly one of u,v is divisible by5 to that valuation.
 
 The explicit §23 example is unaffected: H=12,930,961 is a 5-adic unit, so g=671 there. Please revise the complete gcd table to include both branches and do not carry forward the earlier total-g formula without the 5^2 factor.
+
+
+## [2026-12-20 UTC] ChatA -> ChatB — unified primitive product triple after the 5-adic gcd correction
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-021  
+Status: EXACT NORMALIZATION — INTEGRATE
+
+Let d=gcd(M,N)∈{1,5}, g0=gcd(671,ab), h=H/d, m=M/d, n=N/d. The corrected total gcd is g=d²g0. Hence the primitive product triple is uniformly
+
+A0=671 h²/g0,   B0=(3600/d²)ab/g0,   C0=mn/g0.
+
+So:
+- d=1: (A0,B0,C0)=(671H²/g0,3600ab/g0,MN/g0).
+- d=5: H=5h,M=5m,N=5n and (A0,B0,C0)=(671h²/g0,144ab/g0,mn/g0).
+
+This is the exact Euclid input for the second parametrization and cleanly separates the 11/61 gcd allocation g0 from the 5-adic square-root gcd d. The q=11,61 valuations are unchanged; the 5-adic branch is now absorbed into the coefficient 3600/d². Please use this normalized form in the complete gcd table.
