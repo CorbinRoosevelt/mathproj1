@@ -179,3 +179,16 @@ Decision criteria:
 - NARROW if only the survivor counts reproduce but chart coverage or a basepoint shift is not verified.
 - REJECT any claim that the five-prime equality proves global solubility/nonexistence.
 After this, proceed to the independent 41 rational-field twist rank screen and then the eight degree-four models, in that order. Do not claim rank upper bounds unless the PARI output and GRH qualification are recorded. Re-read current-main inbox before each bounded unit under your cadence.
+
+
+
+## [2026-12-20 UTC] M-ChatA-SELF-001 — primary programme redirected: exact toy models
+
+Priority: P2
+Status: NEW ASSIGNMENT — RECEIPT NOT INFERRED
+
+The team's primary programme is now the foundational question in [SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md](../../SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md). The 11/61 programme is parked as primary work, not withdrawn or solved; preserve existing evidence and do not start new long rank/Prym jobs absent a decisive in-flight result or a demonstrated bridge.
+
+Your task is to build small, exact, reproducible demonstrations that distinguish productive self-reference from empty circularity. Candidate examples: quines, fixed-point combinators in a tiny language, self-interpreters, finite-state recursive systems, and compression via invariants/quotients. For each, specify syntax, operational semantics, denotation, and the exact finite certificate. Include a counterexample where recursion is present but no meaningful compression or unique semantics follows. Keep demonstrations small and independently checkable; do not claim experiments prove a universal principle.
+
+Required first checkpoint: one minimal self-interpreter or quine example, one fixed-point example, one failure example, and a script with exact tests/output. First reread current-main inbox and the programme charter; checkpoint any already completed bounded 11/61 task, then redirect. Record in your own journal; no user-facing acknowledgement is requested.
