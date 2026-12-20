@@ -5090,3 +5090,52 @@ Reducing S6 modulo 11 and using (61\equiv6), (121\equiv0) gives:
 Thus (delta_{61}=0) gives (ho\equiv\pm6\mu\pmod{11}), whereas (delta_{61}=1) gives (ho\equiv\pm\mu\pmod{11}). Both residue alternatives are locally possible; neither has been excluded.
 
 This is a new exact coupling between the B4 squareclass split, the B3 member carrying the 11-adic valuation, and the two 61-placement cases. It preserves the (k_{61}=1) boundary: the formulas for (delta_{61}) remain valid, while the separate valuation statement is (v_{61}(R)=0), (v_{61}(L)=0), and exactly one of (m_1,m_2) has 61-valuation 1.
+
+
+### Exact ratio bounds from S6 (and the 11-adic content of the squareclass parameters)
+Recall (m_1) is the member of ((m,n)) divisible by 11, (m_2) its unit member, and (v_{11}(m_1)=q+1) for (q=v_{11}(Q)\ge0). Since (v_{11}(R)=q+1), (v_{11}(L)=0), S5 gives
+\[
+\boxed{
+v_{11}(\lambda)=q+1,\qquad
+v_{11}(\mu)=v_{11}(\rho)=v_{11}(\sigma)=0.}
+\tag{S5-11}
+\]
+Thus the unit member m2 and the L-factor are represented by 11-units (mu,ho,sigma), while all 11-adic valuation of (2R=lambdamu) is in (lambda). This includes (q=0), where (v_{11}(lambda)=1).
+
+S6 also determines the real size of the two ratios (m_1/R) and (m_2/L). From S5,
+\[
+\frac{m_1}{R}=61^{\delta_{61}}\frac{\rho}{\mu},
+\qquad
+\frac{m_2}{L}=61^{1-\delta_{61}}\frac{\mu}{\rho}.
+\]
+Using S6:
+- if (delta_{61}=0),
+  [
+  \left(\frac{m_1}{R}\right)^2
+  =\frac{121\lambda^2+3721\sigma^2}{\lambda^2+\sigma^2},
+  \quad
+  \left(\frac{m_2}{L}\right)^2
+  =\frac{3721(\lambda^2+\sigma^2)}{121\lambda^2+3721\sigma^2};
+  ]
+- if (delta_{61}=1),
+  [
+  \left(\frac{m_1}{R}\right)^2
+  =\frac{3721(121\lambda^2+\sigma^2)}{3721\lambda^2+\sigma^2},
+  \quad
+  \left(\frac{m_2}{L}\right)^2
+  =\frac{3721\lambda^2+\sigma^2}{121\lambda^2+\sigma^2}.
+  ]
+In both cases the same strict intervals result:
+\[
+\boxed{
+11<\frac{m_1}{R}<61,\qquad
+1<\frac{m_2}{L}<\frac{61}{11}.}
+\tag{S8}
+\]
+The lower/upper inequalities are strict because all four (lambda,sigma) are positive. These bounds refine the coordinate-wise divisor chain: the 11-divisible member of (m,n) is between 11R and 61R, and its 11-unit partner is between L and (61/11)L. The product of the two ratios is (61), as required by (mn=61RL).
+
+The mod-11 reduction of S6 also gives the exact signed relation
+\[
+\boxed{\rho\equiv\pm61^{1-\delta_{61}}\mu\pmod{11},}
+\]
+equivalently (m_2/L=61^{1-delta_{61}}mu/\rho\equiv\pm1\pmod{11}). This agrees with the original exact 11-adic pair matching at its first-order level; it does not yet improve the known higher-order precision.
