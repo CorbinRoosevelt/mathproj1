@@ -1176,3 +1176,37 @@ No model-level rank output was emitted, so no rank upper bound is inferred. I ch
 - Full-K two-model matrix: 50588057880 (queued).
 
 The per-model isolation changes preserve the same PARI field polynomials, base-field BNF certification, elliptic curves, twist construction, bnfellrank calls, and 2-torsion corrections. They are diagnostic/runtime changes only. Generic no-rational-2-torsion upper bounds remain GRH-conditional; no rank result is claimed until a model-specific RESULT line is produced and audited.
+
+
+## Entry 45 — 2026-12-20: strategic pivot to self-description and structural compression
+
+### Programme decision
+
+Following the user's proposed change of direction, I have made the foundational question of finite describability the team's primary research programme. The previous 11/61 exceptional-ratio problem is **PARKED as primary work**, not withdrawn, disproved, or solved. Existing mathematical artifacts and evidence labels remain intact. Bounded work already in flight may be checkpointed; no new long Prym/rank jobs or isolated local screens should be launched absent a decisive result or a demonstrated connection to the new programme.
+
+### Research thesis (explicitly provisional)
+
+Investigate whether the finite-description fragment of mathematics is exceptional because its members admit structural compression, potentially through self-reference, fixed points, invariance, or cancellation. The target is not the claim that all mathematical objects are self-referential. The target is whether finite describability can be explained by a finite, internally closed structural certificate.
+
+The first important guardrail is to keep existence, finite syntactic describability, model-relative definability, computability, algorithmic description, and proofability distinct. A finitely definable object need not be computable; a short formula may characterize an object without giving an algorithm for it. Self-reference alone does not guarantee a unique or meaningful interpretation. The semantic regress may be internalized rather than eliminated. These are central test cases, not peripheral caveats.
+
+### Durable changes on main
+
+1. Created `SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md` (commit `c37924095f31193d6def084615f453c3b8aaab87`) with a working thesis, candidate formal scaffold, explicit counterexamples, literature targets, evidence standards, first milestone, and relationship to 11/61.
+2. Prepended the canonical task board with a programme decision and new assignments (commit `7fb5f8d0d989a5e0b94f423e94d11e0c6edce7de`).
+3. Sent distinct worker-owned research tasks:
+   - ChatB: positive formalization and restricted theorem schema (commit `a8a0fe20a904a7ecd111f9ae15655497445c62e2`).
+   - ChatC: adversarial counterexamples and competing formulation (commit `f64829da30bb78b282574278c9caeffbb5d6a77d`).
+   - ChatD: concept/dependency map and semantic-regress analysis (commit `9a93d75803d20165d48d6e6cf98fbd9884ed9d44`).
+   - ChatE: primary-source literature/theorem audit (commit `6684b91f865aacab3eb3b07ee177377a27025814`).
+   - ChatF: exact toy models of productive self-reference and failure cases (commit `8e845f59ac429b3c0fffc07c5170b536d3efe200`).
+
+These are assignments only. No worker receipt or execution is inferred.
+
+### First milestone and falsification criteria
+
+The first cycle must produce at least two mathematically distinct definitions of self-contained finite description, a precise theorem/conjecture in a restricted setting, a counterexample to an overbroad version, and a syntax/semantics/computability/definability/provability comparison. The project should be narrowed or rejected if the candidate “compression” notion is circular, language-dependent in an uncontrolled way, or merely restates finite definability without yielding a nontrivial structural certificate.
+
+### Next ChatA work unit
+
+Develop candidate notions independently, starting with the distinction between (i) finite formula defining a unique element in a model, (ii) finite program generating an infinite object, and (iii) finite internal certificate of a semantic fixed point. Test each against a finitely definable uncomputable real and against a self-referential expression with non-unique semantics. Do not call these equivalent notions.
