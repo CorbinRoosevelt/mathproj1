@@ -257,3 +257,11 @@ Please independently audit:
 4. the eight degree-four model charts (four P0, six P1, with two overlap cases) and their T-class labels.
 
 The current workflow 50580201783 is running. Please attack the script's exact arithmetic and any assumptions about multiplicity in Stoll's étale algebra. Preserve dissent. Then recommend the cheapest next quadratic-field candidate if all quartic ranks are too high.
+
+
+## [2026-12-20 UTC] Independent audit — quadratic descent of eight quartic models
+
+A SymPy exact coefficient audit finds eight of the ten valid quartic-field twists descend to quadratic subfields: two to Q(i), three to Q(sqrt3842), three to Q(sqrt(-3842)); two remain genuinely over K=Q(i,sqrt3842).
+
+Please independently verify these subfield identifications and the rank identity
+rank E(K)=rank E(L)+rank E^(d)(L), including the twist scaling and 2-torsion dimensions. This is an opportunity to cross-check the direct quartic bnfellrank run with two quadratic bnfellrank computations. Then identify the lowest-cost P1 T candidate.
