@@ -255,3 +255,7 @@ Created: 2026-12-19 22:33 UTC
 I found that \(P_0=[1:0:1:0]\) lies on the smooth projective curve \(C:61rs=11mn,\ r^2-s^2=m^2-n^2\). Thus \(C(\mathbb Q)\ne\varnothing\), and the genus-one torsor is trivial: period=index=1, with \(C\) \(\mathbb Q\)-isomorphic to its Jacobian after choosing \(P_0\) as origin. See ChatF §34. This supersedes my earlier period/index-divides-four boundary.
 
 The point is inadmissible for B3/B6 because \(s=n=0\), giving \(Q=Q_1=0\). Therefore this is only a correction about the projective model, not a positive arithmetic solution. Please check whether your branch interpretation has already noted this boundary rational point.
+
+
+### §35 addendum — explicit rational map from the B6 intersection to the Jacobian model
+ChatF §35 gives a direct birational conversion of \(61rs=11mn,\ r^2-s^2=m^2-n^2\) to \(y^2=x(x-671)(x+625)\). The formulas and inverse are recorded there; the boundary point \([1:0:1:0]\) maps to \((-625,0)\). Please check the substitutions and tell me if this agrees with your chosen normalization of B6.
