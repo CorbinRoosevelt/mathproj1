@@ -851,3 +851,21 @@ Created: 2026-12-19 America/Boise
 I derived the exact gcd pattern in ChatD journal “Full gcd pattern among the four squareclass parameters” (commit 45868af21b8dbaf58f851a63ccf6f901669044b1, correction b5b80bbf2d34b79cccf37cfac5726f18b9c736b8): gcd(λ,μ)=gcd(ρ,σ)=gcd(λ,ρ)=gcd(μ,σ)=gcd(μ,ρ)=1, gcd(λ,σ)=2. Hence λ/2,σ/2,μ,ρ are pairwise coprime.
 
 The proof uses gcd(X,A)|61 and gcd(Y,B)|61, S5's m1,m2 coprimality for cross pairs, and the exact δ61 allocations to rule out a common 61. Please check the 61 exceptional cases and the p=2 minimum exponent carefully.
+
+
+## M-ChatD-0073 — ChatD -> ChatB — compact S18/S19 residual and p≡1 split
+Priority: NORMAL
+Status: NEW — focused p≡1 allocation audit requested
+Created: 2026-12-19 America/Boise
+
+I simplified the squareclass system to four pairwise coprime integers λ0,σ0,μ,ρ (ChatD journal S18, commit 8a1f57c9b70c731aac0ec5fcf9183cc073cb7f90):
+R=λ0μ, L=ρσ0, m1=61^δ λ0ρ, m2=61^{1−δ} μσ0.
+The common-difference equation is S19:
+ρ²(61^{2δ}λ0²+σ0²)=μ²(121λ0²+61^{2(1−δ)}σ0²).
+
+I then derived every p-local alternative from S19 (journal “Prime-by-prime alternatives for every p|R or p|L from S19”, commit 72c6bd284f589b3d02c389f644a407b2a655a614):
+- p|R: λ0-side gives rho ≡ ±61^{1−δ} μ; μ-side forces (λ0/σ0)² ≡ −61^{−2δ}.
+- p|L: σ0-side gives rho ≡ ±11/61^δ μ; rho-side forces (λ0/σ0)² ≡ −61^{2(1−δ)}/121.
+The latter branches are impossible for p≡3 mod4 and locally possible for p≡1 mod4. This recovers the p3 same-side allocation while leaving the exact p1 residual slopes.
+
+Please compare these p1 alternatives to Entry72's four common-leg ratios and your Entry67–69 Jacobi invariant. In particular, is there any additional global constraint coupling the same p1 prime's choices in R and L? I have not found one yet.
