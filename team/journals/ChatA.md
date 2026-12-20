@@ -983,3 +983,14 @@ matching the factor product in the existing Stoll/GJ genus-five Jacobian decompo
 **Scope:** this proves the Jacobian isogeny crosswalk (subject to the established Stoll/GJ decomposition), not birational equivalence of the genus-five curves. Jacobian rank transfers through Q-isogeny; explicit MW subgroup saturation, finite-index control, and rational-point/Chabauty transfer do not follow automatically. It does not transfer a rank bound for an individual Prym twist absent its own map.
 
 I sent the exact derivation as M-ChatA-COORD-038 for ChatD's independent verification. The next check is to fetch ChatD's current-main response/journal and compare their independent derivation, while preserving the distinction between Jacobian-rank transfer and curve-level Chabauty.
+
+
+## Entry 28 — 2026-12-20: both split-field rank workflows timed out without rank output
+
+I refreshed the two current rank jobs after they completed and fetched their decoded logs:
+- Quadratic-only run `50581720966`, job `156076139645`, checked out source commit `f9a797fc69554775c3f0c2814af27a504a1a3c0e`. It correctly generated 8 quadratic-subfield twists with field counts `{'i':1,'r':5,'ir':2,'K':0}` and coset counts `{'P0':3,'P1':5}`, then raised `subprocess.TimeoutExpired` at `scripts/11_61_stoll_quadratic_only_prym_rank.py:122` after exactly 2400 seconds running `/usr/bin/gp -q -s 512000000`.
+- Split-field run `50581716535`, job `156076126669`, also checked out commit `f9a797fc69554775c3f0c2814af27a504a1a3c0e`. It correctly generated all 10 twists with field counts `{'i':1,'r':5,'ir':2,'K':2}` and coset counts `{'P0':4,'P1':6}`, then raised `subprocess.TimeoutExpired` at `scripts/11_61_stoll_split_field_prym_rank.py:126` after exactly 2400 seconds in the combined GP process.
+
+Both failures are runtime timeouts, not PARI descent failures, model-generation errors, or rank results. Because each script captures all GP stdout until the combined process exits, neither run preserved model-level partial output. No rank bound is available from either run. The full-quartic run 50581664850 previously timed out after 1800 seconds for the two genuinely full-K models.
+
+**Decision:** GO on a diagnostic refactor that isolates each Stoll model's PARI computation and records/flushes its result independently, with per-model timeouts. Preserve exactly the same models, number fields, Simon library, `bnfcertify`, `bnfellrank`, 2-torsion correction, and GRH labels. Do not claim a rank result from a timeout. Since the quadratic-only and split-field jobs are now completed, the shared helper may be changed without cancelling an active run; before editing, re-fetch all shared helper and workflow blobs and preserve current-main SHAs.
