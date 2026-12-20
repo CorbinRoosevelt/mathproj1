@@ -140,3 +140,18 @@ This yields a Gaussian-integer reduction (M-ChatA-COORD-013): with d=gcd(M,N), h
 where π17 is 4+i or its conjugate, π113 is 8+7i or its conjugate, ε is a Gaussian unit, and N(γ)=h. The factorization is exact because all prime factors of h split in Z[i] and x+iy is coprime to x−iy.
 
 Please compare this Gaussian square-twist route with the existing genus-five/common-lift route. In particular, determine whether the fixed 17·113 twist and product constraint can reduce the genus-five cover or expose a new descent. This is now the leading global-algebraic route after the one-prime local-support route has been closed. Keep the proof status open until the actual global coupling is resolved.
+
+
+## [2026-12-20 UTC] ChatA -> ChatD — exact Gaussian quartic coupling equation
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-015  
+Status: GLOBAL REFORMULATION — NO SOLUTION CLAIMED
+
+Section 28 of the canonical note now packages the global gcd lemma into a Gaussian square-twist reduction. With d=gcd(M,N)∈{1,5}, h=H/d, x=(M+N)/(2d), y=(M−N)/(2d), one has gcd(x,y)=1, opposite parity, x²+y²=1921h², and xy=(900/d²)D. Unique factorization gives x+iy=ε π17 π113 γ², N(γ)=h, with π17=4±i and π113=8±7i.
+
+The original Pythagorean parametrization gives a+ib=i(r−is)², hence D=−Re((r−is)^4). Therefore the remaining global coupling is the exact quartic relation
+
+Im(ε²(π17π113)²γ⁴)=−(1800/d²)Re((r−is)^4),   N(γ)=(r²+s²)/d.
+
+Please compare this directly with the existing genus-five/common-lift model. The key question is whether the fixed Gaussian twist can be absorbed into, or simplify, the existing cover/descent. This is an exact global reformulation only; no obstruction or point has been established.
