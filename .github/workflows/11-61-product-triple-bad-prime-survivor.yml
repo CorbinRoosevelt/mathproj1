@@ -9,6 +9,7 @@ on:
       - "scripts/11_61_stoll_sign_orbit_kummer.py"
       - "scripts/11_61_quotient_two_isogeny_exact.py"
       - "scripts/11_61_eh_full_2selmer_upper.py"
+      - "scripts/11_61_stoll_H0_local_sieve.py"
       - ".github/workflows/11-61-product-triple-bad-prime-survivor.yml"
   workflow_dispatch:
 
@@ -35,3 +36,5 @@ jobs:
         run: python scripts/11_61_quotient_two_isogeny_exact.py
       - name: Construct finite full 2-Selmer upper bound for E_H
         run: python scripts/11_61_eh_full_2selmer_upper.py
+      - name: Intersect Stoll H0 with five good-prime local images
+        run: python scripts/11_61_stoll_H0_local_sieve.py
