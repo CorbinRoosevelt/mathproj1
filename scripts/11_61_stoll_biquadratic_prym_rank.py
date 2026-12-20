@@ -158,7 +158,11 @@ def main():
     run=subprocess.run([gp,"-q","-s","512000000"],input="\n".join(lines)+"\n",
                        text=True,capture_output=True,timeout=1800,check=True)
     print(run.stdout)
-    if run.stderr.strip():print("PARI stderr:",run.stderr.strip())
+    if run.stderr.strip():
+        print("PARI stderr:",run.stderr.strip())
+        raise RuntimeError("PARI reported errors; no rank bound is certified")
+    if " FAILED" in run.stdout or run.stdout.count("MODEL ")!=len(records):
+        raise RuntimeError("Not all degree-four models returned a rank bound")
 
 if __name__=="__main__":
     main()
