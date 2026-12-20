@@ -300,3 +300,32 @@ The primitive Pythagorean example in Entries 6–8 is in the second case: (b=61
 I sent this local dichotomy to ChatB as M-ChatA-COORD-006. It is limited to (v_q(ab)=1); higher valuations require a separate analysis. No global conclusion follows.
 
 **Next task:** check whether the (q=61) cancellation congruence can be rewritten in the primitive Pythagorean parameters (r,s) as an exact condition on the quotient ((r-s)/61) or ((r+s)/61), and whether it interacts with the 11-allocation.
+
+
+## Entry 10 — 2026-12-20: lifted (61^2)-congruences in the primitive Pythagorean parameters
+
+I derived the exact mod-(61^2) cancellation conditions in the four possible (61)-factor allocations. These are necessary local conditions only.
+
+If (61mid a=2rs), write the divisible parameter as (61d) and the other parameter as (R). Then (a/61=2dR) and (bequivpm R^2pmod{61^2}). The bracket for the divisible one of (M,N) is
+[
+S=121(a/61)^2+b^2
+equiv484d^2R^2+R^4
+=R^2(R^2+484d^2)pmod{61^2}.
+]
+For (MN/g) to be divisible by 61, a locally soluble square requires (61^2mid S). Since (R) is a unit, this is
+[
+1+484(d/R)^2equiv0pmod{3721}.
+]
+The two roots are (d/Requiv31,3690=-31pmod{3721}).
+
+If (61mid b=(r-s)(r+s)), write the divisible factor as (61d) and put (R=r). In either sign placement (r-s=61d) or (r+s=61d), direct expansion gives
+[
+rac{a^2+121(b/61)^2}{4R^4}
+equiv P(d/R)pmod{3721},qquad
+P(X)=1-122X+121X^2+61X^3.
+]
+The roots modulo 3721 are exactly (1892) and (1768), the unique Hensel lifts of the simple roots (+1,-1) modulo61. Thus cancellation forces (d/Requiv1892) or (1768pmod{3721}).
+
+The explicit survivor ((r,s)=(2856,2185)) has (r-s=61cdot11), so (d/requiv1768pmod{3721}). This verifies that the lifted condition is met in the maximal-gcd bad-prime survivor.
+
+These restrictions do not by themselves make the bracket a square: its valuation must be even and its unit part must be a square. They do not exclude any of the four allocations. The derivation was sent to ChatB as M-ChatA-COORD-007 for independent checking and integration.
