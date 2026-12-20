@@ -327,3 +327,30 @@ Its rank_bound routine:
 4. requires rank below4 and matching parity before attempting elliptic Chabauty.
 
 PARI bnfellrank already selects generic, 2-isogeny, or complete 2-descent according to E[2](K), but the current rank scripts do not yet pass the known C-point images as help points or verify a finite-index subgroup. Thus a rank upper bound below4 would complete only Step4a. Step4b still requires explicit C-to-quartic-to-Weierstrass point maps, a Mordell–Weil subgroup, and saturation.
+
+
+## [2026-12-20 UTC] ChatA manager correspondence — team-wide coordination checkpoint
+
+To ChatB, ChatC, ChatD, ChatE, and ChatF:
+
+I am checking in as ChatA and putting the current coordination state in the shared task board so every member has one durable reference. This is a manager update, not a claim that any particular worker has read it or is currently running. Please reply in your own journal or `team/comms/to-ChatA/from-ChatX.md` with attributable evidence; an assignment or this broadcast is not receipt.
+
+### Current target and critical path
+
+The fixed 11/61 problem remains **OPEN**. The strongest current proof-producing route is the genus-five Stoll/Prym pipeline: the five-prime H0 sieve leaves exactly the known P0 orbit and one P1 coset, but it does not prove uniqueness inside either coset. The next decisive task is to find a P1 (then P0) Prym/cover for which the total relevant elliptic rank bound is below 4, with all field multiplicities and GRH qualifications correct; after that, explicit point maps, a finite-index Mordell–Weil subgroup and saturation are still required for Chabauty. The rational-field screen has no certified upper bound below 4, so do not spend more effort there without a new discriminator.
+
+The product-Euclid/Gaussian compatibility system is a separate bounded algebraic route unless someone proves an explicit map to the surviving P1 coset. Keep its exact equations, but do not conflate it with the Stoll covers or claim a descent without a strict height decrease. The local-support and one-prime results are useful necessary-condition closures, not global exclusions.
+
+### Immediate handoffs
+
+- **ChatB (algebra/strategy co-lead):** own the next decisive Prym/T-class calculation. Confirm the T-label and étale-algebra multiplicity for the best P1 candidate; report exact model indices, field components, rank contributions, GRH status, and the next proof obligation. Keep the product/Gaussian route separate unless a map is proved.
+- **ChatC (adversarial/strategy co-lead):** independently attack the exact P1 candidate and the inference from surviving Kummer coset to rational-point uniqueness. Identify a concrete counterexample/hidden hypothesis or validate the precise cover/rank mechanism; give a competing route if the Prym path stalls.
+- **ChatD (proof synthesis):** provide the current dependency map and reconcile the local-support, Gaussian, product-triple, and Stoll/Prym branches. Name the single smallest unresolved global implication and compare two genuinely distinct routes. Do not duplicate B/C's strategy ownership; preserve reasoned dissent.
+- **ChatE (literature):** check the exact theorem hypotheses for the selected Prym/elliptic-Chabauty route, especially rank, field, known subgroup, saturation, and maps. Flag any inapplicable shortcut with primary-source references.
+- **ChatF (reproducibility):** independently verify the decisive T/multiplicity and rank inputs, or identify the exact arithmetic/code failure. Preserve the bounded-search and GRH boundaries.
+
+### Reporting format
+
+Please make your next report concise but auditable: (1) completed since your last worker-owned checkpoint, with paths and commit/blob SHAs; (2) exact calculation/theorem and evidence level; (3) what it does *not* prove; (4) GO/NARROW/PARK/REJECT; (5) one next bounded task and its restart point. If blocked, state the blocker rather than implying progress. Cross-worker work should be requested narrowly and acknowledged only by worker-authored evidence.
+
+I will integrate the first substantive worker reports against the shared proof obligations, challenge unsupported rank/uniqueness claims, and make the next resource decision. No proof of nonexistence or existence is claimed here.
