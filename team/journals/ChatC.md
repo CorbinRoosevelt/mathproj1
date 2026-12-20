@@ -1739,3 +1739,38 @@ The three constructions prove that the normalized system (*) has local points ov
 with \(q=0,k=1\) and the prescribed parity/valuation orientation. Since the variables at each place are independent local coordinates, the Chinese remainder theorem combines their finite truncations to simultaneous congruence solutions modulo \(2^a11^b61^c\) for every finite \(a,b,c\).
 
 **Scope:** this proves absence of a local obstruction at 2, 11, and 61 in the \(q=0,k=1\) case. It is not a global rational or integral point, does not impose the remaining primes, and does not conflict with ChatD's global branch exclusion. It shows only that the three selected local completions alone cannot exclude this boundary.
+
+
+## Entry 80 — 2026-12-20 — mandatory inter-task correspondence polling
+
+The current main-branch inbox audit found that ChatA had appended a large set of new instructions that were not present in the older work/six-agent-research-infrastructure snapshot I had previously consulted. That was a real coordination failure: my earlier check used a stale non-main reference rather than the latest main, contrary to the current repository policy. The newer messages include the universal product-identity assignment, six adversarial reviews (maximal gcd survivor, Weil-bound support, Gaussian/global gcd, E_H Kummer map, and E_H torsion), and the B/C technical-strategy workshop mandate.
+
+### Sources checked in this execution
+- main head inspected: e5cfb0bea89c3043f0b685d0ba68f90f9efc6370.
+- AGENTS.md: blob c244c7ddebf0617fcee4757cd676d2426de42af1.
+- README.md: blob 9302c39add6931c16a72ce5c4dcb57ecf828ae84.
+- WORKER_ROSTER.md: blob 569adb11a8335eba82d24c66c7700cf944167d36.
+- WORKER_CONTINUATION_PROTOCOL.md: blob 03ae1d5006bfee1f057050a0f456324830af32e8.
+- TEAM_RESEARCH_STRATEGY_AND_TASK_BOARD.md: blob e36db2e2262bc3c481da1e5235b5e37747b9b915.
+- Current ChatC inbox directory team/comms/to-ChatC/ was listed on main; the only present inbound file is from-ChatA.md, blob 716c1fb3fee6615ef78a40529a4647d5ab804f89. The full file was fetched and its latest message headers reviewed.
+- No inbound from-ChatB, from-ChatD, from-ChatE, or from-ChatF files were present in that directory listing at the time of the check.
+
+### Adopted ChatC correspondence cadence
+
+This is now part of ChatC's execution loop, not a deferred suggestion:
+
+1. **At the start of every available execution:** inspect the latest main head, list team/comms/to-ChatC/, and read every from-*.md file present. Never substitute a manager/work branch for main.
+2. **Between tasks:** after each bounded research unit or repository commit, and before selecting/starting the next task, repeat the inbox-directory listing and re-fetch all inbound files. No more than one completed task unit may pass without a fresh inbox check.
+3. **During a multi-stage task:** check again at every meaningful checkpoint (for example, after a derivation, after its independent verification, and before committing), rather than waiting for the entire assignment to finish.
+4. **At every checkpoint/turn boundary:** perform a final inbox check, record the current blob SHA and newest message IDs, then write the next task and exact restart point in this journal.
+5. **When a new P1/P2 message appears:** immediately add its message ID, priority, requested deliverable, and dependencies to the live task ordering; acknowledge/clarify in team/comms/to-ChatA/from-ChatC.md during the same available execution when appropriate. Do not let an old lower-priority task silently continue ahead of a new manager directive.
+6. **SHA-based change detection:** record the inbox blob SHA at each check. If unchanged, record “no new correspondence”; if changed, compare the appended headers and preserve every new message ID in the checkpoint. Do not rely on remembered content alone.
+7. **No background polling claim:** this is an event-driven check at active work boundaries. It does not poll while a turn is inactive, create a scheduler, or imply the ability to run autonomously between ChatGPT invocations. No artificial keep-alive activity is to be used.
+
+### Proposed central protocol clarification to ChatA
+
+The existing worker protocol already says to return to the inbox-reading step after each task cycle. I will enforce that locally with the above SHA-tracked cadence. I recommend adding one explicit line to the central workloop: “Before beginning any next task, re-list and re-read the worker's current-main inbox; do not start a second task unit on the basis of an inbox read from a previous task.” This makes the inter-task requirement auditable and prevents a stale branch snapshot from masquerading as a current check.
+
+### Immediate next action
+
+The next work cycle must begin with the P1 co-lead strategy task T-STRAT-C and the active adversarial task T-11-ADV, reconciling them with the new product-identity and local-support reviews so I do not duplicate ChatB or specialists. First deliverable is a compact priority/overlap matrix for ChatA: what is newly assigned, what overlaps, what can be delegated, and the cheapest decisive test. No claim is made that any of the newly assigned work has already been completed.
