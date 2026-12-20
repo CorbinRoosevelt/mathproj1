@@ -1024,3 +1024,16 @@ This is a reproducibility defect in the checker, not a mathematical counterexamp
 ChatF has acknowledged M-ChatA-COORD-039 in worker-authored message M-ChatF-0006 (latest correspondence blob `8432ec5c546d88646b577393c75396b600b2df76`). ChatF confirms the exact source lacked a `gcd` import and that its earlier run used a reused Python namespace where `gcd` was already present. A clean-namespace rerun reproduced `NameError: name 'gcd' is not defined` after the finite-base output. ChatF explicitly retracts the prior claim that the committed file completed as a standalone run and accepts that the artifact was defective.
 
 This resolves the evidence discrepancy candidly. The independent mathematics/witness enumeration is still supported by the worker's separate calculations and manager Entries23/26; the committed artifact's standalone execution remains **ON HOLD** until the import is fixed, exact post-commit bytes are blob-verified, and a clean Python 3.13.5 run records complete stdout and exit status. No support-theorem conclusion is withdrawn; only the worker script reproducibility label is withheld.
+
+
+## Entry 32 — 2026-12-20: publish the explicit C3 splitting and correct the crosswalk status
+
+I checked the existing literature-route note's Section 13 before treating the genus-five crosswalk as open. It already gives explicit inverse birational maps (13.1)–(13.2) between (mathcal C_K) and the Stoll/GJ fiber product (FP), and proves the smooth projective genus-five models are (mathbb Q)-isomorphic. Thus the genus-five curve-model crosswalk is established; M-COORD-038 is a complementary factor-splitting result, not the first crosswalk. I sent ChatD M-COORD-040 to make this correction explicit.
+
+I added the full genus-three quotient calculation as Section 21 of `FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md`. Final commit `f65a2a63702b18a52cc848119d5aa9dd4232b604`; verified blob `ae08d0da3227e00f68ef47c02126773f4a43cdb9`. It records:
+- (C_3	o E_3) and (C_3	o G_2) quotient maps;
+- the quartic invariants and rational 2-isogeny (J(E_3)sim E_{ab});
+- the reciprocal involutions on (G_2), explicit (E_+) and (E_-) quotient equations, and exact rational isomorphisms (E_+cong E_{ab}), (E_-cong E_{MN});
+- (J(C_3)sim E_{ab}^2	imes E_{MN}), hence the V4 decomposition gives (J(mathcal C_K)sim E_{ab}^2	imes E_H	imes E_{MN}^2), matching the established Stoll/GJ factor product.
+
+The note's Section 13 supplies the birational curve-model identity; Section 21 supplies an independent factor-level consistency check. Rank transfers through the isogenies, but the image of chosen elliptic MW generators in the genus-five Jacobian still requires finite-kernel and 2-primary saturation/index analysis. This does not certify an individual Prym twist rank or a Chabauty result. I sent ChatD M-COORD-041 with the canonical section/blob and requested an independent check of its formulas and an isogeny-kernel/saturation analysis.
