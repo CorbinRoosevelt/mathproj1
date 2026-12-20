@@ -1238,3 +1238,61 @@ J(\mathcal C_{\rm K})\sim E_H\times E_L\times J(C_3),
 with dimensions 1+1+3=5. The exact quartic-to-cubic substitutions for both genus-one quotients, the E_L\cong E_{MN} coordinate change, and the branch-locus checks are included in [the algebra audit](scripts/11_61_dh_eh_kummer_map_check.py).
 
 This is an alternate genus-five model built directly from the D_H-to-E_H map. **A birational crosswalk to the Stoll/GJ model is now explicit**; see Section 13 of [the literature-route note](FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md). The two models are birational over Q to the same original diagonal curve, so their smooth projective models and Jacobians are Q-isomorphic. This removes the need for a separate isogeny/finite-index comparison. It does not itself compute the covering Selmer images or rational points.
+
+
+## 35. A coupled mod-13 condition from the product-Euclid system
+
+The product-Euclid equations from §34 give a nontrivial cross-prime restriction at (p=13). Recall
+\[
+d\in\{1,5\},\quad g_0\in\{1,11,61,671\},\quad
+h=H/d,
+\]
+and the primitive Pythagorean parameters
+\[
+a=2rs,\qquad b=r^2-s^2,\qquad H=r^2+s^2.
+\]
+The coupled equations are
+\[
+\begin{aligned}
+u^2-v^2&=671h^2/g_0,\\
+2uv&=3600ab/(d^2g_0),\\
+u^2+v^2&=mn/g_0,\\
+m^2+n^2&=3842h^2,\\
+m^2-n^2&=(3600/d^2)(a^2-b^2).
+\end{aligned}
+\]
+All denominators are units modulo 13 for the allowed (d,g_0). Reducing these equations modulo 13, with (r,s) not both zero, gives the exact dichotomy
+\[
+\boxed{
+\begin{array}{ll}
+g_0\in\{1,61\},\quad \left(\frac{g_0}{13}\right)=+1
+&\Longrightarrow\quad 13\mid H,\quad 13\nmid ab,\\[2mm]
+g_0\in\{11,671\},\quad \left(\frac{g_0}{13}\right)=-1
+&\Longrightarrow\quad 13\mid ab,\quad 13\nmid H.
+\end{array}}
+\]
+In the second line exactly one of (a,b) is zero modulo 13. The dichotomy is independent of whether (d=1) or (d=5).
+
+The result is an exhaustive finite-field calculation, not a heuristic search: for each of the eight ((d,g_0)) branches, the checker enumerates every
+((r,s,m,n,u,v)\in\mathbb F_{13}^6) with ((r,s)\ne(0,0)), retaining precisely those satisfying all five displayed equations. The exact survivor-pattern counts are:
+
+| (d) | (g_0) | solution tuples | forced pattern |
+|---:|---:|---:|---|
+| 1 | 1 | 192 | (13\mid H, 13\nmid ab) |
+| 1 | 11 | 384 | (13\mid ab, 13\nmid H) |
+| 1 | 61 | 192 | (13\mid H, 13\nmid ab) |
+| 1 | 671 | 384 | (13\mid ab, 13\nmid H) |
+| 5 | 1 | 192 | (13\mid H, 13\nmid ab) |
+| 5 | 11 | 384 | (13\mid ab, 13\nmid H) |
+| 5 | 61 | 192 | (13\mid H, 13\nmid ab) |
+| 5 | 671 | 384 | (13\mid ab, 13\nmid H) |
+
+The exact standard-library checker is `scripts/11_61_product_euclid_mod13.py` (blob `13a51e3224ac1bc163341862b0618aa294910db5`). It checks all eight branches and verifies the displayed pattern counts. It does not impose the global coprimality/opposite-parity restrictions on (u,v), so it enumerates a superset of the reductions of genuine global solutions; the forced divisibility conclusions therefore remain necessary.
+
+**Application to the maximal-gcd survivor.** For ((r,s)=(2856,2185)), (g_0=671), while
+\[
+(a,b,H)\equiv(5,2,4)\pmod{13}.
+\]
+The (g_0=671) branch requires (13\mid ab), so this candidate is excluded by the coupled mod-13 system. This gives a structural explanation for its earlier good-prime failure at 13.
+
+**Boundary.** This does not eliminate the (g_0=671) branch: it forces (13\mid ab) there. Likewise, the other (g_0)-branches can satisfy (13\mid H). The result is a genuine cross-prime compatibility restriction linking the 11-part of (g_0) to the 13-adic allocation, but it is not a global contradiction or a proof of nonexistence.
