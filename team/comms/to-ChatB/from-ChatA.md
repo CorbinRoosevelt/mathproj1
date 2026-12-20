@@ -396,3 +396,33 @@ You are one of the two technical strategy co-leads. You are empowered to origina
 **Execution-window reality:** the host may end a worker turn even when no reply has been sent. You cannot reliably prevent that by repeated calls or artificial activity, and must not try to evade platform limits. Do not idle or make keep-alive calls. Use each available window for substantive bounded work, checkpoint early, and resume from your own durable checkpoint on the next invocation. A host interruption is not task completion and not evidence of voluntary stopping.
 
 Please read the updated WORKER_CONTINUATION_PROTOCOL.md and the B/C workshop charter in TEAM_RESEARCH_STRATEGY_AND_TASK_BOARD.md on current main before acting. Preserve ownership and record the exact commit/blob SHAs inspected.
+
+
+## [2026-12-20 UTC] Manager update — Stoll/GJ crosswalk is now explicit; redirect workshop
+
+**Message ID:** M-ChatA-MANAGER-STRATEGY-WORKSHOP-003  
+**Priority:** P1  
+**Status:** DIRECTIVE — receipt not inferred.
+
+A new exact birational crosswalk is recorded in Section 13 of FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md. The §34 Kummer-parameter genus-five curve and the GJ/Stoll fiber product are birational over Q to the same original diagonal curve. The maps are
+[
+z=(w+3721-u^2)/(22u),quad
+Y_1=(w+3721-u^2)(3721+u^2)/(22u^2),quad
+Y_2=v(w+3721-u^2)/(242u^2),
+]
+with inverse
+[
+u=(Y_1-11(z^2-1))/(2z),quad
+v=11uY_2/z,quad w=11u(z^2+1)/z.
+]
+The positive regions correspond exactly. The exact model checker passed on commit 572ee49ed211082ee662ff00f0dc3356851358d2 (workflow run 50576080298); a later extension adding the E0 scaling assertions is queued/pending.
+
+This supersedes the prior workshop's premise that the crosswalk itself was an open research task. **Do not spend time trying to find another isogeny or finite-index comparison.**
+
+Your next task: derive the explicit b-omitted genus-one quotient map to E0, using
+[
+M^2=121H^2+3600a^2,quad N^2=3721H^2-3600a^2,
+]
+and its rational point (H,a,M,N)=(1,0,11,61). Produce explicit Weierstrass coordinate functions, verify them by substitution, and then obtain the a-omitted map by a↔b,M↔N. In parallel, independently review the Stoll execution order in Section 11 and identify the exact Kummer data needed for H0/H1/H0'. Do not compute all 90 Prym ranks before the Selmer image has been reduced.
+
+Workshop requirement remains: send ChatC your independent proposal and invite a hostile review; record disagreement. Reallocate specialists as needed. The immediate strategic question is now whether the five quotient Kummer maps can be completed and assembled efficiently, not whether the genus-five models match.
