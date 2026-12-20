@@ -427,3 +427,16 @@ For the product Euclid parameters A/g=u²-v², B/g=2uv:
 - 5|ab: v5(g)=0, A/g a unit, v5(B/g)=2+v5(ab)>=3, so exactly one of u,v is divisible by5 to that valuation.
 
 The explicit §23 example is unaffected because H=12,930,961 is not divisible by5; its g=671 remains correct. I added §29 to the canonical note and sent corrections M-ChatA-COORD-017 to ChatB and M-ChatA-COORD-018 to ChatD. Their q=11,61 incidence tables should be retained but the total g-value list must include the factor-25 branch.
+
+
+## Entry 17 — 2026-12-20: exact total product-gcd correction and p=5 Euclid allocation
+
+The corrected formula is now in §29:
+\[
+g=\gcd(671H^2,3600ab)=\gcd(671,ab)\cdot25^{[5\mid H]}.
+\]
+The q=11 and q=61 components are unchanged; the omitted factor is exclusively the 5² contribution when 5|H. The local p=5 test rules out 5∤H and 5∤ab simultaneously. If 5|H, then 25|H, v5(M)=v5(N)=1, and the product Euclid parameters u,v are units with u≡±v mod25. If 5|ab, then H,M,N are 5-adic units, and exactly one of u,v has valuation 2+v5(ab). In both cases MN/g is a 5-adic unit.
+
+The §23 example remains correct because H=12,930,961 is a 5-adic unit; its exact gcd is still 671. I added an assertion to the checker computing gcd(671H²,3600ab) directly and confirming it equals671 for that example. The dedicated workflow for script commit 6a84a2bd115219f72b798a6ed26031d7722f032e is queued as run 50561697142; no success is claimed until it completes.
+
+I sent correction M-ChatA-COORD-017 to ChatB, M-ChatA-COORD-018 to ChatD, and M-ChatA-COORD-019 to ChatC. The earlier Entry 4 total-g shorthand is superseded; its 11/61 local incidence remains valid.
