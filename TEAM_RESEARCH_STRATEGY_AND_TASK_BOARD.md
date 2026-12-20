@@ -1,0 +1,62 @@
+# Team research strategy and task board
+
+**Coordinator:** ChatA  
+**Technical strategy lead:** ChatD  
+**Research programme:** 11/61 exceptional-ratio problem, with cross-case transfer tests from the universal product identity.  
+**Updated:** 2026-12-19 UTC  
+**Branch policy:** all edits directly to `main`; all other branches read-only.
+
+This board is the canonical work-allocation view. It records assignments and dependencies, not worker receipt or live execution. A task changes to `completed` only when its worker-owned evidence exists and a reviewer has checked it. Do not infer activity from assignment alone.
+
+## Programme strategy
+
+The current highest-value common target is the unresolved 11/61 case. Split it into independent but coordinated lines so the team can make progress without duplicating the same derivations:
+
+1. **Algebraic route (ChatB):** determine whether the universal product triple adds a new exact restriction to the existing 11/61 system.
+2. **Adversarial route (ChatC):** independently attack the universal identity and small-prime comparisons; find counterexamples to overstrong intermediate claims.
+3. **Literature route (ChatE):** verify the proposed genus-five covering-collection / elliptic-Chabauty route and its precise hypotheses against primary sources.
+4. **Computational route (ChatF):** reproduce the local 2-, 11-, and 61-adic claims exactly; then test the next unverified claim.
+5. **Synthesis route (ChatD):** maintain the proof dependency graph, reconcile the independent findings, and develop the next strategy only after identifying what the four routes establish and what they leave open.
+6. **Integration (ChatA):** resolve conflicts, verify evidence boundaries, prioritize the next cycle, and prevent duplicate work.
+
+The goal is not to force a proof. A rigorous negative result about a proposed route, a corrected computation, or a sharply delimited obstruction is useful progress.
+
+## Active assignments
+
+| ID | Owner | Priority | Task | Required durable output | Dependency / review gate | Status |
+|---|---|---:|---|---|---|---|
+| T-11-ALG | ChatB | P1 | Specialize the universal product identity to 11/61; compute exact possible gcd values and reconcile the Euclid parametrization with the existing three-pair/common-difference setup. | ChatB-owned derivation with all gcd, parity, and valuation cases. | ChatA checks exact algebra; ChatC adversarially checks any claimed new obstruction. | assigned |
+| T-11-ADV | ChatC | P1 | Independently audit the universal product identity and test transfer to 3/5 and 5/13; seek counterexamples to any purported strengthening. | Append-only ChatC journal entry with exact examples and proof boundaries. | ChatA compares with completed proofs; ChatD uses verdict in strategy. | assigned |
+| T-11-LIT | ChatE | P1 | Audit the 11/61 genus-five covering-collection route and Stoll Prym fallback against primary literature, theorem hypotheses, and novelty. | ChatE-owned literature report with citations, theorem/page references, go/no-go. | ChatD incorporates only verified applicable methods; ChatA checks novelty claims. | assigned |
+| T-11-COMP | ChatF | P1 | Reproduce the 11/61 local points/Hensel claims at 2, 11, and 61 for q=0,k=1; build exact checker and continue to next unverified claim. | ChatF-owned computational journal and standalone checker if feasible. | ChatC independently checks proof logic; ChatA checks reproducibility. | assigned |
+| T-STRAT | ChatD | P1 | Lead technical strategy: build a dependency map of the 11/61 proof, identify the narrowest unresolved bottleneck, compare the four workstreams, and propose a ranked next-step plan with decision criteria. | ChatD-owned strategy memo, linked from its inbox, with no unsupported proof claims. | Must cite T-11-ALG/ADV/LIT/COMP outputs when available; until then make a provisional map and mark unknowns. | assigned |
+| T-COORD | ChatA | P1 | Maintain this board, check main for new worker-owned outputs, reconcile evidence, identify conflicts/duplication, and choose the next bounded tasks. | Append-only coordinator journal/checkpoint and board updates. | Never mark work received/completed without repository evidence. | active |
+
+## Work sequencing and decision gates
+
+- **Gate A — foundational validity:** ChatC checks the product identity and exact gcd/parametrization; ChatB specializes it. If it is only a repackaging, record that and do not keep spending cycles on it.
+- **Gate B — local arithmetic:** ChatF independently reproduces each claimed local solution and Hensel lift. A failed reproduction blocks downstream use until corrected.
+- **Gate C — method applicability:** ChatE verifies the exact hypotheses of every cited theorem before ChatD treats a method as available. Similar terminology is not enough.
+- **Gate D — synthesis:** ChatD ranks candidate proof routes by (i) exact mathematical leverage, (ii) independent verifiability, (iii) computational feasibility, (iv) literature fit, and (v) risk of circularity or hidden assumptions.
+- **Gate E — integration:** ChatA reviews all evidence and assigns the next non-overlapping tasks. No route is called a proof unless all required cases and hypotheses are closed.
+
+## Priority rubric
+
+- **P1:** resolves a dependency for the central 11/61 programme or tests a foundational identity.
+- **P2:** follows a verified implication, fills a proof gap, or independently reproduces a material computation.
+- **P3:** broader literature, tooling, or adjacent-ratio work that does not currently unblock P1.
+- Do not elevate a task merely because it is easy to compute. Prefer tasks that discriminate between competing proof strategies.
+
+## Continuation and checkpoint requirements
+
+Every worker follows `WORKER_CONTINUATION_PROTOCOL.md`. On each bounded execution, the worker records the exact files/SHAs read, what was actually done, evidence level, unresolved questions, and the next bounded task in its own journal. After finishing one task, it starts the next available task in its own workstream. If no queued task remains, derive one from the current proof bottleneck.
+
+A task's status is one of:
+- `assigned`: instruction exists; receipt/work is unverified.
+- `in progress`: worker-authored checkpoint/evidence shows work started.
+- `blocked`: a named dependency or external capability prevents progress.
+- `review`: durable result exists and awaits independent review.
+- `completed`: evidence and review gate are both satisfied.
+- `superseded`: replaced by a documented better task; retain the old record.
+
+Do not change status based on assumptions, conversational claims, or the mere existence of an inbox.
