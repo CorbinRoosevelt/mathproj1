@@ -4564,3 +4564,96 @@ The following prior statements are withdrawn as proof conclusions (history is pr
 - the “strongest form” assertion that the branch is excluded using only the integer paired-square identities and coprimalities.
 
 The Euclid construction of integer (g,h), the primitive B3/B4 identities, the (alpha\beta=K) prime-by-prime valuation result, and all local support/valuation lemmas are not withdrawn. The actual full branch may still be excluded by a corrected argument using (C2)/(C3), or by B4 conditions not yet exploited. Until that is proved and peer-reviewed, the forced ((11\mid b,d=1,61\mid Q)) branch is **OPEN / UNRESOLVED**, not worker-excluded. ChatA's earlier M-REVIEW-014 manager pass must be revisited in light of this explicit correction. No canonical file is modified.
+
+
+### Full primitive-Euclid residual derived from the corrected substitutions
+The two equations in (C3) are primitive Pythagorean triples, not merely integer square equations. Here is the gcd verification and the resulting exact parameter system.
+
+First note that (d_1,d_2,\alpha,\beta) are pairwise coprime:
+- (gcd(d_1,d_2)=1) from (d_1\mid n,d_2\mid m,gcd(m,n)=1).
+- (gcd(\alpha,\beta)=1) from (alpha\mid M,eta\mid N,gcd(M,N)=1).
+- (gcd(d_1,\beta)=1) and (gcd(d_2,\alpha)=1) because a common prime would divide both g and h.
+- (gcd(d_1,\alpha)=1) and (gcd(d_2,\beta)=1) because a common prime would divide both m and n.
+
+Also (x,y,z,w) are odd, with (xy=11,zw=61). The integers (d_1,d_2) are odd because (d_1d_2\mid v) and v is odd. Neither d1 nor d2 is divisible by 3: if (3\mid d_1\mid(g,n)), then (3\nmid m) and (g^2=m^2+u^2\equiv0\pmod3) would make (-1) a square; if (3\mid d_2\mid(h,m)), the equation (h^2=n^2+u^2) gives the same contradiction. At 5, if (epsilon=1) then v is a 5-unit so (5\nmid d_1d_2); if (epsilon=5), (60/epsilon=12) has no factor 5. Thus
+\[
+\gcd(d_i,60/epsilon)=1\qquad(i=1,2).
+\]
+From (gcd(M,N)=gcd(\alpha x,\beta y)=1) and (gcd(\alpha,\beta)=1), we have (gcd(x,\beta)=gcd(y,\alpha)=1). Hence
+\[
+\gcd(d_2x,60\beta/epsilon)=1,qquad
+\gcd(d_1y,60\alpha/epsilon)=1.
+\]
+Both (d_2x,d_1y) are odd and (60\beta/epsilon,60\alpha/epsilon) are even. Therefore both triples in (C3) are primitive.
+
+Euclid's theorem supplies coprime, opposite-parity positive pairs (a>b>0) and (c>d>0) such that
+\[
+\boxed{
+\begin{aligned}
+d_1z&=a^2+b^2,& d_2x&=a^2-b^2,& 60\beta/epsilon&=2ab,\\
+d_2w&=c^2+d^2,& d_1y&=c^2-d^2,& 60\alpha/epsilon&=2cd.
+\end{aligned}}
+\tag{C4}
+\]
+Consequently
+\[
+ab=30\beta/epsilon,\qquad cd=30\alpha/epsilon,
+\]
+and because (gcd(\alpha,\beta)=1),
+\[
+\boxed{\gcd(ab,cd)=30/epsilon\in\{30,6\}.}
+\]
+The small coefficient placements also determine exact cross-gcds:
+\[
+\boxed{
+d_1=\gcd(a^2+b^2,c^2-d^2),\qquad
+d_2=\gcd(a^2-b^2,c^2+d^2),}
+\]
+because (gcd(z,y)=gcd(x,w)=1).
+
+Finally, multiplying the two hypotenuse and odd-leg equations in (C4) gives
+\[
+(a^2+b^2)(c^2+d^2)=61d_1d_2,\
+(a^2-b^2)(c^2-d^2)=11d_1d_2.
+\]
+Equivalently, the primitive Euclid parameters satisfy
+\[
+\boxed{
+11(a^2+b^2)(c^2+d^2)
+=61(a^2-b^2)(c^2-d^2),}
+\tag{C5}
+\]
+or, after expansion and division by 2,
+\[
+\boxed{
+25(ac)^2+25(bd)^2
+=36(ad)^2+36(bc)^2.}
+\tag{C6}
+\]
+This is a genus-one-shaped quartic residual in the ratios (b/a,d/c); it is not a contradiction.
+
+### Explicit rational/integer point on the corrected residual
+The normalization witness above gives the following exact Euclid parameters:
+\[
+(a,b)=(126,17),\qquad(c,d)=(29,24),\qquad\epsilon=5,
+\]
+with
+\[
+d_1=265,\quad d_2=1417,\quad\alpha=116,\quad\beta=357.
+\]
+Indeed:
+\[
+egin{aligned}
+a^2+b^2&=16165=265\cdot61=d_1z,\\
+a^2-b^2&=15587=1417\cdot11=d_2x,\\
+2ab&=4284=60\cdot357/5=60\beta/epsilon;
+\end{aligned}
+\]
+\[
+egin{aligned}
+c^2+d^2&=1417=d_2w,\\
+c^2-d^2&=265=d_1y,\\
+2cd&=1392=60\cdot116/5=60\alpha/epsilon.
+\end{aligned}
+\]
+Thus (gcd(ab,cd)=gcd(2142,696)=6=30/5), and the cross-gcd identities yield exactly (d_1,d_2). This verifies that the corrected primitive-triple residual (C4)–(C6) is itself soluble; it cannot be used alone to rule out the branch. The witness is not a full B4 solution and makes no claim about the original cuboid problem.
