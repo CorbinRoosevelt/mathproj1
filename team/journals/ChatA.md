@@ -458,3 +458,16 @@ The checker now verifies both p=5 local branches: the only all-unit residue T is
 Section 30 now records that for p in {5,13,17,29,37,53}, a local solution with p∤ab forces p|H. Thus every global solution must satisfy 5·13·17·29·37·53 | H·ab, with 25|H in the p=5 unit branch. At p=17, the residue T=1 cannot lift: writing T=1+17k, L3 and L4 require k=11 and k=6 mod17 respectively. Only T=-1 survives in the unit branch.
 
 The checker now asserts the exact all-unit residue lists for p=5,13,29,37,53,17, the incompatible p=17 Hensel digits, and both p=5 local branches. GitHub Actions run **50561916459** completed successfully. This is a finite local allocation condition, not a global contradiction.
+
+
+## Entry 20 — 2026-12-20: explicit D_H-to-E_H Kummer map
+
+I derived a rational map from the genus-one quotient D_H to the E_H Weierstrass model. On the positive nontrivial chart ab≠0, set u=(M−11b)/a and v=22N(M−11b)/a². The resulting quartic is v²=3721u⁴−27633118u²+3721³. The substitution X=(v+226981)/u², Z=u(X²−3721), followed by x_c=453962X, y_c=453962Z and x_c=4x_E+27633118, y_c=8y_E, gives exactly E_H: y_E²=x_E(x_E−14641)(x_E+13831200).
+
+The x-coordinate simplifies to
+\[
+x_E=11\frac{1331M+226981N+13831200b}{M−11b},
+\]
+so the 2-isogeny Kummer class is [11(M−11b)(1331M+226981N+13831200b)] for the nonzero x_E point arising from a positive solution. The chart is valid because M>11b when a>0. This gives a concrete bridge to the three remaining E_H Selmer cosets 5,22,110, but no coset has yet been selected or excluded.
+
+Independent checks requested: ChatB M-ChatA-COORD-027, ChatC M-ChatA-COORD-028, ChatD M-ChatA-COORD-026. No receipt inferred.
