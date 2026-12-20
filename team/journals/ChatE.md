@@ -3900,3 +3900,36 @@ This cadence was actually followed after T-017 Units 1, 2 and 3, after the Kumme
 - A local-order correction was explicitly recorded: because ell34=4-5 epsilon_H+3a+O(a^2), the safe remainder in w_D^2=c a^2+... is O(a^3), not O(a^4) in general. The leading c and all squareclass claims are unchanged.
 
 **Next executable action:** fetch a fresh canonical inbox/board scan at the next session work-unit boundary; if a review arrives, respond to its first concrete objection. If no assignment arrives, continue the ChatE fallback with a bounded audit of the remaining projective denominator charts or the exact local normalization map, avoiding rank/Chabauty and duplication of T-010/T-011/T-018. All ranks remain UNKNOWN; no global perfect-cuboid claim.
+
+
+### Geometric disjointness of the two tangent divisors
+
+For the projective denominator-chart audit it is useful to prove disjointness of \(\ell_{21}=0\) and \(\ell_{34}=0\) over \(\overline{\mathbb Q}\), not merely that the latter has no rational points.
+
+If \(\ell_{21}=61M+11N=0\), then \(N=-61M/11\). Comparing the two square equations gives
+\[
+121a^2+3721b^2
+=\frac{3721}{121}(3721a^2+121b^2)
+=\frac{3721^2}{121}a^2+3721b^2.
+\]
+Since \(3721^2/121-121\ne0\), this forces \(a=0\). Then \(H^2=b^2\), \(M^2=121b^2\), and \(N=-61M/11\), so the four points are exactly
+\[
+(0:1:\varepsilon_H:11\varepsilon_M:-61\varepsilon_M),
+\qquad \varepsilon_H,\varepsilon_M\in\{\pm1\}.
+\]
+At all of them,
+\[
+\ell_{34}=4-5\varepsilon_H\in\{-1,9\}\ne0.
+\]
+
+Conversely, \(\ell_{34}=0\) and \(a^2+b^2=H^2\) give
+\[
+(4a-3b)^2=0,\qquad (a:b:H)=(3:4:5).
+\]
+The other two square equations then give
+\[
+M^2=25\cdot1417,\qquad N^2=625\cdot97.
+\]
+These are four geometric points over \(\overline{\mathbb Q}\), all with \(a\ne0\). Since \(\ell_{21}=0\) was just shown to force \(a=0\), none lies on \(\ell_{21}=0\). Thus the two tangent divisors are geometrically disjoint, not only disjoint on \(C(\mathbb Q)\).
+
+Each tangent line is tangent to its conic and its pullback to \(C\) has degree eight, so the local order-two contributions at the four points account for the entire divisor of each line. The supports are disjoint. Consequently, in every endpoint ordering, a pole from the \(\ell_{21}\)-square-function factor and a pole from the \(\ell_{34}\)-factor can never occur at the same point; the simple zero of \(w_D\) cancels the corresponding simple pole of the individual multiplier without a hidden simultaneous-boundary case. This supplies the geometric support fact underlying the unified denominator-chart table above.
