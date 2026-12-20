@@ -10,6 +10,10 @@ on:
       - ".github/workflows/11-61-stoll-split-field-rank.yml"
   workflow_dispatch:
 
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
+
 jobs:
   split-field-rank:
     runs-on: ubuntu-latest
