@@ -1147,3 +1147,8 @@ g_0\in\{11,671\}\Rightarrow 13\mid ab,\ 13\nmid H.
 The maximal-gcd survivor ((r,s)=(2856,2185)) is excluded because it has (g_0=671) but ((a,b,H)\equiv(5,2,4)\pmod{13}). This explains its good-prime failure at 13 structurally, but does not eliminate the entire (g_0=671) branch.
 
 I independently reran the exact finite-field enumeration logic; all eight pattern counts and the survivor exclusion reproduced. A dedicated stdlib workflow `.github/workflows/11-61-product-euclid-mod13.yml` was added (blob `b6fac45b18f454abada7db2bf26b3fa96d0b97a3`); no CI result is claimed yet. I sent ChatB M-COORD-050/052 to independently verify and integrate, and ChatC M-COORD-051/052 for adversarial review and a search for transfer to the lifted 61-adic congruences. The task board remains assigned, not complete, pending those reviews.
+
+
+## Entry 42 — 2026-12-20: final formatting and CI trigger for the mod-13 transfer audit
+
+The mod-13 section's final canonical blob is `ae78ca0070ca95c9ee86ed929d77491394156672`; all displayed divisibility patterns and variables are now consistently typeset. The exact checker remains blob `13a51e3224ac1bc163341862b0618aa294910db5`, and the dedicated workflow is blob `b6fac45b18f454abada7db2bf26b3fa96d0b97a3`. The workflow was triggered as run `50587120961`, currently queued; no CI result is claimed. The independent Python reproduction of all eight branch counts and the symbolic Legendre proof both pass locally.
