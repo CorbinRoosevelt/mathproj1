@@ -10,6 +10,9 @@ on:
       - "scripts/11_61_quotient_two_isogeny_exact.py"
       - "scripts/11_61_eh_full_2selmer_upper.py"
       - "scripts/11_61_stoll_H0_local_sieve.py"
+      - "research/scripts/5_13_stoll_rational_quotients.py"
+      - "research/scripts/5_13_stoll_field_screen.py"
+      - "research/scripts/5_13_stoll_prym_class_enumeration.py"
       - ".github/workflows/11-61-product-triple-bad-prime-survivor.yml"
   workflow_dispatch:
 
@@ -38,3 +41,9 @@ jobs:
         run: python scripts/11_61_eh_full_2selmer_upper.py
       - name: Intersect Stoll H0 with five good-prime local images
         run: python scripts/11_61_stoll_H0_local_sieve.py
+      - name: Enumerate Stoll Prym classes and 90 genus-one models
+        run: python research/scripts/5_13_stoll_prym_class_enumeration.py
+      - name: Screen fields of all 90 Stoll Prym models
+        run: python research/scripts/5_13_stoll_field_screen.py
+      - name: Construct rational-field genus-one Prym twists
+        run: python research/scripts/5_13_stoll_rational_quotients.py
