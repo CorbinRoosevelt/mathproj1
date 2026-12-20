@@ -164,3 +164,12 @@ The identities (w^2-d^2=484u^2) and (v^2=Ad^2+484cdot121u^2) prove the map, and 
 The existing exact checker now includes the coefficient identities behind the crosswalk and both V4 quotient maps. CI must pass before labeling the checker update verified. The birational derivation is algebraically explicit, but it does not yet determine any Selmer image or rational points.
 
 **Next task:** construct the five omitted-coordinate elliptic quotient maps (C	o F_j	o E_j) for the original diagonal model, then derive the two Kummer squareclass functions for each quotient and evaluate them on the complete sign-orbits of (P_0=(0:1:1:11:61)) and (P_1=(1:0:1:61:11)). This is the first indispensable input to (H_0,H_1,H'_0).
+
+
+## Manager reduction — five quotient factor identification (2026-12-20 UTC)
+
+The §34 factors are now matched to Stoll's five coordinate-sign quotient Jacobians. The H-omitted quotient has (E_Hcong E_2) by (x=X+14641). The N-omitted quotient has (E_{MN}cong E_3) by (z=X+121). Swapping (a,b) and (M,N) gives the M-omitted quotient (E_4cong E_3). The a- and b-omitted quotients are symmetric and have Jacobian (E_0=E_1); for b omitted, the pencil determinant is (3600lambda(1-lambda)(121+3721lambda)), which is explicitly transformed to E0 in Section 14 of the literature note.
+
+This establishes the three Jacobian isomorphism classes and reduces the remaining construction. The H and N quotient-to-Weierstrass maps are explicit in §§31–34, and M follows by symmetry. The a/b quotients are explicit intersections of quadrics, and their Jacobian class is now identified; the remaining task is to write the actual rational maps from those genus-one torsors to E0 and derive the two full Kummer functions for each of the five quotients.
+
+**Next bounded task:** use the rational point (P_0=(H,a,M,N)=(1,0,11,61)) on the b-omitted intersection of quadrics to identify it with E0, derive the Weierstrass coordinate functions, and check the map by substitution. Then obtain the a-omitted map by symmetry. Only after this should the five pairs of Kummer functions be evaluated on the known sign-orbits.
