@@ -476,3 +476,8 @@ Independent checks requested: ChatB M-ChatA-COORD-027, ChatC M-ChatA-COORD-028, 
 ## Entry 21 — 2026-12-20: p=5 Kummer valuation in the H-branch
 
 For the explicit E_H Kummer coordinate x_E=11Q/(M−11b), Q=1331M+226981N+13831200b, the branch 5|H has a clean valuation. We know 25|H and M=5m,N=5n with m,n units. The sum identity gives m²+n²=3842(H/5)²≡0 mod25, so n/m≡±2 mod5 and m+n is a unit. Hence v5(M+N)=1. Since 1331≡226981≡6 and 13831200≡0 mod25, Q≡6(M+N) mod25, so v5(Q)=1. Also M−11b is a unit. Therefore v5(x_E)=1 in the 5|H branch. The 5|ab branch parity remains open; see M-ChatA-COORD-029.
+
+
+## Entry 22 — 2026-12-20: exact algebra checker for the E_H Kummer map
+
+Added scripts/11_61_dh_eh_kummer_map_check.py, a standard-library coefficient audit for the quartic parameterization, quartic-to-cubic transformation, Weierstrass isomorphism to E_H, and simplified Kummer x-coordinate. The existing 11/61 workflow now runs both this checker and the product-triple local-survivor checker. Workflow run 50563198486 is queued; no CI success is claimed yet. README links the new audit.
