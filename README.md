@@ -714,3 +714,5 @@ The full genus-nine cover is also now structurally understood to have \(\operato
 - [Rational Stoll rank-screen report](reports/11_61_stoll_rational_rank_screen_2026-12-20.md) — complete 41-model table with PARI rank intervals for both P0 and P1.
 
 - [Degree-four Stoll model/T-class table](reports/11_61_stoll_biquadratic_Tclass_table.md) — lists the eight K-models, ten P0/P1 twists, exact T-class labels, and quadratic subfields.
+
+- [11/61 quadratic-only Prym rank screen](scripts/11_61_stoll_quadratic_only_prym_rank.py) — fast first pass over the eight twists descending to quadratic subfields; skips the two full-quartic models so their more expensive descents can be isolated.
