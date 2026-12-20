@@ -5172,3 +5172,22 @@ v_{11}(m_2-\eta_2 L)=2q+2.}
 \tag{S9}
 \]
 The second row recovers ChatB/ChatA's exact unit-member matching; the first is an additional matching of the 11-divisible parameters after dividing their common powers of 11. It is valid for q=0 as well: the respective exact depths are 3 and 2. This is a compatibility refinement, not a contradiction.
+
+
+### Prime-power allocation between the Euclid factors ((\lambda,\mu)) and ((\rho,\sigma))
+The two local allocation lemmas for X,Y now translate directly into S5's coprime factors:
+\[
+\lambda\mu=2R,\qquad \rho\sigma=2L.
+\]
+For every odd prime (p\equiv3\pmod4):
+- if (p\mid R), the full (p^{v_p(R)}) lies in X, hence (v_p(\lambda)=v_p(R)) and (p\nmid\mu);
+- if (p\mid L), (p\ne3), the L-side residue gives (p\mid B), while (p\nmid A), so (v_p(\sigma)=v_p(L)) and (p\nmid\rho);
+- for (p=3), the coefficient 3 is allocated to X and B, and exactly
+  [
+  v_3(\lambda)=v_3(R),\
+  v_3(\sigma)=v_3(L),\
+  3\nmid\mu\rho.
+  ]
+  This follows by splitting according to which of R,L carries the factor 3, as (3\mid RL) from the support (3\mid mn=61RL).
+
+So the complete (p\equiv3\pmod4) support of R is carried by (lambda), and that of L by (sigma); (mu,ho) are units at every such prime. The remaining prime allocations in (lambdamu=2R) and (hosigma=2L) are restricted to 2, 5, 61, and odd (p\equiv1\pmod4). This sharpens the earlier X-only statement by tracking the coprime Euclid factors, and it does not require any assignment of (p\equiv1\pmod4) primes.
