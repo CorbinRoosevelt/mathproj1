@@ -526,58 +526,90 @@ I expanded the standing B/C co-lead mandate into an operational workshop: indepe
 Next manager action: inspect the new main state and any subsequent worker-authored artifacts; do not infer that B/C have loaded the workshop directives.
 
 
+
 ## Entry 29 — 2026-12-20: independent §34 quotient-map audit
 
-I reconstructed the two genus-one quotient maps of the §34 fiber product and the E_L-to-E_MN coordinate change. The first substitution is (X=(v+226981)/u^2), (Z=u(X^2-3721)), yielding (Z^2=(X^2-3721)(453962X-27633118)). The second is (X=(w+3721)/u^2), (Z=u(X^2-1)), yielding (Z^2=(X^2-1)(7442X-6958)). Scaling (x=7442X,y=7442Z) gives E_L, and (x=4z+6958,y=8y_{MN}) gives E_MN exactly. The simultaneous-sign quotient is genus three; the V4 decomposition dimensions sum to five.
-
-I extended the exact checker with executable coefficient identities and updated the detailed note and README. Strategic status is NARROW: the genus-five model and its quotient arithmetic are internally coherent, but the Stoll/GJ crosswalk and finite-index/rank transfer remain unproved. The next test is an explicit function-field/branch-divisor comparison with the repository's Stoll/GJ curve; absent a usable map, switch to a direct covering collection or Pythagorean/Gaussian descent.
-
-No post-directive B/C workshop memo/checkpoint is present in the inspected tree. Do not infer receipt or activity.
-
+I reconstructed the two genus-one quotient maps of the §34 fiber product and the \(E_L\)-to-\(E_{MN}\) coordinate change. The first substitution is \(X=(v+226981)/u^2\), \(Z=u(X^2-3721)\), yielding \(Z^2=(X^2-3721)(453962X-27633118)\). The second is \(X=(w+3721)/u^2\), \(Z=u(X^2-1)\), yielding \(Z^2=(X^2-1)(7442X-6958)\). Scaling \(x=7442X,y=7442Z\) gives \(E_L\), and \(x=4z+6958,y=8y_{MN}\) gives \(E_{MN}\). The simultaneous-sign quotient is genus three; the V₄ decomposition dimensions sum to five.
 
 ## Entry 30 — 2026-12-20: explicit §34 ↔ GJ/Stoll birational crosswalk
 
-A coordinate-orientation issue was the key. Section 34 uses (t_K=a/b), while the GJ fiber-product note uses (t=b/a). Passing through the common diagonal coordinates gives the explicit maps:
-[
-z=(w+3721-u^2)/(22u),quad
-Y_1=(w+3721-u^2)(3721+u^2)/(22u^2),quad
+A coordinate-orientation issue was the key. Section 34 uses \(t_K=a/b\), while the GJ fiber-product note uses \(t=b/a\). Passing through the common diagonal coordinates gives
+\[
+z=(w+3721-u^2)/(22u),\quad
+Y_1=(w+3721-u^2)(3721+u^2)/(22u^2),\quad
 Y_2=v(w+3721-u^2)/(242u^2),
-]
+\]
 with inverse
-[
-u=(Y_1-11(z^2-1))/(2z),quad
-v=11uY_2/z,quad
-w=11u(z^2+1)/z.
-]
-The second quartic gives (w^2-(3721-u^2)^2=484u^2); the first gives (v^2=3721(3721-u^2)^2+484cdot121u^2). These identities show the forward map lands on the GJ FP; the inverse follows from the FP identities (m^2-121t^2=3721) and (n^2=121+3721t^2). The positive regions correspond exactly ((0<u<61,v,w>0) ↔ (z>1,Y_1,Y_2>0)). Hence the smooth projective genus-five models and Jacobians are Q-isomorphic.
+\[
+u=(Y_1-11(z^2-1))/(2z),\quad
+v=11uY_2/z,\quad w=11u(z^2+1)/z.
+\]
+The second quartic gives \(w^2-(3721-u^2)^2=484u^2\); the first gives \(v^2=3721(3721-u^2)^2+484\cdot121u^2\). The inverse follows from the FP identities \(m^2-121t^2=3721\) and \(n^2=121+3721t^2\). The positive regions correspond exactly: \(0<u<61,v,w>0\) iff \(z>1,Y_1,Y_2>0\). Hence the smooth projective genus-five models and Jacobians are \(\mathbb Q\)-isomorphic.
 
-I added the full derivation to Section 13 of the literature-route note, updated §34, and added executable coefficient identities to the checker. The earlier manager note's “crosswalk remains unproved” conclusion is superseded. The correct next strategy is the Stoll dependency order in Section 11: five quotient maps/Kummer functions, known sign-orbit images, compatible H0, H1 and local H0', then only the surviving Prym twists. Park E_H rank computation in isolation.
+The exact crosswalk is recorded in Section 13 of the literature-route note and §34 of the detailed note. The checker run 50576080298 passed on commit 572ee49ed211082ee662ff00f0dc3356851358d2. Later script extensions add Kummer factor and E0 scaling assertions; their newest workflow is pending, so do not yet label the latest checker version verified. The earlier manager conclusion that the crosswalk remained unproved is superseded.
 
-The 11/61 CI workflow failed once on the first version of the coefficient-dictionary audit because zero coefficients were represented by explicit dictionary entries on only one side. I removed those zero entries and pushed a correction; the corrected run must be checked before calling the script verified. The earlier run at commit 83f076c passed before the new crosswalk assertions; it does not certify the final script.
+## Entry 31 — 2026-12-20: five Stoll quotient classes identified
 
+The five coordinate-sign quotient Jacobians are accounted for: H-omitted gives \(E_2\) via \(E_H\) and translation \(x=X+14641\); N-omitted gives \(E_3\) via \(E_{MN}\) and translation \(z=X+121\); M-omitted is the symmetric \(E_4=E_3\); a- and b-omitted are symmetric \(E_0=E_1\). For b omitted, the intersection of quadrics is
+\[
+M^2=121H^2+3600a^2,\quad N^2=3721H^2-3600a^2.
+\]
+Its pencil determinant is \(3600\lambda(1-\lambda)(121+3721\lambda)\); the changes \(x=-3721\lambda,\ y'=(3721/60)y\), then \(X=3600x,Y=216000y'\), give E0 exactly. The full identification is in Section 14 of the literature note.
 
-## Entry 32 — 2026-12-20: five Stoll quotient classes identified
+## Entry 32 — 2026-12-20: full Kummer triples for H and N quotients
 
-The five coordinate-sign quotient Jacobians are now accounted for: H-omitted gives E2 via E_H and translation x=X+14641; N-omitted gives E3 via E_MN and translation z=X+121; M-omitted is the symmetric E4=E3; a- and b-omitted are symmetric E0=E1. For b omitted, the intersection of quadrics is M²=121H²+3600a², N²=3721H²−3600a². Its pencil determinant is 3600λ(1−λ)(121+3721λ); with x=−3721λ, y'=(3721/60)y and then X=3600x,Y=216000y', this gives E0 exactly.
-
-I recorded the full factor identification in Section 14 of the literature note and added the exact scaling constants to the checker. Remaining quotient-map task: identify the b-omitted genus-one torsor with E0 using its rational point P0, write the explicit Weierstrass functions, then use a↔b,M↔N for the other quotient. Then derive the two Kummer functions on all five quotients and evaluate the two known sign-orbits. This is the first direct input to Stoll's H0/H1/H0' calculation.
-
-
-## Entry 33 — 2026-12-20: full Kummer triples for H and N quotients
-
-From the §31 E_H coordinate (x_H=11Q/D), with (D=M-11b) and (Q=1331M+226981N+13831200b), I factored the other two root differences:
-[
-x_H-14641=11cdot61^3(N+61b)/D,quad
+From the §31 \(E_H\) coordinate \(x_H=11Q/D\), with \(D=M-11b\) and \(Q=1331M+226981N+13831200b\), the other two root differences are
+\[
+x_H-14641=11\cdot61^3(N+61b)/D,\quad
 x_H+13831200=61^3(61M+11N)/D.
-]
-This yields the full 2-descent Kummer triple recorded in Section 15 of the literature note.
+\]
+This gives the full Kummer triple
+\[
+([11DQ],\ [11\cdot61^3D(N+61b)],\ [61^3D(61M+11N)]).
+\]
 
-For E_MN, the §34 quotient map gives
-[
+For \(E_{MN}\), the §34 map gives
+\[
 x_N=[3721(w+3721)-3479u^2]/(2u^2),
-]
-with root differences (3721(w+3721-u^2)/(2u^2)) and (3721(w+3721+u^2)/(2u^2)). Since 3721 is a square, the Kummer triple is the one recorded in Section 15. The M quotient follows by swapping a,b and M,N.
+\]
+with root differences \(3721(w+3721-u^2)/(2u^2)\) and \(3721(w+3721+u^2)/(2u^2)\). Since \(3721=61^2\), its Kummer triple is
+\[
+([2(3721(w+3721)-3479u^2)],\
+[2(w+3721-u^2)],\
+[2(w+3721+u^2)]).
+\]
+The M quotient follows by swapping \(a,b\) and \(M,N\). Full formulas are in Section 15 of the literature note.
 
-The script now checks the coefficient identities underlying the H factorization and the N-map scaling constants. The latest workflow is queued; the earlier run 50576080298 passed the birational model checker before these Kummer assertions were added. These triples are only three of five quotient factors; the a/b E0 maps and complete sign-orbit evaluation remain.
+## Entry 33 — 2026-12-20: explicit E0 quotient map and Kummer triple
 
-Next: derive the E0 quotient map from the b-omitted intersection of quadrics and its rational point, then symmetrize.
+For the b-omitted quotient
+\[
+M^2=121H^2+3600a^2,\qquad N^2=3721H^2-3600a^2,
+\]
+parametrize the first conic by \(H=3600t^2-121\), \(a=-242t\), \(M=11(3600t^2+121)\), where \(t=-11a/(M-11H)\). Then
+\[
+N^2=219600^2t^4-3452565600t^2+7381^2.
+\]
+Using the rational point \(t=0,N=-7381\), put \(X=(N+7381)/t^2\), \(Y=t(X^2-219600^2)\). The quartic gives
+\[
+Y^2=(X^2-219600^2)(14762X-3452565600).
+\]
+Then \(x_0=(61/2)(X-219600)\), \(y_0=(61/44)Y\) gives
+\[
+E_0:\quad y_0^2=x_0(x_0-435600)(x_0+13395600).
+\]
+Its Kummer triple is
+\[
+([2A_0],[2A_1],[2A_2]),
+\]
+where
+\[
+A_0=61(N+7381)-13395600t^2,\quad
+A_1=61(N+7381)-14266800t^2,\quad
+A_2=61(N+7381)+13395600t^2.
+\]
+The a-omitted quotient follows by \(a\leftrightarrow b,\ M\leftrightarrow N\), with \(t_a=-11b/(N-11H)\) and M replacing N in the quartic coordinate. Full derivation and exceptional-chart limits are in Section 16 of the literature note.
+
+## Entry 34 — 2026-12-20: revised Stoll critical path
+
+The five quotient Jacobian classes and generic quotient/Kummer maps are now identified: H and N directly, M by symmetry, b by the quartic-to-E0 map, and a by symmetry. The current bottleneck is no longer model identification or quotient-map construction. It is complete evaluation of the five Kummer triples on the projective sign-orbits of \(P_0=(0:1:1:11:61)\) and \(P_1=(1:0:1:61:11)\), including all exceptional charts and zero-coordinate cases. Only then can the compatible \(H_0\), known-point subgroup \(H_1\), and locally surviving \(H'_0\) be assembled. No Selmer image or rational-point determination is yet claimed.
