@@ -3667,3 +3667,82 @@ g_a,g_b\in\{1,5,11,55\},
 their 5-parts are identical, and at most one has an 11-factor.
 
 **Unit 2 verdict:** all stated exponents and both directions of all four equivalences are proved. The argument does not assume either leg is 11-divisible; it gives the equivalences unconditionally from the original square equations and \(\gcd(a,b)=1\). The next work unit is the exact square extraction and parity consequences after dividing these gcds out.
+
+
+### Unit 3: exact square extraction, coprimality, and parity
+
+By Units 1–2, both \(g_a\) and \(g_b\) are odd. Define
+\[
+A_-:=X_-/g_a,\qquad A_+:=X_+/g_a.
+\]
+These are positive integers with \(\gcd(A_-,A_+)=1\), by the definition of \(g_a\). Their product is
+\[
+A_-A_+=\frac{900a^2}{g_a^2}
+=\left(\frac{30a}{g_a}\right)^2.
+\]
+The left side is an integer, so the rational number \(30a/g_a\) has integer square and is itself an integer: if \(r=c/d\) is in lowest terms and \(r^2\in\mathbb Z\), then \(d^2\mid c^2\), whence \(d=1\). Thus \(A_-A_+\) is an integer square. Since its two factors are coprime positive integers, unique factorization forces each to be a square. Write
+\[
+X_-=g_ax^2,\qquad X_+=g_ay^2,\qquad x,y\in\mathbb Z_{>0}.
+\]
+Taking positive square roots in the product identity and subtracting the factors gives
+\[
+g_a xy=30a,\qquad g_a(y^2-x^2)=11H.
+\]
+The same proof applied to \(Y_\pm\) gives coprime positive integers \(u,v\) satisfying
+\[
+Y_-=g_bu^2,\qquad Y_+=g_bv^2,
+\]
+\[
+g_buv=30b,\qquad g_b(v^2-u^2)=11H.
+\]
+No assumption on which of \(a,b\) is divisible by 11 has been used.
+
+**Opposite parity.** Summing the \(X\)-factor equations gives
+\[
+M=X_-+X_+=g_a(x^2+y^2).
+\]
+The integer \(M\) is odd, and \(g_a\) is odd, so \(x^2+y^2\) is odd. Therefore \(x,y\) have opposite parity. Likewise
+\[
+N=g_b(u^2+v^2)
+\]
+is odd with \(g_b\) odd, so \(u,v\) have opposite parity.
+
+The original Pythagorean normalization gives the sharper exact 2-adic statements. Since \(a\) is odd,
+\[
+v_2(g_ax y)=v_2(30a)=1,
+\]
+and \(g_a\) is odd, so \(v_2(xy)=1\). In view of opposite parity, the unique even member of \(x,y\) has 2-adic valuation exactly one (it is \(2\bmod4\)). Since \(4\mid b\),
+\[
+v_2(g_buv)=v_2(30b)=1+v_2(b)\ge3,
+\]
+so \(v_2(uv)\ge3\). Again using opposite parity, the unique even member of \(u,v\) is divisible by \(8\).
+
+**Unit 3 verdict:** the square extraction and parity claims follow rigorously; the rational-square-to-integer step and the positivity needed to choose \(x,y,u,v>0\) are explicit. The exact output is
+\[
+\begin{gathered}
+g_a=5^\epsilon11^{\delta_a},\quad
+g_b=5^\epsilon11^{\delta_b},\quad
+\delta_a+\delta_b\le1,\\
+g_a xy=30a,\quad g_buv=30b,\quad
+g_a(y^2-x^2)=g_b(v^2-u^2)=11H,\\
+\gcd(x,y)=\gcd(u,v)=1,\quad
+x\not\equiv y\pmod2,\quad u\not\equiv v\pmod2,\\
+v_2(xy)=1,\quad v_2(uv)\ge3.
+\end{gathered}
+\]
+
+### T-017 dependency and evidence table
+
+| Claim | Inputs used | Audit result |
+|---|---|---|
+| \(X_\pm,Y_\pm\) are positive integers | \(M^2=(11H)^2+3600a^2\), \(N^2=(11H)^2+3600b^2\); \(H,a,b,M,N>0\); all three Pythagorean coordinates have the parity normalization | Proved |
+| \(\gcd(a,H)=\gcd(b,H)=1\), \(3\nmid H\), \(4\mid b\) | \(a^2+b^2=H^2\), \(\gcd(a,b)=1\), \(a\) odd, \(b\) even | Proved |
+| Prime support of \(g_a,g_b\) is contained in \(\{5,11\}\) | The corresponding square equation; factor sum/difference; previous Pythagorean gcd facts | Proved prime-by-prime |
+| \(v_5(g_a),v_{11}(g_a),v_5(g_b),v_{11}(g_b)\le1\) | The corresponding square equation; \(25\mid g\) or \(121\mid g\) would make both square inputs divisible by 25 or 121; \(\gcd(a,b)=1\) | Proved |
+| \(5\mid g_a\iff5\mid H\iff5\mid g_b\) | Factor difference in one direction; corresponding square equation modulo 25 in the other | Proved |
+| \(11\mid g_a\iff11\mid a\), \(11\mid g_b\iff11\mid b\) | Factor sum gives divisibility of \(M\) or \(N\); difference-of-squares equation modulo 121; converse from the square equation modulo 121 | Proved |
+| At most one gcd has an 11-factor | The two 11-equivalences and \(\gcd(a,b)=1\) | Proved |
+| Coprime factors after removing gcd are squares | Exact product \(900a^2\) or \(900b^2\); positive gcd quotients are coprime; rational-square/integer lemma | Proved |
+| Opposite parity and sharper 2-adic orientation | Oddness of \(M,N,g_a,g_b\); \(a\) odd; \(4\mid b\); extracted product identities | Proved |
+
+**Overall T-017 audit result (at the stated canonical hypotheses): PASS.** I found no false implication in the factor-gcd classification, exponent bounds, equivalences, square extraction, or opposite-parity conclusions. The dependency chain is now self-contained in this journal section. It proves the canonical lemma used by the downstream branches; it does not itself solve the fixed-ratio Diophantine system.
