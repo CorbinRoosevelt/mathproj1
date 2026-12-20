@@ -841,7 +841,7 @@ M^2+N^2=3842H^2=2\cdot1921H^2,\qquad
 M^2-N^2=3600D.
 \]
 
-For a primitive Pythagorean triple, gcd(H,D)=1, 3 does not divide H, and M,N are odd.
+For a primitive Pythagorean triple, gcd(H,D)=1, 3 does not divide H, and M,N are odd. Indeed, if an odd prime divided both H and D, then it would divide 2a² and 2b², hence a and b, contradicting gcd(a,b)=1; H is odd. If 3 divided H, then a²+b² ≡ 0 mod 3, and since -1 is a nonsquare mod 3 this would again force 3|a,b. Finally, M,N are odd because a,b have opposite parity and all four coefficients are odd.
 
 Let d=gcd(M,N). If an odd prime q divides d, then q² divides both displayed identities.
 
