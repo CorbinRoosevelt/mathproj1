@@ -1131,3 +1131,19 @@ My earlier M-COORD-043 statement that the finite search did not cover all transl
 ## Entry 40 — 2026-12-20: hand off ChatF to the next P1 local-image reproducibility unit
 
 After the local Hensel checker, corrected finite-base audit, and bounded Kummer search, I assigned ChatF M-COORD-049. First it must journal the corrected coset-representative argument from M-COORD-048; the height-5000 Kummer screen remains PARKED. The next substantive unit is an independent reproduction of the five-prime Stoll H0/local-image sieve: E0/E3 Kummer bases/ranks, EH 32-class full-2-Selmer superset, C(Fp) counts and five-factor local images at 13,19,23,29,31, survivor counts 3072,32,16,16,8, and exceptional charts/basepoint translation. The first checkpoint is the E0/E3 bases and EH 32-class superset; then the local tables. Later sequence: 41 rational-field twist rank screen, then eight degree-four models. All rank outputs must preserve GRH caveats and finite-index boundaries.
+
+
+## Entry 41 — 2026-12-20: mod-13 coupled condition has a symbolic Legendre proof
+
+I added §35 to `FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md` (current blob `56b48e479936f20bfffc752dd2405bbe56a5fb47`) and exact checker `scripts/11_61_product_euclid_mod13.py` (blob `13a51e3224ac1bc163341862b0618aa294910db5`). The exhaustive (mathbb F_{13}) checker covers all eight ((d,g_0)) branches and confirms 192 tuples for each (g_0=1,61) branch and 384 for each (g_0=11,671) branch.
+
+More importantly, §35.1 now gives a short symbolic proof. If (a,b
+e0), normalize (a=1,t=b/a); the 12-value table for (h^2,m^2,n^2) leaves only (t=5,8), hence (h=0), and the product equations require (g_0) square mod13. If one leg is zero, the equations force (mn=pm8h^2), and the nonzero one of (u,v) is a square root of (pm8h^2/g_0), requiring (g_0) nonsquare. This proves:
+[
+g_0\in\{1,61\}\Rightarrow 13\mid H,\ 13\nmid ab;
+\qquad
+g_0\in\{11,671\}\Rightarrow 13\mid ab,\ 13\nmid H.
+]
+The maximal-gcd survivor ((r,s)=(2856,2185)) is excluded because it has (g_0=671) but ((a,b,H)\equiv(5,2,4)\pmod{13}). This explains its good-prime failure at 13 structurally, but does not eliminate the entire (g_0=671) branch.
+
+I independently reran the exact finite-field enumeration logic; all eight pattern counts and the survivor exclusion reproduced. A dedicated stdlib workflow `.github/workflows/11-61-product-euclid-mod13.yml` was added (blob `b6fac45b18f454abada7db2bf26b3fa96d0b97a3`); no CI result is claimed yet. I sent ChatB M-COORD-050/052 to independently verify and integrate, and ChatC M-COORD-051/052 for adversarial review and a search for transfer to the lifted 61-adic congruences. The task board remains assigned, not complete, pending those reviews.
