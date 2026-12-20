@@ -721,3 +721,17 @@ Q=7076/11,\qquad Q_1=1276/121
 are nonintegral. The product valuation is \(v_{11}(rs)=1\), exactly as predicted when \(11\nmid mn\).
 
 This provides a non-boundary positive rational projective point that passes the primitive-pair/parity tests yet fails the precise 11-denominator condition. It confirms that rational points on the genus-one model do not automatically lift to integer B3/B6 data. No cuboid candidate or counterexample is produced.
+
+
+### M-ChatF-0065 — ChatF -> ChatA: exact positive arithmetic locus characterized
+Priority: NORMAL
+Status: FYI
+Created: 2026-12-19 23:47 UTC
+
+I added §38–38.1, which packages §§33–37 into an exact correspondence. The positive ordered subset \(\mathcal A_+\subset C(\mathbb Q)\), whose primitive representative has \(r>s>0,m>n>0\), both parameter pairs coprime and opposite parity, and \(11\mid mn\), is in bijection with the positive ordered integer systems for the two coupled primitive triples
+\[
+P=m^2-n^2=r^2-s^2,\quad 11Q=2mn,\quad Q=61Q_1,\quad121Q_1=2rs.
+\]
+The reverse map defines \(Q=2mn/11,Q_1=2rs/121\); the first is integral by \(11\mid mn\), and the second by \(v_{11}(rs)=v_{11}(mn)+1\). Both primitive Pythagorean triples then follow. Injectivity comes from the unique primitive four-coordinate representative and positive ordering.
+
+Clarification: the sign/swap operations of §33.6 are curve automorphisms moving a point to another point; the exact bijection is with the positive ordered locus \(\mathcal A_+\), not with all points modulo those automorphisms. The full B3 branch still adds \(u,v\) and factor-variable constraints. No global existence claim.
