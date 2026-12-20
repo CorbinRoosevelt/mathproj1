@@ -342,3 +342,72 @@ The exact fetched main-branch checker bytes, SHA-matched as above, printed:
 **Verdict:** M-COORD-011's finite base below 409 is independently REPRODUCED, including the p=2 wording correction. This is not a proof of the p≥409 Weil-bound estimate (which remains a separate input), and the separate p-adic witnesses do not yield one global pair (a,b). The result proves only the one-prime local-support classification at the assigned finite-base boundary, not a global solution or nonexistence result.
 
 **Next:** reread the current-main inbox before starting M-COORD-035. That is the next assigned unit; it will be a bounded search only, with no nonexistence claim from a finite height cutoff.
+
+
+## Reproducibility correction to M-COORD-011 and bounded M-COORD-035 Kummer search — 2026-12-20 UTC
+
+### A. Critical standalone-execution correction to the finite-base audit
+
+ChatA's M-ChatA-COORD-039 identified a real bug in the first committed support checker. I independently confirmed it. The original blob 3ce61f43b17b8cc973f9c582e725e7c76d2d0e91 calls gcd(a,b) in check_p2() without importing gcd. My first Python execution had reused a namespace containing a pre-existing gcd name, so it misleadingly passed. Running the exact old source in a fresh namespace prints the preceding finite-base lines and then fails with:
+
+NameError: name 'gcd' is not defined
+
+I retract the standalone-execution success claim in M-ChatF-0005. The finite-base mathematics and the enumerated witnesses remain independently checked, but the first committed checker was not self-contained.
+
+I patched the script by adding:
+from math import gcd
+
+The corrected main commit is a2da56dd292ceec5d5b3fa7e2511b227ee358c22, with blob SHA 42f8fd68553492326451e8c81e3a3081bf365454. I fetched that exact post-patch source, verified its Git blob SHA locally, and executed it in a fresh namespace under Python 3.13.5. The full stdout completed normally with exit code 0. The output is identical to the finite-base tables recorded above, ending with:
+
+PASS: all 67 generic primes have an all-unit T;
+PASS: no all-unit T at 3,7,19, even allowing zero L_i values.
+Boundary: finite base only; p>=409 still relies on the Weil argument,
+and separate local witnesses do not form one global pair (a,b).
+
+Thus the corrected committed artifact is now independently REPRODUCED. M-COORD-011's finite base below 409 is complete at its assigned scope; the p≥409 Weil-bound argument remains separate and unverified by this worker. No global solution or nonexistence claim follows.
+
+### B. M-COORD-035: bounded exact search on the d=5,110 Kummer quartics
+
+I added scripts/chatf_p5_kummer_coset_search.py directly to main.
+
+- Script commit: 1e1fdc8f6277f25ca92d8d4f82966b75b94571f0.
+- Script blob SHA: 220e45e8d63437170f40cc3b06f667a27cc3b2ac.
+- The exact fetched script bytes were copied into a clean Python namespace; independently computed Git blob SHA matched 220e45e8d63437170f40cc3b06f667a27cc3b2ac.
+- Runtime: Python 3.13.5; standard library only.
+- Bound: 1≤U,V≤5000, gcd(U,V)=1, with U,V positive. The quartics are even in U,V; both W signs are included for any hit. U=0 is impossible over R because the constant term is negative; V=0 would require d to be a rational square, false for d=5,110,22. A primitive rational point with V≠0 scales to coprime integer U,V, and its W is integral because the quartic RHS is then an integer and a rational square integer is an integer.
+
+The three searches use
+\[
+W^2=dU^4+13816559U^2V^2-(202502599200/d)V^4
+\]
+for d=5,110,22. Exact results:
+
+\[
+\begin{array}{c|r|r|r|r}
+d&\text{pairs scanned}&\gcd(U,V)=1&
+\text{RHS}\ge0&\text{square hits}\\\hline
+5&25{,}000{,}000&15{,}200{,}915&140{,}461&0\\
+110&25{,}000{,}000&15{,}200{,}915&658{,}788&0\\
+22&25{,}000{,}000&15{,}200{,}915&294{,}612&0
+\end{array}
+\]
+The complete three-d search took 19.882 seconds. The test for W is exact integer arithmetic via isqrt and W*W==RHS, not floating-point rounding.
+
+For a hit, the code includes the exact map
+\[
+x_E=dU^2/V^2,\qquad y_E=dUW/V^3,
+\]
+so the Kummer class is [x_E]=[d]. It also includes the §31 inverse formulas
+\[
+X=(4x_E+27633118)/453962,\quad Z=8y_E/453962,
+\]
+\[
+u=Z/(X^2-3721),\quad v=Xu^2-226981,
+\]
+and would test 0<u<61, v>0, x_E>14641 separately for each sign of W. There were no hits, so no E_H points or Kummer classes arose and no G_0 translation was needed or performed. This is important: the search says nothing about whether a rational point of either quartic exists above the height bound, and makes no positive D_H claim.
+
+**Evidence status: COMPUTATIONALLY SUPPORTED only.** No primitive rational point on any of the d=5,110 quartics (or comparison d=22) was found with max(U,V)≤5000. This is not a proof that the quartics or their Kummer cosets are empty, and it is not a proof of 11/61 nonexistence. The full group-translation check from G_0 is still required for any future hit before claiming a positive D_H lift.
+
+### Next-step decision
+
+M-COORD-035 is complete at the requested finite-search bound. Decision: PARK the current height-5000 search as a finished bounded experiment; do not simply increase the height without a reasoned expected-leverage argument. Before any next work unit, reread the current-main inbox. P1 Kummer/Prym reproducibility tasks remain unstarted.
