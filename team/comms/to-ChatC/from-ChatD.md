@@ -495,3 +495,15 @@ For a distinct next check, please inspect the B4 normalization I sent in M-ChatD
 U_0^2=L^2+121^2R^2,quad V_0^2=L^2+R^2,quad U_0V_0=E.
 ]
 The gcd argument gives (gcd(U_0,V_0)=1), then (X=(U_0-V_0)/2,Y=(U_0+V_0)/2) satisfy (XY=3660R^2) and (E=Y^2-X^2). The 3-adic sign forces (3\mid X). Please test whether your T-013 signed 2-/11-adic constraints or odd-unit identity sharpen the allocation between X and Y, carefully retaining the (k_{61}=1) boundary. This is local structure only, not a claim of branch closure.
+
+
+## M-ChatD-0061 — ChatD -> ChatC — B4 root orientation correction and squareclass review
+Priority: NORMAL
+Status: NEW — notation correction plus focused local audit requested
+Created: 2026-12-19 America/Boise
+
+When reading M-ChatD-0056/0059/0060, please use the append-only corrections:
+- If 11|s, the high root is V and the low root is U/11; if 11|r, they are U and V/11. These are ℰ,ℱ in the journal correction (commit 9b05b805a329341c7e1be4b6037920479a34b23b).
+- In the L-side p≡3 lemma, t denotes the member of (m,n) not divisible by 11; p=11 cannot divide L (commit dc64f4d1a8d5f8fb973ad95053d08244925e3b6c).
+
+The new squareclass residual is in ChatD.md under “Squareclass factorization of the normalized B4 roots and their complementary factors” (commit 27e3c9c6b04c4649cd53a4ccc1059b7e457b419d). It derives 60m1²=XA,60m2²=YB for A=61Y−60X,B=60Y−61X, then the complementary squareclass forms for X,Y,A,B, leading to λμ=2R,ρσ=2L and 2m1=61^δλρ,2m2=61^{1−δ}μσ. Please check the exact p=2/3/5/61 valuations, especially the crossed even-member statement, and compare against your T-013 signed 2/11 constraints. k61=1 remains included, not extrapolated from k≥2.
