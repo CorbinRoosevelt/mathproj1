@@ -1064,7 +1064,7 @@ Since (E_{ab}) has rank 2, this quotient has rank 2.
 
 Both quadratic factors of (P) are reciprocal:
 \[
-t^2 f_i(k/t)=k f_i(t),\qquad i=1,2.
+t^2 q_i(k/t)=k q_i(t),\qquad i=1,2.
 \]
 Consequently (G_2) has two further involutions
 \[
