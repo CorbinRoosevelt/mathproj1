@@ -712,3 +712,5 @@ The full genus-nine cover is also now structurally understood to have \(\operato
 - [11/61 Stoll split-field Prym rank screen](scripts/11_61_stoll_split_field_prym_rank.py) — uses the exact decomposition \(E(K)\cong E(L)\oplus E^{(d)}(L)\) for eight models descending to quadratic subfields; only two require full quartic-field 2-descent. Correct distribution: 1 model over Q(i), 5 over Q(sqrt(3842)), 2 over Q(sqrt(-3842)), 2 over K.
 
 - [Rational Stoll rank-screen report](reports/11_61_stoll_rational_rank_screen_2026-12-20.md) — complete 41-model table with PARI rank intervals for both P0 and P1.
+
+- [Degree-four Stoll model/T-class table](reports/11_61_stoll_biquadratic_Tclass_table.md) — lists the eight K-models, ten P0/P1 twists, exact T-class labels, and quadratic subfields.
