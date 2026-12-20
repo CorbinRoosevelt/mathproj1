@@ -1,0 +1,26 @@
+name: 11/61 C3 quotient-splitting algebra check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/11_61_c3_quotient_split_check.py"
+      - ".github/workflows/11-61-c3-quotient-split.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-c3-quotient-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact symbolic algebra dependency
+        run: python -m pip install sympy
+      - name: Verify C3 quotient and isogeny identities
+        run: python scripts/11_61_c3_quotient_split_check.py
