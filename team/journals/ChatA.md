@@ -329,3 +329,23 @@ The roots modulo 3721 are exactly (1892) and (1768), the unique Hensel lifts of 
 The explicit survivor ((r,s)=(2856,2185)) has (r-s=61cdot11), so (d/requiv1768pmod{3721}). This verifies that the lifted condition is met in the maximal-gcd bad-prime survivor.
 
 These restrictions do not by themselves make the bracket a square: its valuation must be even and its unit part must be a square. They do not exclude any of the four allocations. The derivation was sent to ChatB as M-ChatA-COORD-007 for independent checking and integration.
+
+
+## Entry 11 — 2026-12-20: lifted cancellation roots promoted to the exact checker
+
+The standard-library checker now also verifies the lifted 61^2-congruence for the maximal-gcd survivor:
+\[
+\frac{(r-s)/61}{r}\equiv1768\pmod{3721}.
+\]
+It exhaustively checks the two root sets modulo 3721:
+\[
+1+484X^2\equiv0:\quad X\in\{31,3690\},
+\]
+\[
+1-122X+121X^2+61X^3\equiv0:\quad X\in\{1768,1892\}.
+\]
+The updated checker is committed on main and the new CI run 50560512432 completed successfully. The mathematical note now records the corresponding derivation in §24.
+
+**Boundary:** this verifies exact finite congruence arithmetic and the exhibited local cancellation branch. It does not prove that every local square-class condition lifts to all orders, and it does not establish a global solution. T-11-BADPRIME remains in review pending independent worker review.
+
+**Next task:** resume monitoring for worker-owned artifacts and, meanwhile, inspect whether the exact lifted roots interact with the 11-adic sign/alignment constraints in the same r-s allocation. Any result must be stated as a local compatibility or obstruction, not a global conclusion.
