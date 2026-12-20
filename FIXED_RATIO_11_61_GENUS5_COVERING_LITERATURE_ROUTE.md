@@ -593,3 +593,59 @@ Thus the five coordinate-sign quotients account for the three Jacobian isomorphi
 up to coordinate ordering. This identifies the quotient factors; it does **not** yet provide all five explicit quotient-to-Weierstrass maps or their full two-function Kummer maps. In particular, the a/b-omitted genus-one maps and the compatible five-factor Selmer image H0 remain to be constructed.
 
 **Immediate reduced task:** construct the a- and b-omitted genus-one maps to E0, then write both Kummer functions for all five quotients in a common coordinate convention and evaluate them on the two known rational sign-orbits. The H and N quotient models and the M quotient by symmetry are already available; do not redo their model identifications.
+
+
+## 15. Full 2-descent Kummer functions for the H and N quotient factors
+
+The two explicit genus-one quotients now have their full three-coordinate 2-descent Kummer functions (with one squareclass relation among the three coordinates).
+
+### H-omitted quotient E_H ≅ E2
+
+On the positive chart of §31 put
+[
+D=M-11b,qquad Q=1331M+226981N+13831200b.
+]
+The elliptic coordinate is (x_H=11Q/D), and the three roots of E_H are (0,14641,-13831200). Direct numerator expansion gives
+[
+x_H-14641=rac{11cdot61^3(N+61b)}{D},qquad
+x_H+13831200=rac{61^3(61M+11N)}{D}.
+]
+Therefore the full Kummer triple for the rational 2-torsion roots is
+[
+oxed{
+delta_H(P)=
+left(
+[11DQ],[11cdot61^3D(N+61b)],[61^3D(61M+11N)]
+ight)
+}
+]
+in ((mathbb Q^	imes/mathbb Q^{	imes2})^3). The product of the three classes is trivial because the point lies on E_H. The first coordinate is the 2-isogeny class already used in §31; the other two complete the full 2-descent data needed by Stoll's five-factor construction.
+
+### N-omitted quotient E_MN ≅ E3
+
+Use the §34 coordinates
+[
+u=(M-11b)/a,qquad w=H(3721-u^2)/b.
+]
+The map to E_MN is obtained from (X=(w+3721)/u^2), (x_N=(7442X-6958)/4), giving
+[
+x_N=rac{3721(w+3721)-3479u^2}{2u^2},
+]
+[
+x_N-121=rac{3721(w+3721-u^2)}{2u^2},qquad
+x_N+3600=rac{3721(w+3721+u^2)}{2u^2}.
+]
+Since (3721=61^2), the Kummer triple is
+[
+oxed{
+delta_N(P)=
+left(
+[2(3721(w+3721)-3479u^2)],[2(w+3721-u^2)],[2(w+3721+u^2)]
+ight).
+}
+]
+The M-omitted quotient has the same formula after the symmetry (aleftrightarrow b, Mleftrightarrow N).
+
+The exact coefficient expansions for (delta_H), and the constants in (delta_N), are included in scripts/11_61_dh_eh_kummer_map_check.py. The map and Kummer triples are stated on their dense positive charts; exceptional boundary points must be handled separately when evaluating complete projective sign-orbits.
+
+**Remaining:** construct the a- and b-omitted maps to E0 and their full Kummer triples. Then evaluate all five Kummer triples on the complete sign-orbits of P0 and P1, respecting points where a coordinate vanishes and the corresponding quotient map is on an exceptional chart. Only after those evaluations can the compatible global H0, known-point subgroup H1, and locally surviving H0' be assembled.
