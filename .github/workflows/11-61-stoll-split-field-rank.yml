@@ -35,8 +35,6 @@ jobs:
           python -m pip install sympy
       - name: Fetch pinned Simon PARI number-field 2-descent routines
         run: |
-          curl --fail --location \\
-            https://raw.githubusercontent.com/sagemath/sage/b0f12799fee46cce320d97e031967834d061d8a5/src/sage/ext_data/pari/simon/ell.gp \\
-            --output /tmp/ell.gp
+          curl --fail --location https://raw.githubusercontent.com/sagemath/sage/b0f12799fee46cce320d97e031967834d061d8a5/src/sage/ext_data/pari/simon/ell.gp --output /tmp/ell.gp
       - name: Rank one Stoll Prym model
         run: python scripts/11_61_stoll_split_field_prym_rank.py --model-index ${{ matrix.model_index }}
