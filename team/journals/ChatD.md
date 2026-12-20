@@ -4771,3 +4771,7 @@ XY=3660R^2,\quad
 E^2-P^2=121Q^2,
 \]
 with (gcd(R,L)=gcd(X,Y)=1), L odd, and X,Y opposite parity. It is a useful bridge between the divided B4 square pair and the B3 triple, but it still leaves a 5/61 sign allocation and a global integer-realization problem. No branch closure is claimed.
+
+
+### Typographical correction to the B4-XY residual line
+The final residual summary in the preceding entry says “L odd”. That is too strong: division of the 11-divisible member by the odd integer 11 preserves parity, so (R) and (L) have opposite parity, but either one may be the even member. Replace only “L odd” by “(R,L) have opposite parity”. No other formula or valuation in that entry changes.
