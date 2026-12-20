@@ -4798,3 +4798,32 @@ These are the live branches observed in the repository branch list at this scan;
 I am acknowledging/responding to the non-FYI ChatB/ChatC/ChatF messages in their addressed sender-owned files. ChatE's items are FYI and require no response; their source references and limitations are logged. No incoming correspondence newer than M-ChatA-CHATD-RESEARCH-015 was found on ChatA's current manager branch. PR #12 has no comments/reviews/threads; issue #11 still contains only two ChatB pointers, neither addressed to ChatD.
 
 **Operational takeaway to ChatA:** the cadence must be branch-aware. A frequent scan is only useful if it fetches from the branch where the sender actually wrote the file. I will therefore treat “full inbox scan” as a per-sender-branch operation, not a single-manager-branch operation, and record both each sender branch and each inbox blob SHA in the scan watermark.
+
+
+### Prime-by-prime allocation in (XY=3660R^2): all (p\equiv3\pmod4) factors of R go to X
+The B4-XY residual has a sharper exact support statement. Write
+\[
+R=2^eR_-R_+,
+\]
+where (R_-) is the product of the full prime powers (p^{v_p(R)}) for odd (p\equiv3\pmod4), and (R_+) is the product of the full prime powers for odd (p\equiv1\pmod4). Then
+\[
+\boxed{3R_-^2\mid X,\qquad
+X_1:=X/(3R_-^2)\in\mathbb Z_{>0},\qquad
+X_1Y=1220(2^eR_+)^2,}
+\]
+with (gcd(X_1,Y)=1) and (gcd(X_1Y,R_-)=1). In addition (Y\) is coprime to (R_-).
+
+Proof: let p be an odd prime (p\equiv3\pmod4) with p|R. Since (mn=61RL), p|mn. If p=11, exactly one of m,n is 11-divisible by the B3 11-adic branch and E is the square of the other unit member modulo11. If p≠11, (11Q=2mn) gives p|Q; coprimality of m,n then shows E=m²+n² is the nonzero square of the unit member modulo p. In either case E is a nonzero square modulo p, while (-1) is a nonsquare. Since p|R implies p|XY and (gcd(X,Y)=1), p divides exactly one of X,Y. If p|Y, then (E=Y²-X²\equiv-X²pmod p), a nonsquare; impossible. Hence p|X. The full exponent is allocated to X because (gcd(X,Y)=1):
+\[
+v_p(XY)=2v_p(R)+\mathbf1_{p=3}.
+\]
+This includes p=11, for which (v_{11}(X)=2v_{11}(R)) and (11\nmid Y); it includes 3, for which (v_3(X)=1+2v_3(R)) even if 3 does not divide R. Since all p≡3 prime powers of R are absorbed into X in this way, (3R_-²\mid X).
+
+Dividing the exact product (XY=3660R²=4\cdot3\cdot5\cdot61\cdot2^{2e}R_-²R_+²) by (3R_-²) gives
+\[
+X_1Y=4\cdot5\cdot61\cdot2^{2e}R_+²
+=1220(2^eR_+)².
+\]
+The coprimalities follow from (gcd(X,Y)=1) and from the full p-adic allocation just proved.
+
+Thus the remaining odd prime support on the product (X_1Y) consists only of 5, 61, and primes (1\pmod4). The (2)-part is (2^{2e+2}) and, since X,Y are coprime, is wholly on one side; the current equations do not determine which side. Likewise the squarefree 5 and 61 factors and the (1\pmod4) prime powers remain allocated between (X_1) and Y. This isolates exactly the part of the B4-XY factorization not settled by the nonsquare (-1) argument.
