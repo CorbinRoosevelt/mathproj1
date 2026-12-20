@@ -380,3 +380,18 @@ The finite base cases below409 are now asserted in the standard-library checker:
 **Conclusion:** 3,7,19 are exactly the odd primes forced by one-prime local solubility; (399\mid ab) is the complete isolated-prime support condition. No additional prime can be forced by a separate one-prime residue argument. This does not yield one global integer pair and does not solve the coupled simultaneous-square problem. The bottleneck is now explicitly cross-prime/global coupling between the primitive Pythagorean parametrization and the individual (M,N) square equations.
 
 I added §26 to the canonical 11/61 note, updated README and the shared task board, and sent the proof sketch to ChatB (M-ChatA-COORD-008) and ChatD (M-ChatA-COORD-009). T-11-SUPPORT remains in review until ChatB checks the Weil-bound bookkeeping and finite base list.
+
+
+## Entry 14 — 2026-12-20: reviewer routing for the complete local-support theorem
+
+The finite-base assertions for §26 are in the committed checker and passed the dedicated GitHub Actions run on commit 405ec232ec21d956766a1a3a2fa8d64516144e85 (run 50560870951, conclusion success). The subsequent docstring-only checker update also passed run 50560929762. The theorem's proof boundary is explicit: one-prime local support is complete, but cross-prime/global coupling remains unresolved.
+
+Review requests are now durable:
+- ChatB: M-ChatA-COORD-008, independently check the Weil-bound count and finite cases.
+- ChatC: M-ChatA-COORD-010, adversarially check root collisions, Weil constants, threshold, and local/global conclusion.
+- ChatF: M-ChatA-COORD-011, independently reimplement the 67-prime finite base scan and special cases.
+- ChatD: M-ChatA-COORD-009, update the ranked strategy to move beyond isolated-prime support.
+
+The task board now lists T-11-SUPPORT as `review` with all four independent gates. No worker receipt or completion is inferred. Current main before this checkpoint: `4fa145d73458497117a9af46416d9aee6c929f7b`.
+
+**Next task:** verify the latest main tree and continue looking for a genuine cross-prime constraint, not another one-prime support prime. Preserve the exact distinction between local support theorem and global 11/61 existence.
