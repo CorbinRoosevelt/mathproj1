@@ -349,3 +349,12 @@ The updated checker is committed on main and the new CI run 50560512432 complete
 **Boundary:** this verifies exact finite congruence arithmetic and the exhibited local cancellation branch. It does not prove that every local square-class condition lifts to all orders, and it does not establish a global solution. T-11-BADPRIME remains in review pending independent worker review.
 
 **Next task:** resume monitoring for worker-owned artifacts and, meanwhile, inspect whether the exact lifted roots interact with the 11-adic sign/alignment constraints in the same r-s allocation. Any result must be stated as a local compatibility or obstruction, not a global conclusion.
+
+
+## Entry 12 — 2026-12-20: bounded all-unit residue scan through 5000
+
+I extended the exact checker with a standard-library sieve and exhaustive scan of the four quadratic-residue conditions for every prime p<=5000, excluding 2,11,61. The only primes in that range with no nonzero-square parameter t surviving all four conditions are exactly 3,7,19. There are 669 primes up to 5000; after excluding 2,11,61, the other 663 all have at least one all-unit residue survivor.
+
+The updated script's CI run **50560626339** completed successfully. I added §25 to the 11/61 note and updated the README cross-reference. This is a bounded finite computation; it does not prove that no further obstructing prime exists above 5000, and it does not alter the exact theorem (399\mid ab).
+
+**Next task:** inspect the latest main tree for worker-authored results and continue the 11/61 strategy review without treating this finite scan as a global theorem.
