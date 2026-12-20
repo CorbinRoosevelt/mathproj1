@@ -926,3 +926,60 @@ Special checks independently reproduced:
 - (p=2): the separate pair ((1,4)) gives (17,5657,59657\equiv1\pmod8), but both legs cannot be units.
 
 ChatF's worker-owned full checker run and journal entry are still awaited. This explicit witness list is manager-side evidence to compare against that independent implementation, not a claim that ChatF's assigned review is complete.
+
+
+## Entry 27 — 2026-12-20: explicit splitting of the genus-three quotient (C_3)
+
+I derived a complete quotient decomposition of the genus-three curve (C_3:z^2=f_1(u)f_2(u)) appearing in the new genus-five V4 fiber product. The derivation and exact coordinate maps are recorded in manager message M-ChatA-COORD-038 to ChatD; worker-independent verification is requested.
+
+Let (s=3721), (k=s^2), (t=u^2), and
+[
+P(t)=(s t^2-27633118t+s^3)(t^2-6958t+s^2).
+]
+The quotient by ((u,z)\mapsto(-u,z)) is the quartic genus-one curve (E_3:z^2=P(t)). Its invariants are
+[
+I=64617182273825280000,quad
+J=43201252683917961633792000000.
+]
+The Jacobian model (y^2=x^3-27Ix-27J) factors with rational 2-torsion at (x=-41430787200). Translation gives the 2-isogenous curve
+[
+Y^2=X^3+248584723200X^2+1829125301538078720000X.
+]
+After completing the square in the x-coordinate, the short coefficients are ((-18768996234602127360000, 986297651184429372329164800000000)), exactly (7920^4) and (7920^6) times the short coefficients ((-4770241, 3996289200)) of (E_{ab}). Thus (J(E_3)sim_{mathbb Q}E_{ab}).
+
+The quotient by ((u,z)\mapsto(-u,-z)) is the genus-two curve (G_2:y^2=tP(t)). Since
+[
+t^2f_i(k/t)=k f_i(t),
+]
+it has two extra involutions ((t,y)\mapsto(k/t,pm s^3y/t^3)). Setting (X=t+k/t) and (Y_pm=(t\pm s)y/t^2) gives elliptic quotients
+[
+Y_+^2=(X+7442)(3721X-27633118)(X-6958),
+]
+[
+Y_-^2=(X-7442)(3721X-27633118)(X-6958).
+]
+The exact rational substitutions
+[
+x_{ab}=\frac{3721}{14400}(X+7442)-3721,quad
+y_{ab}=\frac{3721}{120^3}Y_+
+]
+and
+[
+z_{MN}=\frac{3721}{484}(X-7442)+121,quad
+y_{MN}=\frac{3721}{22^3}Y_-
+]
+identify these quotients with (E_{ab}) and (E_{MN}), respectively. Hence (J(G_2)sim_{mathbb Q}E_{ab}\times E_{MN}).
+
+Kani–Rosen for the two involutions of (C_3) whose product is the hyperelliptic involution gives
+[
+J(C_3)sim_{mathbb Q}E_{ab}^2\times E_{MN}.
+]
+Together with (J(C_K)sim E_H\times E_{MN}\times J(C_3)), this yields
+[
+J(C_K)sim_{mathbb Q}E_{ab}^2\times E_H\times E_{MN}^2,
+]
+matching the factor product in the existing Stoll/GJ genus-five Jacobian decomposition.
+
+**Scope:** this proves the Jacobian isogeny crosswalk (subject to the established Stoll/GJ decomposition), not birational equivalence of the genus-five curves. Jacobian rank transfers through Q-isogeny; explicit MW subgroup saturation, finite-index control, and rational-point/Chabauty transfer do not follow automatically. It does not transfer a rank bound for an individual Prym twist absent its own map.
+
+I sent the exact derivation as M-ChatA-COORD-038 for ChatD's independent verification. The next check is to fetch ChatD's current-main response/journal and compare their independent derivation, while preserving the distinction between Jacobian-rank transfer and curve-level Chabauty.
