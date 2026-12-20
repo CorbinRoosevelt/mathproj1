@@ -632,266 +632,316 @@ The exact reduction (R) in §2 and the local necessary condition (399\mid ab) in
 
 ## 23. A primitive Pythagorean triple surviving all bad-prime local tests
 
-The universal product-triple gcd (g=gcd(671,ab)) and the support condition (399mid ab) do not, even together, force a contradiction at the primes dividing the coefficients or the known support. The following explicit primitive Pythagorean triple survives the full local square test at
-[
-{2,3,5,7,11,19,61}.
-]
+The universal product-triple gcd g = gcd(671,ab) and the support condition 399 | ab do not, even together, force a contradiction at the primes dividing the coefficients or the known support. The following explicit primitive Pythagorean triple survives the full local square test at
+
+\[
+\{2,3,5,7,11,19,61\}.
+\]
 
 Take
-[
-r=2856,quad s=2185,quad
-a=2rs=12,480,720,quad
-b=r^2-s^2=3,382,511,quad
-H=r^2+s^2=12,930,961.
-]
-Then (gcd(r,s)=gcd(a,b)=1), (r,s) have opposite parity, and
-[
-a=2^4cdot3cdot5cdot7cdot17cdot19cdot23,qquad
-b=11cdot61cdot71^2.
-]
-Consequently (399mid ab) and (g=gcd(671,ab)=671), with (v_{11}(ab)=v_{61}(ab)=1).
+
+\[
+r=2856,\quad s=2185,\quad
+a=2rs=12\,480\,720,\quad
+b=r^2-s^2=3\,382\,511,\quad
+H=r^2+s^2=12\,930\,961.
+\]
+
+Then gcd(r,s) = gcd(a,b) = 1, r,s have opposite parity, and
+
+\[
+a=2^4\cdot3\cdot5\cdot7\cdot17\cdot19\cdot23,\qquad
+b=11\cdot61\cdot71^2.
+\]
+
+Consequently 399 | ab and g = gcd(671,ab) = 671, with v_11(ab) = v_61(ab) = 1.
 
 Write
-[
-M_2=3721a^2+121b^2,qquad N_2=121a^2+3721b^2.
-]
+
+\[
+M_2=3721a^2+121b^2,\qquad N_2=121a^2+3721b^2.
+\]
+
 The local square tests are:
-[
-egin{array}{c|ccc|l}
-p&H^2&M_2&N_2&\hline
-2&1mod8&1mod8&1mod8&\
-3&1&1&1&\
-5&1&1&1&\
-7&1&2&4&\
-11&1&3&0&v_{11}(N_2)=2,quad N_2/11^2equiv5\
-19&4&9&7&\
-61&4&0&57&v_{61}(M_2)=4,quad M_2/61^4equiv46
-end{array}
-]
-Every displayed nonzero residue is a square modulo its prime, and the two zero-residue cases have even valuation and square unit part. Thus (H^2,M_2,N_2) are all squares in each of these seven local fields. In the product triple, (v_{11}(MN)=1), (v_{61}(MN)=2), so the normalized hypotenuse (MN/g) is a 11-adic unit but is divisible by 61.
+
+| Prime | H² | M₂ | N₂ | Additional valuation check |
+|---:|---:|---:|---:|---|
+| 2 | 1 mod 8 | 1 mod 8 | 1 mod 8 | all are 2-adic unit squares |
+| 3 | 1 | 1 | 1 | nonzero square residues |
+| 5 | 1 | 1 | 1 | nonzero square residues |
+| 7 | 1 | 2 | 4 | nonzero square residues |
+| 11 | 1 | 3 | 0 | v₁₁(N₂)=2 and N₂/11² ≡ 5 mod 11 |
+| 19 | 4 | 9 | 7 | nonzero square residues |
+| 61 | 4 | 0 | 57 | v₆₁(M₂)=4 and M₂/61⁴ ≡ 46 mod 61 |
+
+Every displayed nonzero residue is a square modulo its prime, and the two zero-residue cases have even valuation and square unit part. Thus H², M₂, N₂ are all squares in each of these seven local fields. In the product triple, v₁₁(MN)=1 and v₆₁(MN)=2, so the normalized hypotenuse MN/g is a 11-adic unit but is divisible by 61.
 
 This is only a finite bad-prime local-survival example. It is **not** a solution of (R): the same candidate has
-[
-v_{13}(M_2)=1,qquad v_{881}(N_2)=1,
-]
-so it fails to be a square in (mathbb Q_{13}) and (mathbb Q_{881}), respectively. This explicitly shows why the bad-prime screens cannot replace the full local/global analysis.
 
-The exact standard-library checker is [`scripts/11_61_product_triple_bad_prime_survivor.py`](scripts/11_61_product_triple_bad_prime_survivor.py). It verifies the Pythagorean identity, gcd and support data, all seven local square conditions, the 11/61 valuations, and the two good-prime obstructions. No nonexistence or existence conclusion for 11/61 follows from this test case.
+\[
+v_{13}(M_2)=1,\qquad v_{881}(N_2)=1,
+\]
 
+so it fails to be a square in \(\mathbb Q_{13}\) and \(\mathbb Q_{881}\), respectively. This explicitly shows why the bad-prime screens cannot replace the full local/global analysis.
+
+The exact standard-library checker is [scripts/11_61_product_triple_bad_prime_survivor.py](scripts/11_61_product_triple_bad_prime_survivor.py). It verifies the Pythagorean identity, gcd and support data, all seven local square conditions, the 11/61 valuations, and the two good-prime obstructions.
 
 ## 24. Lifted Pythagorean-parameter congruences for the exceptional 61-adic cancellation
 
-Assume (v_{61}(ab)=1), so exactly one of (a,b) is divisible by 61. The exceptional product-hypotenuse branch (61mid MN/g) requires the square root carrying the factor 61 to have valuation at least 2.
+Assume v₆₁(ab)=1, so exactly one of a,b is divisible by 61. The exceptional product-hypotenuse branch 61 | MN/g requires the square root carrying the factor 61 to have valuation at least 2.
 
-If (61mid a), write the divisible one of (r,s) as (61d), and the other as (R). Then
-[
-a/61=2dR,qquad bequivpm R^2pmod{61^2}.
-]
+If 61 | a, write the divisible one of r,s as 61d, and the other as R. Then
+
+\[
+a/61=2dR,\qquad b\equiv\pm R^2\pmod{61^2}.
+\]
+
 The relevant square bracket is
-[
+
+\[
 S=121(a/61)^2+b^2
-equiv R^2(R^2+484d^2)pmod{61^2}.
-]
+\equiv R^2(R^2+484d^2)\pmod{61^2}.
+\]
+
 Therefore cancellation requires
-[
-1+484(d/R)^2equiv0pmod{3721}.
-]
+
+\[
+1+484(d/R)^2\equiv0\pmod{3721}.
+\]
+
 Its two roots are
-[
-oxed{d/Requiv31, 3690pmod{3721}.}
-]
 
-If (61mid b), write the divisible one of (r-s,r+s) as (61d), and set (R=r). In either sign placement,
-[
-rac{a^2+121(b/61)^2}{4R^4}
-equiv P(d/R)pmod{3721},qquad
+\[
+\boxed{d/R\equiv31,\ 3690\pmod{3721}.}
+\]
+
+If 61 | b, write the divisible one of r-s,r+s as 61d, and set R=r. In either sign placement,
+
+\[
+\frac{a^2+121(b/61)^2}{4R^4}
+\equiv P(d/R)\pmod{3721},\qquad
 P(X)=1-122X+121X^2+61X^3.
-]
-The two roots of (P) modulo 3721 are
-[
-oxed{d/Requiv1768, 1892pmod{3721}.}
-]
-They are the unique lifts of the simple roots (Xequiv-1,+1pmod{61}).
+\]
 
-For the primitive Pythagorean survivor in §23, (r-s=671=61cdot11), and
-[
-rac{(r-s)/61}{r}equiv1768pmod{3721}.
-]
+The two roots of P modulo 3721 are
+
+\[
+\boxed{d/R\equiv1768,\ 1892\pmod{3721}.}
+\]
+
+They are the unique lifts of the simple roots X ≡ -1,+1 mod 61.
+
+For the primitive Pythagorean survivor in §23, r-s=671=61·11, and
+
+\[
+\frac{(r-s)/61}{r}\equiv1768\pmod{3721}.
+\]
+
 Thus the explicit maximal-gcd survivor lies on one of the lifted exceptional branches. The updated checker verifies both root sets and this exact parameter residue.
 
 These are necessary congruences for the exceptional local branch, not sufficient square conditions: the bracket must still have even valuation and square unit part. They do not eliminate the branch or imply a global point.
 
-
 ## 25. Bounded scan for further all-unit residue obstructions
 
-The exact checker also scans every prime (ple5000), excluding (2,11,61), for a nonzero square (t=a^2b^{-2}) such that all four residues
-[
-t,quad 1+t,quad3721t+121,quad121t+3721
-]
-are quadratic residues modulo (p). The only primes in this range for which no such (t) exists are
-[
-oxed{3,7,19.}
-]
-Thus the elementary all-unit residue screen yields no additional support prime up to 5000. This is a finite computation only; it does not prove that no further obstructing prime exists above 5000. The bounded scan is included in the same standard-library checker linked in §23.
+The exact checker also scans every prime p ≤ 5000, excluding 2,11,61, for a nonzero square t=a²b⁻² such that all four residues
 
+\[
+t,\quad 1+t,\quad3721t+121,\quad121t+3721
+\]
+
+are quadratic residues modulo p. The only primes in this range for which no such t exists are
+
+\[
+\boxed{3,7,19.}
+\]
+
+Thus the elementary all-unit residue screen yields no additional support prime up to 5000. This is a finite computation only; it does not prove that no further obstructing prime exists above 5000. The bounded scan is included in the same standard-library checker linked in §23.
 
 ## 26. Complete classification of one-prime support obstructions
 
-The support condition (399mid ab) is not only necessary: it is the **complete set of odd primes forced by one-prime local solubility**. More precisely, for every prime (p\notin\{3,7,19\}), there exists a (p)-adic solution of the three square equations with (a,b) both (p)-adic units. This is a local existence statement prime by prime, not a single global pair ((a,b)).
+The support condition 399 | ab is not only necessary: it is the **complete set of odd primes forced by one-prime local solubility**. More precisely, for every prime p not in {3,7,19}, there exists a p-adic solution of the three square equations with a,b both p-adic units. This is a local existence statement prime by prime, not a single global pair (a,b).
 
 Put
-[
-L_1(T)=T,quad L_2(T)=1+T,quad
-L_3(T)=3721T+121,quad L_4(T)=121T+3721.
-]
-When (a,b) are units, (T=(a/b)^2) must be a nonzero square and the four (L_i(T)) must be quadratic residues (zero is allowed for this necessary test).
+
+\[
+L_1(T)=T,\quad L_2(T)=1+T,\quad
+L_3(T)=3721T+121,\quad L_4(T)=121T+3721.
+\]
+
+When a,b are units, T=(a/b)² must be a nonzero square and the four Lᵢ(T) must be quadratic residues (zero is allowed for this necessary test).
 
 ### The three forced primes
 
 Direct finite-field checks give:
-- (p=3): the only nonzero square (T) is 1, but (L_2(1)=2) is a nonsquare.
-- (p=7): the only nonzero square (T) passing (L_1,L_2) is 1, but (L_3(1)=3842equiv6pmod7) is a nonsquare.
-- (p=19): the only nonzero squares passing (L_1,L_2,L_3) are (T=5,16); the corresponding (L_4) residues are 13 and 14, both nonsquares.
 
-Thus a primitive global solution must have (3cdot7cdot19mid ab).
+- p=3: the only nonzero square T is 1, but L₂(1)=2 is a nonsquare.
+- p=7: the only nonzero square T passing L₁,L₂ is 1, but L₃(1)=3842 ≡ 6 mod 7 is a nonsquare.
+- p=19: the only nonzero squares passing L₁,L₂,L₃ are T=5,16; the corresponding L₄ residues are 13 and 14, both nonsquares.
 
-### All primes (pge409)
+Thus a primitive global solution must have 3·7·19 | ab.
 
-For (pge409), the four linear polynomials (L_i) have distinct roots modulo (p). The possible collision primes divide one of
-[
-121,quad3721,quad3600,quad3600cdot3842,
-]
+### All primes p ≥ 409
+
+For p ≥ 409, the four linear polynomials Lᵢ have distinct roots modulo p. The possible collision primes divide one of
+
+\[
+121,\quad3721,\quad3600,\quad3600\cdot3842,
+\]
+
 whose prime factors are all below 409.
 
-Let (chi) be the quadratic character and let (R) be the four roots. For each nonempty subset (Ssubseteq{1,2,3,4}), the product (F_S=prod_{iin S}L_i) is squarefree of degree (k=|S|). The Weil bound gives
-[
-left|sum_{tinmathbb F_p}chi(F_S(t))ight|
-le (k-1)sqrt p.
-]
-The number (N) of (t
-otin R) for which all four (L_i(t)) are nonzero squares is
-[
-16N=sum_{t
-otin R}prod_{i=1}^4(1+chi(L_i(t))).
-]
+Let χ be the quadratic character and let R be the four roots. For each nonempty subset S of k forms, the product F_S=∏_{i∈S}Lᵢ is squarefree of degree k. The Weil bound gives
+
+\[
+\left|\sum_{t\in\mathbb F_p}\chi(F_S(t))\right|
+\le (k-1)\sqrt p.
+\]
+
+The number N of t outside R for which all four Lᵢ(t) are nonzero squares is
+
+\[
+16N=\sum_{t\notin R}\prod_{i=1}^4(1+\chi(L_i(t))).
+\]
+
 Expanding, removing the four roots costs at most 4 in each of the 15 nonempty character sums. Since
-[
-sum_{arnothing
-e Ssubseteq{1,2,3,4}}(|S|-1)
+
+\[
+\sum_{\varnothing\ne S\subseteq\{1,2,3,4\}}(|S|-1)
 =6+8+3=17,
-]
+\]
+
 we obtain
-[
-16Nge p-4-60-17sqrt p
-=p-64-17sqrt p.
-]
-This is positive for every (pge409): at (p=409), (345^2=119025>289cdot409=118201), and the lower-bound expression increases thereafter. Hence such a (t) exists. Taking (b=1), a (p)-adic square root (a^2=t), and Hensel-lifting the three nonzero square residues gives a local solution with (a,b) units.
+
+\[
+16N\ge p-4-60-17\sqrt p
+=p-64-17\sqrt p.
+\]
+
+This is positive for every p ≥ 409: at p=409, 345²=119025 > 289·409=118201, and the lower-bound expression increases thereafter. Hence such a t exists. Taking b=1, a a p-adic square root of t, and Hensel-lifting the three nonzero square residues gives a local solution with a,b units.
 
 ### The finite base primes below 409
 
 The exact finite check is encoded in the standard-library checker linked in §23:
-- (p=2): ((a,b)=(1,4)) gives all three right sides (1mod8).
-- (p=11,61): (T=3) makes all four (L_i(T)) nonzero square residues.
-- (p=5): (T=624=-1+5^4) makes (T,1+T,L_3(T),L_4(T)) all squares in (mathbb Q_5); the last two have valuation 2 and square unit parts.
-- (pin{13,17,29,37,53}): (T=p^2-1). Here (Tequiv-1pmod p), (1+T=p^2), and (L_3(T),L_4(T)equiv-3600,3600pmod p); since each such (pequiv1pmod4), these are square units.
-- For the remaining 67 primes below 409, exhaustive finite enumeration finds a (T) for which all four (L_i(T)) are nonzero square residues. The checker verifies this finite base list exactly.
-- For (p=3,7,19), it verifies that no (T) works even when zero values of the (L_i) are allowed.
 
-**Conclusion:** among odd primes, 3, 7, and 19 are exactly the primes forced to divide (ab) by the separate one-prime local tests. This proves the necessity of (399mid ab) and shows that no stronger product-of-primes support condition can come from a single prime in isolation. It does not solve the global problem: the (p)-adic witnesses for different primes need not arise from one common integer pair ((a,b)), and the individual square conditions at all primes remain coupled globally.
+- p=2: (a,b)=(1,4) gives all three right sides 1 mod 8.
+- p=11,61: T=3 makes all four Lᵢ(T) nonzero square residues.
+- p=5: T=624=-1+5⁴; T,1+T,L₃(T),L₄(T) are all squares in Q₅; the last two have valuation 2 and square unit parts.
+- p in {13,17,29,37,53}: T=p²-1. Here T ≡ -1 mod p, 1+T=p², and L₃(T),L₄(T) ≡ -3600,3600 mod p; since each such p ≡ 1 mod 4, these are square units.
+- For the remaining 67 primes below 409, exhaustive finite enumeration finds a T for which all four Lᵢ(T) are nonzero square residues. The checker verifies this finite base list exactly.
+- For p=3,7,19, it verifies that no T works even when zero values of the Lᵢ are allowed.
 
+**Conclusion:** among odd primes, 3, 7, and 19 are exactly the primes forced to divide ab by the separate one-prime local tests. This proves the necessity of 399 | ab and shows that no stronger product-of-primes support condition can come from a single prime in isolation. It does not solve the global problem: the p-adic witnesses for different primes need not arise from one common integer pair (a,b), and the individual square conditions at all primes remain coupled globally.
 
 ## 27. Global gcd of the two face-diagonal roots
 
-Assume a global integer solution of (R), and put (D=a^2-b^2). Adding and subtracting the two individual square equations gives
-[
-M^2+N^2=3842H^2=2cdot1921H^2,qquad
+Assume a global integer solution of (R), and put D=a²-b². Adding and subtracting the two individual square equations gives
+
+\[
+M^2+N^2=3842H^2=2\cdot1921H^2,\qquad
 M^2-N^2=3600D.
-]
-For a primitive Pythagorean triple, (gcd(H,D)=1), (3
-mid H), and (M,N) are odd.
+\]
 
-Let (d=gcd(M,N)). If an odd prime (qmid d), then (q^2) divides both displayed identities.
-- If (qmid H), then (q
-mid D), so (q^2mid3600), whence (qin{3,5}). The case (q=3) is impossible because (3
-mid H).
-- If (q
-mid H), then (q^2mid1921=17cdot113), impossible because 1921 is squarefree.
+For a primitive Pythagorean triple, gcd(H,D)=1, 3 does not divide H, and M,N are odd.
 
-Since (v_5(3600)=2), this proves (dmid5). Moreover
-[
-5mid dquadLongleftrightarrowquad5mid H:
-]
-if (5mid H), then (M^2equiv N^2equiv H^2equiv0pmod5); conversely, if (5mid d), then (25mid M^2+N^2=3842H^2), and 3842 is a 5-adic unit. Therefore
-[
-oxed{gcd(M,N)=
-egin{cases}
-5,&5mid H,\
-1,&5
-mid H.
-end{cases}}
-]
+Let d=gcd(M,N). If an odd prime q divides d, then q² divides both displayed identities.
 
-There is a sharper valuation statement in the first branch. If (5mid H), then (a,b) are 5-adic units and (D) is a 5-adic unit. Thus
-[
+- If q divides H, then q does not divide D, so q² divides 3600, whence q is 3 or 5. The case q=3 is impossible because 3 does not divide H.
+- If q does not divide H, then q² divides 1921=17·113, impossible because 1921 is squarefree.
+
+Since v₅(3600)=2, this proves d | 5. Moreover
+
+\[
+5\mid d\quad\Longleftrightarrow\quad5\mid H:
+\]
+
+if 5 divides H, then M² ≡ N² ≡ H² ≡ 0 mod 5; conversely, if 5 divides d, then 25 divides M²+N²=3842H², and 3842 is a 5-adic unit. Therefore
+
+\[
+\boxed{
+\gcd(M,N)=
+\begin{cases}
+5,&5\mid H,\\
+1,&5\nmid H.
+\end{cases}}
+\]
+
+There is a sharper valuation statement in the first branch. If 5 divides H, then a,b are 5-adic units and D is a 5-adic unit. Thus
+
+\[
 v_5(M^2-N^2)=v_5(3600D)=2.
-]
-Write (x=v_5(M)), (y=v_5(N)), both at least 1. If (x
-e y), the sum and difference both have valuation 2, so (v_5(H)=1). Dividing the sum identity by 25 would then make ((M^2+N^2)/25) both a nonzero square residue (the term with smaller valuation dominates) and (3842(H/5)^2equiv2(H/5)^2pmod5), a nonsquare. Hence (x=y); the difference valuation forces (x=y=1). Now (m=M/5,n=N/5) are units. Modulo 5,
-[
-m^2-n^2=144Dequiv3a^2
-e0.
-]
-If (m^2+n^2) were 2 or 3 mod 5, the two unit squares would be equal and their difference would vanish. Thus (m^2+n^2equiv0pmod5), which by the sum identity forces (25mid H). Consequently
-[
-5mid HquadLongrightarrowquad
-25mid H,qquad v_5(M)=v_5(N)=1.
-]
+\]
 
-Finally, neither 17 nor 113 divides (D). If (qin{17,113}) divided (D), it would divide both (M^2-N^2) and (M^2+N^2), hence (M,N), contradicting (gcd(M,N)mid5).
+Write x=v₅(M), y=v₅(N), both at least 1. If x≠y, the sum and difference both have valuation 2, so v₅(H)=1. Dividing the sum identity by 25 would then make (M²+N²)/25 both a nonzero square residue (the term with smaller valuation dominates) and 3842(H/5)² ≡ 2(H/5)² mod 5, a nonsquare. Hence x=y; the difference valuation forces x=y=1. Now m=M/5,n=N/5 are units. Modulo 5,
 
-This is a global necessary gcd/valuation lemma, not a contradiction. It adds a second global coupling constraint beyond the one-prime support theorem: either (gcd(M,N)=1), or (25mid H) and both roots have exact 5-adic valuation 1. The exact 11/61 problem remains open.
+\[
+m^2-n^2=144D\equiv3a^2\ne0.
+\]
 
+If m²+n² were 2 or 3 mod 5, the two unit squares would be equal and their difference would vanish. Thus m²+n² ≡ 0 mod 5, which by the sum identity forces 25 | H. Consequently
+
+\[
+5\mid H\quad\Longrightarrow\quad
+25\mid H,\qquad v_5(M)=v_5(N)=1.
+\]
+
+Finally, neither 17 nor 113 divides D. If q in {17,113} divided D, it would divide both M²-N² and M²+N², hence M,N, contradicting gcd(M,N) | 5.
+
+This is a global necessary gcd/valuation lemma, not a contradiction. It adds a second global coupling constraint beyond the one-prime support theorem: either gcd(M,N)=1, or 25 | H and both roots have exact 5-adic valuation 1. The exact 11/61 problem remains open.
 
 ## 28. Gaussian square-twist form of the remaining global coupling
 
-Continue under a hypothetical global solution and use (d,h,x,y) from §27:
-[
-d=gcd(M,N)in{1,5},quad h=H/d,quad
-x=(M+N)/(2d),quad y=(M-N)/(2d).
-]
-Then
-[
-x^2+y^2=1921h^2,qquad xy=(900/d^2)D,
-quad D=a^2-b^2.
-]
-Because (gcd(x,y)=1) and (x,y) have opposite parity, (x+iy) and (x-iy) are coprime in (mathbb Z[i]). Also every prime factor of (h) is (1mod4), since (h=H) or (H/5) and (H) is the odd hypotenuse of a primitive Pythagorean triple.
+Continue under a hypothetical global solution and use d,h,x,y from §27:
 
-In (mathbb Z[i]),
-[
-17=N(4+i),qquad113=N(8+7i).
-]
+\[
+d=\gcd(M,N)\in\{1,5\},\quad h=H/d,\quad
+x=(M+N)/(2d),\quad y=(M-N)/(2d).
+\]
+
+Then
+
+\[
+x^2+y^2=1921h^2,\qquad xy=(900/d^2)D,
+\quad D=a^2-b^2.
+\]
+
+Because gcd(x,y)=1 and x,y have opposite parity, x+iy and x-iy are coprime in Z[i]. Also every prime factor of h is 1 mod 4, since h=H or H/5 and H is the odd hypotenuse of a primitive Pythagorean triple.
+
+In Z[i],
+
+\[
+17=N(4+i),\qquad113=N(8+7i).
+\]
+
 Unique factorization therefore gives
-[
-x+iy=arepsilon,pi_{17}pi_{113}gamma^2,qquad
-N(gamma)=h,
-]
-where (arepsilonin{pm1,pm i}), (pi_{17}in{4+i,4-i}), and (pi_{113}in{8+7i,8-7i}). The 17 and 113 factors occur to odd exponent (1+2v_q(h)); all factors coming from (h) occur to even exponent in the coprime Gaussian factor (x+iy).
+
+\[
+x+iy=\varepsilon\,\pi_{17}\pi_{113}\gamma^2,\qquad
+N(\gamma)=h,
+\]
+
+where ε is in {±1,±i}, π₁₇ is either 4+i or 4-i, and π₁₁₃ is either 8+7i or 8-7i. The 17 and 113 factors occur to odd exponent 1+2v_q(h); all factors coming from h occur to even exponent in the coprime Gaussian factor x+iy.
 
 The original primitive Pythagorean parameters satisfy
-[
-b+ia=(r+is)^2,qquad a+ib=i(r-is)^2,
-]
+
+\[
+b+ia=(r+is)^2,\qquad a+ib=i(r-is)^2,
+\]
+
 so
-[
-D=a^2-b^2=-Re((r-is)^4).
-]
-Squaring the Gaussian representation of (x+iy) and taking imaginary parts yields the exact coupling equation
-[
-oxed{
-Im!left(arepsilon^2(pi_{17}pi_{113})^2gamma^4ight)
-=-rac{1800}{d^2}Re((r-is)^4),
-qquad
-N(gamma)=rac{r^2+s^2}{d}.
+
+\[
+D=a^2-b^2=-\Re((r-is)^4).
+\]
+
+Squaring the Gaussian representation of x+iy and taking imaginary parts yields the exact coupling equation
+
+\[
+\boxed{
+\Im\!\left(\varepsilon^2(\pi_{17}\pi_{113})^2\gamma^4\right)
+=-\frac{1800}{d^2}\Re((r-is)^4),
+\qquad
+N(\gamma)=\frac{r^2+s^2}{d}.
 }
-]
-Here (arepsilon^2in{pm1}). This is a global quartic relation between the Gaussian square root attached to (M,N) and the original Pythagorean parameters. It is an exact reformulation, not yet an obstruction or a solution. Its possible value is to expose a fixed Gaussian twist by (17cdot113) that can be compared directly with the existing genus-five/common-lift model.
+\]
+
+Here ε² is in {±1}. This is a global quartic relation between the Gaussian square root attached to (M,N) and the original Pythagorean parameters. It is an exact reformulation, not yet an obstruction or a solution. Its possible value is to expose a fixed Gaussian twist by 17·113 that can be compared directly with the existing genus-five/common-lift model.
