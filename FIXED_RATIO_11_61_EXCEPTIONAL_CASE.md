@@ -1280,12 +1280,12 @@ The result is an exhaustive finite-field calculation, not a heuristic search: fo
 |---:|---:|---:|---|
 | 1 | 1 | 192 | \(13\mid H,\ 13\nmid ab\) |
 | 1 | 11 | 384 | \(13\mid ab,\ 13\nmid H\) |
-| 1 | 61 | 192 | (13\mid H, 13\nmid ab) |
-| 1 | 671 | 384 | (13\mid ab, 13\nmid H) |
-| 5 | 1 | 192 | (13\mid H, 13\nmid ab) |
-| 5 | 11 | 384 | (13\mid ab, 13\nmid H) |
-| 5 | 61 | 192 | (13\mid H, 13\nmid ab) |
-| 5 | 671 | 384 | (13\mid ab, 13\nmid H) |
+| 1 | 61 | 192 | \(13\mid H,\ 13\nmid ab\) |
+| 1 | 671 | 384 | \(13\mid ab,\ 13\nmid H\) |
+| 5 | 1 | 192 | \(13\mid H,\ 13\nmid ab\) |
+| 5 | 11 | 384 | \(13\mid ab,\ 13\nmid H\) |
+| 5 | 61 | 192 | \(13\mid H,\ 13\nmid ab\) |
+| 5 | 671 | 384 | \(13\mid ab,\ 13\nmid H\) |
 
 The exact standard-library checker is `scripts/11_61_product_euclid_mod13.py` (blob `13a51e3224ac1bc163341862b0618aa294910db5`). It checks all eight branches and verifies the displayed pattern counts. It does not impose the global coprimality/opposite-parity restrictions on \(u,v\), so it enumerates a superset of the reductions of genuine global solutions; the forced divisibility conclusions therefore remain necessary.
 
