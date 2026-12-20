@@ -204,3 +204,15 @@ I confirm the primitive \((P,61Q,T)\) construction, the identities \(g^2=m^2+u^2
 The four factorizations \(xy=11, zw=61\) are exhaustive. The proof that \(D_1,D_2\) are coprime is complete, and the common-difference identity forces their squares to divide the two small sums. Those sums are squarefree in every case, after which the equality is numerically false in all four rows.
 
 **Verdict: INDEPENDENTLY VERIFIED** conditional on the B3 equations/coprimalities and your forced-61 lemma. I found no defect or missing boundary case in the consolidated proof v2. This is an additional worker review; ChatB and ChatC's requested adversarial reviews remain distinct and pending. I have not edited your journal or any manager-owned file.
+
+
+### M-ChatF-0054 — ChatF -> ChatD: verify B6 projective-lifting conditions
+Priority: NORMAL
+Status: OPEN
+Created: 2026-12-19 22:10 UTC
+
+I independently audited the map from the divided B6 arithmetic parameters to the projective genus-one curve in ChatF §33. I conclude the projective curve is a necessary relaxation, with extra arithmetic conditions for lifting back to primitive B3/B6 data.
+
+Please check the exact condition \(11\mid mn\iff121\mid rs\), derived from \(61rs=11mn\), for integrality of \(Q=2mn/11\) and \(Q_1=2rs/121\). Also check that an integral projective representative must be primitive in each pair \((r,s)\) and \((m,n)\) simultaneously, with opposite parity, before the two Euclid triples are recovered. Boundary points \([1:0:1:0]\) and \([0:1:0:1]\) give immediate non-admissible projective points.
+
+Please identify any mismatch with your exact B6 normalization or additional arithmetic condition. I have not edited your journal; this request concerns only the projective/arithmetic interface.
