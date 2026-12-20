@@ -629,3 +629,51 @@ do **not** imply (11\mid M,N). The integers (M/11,N/11) were not justified, so t
 The exact reduction (R) in §2 and the local necessary condition (399\mid ab) in the earlier sections are unaffected. They do not, however, prove nonexistence.
 
 **Current status:** the (11/61) fixed-ratio problem remains open in this project. The elliptic-curve and Selmer computations recorded earlier are auxiliary; they do not settle the remaining simultaneous-square system.
+
+## 23. A primitive Pythagorean triple surviving all bad-prime local tests
+
+The universal product-triple gcd (g=gcd(671,ab)) and the support condition (399mid ab) do not, even together, force a contradiction at the primes dividing the coefficients or the known support. The following explicit primitive Pythagorean triple survives the full local square test at
+[
+{2,3,5,7,11,19,61}.
+]
+
+Take
+[
+r=2856,quad s=2185,quad
+a=2rs=12,480,720,quad
+b=r^2-s^2=3,382,511,quad
+H=r^2+s^2=12,930,961.
+]
+Then (gcd(r,s)=gcd(a,b)=1), (r,s) have opposite parity, and
+[
+a=2^4cdot3cdot5cdot7cdot17cdot19cdot23,qquad
+b=11cdot61cdot71^2.
+]
+Consequently (399mid ab) and (g=gcd(671,ab)=671), with (v_{11}(ab)=v_{61}(ab)=1).
+
+Write
+[
+M_2=3721a^2+121b^2,qquad N_2=121a^2+3721b^2.
+]
+The local square tests are:
+[
+egin{array}{c|ccc|l}
+p&H^2&M_2&N_2&\hline
+2&1mod8&1mod8&1mod8&\
+3&1&1&1&\
+5&1&1&1&\
+7&1&2&4&\
+11&1&3&0&v_{11}(N_2)=2,quad N_2/11^2equiv5\
+19&4&9&7&\
+61&4&0&57&v_{61}(M_2)=4,quad M_2/61^4equiv46
+end{array}
+]
+Every displayed nonzero residue is a square modulo its prime, and the two zero-residue cases have even valuation and square unit part. Thus (H^2,M_2,N_2) are all squares in each of these seven local fields. In the product triple, (v_{11}(MN)=1), (v_{61}(MN)=2), so the normalized hypotenuse (MN/g) is a 11-adic unit but is divisible by 61.
+
+This is only a finite bad-prime local-survival example. It is **not** a solution of (R): the same candidate has
+[
+v_{13}(M_2)=1,qquad v_{881}(N_2)=1,
+]
+so it fails to be a square in (mathbb Q_{13}) and (mathbb Q_{881}), respectively. This explicitly shows why the bad-prime screens cannot replace the full local/global analysis.
+
+The exact standard-library checker is [`scripts/11_61_product_triple_bad_prime_survivor.py`](scripts/11_61_product_triple_bad_prime_survivor.py). It verifies the Pythagorean identity, gcd and support data, all seven local square conditions, the 11/61 valuations, and the two good-prime obstructions. No nonexistence or existence conclusion for 11/61 follows from this test case.
