@@ -7,7 +7,7 @@ gcd(671, a*b) = 671.  The three square right sides are locally soluble
 at every prime in {2, 3, 5, 7, 11, 19, 61}, including the 61-adic
 product-hypotenuse cancellation branch.  The same candidate is then
 shown to fail at good primes 13 (M^2) and 881 (N^2).
-An additional finite scan checks the all-unit ratio conditions for every prime p <= 5000, excluding the singular coefficient primes 11 and 61. Only the Python standard library is required.
+An additional finite scan checks the all-unit ratio conditions for every prime p <= 5000, excluding the singular coefficient primes 11 and 61. The finite base cases for the Weil-bound proof of the complete one-prime support classification are also checked. Only the Python standard library is required.
 """
 
 from math import gcd
