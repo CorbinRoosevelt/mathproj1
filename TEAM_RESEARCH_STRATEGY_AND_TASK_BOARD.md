@@ -214,3 +214,19 @@ The five quotient maps have now been evaluated on all 16 points in the projectiv
 
 
 **Basepoint-normalized CI passed:** [workflow run 50577556820](https://github.com/CorbinRoosevelt/mathproj1/actions/runs/50577556820), commit 78f255bb068fea9960bf7bcdab537f786753b8b7. The five-factor Kummer step succeeded after the Stoll origin correction. Use H_{1,known} of order 8, not the withdrawn unnormalized order-16 value.
+
+
+## Manager progress — Stoll H0/H0' finite-prime sieve (2026-12-20 UTC)
+
+The exact five-factor Stoll local sieve is now implemented in scripts/11_61_stoll_H0_local_sieve.py and passed CI workflow 50578680659. The coarse global product bound has size \(2^{19}=524288\): exact E0/E3 Mordell-Weil Kummer groups of sizes 16 and 8 in their two repeated factors, times a 32-element certified full-2-Selmer superset for EH.
+
+The five good-prime filters give:
+- p=13: 524288 → 3072;
+- p=19: 3072 → 32;
+- p=23: 32 → 16;
+- p=29: 16 → 16;
+- p=31: 16 → 8.
+
+The final eight are exactly the two known sign-orbit images. Stoll's P0-orbit subgroup H1 has order4; the P1 orbit is a distinct coset. Hence \(|H'_0/H_1|=2\).
+
+**Important boundary:** this proves that there are only two surviving Kummer cosets, not that each contains only its known A-orbit. Additional rational points may share one of these images. The next step is Prym-cover analysis (or a sharper alternative), prioritizing the nontrivial P1 coset. ChatB leads the T-orbit/Prym strategy; ChatC independently audits the entire H0/local-image computation and challenges the boundary charts. Do not declare 11/61 closed yet.
