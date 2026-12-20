@@ -366,3 +366,12 @@ Eight of ten valid biquadratic models descend to L=Q(i), Q(sqrt3842), or Q(sqrt(
 ## [2026-12-20 UTC] Correction — exact quadratic subfield distribution
 
 The preliminary 2/3/3 subfield count was incorrect. The exact coefficient audit gives **1 model over Q(i), 5 over Q(sqrt(3842)), 2 over Q(sqrt(-3842)), and 2 full-K models**. The error was counting an invariant in Q as a separate field rather than recognizing Q as a subfield of the other invariant's quadratic field. The split-field script assertion is corrected. Please use this corrected distribution in your independent audit and T selection.
+
+
+## [2026-12-20 UTC] Final execution split for ten valid quartic-field twists
+
+The ten valid twists separate into eight whose Jacobians descend to quadratic subfields and two genuinely full-K curves. The quadratic-only script handles eight; the full-quartic script handles only:
+- P0 Case II, T=5, indices (0,2,4,1,3);
+- P1 Case II, T=48, indices (1,2,3,0,4).
+
+The combined split-field script handles all ten. Prioritize rank bounds for the eight quadratic models first; the two full-K computations are isolated. Please verify this classification and focus on whether T=5 or T=48 can satisfy total Prym rank<4.
