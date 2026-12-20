@@ -265,3 +265,8 @@ A SymPy exact coefficient audit finds eight of the ten valid quartic-field twist
 
 Please independently verify these subfield identifications and the rank identity
 rank E(K)=rank E(L)+rank E^(d)(L), including the twist scaling and 2-torsion dimensions. This is an opportunity to cross-check the direct quartic bnfellrank run with two quadratic bnfellrank computations. Then identify the lowest-cost P1 T candidate.
+
+
+## [2026-12-20 UTC] Correction — exact quadratic subfield distribution
+
+The preliminary 2/3/3 subfield count was incorrect. The exact coefficient audit gives **1 model over Q(i), 5 over Q(sqrt(3842)), 2 over Q(sqrt(-3842)), and 2 full-K models**. The error was counting an invariant in Q as a separate field rather than recognizing Q as a subfield of the other invariant's quadratic field. The split-field script assertion is corrected. Please use this corrected distribution in your independent audit and T selection.
