@@ -987,9 +987,11 @@ E_3:\ z^2=P(t),\qquad t=u^2,
 \]
 where
 \[
-P(t)=(s t^2-27633118t+s^3)(t^2-6958t+s^2),
+P(t)=q_1(t)q_2(t),\qquad
+q_1(t)=s t^2-27633118t+s^3,\qquad
+q_2(t)=t^2-6958t+s^2.
 \]
-and the genus-two curve
+The leading coefficient of (P) is (s=3721=61^2), so (E_3) has rational points at infinity and its Jacobian is represented by this quartic model. The genus-two curve
 \[
 G_2:\ y^2=tP(t).
 \]
