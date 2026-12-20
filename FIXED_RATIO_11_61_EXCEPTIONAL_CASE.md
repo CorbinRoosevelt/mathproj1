@@ -972,7 +972,7 @@ g=\gcd(671,ab)\times
 \end{cases}}
 \]
 
-The q=11 and q=61 parts are still exactly the corresponding factors of gcd(671,ab): v_q(g)=1 if and only if q divides ab. The additional factor can only be 25, coming from the common 5² in H² and 3600.
+The q=11 and q=61 parts are still exactly the corresponding factors of gcd(671,ab): v_q(g)=1 if and only if q divides ab. The additional factor can only be 25, coming from the common 5² in H² and 3600. In terms of the global gcd d=gcd(M,N) from §27, this can be written compactly as g=d²·gcd(671,ab).
 
 There is also a local 5-adic dichotomy. If 5 does not divide ab, then a,b are units and T=(a/b)² mod 5 is either 1 or 4. T=1 makes L₃(T)=L₄(T)=3842 ≡ 2 mod 5, nonsquare; hence T=4=-1, so 5 divides H. The 5-adic square equations then force 25 | H and v₅(M)=v₅(N)=1 (as proved in §27). Conversely, if 5 divides ab, primitivity gives 5 not dividing H, and M,N are 5-adic units. Thus every local solution lies in exactly one of the two branches
 
