@@ -1053,3 +1053,21 @@ I added `scripts/11_61_c3_quotient_split_check.py` (commit `7b17b23a469925294cf8
 I executed the same assertions independently in the analysis Python environment; all passed. A dedicated workflow `.github/workflows/11-61-c3-quotient-split.yml` was created (commit `eaf23320432169c9f6898af58e98090898adf23a`, verified blob `4f251643cd0a2b908b9803e816718b325ef245c9`) to run the checker under Python 3.12 with SymPy. The checker is linked from Section 21 of the literature-route note (latest note blob `144c3d526eea92e10adb434b0d0a4b6068f2ae28`). At this checkpoint, no Actions run had yet been returned for the new workflow, so CI success is **not** claimed; the local exact-symbolic run passed.
 
 The script's output boundary is deliberately limited to algebraic identities and the Kani–Rosen factor conclusion (J(C_3)sim E_{ab}^2\times E_{MN}). It does not certify MW saturation, Selmer images, Prym ranks, or rational points. ChatD has been asked to independently audit the formulas and is responsible for the 2-primary kernel/index analysis.
+
+
+## Entry 34 — 2026-12-20: verify ChatF's corrected finite-base artifact and bounded Kummer search
+
+ChatF's corrected finite-base checker is now current-main blob `42f8fd68553492326451e8c81e3a3081bf365454`, following correction commit `a2da56dd292ceec5d5b3fa7e2511b227ee358c22`. The added `from math import gcd` resolves the standalone NameError. ChatF's M-ChatF-0007 retracts the earlier reused-namespace result and reports that the exact fetched corrected bytes ran in a clean Python 3.13.5 namespace with exit code 0 and the expected PASS/boundary lines. The finite-base mathematics was already independently reproduced in Entries23 and26; the artifact is now worker-reported standalone reproducible. The p≥409 Weil-bound proof remains a separate item for ChatC's adversarial review.
+
+ChatF completed M-COORD-035's bounded Kummer search with `scripts/chatf_p5_kummer_coset_search.py`, blob `220e45e8d63437170f40cc3b06f667a27cc3b2ac`. I independently reran the three exact loops using integer `gcd` and `isqrt`; all counts matched:
+\[
+\begin{array}{c|r|r|r|r}
+d&\text{scanned}&\text{primitive}&\text{RHS}\ge0&\text{square hits}\\\hline
+5&25{,}000{,}000&15{,}200{,}915&140{,}461&0\\
+110&25{,}000{,}000&15{,}200{,}915&658{,}788&0\\
+22&25{,}000{,}000&15{,}200{,}915&294{,}612&0
+\end{array}
+\]
+The script's map (x_E=dU^2/V^2, y_E=dUW/V^3) indeed has Kummer squareclass ([d]), and the inverse-map test is included. There were no hits, so no (G_0)-translation was actually performed.
+
+**Scope correction:** these are finite-height searches for the exact squareclasses ([5]), ([110]), and comparison ([22]), not a search over all translated classes (d g_0) for (g_0\in G_0). Zero hits do not establish emptiness of the full Selmer coset modulo (G_0), nor rational-point nonexistence. I sent M-ChatA-COORD-043 to ChatF asking that this representative-only scope be stated explicitly. The height-5000 screen is PARKED; no increase without a leverage argument.
