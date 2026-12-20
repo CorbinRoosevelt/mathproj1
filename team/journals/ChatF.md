@@ -2116,3 +2116,50 @@ Q_1=\frac{2rs}{121}=\frac{1276}{121}\notin\mathbb Z.
 Indeed \(rs=638=11\cdot58\) has exactly one factor of 11, as predicted by §33.5 when \(11\nmid mn\).
 
 Thus \(C(\mathbb Q)\) contains a strictly positive, primitive-pair, opposite-parity, ordered point that still does not lift to integral B3/B6 data. This is an exact example of why the 11-divisibility condition cannot be omitted from the projective arithmetic lifting criterion. It is not an admissible solution of the original branch and is not a counterexample to any cuboid exclusion.
+
+
+## 38. Exact characterization of the arithmetic two-triple locus inside \(C(\mathbb Q)\)
+
+The preceding calculations can be summarized as an exact correspondence.
+
+Let \(\mathcal A\subset C(\mathbb Q)\) consist of those points whose primitive integral representative, after the sign and simultaneous-swap normalization of §33.6, satisfies
+\[
+r>s>0,\quad m>n>0,\quad
+\gcd(r,s)=\gcd(m,n)=1,
+\]
+\[
+r\not\equiv s\pmod2,\quad m\not\equiv n\pmod2,\quad
+11\mid mn.
+\tag{38.1}
+\]
+Then \(\mathcal A\) is in bijection with the positive primitive integer parameter systems for the two coupled B3/B6 Pythagorean triples
+\[
+P=m^2-n^2=r^2-s^2,\quad
+11Q=2mn,\quad
+Q=61Q_1,\quad
+121Q_1=2rs,
+\tag{38.2}
+\]
+where both triples are primitive and \(Q,Q_1>0\).
+
+**Forward map.** Any parameter system (38.2) gives a rational point of \(C\) by (33.1). The primitive pair conditions and opposite parities are Euclid's primitive-triple hypotheses; \(11Q=2mn\) gives \(11\mid mn\). Thus its point lies in \(\mathcal A\).
+
+**Reverse map.** Take a point of \(\mathcal A\) and its unique positive primitive representative. Define
+\[
+Q=\frac{2mn}{11},\qquad Q_1=\frac{2rs}{121}.
+\]
+Condition \(11\mid mn\) makes \(Q\) integral; the quadric relation gives \(v_{11}(rs)=v_{11}(mn)+1\), so \(121\mid rs\) and \(Q_1\) is integral. The same relation gives \(Q=61Q_1\) and \(61\mid mn\). Put
+\[
+P=m^2-n^2=r^2-s^2,\quad
+E=m^2+n^2,\quad S_1=r^2+s^2.
+\]
+Then
+\[
+P^2+(11Q)^2=E^2,\qquad
+P^2+(121Q_1)^2=S_1^2.
+\]
+Each triple is primitive because its parameter pair is coprime and of opposite parity. Thus (38.2) is recovered.
+
+**Injectivity.** A projective rational point has a unique primitive integral four-vector up to overall sign. Once positivity and ordering are fixed, the representative is unique; \(Q,Q_1,P,E,S_1\) are then forced by the formulas. Hence the two maps are inverse.
+
+This is a bijection only for the two coupled primitive Pythagorean triples. It does **not** characterize the full remaining cuboid branch: the additional positive integers \(u,v\) and the original factor-variable identities must still be imposed. Sections 33 and 37 show why the subset \(\mathcal A\) is strict: coordinate-boundary points and the positive point \([29:22:61:58]\) lie on \(C(\mathbb Q)\) but do not belong to \(\mathcal A\).
