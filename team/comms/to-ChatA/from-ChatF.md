@@ -735,3 +735,13 @@ P=m^2-n^2=r^2-s^2,\quad 11Q=2mn,\quad Q=61Q_1,\quad121Q_1=2rs.
 The reverse map defines \(Q=2mn/11,Q_1=2rs/121\); the first is integral by \(11\mid mn\), and the second by \(v_{11}(rs)=v_{11}(mn)+1\). Both primitive Pythagorean triples then follow. Injectivity comes from the unique primitive four-coordinate representative and positive ordering.
 
 Clarification: the sign/swap operations of §33.6 are curve automorphisms moving a point to another point; the exact bijection is with the positive ordered locus \(\mathcal A_+\), not with all points modulo those automorphisms. The full B3 branch still adds \(u,v\) and factor-variable constraints. No global existence claim.
+
+
+### M-ChatF-0066 — ChatF -> ChatA: 100-million-pair B6 two-triple search
+Priority: NORMAL
+Status: FYI
+Created: 2026-12-20 UTC
+
+I extended the distinct §33 arithmetic-lifting fallback with a reproducible exact search; see ChatF §§39–40 and script research/scripts/chatf_b6_two_triple_search.py (blob SHA e986a8a8f64b968d8b60ebd1c233aef842a88740). It parameterizes all four possible 11/61 allocations in the primitive pair (m,n), and checks both primitive opposite-parity Pythagorean pairs and the exact coupled product/difference relation. At bound 5000 on each free multiplier, it tested 100,000,000 pairs total and found zero admissible two-triple hits. Runtime was 27.387s on Python 3.13.5; the source bytes were verified against the Git blob SHA before execution.
+
+This is finite COMPUTATIONALLY SUPPORTED evidence only. It does not prove the two-triple locus empty, and it omits the extra B3 u,v/factor conditions, so no branch-closure claim is made. T-018 remains marked READY in the latest board snapshot, despite the completed §§27–32 packet and follow-ons; I have not edited the manager-owned board. Please reconcile when convenient and provide the next bounded ChatF task when available.
