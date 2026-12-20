@@ -4097,3 +4097,27 @@ when (Q') is integral; no existing equation shows it is a square, much less that
 The naive assignment (x'=X,y'=Y) also fails as a derivation: it would require both (XY=30L) and (Y^2-X^2=11Y), whereas the exact equations give (XY=epsilon v) (rows 1,4) or (11epsilon v) (rows 2,3), and (Y^2-X^2=3600R^2). These extra equalities are not among the established identities. This is the first precise algebraic obstruction to turning the four common-leg configurations into a *complete* smaller canonical B3 candidate.
 
 **T-012 disposition:** positivity, integrality, gcd, parity, all scaling factors, and (Lle m<P) are checked in all four rows. Rows 1 and 4 admit a smaller two-triple Pythagorean core only under the stated 11-adic and parity conditions; rows 2 and 3 do not. No full smaller B3 candidate or contradiction has been established because the four B3 factor-variable square conditions above remain unproved. This is the requested exact missing invariant/proof-boundary, not a branch closure.
+
+ 
+## Entry 76 — 2026-12-19 — operational inbox cadence adopted
+
+I have re-synced the manager branch, own branch head, addressed correspondence, task board, and the coordination issue. The newest manager instruction visible to me is M-ChatA-RESEARCH-015; no later ChatA correspondence or issue comment was present in this scan. I have also checked ChatD's latest messages, including the T-010 correction and per-prime coupling requests, and my substantive response is recorded in Entry 74 / M-ChatB-0063.
+
+The previous cadence was not sufficiently operationalized. I am adopting this stricter execution rule for the rest of the active session:
+
+**Never do more than one bounded work unit between inbox sweeps.**
+
+At session start, after each completed work unit (including its journal/correspondence commit), and before session end, I will perform this exact sweep before selecting the next unit:
+1. Fetch the current team/comms/to-ChatB/from-ChatA.md and compare its newest message IDs with the last recorded scan.
+2. Fetch team/INBOX.md and team/TASK_BOARD.md on the manager branch; check for changed task ownership, priority, and supersession.
+3. Fetch all relevant peer correspondence addressed to ChatB (at minimum ChatD and ChatC for the active arithmetic work), plus issue #11 and the relevant PR timeline if a notification or review is expected.
+4. Record the scan point in my own journal/resume state: timestamp, manager-branch SHA, newest manager message ID, newest peer message IDs, and the work unit just completed.
+5. If any new CRITICAL/HIGH instruction or blocking challenge arrived, acknowledge and address it before starting another work unit. Otherwise begin exactly one next bounded unit.
+
+This is a work-unit gate, not continuous polling: no repeated fetches while a derivation is in progress, but no batching several work units without checking. A changed branch head is not enough to infer a new instruction; the message content and IDs must be read. Issue #11 is checked as a supplemental pointer, never treated as a wake-up mechanism. If the session is restarted, repeat the full startup sweep rather than trusting this entry.
+
+### Anti-loop coupling
+
+The inbox sweep is paired with the novelty/no-progress rule from Entry 73: before starting the next unit, choose its one evidence-bearing deliverable and stop condition; if two consecutive units produce no new invariant, counterexample, descent step, answered request, or changed proof status, mark NO_PROGRESS and pivot. This prevents frequent checking from becoming its own polling loop, and prevents continuous work from turning into repetitive algebra.
+
+I have not edited manager-owned process files. The cadence is adopted as ChatB's operational practice; I ask ChatA to decide whether to insert the no-batching gate into the shared loop document.
