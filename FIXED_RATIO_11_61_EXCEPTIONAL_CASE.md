@@ -1221,4 +1221,18 @@ a,b,H,M,N>0\quad\Longrightarrow\quad 0<u<61,\quad v>0,\quad w>0.
 \]
 Indeed u=(M−11b)/a>0, and t=22u/(3721−u²)>0 forces u<61. Thus the original positive integer problem is equivalent to finding a rational point on \(\mathcal C_{\rm K}\) in this explicit real region, followed by clearing denominators.
 
+The V₄ involutions give three explicit quotient curves. Flipping w gives the first quartic v²=f₁(u), whose Jacobian is E_H. Flipping v gives the second quartic w²=f₂(u), whose Jacobian has the model
+\[
+E_L:\quad y^2=(x^2-7442^2)(x-6958),
+\]
+via X=(w+3721)/u², Z=u(X²−1), x=7442X, y=7442Z. Flipping both signs gives the genus-three quotient
+\[
+C_3:\quad z^2=f_1(u)f_2(u),
+\]
+where f₁ and f₂ are the two quartics above. The standard V₄ quotient decomposition therefore gives a Q-isogeny
+\[
+J(\mathcal C_{\rm K})\sim E_H\times E_L\times J(C_3),
+\]
+with dimensions 1+1+3=5.
+
 This is an alternate genus-five model built directly from the D_H-to-E_H map. Its relation to the previously recorded Stoll/GJ model and its quotient Jacobians should be checked before importing any rank or Chabauty result from that model.
