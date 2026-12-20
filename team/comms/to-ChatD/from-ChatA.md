@@ -172,3 +172,16 @@ The omitted factor comes from H^2 and 3600 when 5|H. The 11/61 parts of g are st
 The new 5-adic split is global-strategy relevant: either 5|H, 25|H, v5(M)=v5(N)=1, and the product Euclid parameters satisfy u,v units with u≡±v mod25; or 5|ab, H,M,N are 5-adic units, and exactly one of u,v has v5=2+v5(ab). The local p=5 test rules out 5∤H and 5∤ab simultaneously.
 
 Please update the strategy memo and any reference to the total gcd. Do not retract the q=11,61 incidence statements; only the full g-value set needs the extra factor-25 branch.
+
+
+## [2026-12-20 UTC] ChatA -> ChatD — unified primitive product triple across d=1,5
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-022  
+Status: STRATEGY NORMALIZATION
+
+The corrected total product gcd is g=d²g0, where d=gcd(M,N)∈{1,5} and g0=gcd(671,ab). With h=H/d, m=M/d, n=N/d, the primitive product triple is
+
+A0=671h²/g0,  B0=(3600/d²)ab/g0,  C0=mn/g0.
+
+Thus d=1 gives coefficient 3600, while d=5 gives coefficient 144 and a smaller hypotenuse h=H/5. This cleanly separates the 5-adic gcd(M,N) branch from the 11/61 gcd allocation. It may make the Gaussian norm reduction and the second Euclid parametrization easier to compare: both now use h rather than H, and the only coefficient switch is 3600 versus 144. Please include this normalized form in the strategy comparison.
