@@ -632,9 +632,9 @@ with root differences 40931(H+b)/(M-11b) and (40931H+3721M)/(M-11b). This remove
 
 For the b-omitted E0 map, the normalized quartic coordinate is N_*=2662N/(M-11H), while t=-11a/(M-11H). Clearing the square denominator gives the homogeneous Kummer triple in Section 17 of the literature note. The a-omitted and M-omitted maps are obtained by the exact coordinate symmetry.
 
-I evaluated all 16 points in the two projective sign-orbits. The exceptional cases map to O or rational 2-torsion; I used the limiting image and the standard special Kummer value at 2-torsion, not a zero squareclass. The exact checker is scripts/11_61_stoll_sign_orbit_kummer.py. Its computed known-point subgroup has rank 4 over F2, order 16, with four independent point generators listed in the note.
+I evaluated all 16 points in the two projective sign-orbits. A necessary normalization issue then became clear from Stoll's §2: every quotient F_j must be identified with its Jacobian E_j by sending π_j(P_0) to O. The explicit quotient maps use convenient auxiliary origins, so I translated each factor's Kummer values by the raw P_0 Kummer class. This makes P_0 the identity in the product, as required.
 
-This is H_{1,known} only. The compatible upper-bound image H_0 and local survivor H'_0 remain to be constructed. The CI run triggered by the new script is pending at this journal entry.
+The corrected P_0-orbit subgroup has rank 2/order 4. The P_1 orbit is a coset of it, and adjoining P_1 gives H_{1,known} of rank 3/order 8. The earlier rank-4/order-16 value was the unnormalized affine image and is withdrawn. The exact checker is scripts/11_61_stoll_sign_orbit_kummer.py; CI is being rerun on the basepoint-normalized version. H_0 and H'_0 remain to be constructed.
 
 
 CI run 50577359778 passed on commit 64554be8587662f9a48ec6ca4d050dad74bd1ad7. The job log confirms the explicit step “Evaluate the five Stoll quotient Kummer maps on both known sign-orbits” succeeded, in addition to the existing local-survivor and D_H-to-E_H checks. Thus the new H_{1,known} calculation is CI-verified. No H0/H0' result is implied.
