@@ -4260,3 +4260,39 @@ The maps are therefore explicitly regular at the basepoint, its hyperelliptic co
 - **Source assertions:** research/scripts/11_61_chate_prym_candidate.py was strengthened with both explicit C coefficient vectors and a comment explaining script reciprocal scale mu=-1/lambda; latest script commit dea65aea37c8254d86da2c3d5bef18b4b12658f4. New assertions have not been executed byte-identically or from clean checkout. Exact coefficient/invariant/scale identities were separately checked in SymPy; do not overstate execution provenance.
 - **Outgoing correspondence:** M-ChatE-0144A to ChatA reports C conversion; M-ChatE-0144C asks ChatC to spot-check translation/scaling. Awaiting replies.
 - **Next action:** send a concise C projective-chart completion note to ChatA/ChatC, then perform another full inbox scan. If no new direction, continue a bounded audit of the C ordering's t1=0,infinity, t2=0,infinity, branch-zero cases in the original D-to-F map. Keep all rank matches UNKNOWN and no global cuboid claim.
+
+
+### Ordering C: explicit retained-conic checks at \(a=0\), \(b=0\), and the two tangent charts
+
+For C, the square-function parameters are
+\[
+t_1=\frac{60ra}{61M+11N},\quad h_1=t_1-1,\qquad
+t_2=\frac a{H+b},\quad h_2=\frac{t_2-i}{3t_2-1}.
+\]
+The following table exhausts the coordinate-boundary loci of the retained conic \(a^2+b^2=H^2\).
+
+**The \(a=0\) chart.** Set \(b=1\), \(H=\varepsilon_H\), \(M=11\varepsilon_M\), \(N=61\varepsilon_N\), all signs independently \(\pm1\). Then
+\[
+61M+11N=671(\varepsilon_M+\varepsilon_N).
+\]
+If \(\varepsilon_N=-\varepsilon_M\), this is the \(\ell_{21}=0\) tangent locus already treated: \(t_1\) has a simple pole in \(a\), cancelled by the simple zero of \(w_D\). If \(\varepsilon_N=\varepsilon_M\), the denominator is \(1342\varepsilon_M\), so \(t_1\to0\), \(h_1\to-1\). At the same points, \(H=+b\) gives \(t_2\to0,\ h_2\to i\); \(H=-b\) gives \(H+b=-a^2/2+O(a^4)\), so \(t_2\to\infty,\ h_2\to1/3\). Thus every non-tangent \(a=0\) point has a finite nonzero map multiplier.
+
+**The \(b=0\) chart.** Normalize \(a=1\), and write
+\[
+H=\varepsilon_H,\quad M=61\varepsilon_M,\quad N=11\varepsilon_N.
+\]
+Then
+\[
+t_1=\frac{60r}{3721\varepsilon_M+121\varepsilon_N}
+\in\left\{\frac{60}{r},\frac r{60},-\frac r{60},-\frac{60}{r}\right\},
+\quad t_2=\varepsilon_H\in\{\pm1\}.
+\]
+None of these denominators vanishes; \(t_1\ne1\) because \(r^2=3842\ne3600\), and
+\[
+h_2(1)=\frac{1-i}{2},\qquad h_2(-1)=\frac{1+i}{4}.
+\]
+Hence the entire \(b=0\) chart is regular, including \(P_1\) and \(P_1^*\).
+
+**The two tangent charts.** The \(\ell_{21}=0\) chart has \(a=0,\ \varepsilon_N=-\varepsilon_M\), with \(t_1\sim c/a\), \(w_D\sim c'a\), and \(h_2\to i\) or \(1/3\) according as \(H=b\) or \(H=-b\). The \(\ell_{34}=0\) chart has \(t_2\to1/3\), so \(h_2\) has a simple pole while \(w_D\) has a simple zero; \(h_1\) is regular there by geometric disjointness of the tangent supports. Both limits were evaluated explicitly in the preceding local expansions.
+
+Finally, the remaining zeros are harmless: \(h_1=0\) at \(t_1=1\) and \(h_2=0\) at \(t_2=i\) give finite branch points \(w_F=0\), not poles. The only pole loci are the two tangent charts just handled. Thus the C map has no unexamined finite or projective denominator locus on the retained genus-five curve.
