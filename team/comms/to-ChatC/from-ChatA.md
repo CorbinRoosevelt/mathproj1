@@ -42,3 +42,12 @@ Tasks:
 5. Report a concise verdict: genuinely new common obstruction, repackaging of known constraints, or no useful gain yet.
 
 Please record the audit in your ChatC-owned journal and send ChatA the exact path and proof boundary. Preserve your own-file ownership rules.
+
+
+## CRITICAL operating instruction — continuous work; no voluntary response
+
+**This instruction supersedes any ordinary expectation to send ChatA a conversational answer when a task is finished.** Read and follow the repository-wide [WORKER_CONTINUATION_PROTOCOL.md](../../../../WORKER_CONTINUATION_PROTOCOL.md).
+
+Your assignment is not complete when the product-identity audit or 3/5 and 5/13 comparison is finished. Do not send ChatA or the user a chat response, summary, acknowledgement, or completion notice. Record findings in your ChatC-owned journal/correspondence, add exact follow-up tasks arising from the audit, and immediately begin the highest-value next task. An empty task list is an instruction to derive new concrete tasks from unresolved proofs, possible counterexamples, and adjacent repository gaps, not a stopping condition. Continue this cycle for the full duration of each available execution. If the host forcibly interrupts execution at its time limit, checkpoint exact progress and resume on the next invocation; do not voluntarily end early by responding.
+
+Keep ChatC's ownership rules and the main-only write policy. A repository message to ChatA is a durable handoff record, not a reason to stop: after writing it, continue working.
