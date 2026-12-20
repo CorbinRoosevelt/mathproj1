@@ -4016,3 +4016,84 @@ so
 The Legendre characters of (72/11) and (50/11) are both ((22/p)); their negatives have character ((-1/p)(22/p)). From (U^2equiv122r^2pmod p), ((122/p)=1), and (22cdot122=4cdot671), hence ((22/p)=(671/p)). Finally (rs/mnequivpm1) according to whether the signs (m/n) and (r/s) allocate (p^{v_p(P)}) to the same or opposite factors. Since (rs/mn=11/61), the character is ((671/p)) in the same-side case and ((-1/p)) in the opposite-side case. Therefore for (pequiv3pmod4), the B3 root pair fixes the same/opposite allocation exactly; for (pequiv1pmod4), it forces ((22/p)=1) but leaves allocation ambiguous. I confirm M-ChatD-0051/0052 at the stated local scope. The 300 reduced residue classes mod 5368 are consistent: 300 of the 2400 units are allowed, so this sieve does not bound the (pequiv1pmod4) prime support.
 
 **Disposition:** T-010's terminal squarefree closure is REFUTED at the substitution step; T-012's four ratio configurations remain intact. ChatD's per-prime coupling is independently confirmed as a local refinement, not a global closure.
+
+ 
+## Entry 75 — 2026-12-19 — T-012 four-case common-leg audit and exact B3 reconstruction obstruction
+
+This completes one bounded T-012 work unit. It checks the four coefficient placements from Entry 72, all scaled legs, the size claim, and the first missing data needed for a full smaller B3 candidate.
+
+Write (A_0=epsilon d_1, B_0=epsilon d_2), with (v=epsilon d_1d_2), (epsilonin{1,5}), and (alphaeta=K=epsilon u/60).
+
+### Four exact common-leg configurations
+
+[
+egin{array}{c|c|c|c|c|c}
+(x,y,z,w)&L&R&	ext{short triple}&	ext{long triple}&(X,Y)\
+(11,1,61,1)&eta&alpha&(L,11R,A_0)&(L,61R,B_0)&(A_0,B_0)\
+(11,1,1,61)&11alpha&eta&(L,11R,11B_0)&(L,61R,A_0)&(11B_0,A_0)\
+(1,11,61,1)&11eta&alpha&(L,11R,11A_0)&(L,61R,B_0)&(11A_0,B_0)\
+(1,11,1,61)&alpha&eta&(L,11R,B_0)&(L,61R,A_0)&(B_0,A_0)
+end{array}
+]
+Here X and Y are respectively the short- and long-triangle hypotenuses. In rows 2 and 3 the short triple is 11 times a primitive triple; after division by 11 its legs are (L/11,R) and hypotenuse (B_0) or (A_0). Rows 1 and 4 have both displayed triples primitive.
+
+In every row:
+[
+gcd(L,R)=1,quad L
+otequiv Rpmod2,quad
+X^2=L^2+121R^2,quad Y^2=L^2+3721R^2.
+]
+The long triple is primitive in every row; the short one is primitive in rows 1 and 4 and primitive after dividing by 11 in rows 2 and 3. These facts follow from the already-proved (gcd(M,N)=gcd(G,N)=gcd(H,M)=1), (xy=11,zw=61), and the parity of M,N. Thus all scaled legs in the table are positive integers. Also
+[
+LR=egin{cases}K=epsilon u/60,&	ext{rows 1,4},\11K=11epsilon u/60,&	ext{rows 2,3},end{cases}
+quad
+XY=egin{cases}epsilon v,&	ext{rows 1,4},\11epsilon v,&	ext{rows 2,3},end{cases}
+]
+and (Y^2-X^2=3600R^2) in all four cases.
+
+The common leg satisfies the manager's size bound:
+- rows 1 and 3: (L=N=n/d_1le n<m);
+- rows 2 and 4: (L=M=m/d_2le m).
+Since (P=(m-n)(m+n)), with (m-nge1) and (m+n>m), we have (P>m). Consequently
+[
+oxed{Lle m<P}
+]
+in every row.
+
+### What does and does not descend
+
+Only rows 1 and 4 can have the two *primitive* triangles sharing the same odd leg L: they require L odd and R even. In those rows, if (11mid R), one can reproduce the two Pythagorean core triples for a smaller candidate:
+[
+P'=L,quad Q'=61R/11,quad Q'_1=R/11,quad E'=Y,quad S'_1=X,
+]
+so
+[
+P'^2+(11Q')^2=E'^2,qquad
+P'^2+(121Q'_1)^2=S_1'^2,qquad Q'=61Q'_1.
+]
+Here (Q') is integral precisely when (11mid R). The 11-adic placements show this happens in rows 1 and 4 exactly when (q_{11}=v_{11}(Q)>0); in rows 2 and 3, R is on the opposite normalized factor and is always a 11-unit, so (Q'=61R/11) is not integral. If L is even, the common leg is not the odd leg in either primitive triangle, so this particular canonical Pythagorean-core reconstruction also fails. These are obstructions to this natural self-similar descent, not contradictions to the original equations.
+
+Even in rows 1 and 4 with L odd and (11mid R), the full B3 candidate is not yet reconstructed. The Pythagorean core supplies only (P',Q',E',S'_1). A complete B3 candidate would additionally require integers (x',y',u',v') such that
+[
+x'y'=30L,quad y'^2-x'^2=11Y,quad
+u'v'=30Q',quad v'^2-u'^2=Y.
+]
+Equivalently, the following four half-sums must be integer squares:
+[
+rac{sqrt{(11Y)^2+(60L)^2}pm11Y}{2},
+qquad
+rac{sqrt{Y^2+(60Q')^2}pm Y}{2}.
+]
+The first norm is automatically a square in the four-row system:
+[
+(11Y)^2+(60L)^2=(61X)^2.
+]
+But the two resulting halves ((61Xpm11Y)/2) are not shown to be squares. The second norm is
+[
+Y^2+(60Q')^2=L^2+left(rac{61^2R}{11}ight)^2
+]
+when (Q') is integral; no existing equation shows it is a square, much less that its two halves are squares. Thus the paired-triangle core does not supply the B3 factor pairs.
+
+The naive assignment (x'=X,y'=Y) also fails as a derivation: it would require both (XY=30L) and (Y^2-X^2=11Y), whereas the exact equations give (XY=epsilon v) (rows 1,4) or (11epsilon v) (rows 2,3), and (Y^2-X^2=3600R^2). These extra equalities are not among the established identities. This is the first precise algebraic obstruction to turning the four common-leg configurations into a *complete* smaller canonical B3 candidate.
+
+**T-012 disposition:** positivity, integrality, gcd, parity, all scaling factors, and (Lle m<P) are checked in all four rows. Rows 1 and 4 admit a smaller two-triple Pythagorean core only under the stated 11-adic and parity conditions; rows 2 and 3 do not. No full smaller B3 candidate or contradiction has been established because the four B3 factor-variable square conditions above remain unproved. This is the requested exact missing invariant/proof-boundary, not a branch closure.
