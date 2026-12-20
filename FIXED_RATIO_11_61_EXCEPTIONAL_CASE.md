@@ -632,7 +632,7 @@ The exact reduction (R) in §2 and the local necessary condition (399\mid ab) in
 
 ## 23. A primitive Pythagorean triple surviving all bad-prime local tests
 
-The universal product-triple gcd g = gcd(671,ab) and the support condition 399 | ab do not, even together, force a contradiction at the primes dividing the coefficients or the known support. The following explicit primitive Pythagorean triple survives the full local square test at
+In the branch 5 does not divide H, the product-triple leg gcd is g = gcd(671,ab); if 5 divides H, the exact formula has an extra factor 25 (see §29). The example below has 5 not dividing H and g=671. Even in this branch, the support condition 399 | ab does not force a contradiction at the primes dividing the coefficients or the known support. The following explicit primitive Pythagorean triple survives the full local square test at
 
 \[
 \{2,3,5,7,11,19,61\}.
@@ -945,3 +945,53 @@ N(\gamma)=\frac{r^2+s^2}{d}.
 \]
 
 Here ε² is in {±1}. This is a global quartic relation between the Gaussian square root attached to (M,N) and the original Pythagorean parameters. It is an exact reformulation, not yet an obstruction or a solution. Its possible value is to expose a fixed Gaussian twist by 17·113 that can be compared directly with the existing genus-five/common-lift model.
+
+
+## 29. Corrected product-triple gcd, including the 5-adic branch
+
+The universal product identity gives the Pythagorean triple
+
+\[
+A=671H^2,\qquad B=3600ab,\qquad C=MN.
+\]
+
+Its primitive-leg gcd is
+
+\[
+g=\gcd(671H^2,3600ab).
+\]
+
+For a primitive Pythagorean triple, H is odd, 3 does not divide H, and gcd(H,ab)=1. Also gcd(671,3600)=1. Prime-by-prime valuation therefore gives the exact formula
+
+\[
+\boxed{
+g=\gcd(671,ab)\times
+\begin{cases}
+25,&5\mid H,\\
+1,&5\nmid H.
+\end{cases}}
+\]
+
+The q=11 and q=61 parts are still exactly the corresponding factors of gcd(671,ab): v_q(g)=1 if and only if q divides ab. The additional factor can only be 25, coming from the common 5² in H² and 3600.
+
+There is also a local 5-adic dichotomy. If 5 does not divide ab, then a,b are units and T=(a/b)² mod 5 is either 1 or 4. T=1 makes L₃(T)=L₄(T)=3842 ≡ 2 mod 5, nonsquare; hence T=4=-1, so 5 divides H. The 5-adic square equations then force 25 | H and v₅(M)=v₅(N)=1 (as proved in §27). Conversely, if 5 divides ab, primitivity gives 5 not dividing H, and M,N are 5-adic units. Thus every local solution lies in exactly one of the two branches
+
+\[
+5\mid H,\quad 25\mid H,\quad v_5(M)=v_5(N)=1,
+\]
+or
+\[
+5\mid ab,\quad 5\nmid H,\quad v_5(M)=v_5(N)=0.
+\]
+
+Consequently v₅(MN)=v₅(g) in either branch, so C=MN/g is always a 5-adic unit.
+
+The product-Euclid parameters make the two cases more explicit. Write the primitive product triple as
+\[
+A/g=u^2-v^2,\qquad B/g=2uv,\qquad C/g=u^2+v^2,
+\quad \gcd(u,v)=1.
+\]
+- If 5 | H, then v₅(g)=2, v₅(A/g)≥2, and B/g is a 5-adic unit. Hence u,v are units and u ≡ ±v mod 25.
+- If 5 | ab, then v₅(g)=0, A/g is a unit, and v₅(B/g)=2+v₅(ab)≥3. Hence exactly one of u,v is divisible by 5, to valuation 2+v₅(ab).
+
+This corrects the earlier coordinator shorthand g=gcd(671,ab), which is valid only in the branch 5 not dividing H. The explicit example in §23 is unaffected: H=12,930,961 is a 5-adic unit, so g=671 exactly. The q=11 and q=61 incidence lemmas in §§4 and 24 remain valid because the extra factor 25 is a unit at those primes.
