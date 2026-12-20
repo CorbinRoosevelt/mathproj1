@@ -1233,6 +1233,6 @@ where f₁ and f₂ are the two quartics above. The standard V₄ quotient decom
 \[
 J(\mathcal C_{\rm K})\sim E_H\times E_L\times J(C_3),
 \]
-with dimensions 1+1+3=5.
+with dimensions 1+1+3=5. The exact quartic-to-cubic substitutions for both genus-one quotients, the E_L\cong E_{MN} coordinate change, and the branch-locus checks are included in [the algebra audit](scripts/11_61_dh_eh_kummer_map_check.py).
 
-This is an alternate genus-five model built directly from the D_H-to-E_H map. Its relation to the previously recorded Stoll/GJ model and its quotient Jacobians should be checked before importing any rank or Chabauty result from that model.
+This is an alternate genus-five model built directly from the D_H-to-E_H map. The quotient-map identities and V₄ decomposition do **not** establish a birational identification or a finite-index comparison with the previously recorded Stoll/GJ model. Its relation to that model and its quotient Jacobians must be established before importing any rank, saturation, or Chabauty result from it.
