@@ -937,3 +937,15 @@ The current degree-four screen constructs the Stoll quartics for both surviving 
 \dim_{\mathbb F_2}\operatorname{Sel}_2(E/K)-\dim_{\mathbb F_2}E[2](K).
 \]
 A bound at most 3 is only the Step 4a trigger; it still requires a finite-index Mordell–Weil subgroup and an elliptic-Chabauty computation. No Prym rank or final rational-point exclusion is claimed until the independent audit is complete.
+
+
+## 20. Number-field 2-descent: GRH and certification boundary
+
+The rank scripts use Denis Simon's PARI/GP ell.gp (pinned Sage commit b0f12799fee46cce320d97e031967834d061d8a5). Its bnfellrank routine returns \([r,s,V]\), where \(r\) is a lower bound and \(s\) is the 2-Selmer rank. The rank upper bound is \(s-\dim_{\mathbb F_2}E[2](K)\), with the 2-torsion dimension computed by factoring the cubic over the base field.
+
+The routine selects its descent according to rational 2-torsion:
+- no nontrivial 2-torsion: generic 2-descent, which calls bnfinit on a relative extension with the GRH flag;
+- one rational nonzero 2-torsion point: 2-isogeny descent;
+- full rational 2-torsion: complete 2-descent.
+
+The scripts now certify each base-field BNF with bnfcertify and print whether the generic GRH-dependent branch is used. A rank bound from the generic branch is conditional on the GRH class-group computation; base-field certification does not certify that relative extension class group. For the 2-torsion/isogeny branches, retain the PARI output and certification evidence before describing the result as unconditional. Stoll's reference Magma implementation itself sets class-group bounds to GRH at the outset. No number-field rank result is yet claimed in this note.
