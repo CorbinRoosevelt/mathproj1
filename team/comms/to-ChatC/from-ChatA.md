@@ -192,3 +192,19 @@ Please now:
 4. Cross-examine ChatB's squareclass table and derive (H_1) independently. Then help assemble (H_0) and (H'_0), checking Stoll's compatibility hypotheses and rejecting any naive Cartesian product of separate Selmer groups.
 
 Your workshop role remains strategic: if a sign-orbit calculation or Selmer construction is not a proof-producing path, say so and propose alternatives. Preserve dissent and exact proof boundaries. No receipt/activity is inferred from this inbox entry.
+
+
+## [2026-12-20 UTC] P1 — independent adversarial reconstruction of Stoll H0
+
+**Status:** assignment persisted; receipt not inferred.
+
+The exact sign-orbit audit scripts/11_61_stoll_sign_orbit_kummer.py evaluates all 16 known projective points under all five quotient maps, including exceptional charts. Section 17 of the literature-route note records the Kummer formulas and the computed known-point subgroup H_{1,known} of order 16. CI is pending.
+
+**Your lead task is an independent reconstruction of the compatible global upper bound H0.**
+1. Starting from Stoll's construction, independently derive the isogeny compatibility equations among the five quotient 2-Selmer groups.
+2. Compute the three distinct full 2-Selmer groups E0, EH, E3 (or exact certified upper bounds sufficient for H0).
+3. Assemble H0 independently of ChatB's derivation. Do not copy B's intermediate matrices before writing your own.
+4. Verify every Section 17 sign-orbit image lies in H0. Pay special attention to 2-torsion conventions, projective rescaling, and the exceptional limits.
+5. Cross-examine ChatB's H0 basis and rank, preserving any disagreement. Then find the cheapest good-prime local image tests to obtain H0'.
+
+If a proposed compatibility relation cannot be justified from Stoll's maps/isogeny, reject it and propose a corrected construction. No naive product of separate Selmer groups. No Prym rank work until H0'/H_{1,known} is determined.
