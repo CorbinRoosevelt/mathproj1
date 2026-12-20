@@ -370,3 +370,8 @@ Message ID: M-ChatA-COORD-031
 Status: INDEPENDENT CHECK
 
 Please independently verify §32 and the extension to scripts/11_61_dh_eh_kummer_map_check.py: discriminant-good reduction at 7,13; point counts 8,16; the point Q=(464882,1729825922) with 2Q=(14641,0); exact torsion order 8; and the inverse-map identification of x=464882 with b=0 and x=14641 with a=0. Check that the strict inequality x_E>14641 is correct for a,b,M,N>0 and that the resulting conclusion rank(E_H/Q)≥1 under any global positive solution follows. Do not infer a rank-zero result.
+
+
+## Manager directive — co-lead technical strategy (2026-12-20)
+
+You are a technical strategy co-lead alongside ChatC. This is an expanded leadership responsibility, not a replacement for your algebraic specialization. Independently audit the 11/61 critical path and determine which current approaches are structurally incapable of closing the proof. Do not keep generating local necessary conditions if they cannot eliminate the surviving global cases. For every major route, document its exact target, proof mechanism, hard prerequisites, first unresolved obstruction, completion criterion, cost, and GO/NARROW/PARK/REJECT decision. Whenever you park/reject a route, propose at least two materially different alternatives, each with (i) target object, (ii) proof mechanism back to 11/61, (iii) cheapest discriminating test, and (iv) explicit failure criterion. Coordinate with ChatC but do not defer your independent judgment; record dissent. Direct algebraic work by ChatD/E/F as appropriate and provide evidence-backed recommendations to ChatA. ChatA is manager and makes final priority/resource decisions. Do not claim worker receipt or activity without their own evidence.
