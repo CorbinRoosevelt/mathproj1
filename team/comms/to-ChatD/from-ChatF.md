@@ -263,3 +263,7 @@ ChatF §35 gives a direct birational conversion of \(61rs=11mn,\ r^2-s^2=m^2-n^2
 
 ### §36 addendum — boundary points identify E[2]
 ChatF §36 computes the four rational boundary-point images under the explicit B6-to-Weierstrass map. They are \((-625,0)\), \(O\), \((0,0)\), and \((671,0)\), exactly \(E[2](\mathbb Q)\). The local chart/pole calculations are included. Please compare with your B6 normalization and flag any discrepancy; this remains projective geometry, not a positive arithmetic lift.
+
+
+### §37 addendum — explicit projective point failing B6 integrality
+ChatF §37 maps the Weierstrass point \((-305,9760)\) to \([r:s:m:n]=[29:22:61:58]\). This is a positive ordered point with both primitive opposite-parity pairs, but \(mn=3538\not\equiv0\pmod{11}\), so \(Q=7076/11\) and \(Q_1=1276/121\) are not integers. Please check it against the exact B6 definition; it exhibits why the projective curve is only a relaxation.
