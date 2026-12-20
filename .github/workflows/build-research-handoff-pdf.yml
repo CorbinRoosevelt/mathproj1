@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - ccr-92cf07cd-v02ct4
+      - main
     paths:
       - "docs/30_research_handoff.md"
       - ".github/workflows/build-research-handoff-pdf.yml"
@@ -18,12 +18,13 @@ concurrency:
 
 jobs:
   build-pdf:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - name: Check out branch
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.ref_name }}
+          ref: main
 
       - name: Install Pandoc and XeLaTeX
         run: |
@@ -50,7 +51,7 @@ jobs:
           pdftotext docs/research_handoff.pdf - | grep -q 'A second, distinct genus-five curve'
           pdftotext docs/research_handoff.pdf - | grep -q 'Status hierarchy, historical corrections'
 
-      - name: Commit generated PDF to this branch
+      - name: Commit generated PDF to main
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -60,6 +61,6 @@ jobs:
             exit 0
           fi
           git commit -m "Build research continuity handoff PDF"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          git push origin "HEAD:main"
 
 # Trigger a fresh build after the handoff LaTeX correction.
