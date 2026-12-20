@@ -716,3 +716,5 @@ The full genus-nine cover is also now structurally understood to have \(\operato
 - [Degree-four Stoll model/T-class table](reports/11_61_stoll_biquadratic_Tclass_table.md) — lists the eight K-models, ten P0/P1 twists, exact T-class labels, and quadratic subfields.
 
 - [11/61 quadratic-only Prym rank screen](scripts/11_61_stoll_quadratic_only_prym_rank.py) — fast first pass over the eight twists descending to quadratic subfields; skips the two full-quartic models so their more expensive descents can be isolated.
+
+**Number-field rank caveat:** the PARI bnfellrank screens certify base-field BNFs with bnfcertify and label the generic 2-torsion-free branch as GRH-dependent; do not treat a generic-branch upper bound as unconditional.
