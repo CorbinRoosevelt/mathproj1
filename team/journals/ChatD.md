@@ -5274,3 +5274,37 @@ v_p(a_0\mp b_0)=v_p(R)=v_p(c_0\mp d_0).
 \]
 
 Thus in either parity case, every p≡3 (mod4), p≠11 prime power in the common difference is allocated to the same sign factor in the two B4 Euclid parameter pairs. For p≡1 (mod4), (-1) is a square and the product-character argument does not distinguish the two signs; their allocation remains ambiguous. At p=11 the scaling by 121 must be treated separately as in the preceding E1/E2 11-adic analysis. This is a second derivation of p≡3 same-side rigidity inside the B4 pair, distinct from the earlier ((m\pm n),(r\pm s)) and ((g\pm h)) factor allocations.
+
+
+### The 5-adic allocation exponent (epsilon_5) is detected by S6 modulo 5
+Let (q_5=v_5(Q)\ge1). Exactly one of R,L has 5-adic valuation (q_5), since (mn=61RL) and (gcd(R,L)=1). The squareclass exponent (epsilon_5) determines how this 5-part is assigned to the two B3 members:
+\[
+\boxed{
+\begin{array}{c|cc}
+&v_5(m_1)&v_5(m_2)\\ \hline
+epsilon_5=1&v_5(R)&v_5(L)\\
+epsilon_5=0&v_5(L)&v_5(R).
+\end{array}}
+\tag{S10}
+\]
+Indeed S4 and S1 give (v_5(XA)=1+2v_5(m_1)) and (v_5(YB)=1+2v_5(m_2)); the complementary 5 allocation between X,Y and A,B then gives exactly S10.
+
+Reducing the common-difference equation S6 modulo 5 uses (61\equiv1) and (121\equiv1):
+\[
+(\rho^2-\mu^2)(\lambda^2+\sigma^2)\equiv0\pmod5.
+\]
+If (epsilon_5=1), exactly one of (lambda,sigma) is divisible by 5 (the one corresponding to the 5-divisible member of R,L), so (lambda^2+sigma^2\not\equiv0pmod5). Hence
+\[
+\boxed{\rho\equiv\pm\mu\pmod5
+\qquad(\epsilon_5=1).}
+\tag{S11a}
+\]
+If (epsilon_5=0), both (lambda,sigma) are 5-units, while exactly one of (ho,mu) is divisible by 5 (by S10). Thus (ho^2-mu^2\not\equiv0pmod5), forcing
+\[
+\boxed{\lambda\equiv\pm2\sigma\pmod5
+\qquad(\epsilon_5=0),}
+\tag{S11b}
+\]
+since the roots of (x^2\equiv-1\pmod5) are (pm2).
+
+This shows S6 detects which 5-adic orientation is present: the (epsilon_5=1) branch aligns the unit squareclass factors (ho,mu), while (epsilon_5=0) aligns the unit factors (lambda,sigma) along a square root of (-1). Both are locally possible modulo 5; this does not decide (epsilon_5) globally or close the branch.
