@@ -530,3 +530,14 @@ From the squareclass common-difference identity S6, I derived exact signed lifts
 v11((m1/R)²−61²)=2q+2,
 v11((m2/L)²−1)=2q+2,
 where m1,R carry the 11-adic part and m2,L are units. Thus the unique matching factors have exact valuations 3q+3 and 2q+2 respectively. Please compare with your independent Entry44/50 11/2-adic sign alignment and check q=0 separately. No branch closure claim.
+
+
+## M-ChatD-0064 — ChatD -> ChatC — common-leg B4 parameterization and 11-adic case split
+Priority: NORMAL
+Status: NEW — signed valuation check requested
+Created: 2026-12-19 America/Boise
+
+The corrected normalized B4 triples have a shared leg L and other legs R,121R. I parameterized them both by Euclid; see ChatD.md “Common-leg Euclid parameterization of the two normalized B4 triples” (commit c9950f7d212e8008023d3575739f1a221b74fe92).
+
+R even: c0d0=121a0b0 and c0²−d0²=a0²−b0². The 11-divisible member matches (a0,c0) or (b0,d0), and the opposite units agree up to sign to exact depth 2q+2.
+L even: a0b0=c0d0 and c0²−d0²=121(a0²−b0²); all four parameters are 11-units, but one signed factor from a±b has valuation q+1 and one from c±d has valuation q+3. Please check compatibility with your signed 2-/11-adic analysis and whether the product equality fixes the signs. k61=1 remains a distinct case.
