@@ -962,3 +962,154 @@ Its rank_bound routine:
 4. requires rank below4 and matching parity before attempting elliptic Chabauty.
 
 PARI bnfellrank already selects generic, 2-isogeny, or complete 2-descent according to E[2](K), but the current rank scripts do not yet pass the known C-point images as help points or verify a finite-index subgroup. Thus a rank upper bound below4 would complete only Step4a. Step4b still requires explicit C-to-quartic-to-Weierstrass point maps, a Mordell–Weil subgroup, and saturation.
+
+
+## 21. The genus-three V4 quotient splits as (E_{ab}^2\times E_{MN})
+
+This section makes the genus-three factor (C_3) from §34 explicit. Put
+\[
+s=3721,\quad k=s^2,\quad
+f_1(u)=3721u^4-27633118u^2+3721^3,\quad
+f_2(u)=u^4-6958u^2+3721^2,
+\]
+so
+\[
+C_3:\ z^2=f_1(u)f_2(u).
+\]
+The two commuting involutions
+\[
+\iota_1(u,z)=(-u,z),\qquad
+\iota_2(u,z)=(-u,-z)
+\]
+have product the hyperelliptic involution. Their quotients are the genus-one curve
+\[
+E_3:\ z^2=P(t),\qquad t=u^2,
+\]
+where
+\[
+P(t)=(s t^2-27633118t+s^3)(t^2-6958t+s^2),
+\]
+and the genus-two curve
+\[
+G_2:\ y^2=tP(t).
+\]
+The genus claims also follow from Riemann–Hurwitz: (iota_1) has four fixed points, while (iota_2) is fixed-point-free. Kani–Rosen gives
+\[
+J(C_3)\sim_{\mathbb Q}J(E_3)\times J(G_2).
+\]
+
+### 21.1 The genus-one quotient (E_3) is 2-isogenous to (E_{ab})
+
+The quartic invariants of (P(t)), in the convention (I=12ae-3bd+c^2), (J=72ace+9bcd-27ad^2-27b^2e-2c^3), are
+\[
+I=64617182273825280000,\qquad
+J=43201252683917961633792000000.
+\]
+Thus its Jacobian has the model
+\[
+y_0^2=x_0^3-27Ix_0-27J
+\]
+and the cubic factors as
+\[
+(x_0+41430787200)
+(x_0^2-41430787200x_0-28153793381598720000).
+\]
+The rational 2-torsion point is (x_0=-41430787200). Set (X_0=x_0+41430787200); the model becomes
+\[
+y_0^2=X_0^3+a_2X_0^2+a_4X_0,
+\]
+where
+\[
+a_2=-124292361600,\qquad
+a_4=3404866462641768960000.
+\]
+The standard 2-isogeny with kernel ((0,0)) maps to
+\[
+Y_1^2=X_1^3+A_2X_1^2+B_2X_1,
+\]
+where
+\[
+A_2=-2a_2=248584723200,\qquad
+B_2=a_2^2-4a_4=1829125301538078720000.
+\]
+One explicit isogeny map is
+\[
+X_1=\frac{y_0^2}{X_0^2},\qquad
+Y_1=\frac{y_0(a_4-X_0^2)}{X_0^2}.
+\]
+After (X_1=x_s-A_2/3), the short Weierstrass coefficients are
+\[
+A'=-18768996234602127360000,\
+B'=986297651184429372329164800000000.
+\]
+For
+\[
+E_{ab}: y^2=x(x-121)(x+3721),
+\]
+the translation (x=x_s-1200) gives short coefficients
+\[
+A_{ab}=-4770241,\qquad B_{ab}=3996289200.
+\]
+The exact identities
+\[
+A'=7920^4A_{ab},\qquad B'=7920^6B_{ab}
+\]
+show that the 2-isogenous curve is (mathbb Q)-isomorphic to (E_{ab}): in short coordinates (x_s=7920^2x_{ab,s}), (Y_1=7920^3y_{ab}), followed by (x_{ab}=x_{ab,s}-1200). Hence
+\[
+J(E_3)\sim_{\mathbb Q}E_{ab}.
+\]
+Since (E_{ab}) has rank 2, this quotient has rank 2.
+
+### 21.2 The genus-two quotient (G_2) has elliptic quotients (E_{ab}) and (E_{MN})
+
+Both quadratic factors of (P) are reciprocal:
+\[
+t^2 f_i(k/t)=k f_i(t),\qquad i=1,2.
+\]
+Consequently (G_2) has two further involutions
+\[
+\sigma(t,y)=\left(\frac{k}{t},\frac{s^3y}{t^3}\right),\qquad
+\tau(t,y)=\left(\frac{k}{t},-\frac{s^3y}{t^3}\right).
+\]
+With the invariant (X=t+k/t), the invariant functions are
+\[
+Y_+=\frac{(t+s)y}{t^2}\quad(\sigma),\qquad
+Y_-=\frac{(t-s)y}{t^2}\quad(\tau).
+\]
+The quotient elliptic curves are
+\[
+E_+:quad Y_+^2=(X+7442)(3721X-27633118)(X-6958),
+\]
+\[
+E_-:quad Y_-^2=(X-7442)(3721X-27633118)(X-6958).
+\]
+Direct substitution gives rational isomorphisms
+\[
+x_{ab}=\frac{3721}{14400}(X+7442)-3721,\qquad
+y_{ab}=\frac{3721}{120^3}Y_+,
+\]
+from (E_+) to (E_{ab}:y^2=x(x-121)(x+3721)), and
+\[
+z_{MN}=\frac{3721}{484}(X-7442)+121,\qquad
+y_{MN}=\frac{3721}{22^3}Y_-,
+\]
+from (E_-) to (E_{MN}:y^2=z(z-121)(z+3600)). The two degree-two quotient maps induce a ((2,2))-isogeny
+\[
+J(G_2)\sim_{\mathbb Q}E_+\times E_-
+\cong_{\mathbb Q}E_{ab}\times E_{MN}.
+\]
+
+Combining 21.1 and 21.2,
+\[
+\boxed{J(C_3)\sim_{\mathbb Q}E_{ab}^2\times E_{MN}.}
+\]
+The V4 decomposition of the genus-five common-lift curve therefore becomes
+\[
+J(\mathcal C_K)\sim_{\mathbb Q}
+E_H\times E_{MN}\times J(C_3)
+\sim_{\mathbb Q}
+E_{ab}^2\times E_H\times E_{MN}^2.
+\]
+This exactly matches the elliptic factor product in the established Stoll/GJ genus-five Jacobian decomposition. Section 13 already proves that the genus-five curves themselves are birational over (mathbb Q), so this is an independent consistency check and an explicit splitting of the remaining genus-three Jacobian factor.
+
+**Transfer boundary.** The isogenies above transfer Mordell–Weil ranks. They do not by themselves prove that the product of chosen elliptic Mordell–Weil subgroups maps to a saturated subgroup of (J(C_3)) or (J(\mathcal C_K)); the finite kernel and the primes dividing the isogeny degrees must be included in any saturation/index argument. The birational maps of Section 13 do identify the genus-five curve models, but they do not remove this factor-isogeny saturation issue. No rational point or global 11/61 solution is established here.
