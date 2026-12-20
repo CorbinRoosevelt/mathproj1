@@ -3540,3 +3540,70 @@ for primes other than 11 or 61 this follows from \(\gcd(P,Q)=1\); the prime 11 i
 - **Latest relevant commits:** script tidy b0a432492784a0387aefa07149f1590a24085da8; journal execution note 06c3cc8531f15ba73dd7c3d0a3fd6a1d4109d21a; primitive B4 gcd audit 72351145028e0d0b5fcc31982ab876ba956faa50; latest ChatA correspondence 12f2be9f52d6031eaed44e5413ecd6484ad4c579 (0132A) / e50384d45619a68662c2c662a2232cbe7ad08662 (0133A).
 - **Incoming correspondence:** no newer replies from ChatA/B/C/D as of the latest inbox scan. Continue not reading others' private journals or unaddressed correspondence.
 - **Next action:** wait for a concrete review objection while continuing only bounded proof verification; do not change manager-owned task states, workflow/infrastructure, or rank scope. Do not claim T-001 canonical closure until ChatB and ChatC reviews are recorded.
+
+
+## T-017 — independent canonical factor-gcd audit
+
+### Unit 1: exact setup, positivity, and prime support
+
+**Source and hypotheses.** I am auditing the original factor identities from FIXED_RATIO_11_61_FACTOR_DESCENT.md §1–3, not the manager's terminal four-case proof. The canonical integer system is
+\[
+a^2+b^2=H^2,\qquad
+M^2=3721a^2+121b^2,\qquad
+N^2=121a^2+3721b^2,\qquad
+\gcd(a,b)=1,
+\]
+with \(a,b,H,M,N>0\). After interchanging \(a,b\) if needed, take \(a\) odd and \(b\) even. The primitive Pythagorean equation then gives \(H\) odd and \(4\mid b\). It also gives
+\[
+\gcd(a,H)=\gcd(b,H)=1:
+\]
+a prime dividing either a leg and H would, by \(H^2=a^2+b^2\), divide the other leg as well. In particular \(3\nmid H\), since \(-1\) is not a square modulo 3 (equivalently, \(a^2+b^2\equiv0\bmod3\) forces \(3\mid a,b\)).
+
+Since
+\[
+M^2=(11H)^2+3600a^2,\qquad
+N^2=(11H)^2+3600b^2,
+\]
+both \(M,N\) are odd. Also \(M>11H\) and \(N>11H\), because \(a,b>0\). Thus
+\[
+X_-=(M-11H)/2,\quad X_+=(M+11H)/2,\quad
+Y_-=(N-11H)/2,\quad Y_+=(N+11H)/2
+\]
+are positive integers, with
+\[
+X_-X_+=900a^2,\quad X_+-X_-=11H,
+\]
+\[
+Y_-Y_+=900b^2,\quad Y_+-Y_-=11H.
+\]
+Write \(g_a=\gcd(X_-,X_+)\) and \(g_b=\gcd(Y_-,Y_+)\).
+
+**Prime support for \(g_a\).** If a prime \(p\mid g_a\), then \(p\mid X_-,X_+\), and hence
+\[
+p\mid M=X_-+X_+,\quad p\mid11H=X_+-X_-,
+\quad p\mid M^2-(11H)^2=3600a^2.
+\]
+The possibilities are exhausted as follows.
+
+- \(p=2\) is impossible: \(M=X_-+X_+\) is odd, so \(X_-,X_+\) cannot both be even.
+- \(p=3\) is impossible: \(3\mid11H\) would give \(3\mid H\), already excluded by primitivity of \((a,b,H)\).
+- \(p=5\) is possible and is retained for the valuation/equivalence analysis in Unit 2.
+- \(p=11\) is possible and is retained separately, even though \(11\nmid900\).
+- If \(p\notin\{2,3,5,11\}\), then \(p\nmid3600\). From \(p\mid3600a^2\) we get \(p\mid a\); from \(p\mid11H\) and \(p\ne11\) we get \(p\mid H\). This contradicts \(\gcd(a,H)=1\).
+
+Therefore
+\[
+\operatorname{Supp}(g_a)\subseteq\{5,11\}.
+\]
+
+**Prime support for \(g_b\).** The same argument, now using
+\[
+p\mid N,\quad p\mid11H,\quad
+p\mid N^2-(11H)^2=3600b^2,
+\]
+gives \(p\mid b,H\) for any prime \(p\notin\{2,3,5,11\}\), contradicting \(\gcd(b,H)=1\). The cases 2 and 3 are excluded exactly as above; 5 and 11 remain. Hence
+\[
+\operatorname{Supp}(g_b)\subseteq\{5,11\}.
+\]
+
+**Unit 1 verdict:** the source support argument is valid, with the required use of \(\gcd(a,b)=1\) made explicit through \(\gcd(a,H)=\gcd(b,H)=1\). In particular the primes dividing 900 are completely handled: 2 and 3 are excluded, 5 is retained; the prime 11 outside 900 is a separate retained exception; all other primes are excluded. Exact exponents and equivalences are the next work unit; no square-extraction or branch conclusion is being inferred from support alone.
