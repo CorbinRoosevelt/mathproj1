@@ -160,12 +160,12 @@ Hence (399mid ab) and (g=gcd(671,ab)=671), with (v_{11}(ab)=v_{61}(ab)=1).
 For the three square right sides (H^2,M^2,N^2), where
 (M^2=3721a^2+121b^2) and (N^2=121a^2+3721b^2), the local checks at every prime in ({2,3,5,7,11,19,61}) are:
 
-- (p=2): all three are (1mod8), hence squares in (mathbb Z_2).
-- (p=3,5): all three are (1mod p).
+- (p=2): all three are (1\bmod8), hence squares in (mathbb Z_2).
+- (p=3,5): all three are (1\bmod p).
 - (p=7): residues are ((1,2,4)), all nonzero squares.
-- (p=11): residues are ((1,3,0)); (N^2) has valuation exactly 2 and (N^2/11^2equiv5mod11), a square.
+- (p=11): residues are ((1,3,0)); (N^2) has valuation exactly 2 and (N^2/11^2equiv5\bmod11), a square.
 - (p=19): residues are ((4,9,7)), all nonzero squares.
-- (p=61): residues are ((4,0,57)); (M^2) has valuation exactly 4 and (M^2/61^4equiv46mod61), a square. The other two are unit squares.
+- (p=61): residues are ((4,0,57)); (M^2) has valuation exactly 4 and (M^2/61^4equiv46\bmod61), a square. The other two are unit squares.
 
 All stated unit roots are simple, so the corresponding local square roots lift by Hensel. In the product-triple normalization, (v_{11}(MN)=1), (v_{61}(MN)=2), and therefore (v_{11}(MN/g)=0), (v_{61}(MN/g)=1). This realizes simultaneously the ordinary (q=11,k_q=1) branch and the exceptional (q=61,k_q=1) cancellation branch, while retaining the primitive Pythagorean parametrization and the known (399)-support.
 
@@ -209,7 +209,7 @@ S\equiv R^2(R^2+484d^2)\pmod{3721}.
 ]
 Thus cancellation forces (1+484(d/R)^2\equiv0\pmod{3721}), whose two roots are (d/R\equiv31,3690=-31\pmod{3721}).
 
-**If 61 divides b:** exactly one of r-s,r+s is divisible by 61. Write that factor as (61d), and take (R=r) (a 61-unit). Then (a=2rs) and (eta=b/61) give, in either sign placement,
+**If 61 divides b:** exactly one of r-s,r+s is divisible by 61. Write that factor as (61d), and take (R=r) (a 61-unit). Then (a=2rs) and (\beta=b/61) give, in either sign placement,
 [
 \frac{a^2+121\beta^2}{4R^4}\equiv P(d/R)\pmod{3721},
 \quad P(X)=1-122X+121X^2+61X^3.
