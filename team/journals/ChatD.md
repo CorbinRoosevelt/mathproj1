@@ -5529,3 +5529,33 @@ Here (q_5=v_5(Q)\ge1); (q_{11}=v_{11}(Q)\ge0); (v_2(R)+v_2(L)=v_2(mn)\ge2), with
 The 61 exponent is also the exact alignment label: (delta_{61}=1) means the 61-divisible member of (m,n) is the 11-divisible member (m_1); (delta_{61}=0) means it is the 11-unit member (m_2). This remains true when (k_{61}=1), where R,L are both 61-units and the unique 61 factor is the explicit S5 coefficient.
 
 **Residual boundary:** the only unbounded local parameter in this table is (t_5) in the ((epsilon_5,delta_{61})=(0,0)) case. No separate lemma bounds (t_5), so it must not be described as controlled or finite. All four binary combinations are still compatible with the stated local equations at the recorded precisions.
+
+
+### Full gcd pattern among the four squareclass parameters
+The S4 factors have a stronger gcd structure than the within-pair coprimalities:
+\[
+\boxed{
+\gcd(\lambda,\mu)=\gcd(\rho,\sigma)=
+\gcd(\lambda,\rho)=\gcd(\lambda,\sigma/2)=
+\gcd(\mu,\rho)=\gcd(\mu,\sigma)=
+\gcd(\rho,\lambda/2)=1,}
+\]
+and the concise equivalent statement is
+\[
+\boxed{
+\lambda=2\lambda_0,\quad
+\sigma=2\sigma_0,quad
+\gcd(\lambda_0,\sigma_0,\mu,\rho)=1
+\text{ pairwise}.}
+\tag{S17}
+\]
+In particular (gcd(\lambda,\sigma)=2), and after dividing the two even parameters by 2, all four positive integers (lambda_0,sigma_0,mu,ho) are pairwise coprime.
+
+Proof:
+- S12 gives (lambda,sigma) even and (mu,ho) odd; S13 gives (min(v_2(\lambda),v_2(\sigma))=1), so their gcd has 2-adic valuation exactly 1.
+- The within-pair gcds (gcd(\lambda,\mu)=gcd(\rho,\sigma)=1) follow from (gcd(X,Y)=gcd(A,B)=1).
+- A common odd prime (p) of λ and ρ would divide both X and A, so (p\mid\gcd(X,A)\mid61). But the (delta_{61}) valuation table shows λ and ρ cannot both contain 61: their 61-valuations are (v_{61}(R)) and (v_{61}(L)), whose product supports are disjoint. Hence (gcd(\lambda,\rho)=1). Similarly a common prime of μ and σ would divide (gcd(Y,B)\mid61), but their 61 valuations are the disjoint (v_{61}(R),v_{61}(L)); hence (gcd(\mu,\sigma)=1).
+- A common odd prime (p\ne61) of λ and σ would divide both (m_1) and (m_2) through S5, contradicting (gcd(m_1,m_2)=1). At p=61, λ and σ cannot both contain 61 because their valuations again come from the disjoint R,L. Thus no odd prime divides both λ and σ, and (gcd(\lambda,\sigma)=2).
+- A common odd prime of μ and ρ likewise divides both m2 and m1, and p=61 is excluded by their complementary 61 placements. Since μ,ρ are odd, (gcd(\mu,\rho)=1).
+
+The displayed cross-pair gcds and within-pair gcds exhaust all six pairings of (lambda_0,sigma_0,mu,ho), proving pairwise coprimality in S17. This is an exact integer gcd statement, not merely a prime-support statement.
