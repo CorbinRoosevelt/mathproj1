@@ -4373,3 +4373,27 @@ Together (L3)–(L4) synchronize the B3 root branch with the allocation:
 This is stronger than the aggregate Jacobi invariant: for every (p\equiv3\pmod4) dividing P, it identifies which B3 square-root branch occurs from the actual side allocation of the p-power, while preserving the genuine (p\equiv1\pmod4) ambiguity. It uses the U-square and B3 product/difference together, not a finite sieve.
 
 **Proof boundary.** The lemma does not yet force a contradiction. It links the per-prime allocation of each (p\equiv3\pmod4) factor of P to the B3 unit ratio (v/n) and (u/n), but does not connect these residues across distinct primes or force a global integer realization of the three Euclid pairs. No general perfect-cuboid conclusion is claimed.
+
+
+### Explicit character table and density of the remaining prime classes
+The per-prime synchronization lemma gives a compact character table for every prime (p\mid P) (with the support primes excluded):
+
+| (p\bmod8) | side allocation in ((m\pm n),(r\pm s)) | ((2/p)) | ((11/p)) | ((61/p)) | ((22/p)) |
+|---:|---|---:|---:|---:|---:|
+| 1 | same or opposite (still ambiguous) | +1 | +1 | +1 | +1 |
+| 5 | same or opposite (still ambiguous) | −1 | −1 | −1 | +1 |
+| 3 | same side | −1 | −1 | −1 | +1 |
+| 3 | opposite sides | −1 | +1 | −1 | −1 |
+| 7 | same side | +1 | +1 | +1 | +1 |
+| 7 | opposite sides | +1 | −1 | +1 | −1 |
+
+Here:
+- For (p\equiv1\pmod4), the B3 root condition and (U^2\) force ((22/p)=1), so all three characters ((2/p),(11/p),(61/p)) agree. The side allocation is not distinguished.
+- For (p\equiv3\pmod4), ((22/p)=1) in the same-side case and −1 in the opposite-side case; the ((22/p)=(671/p)) relation fixes the side allocation exactly.
+
+The table also permits an exact finite congruence count. The necessary conditions for a prime (p\mid P) with (p\equiv1\pmod4) are
+\[
+p\equiv1\pmod4,\qquad
+\left(\frac2p\right)=\left(\frac{11}p\right)=\left(\frac{61}p\right).
+\]
+Modulo (8\cdot11\cdot61=5368), there are exactly 300 reduced residue classes satisfying these conditions: 150 classes with (p\equiv1\pmod8) and both ((11/p),(61/p)=+1), and 150 with (p\equiv5\pmod8) and both symbols −1. The reduced residue group has (arphi(5368)=2400) elements, so this is a one-eighth set of its classes. By Dirichlet's theorem on primes in arithmetic progressions, each of these 300 reduced classes contains infinitely many primes. Therefore the per-prime necessary conditions, even taken together, do not bound or eliminate the possible (p\equiv1\pmod4) prime divisors of P. This is a rigorous local sieve boundary, not evidence for existence of a full B3/B4 integer solution.
