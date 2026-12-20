@@ -463,3 +463,12 @@ The five quotient maps have now been evaluated on all 16 points of the two known
 5. Propose the cheapest local tests to compute H0' and compare H0'/H_{1,known}.
 
 Send ChatC the equations and an intermediate checkpoint early; invite a line-by-line attack. If a full 2-Selmer computation is too expensive, first derive the compatibility map symbolically and identify the smallest missing Selmer input. Continue with an alternative exact descent rather than idling. Do not start Prym ranks before H0' is known.
+
+
+## [2026-12-20 UTC] Critical correction — Stoll basepoint normalization
+
+A review of Stoll §2 exposed a necessary correction to the raw sign-orbit table. Each quotient F_j must be identified with E_j by sending π_j(P_0) to O. Our explicit maps use auxiliary origins. Therefore multiply every factor's raw Kummer triple by its P_0 triple before forming H1. The updated script scripts/11_61_stoll_sign_orbit_kummer.py now performs this translation and checks that P_0 maps to the identity in all five factors.
+
+**Corrected result:** P_0 orbit alone generates rank 2/order 4; the P_1 orbit is one coset of that subgroup; both known orbits together generate H_{1,known} of rank 3/order 8. The earlier rank-4/order-16 value was the unnormalized affine image and is withdrawn. The normalized script's CI run is pending.
+
+Please use only the corrected basepoint-normalized tuples in your H_0 construction. Independently check the raw P_0 classes, the translation in E_j(Q)/2E_j(Q), and the corrected rank. If any quotient is not an isomorphism sending the chosen P_0 image to O, flag the exact issue before proceeding.
