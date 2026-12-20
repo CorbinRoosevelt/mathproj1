@@ -1007,3 +1007,35 @@ A/g=u^2-v^2,\qquad B/g=2uv,\qquad C/g=u^2+v^2,
 - If 5 | ab, then v₅(g)=0, A/g is a unit, and v₅(B/g)=2+v₅(ab)≥3. Hence exactly one of u,v is divisible by 5, to valuation 2+v₅(ab).
 
 This corrects the earlier coordinator shorthand g=gcd(671,ab), which is valid only in the branch 5 not dividing H. The explicit example in §23 is unaffected: H=12,930,961 is a 5-adic unit, so g=671 exactly. The q=11 and q=61 incidence lemmas in §§4 and 24 remain valid because the extra factor 25 is a unit at those primes.
+
+
+## 30. Additional small-prime allocation between H and ab
+
+The finite local analysis below 409 gives a further necessary allocation condition, distinct from the support theorem in §26. For
+
+\[
+p\in\{5,13,17,29,37,53\},
+\]
+
+a local solution with p not dividing ab must have p dividing H. Since gcd(H,ab)=1, each such prime is allocated to exactly one of H or ab. At p=5 the stronger conclusion is 25 | H whenever 5 does not divide ab.
+
+For p in {5,13,29,37,53}, the only nonzero square T for which all four Lᵢ(T) are quadratic residues (zero allowed) is T=-1. The lifts are explicit: T=624=-1+5⁴ at p=5, and T=p²-1 for p in {13,29,37,53}. In each case T is a p-adic square, 1+T is a square, and the two remaining forms are p-adic squares; at p=5 their valuations are exactly 2 with square unit parts.
+
+At p=17, the residue-compatible T values are 1 and -1. The T=-1 branch lifts via T=17²-1 and forces 17 | H. The T=1 branch does not lift: write T=1+17k. Since L₃(1)=L₄(1)=3842=17·226, square-lifting would require both valuations to be at least 2, hence
+
+\[
+5+15k\equiv0\pmod{17},\qquad
+5+2k\equiv0\pmod{17}.
+\]
+
+The first requires k=11 mod 17 and the second k=6 mod 17, impossible. Thus every locally soluble p=17 unit branch has T=-1 and 17 | H.
+
+Consequently any global solution must satisfy
+
+\[
+\boxed{
+5\cdot13\cdot17\cdot29\cdot37\cdot53\mid H\,ab,
+}
+\]
+
+with the sharper alternative 5 | ab or 25 | H at p=5. This does not force any of these primes individually into ab; it records a finite allocation constraint between the primitive hypotenuse and the two primitive legs. The checker verifies the residue lists and the p=17 lift incompatibility.
