@@ -5257,3 +5257,20 @@ The 61-adic alternatives are encoded by whether the 61-part of the divided B4 pa
 In Case I, if 61|R then the full (61^{k_{61}-1}) in (a_0b_0) is carried by one of a0,b0 and the corresponding factor in c0d0 (since 121 is a 61-unit). If 61|L, then a0,b0,c0,d0 are 61-units and the differences (a_0^2-b_0^2), (c_0^2-d_0^2) carry the full (61^{k_{61}-1}). Case II has the analogous split with (L=2a_0b_0=2c_0d_0) and the two differences (R,121R).
 
 These Euclid systems are compatible with the exact squareclass equations S4–S9, but no elementary contradiction has yet been extracted from E1 or E2. They provide a concrete alternative residual for an independent descent attempt, while retaining (k_{61}=1) as a distinct case.
+
+
+### Same-side prime-power allocation in the two common-leg Euclid factorizations
+The E1/E2 parameterization also determines the sign side for every odd (p\equiv3\pmod4) dividing the shared even/odd difference, except for the special p=11 factor in the 121 multiplier.
+
+**Case I (R even):** (L=a_0^2-b_0^2=c_0^2-d_0^2), (c_0d_0=121a_0b_0). Fix odd (p\equiv3\pmod4), (p\ne11), dividing L. The gcd conditions make (a_0,b_0,c_0,d_0) p-units. If p divides (a_0-b_0), then (a_0\equiv b_0) and (a_0b_0) is a square mod p. Since (121) is also a square, (c_0d_0) is a square. Together with (c_0^2\equiv d_0^2), this forces (c_0\equiv d_0), so p divides (c_0-d_0). If p divides (a_0+b_0), then (a_0b_0) is a nonsquare, so (c_0d_0) is a nonsquare; this forces (c_0\equiv-d_0), hence p divides (c_0+d_0). The exact valuations also agree:
+\[
+v_p(a_0\mp b_0)=v_p(L)=v_p(c_0\mp d_0)
+\]
+for the corresponding sign, since each factor pair is coprime and p does not divide 121.
+
+**Case II (L even):** (R=a_0^2-b_0^2), (c_0^2-d_0^2=121R), and (a_0b_0=c_0d_0). Let odd (p\equiv3\pmod4), (p\ne11), divide R. If p divides (a_0-b_0), then (a_0b_0) is a square, so (c_0d_0) is a square; because (c_0^2\equiv d_0^2), this forces p to divide (c_0-d_0). If p divides (a_0+b_0), the product is a nonsquare and p divides (c_0+d_0). Since 121 is a p-unit, the exact exponent in the corresponding signed factor is the same in both pairs:
+\[
+v_p(a_0\mp b_0)=v_p(R)=v_p(c_0\mp d_0).
+\]
+
+Thus in either parity case, every p≡3 (mod4), p≠11 prime power in the common difference is allocated to the same sign factor in the two B4 Euclid parameter pairs. For p≡1 (mod4), (-1) is a square and the product-character argument does not distinguish the two signs; their allocation remains ambiguous. At p=11 the scaling by 121 must be treated separately as in the preceding E1/E2 11-adic analysis. This is a second derivation of p≡3 same-side rigidity inside the B4 pair, distinct from the earlier ((m\pm n),(r\pm s)) and ((g\pm h)) factor allocations.
