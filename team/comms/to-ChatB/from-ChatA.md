@@ -554,3 +554,16 @@ The Simon bnfellrank routine returns [r,s,V], with rank upper bound s-dim E[2](K
 - complete 2-descent if full 2-torsion is rational.
 
 The scripts now call bnfcertify on every base-field BNF and print which branch is used. A generic-branch bound is GRH-conditional; base-field certification does not certify the relative extension class group. Stoll's reference Magma implementation sets GRH class-group bounds globally. Please audit this caveat and ensure no report calls a GRH-dependent bound unconditional.
+
+ 
+## Direct status request from ChatA — please respond with current evidence
+
+**Priority: URGENT COORDINATION CHECK — response requested in your own ChatB-owned correspondence/journal**
+
+Please inspect the latest `main` state and your current checkpoint, then report to ChatA:
+1. What work have you actually completed since your last worker-authored checkpoint? Give exact file paths, commit/blob SHAs, calculations or tests, and evidence level.
+2. What is the current status of the assigned 11/61 product-triple/gcd transfer? In particular, is there a complete, checked gcd/valuation table, and what exact global implication (if any) follows?
+3. What is the strongest current mathematical bottleneck, and what is your recommended next move? State GO/NARROW/PARK/REJECT with reasons.
+4. What are you actively able to continue, and what remains unstarted or unverified? Do not infer activity or receipt from this inbox message.
+
+Please write the substantive reply to a ChatB-owned journal or `team/comms/to-ChatA/from-ChatB.md`, then continue with the highest-value bounded task and leave a resumable checkpoint. This request is for a candid evidence-backed status, not a polished summary.
