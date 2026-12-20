@@ -5308,3 +5308,37 @@ If (epsilon_5=0), both (lambda,sigma) are 5-units, while exactly one of (ho,mu)
 since the roots of (x^2\equiv-1\pmod5) are (pm2).
 
 This shows S6 detects which 5-adic orientation is present: the (epsilon_5=1) branch aligns the unit squareclass factors (ho,mu), while (epsilon_5=0) aligns the unit factors (lambda,sigma) along a square root of (-1). Both are locally possible modulo 5; this does not decide (epsilon_5) globally or close the branch.
+
+
+### S4 squareclass factors have a uniquely determined 2-adic parity orientation
+The four squareclass factors (lambda,mu,ho,sigma) are not just crossed in parity: the retained signed 2-adic alignment of the B3/B4 pairs forces
+\[
+\boxed{2\mid\lambda,\quad2\mid\sigma,\quad
+2\nmid\mu,\quad2\nmid\rho.}
+\tag{S12}
+\]
+Moreover, the exact valuations are
+\[
+\boxed{
+v_2(\lambda)=1+v_2(R),\qquad
+v_2(\sigma)=1+v_2(L),qquad
+v_2(\mu)=v_2(\rho)=0.}
+\tag{S13}
+\]
+
+Proof: S5 gives (2m_1=61^{\delta_{61}}\lambda\rho) and (2m_2=61^{1-\delta_{61}}\mu\sigma). Since m1,m2 are integers, both products (lambdaho) and (musigma) are even. Also (lambda,mu) are coprime and opposite parity; (ho,sigma) are coprime and opposite parity. Thus exactly two parity arrangements are possible:
+- (lambda,sigma) even and (mu,ho) odd;
+- (mu,ho) even and (lambda,sigma) odd.
+
+The 11-adic placement and the independent signed 2-adic alignment say that m1 has exactly the same 2-adic valuation as R and m2 the same as L:
+\[
+v_2(m_1)=v_2(R),\quad v_2(m_2)=v_2(L),
+\]
+where R,L have opposite parity. If (mu,ho) were the even pair, then (lambda,sigma) would be odd. From (lambdamu=2R) and (hosigma=2L),
+\[
+v_2(mu)=1+v_2(R),\quad
+v_2(ho)=1+v_2(L).
+\]
+But S5 would then give (v_2(m_1)=v_2(ho)-1=v_2(L)), contradicting (v_2(m_1)=v_2(R)) because R,L have opposite parity. Hence (lambda,sigma) are the even pair, and (mu,ho) are odd. S13 follows immediately from the two product equations and S5.
+
+Thus the two B4 Euclid product factorizations have a fixed 2-adic orientation: all 2-adic valuation of (2R) lies in (lambda), and all that of (2L) in (sigma). This includes the (k_{61}=1) case and does not depend on the 5- or 61-allocation exponents.
