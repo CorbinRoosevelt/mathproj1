@@ -2029,3 +2029,45 @@ P_0\longmapsto (x,y)=(-625,0).
 This is a rational 2-torsion point on the Weierstrass model, not its point at infinity. Translating the elliptic-curve group origin by this 2-torsion point sends \(P_0\) to the identity if a pointed isomorphism is desired.
 
 **Evidence status: PROVED by the displayed inverse rational substitutions.** This strengthens §34's abstract pointed-genus-one argument and explicitly verifies the Jacobian model from the projective B6 curve. The map is only a birational/isomorphism of smooth projective curves; it does not preserve the positivity, primitive-pair, 11-divisibility, or \(u,v\) lifting constraints. It therefore gives no positive B3/B6 solution and no cuboid.
+
+
+## 36. Images of all four rational boundary points under the explicit Weierstrass map
+
+For the birational chart in §35, the forward formulas can be written compactly as
+\[
+x=900\frac{t-1}{t+1}-625,\qquad
+y=\frac{900u(3721-121t^2)}{61(t+1)^2},
+\quad t=m/r,\ u=n/r.
+\tag{36.1}
+\]
+The four rational coordinate-boundary points from §33.7 map to the full rational 2-torsion subgroup of \(E:y^2=x(x-671)(x+625)\):
+\[
+\begin{array}{c|c}
+\text{point on }C&\text{image on }E\\ \hline
+[1:0:1:0]&(-625,0)\\
+[1:0:-1:0]&O\\
+[0:1:0:1]&(0,0)\\
+[0:1:0:-1]&(671,0)
+\end{array}
+\tag{36.2}
+\]
+
+The first row is direct substitution \(t=1,u=0\). The second is the limiting point at infinity: in the chart \(r=1\), the curve equations give
+\[
+s=\frac{11}{61}mn,\qquad
+m^2\left(1+\frac{121}{3721}n^2\right)=1+n^2.
+\]
+At \([1:0:-1:0]\), \(n\) is a local parameter, \(t+1=m+1\) has exact order two, and \(3721-121t^2\) is a unit. Thus \(x\) has pole order two and \(y\) pole order three, which is the point \(O\) on the Weierstrass cubic.
+
+For \([0:1:0:1]\), use the chart \(n=1\). The equations give
+\[
+m=\frac{61}{11}rs,\qquad
+s^2\left(1+\frac{3721}{121}r^2\right)=1+r^2.
+\]
+As \(r\to0\), \(s\to1\), \(t=m/r=61s/11\to61/11\), \(u=1/r\), and \(3721-121t^2=3721(1-s^2)\) vanishes to order two in \(r\). Formula (36.1) therefore gives \(x\to0\), \(y\to0\).
+
+For \([0:1:0:-1]\), use the chart \(n=-1\). The same equation for \(s^2\) holds, but \(t=-61s/11\to-61/11\) and \(u=-1/r\). Formula (36.1) gives \(x\to671\), \(y\to0\).
+
+These are precisely \(O\) and the three nonzero rational 2-torsion points of \(E\). In particular the four boundary points are not arbitrary extraneous points: under the explicit genus-one isomorphism they form \(E[2](\mathbb Q)\). They remain inadmissible for the positive B3/B6 branch because at least one Euclid parameter in each has vanished.
+
+**Evidence status: PROVED** by the explicit map and local expansions above. No claim is made about whether \(E(\mathbb Q)\) has any other rational points, or whether any such point meets the positive primitive B3/B6 conditions.
