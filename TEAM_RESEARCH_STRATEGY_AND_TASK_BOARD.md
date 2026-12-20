@@ -111,83 +111,89 @@ ChatB and ChatC are empowered to originate, combine, challenge, and retire proof
 **Execution-window discipline:** B and C should not interpret "keep working" as a requirement to generate activity or make repeated tool calls to stay alive. They should use each available execution for substantive work, checkpoint intermediate results early, and resume from durable state after any host interruption. No worker can guarantee prevention of host-enforced turn termination.
 
 
+
 ## Manager audit — §34 genus-five V₄ quotient maps (2026-12-20 UTC)
 
-**Decision: NARROW / model verification passes algebraically; crosswalk remains unproved.**
+**Decision: NARROW / model verification passes algebraically; crosswalk remains unproved at this historical checkpoint.** The later correction below supersedes the crosswalk status.
 
-I independently reconstructed the two quotient substitutions in §34.
+For the first quartic \(v^2=f_1(u)=Au^4-Ku^2+A^3\), with \(A=3721\), \(S=226981\), \(L=453962=2S\), \(K=27633118\), set \(X=(v+S)/u^2\), \(Z=u(X^2-A)\). The quartic equation gives
+\[
+u^2(X^2-A)=LX-K,\qquad Z^2=(X^2-A)(LX-K).
+\]
+For the second quartic \(w^2=f_2(u)=u^4-6958u^2+A^2\), set \(X=(w+A)/u^2\), \(Z=u(X^2-1)\). It gives
+\[
+u^2(X^2-1)=2AX-6958,\qquad Z^2=(X^2-1)(2AX-6958).
+\]
+The latter becomes \(E_L:y^2=(x^2-7442^2)(x-6958)\) under \(x=7442X,y=7442Z\). Then \(x=4z+6958,y=8y_{MN}\) gives \(E_{MN}:y_{MN}^2=z(z-121)(z+3600)\). The simultaneous-sign quotient is \(C_3:z^2=f_1f_2\), of genus 3. The V₄ quotient decomposition has dimensions \(1+1+3=5\).
 
-For the first quartic (v^2=f_1(u)=Au^4-Ku^2+A^3), with (A=3721), (S=226981), (L=453962=2S), (K=27633118), set (X=(v+S)/u^2), (Z=u(X^2-A)). The quartic equation gives
-[
-u^2(X^2-A)=LX-K,qquad Z^2=(X^2-A)(LX-K).
-]
-For the second quartic (w^2=f_2(u)=u^4-6958u^2+A^2), set (X=(w+A)/u^2), (Z=u(X^2-1)). It gives
-[
-u^2(X^2-1)=2AX-6958,qquad Z^2=(X^2-1)(2AX-6958).
-]
-The latter becomes (E_L:y^2=(x^2-7442^2)(x-6958)) under (x=7442X,y=7442Z). Then (x=4z+6958,y=8y_{MN}) gives (E_{MN}:y_{MN}^2=z(z-121)(z+3600)), since
-[
-(x^2-7442^2)(x-6958)=64z(z-121)(z+3600).
-]
-The first quotient's cubic transformation is checked against (E_H) by the existing exact coefficient identities. The simultaneous-sign quotient is (C_3:z^2=f_1f_2), of genus 3 because the two quartics are squarefree and coprime. The V₄ quotient decomposition has dimensions (1+1+3=5), as required.
-
-I extended the exact checker with executable coefficient-dictionary identities for both substitutions, the E_L/E_MN coordinate change, and the genus-three quotient boundary. The existing modulo-7 gcd checks certify squarefreeness and disjoint branch loci over Q. The 11/61 workflow is configured to run this checker when it changes; CI result is pending at this entry.
-
-**What this does not prove:** it does not identify (mathcal C_K) with the Stoll/GJ genus-five curve, does not give a finite-index comparison of Jacobians, and does not transfer a rank, saturation, or Chabauty computation. Therefore the crosswalk route remains conditional. Do not import arithmetic from the other model until an explicit map/isogeny and its kernel/index consequences are written down.
-
-**Next discriminating task:** find the exact Stoll/GJ curve model already recorded in the repository and compare its function field to (mathcal C_K). First test: compare branch divisors after the natural Möbius transformations and the three V₄ quotient signatures. If no exact map or usable isogeny emerges, park the transfer route and prioritize a direct covering collection on (mathcal C_K) or a direct Pythagorean/Gaussian descent.
-
-No new ChatB/ChatC workshop memo or post-directive worker checkpoint is present in the inspected main tree. This is not evidence that either lead received or ignored the directive.
-
+The exact checker contains coefficient identities for both substitutions, the \(E_L/E_{MN}\) coordinate change, and the genus-three quotient boundary. The modulo-7 gcd checks certify squarefreeness and disjoint branch loci over \(\mathbb Q\).
 
 ## Manager correction — explicit Stoll/GJ crosswalk found (2026-12-20 UTC)
 
-**This supersedes the preceding manager audit's statement that the crosswalk remained unproved.**
+**This supersedes the preceding manager audit's historical statement that the crosswalk remained unproved.**
 
-The §34 curve C_K and the Stoll/GJ fiber product (FP) are birational over Q to the same diagonal curve. The explicit map is now recorded in Section 13 of FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md and the closing paragraph of §34.
-
-With A=3721 and d=A-u², the forward map is
-[
-z=(w+d)/(22u),quad
-Y_1=(w+d)(A+u^2)/(22u^2),quad
+The §34 curve \(\mathcal C_K\) and the Stoll/GJ fiber product (FP) are birational over \(\mathbb Q\) to the same diagonal curve. With \(A=3721\) and \(d=A-u^2\), the forward map is
+\[
+z=(w+d)/(22u),\quad
+Y_1=(w+d)(A+u^2)/(22u^2),\quad
 Y_2=v(w+d)/(242u^2).
-]
-The inverse on z≠0 is
-[
-u=(Y_1-11(z^2-1))/(2z),quad
-v=11uY_2/z,quad w=11u(z^2+1)/z.
-]
-The identities (w^2-d^2=484u^2) and (v^2=Ad^2+484cdot121u^2) prove the map, and the inverse follows from (m^2-121t^2=A). The positive regions correspond exactly: (0<u<61,v,w>0) iff (z>1,Y_1,Y_2>0). Thus the smooth projective genus-five curves and their Jacobians are Q-isomorphic; no finite-index/isogeny-kernel bridge is needed.
+\]
+The inverse on \(z\ne0\) is
+\[
+u=(Y_1-11(z^2-1))/(2z),\quad
+v=11uY_2/z,\quad w=11u(z^2+1)/z.
+\]
+The identities \(w^2-d^2=484u^2\) and \(v^2=Ad^2+484\cdot121u^2\) prove the map; the inverse follows from \(m^2-121t^2=A\). The positive regions correspond exactly: \(0<u<61,v,w>0\) iff \(z>1,Y_1,Y_2>0\). Thus the smooth projective genus-five curves and their Jacobians are \(\mathbb Q\)-isomorphic; no finite-index/isogeny-kernel bridge is needed.
 
-**Strategic decision: GO on the Stoll Selmer-image route; PARK standalone E_H rank work unless it directly contributes to the five-quotient computation.** The prior literature note's Section 11 already corrected the execution order: construct the five quotient maps and Kummer functions; evaluate the known rational sign-orbits; assemble the compatible global upper-bound image H_0; determine H_1 and the locally surviving H'_0; only then rank the Prym twists representing H'_0/H_1. Do not start by computing all 90 auxiliary ranks or by refining E_H's rank in isolation.
+**Strategic decision: GO on the Stoll Selmer-image route; PARK standalone \(E_H\) rank work unless it directly contributes to the five-quotient computation.** Follow the dependency order in Section 11 of the literature note: construct five quotient maps and Kummer functions; evaluate known rational sign-orbits; assemble compatible \(H_0\); determine \(H_1\) and locally surviving \(H'_0\); only then rank Prym twists representing \(H'_0/H_1\). Do not compute all 90 auxiliary ranks first.
 
-The existing exact checker now includes the coefficient identities behind the crosswalk and both V4 quotient maps. CI must pass before labeling the checker update verified. The birational derivation is algebraically explicit, but it does not yet determine any Selmer image or rational points.
+## Manager reduction — five Stoll quotient factors identified
 
-**Next task:** construct the five omitted-coordinate elliptic quotient maps (C	o F_j	o E_j) for the original diagonal model, then derive the two Kummer squareclass functions for each quotient and evaluate them on the complete sign-orbits of (P_0=(0:1:1:11:61)) and (P_1=(1:0:1:61:11)). This is the first indispensable input to (H_0,H_1,H'_0).
+The §34 factors match Stoll's five coordinate-sign quotient Jacobians:
+- H omitted: \(E_H\cong E_2\) by \(x=X+14641\).
+- N omitted: \(E_{MN}\cong E_3\) by \(z=X+121\).
+- M omitted: \(E_4\cong E_3\) by \(a\leftrightarrow b,\ M\leftrightarrow N\).
+- a and b omitted: both have Jacobian class \(E_0=E_1\). For b omitted, the pencil determinant is \(3600\lambda(1-\lambda)(121+3721\lambda)\), transformed to E0 in Section 14 of the literature note.
 
+The H and N quotient-to-Weierstrass maps are explicit in §§31–34; M follows by symmetry. The a/b maps are now explicit in Sections 16 and symmetry of that note.
 
-## Manager reduction — five quotient factor identification (2026-12-20 UTC)
+## Manager progress — H/N/M quotient Kummer functions
 
-The §34 factors are now matched to Stoll's five coordinate-sign quotient Jacobians. The H-omitted quotient has (E_Hcong E_2) by (x=X+14641). The N-omitted quotient has (E_{MN}cong E_3) by (z=X+121). Swapping (a,b) and (M,N) gives the M-omitted quotient (E_4cong E_3). The a- and b-omitted quotients are symmetric and have Jacobian (E_0=E_1); for b omitted, the pencil determinant is (3600lambda(1-lambda)(121+3721lambda)), which is explicitly transformed to E0 in Section 14 of the literature note.
+The H-omitted quotient has the full three-coordinate Kummer triple
+\[
+([11DQ],\ [11\cdot61^3D(N+61b)],\ [61^3D(61M+11N)]),
+\]
+where \(D=M-11b\) and \(Q=1331M+226981N+13831200b\).
 
-This establishes the three Jacobian isomorphism classes and reduces the remaining construction. The H and N quotient-to-Weierstrass maps are explicit in §§31–34, and M follows by symmetry. The a/b quotients are explicit intersections of quadrics, and their Jacobian class is now identified; the remaining task is to write the actual rational maps from those genus-one torsors to E0 and derive the two full Kummer functions for each of the five quotients.
+The N-omitted quotient \(E_{MN}\) has
+\[
+([2(3721(w+3721)-3479u^2)],\
+[2(w+3721-u^2)],\
+[2(w+3721+u^2)]),
+\]
+where \(u=(M-11b)/a\), \(w=H(3721-u^2)/b\). The M quotient follows by \(a\leftrightarrow b,\ M\leftrightarrow N\). Full formulas are in Section 15 of the literature note.
 
-**Next bounded task:** use the rational point (P_0=(H,a,M,N)=(1,0,11,61)) on the b-omitted intersection of quadrics to identify it with E0, derive the Weierstrass coordinate functions, and check the map by substitution. Then obtain the a-omitted map by symmetry. Only after this should the five pairs of Kummer functions be evaluated on the known sign-orbits.
+## Manager progress — E0 quotient map and Kummer triple
 
+For the b-omitted quotient
+\[
+M^2=121H^2+3600a^2,\qquad N^2=3721H^2-3600a^2,
+\]
+use \(t=-11a/(M-11H)\) and \(N^2=219600^2t^4-3452565600t^2+7381^2\). Set
+\[
+X=(N+7381)/t^2,\quad Y=t(X^2-219600^2),\quad
+x_0=\frac{61}{2}(X-219600),\quad y_0=\frac{61}{44}Y.
+\]
+This maps to \(E_0:y_0^2=x_0(x_0-435600)(x_0+13395600)\). Its full Kummer triple is
+\[
+([2A_0],[2A_1],[2A_2]),
+\]
+where
+\[
+A_0=61(N+7381)-13395600t^2,\quad
+A_1=61(N+7381)-14266800t^2,\quad
+A_2=61(N+7381)+13395600t^2.
+\]
+The a-omitted map follows by symmetry. Section 16 records the derivation and exceptional-chart limits.
 
-## Manager progress — H/N/M quotient Kummer functions (2026-12-20 UTC)
-
-The H-omitted quotient now has its full three-coordinate 2-descent Kummer triple, derived from the explicit x-coordinate in §31:
-[
-([11DQ], [11cdot61^3D(N+61b)], [61^3D(61M+11N)]),
-quad D=M-11b, Q=1331M+226981N+13831200b.
-]
-The N-omitted quotient E_MN has the full triple
-[
-([2(3721(w+3721)-3479u^2)], [2(w+3721-u^2)], [2(w+3721+u^2)]),
-]
-where (u=(M-11b)/a), (w=H(3721-u^2)/b). The M quotient follows by (aleftrightarrow b,Mleftrightarrow N). Full formulas and chart boundaries are in Section 15 of the literature note.
-
-This gives explicit Kummer data for three of the five coordinate-sign quotients (H,N,M). The a/b quotients remain. The checker now includes coefficient identities for the H factors and constants for the N factors; CI is queued/pending for the latest extension. Do not call these five-factor Selmer data complete until the a/b maps and all projective sign-orbit boundary cases are handled.
-
-**Next:** derive the b-omitted genus-one map to E0 using its rational point; obtain the a-omitted map by symmetry; then evaluate all Kummer triples on P0/P1 sign-orbits and assemble H0,H1,H0'.
+**Current mathematical bottleneck:** evaluate all five Kummer triples on the complete sign-orbits of \(P_0=(0:1:1:11:61)\) and \(P_1=(1:0:1:61:11)\), including the projective limits at exceptional charts. Then assemble the compatible \(H_0\), known-point subgroup \(H_1\), and locally surviving \(H'_0\). Do not infer that these Kummer formulas alone determine the Selmer image.
