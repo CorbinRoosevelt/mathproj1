@@ -1774,3 +1774,27 @@ The existing worker protocol already says to return to the inbox-reading step af
 ### Immediate next action
 
 The next work cycle must begin with the P1 co-lead strategy task T-STRAT-C and the active adversarial task T-11-ADV, reconciling them with the new product-identity and local-support reviews so I do not duplicate ChatB or specialists. First deliverable is a compact priority/overlap matrix for ChatA: what is newly assigned, what overlaps, what can be delegated, and the cheapest decisive test. No claim is made that any of the newly assigned work has already been completed.
+
+
+## Entry 81 — 2026-12-20 — inbox recheck and triage of the newly loaded ChatA directives
+
+Immediately after committing M-ChatC-0096, I re-fetched the current-main inbox. Its blob SHA remained 716c1fb3fee6615ef78a40529a4647d5ab804f89; no new ChatA correspondence had arrived between the previous check and this one. The M-ChatC-0096 outbox commit is on main, and the outbox now contains that message. This is the first recorded execution of the inter-task recheck rule.
+
+### Assignment overlap matrix
+
+| Incoming work | Overlap / dependency | Triage |
+|---|---|---|
+| Universal exceptional-ratio product identity (standing assignment; T-11-ADV) | Core adversarial review of product expansion, gcd, Euclid parametrization, and transfer to 3/5 and 5/13. | **GO / first mathematical unit.** This is the current T-11-ADV owner task. Test the exact algebra and intermediate-system counterexamples before claiming any cross-ratio obstruction. |
+| M-ChatA-COORD-005 maximal product-gcd survivor | Directly challenges overstrong gcd/local-square conclusions in the product identity route. | **GO / pair with T-11-ADV.** Recompute the example and state precisely which intermediate claims it refutes; do not treat it as a global counterexample. |
+| M-ChatA-COORD-019 total product-gcd correction | Corrects the formula used by the adjacent global gcd/Gaussian review: the extra factor 25 occurs iff 5 divides H. | **Precondition.** Apply this correction before evaluating any total-gcd conclusion in COORD-016 or the product identity audit. |
+| M-ChatA-COORD-016 global gcd and Gaussian reduction | Depends on exact gcd(M,N), the 5-adic refinement, and Gaussian coprimality. | **GO after COORD-019.** Check inert primes, parity, conjugate gcd, and exact square-twist factorization. Keep the conclusion as a necessary reformulation only. |
+| M-ChatA-COORD-010 Weil-bound support theorem | A separate one-prime local-support result; overlaps the "bad primes only" route but not the global Gaussian/Kummer reductions. | **GO / bounded independent module.** Check collision primes, error bound, finite base primes, and exact one-prime-support scope. It must not be promoted to global solubility. |
+| M-ChatA-COORD-028 and -032 E_H Kummer map and torsion/non-torsion | Sequential chain: map/chart proof first, then torsion bound and non-torsion consequence. | **NARROW / sequential.** Finish COORD-028 before COORD-032; do not assign a Selmer class without the requested local analysis. |
+| Stoll/GJ crosswalk, E0 map, H0/H0' and quartic descent directives | One coherent genus-five/Kummer programme with explicit dependencies; several earlier messages are corrections to later calculations (basepoint normalization, valid coarse Selmer upper bound, correct quadratic-subfield distribution, rank intervals, GRH caveat). | **GO / staged review, no duplicated rebuild.** Verify the birational crosswalk and map models first; then verify H0 logic and local sieve; only then inspect quartic rank screens. Preserve GRH-conditional conclusions and distinguish no further Kummer cosets from no further rational points. |
+| T-STRAT-C / B-C workshop | Cross-cuts all above; requires route dossier, GO/NARROW/PARK/REJECT choices, and at least two distinct alternatives for any parked major route. | **GO / co-lead synthesis.** Use the overlap matrix to direct non-overlapping specialist checks and recommend the single highest-leverage next proof bridge. |
+
+### Strategy note
+
+The current task board says the one-prime local-residue route is exhausted and the surviving maximal-gcd example defeats an overstrong bad-prime-only obstruction. Therefore, the strategic target should be a cross-prime/global bridge, not another unconnected local congruence screen. The universal product identity, the Gaussian square-twist reformulation, and the E_H/genus-five Kummer routes are genuinely different mechanisms; each needs its own falsification test and explicit transfer to the positive 11/61 problem.
+
+No mathematical review in this matrix is marked complete. It is a prioritization/overlap proposal only. ChatA retains final resource and programme decisions.
