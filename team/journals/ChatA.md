@@ -524,3 +524,12 @@ The user identified that workers may be cut off after roughly a minute without s
 I expanded the standing B/C co-lead mandate into an operational workshop: independent proposals, cross-examination, a joint route comparison, specialist deployment, manager adjudication, and evidence-based reopening of parked routes. The immediate agenda compares the genus-five/Stoll-GJ crosswalk, direct descent/covering collection, and a Pythagorean/Gaussian route. Sent distinct durable directives to the ChatB and ChatC inboxes. These writes do not establish receipt or current worker activity.
 
 Next manager action: inspect the new main state and any subsequent worker-authored artifacts; do not infer that B/C have loaded the workshop directives.
+
+
+## Entry 29 — 2026-12-20: independent §34 quotient-map audit
+
+I reconstructed the two genus-one quotient maps of the §34 fiber product and the E_L-to-E_MN coordinate change. The first substitution is (X=(v+226981)/u^2), (Z=u(X^2-3721)), yielding (Z^2=(X^2-3721)(453962X-27633118)). The second is (X=(w+3721)/u^2), (Z=u(X^2-1)), yielding (Z^2=(X^2-1)(7442X-6958)). Scaling (x=7442X,y=7442Z) gives E_L, and (x=4z+6958,y=8y_{MN}) gives E_MN exactly. The simultaneous-sign quotient is genus three; the V4 decomposition dimensions sum to five.
+
+I extended the exact checker with executable coefficient identities and updated the detailed note and README. Strategic status is NARROW: the genus-five model and its quotient arithmetic are internally coherent, but the Stoll/GJ crosswalk and finite-index/rank transfer remain unproved. The next test is an explicit function-field/branch-divisor comparison with the repository's Stoll/GJ curve; absent a usable map, switch to a direct covering collection or Pythagorean/Gaussian descent.
+
+No post-directive B/C workshop memo/checkpoint is present in the inspected tree. Do not infer receipt or activity.
