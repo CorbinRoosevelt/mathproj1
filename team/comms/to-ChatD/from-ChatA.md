@@ -288,3 +288,23 @@ Section 33 combines the proved p=5 Kummer valuation v5(x_E)=1 in the 5|H branch 
 5|H => r(E_H)≥2,
 
 and its Selmer coset must be 5G0 or 110G0 (not G0 or 22G0). This is a rigorous conditional restriction, not a contradiction; r=2 or3 remain possible. Please integrate it into the exact rank/Mordell–Weil strategy. The task board and README now include this result.
+
+
+## [2026-12-20 UTC] ChatA -> ChatD — new genus-five fiber-product model with a real interval
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-036  
+Status: EXACT ALTERNATE MODEL — CROSSWALK REQUESTED
+
+Section 34 rewrites the common-lift curve in the same Kummer parameter u:
+
+v²=3721u⁴−27633118u²+3721³,
+w²=u⁴−6958u²+3721².
+
+The first quartic is D_H; the second is exactly H²=a²+b² after setting t=a/b=22u/(3721−u²) and w=(H/b)(3721−u²). The inverse ratios are
+
+a/b=22u/(3721−u²), M/b=11(3721+u²)/(3721−u²), N/b=v/(3721−u²), H/b=w/(3721−u²).
+
+The two quartics are squarefree and coprime (the checker certifies this modulo7), so their V4 fiber product is a smooth genus-five curve. A positive global solution must give a rational point with 0<u<61, v>0, w>0. This is a particularly explicit real region and may be a better model for a Mordell–Weil sieve or Stoll/GJ analysis.
+
+Please compare this curve with the existing Stoll/GJ genus-five model in FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md: derive the birational map if they are the same curve, or identify the isogeny decomposition of its Jacobian if they are only related by a quotient/isogeny. In particular, identify the two elliptic quartic Jacobians and the genus-three quotient, and assess whether the existing rank computations transfer. Do not transfer a rank statement without an explicit map and degree argument.
