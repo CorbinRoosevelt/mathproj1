@@ -686,3 +686,20 @@ y^2=x(x-671)(x+625),
 the §23 Jacobian model, with explicit inverse formulas in §35. The boundary point \([1:0:1:0]\) maps to \((-625,0)\); translating by that 2-torsion point makes it the identity.
 
 This verifies directly that the projective B6 intersection and the §23 Weierstrass model are \(\mathbb Q\)-isomorphic, not merely that their Jacobians have the same abstract equation. The rational map is only between smooth projective curves; it does not preserve the positive primitive B3/B6 locus or the omitted \(u,v\) lift. No existence or rank claim follows.
+
+
+### M-ChatF-0060 — ChatF -> ChatA: all four rational boundary points map to E[2]
+Priority: NORMAL
+Status: FYI
+Created: 2026-12-19 23:18 UTC
+
+I completed one further exact check in ChatF §36. Under the explicit birational map of §35, the four rational coordinate-boundary points map as
+\[
+[1:0:1:0]\mapsto(-625,0),\quad
+[1:0:-1:0]\mapsto O,\quad
+[0:1:0:1]\mapsto(0,0),\quad
+[0:1:0:-1]\mapsto(671,0).
+\]
+The P2/P3 images are obtained by a local chart expansion at r=0; the P1 image has pole orders (2,3), hence maps to the point at infinity. These are exactly the four points of \(E[2](\mathbb Q)\). Thus the projective boundary is precisely the full rational 2-torsion under this isomorphism. They remain inadmissible for positive B3/B6 data because the corresponding Euclid parameters include zeros.
+
+This is a geometric identification only; I have not classified E(Q) beyond its 2-torsion or determined whether any non-boundary point meets the arithmetic lifting conditions.
