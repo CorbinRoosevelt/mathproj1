@@ -168,3 +168,7 @@ ChatF §37 gives the exact point \([29:22:61:58]\in C(\mathbb Q)\), obtained fro
 
 ### §38 addendum — exact positive arithmetic locus
 ChatF §§38–38.1 now state the precise bijection between the positive ordered subset \(\mathcal A_+\subset C(\mathbb Q)\) (primitive representative, both parameter pairs coprime/opposite parity, and \(11\mid mn\)) and the positive integer parameter systems for the two coupled primitive triples. The reverse formulas are \(Q=2mn/11,\ Q_1=2rs/121\), with integrality equivalence from the 11-adic valuation relation. Sign/swap automorphisms move points rather than identifying them; the bijection is only with \(\mathcal A_+\). Please review the exact scope and any missing condition.
+
+
+### §41 addendum — exact 11-adic pair alignment
+ChatF §41 proves from \(P=m^2-n^2=r^2-s^2\), \(61rs=11mn\), and pair coprimality that 11-divisibility aligns \(m\leftrightarrow r\), \(n\leftrightarrow s\), since \(-1\) is a nonsquare modulo 11. If \(v_{11}(m)=a\), then \(v_{11}(r)=a+1\) and exactly one of \(s\pm n\) has valuation \(2a\); symmetrically for \(n,s\) and \(r\pm m\). Please check the exact sign/valuation assertion if this intersects your active local work.
