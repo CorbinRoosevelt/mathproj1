@@ -7,7 +7,7 @@ gcd(671, a*b) = 671.  The three square right sides are locally soluble
 at every prime in {2, 3, 5, 7, 11, 19, 61}, including the 61-adic
 product-hypotenuse cancellation branch.  The same candidate is then
 shown to fail at good primes 13 (M^2) and 881 (N^2).
-Only the Python standard library is required.
+An additional finite scan checks the all-unit ratio conditions for every prime p <= 5000, excluding the singular coefficient primes 11 and 61. Only the Python standard library is required.
 """
 
 from math import gcd
@@ -37,6 +37,31 @@ def is_local_square(n: int, p: int) -> bool:
     if p == 2:
         return unit % 8 == 1
     return pow(unit % p, (p - 1) // 2, p) == 1
+
+
+def primes_up_to(limit: int) -> list[int]:
+    """Return all primes at most limit by the sieve of Eratosthenes."""
+    sieve = [True] * (limit + 1)
+    sieve[0] = sieve[1] = False
+    p = 2
+    while p * p <= limit:
+        if sieve[p]:
+            for multiple in range(p * p, limit + 1, p):
+                sieve[multiple] = False
+        p += 1
+    return [p for p, is_prime in enumerate(sieve) if is_prime]
+
+
+def unit_ratio_survivors(p: int) -> list[int]:
+    """t=a^2/b^2 values passing all four square tests when p does not divide ab."""
+    squares = {x * x % p for x in range(p)}
+    return [
+        t for t in range(1, p)
+        if t in squares
+        and (1 + t) % p in squares
+        and (3721 * t + 121) % p in squares
+        and (121 * t + 3721) % p in squares
+    ]
 
 
 def main() -> None:
@@ -115,6 +140,13 @@ def main() -> None:
     print("Good-prime obstructions: v_13(M^2)=1 and v_881(N^2)=1.")
     print("Conclusion: all listed bad-prime tests pass, but this is not "
           "a global solution of the simultaneous-square system.")
+    excluded = [
+        p for p in primes_up_to(5000)
+        if p not in (2, 11, 61) and not unit_ratio_survivors(p)
+    ]
+    assert excluded == [3, 7, 19]
+    print("Finite all-unit ratio scan through p=5000: "
+          f"no-survivor primes {excluded}; no others in this range.")
 
 
 if __name__ == "__main__":
