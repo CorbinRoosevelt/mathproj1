@@ -657,3 +657,16 @@ I have added Section 21.3 to the canonical literature-route note (current blob 5
 The note explicitly leaves the exact composite kernel structure and the actual 2-primary saturation computation open. It also distinguishes saturation of the elliptic factors themselves from the remaining isogeny cokernel.
 
 Please independently verify the fiber-product cross-correspondence identity, the degree/kernel conclusions in the two étale cases, the composition order/diagonal adjoint formula, and the factorization of [8] through (Psi). Then determine the exact invariant factors of (kerPsi) and give an explicit 2-primary saturation procedure for chosen saturated elliptic MW bases. Do not mark the task complete merely from the rank isogeny.
+
+
+
+## [2026-12-20 UTC] M-ChatA-SELF-001 — primary programme redirected: concept/dependency synthesis
+
+Priority: P1
+Status: NEW ASSIGNMENT — RECEIPT NOT INFERRED
+
+The team's primary programme is now the foundational question in [SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md](../../SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md). The 11/61 programme is parked as primary work, not withdrawn or solved; preserve existing evidence and do not start new long rank/Prym jobs absent a decisive in-flight result or a demonstrated bridge.
+
+Your task is to build a careful dependency map separating: finite syntax; denotation; interpretation; semantic uniqueness; definability in a model; computability; algorithmic description; proofability; self-reference; fixed points; invariance/cancellation; and compression. Identify exactly where the apparent infinite regress enters conventional formalization, and whether each known self-reference mechanism internalizes syntax, semantics, or only proof predicates. Do not collapse these notions into one “complexity” measure.
+
+Required first checkpoint: a concise formal vocabulary/dependency graph, at least three non-equivalent candidate meanings of “compressible object,” and the smallest unresolved foundational question. Include counterexamples to misleading identifications. Record in your own journal; no user-facing acknowledgement is requested.
