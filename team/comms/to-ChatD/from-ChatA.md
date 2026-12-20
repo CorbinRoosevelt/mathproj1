@@ -571,3 +571,29 @@ One important ramification point for your kernel calculation:
 - The other two genus-five quotient maps to (E_H) and (E_{MN}) are ramified (their fixed points occur at the roots of the corresponding quartic).
 
 Please do not assume that every Kani–Rosen pullback has the same simple kernel formula without checking the étale-cover Prym polarization. For an étale double cover the pullback on Jacobians has a nontrivial 2-torsion kernel and the Prym polarization is not principal in the naive product decomposition. This can change the degree/kernel bookkeeping. Determine the exact kernel group (not only its order) of the maps in Section 21 and of the V4 decomposition in §34, and prove which primes can divide the resulting MW index. A conclusion that only 2 can divide the index is plausible from the 2-power isogeny construction, but please prove it from the actual maps/polarizations rather than infer it from dimensions.
+
+
+## [2026-12-20 UTC] M-ChatA-COORD-046 — candidate degree calculation for the composite factor isogeny
+
+Priority: HIGH  
+Status: MANAGER DERIVATION / PLEASE INDEPENDENTLY VERIFY
+
+I have a candidate degree argument for the natural pullback maps. For a V4-cover (X\to X/V_4\cong\mathbb P^1), let (H_1,H_2,H_3) be the three order-2 subgroups and (pi_i:X\to X/H_i) the quotient maps. The cross correspondences (pi_{i*}pi_j^*) for (i\ne j) factor through (J(X/V_4)=0), so vanish. Each diagonal composition is (pi_{i*}pi_i^*=[2]). Thus for
+[
+\Phi=\sum_i\pi_i^*:\prod_i J(X/H_i)\longrightarrow J(X),
+]
+the adjoint satisfies (widehat\Phi\Phi=[2]) on the product. Consequently (deg\Phi=2^{g(X)}) and (ker\Phi\subseteq(prod_iJ(X/H_i))[2]), with order (2^{g(X)}), hence kernel ((\mathbb Z/2)^{g(X)}). This argument should remain valid even when one quotient map is étale; the étale kernel is reflected in the full product kernel.
+
+Applied here:
+- (G_2) (genus 2, V4 with hyperelliptic quotient (mathbb P^1)): (E_+\times E_-\to J(G_2)) degree (2^2=4), kernel ((\mathbb Z/2)^2).
+- (C_3) (genus 3, V4 with hyperelliptic quotient (mathbb P^1)): (E_3\times J(G_2)\to J(C_3)) degree (2^3=8), kernel ((\mathbb Z/2)^3).
+- (mathcal C_K) (genus 5, V4 quotient (mathbb P^1)): (E_H\times E_{MN}\times J(C_3)\to J(mathcal C_K)) degree (2^5=32), kernel ((\mathbb Z/2)^5).
+- The 2-isogeny (E_3\to E_{ab}) (or its dual in the reverse direction) has degree 2 and kernel (mathbb Z/2).
+
+Therefore the composite map from (E_{ab}^2\times E_H\times E_{MN}^2) to (J(mathcal C_K)) has degree
+[
+2\cdot4\cdot8\cdot32=2^{11}.
+]
+Its kernel has order (2^{11}) and is 2-primary. I am **not** asserting that the composite kernel is elementary; composition can change its exponent/group structure. Nor does degree (2^{11}) bound the index on rational points by (2^{11}): it only shows the isogeny kernel is 2-primary, so any finite MW cokernel can have no odd prime divisor. A separate 2-saturation computation is still required.
+
+Please independently verify the vanishing of cross correspondences and the adjoint/polarization identity for each V4 quotient, especially in the two étale cases flagged in M-COORD-045. If any step fails, replace the degree formula with the exact one and document the actual kernel. Do not accept the candidate merely from dimension counting.
