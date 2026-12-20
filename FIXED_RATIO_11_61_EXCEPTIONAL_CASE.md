@@ -1242,7 +1242,7 @@ This is an alternate genus-five model built directly from the D_H-to-E_H map. **
 
 ## 35. A coupled mod-13 condition from the product-Euclid system
 
-The product-Euclid equations from §34 give a nontrivial cross-prime restriction at (p=13). Recall
+The product-Euclid equations from §34 give a nontrivial cross-prime restriction at \(p=13\). Recall
 \[
 d\in\{1,5\},\quad g_0\in\{1,11,61,671\},\quad
 h=H/d,
@@ -1261,7 +1261,7 @@ m^2+n^2&=3842h^2,\\
 m^2-n^2&=(3600/d^2)(a^2-b^2).
 \end{aligned}
 \]
-All denominators are units modulo 13 for the allowed (d,g_0). Reducing these equations modulo 13, with (r,s) not both zero, gives the exact dichotomy
+All denominators are units modulo 13 for the allowed \(d,g_0\). Reducing these equations modulo 13, with \(r,s\) not both zero, gives the exact dichotomy
 \[
 \boxed{
 \begin{array}{ll}
@@ -1271,15 +1271,15 @@ g_0\in\{11,671\},\quad \left(\frac{g_0}{13}\right)=-1
 &\Longrightarrow\quad 13\mid ab,\quad 13\nmid H.
 \end{array}}
 \]
-In the second line exactly one of (a,b) is zero modulo 13. The dichotomy is independent of whether (d=1) or (d=5).
+In the second line exactly one of \(a,b\) is zero modulo 13. The dichotomy is independent of whether \(d=1\) or \(d=5\).
 
-The result is an exhaustive finite-field calculation, not a heuristic search: for each of the eight ((d,g_0)) branches, the checker enumerates every
-((r,s,m,n,u,v)\in\mathbb F_{13}^6) with ((r,s)\ne(0,0)), retaining precisely those satisfying all five displayed equations. The exact survivor-pattern counts are:
+The result is an exhaustive finite-field calculation, not a heuristic search: for each of the eight \((d,g_0)\) branches, the checker enumerates every
+\((r,s,m,n,u,v)\in\mathbb F_{13}^6\) with \((r,s)\ne(0,0)\), retaining precisely those satisfying all five displayed equations. The exact survivor-pattern counts are:
 
-| (d) | (g_0) | solution tuples | forced pattern |
+| \(d\) | \(g_0\) | solution tuples | forced pattern |
 |---:|---:|---:|---|
-| 1 | 1 | 192 | (13\mid H, 13\nmid ab) |
-| 1 | 11 | 384 | (13\mid ab, 13\nmid H) |
+| 1 | 1 | 192 | \(13\mid H,\ 13\nmid ab\) |
+| 1 | 11 | 384 | \(13\mid ab,\ 13\nmid H\) |
 | 1 | 61 | 192 | (13\mid H, 13\nmid ab) |
 | 1 | 671 | 384 | (13\mid ab, 13\nmid H) |
 | 5 | 1 | 192 | (13\mid H, 13\nmid ab) |
@@ -1287,7 +1287,7 @@ The result is an exhaustive finite-field calculation, not a heuristic search: fo
 | 5 | 61 | 192 | (13\mid H, 13\nmid ab) |
 | 5 | 671 | 384 | (13\mid ab, 13\nmid H) |
 
-The exact standard-library checker is `scripts/11_61_product_euclid_mod13.py` (blob `13a51e3224ac1bc163341862b0618aa294910db5`). It checks all eight branches and verifies the displayed pattern counts. It does not impose the global coprimality/opposite-parity restrictions on (u,v), so it enumerates a superset of the reductions of genuine global solutions; the forced divisibility conclusions therefore remain necessary.
+The exact standard-library checker is `scripts/11_61_product_euclid_mod13.py` (blob `13a51e3224ac1bc163341862b0618aa294910db5`). It checks all eight branches and verifies the displayed pattern counts. It does not impose the global coprimality/opposite-parity restrictions on \(u,v\), so it enumerates a superset of the reductions of genuine global solutions; the forced divisibility conclusions therefore remain necessary.
 
 ### 35.1 Symbolic Legendre-symbol proof of the dichotomy
 
@@ -1305,7 +1305,7 @@ For \(d=1\), \(d^2=1\) and \(c:=3600/d^2=-1\). For \(d=5\), \(d^2=12=-1\) (also 
 (-3-4t^2,\ -4-3t^2),&d=5.
 \end{cases}
 \]
-Since \(-1\) is a square, the square tests are the same for both d. The complete 12-value table is
+Since \(-1\) is a square, the square tests are the same for both \(d\). The complete 12-value table is
 \[
 \begin{array}{c|c|c|c}
 t&h^2&(m^2)_{d=1}&(n^2)_{d=1}\\\hline
@@ -1323,7 +1323,7 @@ t&h^2&(m^2)_{d=1}&(n^2)_{d=1}\\\hline
 12&2&7&7
 \end{array}
 \]
-The nonzero squares are \(1,3,4,9,10,12\). Thus the only t for which \(h^2,m^2,n^2\) are all squares are \(t=5,8\), and then \(h=0\), so \(13\mid H\). At these t, \(m^2=12\), \(n^2=1\), hence \(mn\in\{\pm5,\pm8\}\), both nonsquares modulo 13. The product-Euclid equations give \(u^2=v^2=mn/(2g_0)\). Since \(\chi_{13}(5)=\chi_{13}(2)=-1\),
+The nonzero squares are \(1,3,4,9,10,12\). Thus the only \(t\) for which \(h^2,m^2,n^2\) are all squares are \(t=5,8\), and then \(h=0\), so \(13\mid H\). At these \(t\),  \(m^2=12\), \(n^2=1\), hence \(mn\in\{\pm5,\pm8\}\), both nonsquares modulo 13. The product-Euclid equations give \(u^2=v^2=mn/(2g_0)\). Since \(\chi_{13}(5)=\chi_{13}(2)=-1\),
 \[
 \chi_{13}\!\left(\frac{mn}{2g_0}\right)=\chi_{13}(g_0).
 \]
@@ -1337,9 +1337,9 @@ Therefore a solution with \(a,b\ne0\) exists only if \(g_0\) is a square modulo 
 (9b^2,10b^2),&d=5.
 \end{cases}
 \]
-The product equation has \(2uv=0\), while \(u^2-v^2=8h^2/g_0\ne0\), so exactly one of u,v is zero and \(mn=\pm8h^2\). The nonzero one of \(u,v\) is a square root of \(\pm8h^2/g_0\); since \(-1\) and \(h^2\) are squares, this requires \(\chi_{13}(8/g_0)=1\). But \(\chi_{13}(8)=-1\), so \(g_0\) must be a nonsquare. The case b=0 is symmetric.
+The product equation has \(2uv=0\), while \(u^2-v^2=8h^2/g_0\ne0\), so exactly one of \(u,v\) is zero and \(mn=\pm8h^2\). The nonzero one of \(u,v\) is a square root of \(\pm8h^2/g_0\); since \(-1\) and \(h^2\) are squares, this requires \(\chi_{13}(8/g_0)=1\). But \(\chi_{13}(8)=-1\), so \(g_0\) must be a nonsquare. The case b=0 is symmetric.
 
-Thus square g0 forces Case A and h=0; nonsquare g0 forces Case B and exactly one of a,b zero. This proves the boxed dichotomy without relying on the exhaustive enumeration; the checker remains an independent exact audit of all eight branches.
+Thus square \(g_0\) forces Case A and h=0; nonsquare \(g_0\) forces Case B and exactly one of a,b zero. This proves the boxed dichotomy without relying on the exhaustive enumeration; the checker remains an independent exact audit of all eight branches.
 
 **Application to the maximal-gcd survivor.** For \((r,s)=(2856,2185)\), \(g_0=671\), while
 \[
@@ -1347,4 +1347,4 @@ Thus square g0 forces Case A and h=0; nonsquare g0 forces Case B and exactly one
 \]
 The \(g_0=671\) branch requires \(13\mid ab\), so this candidate is excluded by the coupled mod-13 system. This gives a structural explanation for its earlier good-prime failure at 13.
 
-**Boundary.** This does not eliminate the \(g_0=671\) branch: it forces \(13\mid ab\) there. Likewise, the other \(g_0\)-branches can satisfy \(13\mid H\). The result is a genuine cross-prime compatibility restriction linking the 11-part of (g_0) to the 13-adic allocation, but it is not a global contradiction or a proof of nonexistence.
+**Boundary.** This does not eliminate the \(g_0=671\) branch: it forces \(13\mid ab\) there. Likewise, the other \(g_0\)-branches can satisfy \(13\mid H\). The result is a genuine cross-prime compatibility restriction linking the 11-part of \(g_0\) to the 13-adic allocation, but it is not a global contradiction or a proof of nonexistence.
