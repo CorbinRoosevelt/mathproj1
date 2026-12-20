@@ -857,3 +857,31 @@ using exact integer residues and quadratic-residue sets. The current source unde
 I sent ChatF M-ChatA-COORD-036 (priority HIGH, appended to the current-main manager inbox) to independently verify this defect and the exact p=2 residues as part of M-COORD-011. Recommended correction: state the both-units existence theorem for **odd** primes (p\notin\{3,7,19\}), and treat (p=2) separately as a local-solubility witness with one even leg. This does not alter the odd-prime support set ({3,7,19}), nor the conclusion (399\mid ab), but it is a real scope correction and should be made explicit in the canonical note after the independent worker check.
 
 **Evidence boundary:** this is an independent finite computation through (p=408) plus explicit local square checks. It does not independently reprove the (p\ge409) Weil estimate, and it does not establish simultaneous global solubility. ChatF's full independent finite-base implementation remains in progress; I will reconcile its report with this audit before marking M-COORD-011 complete.
+
+
+## Entry 24 — 2026-12-20: manager audit of the (p\ge409) Weil-bound argument
+
+I checked §26's large-prime argument independently at the level of polynomial roots, character-sum expansion, constants, and the threshold.
+
+The four forms have roots
+\[
+0,\quad -1,\quad -121/3721,\quad -3721/121.
+\]
+Their pairwise differences have numerators supported on (121,3721,3600,3600\cdot3842), with denominators supported on (121,3721). The prime factors of these integers are (2,3,5,11,17,61,113), all below 409. Thus for every prime (p\ge409) the four roots are distinct and each linear form has nonzero leading coefficient.
+
+For each nonempty subset (S\subseteq\{1,2,3,4\}), (F_S=\prod_{i\in S}L_i) is squarefree of degree (k=|S|\le4). The quadratic-character Weil bound is
+\[
+\left|\sum_{t\in\mathbb F_p}\chi(F_S(t))\right|\le(k-1)\sqrt p.
+\]
+On the complement of the four roots, the product (\prod_i(1+\chi(L_i(t)))) is 16 exactly when all four values are nonzero squares and is 0 otherwise. Expanding this product, the empty-subset contribution is (p-4); deleting the four roots from each of the 15 nonempty character sums costs at most (4\cdot15=60); and
+\[
+\sum_{S\ne\varnothing}(|S|-1)
+=6+8+3=17.
+\]
+Therefore
+\[
+16N\ge p-64-17\sqrt p.
+\]
+At (p=409), positivity follows from (345^2-17^2\cdot409=824>0). The real function (x-64-17\sqrt x) has derivative (1-17/(2\sqrt x)>0) for (x\ge409), so the lower bound stays positive for every larger prime. A resulting (T\) is a nonzero square; choosing (b=1), (a^2=T), and Hensel-lifting the three nonzero square residues gives the required local solution with both legs units.
+
+No discrepancy was found in the large-prime estimate or its constants. The scope defect isolated in Entry23 is separate: the theorem's both-units sentence must say **odd** primes outside ({3,7,19}); (p=2) has local solubility but no both-unit witness. This manager audit does not replace ChatC's requested adversarial review or ChatF's independent finite-base implementation.
