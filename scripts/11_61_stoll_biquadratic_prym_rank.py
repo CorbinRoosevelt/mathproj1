@@ -143,24 +143,21 @@ def main():
     print("Degree-four K=Q(i,sqrt(3842)) models:",len(records),counts)
     assert counts=={"P0":4,"P1":6}
 
-    lines=[f'\\r {GP_LIBRARY}',"default_ell();",
+    lines=[f'\\r {GP_LIBRARY}',"default_ell(); default(parisizemax,2000000000); allocatemem(512000000);",
            f'pol={THETA_POLY}; bnf=bnfinit(pol); Y=Mod(y,pol);']
     for i,rec in enumerate(records):
         coset,kind,indices,P,tP,I,J,a4,a6=rec
         a4p=gp_polynomial(a4);a6p=gp_polynomial(a6)
         lines += [
             f'E{i}=[0,0,0,Mod({a4p},pol),Mod({a6p},pol)];',
+            f'E{i}=[0,0,0,Mod({a4p},pol),Mod({a6p},pol)];',
             f'rank{i}=bnfellrank(bnf,E{i});',
-            f'fac{i}=nffactor(bnf.nf,x^3+Mod({a4p},pol)*x+Mod({a6p},pol));',
-            f'n2_{i}=sum(j=1,matsize(fac{i})[1],poldegree(fac{i}[j,1])==1);',
-            f'print("MODEL {i} {coset} {kind} {indices} P={P}: ",rank{i},'
-            f'" linear 2-torsion roots=",n2_{i},'
-            f'" rank upper=",rank{i}[2]-if(n2_{i}==3,2,1));'
+            f'if(type(rank{i})==t_VEC,fac{i}=nffactor(bnf.nf,x^3+Mod({a4p},pol)*x+Mod({a6p},pol));n2_{i}=sum(j=1,matsize(fac{i})[1],poldegree(fac{i}[j,1])==1);print("MODEL {i} {coset} {kind} {indices} P={P}: ",rank{i}," linear 2-torsion roots=",n2_{i}," rank upper=",rank{i}[2]-if(n2_{i}==3,2,1)),print("MODEL {i} FAILED"));'
         ]
     lines.append("quit")
     run=subprocess.run([gp,"-q"],input="\n".join(lines)+"\n",text=True,
                        capture_output=True,timeout=1800,check=True)
-    print(run.stdout)
+    run=subprocess.run([gp,"-q","-s","512000000"],input="\n".join(lines)+"\n",text=True,
     if run.stderr.strip():print("PARI stderr:",run.stderr.strip())
 
 
