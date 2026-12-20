@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Stoll Step 4 rank screen for the degree-four Prym fields.
 
-This targets the eight degree-four models K=Q(i,sqrt(3842)) among the 90
-Stoll representations.  Both surviving Kummer cosets P0 and P1 are tried.
-For each valid model we construct F_{T,xi} by Stoll's conic parameterization,
+This targets only the two twists whose Jacobians genuinely require the full
+quartic field K=Q(i,sqrt(3842)). The eight twists descending to quadratic
+subfields are handled by scripts/11_61_stoll_quadratic_only_prym_rank.py.
+For each full-K model we construct F_{T,xi} by Stoll's conic parameterization,
 compute its Jacobian over K, and ask Denis Simon's PARI/GP bnfellrank 2-descent
 for a rank lower bound and 2-Selmer upper bound.
 
@@ -120,6 +121,13 @@ def build_stoll_curve(mod,kind,indices,A,B,r1,r2,Pbase,r):
                 -27*coeff[0]*coeff[3]**2-27*coeff[1]**2*coeff[4]-2*coeff[2]**3)
     return P,sp.Integer(0),I,J
 
+def descends_to_quadratic(a4,a6):
+    for i,j in ((1,3),(2,3),(1,2)):
+        if a4[i]==a4[j]==a6[i]==a6[j]==0:
+            return True
+    return False
+
+
 def main():
     if not GP_LIBRARY.exists():raise RuntimeError("download /tmp/ell.gp first")
     gp=shutil.which("gp")
@@ -140,13 +148,15 @@ def main():
             P,tP,I,J=model
             a4=field_coefficients(-27*I,r)
             a6=field_coefficients(-27*J,r)
+            if descends_to_quadratic(a4,a6):
+                continue
             a4theta=theta_coefficients(a4)
             a6theta=theta_coefficients(a6)
             records.append((coset,kind,indices,P,tP,I,J,a4theta,a6theta))
 
     counts={c:sum(1 for rec in records if rec[0]==c) for c in ("P0","P1")}
     print("Degree-four K=Q(i,sqrt(3842)) models:",len(records),counts)
-    assert counts=={"P0":4,"P1":6}
+    assert counts=={"P0":1,"P1":1}
 
     lines=[f'\\r {GP_LIBRARY}',
            "default_ell(); default(parisizemax,2000000000); allocatemem(512000000);",
