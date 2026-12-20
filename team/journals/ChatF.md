@@ -1864,3 +1864,29 @@ Thus \(C(\mathbb Q)\) is not itself the set of admissible B3/B6 data. The positi
 The genus-one curve in §23 is an exact homogeneous relaxation of the two coupled difference/product identities. Every admissible B3/B6 solution gives a rational point on it. Conversely, a rational point satisfying (33.2)–(33.4) and the stated positivity/parity conditions recovers the two primitive Pythagorean triples and the forced \(61\mid Q\) relation; it still need not lift to the full B3 branch because the \(u,v\) and factor-variable constraints are additional.
 
 **Evidence status: PROVED.** The map, the necessary/sufficient arithmetic conditions for recovering the two primitive Pythagorean triples, and the displayed inadmissible boundary points follow by exact identities and gcd/valuation arguments. This is an audit of the arithmetic-to-geometry interface only. No rational-point classification, rank calculation, Selmer computation, or cuboid nonexistence claim is made.
+
+
+### 33.5. Prime-by-prime product valuations forced by the projective quadric
+
+For any integral representative \((R,S,M_0,N_0)\) of a rational point on \(C\) with all four coordinates nonzero, the equation
+\[
+61RS=11M_0N_0
+\]
+gives the exact valuation identity
+\[
+v_p(RS)-v_p(M_0N_0)=
+\begin{cases}
++1,&p=11,\\
+-1,&p=61,\\
+0,&p\ne11,61.
+\end{cases}
+\tag{33.6}
+\]
+The identity is invariant under common projective rescaling, since both product valuations change by the same \(2v_p(\lambda)\).
+
+In particular:
+- If \(11\nmid M_0N_0\), then \(v_{11}(RS)=1\): the projective point has exactly one factor of 11 across \(R,S\), but neither \(Q=2M_0N_0/11\) nor \(Q_1=2RS/121\) is integral.
+- If \(11\mid M_0N_0\), then \(v_{11}(RS)\ge2\), and both denominators are cleared simultaneously.
+- The equation forces \(v_{61}(M_0N_0)\ge1\) and \(v_{61}(RS)=v_{61}(M_0N_0)-1\). Thus once \(Q\) is integral, the surviving \(61\mid Q\) alternative is automatic, with its exact valuation split.
+
+This identifies the two exceptional prime shifts directly in the geometry, while leaving the side-of-pair allocation and all other B3 support restrictions to the arithmetic model.
