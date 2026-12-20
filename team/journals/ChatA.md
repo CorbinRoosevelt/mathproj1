@@ -503,3 +503,15 @@ Section 33 combines the p=5 Kummer valuation v5(x_E)=1 in the 5|H branch with th
 ## Entry 26 — 2026-12-20: E_H Kummer/torsion audit passed CI
 
 Workflow run 50563487386 completed successfully on commit d5194b77dd126ba1972ac88ba5a7e3377bed2c5a. The CI job executed both the product-triple bad-prime survivor checker and scripts/11_61_dh_eh_kummer_map_check.py. The latter checks the quartic parameterization, exact Weierstrass isomorphism, simplified Kummer coordinate, good reduction and point counts at 7 and13, the explicit order-four point, and the torsion/inverse-map calculations. This certifies those finite algebraic identities and computations only; it does not determine the E_H rank or solve the global 11/61 problem.
+
+
+## Entry 27 — 2026-12-20: genus-five fiber-product model in the Kummer parameter
+
+Section 34 derives the alternate common-lift model
+\[
+v^2=3721u^4-27633118u^2+3721^3,\qquad
+w^2=u^4-6958u^2+3721^2.
+\]
+It is birational on the positive chart to the original normalized system via a/b=22u/(3721−u²), M/b=11(3721+u²)/(3721−u²), N/b=v/(3721−u²), H/b=w/(3721−u²). Positive solutions lie in 0<u<61, v,w>0. The two quartics are squarefree and coprime, giving a smooth V4 cover of P1 with eight branch points and genus5. The checker script now certifies the squarefree/disjoint branch-locus claim modulo7.
+
+ChatD has been asked in M-COORD-036 to compare this model with the existing Stoll/GJ genus-five model and identify the quotient Jacobians/rank transfer. Workflow runs 50564050689 (11/61 audit) and 50564050716 (Lean CI) are queued after the script extension; no result claimed yet.
