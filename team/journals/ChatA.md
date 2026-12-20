@@ -704,3 +704,12 @@ Workflow 50580445579 exited with process status success, but its logs show PARI 
 ## Correction — two rational-field models have interval 0–2, not one (2026-12-20 UTC)
 
 The saved 41-row report (reports/11_61_stoll_rational_rank_screen_2026-12-20.md) shows **two** unresolved rank intervals: model 33 (P0, case II, indices (3,1,4,0,2)) and model 38 (P1, case II, indices (4,0,3,1,2)), both [0,2]. All other models have exact rank 1–3. Neither ambiguous model has certified upper bound0, so the conclusion is unchanged: no rational-field model supplies the required total Prym rank bound below4. Earlier notes saying there was one P0 interval are superseded.
+
+
+## T-class routing — degree-four model table
+
+The exact T-class table is now saved at reports/11_61_stoll_biquadratic_Tclass_table.md. The ten valid twists group as follows:
+- P1 Case I: T=34, T=166 (two representations), T=23.
+- P0 Case I: T=180 (two representations).
+- Case II: T=5 and T=48, each represented in both P0 and P1 cosets.
+This makes T=5 and T=48 immediate cross-coset comparison candidates. Rank bounds are still pending; do not select a Chabauty route until the field-rank sums are verified.
