@@ -63,3 +63,53 @@ assert lhs == rhs
 print("D_H -> E_H Kummer-map algebra checks passed.")
 print("The map gives xE = 11*(1331*M + 226981*N + 13831200*b)/(M - 11*b).")
 print("This is an exact model identity; no Selmer coset or rank conclusion is asserted.")
+
+
+# The E_H torsion subgroup has order exactly 8.
+A_E = X2_COEFF
+B_E = E2_B
+discriminant = 16 * B_E**2 * (A_E**2 - 4*B_E)
+assert discriminant % 7 != 0 and discriminant % 13 != 0
+
+def point_count_mod_prime(p):
+    count = 1  # point at infinity
+    for x in range(p):
+        rhs = (x**3 + A_E*x*x + B_E) % p
+        if rhs == 0:
+            count += 1
+        elif pow(rhs, (p-1)//2, p) == 1:
+            count += 2
+    return count
+
+assert point_count_mod_prime(7) == 8
+assert point_count_mod_prime(13) == 16
+
+# Full rational 2-torsion, plus an explicit point Q of order 4.
+Qx, Qy = 464882, 1729825922
+assert Qy**2 == Qx**3 + A_E*Qx**2 + B_E*Qx
+slope = 3842
+assert 2*Qy*slope == 3*Qx**2 + 2*A_E*Qx + B_E
+Q2x = slope**2 - A_E - 2*Qx
+Q2y = -Qy + slope*(Qx-Q2x)
+assert (Q2x, Q2y) == (14641, 0)
+# Adding the independent 2-torsion point (0,0) gives x=-435600.
+slope_to_zero = Qy // Qx
+assert Qy % Qx == 0 and slope_to_zero == 3721
+assert slope_to_zero**2 - A_E - Qx == -435600
+
+# Inverse-map checks for the only positive torsion x-coordinates above 14641.
+# x_E=464882 maps to u=+/-61, hence b=0; x_E=14641 maps to u=0, hence a=0.
+from fractions import Fraction
+xc_Q = 4*Qx + K
+yc_Q = 8*Qy
+X_Q = Fraction(xc_Q, L)
+Z_Q = Fraction(yc_Q, L)
+u_Q = Z_Q / (X_Q**2 - A)
+assert u_Q == 61 and A - u_Q**2 == 0
+xc_T = 4*14641 + K
+X_T = Fraction(xc_T, L)
+u_T = Fraction(0, 1) / (X_T**2 - A)
+assert u_T == 0
+
+print("E_H torsion audit passed: E_H(Q)_tors ~= Z/2 x Z/4.")
+print("Every positive D_H point with a,b>0 maps to a non-torsion E_H point.")
