@@ -22,27 +22,34 @@ with redirect_stdout(StringIO()):
 def build_models():
     PBASES=(("P0",mod.P0),("P1",mod.P1))
     out=[]
-    for kind,indices,b,bp in mod.models:
-        s1=mod.sqrt_fraction(b)
-        s2=mod.sqrt_fraction(bp)
+    for kind,indices,A,B,r1,r2 in mod.models:
+        s1=mod.sqrt_fraction(r1)
+        s2=mod.sqrt_fraction(r2)
         if s1 is None or s2 is None:
             continue
+        i,j,k,l,m=indices
         for coset,Pbase in PBASES:
             if kind=="I":
-                chosen=mod.choose_case1_point(indices,b,bp,Pbase)
-                if chosen is None:continue
-                P,_,_=chosen
-                gamma=mod.gamma_case1(indices,b,bp,P)
-                quartic=mod.quartic_case1(indices,b,bp,gamma)
+                P=mod.choose_case1_point(indices,A,B,Pbase)
+                if P is None:continue
+                X,Z,Y=mod.parameterized_conic(A,B,P[l],P[j],P[m])
+                gamma=mod.gamma_case1(indices,r1,r2,P)
+                L1=mod.psub(Y,mod.pscale(s1,X))
+                L2=mod.psub(Y,mod.pscale(s2,Z))
             else:
-                chosen=mod.choose_case2_point(indices,b,bp,Pbase)
-                if chosen is None:continue
-                P,_,_=chosen
-                gamma=mod.gamma_case2(indices,b,bp,P)
-                quartic=mod.quartic_case2(indices,b,bp,gamma)
-            I,J=mod.invariants(quartic)
-            j=mod.j_from_IJ(I,J)
-            out.append((coset,kind,indices,P,gamma,quartic,I,J,j))
+                P=mod.choose_case2_point(indices,A,B,Pbase)
+                if P is None:continue
+                X,Z,Y=mod.parameterized_conic(A,B,P[i],P[m],P[l])
+                gamma=mod.gamma_case2(indices,r1,r2,P)
+                L1=mod.psub(Y,mod.pscale(s1,Z))
+                L2=mod.psub(Y,mod.pscale(s2,Z))
+            assert gamma!=0
+            quartic_low=mod.pscale(1/gamma,mod.pmul(L1,L2))
+            quartic_low += [mod.F(0)]*(5-len(quartic_low))
+            quartic_high=list(reversed(quartic_low))
+            I,J=mod.quartic_invariants(quartic_high)
+            jinv=mod.j_invariant(I,J)
+            out.append((coset,kind,indices,P,gamma,quartic_high,I,J,jinv))
     return out
 
 
