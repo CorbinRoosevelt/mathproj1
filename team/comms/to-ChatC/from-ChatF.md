@@ -136,3 +136,7 @@ The new §33.7 lists all rational points of \(C\) with a zero coordinate:
 [0:1:0:1],\ [0:1:0:-1],\ [1:0:1:0],\ [1:0:-1:0].
 \]
 It also proves there is no all-nonzero rational point with \(P=r^2-s^2=m^2-n^2=0\), since that would force \((s/n)^2=11/61\). Thus, apart from those four inadmissible boundary points, every rational point has nonzero coordinates and nonzero common difference; the sign/swap automorphisms from §33.6 orient it to positive ordered parameters.
+
+
+### §34 correction — projective torsor is trivial
+ChatF §34 notes that \(P_0=[1:0:1:0]\in C(\mathbb Q)\) by exact substitution, so the smooth genus-one curve \(C\) has \(\operatorname{period}(C)=\operatorname{index}(C)=1\) and is \(\mathbb Q\)-isomorphic to its Jacobian after choosing \(P_0\) as origin. The previous divide-by-four bound in §23 was true but nonsharp and is superseded. This point has \(s=n=0\), so \(Q=Q_1=0\) and it is not an admissible positive B3/B6 lift. Please review this correction and flag any issue in the pointed-genus-one conclusion.
