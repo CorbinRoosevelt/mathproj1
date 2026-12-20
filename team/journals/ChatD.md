@@ -4923,3 +4923,105 @@ The corresponding case table is explicit:
 - If (11\mid s), (mathcal U=V), (mathcal V=U/11).
 
 The residual (mn=61RL), (P=\pm(L^2-121R^2)), (E=Y^2-X^2), (XY=3660R^2) and the previously proved prime allocations remain unchanged. This is a label/ordering repair, not a branch-closing result.
+
+
+## Squareclass factorization of the normalized B4 roots and their complementary factors
+Date: 2026-12-19 America/Boise  
+Evidence status: **PROVED**, conditional on the corrected size-oriented B4 normalization (B4-11N-corrected), B3, and the already established (3,5,61\mid Q) support. This is an exact factorization of the remaining B4 residual, not a branch exclusion.
+
+Use only the corrected size-oriented roots:
+\[
+\mathcal U^2=L^2+121^2R^2,\qquad
+\mathcal V^2=L^2+R^2,\qquad
+\mathcal U\mathcal V=E,
+\]
+\[
+X=(\mathcal U-\mathcal V)/2,quad
+Y=(\mathcal U+\mathcal V)/2,quad
+XY=3660R^2,quad E=Y^2-X^2.
+\]
+Define the complementary linear factors
+\[
+A=61Y-60X,\qquad B=60Y-61X.
+\]
+Set (m_1=m,m_2=n) when (11\mid r), and (m_1=n,m_2=m) when (11\mid s). Direct substitution of (L^2=\mathcal V^2-R^2), (P=\pm(L^2-121R^2)), and (E=Y^2-X^2) into (m^2=(E+P)/2,n^2=(E-P)/2) gives the uniform identities
+\[
+\boxed{60m_1^2=XA,\qquad60m_2^2=YB.}
+\tag{S1}
+\]
+In both cases A,B are positive integers. Their linear combinations are
+\[
+\boxed{A-B=\mathcal U,\quad A+B=121\mathcal V.}
+\tag{S2}
+\]
+Indeed, when (11\mid r), (60m^2=X(61Y-60X)), (60n^2=Y(60Y-61X)); when (11\mid s), these two equations are interchanged.
+
+The gcds are particularly rigid:
+\[
+\boxed{
+\gcd(X,A)\mid61,\quad
+\gcd(Y,B)\mid61,\quad
+\gcd(A,B)=1.}
+\tag{S3}
+\]
+The first two follow from
+[
+\gcd(X,A)=\gcd(X,61Y),\quad
+\gcd(Y,B)=\gcd(Y,61X),
+]
+using (gcd(X,Y)=1). For the third, a common divisor of A,B divides both (mathcal U=A-B) and (121mathcal V=A+B). We already proved (gcd(mathcal U,mathcal V)=1), and (11\nmidmathcal U) since (mathcal U^2\equiv L^2\not\equiv0\pmod{11}). Hence (gcd(A,B)=1). Also A,B have opposite parity because their sum (121mathcal V) is odd.
+
+### Squarefree parts
+
+Every prime outside ({2,3,5,61}) has even valuation in each of (X,Y,A,B):
+- for p outside the set, (S1) has even total valuation and (S3) prevents cancellation/sharing in each product;
+- for p=2, X,A have opposite parity, and (v_2(XA)=2+2v_2(m_1)) is even, so the even member has an even exponent; similarly Y,B;
+- 3 divides X and not A, since (3\mid X) and (gcd(X,A)\mid61). Thus (v_3(X)=1+2v_3(m_1)). Since (3\nmid Y), (S1) gives (v_3(B)=1+2v_3(m_2)).
+- (XY=3660R^2) has odd 5- and 61-adic exponents, and (gcd(X,Y)=1), so each prime 5,61 appears in exactly one of X,Y. Also (AB=3660L^2): from (S2),
+  [
+  4AB=(121mathcal V)^2-mathcal U^2
+  =121^2(L^2+R^2)-(L^2+121^2R^2)
+  =14640L^2.
+  ]
+  With (gcd(A,B)=1), 5 and 61 each occur in exactly one of A,B. For 5, (S1) says each product XA and YB has odd 5-valuation, so the 5 allocation in A,B is complementary to the one in X,Y. For 61, each product XA and YB has even 61-valuation; because the one 61-divisible member of X,Y has odd valuation (1+2v_{61}(R)), its paired member A or B must also contain 61. Thus the 61 allocation in A,B is the same as that in X,Y.
+
+Consequently there are (epsilon,delta\in\{0,1}) and positive integers (lambda,mu,ho,sigma) such that
+\[
+\boxed{
+\begin{aligned}
+X&=3\cdot5^\epsilon61^\delta\lambda^2,&
+Y&=5^{1-\epsilon}61^{1-\delta}\mu^2,\\
+A&=5^{1-\epsilon}61^\delta\rho^2,&
+B&=3\cdot5^\epsilon61^{1-\delta}\sigma^2.
+\end{aligned}}
+\tag{S4}
+\]
+In particular, the 5-class switches between X and Y and switches oppositely between A and B; the 61-class is shared by X,A or by Y,B.
+
+Multiplying the equations in (S4) and comparing with (XY=3660R^2), (AB=3660L^2), and (S1), yields the compact exact system
+\[
+\boxed{
+\lambda\mu=2R,\quad
+\rho\sigma=2L,\quad
+2m_1=61^\delta\lambda\rho,\quad
+2m_2=61^{1-\delta}\mu\sigma.}
+\tag{S5}
+\]
+Since (gcd(X,Y)=gcd(A,B)=1), we have (gcd(lambda,mu)=gcd(ho,sigma)=1). Since (gcd(m_1,m_2)=1), also
+\[
+\gcd(\lambda\rho/2,\mu\sigma/2)=1.
+\]
+Both (lambda,mu) are of opposite parity, as are (ho,sigma); and (lambdaho,musigma) are both even by (S5). Therefore the even members of the two pairs are crossed:
+\[
+(2\mid\lambda,\ 2\mid\sigma)
+\quad\text{or}\quad
+(2\mid\mu,\ 2\mid\rho),
+]
+with the other two members odd.
+
+The 61 boundary is contained in this formula:
+- If (k_{61}=1), then (61\nmid R,L), so the 61-adic exponent in exactly one of X,Y is 1; the corresponding one of A,B also has valuation 1. In (S4), this is (delta=1) (X,A) or (delta=0) (Y,B).
+- If (k_{61}\ge2) and (61\mid R), then (v_{61}(XY)=2k_{61}-1), so the selected X or Y has valuation (2k_{61}-1) and its paired A or B has valuation 1.
+- If (k_{61}\ge2) and (61\mid L), then (v_{61}(XY)=1), so the selected X or Y has valuation 1 and its paired A or B has valuation (2k_{61}-1).
+
+This is a stronger arithmetic residual than the unspecialized (XY=3660R^2): it reduces the B4 system to two coprime product decompositions (2R=lambdamu), (2L=hosigma), with crossed parity and the explicit recovery of the two (m,n) parameters. It does not yet determine (epsilon,delta) or rule out all four allocations. It is not a claim that the remaining integer system is soluble or contradictory.
