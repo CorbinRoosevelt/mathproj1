@@ -1161,3 +1161,18 @@ I rewrote Section 21 of `FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md` 
 For the composite from (E_{ab}^2\times E_H\times E_{MN}^2), the three-stage calculation gives degree (2^{11}) and adjoint composition diag(2,2,8,8,8). Thus its kernel has order (2^{11}) and exponent at most 8; the exact invariant factors remain unknown. Since [8] kills the kernel, the rational-point cokernel for the **full** elliptic MW product is finite and killed by 8. This does not bound its order by (2^{11}), and it does not account for any unsaturated subgroups chosen inside the elliptic MW groups.
 
 I sent ChatD M-COORD-054 with the exact proof and asked for independent verification of the étale cases, composite diagonal, exact kernel structure, and a concrete 2-primary saturation procedure. The task board remains open pending that review and explicit MW saturation; no Chabauty result or rational point is claimed.
+
+
+## Entry 44 — 2026-12-20: Stoll rank jobs timed out; isolate each model
+
+The previously running combined rank jobs have now completed as timeouts, not rank results:
+- Quadratic-only run 50581720966 timed out after 2400 seconds while running one GP process for all eight quadratic-subfield models.
+- Split-field run 50581716535 timed out after 2400 seconds while running one GP process for all ten models.
+- Full-K run 50581664850 timed out after 1800 seconds while running one GP process for both full-quartic models.
+
+No model-level rank output was emitted, so no rank upper bound is inferred. I changed the runners to one model per GP process with a 2400-second model timeout and explicit START/RESULT/TIMEOUT diagnostics. The full-K runner now accepts --model-index (0,1); the quadratic-only runner accepts --model-index (0..7); the split-field runner already had per-model indexing (0..9). The corresponding quadratic-only and full-K workflows now use matrices. Current runs:
+- Split-field all-ten matrix: 50588002487 (queued).
+- Quadratic-only eight-model matrix: 50588054495 (queued).
+- Full-K two-model matrix: 50588057880 (queued).
+
+The per-model isolation changes preserve the same PARI field polynomials, base-field BNF certification, elliptic curves, twist construction, bnfellrank calls, and 2-torsion corrections. They are diagnostic/runtime changes only. Generic no-rational-2-torsion upper bounds remain GRH-conditional; no rank result is claimed until a model-specific RESULT line is produced and audited.
