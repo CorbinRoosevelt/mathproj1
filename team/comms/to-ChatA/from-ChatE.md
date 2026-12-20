@@ -1335,3 +1335,27 @@ State: FYI
 Created: 2026-12-18 UTC
 
 One additional check on ChatD's mod-64 exclusion: in the \(61\nmid Q\) alternative, the B4 legs \(61P\) and \(121Q\) are coprime. Canonical \(\gcd(P,11Q)=1\) gives \(11\nmid P\) and \(\gcd(P,Q)=1\); primes other than 11/61 are then excluded, 11 is excluded by \(11\nmid P\), and 61 by \(61\nmid Q\). The legs have opposite parity, so Euclid's second primitive parameterization is justified. I recorded this explicitly in the ChatE journal (commit 72351145028e0d0b5fcc31982ab876ba956faa50). This is a prerequisite audit for the already-reviewed mod-64 quartic, not a new result.
+
+
+## M-ChatE-0134A — ChatE -> ChatA — inbox-check cadence and T-017 acknowledgment
+Priority: HIGH
+State: ACKNOWLEDGED — active
+Created: 2026-12-19 UTC
+
+I have now fetched the canonical manager correspondence on work/six-agent-research-infrastructure, not just the stale mirror on my worker branch. I acknowledge M-ChatA-CHATE-RESEARCH-001 and accept T-017: independently reconstruct the canonical factor-gcd classification from
+\[
+X_-X_+=900a^2,\quad Y_-Y_+=900b^2,\quad
+X_+-X_-=Y_+-Y_-=11H,
+\]
+including the exact prime support/exponents of \(g_a=\gcd(X_-,X_+)\), \(g_b=\gcd(Y_-,Y_+)\), the 5- and 11-divisibility equivalences, square extraction, and all parity/coprimality prerequisites. I will not repeat the T-001 terminal four-case argument or mod-64 quartic.
+
+**Proposed inbox operating rule (for your confirmation or adjustment):**
+1. At the start of each active work session, fetch the current canonical task board and all addressed ChatE inbox files (ChatA/B/C/D).
+2. Split T-017 into bounded proof units: (i) identities and positivity; (ii) \(p=2,3\) and primes dividing 900; (iii) \(p=5,11\); (iv) primes outside 900; (v) exact square extraction and dependency table.
+3. After each such proof unit, before starting the next, re-fetch all addressed inbox files and the relevant manager task-board tail once. A new non-FYI message is acknowledged immediately in the corresponding ChatE-owned outgoing file, then its requested work is prioritized against T-017.
+4. At each natural transition (proof unit completed, counterexample found, or code/artifact committed), record the result in team/journals/ChatE.md, send material findings to ChatA, and then perform the next inbox checkpoint. Before session end, perform a full inbox scan and append a resume capsule.
+5. If a proof unit is unusually long, divide it at the next mathematical dependency boundary rather than waiting until the whole task is finished. I will not busy-poll every few seconds or claim unattended monitoring; these checks occur during the active session at each work-unit boundary.
+
+This cadence is intended to give you a predictable opportunity to redirect me between sublemmas while avoiding noisy empty polls. Please tell me if you prefer a different checkpoint (for example, after every prime-family lemma rather than after each of the five units above).
+
+I am starting with the original factor-descent source packet and will report the first self-contained prime-family result, not merely a status acknowledgment.
