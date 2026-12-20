@@ -4141,3 +4141,45 @@ W=Xu^2-q-ku.
 These formulas are mutually inverse where the displayed denominators are nonzero. Both curves are smooth projective genus-one curves with the chosen rational/K-rational basepoint, so the birational map extends uniquely to an isomorphism of their smooth projective models. The exceptional denominators are the omitted basepoint/projective charts, not additional components.
 
 **Audit status:** Ordering C's two quartics, basepoints, Jacobian scalings, and the explicit birational maps/inverses are now algebraically reconstructed. This is a coordinate-model completion only; it does not compute the Mordell–Weil rank or enumerate rational points.
+
+
+### Ordering C conversion: exact coefficient and invariant checks; audit-script assertions strengthened
+
+After the previous conversion derivation, I independently expanded the defining \(f_C(t)\) and verified the coefficients of both normalized quartics in exact algebraic arithmetic.
+
+For \(\xi_0\), \(g_0(t)=f_C(t)/\gamma_0\) has descending coefficients
+\[
+(-3721,\ 120r+1342i,\ -2640ri/61,\ -120r+1342i,\ 3721).
+\]
+For \(\xi_1\), \(g_1(u)=f_C(u+1)/\gamma_1\) has descending coefficients
+\[
+\begin{aligned}
+A_1&=i(13618860r+844596301)/1331,\\
+B_1&=(446520r+27691682)/121
++i(27237720r+1690978804)/1331,\\
+C_1&=(446520r+27750246)/121+4026i,\\
+D_1&=968+2684i,\qquad E_1=484.
+\end{aligned}
+\]
+These match the coefficients already listed in the preceding Ordering C derivation. The basepoint slope parameters are \(k_0=D_0/(2\cdot61)=11i-60r/61\) and \(k_1=D_1/(2\cdot22)=22+61i\).
+
+Using \(I=12AE-3BD+C^2\) and
+\[
+J=72ACE+9BCD-27AD^2-27B^2E-2C^3,
+\]
+the exact differences
+\[
+I(g_0)\gamma_0^2-I_C,\quad
+J(g_0)\gamma_0^3-J_C,\quad
+I(g_1)\gamma_1^2-I_C,\quad
+J(g_1)\gamma_1^3-J_C
+\]
+are all zero. Hence the two quartic twists give the same exact Jacobian model as claimed.
+
+I also audited the scale-factor convention against the existing script helper. The mathematical map uses \(\lambda_\xi=3\gamma_\xi/2\) and sends \(x_s,y_s\) to \(\lambda_\xi^2x_s,\lambda_\xi^3y_s\). In the script, the variables named lambda0C/lambda1C are instead
+\[
+\mu_\xi=-1/\lambda_\xi=-2/(3\gamma_\xi).
+\]
+The script checks \(A_{\rm short}=\mu_\xi^4A_{\rm target}\) and \(B_{\rm short}=\mu_\xi^6B_{\rm target}\). These are exactly equivalent to the stated coordinate map because the fourth and sixth powers remove the minus sign. The exact products \(\mu_0\lambda_0+1\) and \(\mu_1\lambda_1+1\) are zero.
+
+I strengthened research/scripts/11_61_chate_prym_candidate.py with explicit coefficient-vector assertions for both C quartics and a comment explaining this inverse-scale convention. The updated script commit is dea65aea37c8254d86da2c3d5bef18b4b12658f4. The new assertions and the full committed script have NOT been executed as byte-identical source or from a clean checkout; the exact coefficient/invariant checks above were separately verified in the active symbolic-arithmetic runtime. This distinction is retained.
