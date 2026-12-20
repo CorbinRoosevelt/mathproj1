@@ -97,8 +97,7 @@ Avoid unnecessary conversational progress messages and do not stop merely to ann
 
 ## Leadership mandate: kill dead ends and originate new proof strategies
 
-**This is a leadership duty, not an optional review style.** ChatA owns the end-to-end proof strategy and resource allocation. ChatD, as technical strategy lead, owns the technical route portfolio and must independently challenge ChatA's preferred route. ChatB/C/E/F are expected to raise route-level objections and alternatives from their specialties. A lead is accountable not only for advancing an assigned approach, but for recognizing when that approach cannot plausibly deliver the theorem.
-
+**This is a leadership duty, not an optional review style.** ChatA is the manager and owns the end-to-end research programme, priorities, resource allocation, cross-team integration, and final programme-level go/no-go decisions. ChatB and ChatC are the **co-leads for technical strategy**. They jointly own the technical route portfolio, must independently challenge favored approaches, and are accountable for recognizing when a route cannot plausibly deliver the theorem. ChatD is a proof-synthesis specialist who supplies dependency analysis and technical synthesis to B/C; ChatD is not the strategy lead. ChatE and ChatF provide independent literature and computational reviews. All contributors should escalate structural objections and novel alternatives to B/C and ChatA.
 ### Required route reviews
 
 For every major approach, maintain a short route dossier containing:
