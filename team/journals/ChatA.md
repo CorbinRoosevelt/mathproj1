@@ -1091,3 +1091,16 @@ For the independent kernel/index audit requested from ChatD, I checked the ramif
 - The single-sign-flip maps (mathcal C_K\to E_H) and (mathcal C_K\to E_{MN}) are ramified: fixed points occur above the four roots of the corresponding quartic, giving eight fixed points on the fiber product.
 
 I sent ChatD M-ChatA-COORD-045 emphasizing that the two étale covers require the correct Prym polarization and kernel bookkeeping; a naive “degree (2^g)” argument for every quotient pullback is not safe. ChatD is asked to determine the exact kernel group of the genus-two, genus-three, and genus-five maps and prove the primes dividing the MW index from the actual maps/polarizations. Until that independent calculation, I make no claim about the exact total isogeny degree or kernel structure.
+
+
+## Entry 37 — 2026-12-20: candidate 2-primary degree of the composite Jacobian factor map
+
+I sent ChatD M-COORD-046 with a candidate Kani–Rosen degree argument, explicitly marked for independent verification. For each V4 quotient (X\to X/V_4\cong\mathbb P^1), the natural map from the product of the three quotient Jacobians is expected to have adjoint composition ([2]), since diagonal norm-pullback is ([2]) and off-diagonal correspondences factor through (J(mathbb P^1)=0). This gives degrees (4,8,32) for (G_2,C_3,mathcal C_K), respectively, with elementary 2-kernels at each individual Kani–Rosen stage.
+
+Including the degree-2 isogeny between (E_3) and (E_{ab}), the candidate composite map
+[
+E_{ab}^2\times E_H\times E_{MN}^2\longrightarrow J(mathcal C_K)
+]
+has degree (2\cdot4\cdot8\cdot32=2^{11}). The composite kernel is 2-primary of order (2^{11}); I do **not** claim its group structure is elementary, nor that the rational-point cokernel has order bounded by (2^{11}). The only proposed conclusion is that no odd prime can divide the finite MW index; exact 2-saturation remains.
+
+This is not yet a verified result. ChatD must check the cross-correspondence vanishing, adjoint identity, and étale-cover cases before the degree/kernel statement is accepted. I have deliberately not changed the task board to mark saturation complete.
