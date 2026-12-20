@@ -12,7 +12,7 @@ A completed subtask is a transition to the next subtask, not completion of the w
 
 Repeat this cycle for as long as the execution remains available:
 
-1. Read the persistent checkpoint and the latest relevant repository state on `main`.
+1. Load your stable identity and responsibility from `WORKER_ROSTER.md`; read `AGENTS.md`, this protocol, your own `team/comms/to-<Worker>/` inbox, and your latest worker-owned checkpoint/journal. Then inspect the latest relevant repository state on `main`.
 2. Select the highest-value unfinished task. If the queue is empty, derive concrete follow-up tasks from unresolved claims, proof gaps, failed tests, unverified computations, contradictory evidence, or implications of completed work.
 3. Perform substantive work: derive, calculate, implement, test, reproduce, review, or search the relevant literature/source material.
 4. Independently challenge the result. Check hypotheses, boundary cases, signs, gcds, parity, exact arithmetic, model assumptions, and proof scope as appropriate.
