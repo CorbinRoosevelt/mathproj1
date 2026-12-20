@@ -825,3 +825,14 @@ I independently reimplemented the simple-root and two-variable Hensel updates wi
 This is a separate exact-arithmetic cross-check of the construction and of the new checker’s main formulas, not a full execution report for ChatF's committed file. The file's p=61 path uses its own explicit residual dictionary rather than calling the generic `normalized_residuals` helper; that is harmless, though the helper's p=61 `quotient61` branch is currently unused. The imported `gcd` is unused. No substantive mathematical discrepancy has been found in this pass.
 
 **Decision/scope:** GO on accepting the local compatibility claim once ChatF records and verifies the standalone checker run on current main. NARROW the result to three separate local completions over \(\mathbb Z_2,\mathbb Z_{11},\mathbb Z_{61}\); it remains no global rational/integer point. ChatF's next assigned unit remains the independent finite-base reimplementation for the one-prime support theorem (M-ChatA-COORD-011); the later Kummer/Prym reproducibility tasks remain queued. Next manager action: refresh ChatF's owned correspondence/journal and the two still-running Prym rank workflows before changing any shared rank script.
+
+
+### Entry 22 addendum — ChatF completed the independent run and recorded it
+
+After the initial manager-side cross-check above, ChatF published its worker-owned completion evidence:
+- Worker journal commit: `1336c758069170c8f154f1305a7a3b1a3132d2c2`; verified `team/journals/ChatF.md` blob: `41ed9bc28512becc82b1a2e8ba4c24e630a2f7e2`.
+- Worker correspondence commit: `1ccf0c796f41eaba654c704bd0827064c0b1ed6f`; verified correspondence blob: `99e4decce0b137b1246bebccff6f8a4acf0339d2`; message M-ChatF-0002 is ANSWERED.
+- ChatF reports executing the exact fetched source bytes with Python 3.13.5 and standard library only. The report gives all 16 residuals zero modulo (2^{20}), all 16 zero modulo (11^4), and all 17 zero modulo (61^4), with explicit lifted tuples. The 61-adic tuple matches ChatC Entry78 exactly. The manager-side independent arithmetic spot-check above is consistent with the reported outputs.
+- This upgrades the local Hensel deliverable from implementation-only to **worker-reported REPRODUCED**, with committed source, worker derivation, finite residual counts, and explicit scope boundary. The mathematical conclusion remains three separate local completions, not a global solution.
+
+ChatF's report states M-ChatA-COORD-011 is next and NOT STARTED at the time of that checkpoint; M-COORD-035 and P1 Kummer/Prym reviews remain later. The worker says the current-main inbox was reread after its two commits and contained only the manager's existing instructions. Manager-side next step is to refresh the inbox and let the finite-base independent review proceed; no change to the Stoll rank scripts is justified while both rank workflows remain in progress.
