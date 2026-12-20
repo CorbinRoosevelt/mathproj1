@@ -18,7 +18,7 @@ import shutil
 import subprocess
 
 ROOT=Path(__file__).resolve().parents[1]
-SOURCE=ROOT/"research"/"scripts"/"5_13_stoll_rational_quotients.py"
+SOURCE=ROOT/"scripts"/"11_61_stoll_both_cosets_rational_models.py"
 
 
 def load_models():
@@ -26,7 +26,7 @@ def load_models():
     mod=module_from_spec(spec)
     with redirect_stdout(StringIO()):
         spec.loader.exec_module(mod)
-    return mod.results
+    return mod.build_models()
 
 
 def gp_fraction(q):
@@ -38,10 +38,10 @@ def main():
     if gp is None:
         raise RuntimeError("PARI/GP is required; install package pari-gp")
     results=load_models()
-    assert len(results)==22
+    counts={c:sum(1 for x in results if x[0]==c) for c in ("P0","P1")}
+    print("Rational-field twists by coset:",counts)
     lines=[]
-    for i,(kind,inds,P,gamma,quartic,I,J,j) in enumerate(results):
-        coset="P0" if P[0]==0 else "P1"
+    for i,(coset,kind,inds,P,gamma,quartic,I,J,j) in enumerate(results):
         a4=gp_fraction(-27*I)
         a6=gp_fraction(-27*J)
         lines.append(
@@ -52,9 +52,7 @@ def main():
     run=subprocess.run([gp,"-q"],input=script,text=True,
                        capture_output=True,timeout=600,check=True)
     output=run.stdout.strip()
-    print("Rational Stoll twists:",len(results),
-          "P0 coset:",sum(1 for x in results if x[2][0]==0),
-          "P1 coset:",sum(1 for x in results if x[2][0]!=0))
+    print("Rational Stoll twists:",len(results),counts)
     print(output)
     if run.stderr.strip():
         print("PARI stderr:",run.stderr.strip())
