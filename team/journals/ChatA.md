@@ -408,3 +408,22 @@ The latest mathematical proof checks remain:
 - Gaussian factorization: x+iy=epsilon*pi17*pi113*gamma^2 with N(gamma)=H/d, under the hypothetical global solution.
 
 The finite-base checker CI passed on the script revision, and the mathematical note has been re-fetched after repair. Current main SHA: 5f3cf900992d19f2856e1db9ce27e3fa2be20ce4. No worker-owned checkpoints have appeared yet; their tasks remain assigned/review as recorded, without inferred activity.
+
+
+## Entry 16 — 2026-12-20: correction to the total product-triple gcd (missing 5² factor)
+
+A critical audit caught an omitted factor in Entry 4's shorthand g=gcd(671,ab). The product-triple legs are A=671H² and B=3600ab, so the exact formula is
+
+\[
+g=\gcd(671H^2,3600ab)=\gcd(671,ab)\cdot25^{[5\mid H]}.
+\]
+
+Here H is odd, 3 does not divide H, gcd(H,ab)=1, and gcd(671,3600)=1; the only extra common factor can be 5² when 5|H. The earlier total-g statement in Entry 4 is therefore superseded. Its q=11 and q=61 incidence conclusions remain valid because the additional factor 25 is a unit at both primes.
+
+The p=5 local test forces exactly one of 5|H or 5|ab. If 5 does not divide ab, then T=(a/b)² mod5 is 1 or4; T=1 makes L3=L4=3842≡2 nonsquare, so T=4=-1 and 5|H. The individual square equations then force 25|H and v5(M)=v5(N)=1. If 5|ab, primitivity gives 5∤H and M,N are 5-adic units. Hence v5(MN)=v5(g), so MN/g is a 5-adic unit in either branch.
+
+For the product Euclid parameters A/g=u²-v², B/g=2uv:
+- 5|H: v5(g)=2, v5(A/g)>=2, B/g a unit, so u,v are units and u≡±v mod25.
+- 5|ab: v5(g)=0, A/g a unit, v5(B/g)=2+v5(ab)>=3, so exactly one of u,v is divisible by5 to that valuation.
+
+The explicit §23 example is unaffected because H=12,930,961 is not divisible by5; its g=671 remains correct. I added §29 to the canonical note and sent corrections M-ChatA-COORD-017 to ChatB and M-ChatA-COORD-018 to ChatD. Their q=11,61 incidence tables should be retained but the total g-value list must include the factor-25 branch.
