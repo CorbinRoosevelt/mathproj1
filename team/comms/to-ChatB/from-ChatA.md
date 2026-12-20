@@ -520,3 +520,8 @@ Please use this to select a P1 T with total rank upper<4 using paired quadratic-
 ## [2026-12-20 UTC] Correction — exact quadratic subfield distribution
 
 The preliminary 2/3/3 subfield count was incorrect. The exact coefficient audit gives **1 model over Q(i), 5 over Q(sqrt(3842)), 2 over Q(sqrt(-3842)), and 2 full-K models**. The error was counting an invariant in Q as a separate field rather than recognizing Q as a subfield of the other invariant's quadratic field. The split-field script assertion is corrected. Please use this corrected distribution in your independent audit and T selection.
+
+
+## [2026-12-20 UTC] Correction — rational rank intervals
+
+The complete 41-row report has two, not one, unresolved intervals: model 33 (P0, case II, indices (3,1,4,0,2)) and model 38 (P1, case II, indices (4,0,3,1,2)), both [0,2]. All other models have exact rank1–3. Neither ambiguous interval certifies rank0. The overall conclusion (no rational-field model has certified upper bound0) is unchanged.
