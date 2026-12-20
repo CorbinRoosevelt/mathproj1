@@ -6,6 +6,7 @@ on:
     paths:
       - "scripts/11_61_product_triple_bad_prime_survivor.py"
       - "scripts/11_61_dh_eh_kummer_map_check.py"
+      - "scripts/11_61_stoll_sign_orbit_kummer.py"
       - ".github/workflows/11-61-product-triple-bad-prime-survivor.yml"
   workflow_dispatch:
 
@@ -24,3 +25,5 @@ jobs:
         run: python scripts/11_61_product_triple_bad_prime_survivor.py
       - name: Verify the D_H to E_H Kummer-map algebra
         run: python scripts/11_61_dh_eh_kummer_map_check.py
+      - name: Evaluate the five Stoll quotient Kummer maps on both known sign-orbits
+        run: python scripts/11_61_stoll_sign_orbit_kummer.py
