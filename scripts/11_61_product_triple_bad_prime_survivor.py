@@ -82,6 +82,23 @@ def main() -> None:
     assert vm == 4 and um % 61 == 46
     assert is_local_square(m2, 61)
 
+    # The lifted cancellation condition in the primitive parameters is
+    # d/r = 1768 (mod 61^2), where r-s=61*d.
+    modulus = 61 ** 2
+    assert R - S == 61 * 11
+    d = (R - S) // 61
+    assert (d * pow(R, -1, modulus)) % modulus == 1768
+    p_roots = [
+        x for x in range(modulus)
+        if (1 - 122*x + 121*x*x + 61*x*x*x) % modulus == 0
+    ]
+    a_roots = [
+        x for x in range(modulus)
+        if (1 + 484*x*x) % modulus == 0
+    ]
+    assert p_roots == [1768, 1892]
+    assert a_roots == [31, 3690]
+
     # The candidate is not a global solution: two good-prime obstructions.
     v13, _ = valuation_unit(m2, 13)
     v881, _ = valuation_unit(n2, 881)
@@ -91,6 +108,8 @@ def main() -> None:
 
     print("61-adic cancellation: v_61(a*b)=1, v_61(M^2)=4, "
           "M^2/61^4 mod 61=46 (a square).")
+    print("Lifted Pythagorean-parameter condition: "
+          "(r-s)/(61*r) = 1768 mod 61^2; root sets verified.")
     print("11-adic branch: v_11(a*b)=1, v_11(N^2)=2, "
           "N^2/11^2 mod 11=5 (a square).")
     print("Good-prime obstructions: v_13(M^2)=1 and v_881(N^2)=1.")
