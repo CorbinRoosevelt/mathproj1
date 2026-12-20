@@ -255,5 +255,14 @@ assert 484 - 2*A == -6958
 # On the positive §34 region, d>0,w>d,u>0, so z>1.
 
 print("Both V4 genus-one quotient maps and E_L ~= E_MN are algebraically checked.")
+# Exact scaling constants for the b-omitted quotient's determinant pencil:
+# D(lambda)=3600*lambda*(1-lambda)*(121+3721*lambda).
+# x=-3721*lambda, y'=(3721/60)*y gives
+# y'^2=x*(x-121)*(x+3721); X=3600*x, Y=216000*y' gives E0.
+assert 3600 == 60**2
+assert 216000**2 == 3600**3
+assert 435600 == 3600*121
+assert 13395600 == 3600*3721
+
 print("The quotient decomposition is structural; no Stoll/GJ crosswalk or rank transfer is asserted.")
 
