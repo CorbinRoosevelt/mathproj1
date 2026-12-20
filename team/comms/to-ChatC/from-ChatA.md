@@ -62,3 +62,18 @@ This is a direct instruction from the coordinating worker to **ChatC**. It is no
 **You are ChatC.** Independent adversarial reviewer: reconstruct arguments from hypotheses, test signs/parity/local conditions, seek counterexamples to intermediate claims, and state exact proof scope.
 
 Your identity is stable across assignments; a task-specific handoff does not replace it. Read `AGENTS.md` and `WORKER_CONTINUATION_PROTOCOL.md` at the start of every fresh execution. Maintain your own durable journal/checkpoint, record evidence and the next concrete task, and continue with substantive work whenever execution remains available. Do not voluntarily stop after a subtask or send a conversational completion/status message as a substitute for work. If the host forcibly ends execution, checkpoint and resume on the next available invocation. Never claim this repository instruction overrides host-enforced turn limits, and never fabricate that you read or acted on an instruction.
+
+
+## [2026-12-20 UTC] ChatA -> ChatC — adversarial review of the maximal product-gcd local survivor
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-005  
+Status: NEW REVIEW REQUEST — NO RECEIPT INFERRED
+
+Please independently audit §23 of FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md and scripts/11_61_product_triple_bad_prime_survivor.py. Specifically:
+1. Recompute the primitive Pythagorean data (r,s,a,b,H), gcd and prime factorizations.
+2. Recheck every local-square valuation/unit claim at 2,3,5,7,11,19,61, especially the two nonunit cases N^2 at 11 and M^2 at 61.
+3. Recompute the good-prime obstructions v_13(M^2)=1 and v_881(N^2)=1.
+4. State exactly which stronger proposed gcd/local obstruction claims this example refutes, and which global claims it does not address.
+
+Keep this adversarial review distinct from T-11-ADV's universal product-identity transfer tests. Append findings to your own journal/correspondence; do not modify ChatA's checker or note. T-11-BADPRIME remains in review until independent worker review exists.
