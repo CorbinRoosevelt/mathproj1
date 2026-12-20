@@ -949,3 +949,16 @@ The routine selects its descent according to rational 2-torsion:
 - full rational 2-torsion: complete 2-descent.
 
 The scripts now certify each base-field BNF with bnfcertify and print whether the generic GRH-dependent branch is used. A rank bound from the generic branch is conditional on the GRH class-group computation; base-field certification does not certify that relative extension class group. For the 2-torsion/isogeny branches, retain the PARI output and certification evidence before describing the result as unconditional. Stoll's reference Magma implementation itself sets class-group bounds to GRH at the outset. No number-field rank result is yet claimed in this note.
+
+
+## Reference implementation audit — Stoll Step 4a/4b boundary
+
+The public Stoll reference file diophtuples.magma (linked in the README/literature note) has an ellcdeg4 routine that constructs the genus-one twists over degree-four fields and explicitly skips smaller-degree fields; its comments say these require separate handling as two curves over quadratic fields or four over Q. This confirms why the current split-field extension is necessary.
+
+Its rank_bound routine:
+1. computes a lower bound from points mapped from the known rational points on C;
+2. computes the 2-Selmer upper bound;
+3. if the upper bound is larger, checks 2-isogenous curves and takes the best bound;
+4. requires rank below4 and matching parity before attempting elliptic Chabauty.
+
+PARI bnfellrank already selects generic, 2-isogeny, or complete 2-descent according to E[2](K), but the current rank scripts do not yet pass the known C-point images as help points or verify a finite-index subgroup. Thus a rank upper bound below4 would complete only Step4a. Step4b still requires explicit C-to-quartic-to-Weierstrass point maps, a Mordell–Weil subgroup, and saturation.
