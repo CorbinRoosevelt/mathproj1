@@ -1,0 +1,23 @@
+name: 11/61 product-triple bad-prime local-survivor audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/11_61_product_triple_bad_prime_survivor.py"
+      - ".github/workflows/11-61-product-triple-bad-prime-survivor.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-local-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify bad-prime local survival and good-prime obstructions
+        run: python scripts/11_61_product_triple_bad_prime_survivor.py
