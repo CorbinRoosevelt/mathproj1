@@ -1,0 +1,169 @@
+#!/usr/bin/env python3
+"""Stoll Step 4 rank screen for the degree-four Prym fields.
+
+This targets the eight degree-four models K=Q(i,sqrt(3842)) among the 90
+Stoll representations.  Both surviving Kummer cosets P0 and P1 are tried.
+For each valid model we construct F_{T,xi} by Stoll's conic parameterization,
+compute its Jacobian over K, and ask Denis Simon's PARI/GP bnfellrank 2-descent
+for a rank lower bound and 2-Selmer upper bound.
+
+The script reports the upper bound rank(E/K) = dim Sel_2(E/K)-dim E[2](K).
+A bound <=3 is the necessary rank condition for elliptic Chabauty on the
+degree-four field.  This is only Step 4a; Step 4b still needs a finite-index
+Mordell-Weil subgroup and an EC-Chabauty computation.
+"""
+from contextlib import redirect_stdout
+from importlib.util import spec_from_file_location,module_from_spec
+from io import StringIO
+from pathlib import Path
+from fractions import Fraction
+import subprocess,shutil
+import sympy as sp
+
+ROOT=Path(__file__).resolve().parents[1]
+SOURCE=ROOT/"research"/"scripts"/"5_13_stoll_rational_quotients.py"
+GP_LIBRARY=Path("/tmp/ell.gp")
+D1=3842
+D2=-1
+THETA_POLY="y^4-7682*y^2+3843^2"
+
+
+def load_source():
+    spec=spec_from_file_location("stoll_rational_models",SOURCE)
+    mod=module_from_spec(spec)
+    with redirect_stdout(StringIO()):
+        spec.loader.exec_module(mod)
+    return mod
+
+
+def rational(q):
+    q=sp.Rational(q)
+    return f"({q.p}/{q.q})"
+
+
+def field_coefficients(expr,r):
+    """Return c0,c1,c2,c3 for c0+c1*r+c2*i+c3*i*r."""
+    poly=sp.Poly(sp.expand(expr),r,extension=sp.I)
+    assert poly.degree()<=1,poly
+    a0=sp.expand(poly.coeff_monomial(1))
+    a1=sp.expand(poly.coeff_monomial(r))
+    c0=sp.Rational(sp.re(a0));c2=sp.Rational(sp.im(a0))
+    c1=sp.Rational(sp.re(a1));c3=sp.Rational(sp.im(a1))
+    assert sp.simplify(expr-(c0+c1*r+c2*sp.I+c3*sp.I*r))==0
+    return c0,c1,c2,c3
+
+
+def theta_coefficients(c):
+    c0,c1,c2,c3=c
+    return (
+        sp.simplify(c0-sp.Rational(3841,2)*c3),
+        sp.simplify((11525*c1-3839*c2)/7686),
+        sp.simplify(c3/2),
+        sp.simplify((c2-c1)/7686),
+    )
+
+
+def gp_polynomial(coeffs):
+    return "+".join(f"({rational(c)})*y^{i}" for i,c in enumerate(coeffs) if c!=0) or "0"
+
+
+def square_root_in_K(mod,q,r):
+    d=mod.squareclass(q)
+    scale=mod.sqrt_fraction(Fraction(q)/Fraction(d))
+    if scale is None:raise ValueError((q,d))
+    if d==1:return sp.Rational(scale.numerator,scale.denominator)
+    if d==D1:return sp.Rational(scale.numerator,scale.denominator)*r
+    if d==D2:return sp.Rational(scale.numerator,scale.denominator)*sp.I
+    if d==-D1:return sp.Rational(scale.numerator,scale.denominator)*sp.I*r
+    raise ValueError(("unexpected squareclass",q,d))
+
+
+def build_stoll_curve(mod,kind,indices,A,B,r1,r2,Pbase,r):
+    P=(mod.choose_case1_point(indices,A,B,Pbase) if kind=="I"
+       else mod.choose_case2_point(indices,A,B,Pbase))
+    if P is None:return None
+    i,j,k,l,m=indices
+    if kind=="I":
+        triple=(j,l,m)
+        idx=(j,l,m)
+    else:
+        triple=(i,l,m)
+        idx=(i,l,m)
+    cfs=mod.conic_coefficients(triple)
+    aa=sp.Rational(cfs[idx[0]].numerator,cfs[idx[0]].denominator)
+    bb=sp.Rational(cfs[idx[1]].numerator,cfs[idx[1]].denominator)
+    cc=sp.Rational(cfs[idx[2]].numerator,cfs[idx[2]].denominator)
+    t=sp.symbols("t")
+    par1=sp.expand(bb*(t+1)**2+cc*t**2)
+    par2=sp.expand(cc+aa*(t+1)**2)
+    par3=sp.expand(aa*t**2+bb)
+    if kind=="I":
+        tP=sp.factor((bb/aa)*(sp.Rational(P[l])+sp.Rational(P[m]))/
+                     (sp.Rational(P[j])+sp.Rational(P[m])))
+        pol=sp.expand((par3-square_root_in_K(mod,r1,r)*par2)*
+                      (par3-square_root_in_K(mod,r2,r)*par1))
+    else:
+        tP=sp.factor((bb/aa)*(sp.Rational(P[l])+sp.Rational(P[m]))/
+                     (sp.Rational(P[i])+sp.Rational(P[m])))
+        pol=sp.expand((par2-square_root_in_K(mod,r1,r)*par3)*
+                      (par2-square_root_in_K(mod,r2,r)*par3))
+    polpt=sp.simplify(pol.subs(t,tP))
+    assert polpt!=0,(kind,indices,P)
+    quart=sp.Poly(sp.expand(polpt*pol),t)
+    coeff=quart.all_coeffs()
+    coeff=[sp.Rational(0)]*(5-len(coeff))+coeff
+    I=sp.factor(12*coeff[0]*coeff[4]-3*coeff[1]*coeff[3]+coeff[2]**2)
+    J=sp.factor(72*coeff[0]*coeff[2]*coeff[4]+9*coeff[1]*coeff[2]*coeff[3]
+                -27*coeff[0]*coeff[3]**2-27*coeff[1]**2*coeff[4]-2*coeff[2]**3)
+    return P,tP,I,J
+
+
+def main():
+    if not GP_LIBRARY.exists():raise RuntimeError("download /tmp/ell.gp first")
+    gp=shutil.which("gp")
+    if gp is None:raise RuntimeError("PARI/GP is required")
+    mod=load_source()
+    r=sp.sqrt(D1)
+    records=[]
+    for kind,indices,A,B,r1,r2 in mod.models:
+        d1,d2=mod.squareclass(r1),mod.squareclass(r2)
+        if d1==1 or d2==1 or d1==d2:continue
+        if {d1,d2}!={D1,D2,-D1}:
+            raise ValueError(("unexpected quartic field",indices,d1,d2))
+        for coset,Pbase in (("P0",mod.P0),("P1",mod.P1)):
+            model=build_stoll_curve(mod,kind,indices,A,B,r1,r2,Pbase,r)
+            if model is None:continue
+            P,tP,I,J=model
+            a4=field_coefficients(-27*I,r)
+            a6=field_coefficients(-27*J,r)
+            a4theta=theta_coefficients(a4)
+            a6theta=theta_coefficients(a6)
+            records.append((coset,kind,indices,P,tP,I,J,a4theta,a6theta))
+
+    counts={c:sum(1 for rec in records if rec[0]==c) for c in ("P0","P1")}
+    print("Degree-four K=Q(i,sqrt(3842)) models:",len(records),counts)
+    assert counts=={"P0":4,"P1":6}
+
+    lines=[f'\\\\r {GP_LIBRARY}',"default_ell();",
+           f'pol={THETA_POLY}; bnf=bnfinit(pol); Y=Mod(y,pol);']
+    for i,rec in enumerate(records):
+        coset,kind,indices,P,tP,I,J,a4,a6=rec
+        a4p=gp_polynomial(a4);a6p=gp_polynomial(a6)
+        lines += [
+            f'E{i}=[0,0,0,Mod({a4p},pol),Mod({a6p},pol)];',
+            f'rank{i}=bnfellrank(bnf,E{i});',
+            f'fac{i}=nffactor(bnf.nf,y^3+({a4p})*y+({a6p}));',
+            f'n2_{i}=sum(j=1,matsize(fac{i})[1],poldegree(fac{i}[j,1])==1);',
+            f'print("MODEL {i} {coset} {kind} {indices} P={P}: ",rank{i},'
+            f'" linear 2-torsion roots=",n2_{i},'
+            f'" rank upper=",rank{i}[2]-if(n2_{i}==3,2,1));'
+        ]
+    lines.append("quit")
+    run=subprocess.run([gp,"-q"],input="\n".join(lines)+"\n",text=True,
+                       capture_output=True,timeout=1800,check=True)
+    print(run.stdout)
+    if run.stderr.strip():print("PARI stderr:",run.stderr.strip())
+
+
+if __name__=="__main__":
+    main()
