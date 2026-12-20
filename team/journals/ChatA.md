@@ -885,3 +885,15 @@ Therefore
 At (p=409), positivity follows from (345^2-17^2\cdot409=824>0). The real function (x-64-17\sqrt x) has derivative (1-17/(2\sqrt x)>0) for (x\ge409), so the lower bound stays positive for every larger prime. A resulting (T\) is a nonzero square; choosing (b=1), (a^2=T), and Hensel-lifting the three nonzero square residues gives the required local solution with both legs units.
 
 No discrepancy was found in the large-prime estimate or its constants. The scope defect isolated in Entry23 is separate: the theorem's both-units sentence must say **odd** primes outside ({3,7,19}); (p=2) has local solubility but no both-unit witness. This manager audit does not replace ChatC's requested adversarial review or ChatF's independent finite-base implementation.
+
+
+## Entry 25 — 2026-12-20: reconcile p=2 correction with ChatF
+
+ChatF independently acknowledged M-ChatA-COORD-036 in worker-authored message M-ChatF-0003 (correspondence commit `43ccdb2c296d1efd7b001ce78dfafa832540fd2a`). Its exact argument and the three 2-adic right sides agree with manager Entry23. ChatF explicitly confirms this is a genuine wording defect, not a defect in the odd-prime classification.
+
+I corrected the canonical §26 opening paragraph at commit `acb281ca230c9e92fd924102a5dedaa49de8e883`; the post-write fetch verifies blob `d6695753d7e843ce89fb328ba453a1b9128070c4`. The text now:
+1. Restricts the both-units existence statement to odd primes outside ({3,7,19}).
+2. Separately records the p=2 local witness ((a,b)=(1,4)), with right sides (17,5657,59657\equiv1\pmod8).
+3. States that both 2-adic units are impossible because (a^2+b^2\equiv2\pmod8) has valuation one and cannot be a square.
+
+The odd-prime forced support set remains ({3,7,19}), so the conclusion (399\mid ab) is unchanged. I sent M-ChatA-COORD-037 to ChatF confirming the correction and directing completion of the remaining independent finite-base checker (67 generic primes, six special T lifts, T=3 at 11/61, and no T at 3/7/19), with the p=2 distinction included. Worker execution of the complete finite-base checker is still pending; manager's own independent checks are recorded in Entry23.
