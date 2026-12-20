@@ -1114,4 +1114,4 @@ For a positive nontrivial solution, a,b>0 and M>11b, so this chart and denominat
 }
 \]
 
-This is an explicit algebraic bridge from the D_H point to the E_H Kummer classes represented by 5, 22, and 110 in the exact Selmer computation. The p=5 valuation of this expression has not yet been fully classified across both branches; no one of the three classes is selected or excluded here. Independent algebraic review is requested before using the formula for a Selmer elimination.
+This is an explicit algebraic bridge from the D_H point to the E_H Kummer classes represented by 5, 22, and 110 in the exact Selmer computation. In the branch 5|H, one can already prove v₅(x_E)=1: write M=5m,N=5n; then m²+n²=3842(H/5)²≡0 mod25, so m+n is a 5-adic unit and v₅(M+N)=1. Since 1331≡226981≡6 and 13831200≡0 mod25, the numerator Q=1331M+226981N+13831200b satisfies Q≡6(M+N) mod25, while M−11b is a unit. The 5|ab branch parity remains open. No one of the three classes is selected or excluded here; independent algebraic review is requested before using the formula for a Selmer elimination.
