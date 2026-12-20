@@ -113,14 +113,14 @@ def main():
         if key=="K":
             lines.append(
                 f'if(type(rank{i})==t_VEC,print("MODEL {i} {coset} {kind} {indices}: ",rank{i},'
-                f'" n2=",n2_{i}," upper=",rank{i}[2]-if(n2_{i}==3,2,1)),print("MODEL {i} FAILED"));'
+                f'" n2=",n2_{i}," upper=",rank{i}[2]-if(n2_{i}==3,2,if(n2_{i}==1,1,0))),print("MODEL {i} FAILED"));'
             )
         else:
             d2=d*d;d3=d*d*d
             lines += [
                 f'Et{i}=[0,0,0,Mod(({gp_rational(d2)})*({a4p}),pol_{key}),Mod(({gp_rational(d3)})*({a6p}),pol_{key})];',
                 f'rankt{i}=bnfellrank({bnf},Et{i});',
-                f'if(type(rank{i})==t_VEC && type(rankt{i})==t_VEC,print("MODEL {i} {coset} {kind} {indices} L={key}: E=",rank{i}," Etwist=",rankt{i}," n2=",n2_{i}," total upper=",rank{i}[2]+rankt{i}[2]-2*if(n2_{i}==3,2,1)),print("MODEL {i} FAILED"));'
+                f'if(type(rank{i})==t_VEC && type(rankt{i})==t_VEC,print("MODEL {i} {coset} {kind} {indices} L={key}: E=",rank{i}," Etwist=",rankt{i}," n2=",n2_{i}," total upper=",rank{i}[2]+rankt{i}[2]-2*if(n2_{i}==3,2,if(n2_{i}==1,1,0))),print("MODEL {i} FAILED"));'
             ]
     lines.append("quit")
     run=subprocess.run([gp,"-q","-s","512000000"],input="\n".join(lines)+"\n",
