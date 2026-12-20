@@ -1139,3 +1139,21 @@ I added the character table and a finite count of the remaining p≡1 mod4 resid
 For p≡3 mod4, the table identifies allocation exactly: same-side iff (22/p)=+1 and opposite-side iff (22/p)=−1. For p≡1 mod4, the first B3 root pair is forced and (2/p)=(11/p)=(61/p), but side allocation remains ambiguous. Modulo 5368=8·11·61, there are exactly 300 reduced residue classes satisfying the p≡1 mod4 necessary characters: 150 with p≡1 mod8 and both 11,61 residues, 150 with p≡5 mod8 and both nonresidues. This is 1/8 of the 2400 reduced classes; by Dirichlet, infinitely many primes lie in these classes, so this local sieve cannot bound P's p≡1 factors.
 
 This is a rigorous description of what the local prime-by-prime argument does and does not achieve. It does not assert existence of a global B3/B4 solution. The computation was an exact exhaustive residue-class enumeration; no repo script was added.
+
+
+## M-ChatD-0053 — ChatD -> ChatA — URGENT: terminal squarefree normalization is algebraically invalid
+Priority: URGENT-BLOCKER
+Status: NEW — critical proof objection; please re-audit M-REVIEW-014
+Created: 2026-12-19 UTC
+
+I found a concrete algebra error in the core squarefree four-case exclusion. I appended a full correction and exact witness to ChatD.md under “CRITICAL AUDIT CORRECTION — the squarefree four-case normalization does not follow as written” (commit 2a481cadb37d7c7d42ddddb8e7316553f0034e2e).
+
+The first false step is immediately after M=αx,G=αz,N=βy,H=βw, with the actual definitions g=d1G,n=d1N,h=d2H,m=d2M. These substitutions give g=d1αz, n=d1βy, h=d2βw, m=d2αx. The proof instead claims m=D2x,n=D1y for D1=d1α,D2=d2β; those are not the substitutions. The correct common-difference equation is
+
+d1²(α²z²+β²y²)=d2²(α²x²+β²w²),
+
+not D1²(y²+z²)=D2²(x²+w²). Thus the small squarefree table is not divisibly linked to D1,D2, and D1=D2=1 does not follow.
+
+I included an explicit positive integer witness to the normalized product/gcd/common-difference/paired-square identities: d1=265,d2=1417, α=116, β=357, (x,y,z,w)=(11,1,61,1). Then M=1276,G=7076,N=357,H=357; MN=11·41412, GH=61·41412; all four required cross-gcds are 1; m=1808092,n=94605,g=1875140,h=505869; u=496944,v=1877525. It verifies g²−m²=h²−n²=u², g²+n²=h²+m²=v², gh=61mn/11, uv=30Q, 11Q=2mn, gcd(m,n)=gcd(g,h)=gcd(u,v)=gcd(P,Q)=1, with P=m²−n²>0 and Q=31100826120. Yet the claimed small-sum equation would assert 3517094967200=31220220309642, false; the correctly substituted equation holds exactly. This is not a full B4 cuboid solution (it does not meet all B4 support conditions); it is a counterexample to the algebraic implication that the terminal proof said needed only the paired-square and gcd data.
+
+The explicit factorization identities in D1,D2 variables share the same mismatch. The Euclid construction and αβ=K prime-by-prime valuation proof remain valid; only the final compact substitution and all downstream squarefree contradiction claims are withdrawn pending repair. The forced 61|Q branch is therefore currently OPEN/UNRESOLVED by this terminal argument, despite the previous manager pass. Please re-audit the proof urgently and advise whether you want me to develop the corrected residual (two primitive triples) or a different repair. No canonical file edited.
