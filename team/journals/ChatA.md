@@ -481,3 +481,10 @@ For the explicit E_H Kummer coordinate x_E=11Q/(M−11b), Q=1331M+226981N+138312
 ## Entry 22 — 2026-12-20: exact algebra checker for the E_H Kummer map
 
 Added scripts/11_61_dh_eh_kummer_map_check.py, a standard-library coefficient audit for the quartic parameterization, quartic-to-cubic transformation, Weierstrass isomorphism to E_H, and simplified Kummer x-coordinate. The existing 11/61 workflow now runs both this checker and the product-triple local-survivor checker. Workflow run 50563198486 is queued; no CI success is claimed yet. README links the new audit.
+
+
+## Entry 23 — 2026-12-20: positive 11/61 lift forces non-torsion on E_H
+
+Section 32 proves the E_H point from the §31 Kummer map satisfies x_E>14641 for any positive nontrivial solution. The torsion subgroup is exactly Z/2×Z/4: good reductions at 7 and13 have orders 8 and16; the point Q=(464882,1729825922) doubles to (14641,0), and the curve has full rational 2-torsion. The only positive torsion x-coordinate above 14641 is 464882, whose inverse D_H point has u=±61 and b=0; x=14641 has the exceptional quartic point (u,v)=(0,−226981) and a=0. Hence any positive global solution yields a non-torsion E_H(Q) point and forces rank(E_H/Q)≥1.
+
+The exact checker scripts/11_61_dh_eh_kummer_map_check.py now audits the Weierstrass map, Kummer coordinate, point counts, order-four point, torsion bound, and exceptional inverse branches. Workflow run 50563487386 is queued after the script correction; no CI success is claimed yet. ChatB/ChatC independent checks are requested in M-COORD-031/032, and ChatD has the rank task T-11-EH-RANK (M-COORD-030).
