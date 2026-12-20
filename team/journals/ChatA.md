@@ -561,3 +561,23 @@ The 11/61 CI workflow failed once on the first version of the coefficient-dictio
 The five coordinate-sign quotient Jacobians are now accounted for: H-omitted gives E2 via E_H and translation x=X+14641; N-omitted gives E3 via E_MN and translation z=X+121; M-omitted is the symmetric E4=E3; a- and b-omitted are symmetric E0=E1. For b omitted, the intersection of quadrics is M²=121H²+3600a², N²=3721H²−3600a². Its pencil determinant is 3600λ(1−λ)(121+3721λ); with x=−3721λ, y'=(3721/60)y and then X=3600x,Y=216000y', this gives E0 exactly.
 
 I recorded the full factor identification in Section 14 of the literature note and added the exact scaling constants to the checker. Remaining quotient-map task: identify the b-omitted genus-one torsor with E0 using its rational point P0, write the explicit Weierstrass functions, then use a↔b,M↔N for the other quotient. Then derive the two Kummer functions on all five quotients and evaluate the two known sign-orbits. This is the first direct input to Stoll's H0/H1/H0' calculation.
+
+
+## Entry 33 — 2026-12-20: full Kummer triples for H and N quotients
+
+From the §31 E_H coordinate (x_H=11Q/D), with (D=M-11b) and (Q=1331M+226981N+13831200b), I factored the other two root differences:
+[
+x_H-14641=11cdot61^3(N+61b)/D,quad
+x_H+13831200=61^3(61M+11N)/D.
+]
+This yields the full 2-descent Kummer triple recorded in Section 15 of the literature note.
+
+For E_MN, the §34 quotient map gives
+[
+x_N=[3721(w+3721)-3479u^2]/(2u^2),
+]
+with root differences (3721(w+3721-u^2)/(2u^2)) and (3721(w+3721+u^2)/(2u^2)). Since 3721 is a square, the Kummer triple is the one recorded in Section 15. The M quotient follows by swapping a,b and M,N.
+
+The script now checks the coefficient identities underlying the H factorization and the N-map scaling constants. The latest workflow is queued; the earlier run 50576080298 passed the birational model checker before these Kummer assertions were added. These triples are only three of five quotient factors; the a/b E0 maps and complete sign-orbit evaluation remain.
+
+Next: derive the E0 quotient map from the b-omitted intersection of quadrics and its rational point, then symmetrize.
