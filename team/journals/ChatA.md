@@ -533,3 +533,24 @@ I reconstructed the two genus-one quotient maps of the §34 fiber product and th
 I extended the exact checker with executable coefficient identities and updated the detailed note and README. Strategic status is NARROW: the genus-five model and its quotient arithmetic are internally coherent, but the Stoll/GJ crosswalk and finite-index/rank transfer remain unproved. The next test is an explicit function-field/branch-divisor comparison with the repository's Stoll/GJ curve; absent a usable map, switch to a direct covering collection or Pythagorean/Gaussian descent.
 
 No post-directive B/C workshop memo/checkpoint is present in the inspected tree. Do not infer receipt or activity.
+
+
+## Entry 30 — 2026-12-20: explicit §34 ↔ GJ/Stoll birational crosswalk
+
+A coordinate-orientation issue was the key. Section 34 uses (t_K=a/b), while the GJ fiber-product note uses (t=b/a). Passing through the common diagonal coordinates gives the explicit maps:
+[
+z=(w+3721-u^2)/(22u),quad
+Y_1=(w+3721-u^2)(3721+u^2)/(22u^2),quad
+Y_2=v(w+3721-u^2)/(242u^2),
+]
+with inverse
+[
+u=(Y_1-11(z^2-1))/(2z),quad
+v=11uY_2/z,quad
+w=11u(z^2+1)/z.
+]
+The second quartic gives (w^2-(3721-u^2)^2=484u^2); the first gives (v^2=3721(3721-u^2)^2+484cdot121u^2). These identities show the forward map lands on the GJ FP; the inverse follows from the FP identities (m^2-121t^2=3721) and (n^2=121+3721t^2). The positive regions correspond exactly ((0<u<61,v,w>0) ↔ (z>1,Y_1,Y_2>0)). Hence the smooth projective genus-five models and Jacobians are Q-isomorphic.
+
+I added the full derivation to Section 13 of the literature-route note, updated §34, and added executable coefficient identities to the checker. The earlier manager note's “crosswalk remains unproved” conclusion is superseded. The correct next strategy is the Stoll dependency order in Section 11: five quotient maps/Kummer functions, known sign-orbit images, compatible H0, H1 and local H0', then only the surviving Prym twists. Park E_H rank computation in isolation.
+
+The 11/61 CI workflow failed once on the first version of the coefficient-dictionary audit because zero coefficients were represented by explicit dictionary entries on only one side. I removed those zero entries and pushed a correction; the corrected run must be checked before calling the script verified. The earlier run at commit 83f076c passed before the new crosswalk assertions; it does not certify the final script.
