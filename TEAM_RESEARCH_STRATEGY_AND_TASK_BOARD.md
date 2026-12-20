@@ -252,3 +252,20 @@ For a degree-four field, a 2-Selmer rank upper bound below 4 is the threshold fo
 The strengthened H0 script now independently brute-forces the projective finite-field point sets and checks that all five quotient x-coordinates lie on their elliptic curves, with trivial product Kummer class. It passed workflow 50579562777. The five-prime H0 sieve still leaves exactly the two known Kummer cosets.
 
 The both-coset rational Prym rank screen passed workflow 50579725069. It constructs 41 K=Q twists (19 P0,22 P1); no model has a certified rank upper bound0. The rational-field-only Chabauty route is parked. The degree-four \(K=\mathbb Q(i,\sqrt{3842})\) bnfellrank screen is now the priority; if all such rank bounds are too high, move to quadratic fields.
+
+
+## Manager reduction — biquadratic models mostly descend to quadratic subfields (2026-12-20 UTC)
+
+An exact SymPy field-coefficient audit of the ten valid P0/P1 biquadratic twists shows that **eight of the ten elliptic curves are already defined over a quadratic subfield** of \(K=\mathbb Q(i,\sqrt{3842})\); only two genuinely require the full quartic field.
+
+The quadratic descents are:
+- two models over \(\mathbb Q(i)\);
+- three models over \(\mathbb Q(\sqrt{3842})\);
+- three models over \(\mathbb Q(\sqrt{-3842})\).
+
+For a curve \(E/L\) with \(K=L(\sqrt d)\), the rank identity is
+\[
+\operatorname{rank}E(K)=\operatorname{rank}E(L)+
+\operatorname{rank}E^{(d)}(L).
+\]
+Thus the eight models can be bounded using pairs of quadratic-field 2-descent computations; only the two full-K models need quartic-field bnfellrank. This is the preferred optimization if the direct quartic run is slow. It also gives an independent cross-check of the quartic calculation.
