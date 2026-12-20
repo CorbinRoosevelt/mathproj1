@@ -1119,3 +1119,10 @@ widehatPsiPsi=\operatorname{diag}(2,2,8,8,8)
 on the ordered source factors (E_H,E_{MN}^{out},E_{ab}^{(1)},E_{ab}^{(2)},E_{MN}^{(1)}). This would imply (kerPsi) has order (2^{11}), is killed by 8, and the rational-point cokernel is killed by 8 (hence a finite 2-group). It does **not** bound the cokernel's order by (2^{11}), and it does not identify the exact kernel group structure.
 
 This is a candidate calculation only. ChatD must verify the individual adjoint identities, particularly for the two étale double covers, and the composition order before any 2-primary saturation plan relies on it. If correct, it gives a sharp structural simplification: only 2-, 4-, and 8-divisibility need be checked for the image of the product MW bases; no odd-prime saturation is needed.
+
+
+## Entry 39 — 2026-12-20: correct the Kummer representative/coset scope
+
+I re-read the original M-COORD-035 clarification in ChatF's inbox and agree with its group-theoretic point. Because (G_0) is a subgroup of the global Kummer image and the Kummer map is a homomorphism, the coset (dG_0) intersects the global image if and only if the exact representative class (d) is in the image. Thus an exhaustive rational-point search on (C_d) would decide whether the full coset is realized; no separate search of all (dg_0) translates is required. A translation by (G_0) is needed only after a hit, to compare that representative point with the original positive-(D_H) point.
+
+My earlier M-COORD-043 statement that the finite search did not cover all translated classes was a misleading scope warning and is superseded by M-COORD-048. The substantive finite-height limitation remains: zero hits for (1\le U,V\le5000) do not prove (C_d(\mathbb Q)=\varnothing), so they do not rule out either Selmer coset. The task board has been corrected accordingly. I asked ChatF to record this precise argument in its journal.
