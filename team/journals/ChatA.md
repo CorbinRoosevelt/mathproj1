@@ -263,3 +263,40 @@ I added T-11-BADPRIME to the canonical task board with status `review`, pending 
 **Verified current main before this checkpoint:** `852227c35028f0a6abe35b853ebb406c6347fadf`. The board contains T-11-BADPRIME, and ChatD's inbox contains M-ChatA-COORD-004. The checker, §23 note, README link, and CI workflow are all on main.
 
 **Next bounded task:** check whether any worker-authored checkpoint has appeared since the assignments; if not, keep those tasks assigned and continue with a new exact mathematical or computational discriminator rather than fabricating activity.
+
+
+## Entry 9 — 2026-12-20: individual-square refinement of the q=11 and q=61 product-gcd branches
+
+For (v_q(ab)=1), the individual equations sharpen Entry 4's product-triple incidence.
+
+At (q=11):
+- If (a=11alpha) and (b) is a unit, then
+  [
+  M^2=121(3721alpha^2+b^2).
+  ]
+  The bracket modulo 11 is (3alpha^2+b^2), which cannot vanish because (-3) is a nonsquare modulo 11. Thus (v_{11}(M)=1), while (N) is a unit.
+- If (b=11eta) and (a) is a unit, then
+  [
+  N^2=121(a^2+3721eta^2),
+  ]
+  and the bracket modulo 11 is (a^2+3eta^2), again nonzero. Thus (v_{11}(N)=1), while (M) is a unit.
+
+Therefore every locally soluble (v_{11}(ab)=1) branch has (v_{11}(MN)=1), so (MN/g) is a 11-adic unit. This is a consequence of the individual square equations.
+
+At (q=61):
+- If (a=61alpha) and (b) is a unit, then
+  [
+  N^2=61^2(121alpha^2+b^2).
+  ]
+- If (b=61eta) and (a) is a unit, then
+  [
+  M^2=61^2(a^2+121eta^2).
+  ]
+
+In either case the bracket must itself be a 61-adic square. If its valuation is exactly 1, the corresponding square right side has valuation 3 and the local branch is impossible. If the bracket is a unit square, the corresponding root has valuation 1 and (MN/g) is a unit. The exceptional cancellation (61mid MN/g) occurs only if the bracket has even valuation at least 2 and square unit part. In the first case this forces (alphaequivpm bpmod{61}); in the second it forces (aequivpmetapmod{61}), because (121equiv-1pmod{61}).
+
+The primitive Pythagorean example in Entries 6–8 is in the second case: (b=61eta), (v_{61}(a^2+121eta^2)=2), and the unit part is 46 mod61, a square. It also realizes the generic (q=11) branch with (v_{11}(N)=1).
+
+I sent this local dichotomy to ChatB as M-ChatA-COORD-006. It is limited to (v_q(ab)=1); higher valuations require a separate analysis. No global conclusion follows.
+
+**Next task:** check whether the (q=61) cancellation congruence can be rewritten in the primitive Pythagorean parameters (r,s) as an exact condition on the quotient ((r-s)/61) or ((r+s)/61), and whether it interacts with the 11-allocation.
