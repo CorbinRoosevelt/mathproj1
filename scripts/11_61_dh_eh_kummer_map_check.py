@@ -295,5 +295,30 @@ assert 14400 - 6958 == 7442
 assert 3479 == 6958//2
 assert 3600 == 3721-121
 
+
+# Explicit b-omitted E0 quotient map from the genus-one quartic.
+# Parametrize M^2=121*H^2+3600*a^2 by
+# H=3600*t^2-121, a=-242*t, M=11*(3600*t^2+121);
+# then N^2=219600^2*t^4-3452565600*t^2+7381^2.
+# The rational parameter is t=-11*a/(M-11*H).
+# With X=(N+7381)/t^2, Y=t*(X^2-219600^2):
+# Y^2=(X^2-219600^2)*(14762*X-3452565600).
+# Set x0=(61/2)*(X-219600), y0=(61/44)*Y to obtain E0.
+assert 219600**2 == 48224160000
+assert 7381**2 == 54479161
+assert -2*219600*7381 - 14520**2 == -3452565600
+assert 14762 == 2*7381
+assert 14762*14266800 == 3452565600*61
+assert 61*219600 == 13395600
+assert 61*14266800 - 61*219600*61 == 871200
+assert 216000**2 == 3600**3
+# Full E0 Kummer roots 0, 435600, -13395600:
+# x0       = (61*(N+7381)-13395600*t^2)/(2*t^2)
+# x0-435600 = (61*(N+7381)-14266800*t^2)/(2*t^2)
+# x0+13395600 = (61*(N+7381)+13395600*t^2)/(2*t^2).
+# Their squareclasses are represented by twice each numerator.
+assert 14266800 - 219600*61 == 871200
+assert 13395600 == 435600 + 12960000
+
 print("Exact quotient and birational model identities passed; no Selmer, rank, or rational-point result is asserted.")
 
