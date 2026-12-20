@@ -5033,3 +5033,60 @@ In the preceding L-side proof, the sentence “if t denotes the member of (m,n) 
 - if (11\mid s), then (p\mid m) and (n\equiv\pm11R\pmod p).
 
 Thus t in (L5) and the concluding (X/t,Y/t) ratios must denote the **member of (m,n) not divisible by 11**. Also (p=11) cannot divide L because (11\nmid L); the L-side lemma is therefore properly stated for (p\equiv3\pmod4), (p\ne3,11), (p\mid L). All displayed congruences and the root (	au=61/60) remain unchanged after this label/condition correction.
+
+
+### Common-difference equation in the squareclass variables; exact 11-adic placement
+To avoid overloading the earlier common-v support symbol (epsilon\in\{1,5\}), write the two binary exponents in (S4) as (epsilon_5,delta_{61}\in\{0,1\}):
+\[
+\begin{aligned}
+X&=3\cdot5^{\epsilon_5}61^{\delta_{61}}\lambda^2,&
+Y&=5^{1-\epsilon_5}61^{1-\delta_{61}}\mu^2,\\
+A&=5^{1-\epsilon_5}61^{\delta_{61}}\rho^2,&
+B&=3\cdot5^{\epsilon_5}61^{1-\delta_{61}}\sigma^2.
+\end{aligned}
+\]
+The symbol (epsilon_5) here is only the binary 5-allocation exponent, not the earlier integer (epsilon=1) or 5.
+
+The original common difference (P=m^2-n^2) couples these four square factors. In both 11-placement cases, (m_1) is the **11-divisible** member of ((m,n)), and (m_2) is its 11-unit member:
+- (11\mid r): (m_1=m,m_2=n), and (P=m_1^2-m_2^2=121R^2-L^2);
+- (11\mid s): (m_1=n,m_2=m), and (P=m_2^2-m_1^2=L^2-121R^2).
+
+Using (2m_1=61^{\delta_{61}}\lambda\rho), (2m_2=61^{1-\delta_{61}}\mu\sigma), (lambdamu=2R), and (hosigma=2L), both cases reduce to the same exact identity
+\[
+\boxed{
+\rho^2\bigl(61^{2\delta_{61}}\lambda^2+\sigma^2\bigr)
+=
+\mu^2\bigl(121\lambda^2+61^{2(1-\delta_{61})}\sigma^2\bigr).}
+\tag{S6}
+\]
+For (11\mid r), this is obtained by expanding (m_1^2-m_2^2=121R^2-L^2); for (11\mid s), expand (m_2^2-m_1^2=L^2-121R^2). The signs cancel so the same S6 equation holds.
+
+This gives an archimedean separation of the two 61-allocations:
+- If (delta_{61}=0), then
+  [
+  \frac1{61}<\frac\mu\rho<\frac1{11},
+  ]
+  because (121(\lambda^2+\sigma^2)<\lambda^2+3721\sigma^2<3721(\lambda^2+\sigma^2)).
+- If (delta_{61}=1), then
+  [
+  1<\frac\mu\rho<\frac{61}{11},
+  ]
+  because (121\lambda^2+\sigma^2<3721\lambda^2+\sigma^2<(61/11)^2(121\lambda^2+\sigma^2)).
+
+The exact 11-adic valuations are also fixed. Let (q=v_{11}(Q)\ge0). Since the 11-divisible member of ((m,n)) has valuation (q+1), and the 11-divisible member of ((r,s)) has valuation (q+2), we have
+\[
+v_{11}(R)=q+1,\quad v_{11}(L)=0.
+\]
+From (lambdamu=2R), (hosigma=2L), both (ho,sigma) are 11-units. Since (m_1=61^{\delta_{61}}\lambda\rho/2) is the 11-divisible member, while 61 is a unit at 11, it follows that
+\[
+\boxed{v_{11}(\lambda)=q+1,\quad v_{11}(\mu)=v_{11}(\rho)=v_{11}(\sigma)=0.}
+\]
+Reducing S6 modulo 11 and using (61\equiv6), (121\equiv0) gives:
+\[
+\boxed{
+\rho\equiv\pm61^{1-\delta_{61}}\mu\pmod{11}.}
+\tag{S7}
+\]
+Thus (delta_{61}=0) gives (ho\equiv\pm6\mu\pmod{11}), whereas (delta_{61}=1) gives (ho\equiv\pm\mu\pmod{11}). Both residue alternatives are locally possible; neither has been excluded.
+
+This is a new exact coupling between the B4 squareclass split, the B3 member carrying the 11-adic valuation, and the two 61-placement cases. It preserves the (k_{61}=1) boundary: the formulas for (delta_{61}) remain valid, while the separate valuation statement is (v_{61}(R)=0), (v_{61}(L)=0), and exactly one of (m_1,m_2) has 61-valuation 1.
