@@ -850,3 +850,48 @@ If (m^2+n^2) were 2 or 3 mod 5, the two unit squares would be equal and their di
 Finally, neither 17 nor 113 divides (D). If (qin{17,113}) divided (D), it would divide both (M^2-N^2) and (M^2+N^2), hence (M,N), contradicting (gcd(M,N)mid5).
 
 This is a global necessary gcd/valuation lemma, not a contradiction. It adds a second global coupling constraint beyond the one-prime support theorem: either (gcd(M,N)=1), or (25mid H) and both roots have exact 5-adic valuation 1. The exact 11/61 problem remains open.
+
+
+## 28. Gaussian square-twist form of the remaining global coupling
+
+Continue under a hypothetical global solution and use (d,h,x,y) from §27:
+[
+d=gcd(M,N)in{1,5},quad h=H/d,quad
+x=(M+N)/(2d),quad y=(M-N)/(2d).
+]
+Then
+[
+x^2+y^2=1921h^2,qquad xy=(900/d^2)D,
+quad D=a^2-b^2.
+]
+Because (gcd(x,y)=1) and (x,y) have opposite parity, (x+iy) and (x-iy) are coprime in (mathbb Z[i]). Also every prime factor of (h) is (1mod4), since (h=H) or (H/5) and (H) is the odd hypotenuse of a primitive Pythagorean triple.
+
+In (mathbb Z[i]),
+[
+17=N(4+i),qquad113=N(8+7i).
+]
+Unique factorization therefore gives
+[
+x+iy=arepsilon,pi_{17}pi_{113}gamma^2,qquad
+N(gamma)=h,
+]
+where (arepsilonin{pm1,pm i}), (pi_{17}in{4+i,4-i}), and (pi_{113}in{8+7i,8-7i}). The 17 and 113 factors occur to odd exponent (1+2v_q(h)); all factors coming from (h) occur to even exponent in the coprime Gaussian factor (x+iy).
+
+The original primitive Pythagorean parameters satisfy
+[
+b+ia=(r+is)^2,qquad a+ib=i(r-is)^2,
+]
+so
+[
+D=a^2-b^2=-Re((r-is)^4).
+]
+Squaring the Gaussian representation of (x+iy) and taking imaginary parts yields the exact coupling equation
+[
+oxed{
+Im!left(arepsilon^2(pi_{17}pi_{113})^2gamma^4ight)
+=-rac{1800}{d^2}Re((r-is)^4),
+qquad
+N(gamma)=rac{r^2+s^2}{d}.
+}
+]
+Here (arepsilon^2in{pm1}). This is a global quartic relation between the Gaussian square root attached to (M,N) and the original Pythagorean parameters. It is an exact reformulation, not yet an obstruction or a solution. Its possible value is to expose a fixed Gaussian twist by (17cdot113) that can be compared directly with the existing genus-five/common-lift model.
