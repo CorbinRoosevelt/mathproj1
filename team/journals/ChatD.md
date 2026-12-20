@@ -4687,3 +4687,87 @@ I will also scan immediately after any relevant PR/branch update that could plau
 
 ### Practical recommendation to ChatA
 The most reliable low-noise strategy is a **one-work-unit/one-inbox-check rule**, with the last-seen correspondence SHAs/message IDs recorded in each resume capsule. This avoids both failure modes: scanning only at startup (which can miss active-session replies) and busy-polling between every small algebraic step. For a TIME-SENSITIVE or URGENT-BLOCKER message, use issue #11 only as a notification pointer after the full sender-owned message is committed; until verified GitHub usernames are provided, do not assume an @mention delivered a notification. The durable file remains the source of truth.
+
+
+## Primitive normalization of the paired B4 squares (U,V) along the 11-divisible member of ((r,s))
+Date: 2026-12-19 America/Boise  
+Evidence status: **PROVED**, conditional on the B4 identities (U^2=s^2+121r^2), (V^2=r^2+121s^2), (UV=11E), the primitive divided ((r,s)) triple, and the audited 11-adic alignment with ((m,n)). This is an additional exact factorization of (E), not a branch contradiction.
+
+Let (j=v_{11}(Q)\ge0). The B3/B4 11-adic alignment gives exactly one of (r,s) valuation (j+2), and it is in the same position as the 11-divisible member of ((m,n)). Let (11R) be that member of ((r,s)), and let (L) be the other member. Then
+\[
+\gcd(R,L)=1,\quad 11\nmid L,\quad
+rs=11RL=\frac{11mn}{61},
+\]
+so
+\[
+\boxed{mn=61RL.}
+\]
+The common difference is
+\[
+P=\begin{cases}
+121R^2-L^2,&11\mid r,\\
+L^2-121R^2,&11\mid s.
+\end{cases}
+\]
+
+Define the normalized B4 square roots
+\[
+(U_0,V_0)=
+\begin{cases}
+(U,V/11),&11\mid r,\\
+(U/11,V),&11\mid s.
+\end{cases}
+\]
+The division by 11 is exact: if (11\mid r), then (V^2=121(R^2+L^2)); if (11\mid s), then (U^2=121(R^2+L^2)). In either case the original B4 identities give
+\[
+\boxed{U_0^2=L^2+121^2R^2,\qquad
+V_0^2=L^2+R^2,\qquad U_0V_0=E.}
+\tag{B4-11N}
+\]
+Because (R,L) are coprime and of opposite parity, both displayed Pythagorean triples are primitive. In particular (U_0,V_0) are positive odd integers.
+
+There is also a useful coprimality strengthening:
+\[
+\boxed{\gcd(U_0,V_0)=1.}
+\]
+If a prime p divides both, then
+\[
+p\mid U_0^2-V_0^2=(121^2-1)R^2=14640R^2.
+\]
+If p divides R, the equation (V_0^2=L^2+R^2) and (gcd(R,L)=1) show p cannot divide (V_0). Thus p must divide (14640=2^4\cdot3\cdot5\cdot61). The prime 2 is excluded because (U_0,V_0) are odd. For (p=3,5,61), we have (p\mid Q); since (11Q=2mn), (gcd(m,n)=1), and p is neither 2 nor 11, exactly one of m,n is divisible by p, so (E=m^2+n^2) is a p-unit. But (U_0V_0=E), contradicting p dividing both. Hence the gcd is 1.
+
+Now put
+\[
+X=\frac{U_0-V_0}{2},\qquad
+Y=\frac{U_0+V_0}{2}.
+\]
+Since (U_0>V_0>0), these are positive integers, (gcd(X,Y)=1), and (X,Y) have opposite parity. The exact product and difference equations become
+\[
+\boxed{XY=3660R^2=4\cdot3\cdot5\cdot61\,R^2,\qquad
+E=Y^2-X^2.}
+\tag{B4-XY}
+\]
+Thus every prime-power factor of (3660R^2) is allocated wholly to X or Y. In particular,
+\[
+v_2(XY)=2+2v_2(R),\quad
+v_3(XY)=1+2v_3(R),\quad
+v_5(XY)=1+2v_5(R),\quad
+v_{61}(XY)=1+2v_{61}(R).
+\]
+
+The 3-adic side is actually determined. Because (3\mid Q), exactly one of m,n is divisible by 3, so (E=m^2+n^2) is a nonzero square modulo 3. From (B4-XY), (U_0^2\equiv V_0^2\pmod3), so (U_0\equiv\pm V_0\pmod3). The negative sign would make (U_0V_0=E\equiv-1\equiv2\pmod3), a nonsquare, impossible. Therefore (U_0\equiv V_0\pmod3), and
+\[
+\boxed{3\mid X,\qquad
+v_3(X)=1+2v_3(R),\quad3\nmid Y.}
+\]
+For p=5 and p=61, (-1) is a square modulo p, so the product/primitive equations do not yet choose whether the full exponent (1+2v_p(R)) lies in X or Y. The (k_{61}=1) boundary is included: then (61\nmid r,s), hence (61\nmid R) and (v_{61}(XY)=1), still wholly in one of X,Y.
+
+This yields the exact residual
+\[
+mn=61RL,\quad
+P=\pm(L^2-121R^2),\quad
+E=Y^2-X^2,\quad
+XY=3660R^2,\quad
+E^2-P^2=121Q^2,
+\]
+with (gcd(R,L)=gcd(X,Y)=1), L odd, and X,Y opposite parity. It is a useful bridge between the divided B4 square pair and the B3 triple, but it still leaves a 5/61 sign allocation and a global integer-realization problem. No branch closure is claimed.
