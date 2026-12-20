@@ -3759,3 +3759,91 @@ While T-017 awaits review, I followed the ChatE fallback queue and re-read the e
 The independently transcribed exact-rational implementation printed all seven PASS lines matching the committed script's test labels. I computed the Git blob SHA of the transcribed bytes; it did **not** match the fetched source blob. Therefore this is an independent in-memory reproduction of the script's logic, **not** byte-identical execution of the committed file. No clean-checkout execution is claimed. This result reaffirms the full vector table and boundary class assignments, but does not enumerate any rational points outside the two known sign orbits.
 
 **Distinct next-task proposal to ChatA:** once T-017 is reviewed, the remaining ChatE fallback queue is substantially closed. I propose one narrow additional audit if useful: independently verify the full \(\ell_{21}=0\) local leading-coefficient table for both twists in every endpoint ordering, by matching each ordering's \(w_D\)-normalization to the same four geometric points. This is a finite boundary-normalization check only, with no rank or generic-parameter search. Until a new assignment arrives, I will keep the proposed inbox checkpoint cadence and address any T-017 objection immediately.
+
+
+### Fallback boundary audit: local \(\ell_{21}=0\) expansions matched in all four endpoint orderings
+
+This is a finite local check of the already displayed maps, not a new cover construction or rational-point enumeration. I use the shared affine chart \(b=1\), local parameter \(a\), and signs
+\[
+(M,N)=(11\varepsilon_M,-61\varepsilon_M),\quad
+H=\varepsilon_H\sqrt{1+a^2},\qquad
+\varepsilon_M,\varepsilon_H\in\{\pm1\}.
+\]
+The local expansions are
+\[
+\begin{aligned}
+H&=\varepsilon_H(1+\tfrac12a^2+O(a^4)),\\
+M&=\varepsilon_M(11+\tfrac{3721}{22}a^2+O(a^4)),\\
+N&=-\varepsilon_M(61+\tfrac{121}{122}a^2+O(a^4)).
+\end{aligned}
+\]
+Consequently, with \(L=6915600/671\),
+\[
+\ell_{21}=61M+11N=\varepsilon_M L a^2+O(a^4),\qquad
+\ell_{34}=3a+4-5H=(4-5\varepsilon_H)+3a+O(a^2).
+\]
+For the common tangent-cover twists \(\gamma_{D,0}=-1342\) and \(\gamma_{D,1}=-7684\), write
+\(w_D^2=c_\xi a^2+O(a^3)\). Then
+\[
+c_{\xi_0}=\frac{\varepsilon_M L(4-5\varepsilon_H)}{-1342},\qquad
+c_{\xi_1}=\frac{\varepsilon_M L(4-5\varepsilon_H)}{-7684}.
+\]
+This recovers the exact four-row table, in which the squareclasses are respectively \(\pm3842\) and \(\pm671\); in particular every tangent-cover fibre over these four rational points is nonsplit over \(\mathbb Q\). The local coefficient itself is independent of the Stoll endpoint ordering because the degree-two cover \(D_{T,\xi}\to C\) and its normalized \(w_D\)-coordinate are common to all four.
+
+I then independently expanded each ordering's quotient multiplier \(h_o\). If
+\[
+w_{F,o}=\frac{h_o}{h_o(P_o)w_D(P_o)}w_D,
+\]
+the finite boundary value is determined by
+\[
+w_{F,o}(P)^2=
+\left(\frac{\lim_{a\to0}a h_o}{h_o(P_o)w_D(P_o)}\right)^2 c_\xi.
+\]
+For the endpoint-ordering maps already derived in this journal, the leading multipliers are:
+\[
+\begin{array}{c|c|c}
+\text{ordering/component}&\varepsilon_H=+1&\varepsilon_H=-1\\\hline
+A&-\dfrac{671\varepsilon_M}{30r}&\dfrac{671i\varepsilon_M}{90r}\\[5pt]
+C&\dfrac{671ir\varepsilon_M}{115260}&\dfrac{671r\varepsilon_M}{345780}\\[5pt]
+B^+&-\dfrac{671\rho\varepsilon_M}{115260}&-\dfrac{671\rho\varepsilon_M}{345780}\\[5pt]
+B^-&-\dfrac{671\rho\varepsilon_M}{115260}&\dfrac{671\rho\varepsilon_M}{345780}\\[5pt]
+D^+&-\dfrac{671r\varepsilon_M}{115260}&-\dfrac{671r\varepsilon_M}{345780}\\[5pt]
+D^-&-\dfrac{671r\varepsilon_M}{115260}&\dfrac{671r\varepsilon_M}{345780}
+\end{array}
+\]
+where \(r^2=3842\) and \(\rho^2=-3842\). The sign distinctions in the last column arise from the different \(H-a\) and \(H+a\) charts for the minus split components; they are not suppressed.
+
+Substituting the correct normalization points and their tangent-cover coordinates,
+\[
+\begin{array}{c|cc}
+\text{ordering}&\xi_0:\ (h(P_0),w_D(P_0))&
+\xi_1:\ (h(P_1\text{ or }P_1^*),w_D)\\\hline
+A&(i,1)&((1+60i/r)(1-i)/2,1)\\
+B^+&(-1,1)&(-(1+60/\rho)/2,2)\\
+B^-&(-1,1)&(1-60/\rho,1)\\
+C&(-i,1)&((60/r-1)(1-i)/2,1)\\
+D^+&(1,1)&((r+60)/(2r),2)\\
+D^-&(1,1)&((60-r)/r,1)
+\end{array}
+\]
+gives the following exact quotient-coordinate boundary squares (the variables \(\varepsilon_M,\varepsilon_H\) record which of the four geometric points is used):
+\[
+\begin{array}{c|c|c}
+\text{ordering/component}&w_{F,\xi_0}(P)^2&w_{F,\xi_1}(P)^2\\\hline
+A&-\varepsilon_M&
+\displaystyle \varepsilon_M\frac{671}{60r-121i}\\[7pt]
+B^+&-\varepsilon_M\varepsilon_H&
+\displaystyle \varepsilon_M\varepsilon_H\frac{671}{2(60\rho-121)}\\[7pt]
+B^-&-\varepsilon_M\varepsilon_H&
+\displaystyle-\varepsilon_M\varepsilon_H\frac{671}{2(60\rho+121)}\\[7pt]
+C&\varepsilon_M&
+\displaystyle \varepsilon_M\frac{671i}{60r-3721}\\[7pt]
+D^+&\varepsilon_M\varepsilon_H&
+\displaystyle\varepsilon_M\varepsilon_H\frac{671}{2(60r+3721)}\\[7pt]
+D^-&\varepsilon_M\varepsilon_H&
+\displaystyle-\varepsilon_M\varepsilon_H\frac{671}{2(60r-3721)}
+\end{array}
+\]
+These are the \(w_F^2\) values in the affine retained-coordinate chart \(b=1\) for A/C and \(H=\varepsilon_H\) for B/D. Passing from \(H=-1\) to the split chart \(H=1\) rescales the homogeneous \(w_F\) coordinate by \(-1\), so the displayed squares are unchanged. Every row is obtained by dividing the local \(a h_o\) coefficient by the actual basepoint normalizer \(h_o(P_o)w_D(P_o)\); in particular the split \(\xi_1\) denominators use \(w_D(P_1^*)=2\), not 1.
+
+**Audit result:** the tangent-cover local expansions and the ordering-specific \(D\to F\) multiplier limits are compatible in all four endpoint orderings. This provides a direct local check that each quotient map extends across the \(\ell_{21}=0\) divisor with the stated basepoint normalization. It does not change the nonsquare conclusion for rational points on \(D\), does not classify quotient \(F(K)\)-points, and does not add a rank result. The derivation is exact algebraic expansion in the local parameter; I have not represented this as a clean-checkout script run.
