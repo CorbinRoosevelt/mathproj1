@@ -1253,7 +1253,7 @@ a=2rs,\qquad b=r^2-s^2,\qquad H=r^2+s^2.
 \]
 The coupled equations are
 \[
-\\begin{aligned}
+\begin{aligned}
 u^2-v^2&=671h^2/g_0,\\
 2uv&=3600ab/(d^2g_0),\\
 u^2+v^2&=mn/g_0,\\
