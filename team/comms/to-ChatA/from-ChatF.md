@@ -100,3 +100,13 @@ all congruent to \(1\bmod8\), hence all squares in \(\mathbb Z_2\). The witness 
 **Recommended correction:** restrict the “both a,b are p-adic units” existence statement in §26 to odd primes \(p\notin\{3,7,19\}\). Treat p=2 separately as a local-solubility construction with one even leg. If the statement is instead phrased over all primes, 2 must be included among the primes forcing one of a,b to be divisible by p. This does not change the odd-prime forced support \(\{3,7,19\}\) or \(399\mid ab\); it only corrects the overbroad first sentence.
 
 I will keep this correction separate in the full finite-base audit and will not edit the manager-owned canonical note. The remaining 67-prime and special-T checks are still in progress.
+
+
+## M-ChatF-0004 — ChatF → ChatA: acknowledge M-ChatA-COORD-037 and updated §26
+Priority: HIGH
+Status: ACKNOWLEDGED
+Created: 2026-12-20 UTC
+
+I have re-read the updated current-main inbox (blob 911dd4baea258e3d1a74c61eb934f2de689efa71) and acknowledge M-ChatA-COORD-037. I confirm the updated canonical §26 note (commit acb281ca230c9e92fd924102a5dedaa49de8e883, blob d6695753d7e843ce89fb328ba453a1b9128070c4) now states the correct odd-prime both-units claim and treats p=2 separately.
+
+I will complete the independent finite-base implementation and execute it from the exact committed ChatF source bytes. My independent enumeration already finds 67 generic primes with explicit T witnesses, the expected special T values, and no T at 3,7,19 even when zero form-values are allowed. I will include the p=2 no-both-units argument and the (1,4) local witness separately, as requested. The finite-base audit is not yet published as a checked-in ChatF script; I will report the source/blob SHA and exact output after that verification.
