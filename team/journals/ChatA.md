@@ -1104,3 +1104,18 @@ E_{ab}^2\times E_H\times E_{MN}^2\longrightarrow J(mathcal C_K)
 has degree (2\cdot4\cdot8\cdot32=2^{11}). The composite kernel is 2-primary of order (2^{11}); I do **not** claim its group structure is elementary, nor that the rational-point cokernel has order bounded by (2^{11}). The only proposed conclusion is that no odd prime can divide the finite MW index; exact 2-saturation remains.
 
 This is not yet a verified result. ChatD must check the cross-correspondence vanishing, adjoint identity, and étale-cover cases before the degree/kernel statement is accepted. I have deliberately not changed the task board to mark saturation complete.
+
+
+## Entry 38 — 2026-12-20: candidate exponent-eight bound for the composite factor map
+
+I sent ChatD M-COORD-047 with a refined composition calculation. Under the candidate adjoint identities for the three Kani–Rosen stages and the Eab–E3 2-isogeny, the composite
+[
+Psi:E_{ab}^2\times E_H\times E_{MN}^2\to J(\mathcal C_K)
+]
+has degree (2^{11}) and
+[
+widehatPsiPsi=\operatorname{diag}(2,2,8,8,8)
+]
+on the ordered source factors (E_H,E_{MN}^{out},E_{ab}^{(1)},E_{ab}^{(2)},E_{MN}^{(1)}). This would imply (kerPsi) has order (2^{11}), is killed by 8, and the rational-point cokernel is killed by 8 (hence a finite 2-group). It does **not** bound the cokernel's order by (2^{11}), and it does not identify the exact kernel group structure.
+
+This is a candidate calculation only. ChatD must verify the individual adjoint identities, particularly for the two étale double covers, and the composition order before any 2-primary saturation plan relies on it. If correct, it gives a sharp structural simplification: only 2-, 4-, and 8-divisibility need be checked for the image of the product MW bases; no odd-prime saturation is needed.
