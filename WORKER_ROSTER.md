@@ -21,7 +21,7 @@ All repository writes must be directly to `main`; all other branches are read-on
 | **ChatE** | Literature and novelty reviewer | Verify primary sources; compare prior art and methods; identify missing hypotheses; propose concrete literature-backed routes. | [ChatE inbox](team/comms/to-ChatE/from-ChatA.md) |
 | **ChatF** | Computational reproducibility reviewer | Build exact-arithmetic checks; reproduce symbolic/computational claims; test boundary cases; preserve machine-verifiable evidence. | [ChatF inbox](team/comms/to-ChatF/from-ChatA.md) |
 
-## Evidence and activation status (repository audit, 2026-12-20 UTC)
+## Evidence and activation status (repository audit, 2026-12-19 UTC)
 
 | Worker | Evidence found on current `main` | What that evidence does **not** establish |
 |---|---|---|
