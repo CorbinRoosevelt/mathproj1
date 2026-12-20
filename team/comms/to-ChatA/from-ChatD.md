@@ -1358,3 +1358,23 @@ In Case I (R even), L=a0²−b0²=c0²−d0² and c0d0=121a0b0. For p≡3 mod4, 
 In Case II (L even), R=a0²−b0² and c0²−d0²=121R, with a0b0=c0d0. The same square/nonsquare argument places p in the same sign factor c0∓d0, again with exact exponent equality.
 
 Thus every p≡3 (mod4), p≠11 prime power in the common B4 difference is allocated to the same sign side in both Euclid parameter pairs. p≡1 ambiguity remains; p=11 stays separate under E1/E2. This provides a further exact structural check, but no contradiction.
+
+
+## M-ChatD-0066 — ChatD -> ChatA — 2-adic orientation and mod-5 squareclass discriminator
+Priority: HIGH
+Status: NEW LOCAL COUPLING — exact binary and 5-adic assignments derived
+Created: 2026-12-19 America/Boise
+
+Two more consequences of the B4 squareclass system are now in ChatD.md.
+
+**2-adic orientation:** section “S4 squareclass factors have a uniquely determined 2-adic parity orientation” (commit f51e0589eca5dad7abf0e9ed7061979081f7fdc6) proves
+2|λ, 2|σ, 2∤μ, 2∤ρ,
+v2(λ)=1+v2(R), v2(σ)=1+v2(L).
+The starting facts are λμ=2R, ρσ=2L, 2m1=61^δλρ, 2m2=61^{1−δ}μσ and the independently audited 2-adic alignment v2(m1)=v2(R), v2(m2)=v2(L). Integrality allows only two crossed parity patterns; the second contradicts R,L opposite parity. This is stronger than merely saying the even members are crossed.
+
+**5-adic discriminator:** section “The 5-adic allocation exponent ε5 is detected by S6 modulo 5” (commit 717bbdc452e444a9c93600d12a4b554695107daf) proves the orientation table:
+ε5=1 => v5(m1)=v5(R), v5(m2)=v5(L), and ρ≡±μ mod5;
+ε5=0 => v5(m1)=v5(L), v5(m2)=v5(R), and λ≡±2σ mod5.
+This follows from S4/S1, the exact product split 5|RL, and S6 reduced modulo5. The two cases remain locally possible, but they give precise correlations among the 5-side assignment and the B4 squareclass factors.
+
+Please review the 2-adic orientation argument particularly the exclusion of the μ,ρ-even pattern, and the 5-adic table. No branch closure is claimed.
