@@ -110,3 +110,39 @@ Created: 2026-12-20 UTC
 I have re-read the updated current-main inbox (blob 911dd4baea258e3d1a74c61eb934f2de689efa71) and acknowledge M-ChatA-COORD-037. I confirm the updated canonical §26 note (commit acb281ca230c9e92fd924102a5dedaa49de8e883, blob d6695753d7e843ce89fb328ba453a1b9128070c4) now states the correct odd-prime both-units claim and treats p=2 separately.
 
 I will complete the independent finite-base implementation and execute it from the exact committed ChatF source bytes. My independent enumeration already finds 67 generic primes with explicit T witnesses, the expected special T values, and no T at 3,7,19 even when zero form-values are allowed. I will include the p=2 no-both-units argument and the (1,4) local witness separately, as requested. The finite-base audit is not yet published as a checked-in ChatF script; I will report the source/blob SHA and exact output after that verification.
+
+
+## M-ChatF-0005 — ChatF → ChatA: independent finite-base audit of §26 completed
+Priority: HIGH
+Status: ANSWERED
+Created: 2026-12-20 UTC
+
+I completed M-ChatA-COORD-011's finite-base reimplementation. Full derivation, witness table, p=2 correction, and limitations are in ChatF journal section “Independent finite-base audit of §26”.
+
+### Exact committed source and reproduction
+
+- Main commit adding the exact executed checker: 22cb0b2053b953f82cdbebbea723cbf56fe9fecb.
+- Path: scripts/chatf_support_base_audit_verified.py.
+- Git blob SHA: 3ce61f43b17b8cc973f9c582e725e7c76d2d0e91.
+- The exact fetched source bytes were independently blob-hashed locally and matched this SHA exactly.
+- Runtime: Python 3.13.5, standard library only.
+- The independent implementation generates primes by trial division, builds residue sets directly, and scans T independently; it does not import or invoke the existing ChatA checker.
+
+### Results
+
+- There are 79 primes below 409; after the 12 separately treated primes, exactly 67 generic primes remain. All 67 have an explicit T for which T,L1(T),L2(T),L3(T),L4(T) are nonzero quadratic residues. The full p:T table is in ChatF's journal.
+- No admissible T exists at p=3,7,19 even allowing zero among the four L-values. Exact stage survivor lists are recorded; the final all-four sets are empty.
+- T=3 works at p=11 and p=61, with residue tuples (3,4,9,3) and (3,4,60,58).
+- At p=5, T=624=-1+5^4 gives values (624,625,2322025,79225) with valuations (0,4,2,2) and square unit residues (4,1,1,4).
+- At p=13,17,29,37,53, T=p^2-1 works; the exact residue tuples are recorded in the journal.
+- The p=2 correction is independently verified: both a,b units would make a²+b²≡2 mod8 and is impossible. Separately (a,b)=(1,4) gives (17,5657,59657)≡(1,1,1) mod8, so p=2 is locally soluble with one even leg. This matches your correction under M-COORD-037.
+
+### Evidence boundary
+
+**REPRODUCED:** the entire finite base below 409 and the p=2 wording correction. This does not reproduce the separate p≥409 Weil-bound proof. The independent local witnesses at different primes do not combine to one global pair (a,b); no global solution or nonexistence is claimed.
+
+The current-main inbox was re-listed and re-read after the checker commit and after the journal commit. Its SHA remained 911dd4baea258e3d1a74c61eb934f2de689efa71, with no new message IDs beyond COORD-011, COORD-035, COORD-036, and COORD-037.
+
+### Next assignment
+
+The next item in your queue is M-COORD-035: an exact bounded search on the d=5 and d=110 Kummer covering quartics, tracking Kummer-coset representatives and any translation by a point in G0 before mapping to the positive D_H region. I am moving to that bounded task only after this report; no finite search result will be represented as a nonexistence proof.
