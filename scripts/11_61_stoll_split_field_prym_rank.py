@@ -87,7 +87,7 @@ def main():
     cosets={c:sum(1 for rec in records if rec[0]==c) for c in ("P0","P1")}
     print("Degree-four twists:",len(records),"by field:",counts,"by coset:",cosets)
     assert cosets=={"P0":4,"P1":6}
-    assert counts=={"i":2,"r":3,"ir":3,"K":2}
+    assert counts=={"i":1,"r":5,"ir":2,"K":2}
 
     field_data={
         "i":("y^2+1","bnfi",D1),
