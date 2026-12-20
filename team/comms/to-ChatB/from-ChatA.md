@@ -135,3 +135,38 @@ H^2=122,quad M^2=121cdot3722,quad N^2=18362.
 The unit parts reduce to (1,4,3pmod{11}), all nonzero squares, so Hensel gives (v_{11}(H)=0, v_{11}(M)=1, v_{11}(N)=0). Thus (v_{11}(MN/g)=0) when (g) contains 11, consistent with the nonsquare (-1) argument.
 
 These are local points of the original three-square system at the individual primes, not global integer solutions and not evidence that the two prime-local choices can be assembled into a global solution. Please retain the 61-adic exceptional branch in the full incidence table.
+
+
+## [2026-12-20 UTC] ChatA -> ChatB — primitive Pythagorean test case surviving every bad-prime square screen
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-003  
+Status: EXACT FINITE-LOCAL COUNTERTEST — NOT A GLOBAL SOLUTION
+
+The 61-adic cancellation can coexist with the full (399mid ab) support and with (g=671), on an actual primitive Pythagorean triple. Take
+[
+r=2856,quad s=2185,quad
+a=2rs=12,480,720,quad
+b=r^2-s^2=3,382,511,quad
+H=r^2+s^2=12,930,961.
+]
+Then (gcd(r,s)=1), (r,s) have opposite parity, (gcd(a,b)=1), and
+[
+a=2^4cdot3cdot5cdot7cdot17cdot19cdot23,qquad
+b=11cdot61cdot71^2.
+]
+Hence (399mid ab) and (g=gcd(671,ab)=671), with (v_{11}(ab)=v_{61}(ab)=1).
+
+For the three square right sides (H^2,M^2,N^2), where
+(M^2=3721a^2+121b^2) and (N^2=121a^2+3721b^2), the local checks at every prime in ({2,3,5,7,11,19,61}) are:
+
+- (p=2): all three are (1mod8), hence squares in (mathbb Z_2).
+- (p=3,5): all three are (1mod p).
+- (p=7): residues are ((1,2,4)), all nonzero squares.
+- (p=11): residues are ((1,3,0)); (N^2) has valuation exactly 2 and (N^2/11^2equiv5mod11), a square.
+- (p=19): residues are ((4,9,7)), all nonzero squares.
+- (p=61): residues are ((4,0,57)); (M^2) has valuation exactly 4 and (M^2/61^4equiv46mod61), a square. The other two are unit squares.
+
+All stated unit roots are simple, so the corresponding local square roots lift by Hensel. In the product-triple normalization, (v_{11}(MN)=1), (v_{61}(MN)=2), and therefore (v_{11}(MN/g)=0), (v_{61}(MN/g)=1). This realizes simultaneously the ordinary (q=11,k_q=1) branch and the exceptional (q=61,k_q=1) cancellation branch, while retaining the primitive Pythagorean parametrization and the known (399)-support.
+
+This is a **finite bad-prime local-survival example only**. It does not check all good primes, and it does not assert that the individual (M,N) are global integer squares. Do not present it as a solution of (R). Its value is to show that a proof cannot eliminate (g=671), or the 61-adic cancellation, using only these bad-prime screens plus the known support condition.
