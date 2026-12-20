@@ -5492,3 +5492,23 @@ Proof:
 For p=3, the coefficient 3 in X and B supplies the same result: if 3|R it contributes to λ and hence m1; if 3|L it contributes to σ and hence m2. For p=11, (11\mid R), (v_{11}(\lambda)=q+1), and (ho) is a unit, so the full 11-adic valuation of the 11-divisible B3 member m1 is recovered.
 
 Thus the B4 squareclass decomposition recovers the B3 support-side assignment prime by prime for every (p\equiv3\pmod4), not merely the fact that (p\mid mn). For (p\equiv1\pmod4), the previous Legendre/Jacobi ambiguity remains; no side assignment is made.
+
+
+### Two-sided 2-adic approximation of ((m_1,m_2)) by ((R,L)), refined by (delta_{61})
+The exact unit matching S14 can be translated back to the original parameters. For the unique sign (eta\in\{\pm1\}), the same sign works on both sides because (m_2/L=61/(m_1/R)). The result is
+\[
+\boxed{
+\begin{array}{c|cc}
+&v_2(m_1-\eta\,\cdot)&v_2(m_2-\eta\,\cdot)\\ \hline
+\delta_{61}=0&
+v_2(m_1-\eta R)=v_2(R)+2&
+v_2(m_2-\eta61L)=v_2(L)+2\\[0.4ex]
+\delta_{61}=1&
+v_2(m_1-\eta61R)=3v_2(R)+3&
+v_2(m_2-\eta L)=v_2(L)+2v_2(R)+3.
+\end{array}}
+\tag{S16}
+\]
+For (delta_{61}=0), the normalized ratio (m_1/R=\rho/\mu) is within exact 2-adic distance (2^{-2}) of (eta), and the reciprocal ratio (m_2/L=61\mu/\rho) is within the same exact depth of (61eta). For (delta_{61}=1), the ratios are within exact depth (2v_2(R)+3) of (61eta) and (eta), respectively.
+
+The valuations in S16 follow by multiplying the exact S14 unit difference by R or L, which have the specified v2. They preserve the (R,L) opposite-parity split: (v_2(R)+v_2(L)=v_2(mn)\ge2), with exactly one positive and equal to (e=v_2(mn)). This supplies a compact two-sided matching that can be compared directly with the B4 primitive ((r,s)) parameterization; no k61≥2 assumption is used.
