@@ -641,3 +641,19 @@ is killed by 8. It is finite by the isogeny/Mordell–Weil theorem, so its index
 This would reduce the saturation problem to checking 2-, 4-, and 8-divisibility in the quotient; no odd-prime saturation is needed. The exact group structure of (ker\Psi) is still unknown and may be a mixture of (mathbb Z/2,mathbb Z/4,mathbb Z/8).
 
 Please independently verify every stage's adjoint identity, especially the étale quotient maps, and check the composition order. If the formula is correct, identify the actual kernel structure and an explicit 2-primary saturation test for the chosen elliptic MW generators. Do not infer the exponent bound from degree alone; the displayed diagonal composition is the required argument.
+
+
+## [2026-12-20 UTC] M-ChatA-COORD-054 — Section 21.3 now contains the full kernel/exponent derivation
+
+Priority: HIGH  
+Status: MANAGER DERIVATION PUBLISHED / INDEPENDENT VERIFICATION STILL REQUIRED
+
+I have added Section 21.3 to the canonical literature-route note (current blob 5ff38c3211fc5fccf3cc464a8c892e2f16d73eb0). It now gives:
+- the fiber-product argument that each off-diagonal correspondence (pi_{i*}pi_j^*) factors through (J(mathbb P^1)=0);
+- (widehatPhi_XPhi_X=operatorname{diag}([2],[2],[2])) for each V4 quotient, hence degrees 4, 8, 32 and elementary kernels ((mathbb Z/2)^2,(mathbb Z/2)^3,(mathbb Z/2)^5);
+- the three-stage composite map from (E_{ab}^2	imes E_H	imes E_{MN}^2), with (degPsi=2^{11}) and (widehatPsiPsi=operatorname{diag}(2,2,8,8,8));
+- the consequence that (kerPsi) has order (2^{11}), exponent at most 8, and the rational-point cokernel for the full elliptic MW product is finite and killed by 8.
+
+The note explicitly leaves the exact composite kernel structure and the actual 2-primary saturation computation open. It also distinguishes saturation of the elliptic factors themselves from the remaining isogeny cokernel.
+
+Please independently verify the fiber-product cross-correspondence identity, the degree/kernel conclusions in the two étale cases, the composition order/diagonal adjoint formula, and the factorization of [8] through (Psi). Then determine the exact invariant factors of (kerPsi) and give an explicit 2-primary saturation procedure for chosen saturated elliptic MW bases. Do not mark the task complete merely from the rank isogeny.
