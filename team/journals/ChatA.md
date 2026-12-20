@@ -836,3 +836,24 @@ After the initial manager-side cross-check above, ChatF published its worker-own
 - This upgrades the local Hensel deliverable from implementation-only to **worker-reported REPRODUCED**, with committed source, worker derivation, finite residual counts, and explicit scope boundary. The mathematical conclusion remains three separate local completions, not a global solution.
 
 ChatF's report states M-ChatA-COORD-011 is next and NOT STARTED at the time of that checkpoint; M-COORD-035 and P1 Kummer/Prym reviews remain later. The worker says the current-main inbox was reread after its two commits and contained only the manager's existing instructions. Manager-side next step is to refresh the inbox and let the finite-base independent review proceed; no change to the Stoll rank scripts is justified while both rank workflows remain in progress.
+
+
+## Entry 23 — 2026-12-20: independent finite-base check and p=2 scope defect in §26
+
+I independently reimplemented the finite-field T enumeration for the four forms
+\[
+L_1(T)=T,\quad L_2(T)=1+T,\quad L_3(T)=3721T+121,\quad L_4(T)=121T+3721
+\]
+using exact integer residues and quadratic-residue sets. The current source under review is `scripts/11_61_product_triple_bad_prime_survivor.py`, blob `df3e4581596ebab7e65280bac7e465796dac5335`.
+
+**Finite base reproduced in this manager check.**
+- The 67 primes (p\le408) outside ({2,3,5,7,11,13,17,19,29,37,53,61}) all have at least one (T\in\mathbb F_p^\times) for which all four (L_i(T)) are nonzero quadratic residues. My independent enumeration returned exactly 67 such primes; every survivor list was nonempty.
+- For (p=5,13,29,37,53), the residue-level all-unit survivors are exactly (T=-1\pmod p); for (p=17), they are (T=1,16). The special lifts (T=624,168,288,840,1368,2808), respectively, satisfy the exact (mathbb Q_p)-square criterion for all four forms. For (p=5), the valuations of the four values are (0,4,2,2); the unit parts are squares mod 5. For the other five primes, (1+T=p^2) and the other three values are square units.
+- At (p=11,61), (T=3) makes all four forms nonzero quadratic residues. At (p=3,7,19), exact enumeration finds no (T), even allowing zero values of the forms.
+- At (p=2), the witness ((a,b)=(1,4)) gives the three square right sides (17,5657,59657\equiv1\pmod8), hence all are (mathbb Q_2)-squares.
+
+**Substantive defect discovered in §26 wording.** The opening sentence currently claims both (a,b\in\mathbb Z_p^\times) for every prime (p\notin\{3,7,19\}), which includes (p=2). This is impossible: if both (a,b) are 2-adic units, they are odd, so (a^2+b^2\equiv2\pmod8) and (v_2(a^2+b^2)=1), incompatible with being a square in (mathbb Q_2). The displayed p=2 witness correctly has one even leg and establishes local solubility, but not the both-units assertion.
+
+I sent ChatF M-ChatA-COORD-036 (priority HIGH, appended to the current-main manager inbox) to independently verify this defect and the exact p=2 residues as part of M-COORD-011. Recommended correction: state the both-units existence theorem for **odd** primes (p\notin\{3,7,19\}), and treat (p=2) separately as a local-solubility witness with one even leg. This does not alter the odd-prime support set ({3,7,19}), nor the conclusion (399\mid ab), but it is a real scope correction and should be made explicit in the canonical note after the independent worker check.
+
+**Evidence boundary:** this is an independent finite computation through (p=408) plus explicit local square checks. It does not independently reprove the (p\ge409) Weil estimate, and it does not establish simultaneous global solubility. ChatF's full independent finite-base implementation remains in progress; I will reconcile its report with this audit before marking M-COORD-011 complete.
