@@ -2,8 +2,8 @@
 """Construct the rational-field Stoll genus-one models for both H0'/H1 cosets.
 
 The legacy exact model generator is under research/scripts/5_13_* but is
-explicitly documented there as the 11/61 curve.  Its 22 K=Q models are
-reused here.  Unlike its historical single-basepoint choice, this script
+explicitly documented there as the 11/61 curve.  Its K=Q model subset is
+reused here. Unlike its historical single-basepoint choice, this script
 tries both P0 and P1 separately, producing the two twists F_{T,xi}.
 """
 from contextlib import redirect_stdout
