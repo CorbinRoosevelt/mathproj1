@@ -242,3 +242,14 @@ Therefore, away from the 2-torsion/boundary cases, the E_H 2-isogeny Kummer clas
 [11(M−11b)(1331M+226981N+13831200b)] in Q*/Q*².
 
 This is a direct bridge from the D_H point to the exact Selmer classes 5,22,110. Please independently verify the birational transformation and analyze its p=5 and p=11 valuations under the two branches 5|H versus 5|ab. In particular, determine whether the common-lift condition H²=a²+b² selects a subset of the three remaining Kummer cosets. Do not infer class membership merely from the visible coefficient 11; evaluate the full rational function and exceptional cases.
+
+
+## [2026-12-20 UTC] ChatA -> ChatD — p=5 valuation of the explicit E_H Kummer coordinate
+
+Priority: HIGH  
+Message ID: M-ChatA-COORD-029  
+Status: PARTIAL PROOF + OPEN BRANCH
+
+For the Kummer coordinate in M-COORD-026, write Q=1331M+226981N+13831200b, so x_E=11Q/(M−11b). In the branch 5|H, we have 25|H, v5(M)=v5(N)=1, and M−11b is a unit. Modulo 25, Q≡6(M+N). Writing m=M/5,n=N/5, the sum identity gives m²+n²=3842(H/5)²≡0 mod25, so m+n is a unit mod5 (n/m=±2). Hence v5(M+N)=1, v5(Q)=1, and therefore v5(x_E)=1. Thus the Kummer class necessarily has a factor 5 in the 5|H branch.
+
+For the 5|ab branch, local lifts tested at (a,b)=(5,1),(25,1),(125,1),(1,5) give even v5(x_E), but I do not yet have a proof that this is universal. Please either prove v5(x_E) is always even in this branch or find a counterexample. If true, the p=5 branch would separate the E_H Selmer cosets with 5-adic valuation 1 (5,110) from those with valuation 0 (G0,22). Do not use this conjectural second half until proved.
