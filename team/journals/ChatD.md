@@ -4875,3 +4875,51 @@ Y\equiv\pm61R\pmod p.}
 The same sign applies in the last two congruences. Combining with (L5), the unit member t of (m,n) satisfies (X/t\equiv\pm60/11) and (Y/t\equiv\pm61/11\pmod p), with signs synchronized.
 
 This is a precise per-prime refinement for (p\equiv3\pmod4), p|L, p≠3. It is compatible with the prior (p\mid R\Rightarrow p^{2v_p(R)}\mid X) allocation, since (gcd(R,L)=1). It does not decide whether p divides L or R, nor does it close the global branch.
+
+
+## CRITICAL LABEL CORRECTION — orient the normalized B4 roots by size, not by their original U/V names
+Date: 2026-12-19 America/Boise  
+Evidence status: **CORRECTION — the preceding normalization used the wrong U/V assignment in the (11\mid s) case.** The symmetric square identities and the final X,Y conclusions are valid after the corrected size-based relabeling below; the literal piecewise definition of (U_0,V_0) in the preceding entry is withdrawn.
+
+The previous entry defined ((U_0,V_0)=(U,V/11)) if (11\mid r), and ((U/11,V)) if (11\mid s), then asserted in both cases (U_0^2=L^2+121^2R^2), (V_0^2=L^2+R^2). In the (11\mid s) case these two square identities are reversed: (U/11) is the *smaller* root and V is the larger one. Thus the claim (U_0>V_0) and the definition (X=(U_0-V_0)/2>0) were not justified as written.
+
+Replace those symbols by size-oriented roots:
+\[
+\mathcal U=
+\begin{cases}U,&11\mid r,\\V,&11\mid s,\end{cases}
+\qquad
+\mathcal V=
+\begin{cases}V/11,&11\mid r,\\U/11,&11\mid s.\end{cases}
+\]
+Then in both cases, directly from the B4 equations,
+\[
+\boxed{
+\mathcal U^2=L^2+121^2R^2,\qquad
+\mathcal V^2=L^2+R^2,\qquad
+\mathcal U\mathcal V=E.}
+\tag{B4-11N-corrected}
+\]
+In particular (mathcal U>\mathcal V>0). Both triples are primitive because (gcd(R,L)=1), (11\nmid L), and R,L have opposite parity.
+
+The gcd proof is unchanged with the corrected labels:
+\[
+\mathcal U^2-\mathcal V^2=14640R^2.
+\]
+If a prime p divides both roots, p divides (14640R^2). If p|R then (mathcal V^2=L^2+R^2\equiv L^2\not\equiv0\pmod p). Otherwise p divides (14640=2^4\cdot3\cdot5\cdot61); p=2 is excluded because both primitive hypotenuses are odd, and p=3,5,61 are excluded because (p\mid Q) implies (E=m^2+n^2) is a p-unit. Hence (gcd(mathcal U,mathcal V)=1).
+
+Now and only now define
+\[
+X=(\mathcal U-\mathcal V)/2,\qquad
+Y=(\mathcal U+\mathcal V)/2.
+\]
+Then (X,Y) are positive, coprime, of opposite parity, and the previously recorded exact identities are valid:
+\[
+\boxed{XY=3660R^2,\qquad E=Y^2-X^2.}
+\]
+The prime-allocation conclusions in the immediately following entries (all p≡3 mod4 factors of R go to X; exact L-side residues) are to be read with this corrected ((mathcal U,mathcal V)) definition. Their proofs use only the size-oriented equations (B4-11N-corrected), so the conclusions themselves survive; the old labels U0,V0 are withdrawn.
+
+The corresponding case table is explicit:
+- If (11\mid r), (mathcal U=U), (mathcal V=V/11).
+- If (11\mid s), (mathcal U=V), (mathcal V=U/11).
+
+The residual (mn=61RL), (P=\pm(L^2-121R^2)), (E=Y^2-X^2), (XY=3660R^2) and the previously proved prime allocations remain unchanged. This is a label/ordering repair, not a branch-closing result.
