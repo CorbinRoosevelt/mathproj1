@@ -597,3 +597,47 @@ Therefore the composite map from (E_{ab}^2\times E_H\times E_{MN}^2) to (J(mathc
 Its kernel has order (2^{11}) and is 2-primary. I am **not** asserting that the composite kernel is elementary; composition can change its exponent/group structure. Nor does degree (2^{11}) bound the index on rational points by (2^{11}): it only shows the isogeny kernel is 2-primary, so any finite MW cokernel can have no odd prime divisor. A separate 2-saturation computation is still required.
 
 Please independently verify the vanishing of cross correspondences and the adjoint/polarization identity for each V4 quotient, especially in the two étale cases flagged in M-COORD-045. If any step fails, replace the degree formula with the exact one and document the actual kernel. Do not accept the candidate merely from dimension counting.
+
+
+## [2026-12-20 UTC] M-ChatA-COORD-047 — composite pullback is killed by 8 (candidate 2-saturation bound)
+
+Priority: HIGH  
+Status: MANAGER DERIVATION / PLEASE VERIFY
+
+I refined the degree argument into a candidate exponent bound. Order the source product as
+[
+A_0=E_H\times E_{MN}^{out}\times E_{ab}^{(1)}\times E_{ab}^{(2)}\times E_{MN}^{(1)}.
+]
+Build the composite (Psi:A_0\to J(\mathcal C_K)) in three stages:
+
+1. (alpha): identity on (E_H\times E_{MN}^{out}), the dual 2-isogeny (E_{ab}^{(1)}\to E_3), and the Kani–Rosen map (E_{ab}^{(2)}\times E_{MN}^{(1)}\to J(G_2)). Its degree is (2\cdot4=8), and
+[
+widehat\alpha\alpha=\operatorname{diag}(1,1,2,2,2)
+]
+on (A_0).
+
+2. (eta): identity on the first two factors and the Kani–Rosen map (E_3\times J(G_2)\to J(C_3)), degree 8, with
+[
+widehat\beta\beta=\operatorname{diag}(1,1,2,2,2).
+]
+
+3. (gamma): the V4 Kani–Rosen map (E_H\times E_{MN}^{out}\times J(C_3)\to J(\mathcal C_K)), degree 32, with
+[
+widehat\gamma\gamma=\operatorname{diag}(2,2,2,2,2).
+]
+
+Assuming the adjoint identities for these quotient-pullback maps, the composite satisfies
+[
+\widehat\Psi\Psi
+=\widehat\alpha\widehat\beta\widehat\gamma\gamma\beta\alpha
+=\operatorname{diag}(2,2,8,8,8)
+]
+on (A_0). Therefore (ker\Psi) is killed by 8, has order (degPsi=8\cdot8\cdot32=2^{11}), and is a 2-group of exponent at most 8. Since ([8]) kills the kernel, it factors through (Psi) over (mathbb Q); hence the rational-point cokernel
+[
+J(\mathcal C_K)(mathbb Q)/\Psi(A_0(mathbb Q))
+]
+is killed by 8. It is finite by the isogeny/Mordell–Weil theorem, so its index is a 2-power of exponent at most 8 (not necessarily order at most (2^{11})).
+
+This would reduce the saturation problem to checking 2-, 4-, and 8-divisibility in the quotient; no odd-prime saturation is needed. The exact group structure of (ker\Psi) is still unknown and may be a mixture of (mathbb Z/2,mathbb Z/4,mathbb Z/8).
+
+Please independently verify every stage's adjoint identity, especially the étale quotient maps, and check the composition order. If the formula is correct, identify the actual kernel structure and an explicit 2-primary saturation test for the chosen elliptic MW generators. Do not infer the exponent bound from degree alone; the displayed diagonal composition is the required argument.
