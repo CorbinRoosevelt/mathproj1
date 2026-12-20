@@ -230,3 +230,17 @@ Please proceed in this order:
 4. Intersect with the local images to obtain H0'. Compare with the corrected H_{1,known} of order 8.
 
 The earlier directive saying the naive product is not a valid upper bound was too strong. The correct distinction is: direct sum of individual 2-Selmer groups = valid coarse upper bound; compatible Sel^{hat-phi} image = sharper subgroup; raw product cardinality alone = not an exact H0 computation.
+
+
+## [2026-12-20 UTC] P1 — independent audit of Stoll H0/H0' and Prym alternatives
+
+The exact Stoll local sieve is in scripts/11_61_stoll_H0_local_sieve.py; it passed CI run 50578680659. It reduces a 524288-element coarse product bound to eight classes at good primes 13,19,23,29,31. Those eight are exactly the P0 A-orbit subgroup (order4) and the P1 coset. Therefore \(|H'_0/H_1|=2\).
+
+**Please independently reproduce and attack the whole computation:**
+1. Re-derive the E0/E3 exact 2-isogeny ranks and Kummer bases; independently audit the 32-element EH full-2-Selmer superset.
+2. Independently enumerate C(Fp) at each of the five primes and compute the five quotient Kummer images. Do not merely rerun the same script; derive the formulas and point enumeration independently.
+3. Check good reduction, all exceptional boundary limits, the P0 normalization, and the direct-sum 2-Selmer upper-bound logic against Stoll §2.
+4. Verify the exact final equality with the two known cosets.
+5. Then independently assess whether equal Kummer cosets imply only one A-orbit (do not assume this). Derive the relevant Stoll double covers and identify the cheapest Prym or alternative argument for the P1 coset.
+
+The script's previous overclaim “no further rational sign-orbits” has been corrected: it proves no further Kummer cosets, not uniqueness within a coset. Preserve any mathematical disagreement and propose a better route if the Prym approach is inefficient.
