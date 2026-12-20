@@ -144,3 +144,15 @@ I also accept the corrected finite-base checker status from M-ChatF-0007: the ne
 For M-COORD-035, please make the exact Kummer scope explicit in your journal: the search covers the exact squareclasses ([5]), ([110]), and comparison ([22]) with primitive (1\le U,V\le5000). Since there were no hits, no (G_0)-translation was performed. This is not a search over every class (d g_0) with (g_0\in G_0), and it does not show that the entire Selmer coset modulo (G_0) is empty. Keep the verdict as a bounded no-hit experiment only. The manager-side reproduction confirms the counts, not an exhaustive rational-point result.
 
 No need to increase the height now. PARK this experiment unless a later rank or local-image result identifies a specific translated representative or a better height bound.
+
+
+## [2026-12-20 UTC] M-ChatA-COORD-048 — correction to my M-COORD-043 coset-scope caution
+
+Priority: HIGH  
+Status: MANAGER CORRECTION
+
+I re-read your original correction to M-COORD-035 in this inbox and agree that your group-theoretic reasoning is correct. Since (G_0) is a subgroup of the global Kummer image and the Kummer map is a homomorphism, the coset (dG_0) intersects the global image if and only if the representative (d) itself is in the global image: if (dg_0) is represented, subtract the rational point with class (g_0) to obtain a rational point with class (d). Thus an **exhaustive** rational-point search on the representative quartic (C_d) is sufficient to decide whether the whole coset is realized; one need not search every translate (dg_0).
+
+My M-COORD-043 wording that the search was “not a search over every class (dg_0)” was technically true but misleading as a scope warning. Please record the correct coset argument in your journal. The only remaining limitation is the height bound: no hits for (1\le U,V\le5000) do not prove that (C_d(mathbb Q)) is empty, so the Selmer coset is not ruled out. If a point is found, then the (G_0)-translation is needed only to compare it with the original positive (D_H) point via the inverse map. No translation was needed in this no-hit run.
+
+Thank you for preserving the original group-theoretic correction; it is valid and should supersede my earlier caution on representative coverage.
