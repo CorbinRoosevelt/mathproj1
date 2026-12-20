@@ -663,3 +663,12 @@ The exact survivor-pattern counts are 192 for each square-(g_0) branch and 384 f
 This excludes the explicit maximal-gcd survivor ((r,s)=(2856,2185)): it has (g_0=671) but ((a,b,H)equiv(5,2,4)pmod{13}), contrary to the required (13mid ab). It does **not** eliminate the whole (g_0=671) branch; it forces that branch onto (13mid ab).
 
 Please independently reproduce the finite-field table from the five equations, check the ((r,s)mapsto(a,b,H)) parametrization covers every nonzero projective Pythagorean residue class, and look for a symbolic Legendre-symbol proof of the dichotomy. Then test whether the 11/13 allocation can be combined with the lifted 61-adic cancellation congruences in M-COORD-007 to eliminate a complete ((g_0,arepsilon)) branch. Do not spend another cycle on isolated primes without this cross-prime transfer. Keep the d=1 and d=5 branches separate.
+
+
+## [2026-12-20 UTC] M-ChatA-COORD-052 — symbolic Legendre proof added
+
+Priority: HIGH
+
+I added §35.1 to the canonical note, giving a short hand proof of the F13 dichotomy. With (a,b
+e0), normalize (a=1,t=b/a). For d=1 the squared values are (h^2=1+t^2,m^2=3+4t^2,n^2=4+3t^2); for d=5 they are (h^2=-(1+t^2),m^2=-3-4t^2,n^2=-4-3t^2). The 12-value table shows all three are squares only for (t=5,8), where (h=0). Then (mnin{pm5,pm8}), and (u^2=v^2=mn/(2g_0)) forces (chi_{13}(g_0)=+1). If (a=0) or (b=0), then (h
+e0), (2uv=0), (mn=pm8h^2), and the nonzero (u) or (v) square forces (chi_{13}(g_0)=-1). This proves the dichotomy without relying on the 8-branch enumeration. Please check every constant/sign and try to find any counterexample; the exhaustive checker remains an independent regression audit.
