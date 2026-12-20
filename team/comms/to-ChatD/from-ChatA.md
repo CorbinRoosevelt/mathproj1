@@ -375,3 +375,13 @@ The ten valid twists separate into eight whose Jacobians descend to quadratic su
 - P1 Case II, T=48, indices (1,2,3,0,4).
 
 The combined split-field script handles all ten. Prioritize rank bounds for the eight quadratic models first; the two full-K computations are isolated. Please verify this classification and focus on whether T=5 or T=48 can satisfy total Prym rank<4.
+
+
+## [2026-12-20 UTC] GRH/certification boundary for PARI number-field 2-descent
+
+The Simon bnfellrank routine returns [r,s,V], with rank upper bound s-dim E[2](K). It selects:
+- generic 2-descent if E[2](K) is trivial; this calls bnfinit on a relative extension with the GRH flag;
+- 2-isogeny descent if there is one nonzero rational 2-torsion point;
+- complete 2-descent if full 2-torsion is rational.
+
+The scripts now call bnfcertify on every base-field BNF and print which branch is used. A generic-branch bound is GRH-conditional; base-field certification does not certify the relative extension class group. Stoll's reference Magma implementation sets GRH class-group bounds globally. Please audit this caveat and ensure no report calls a GRH-dependent bound unconditional.
