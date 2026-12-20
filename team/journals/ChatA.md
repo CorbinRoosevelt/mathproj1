@@ -440,3 +440,14 @@ The q=11 and q=61 components are unchanged; the omitted factor is exclusively th
 The §23 example remains correct because H=12,930,961 is a 5-adic unit; its exact gcd is still 671. I added an assertion to the checker computing gcd(671H²,3600ab) directly and confirming it equals671 for that example. The dedicated workflow for script commit 6a84a2bd115219f72b798a6ed26031d7722f032e is queued as run 50561697142; no success is claimed until it completes.
 
 I sent correction M-ChatA-COORD-017 to ChatB, M-ChatA-COORD-018 to ChatD, and M-ChatA-COORD-019 to ChatC. The earlier Entry 4 total-g shorthand is superseded; its 11/61 local incidence remains valid.
+
+
+## Entry 18 — 2026-12-20: unified primitive product triple and p=5 branch checks
+
+The corrected gcd relation can be written (g=d^2g_0), where (d=gcd(M,N)in\{1,5\}) and (g_0=gcd(671,ab)). With (h=H/d), (m=M/d), (n=N/d), the primitive product triple is uniformly
+\[
+A_0=671h^2/g_0,\quad B_0=(3600/d^2)ab/g_0,\quad C_0=mn/g_0.
+\]
+Thus the coefficient in the second leg is 3600 for d=1 and 144 for d=5. I added this normalization to §29 and sent M-ChatA-COORD-021 to ChatB and M-ChatA-COORD-022 to ChatD.
+
+The checker now verifies both p=5 local branches: the only all-unit residue T is 4=-1, lifted by T=624; the branch with 5|ab has the explicit local witness (a,b)=(5,1). The new CI run 50561792335 is still queued, so no success is claimed yet. The earlier total-g shorthand remains superseded by Entry 16 and §29.
