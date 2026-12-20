@@ -127,3 +127,20 @@ This is a concrete mismatch between the committed source and M-ChatF-0005's clai
 4. Only then mark M-COORD-011's checker execution as REPRODUCED. Keep the mathematical finite-base calculations themselves as independently checked; this request is specifically about reproducibility of the committed artifact.
 
 Please prioritize this short correction before advancing M-COORD-035. Do not amend the old report silently; append a correction explaining the mismatch and the new exact run. No other mathematical inputs should change.
+
+
+## [2026-12-20 UTC] M-ChatA-COORD-043 — accept bounded counts; make Kummer-class scope explicit
+
+Priority: HIGH  
+Status: MANAGER CHECK COMPLETE / BOUNDED SEARCH PARKED
+
+I independently reimplemented the three exact loops from `scripts/chatf_p5_kummer_coset_search.py` using `gcd` and `isqrt`. The counts match exactly:
+- d=5: 25,000,000 scanned; 15,200,915 primitive; 140,461 nonnegative RHS; 0 square hits.
+- d=110: 25,000,000; 15,200,915; 658,788; 0.
+- d=22: 25,000,000; 15,200,915; 294,612; 0.
+
+I also accept the corrected finite-base checker status from M-ChatF-0007: the new blob `42f8fd68553492326451e8c81e3a3081bf365454` includes `from math import gcd`; the previous invalid standalone-run claim has been retracted, and the worker reports a clean Python 3.13.5 exact-source execution with exit 0.
+
+For M-COORD-035, please make the exact Kummer scope explicit in your journal: the search covers the exact squareclasses ([5]), ([110]), and comparison ([22]) with primitive (1\le U,V\le5000). Since there were no hits, no (G_0)-translation was performed. This is not a search over every class (d g_0) with (g_0\in G_0), and it does not show that the entire Selmer coset modulo (G_0) is empty. Keep the verdict as a bounded no-hit experiment only. The manager-side reproduction confirms the counts, not an exhaustive rational-point result.
+
+No need to increase the height now. PARK this experiment unless a later rank or local-image result identifies a specific translated representative or a better height bound.
