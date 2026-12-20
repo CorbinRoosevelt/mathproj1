@@ -5191,3 +5191,69 @@ For every odd prime (p\equiv3\pmod4):
   This follows by splitting according to which of R,L carries the factor 3, as (3\mid RL) from the support (3\mid mn=61RL).
 
 So the complete (p\equiv3\pmod4) support of R is carried by (lambda), and that of L by (sigma); (mu,ho) are units at every such prime. The remaining prime allocations in (lambdamu=2R) and (hosigma=2L) are restricted to 2, 5, 61, and odd (p\equiv1\pmod4). This sharpens the earlier X-only statement by tracking the coprime Euclid factors, and it does not require any assignment of (p\equiv1\pmod4) primes.
+
+
+## Common-leg Euclid parameterization of the two normalized B4 triples
+The corrected roots satisfy two primitive triples with one common leg:
+\[
+\mathcal V^2=R^2+L^2,\qquad
+\mathcal U^2=(121R)^2+L^2.
+\]
+Since (R,L) are coprime and opposite parity, both triples have standard Euclid parameterizations. This gives a second exact description of the B4 residual, independent of the X,Y squareclass factorization.
+
+Use disjoint notation (a_0,b_0,c_0,d_0) for the two Euclid parameter pairs.
+
+### Case I: R even and L odd
+There are coprime opposite-parity pairs ((a_0,b_0)), ((c_0,d_0)) with (a_0>b_0>0,c_0>d_0>0), such that
+\[
+\begin{aligned}
+R&=2a_0b_0,&L&=a_0^2-b_0^2,&\mathcal V&=a_0^2+b_0^2,\\
+121R&=2c_0d_0,&L&=c_0^2-d_0^2,&\mathcal U&=c_0^2+d_0^2.
+\end{aligned}
+\]
+Hence the exact residual equations are
+\[
+\boxed{c_0d_0=121a_0b_0,\qquad
+a_0^2-b_0^2=c_0^2-d_0^2.}
+\tag{E1}
+\]
+
+The 11-adic placement is rigid. Since (v_{11}(R)=q+1), exactly one of (a_0,b_0) has valuation (q+1); and (v_{11}(c_0d_0)=q+3), so exactly one of (c_0,d_0) has valuation (q+3). Modulo 11, (-1) is a nonsquare:
+- if (11\mid a_0), then (L\equiv-b_0^2) is a nonsquare, so E1 forces (11\mid c_0) (not d0), with (d_0\equiv\pm b_0\pmod{11});
+- if (11\mid b_0), then (L\equiv a_0^2) is a square, so E1 forces (11\mid d_0) (not c0), with (c_0\equiv\pm a_0\pmod{11}).
+
+The signed unit matching has exact depth. If (11\mid a_0,c_0), then
+\[
+(d_0-b_0)(d_0+b_0)=c_0^2-a_0^2
+\]
+has right side of exact valuation (2q+2), since (v_{11}(a_0)=q+1), (v_{11}(c_0)=q+3). Thus one of (d_0\pm b_0) has exact valuation (2q+2), the other is a unit. If (11\mid b_0,d_0), then
+\[
+(a_0-c_0)(a_0+c_0)=b_0^2-d_0^2
+\]
+has exact valuation (2q+2), giving the analogous matching of (a_0) and (c_0). This is a second derivation of the 11-adic cross-pair alignment, directly from the two B4 Euclid parameterizations.
+
+### Case II: L even and R odd
+There are coprime opposite-parity pairs with
+\[
+\begin{aligned}
+L&=2a_0b_0,&R&=a_0^2-b_0^2,&\mathcal V&=a_0^2+b_0^2,\\
+L&=2c_0d_0,&121R&=c_0^2-d_0^2,&\mathcal U&=c_0^2+d_0^2.
+\end{aligned}
+\]
+Thus
+\[
+\boxed{a_0b_0=c_0d_0,\qquad
+c_0^2-d_0^2=121(a_0^2-b_0^2).}
+\tag{E2}
+\]
+Here (11\nmid L), so all four parameters are 11-units. Exactly one of (a_0-b_0,a_0+b_0) has valuation (q+1), and exactly one of (c_0-d_0,c_0+d_0) has valuation (q+3). The opposite factor in each pair is an 11-unit. The equations do not yet determine whether the matching high factors use the same or opposite signs; the resulting two sign patterns are locally compatible.
+
+### Keeping the 61 boundary explicit
+The 61-adic alternatives are encoded by whether the 61-part of the divided B4 pair lies in R or L:
+- (k_{61}=1): (61\nmid R,L). No 61 factor enters any of the four Euclid parameters via these two legs.
+- (k_{61}\ge2) and the 61-divisible member of ((r,s)) is the same side as the 11-divisible member: (v_{61}(R)=k_{61}-1, 61\nmid L).
+- (k_{61}\ge2) and the 61-divisible member is the opposite side: (61\nmid R, v_{61}(L)=k_{61}-1).
+
+In Case I, if 61|R then the full (61^{k_{61}-1}) in (a_0b_0) is carried by one of a0,b0 and the corresponding factor in c0d0 (since 121 is a 61-unit). If 61|L, then a0,b0,c0,d0 are 61-units and the differences (a_0^2-b_0^2), (c_0^2-d_0^2) carry the full (61^{k_{61}-1}). Case II has the analogous split with (L=2a_0b_0=2c_0d_0) and the two differences (R,121R).
+
+These Euclid systems are compatible with the exact squareclass equations S4–S9, but no elementary contradiction has yet been extracted from E1 or E2. They provide a concrete alternative residual for an independent descent attempt, while retaining (k_{61}=1) as a distinct case.
