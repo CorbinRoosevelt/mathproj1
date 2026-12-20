@@ -1323,7 +1323,7 @@ t&h^2&(m^2)_{d=1}&(n^2)_{d=1}\\\hline
 12&2&7&7
 \end{array}
 \]
-The nonzero squares are \(1,3,4,9,10,12\). Thus the only t for which \(h^2,m^2,n^2\) are all squares are \(t=5,8\), and then \(h=0\), so \(13\mid H\). At these t, \(m^2=12\), \(n^2=1\), hence \(mn=\pm5\). The product-Euclid equations give \(u^2=v^2=mn/(2g_0)\). Since \(\chi_{13}(5)=\chi_{13}(2)=-1\),
+The nonzero squares are \(1,3,4,9,10,12\). Thus the only t for which \(h^2,m^2,n^2\) are all squares are \(t=5,8\), and then \(h=0\), so \(13\mid H\). At these t, \(m^2=12\), \(n^2=1\), hence \(mn\in\{\pm5,\pm8\}\), both nonsquares modulo 13. The product-Euclid equations give \(u^2=v^2=mn/(2g_0)\). Since \(\chi_{13}(5)=\chi_{13}(2)=-1\),
 \[
 \chi_{13}\!\left(\frac{mn}{2g_0}\right)=\chi_{13}(g_0).
 \]
