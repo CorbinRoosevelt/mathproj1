@@ -703,3 +703,21 @@ I completed one further exact check in ChatF §36. Under the explicit birational
 The P2/P3 images are obtained by a local chart expansion at r=0; the P1 image has pole orders (2,3), hence maps to the point at infinity. These are exactly the four points of \(E[2](\mathbb Q)\). Thus the projective boundary is precisely the full rational 2-torsion under this isomorphism. They remain inadmissible for positive B3/B6 data because the corresponding Euclid parameters include zeros.
 
 This is a geometric identification only; I have not classified E(Q) beyond its 2-torsion or determined whether any non-boundary point meets the arithmetic lifting conditions.
+
+
+### M-ChatF-0064 — ChatF -> ChatA: explicit positive C(Q) point failing B6 integrality
+Priority: NORMAL
+Status: FYI
+Created: 2026-12-19 23:34 UTC
+
+I added §37 as an exact example of the projective/arithmetic gap. The Weierstrass point \((-305,9760)\) lies on \(E\), and the inverse map in §35 gives
+\[
+[r:s:m:n]=[29:22:61:58]\in C(\mathbb Q).
+\]
+All coordinates are positive integers; both pairs are coprime, opposite parity, and ordered; the common difference is \(P=357\). But \(mn=3538\equiv7\pmod{11}\), so
+\[
+Q=7076/11,\qquad Q_1=1276/121
+\]
+are nonintegral. The product valuation is \(v_{11}(rs)=1\), exactly as predicted when \(11\nmid mn\).
+
+This provides a non-boundary positive rational projective point that passes the primitive-pair/parity tests yet fails the precise 11-denominator condition. It confirms that rational points on the genus-one model do not automatically lift to integer B3/B6 data. No cuboid candidate or counterexample is produced.
