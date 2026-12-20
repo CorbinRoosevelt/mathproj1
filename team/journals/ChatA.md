@@ -71,3 +71,47 @@ These checks support the stated Hensel entry points. They do **not** independent
 - The next integration pass will reconcile ChatC's local result with ChatD's global branch analysis and ChatF's independent arithmetic, while preserving the strict distinction between local compatibility and global existence.
 
 **Checkpoint:** latest task board includes T-11-LOCAL. Resume from current main; check worker-owned artifacts and commit history before changing task states.
+
+
+## Entry 3 — 2026-12-20: full algebraic audit of ChatC's three-prime local construction
+
+**Inputs read on main:** `AGENTS.md`, `README.md`, `WORKER_ROSTER.md`, `WORKER_CONTINUATION_PROTOCOL.md`, ChatA's inbox and journal, `TEAM_RESEARCH_STRATEGY_AND_TASK_BOARD.md`, `FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md`, ChatC Entries 73–79, and ChatC→ChatA message M-ChatC-0094. Main before this audit: `6ce9c8f9b6b2812481874df94ab91969580f0f28`. ChatC journal blob: `014fe566074e1d5c38710337334b3e7ba7b7fcbf`.
+
+### Algebraic reconstruction (independent of the displayed numerical residues)
+
+For the normalized system
+[
+egin{gathered}
+Uv=15M_0M_1,quad
+v^2=16M_0^2+121M_1^2+256U^2,\
+K_0^2=M_0^2+16U^2,quad
+L^2=121M_1^2+256U^2,quad K_0L=61M_0M_1,\
+D_0V=M_0M_1/61,quad
+16D_0^2-121^2V^2=16M_0^2-121M_1^2,
+end{gathered}
+]
+I rederived the eliminations used at each prime.
+
+- **At 2:** (M_0=M_1=1) gives (v=15/U). Substitution into the norm equation is exactly (256y^2+137y-225=0), (y=U^2). With (Z=D_0^2) and (V=(61D_0)^{-1}), the final two equations are exactly (16cdot61^2Z^2+105cdot61^2Z-121^2=0). The two simple-root Hensel conditions and square-root residue maps in Entry79 are valid. The product identity ((1+16U^2)(121+256U^2)=61^2) follows by multiplying the first polynomial by 16; the residues (K_0equiv41,Lequiv53pmod{64}) select (K_0L=+61), since their product is 61 mod64 whereas (-61equiv3pmod{64}).
+
+- **At 11:** (M_0=1,U=4) gives (v=15M_1/4) and exactly (1711M_1^2+65792=0). For (Z=D_0^2), (V=M_1/(61D_0)), the last two equations are exactly
+  [
+  16cdot61^2Z^2-61^2(16-121M_1^2)Z-121^2M_1^2=0.
+  ]
+  At ((M_1,Z)=(3,1)) its value is 0 mod121 and its (Z)-derivative is 4 mod11. The selected roots (K_0equiv35,Lequiv64pmod{121}) have product (61M_1) mod121, selecting the required sign.
+
+- **At 61:** writing (M_0=61xB, U=61B, M_1=1, v=15x), the norm equation is equivalent, after multiplying by 16, to
+  [
+  (x^2+16)(121+256cdot61^2B^2)-61^2x^2=0.
+  ]
+  This gives (L^2=121+256cdot61^2B^2), and (K_0=61^2xB/L) then gives both (K_0^2=M_0^2+16U^2) and (K_0L=61M_0). The ((D_0,V)) system has determinant (-1pmod{61}) at ((1,25)), so its two-variable Hensel lift is legitimate.
+
+### Review verdict and strict boundary
+
+I found no algebraic error in the eliminations or the simple-root/Hensel setup in Entry79. This is a coordinator derivation review, not ChatF's independent computational reproduction. The exact local points are over three different completions; their variables are independent local coordinates. CRT therefore combines finite truncations of the same polynomial system, but does not produce one rational or integer point. In particular, the local constructions do not settle the remaining global common-point problem, impose all other primes, or prove the global gcd/positivity/size constraints.
+
+**Disposition:** T-11-LOCAL remains `review` until ChatF independently reproduces all three constructions and the stated valuations. Do not promote the result to a global existence or nonexistence claim.
+
+### Next bounded coordinator task
+
+Audit the universal product-identity specialization at 11/61 against the primitive Pythagorean parametrization and the existing three-pair variables, looking for a genuine additional divisibility or square-class condition rather than a restatement of the known equations. Keep this separate from ChatB's pending worker-owned derivation.
