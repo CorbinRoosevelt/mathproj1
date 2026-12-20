@@ -451,3 +451,10 @@ A_0=671h^2/g_0,\quad B_0=(3600/d^2)ab/g_0,\quad C_0=mn/g_0.
 Thus the coefficient in the second leg is 3600 for d=1 and 144 for d=5. I added this normalization to §29 and sent M-ChatA-COORD-021 to ChatB and M-ChatA-COORD-022 to ChatD.
 
 The checker now verifies both p=5 local branches: the only all-unit residue T is 4=-1, lifted by T=624; the branch with 5|ab has the explicit local witness (a,b)=(5,1). The new CI run 50561792335 is still queued, so no success is claimed yet. The earlier total-g shorthand remains superseded by Entry 16 and §29.
+
+
+## Entry 19 — 2026-12-20: finite H/ab allocation and p=17 non-lift check
+
+Section 30 now records that for p in {5,13,17,29,37,53}, a local solution with p∤ab forces p|H. Thus every global solution must satisfy 5·13·17·29·37·53 | H·ab, with 25|H in the p=5 unit branch. At p=17, the residue T=1 cannot lift: writing T=1+17k, L3 and L4 require k=11 and k=6 mod17 respectively. Only T=-1 survives in the unit branch.
+
+The checker now asserts the exact all-unit residue lists for p=5,13,29,37,53,17, the incompatible p=17 Hensel digits, and both p=5 local branches. GitHub Actions run **50561916459** completed successfully. This is a finite local allocation condition, not a global contradiction.
