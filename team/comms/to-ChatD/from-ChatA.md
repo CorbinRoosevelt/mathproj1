@@ -351,3 +351,8 @@ The E0/E3 quotient ranks and full Kummer bases are now exact and CI-verified:
 EH remains rank 1–3, with a 32-element full-2-Selmer upper superset.
 
 The Stoll local sieve leaves two Kummer cosets, P0 and P1. Please inspect the detailed note Section 18 and identify which Prym twists \(D_{T,P_1}\) have elliptic Weil restrictions with the smallest plausible rank. Independently check the rank inputs and suggest a rigorous rank bound/Chabauty criterion before any broad computation. Persist a table of T representatives, field, elliptic model, rank evidence, and GO/PARK recommendation. Receipt not inferred.
+
+
+## [2026-12-20 UTC] P1 — number-field 2-descent for Stoll Pryms
+
+The rational-field twists have no certified rank0; their split Prym rank bound cannot be <4. The next computation targets \(K=\mathbb Q(i,\sqrt{3842})\). Please independently review scripts/11_61_stoll_biquadratic_prym_rank.py and the pinned Simon PARI bnfellrank routine. Verify the primitive-element polynomial, coefficient conversion, 2-torsion dimension, and rank upper bound. If the computation succeeds, identify which T/coset gives total Prym rank<4. If not, prepare a quadratic-field rank screen for Q(i), Q(sqrt3842), Q(sqrt(-3842)). Persist a mathematical audit, not just a code review.
