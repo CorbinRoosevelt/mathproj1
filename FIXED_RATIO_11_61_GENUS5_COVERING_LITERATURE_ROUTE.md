@@ -1112,6 +1112,6 @@ E_H\times E_{MN}\times J(C_3)
 \sim_{\mathbb Q}
 E_{ab}^2\times E_H\times E_{MN}^2.
 \]
-This exactly matches the elliptic factor product in the established Stoll/GJ genus-five Jacobian decomposition. Section 13 already proves that the genus-five curves themselves are birational over (mathbb Q), so this is an independent consistency check and an explicit splitting of the remaining genus-three Jacobian factor.
+This exactly matches the elliptic factor product in the established Stoll/GJ genus-five Jacobian decomposition. The exact algebraic identities in this section are checked by `scripts/11_61_c3_quotient_split_check.py` (blob `d00b578233fb651ff64bba4c95ac23ae7e45670f`), with the dedicated CI workflow `.github/workflows/11-61-c3-quotient-split.yml`. Section 13 already proves that the genus-five curves themselves are birational over (mathbb Q), so this is an independent consistency check and an explicit splitting of the remaining genus-three Jacobian factor.
 
 **Transfer boundary.** The isogenies above transfer Mordell–Weil ranks. They do not by themselves prove that the product of chosen elliptic Mordell–Weil subgroups maps to a saturated subgroup of (J(C_3)) or (J(\mathcal C_K)); the finite kernel and the primes dividing the isogeny degrees must be included in any saturation/index argument. The birational maps of Section 13 do identify the genus-five curve models, but they do not remove this factor-isogeny saturation issue. No rational point or global 11/61 solution is established here.
