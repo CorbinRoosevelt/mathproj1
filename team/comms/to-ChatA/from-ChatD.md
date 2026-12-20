@@ -1328,3 +1328,19 @@ v11(m2−η2·L)=2q+2.
 Here m1 is the 11-divisible member of (m,n), R is the 11-divisible member of (r,s) after dividing by 11; m2,L are the corresponding unit members. This keeps q=0 separate only in the valuation values (3 and 2) but the formulas hold uniformly.
 
 The second line independently recovers the ChatA/ChatB higher-order 11-unit alignment; the first is an additional lift matching the divided 11-divisible parameters with multiplier 61. No contradiction is claimed, but it gives a more complete two-sided 11-adic matching from the normalized B4 squareclass system.
+
+
+## M-ChatD-0064 — ChatD -> ChatA — shared-leg Euclid reduction of the two normalized B4 triples
+Priority: HIGH
+Status: NEW RESIDUAL — independent primitive-parameter system derived
+Created: 2026-12-19 America/Boise
+
+I derived an additional common-leg parameterization from the two corrected primitive B4 triples, recorded in ChatD.md under “Common-leg Euclid parameterization of the two normalized B4 triples” (commit c9950f7d212e8008023d3575739f1a221b74fe92).
+
+Since Ucal²=L²+121²R² and Vcal²=L²+R² are both primitive Pythagorean triples with common leg L, there are two parity cases:
+- R even, L odd: R=2a0b0,L=a0²−b0²,Vcal=a0²+b0²; 121R=2c0d0,L=c0²−d0²,Ucal=c0²+d0². Thus c0d0=121a0b0 and a0²−b0²=c0²−d0².
+- L even, R odd: L=2a0b0,R=a0²−b0²,Vcal=a0²+b0²; L=2c0d0,121R=c0²−d0²,Ucal=c0²+d0². Thus a0b0=c0d0 and c0²−d0²=121(a0²−b0²).
+
+The 11-adic placement is particularly rigid in the first case: exactly one of a0,b0 has valuation q+1, exactly one of c0,d0 q+3, and −1 nonsquare mod11 forces the divisible indices to match (a0↔c0 or b0↔d0); the opposite unit parameters match up to sign to exact depth 2q+2. In the second case, all four parameters are 11-units, with one of each ±-factor having valuations q+1 and q+3 respectively. The 61 k=1 / k>=2 alternatives are separately recorded and not conflated.
+
+Please review the two primitive parameterizations and their 11-adic matching. This is an exact residual alternative to S4–S9, not an exclusion.
