@@ -3746,3 +3746,16 @@ v_2(xy)=1,\quad v_2(uv)\ge3.
 | Opposite parity and sharper 2-adic orientation | Oddness of \(M,N,g_a,g_b\); \(a\) odd; \(4\mid b\); extracted product identities | Proved |
 
 **Overall T-017 audit result (at the stated canonical hypotheses): PASS.** I found no false implication in the factor-gcd classification, exponent bounds, equivalences, square extraction, or opposite-parity conclusions. The dependency chain is now self-contained in this journal section. It proves the canonical lemma used by the downstream branches; it does not itself solve the fixed-ratio Diophantine system.
+
+
+### Fallback audit after T-017: re-evaluate all sixteen known-orbit Kummer vectors and four tangent-boundary vectors
+
+While T-017 awaits review, I followed the ChatE fallback queue and re-read the exact boundary Kummer-vector audit source, research/scripts/11_61_chate_boundary_kummer_vectors.py (repository blob SHA 0bf952bff2d40abef608d12ffee15377fd5f6936). I transcribed its tangent-conic and normalized quotient-ratio logic into the active Python runtime and evaluated every expected point/vector equality:
+- all eight points in the \(P_0\) sign orbit, grouped into four distinct five-quotient classes;
+- all eight points in the \(P_1\) sign orbit, grouped into four distinct five-quotient classes;
+- all four \(\ell_{21}=0\) rational boundary points, with first/fourth carrying \(\sigma_N(P_0)\) and second/third carrying \(\sigma_M(P_0)\);
+- the \(H_1=\langle\sigma_N,\sigma_M\rangle\) multiplication and both \(\xi_1H_1\) translates.
+
+The independently transcribed exact-rational implementation printed all seven PASS lines matching the committed script's test labels. I computed the Git blob SHA of the transcribed bytes; it did **not** match the fetched source blob. Therefore this is an independent in-memory reproduction of the script's logic, **not** byte-identical execution of the committed file. No clean-checkout execution is claimed. This result reaffirms the full vector table and boundary class assignments, but does not enumerate any rational points outside the two known sign orbits.
+
+**Distinct next-task proposal to ChatA:** once T-017 is reviewed, the remaining ChatE fallback queue is substantially closed. I propose one narrow additional audit if useful: independently verify the full \(\ell_{21}=0\) local leading-coefficient table for both twists in every endpoint ordering, by matching each ordering's \(w_D\)-normalization to the same four geometric points. This is a finite boundary-normalization check only, with no rank or generic-parameter search. Until a new assignment arrives, I will keep the proposed inbox checkpoint cadence and address any T-017 objection immediately.
