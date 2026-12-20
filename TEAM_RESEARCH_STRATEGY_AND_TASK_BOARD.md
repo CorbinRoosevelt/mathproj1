@@ -173,3 +173,21 @@ The §34 factors are now matched to Stoll's five coordinate-sign quotient Jacobi
 This establishes the three Jacobian isomorphism classes and reduces the remaining construction. The H and N quotient-to-Weierstrass maps are explicit in §§31–34, and M follows by symmetry. The a/b quotients are explicit intersections of quadrics, and their Jacobian class is now identified; the remaining task is to write the actual rational maps from those genus-one torsors to E0 and derive the two full Kummer functions for each of the five quotients.
 
 **Next bounded task:** use the rational point (P_0=(H,a,M,N)=(1,0,11,61)) on the b-omitted intersection of quadrics to identify it with E0, derive the Weierstrass coordinate functions, and check the map by substitution. Then obtain the a-omitted map by symmetry. Only after this should the five pairs of Kummer functions be evaluated on the known sign-orbits.
+
+
+## Manager progress — H/N/M quotient Kummer functions (2026-12-20 UTC)
+
+The H-omitted quotient now has its full three-coordinate 2-descent Kummer triple, derived from the explicit x-coordinate in §31:
+[
+([11DQ], [11cdot61^3D(N+61b)], [61^3D(61M+11N)]),
+quad D=M-11b, Q=1331M+226981N+13831200b.
+]
+The N-omitted quotient E_MN has the full triple
+[
+([2(3721(w+3721)-3479u^2)], [2(w+3721-u^2)], [2(w+3721+u^2)]),
+]
+where (u=(M-11b)/a), (w=H(3721-u^2)/b). The M quotient follows by (aleftrightarrow b,Mleftrightarrow N). Full formulas and chart boundaries are in Section 15 of the literature note.
+
+This gives explicit Kummer data for three of the five coordinate-sign quotients (H,N,M). The a/b quotients remain. The checker now includes coefficient identities for the H factors and constants for the N factors; CI is queued/pending for the latest extension. Do not call these five-factor Selmer data complete until the a/b maps and all projective sign-orbit boundary cases are handled.
+
+**Next:** derive the b-omitted genus-one map to E0 using its rational point; obtain the a-omitted map by symmetry; then evaluate all Kummer triples on P0/P1 sign-orbits and assemble H0,H1,H0'.
