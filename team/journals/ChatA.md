@@ -358,3 +358,25 @@ I extended the exact checker with a standard-library sieve and exhaustive scan o
 The updated script's CI run **50560626339** completed successfully. I added §25 to the 11/61 note and updated the README cross-reference. This is a bounded finite computation; it does not prove that no further obstructing prime exists above 5000, and it does not alter the exact theorem (399\mid ab).
 
 **Next task:** inspect the latest main tree for worker-authored results and continue the 11/61 strategy review without treating this finite scan as a global theorem.
+
+
+## Entry 13 — 2026-12-20: complete one-prime local support theorem
+
+A stronger result now closes the isolated-prime sieve route. For the three forms (L_1(T)=T), (L_2(T)=1+T), (L_3(T)=3721T+121), (L_4(T)=121T+3721), the only odd primes at which no (Tin\mathbb F_p^	imes) makes all four forms quadratic residues (allowing zero values) are (p=3,7,19).
+
+For (p=3,7,19), the exact finite checks are:
+- (p=3): (T=1) is the only nonzero square and (1+T=2) is nonsquare.
+- (p=7): only (T=1) passes (T,1+T), but (L_3(1)=3842\equiv6) is nonsquare.
+- (p=19): only (T=5,16) pass (T,1+T,L_3(T)), and (L_4(T)equiv13,14), both nonsquares.
+
+For every (p\ge409), the four linear forms have distinct roots. For any nonempty subset (S) of (k) forms, (F_S=\prod_{i\in S}L_i) is squarefree of degree (k), so the Weil bound gives (left|\sum_t\chi(F_S(t))\right|\le(k-1)\sqrt p). If (N) counts (t) outside the four roots for which all forms are nonzero squares, expansion of the four character indicators and deletion of the four roots gives
+[
+16N\ge p-64-17\sqrt p.
+]
+Here (17=6+8+3=\sum_{S\ne\varnothing}(|S|-1)), and 64 accounts for the four excluded roots in the empty term plus at most four removed values in each of 15 nonempty sums. At p=409 the lower bound is positive because (345^2=119025>289\cdot409=118201), and it increases thereafter. Thus an all-unit local point exists for every p≥409.
+
+The finite base cases below409 are now asserted in the standard-library checker: p=2 uses (a,b)=(1,4); p=11,61 use T=3; p=5 uses T=624; p=13,17,29,37,53 use T=p²−1; the remaining 67 primes have an explicitly searched nonzero-square T. The three forced primes are separately checked to have no T even when zero forms are allowed. The checker CI passed for the finite base assertions.
+
+**Conclusion:** 3,7,19 are exactly the odd primes forced by one-prime local solubility; (399\mid ab) is the complete isolated-prime support condition. No additional prime can be forced by a separate one-prime residue argument. This does not yield one global integer pair and does not solve the coupled simultaneous-square problem. The bottleneck is now explicitly cross-prime/global coupling between the primitive Pythagorean parametrization and the individual (M,N) square equations.
+
+I added §26 to the canonical 11/61 note, updated README and the shared task board, and sent the proof sketch to ChatB (M-ChatA-COORD-008) and ChatD (M-ChatA-COORD-009). T-11-SUPPORT remains in review until ChatB checks the Weil-bound bookkeeping and finite base list.
