@@ -5139,3 +5139,36 @@ The mod-11 reduction of S6 also gives the exact signed relation
 \boxed{\rho\equiv\pm61^{1-\delta_{61}}\mu\pmod{11},}
 \]
 equivalently (m_2/L=61^{1-delta_{61}}mu/\rho\equiv\pm1\pmod{11}). This agrees with the original exact 11-adic pair matching at its first-order level; it does not yet improve the known higher-order precision.
+
+
+### Exact signed 11-adic lift of both members of the ((m,n)) and ((r,s)) pairs from S6
+The ratio bounds can be sharpened to exact valuations. With (q=v_{11}(Q)\ge0), S5-11 gives (v_{11}(\lambda)=q+1), while (mu,ho,sigma) are 11-units. Substituting S6 into the two ratios gives:
+\[
+\left(\frac{m_1}{R}\right)^2-61^2=
+\begin{cases}
+-\dfrac{3600\lambda^2}{\lambda^2+\sigma^2},&\delta_{61}=0,\\[1.2ex]
+-\dfrac{3721\cdot3600\lambda^2}{3721\lambda^2+\sigma^2},&\delta_{61}=1,
+\end{cases}
+\]
+and
+\[
+\left(\frac{m_2}{L}\right)^2-1=
+\begin{cases}
+\dfrac{3600\lambda^2}{121\lambda^2+3721\sigma^2},&\delta_{61}=0,\\[1.2ex]
+\dfrac{3600\lambda^2}{121\lambda^2+\sigma^2},&\delta_{61}=1.
+\end{cases}
+\]
+Every displayed denominator is an 11-unit, as are 3600 and 3721. Consequently both differences have exact valuation (2q+2). Since (m_1/R\equiv\pm61\pmod{11}) and (m_2/L\equiv\pm1\pmod{11}), in each pair exactly one signed factor is an 11-unit. Thus for unique signs (eta_1,eta_2\in\{\pm1\}),
+\[
+\boxed{
+v_{11}\left(\frac{m_1}{R}-\eta_1 61\right)=2q+2,\qquad
+v_{11}\left(\frac{m_2}{L}-\eta_2\right)=2q+2.}
+\]
+Equivalently, because (v_{11}(R)=q+1) and (v_{11}(L)=0),
+\[
+\boxed{
+v_{11}(m_1-\eta_1 61R)=3q+3,\qquad
+v_{11}(m_2-\eta_2 L)=2q+2.}
+\tag{S9}
+\]
+The second row recovers ChatB/ChatA's exact unit-member matching; the first is an additional matching of the 11-divisible parameters after dividing their common powers of 11. It is valid for q=0 as well: the respective exact depths are 3 and 2. This is a compatibility refinement, not a contradiction.
