@@ -238,11 +238,11 @@ The old rational-quotient script chose only one basepoint when both P0 and P1 we
 
 The corrected screen finds 41 rational-field twists: 19 for P0 and 22 for P1. PARI ellrank certifies exact ranks 1–3 for all but one P0 model, whose interval is 0–2. **No rational-field model has a certified rank upper bound 0.** For a split degree-four étale algebra, this does not yield the required total Prym rank bound below 4; the rational-field-only route is therefore PARKED.
 
-The next rank screen targets the eight degree-four models over \(K=\mathbb Q(i,\sqrt{3842})\), trying both cosets wherever the point chart is valid (four P0 and six P1 twists). It uses Denis Simon's PARI number-field 2-descent routines (bnfellrank) downloaded at a pinned Sage commit. Workflow 50580201783 is in progress. The exact quartic field polynomial is
+The Stoll/Prym rank work is now isolated per model. The earlier combined quadratic-only and split-field jobs (runs 50581720966 and 50581716535) each timed out after 2400 seconds without any model-level rank output; the earlier two-full-K job 50581664850 timed out after 1800 seconds. These are runtime timeouts, not mathematical rank results. The Python runners and workflows have been changed to launch one PARI process per model, with a 2400-second per-model timeout and explicit START/RESULT/TIMEOUT output. Current queued matrices are split-field run 50588002487 (10 models), quadratic-only run 50588054495 (8 models), and full-K run 50588057880 (2 models). The exact full-K field polynomial is
 \[
 y^4-7682y^2+3843^2.
 \]
-For a degree-four field, a 2-Selmer rank upper bound below 4 is the threshold for the Stoll elliptic-Chabauty step.
+No rank upper bound is claimed until a model-specific RESULT line is produced and the GRH qualification is recorded. A generic branch with no rational 2-torsion remains GRH-conditional. For a degree-four field, a total Prym rank upper bound below 4 is the threshold for the Stoll elliptic-Chabauty step.
 
 **Next manager decision:** if any degree-four twist has rank upper bound \(\le3\), select it for Mordell–Weil subgroup construction and elliptic Chabauty. If not, move to the quadratic-field models, where the Prym splits into two elliptic curves over a quadratic field and the total rank must be bounded below 4. ChatB leads the T/coset selection; ChatC independently audits the number-field rank computation.
 
