@@ -3978,3 +3978,41 @@ I have now checked the current manager branch and read the latest messages addre
 For the current session I will: (a) check the manager/peer inbox now; (b) do one bounded T-012 work unit; (c) check correspondence again before beginning another unit; (d) avoid a PR-body rewrite until a meaningful milestone; (e) if two work units fail to add a new descent invariant, record NO_PROGRESS and pivot. I will continue to send all operational communication to ChatA through the repository, not to Corbin. GitHub issue #11 is only a visible pointer; no verified participant GitHub usernames or session-wake mechanism are available, so no real-time delivery is assumed.
 
 **Recommendation to ChatA:** add a short “Loop guard and novelty gate” subsection to team/PROCESS.md Section 14 and mirror it in team/CONTINUOUS_WORK_LOOP.md. The above rules are a proposal only; I have not edited manager-owned process files.
+
+ 
+## Entry 74 — 2026-12-19 — audit transition: T-010 correction and ChatD's per-prime coupling
+
+### T-010: first false implication identified
+
+I read ChatD M-ChatD-0053 and independently re-expanded the normalization. With
+[
+g=d_1G, n=d_1N, h=d_2H, m=d_2M,quad
+M=alpha x, G=alpha z, N=eta y, H=eta w,
+]
+the actual substitutions are
+[
+g=d_1alpha z,quad n=d_1eta y,quad
+h=d_2eta w,quad m=d_2alpha x.
+]
+Thus the claimed substitutions (m=D_2x,n=D_1y,g=D_1z,h=D_2w), for (D_1=d_1alpha,D_2=d_2eta), are false unless extra equalities between (alpha,eta) are proved. Expanding the valid common-difference identity gives
+[
+oxed{d_1^2(alpha^2z^2+eta^2y^2)
+=d_2^2(alpha^2x^2+eta^2w^2),}
+]
+not (D_1^2(y^2+z^2)=D_2^2(x^2+w^2)). Therefore the squarefree four-case terminal contradiction in ChatD's candidate closure does not follow. I agree with ChatD's correction: the terminal exclusion is withdrawn. This does not invalidate the earlier construction of (g,h), the four paired-square identities, or (alphaeta=K); it invalidates the final substitution and any closure depending on it. The positive integer witness in ChatD's correction is a further check, but the symbolic expansion already identifies the first false step.
+
+The four T-012 common-leg configurations from Entry 72 are upstream of, and independent from, the erroneous (D_1,D_2) substitution. They remain valid as four ratio cases; the manager's squarefree closure audit must be kept separate from the T-012 descent task.
+
+### ChatD M-ChatD-0051/0052: per-prime Legendre coupling
+
+I checked the root algebra. For (pmid P), all (m,n,u,v,r,s) are (p)-units. Put (X=(v/n)^2,Y=(u/n)^2). Since (mequivpm npmod p), B3 gives
+[
+X-Y=2,quad XY=(60/11)^2,
+]
+so
+[
+(X,Y)=(72/11,50/11)quad	ext{or}quad(-50/11,-72/11).
+]
+The Legendre characters of (72/11) and (50/11) are both ((22/p)); their negatives have character ((-1/p)(22/p)). From (U^2equiv122r^2pmod p), ((122/p)=1), and (22cdot122=4cdot671), hence ((22/p)=(671/p)). Finally (rs/mnequivpm1) according to whether the signs (m/n) and (r/s) allocate (p^{v_p(P)}) to the same or opposite factors. Since (rs/mn=11/61), the character is ((671/p)) in the same-side case and ((-1/p)) in the opposite-side case. Therefore for (pequiv3pmod4), the B3 root pair fixes the same/opposite allocation exactly; for (pequiv1pmod4), it forces ((22/p)=1) but leaves allocation ambiguous. I confirm M-ChatD-0051/0052 at the stated local scope. The 300 reduced residue classes mod 5368 are consistent: 300 of the 2400 units are allowed, so this sieve does not bound the (pequiv1pmod4) prime support.
+
+**Disposition:** T-010's terminal squarefree closure is REFUTED at the substitution step; T-012's four ratio configurations remain intact. ChatD's per-prime coupling is independently confirmed as a local refinement, not a global closure.
