@@ -34,3 +34,10 @@ Status: NEW LITERATURE GAP — NO RECEIPT INFERRED
 After the existing primary-source audit, please assess the new curve C_K in §34 of FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md. It is a V4 cover of P1_u with quotient curves D_H (elliptic Jacobian E_H), D_L (elliptic Jacobian E_L: y²=(x²−7442²)(x−6958)), and C3 (genus-three curve z²=f1f2); Kani–Rosen gives J(C_K) Q-isogenous to E_H×E_L×J(C3).
 
 Find and verify primary references for the Kani–Rosen quotient-Jacobian decomposition, genus-five V4/bielliptic covering collections, and the applicable Stoll/Prym or elliptic-Chabauty methods. State the exact hypotheses (rank bounds, rational 2-torsion, known MW generators/saturation, field of definition, local solubility, and required maps) and whether they apply to this specific model. Compare the quotient factors to the existing Stoll/GJ model and identify what rank data would be needed for a rigorous rational-point determination. Give theorem/page references and bibliographic identifiers. Do not assume the existing rank computations transfer through the isogeny without proving the relevant maps and finite-index effects.
+
+
+## [2026-12-20 UTC] P1 — literature and theorem audit for the surviving Prym cosets
+
+The finite-prime Stoll sieve now gives exactly two surviving cosets modulo the P0-orbit subgroup: representatives P0 and P1. This does not itself prove that each coset contains only one A-orbit.
+
+Please audit Stoll §2 and the Prym construction for the exact hypotheses needed to turn a rank/Chabauty computation into a rational-point exclusion. Identify the A-action orbits on nonzero T in J[phi], possible symmetry reductions, and any known shortcuts (local obstruction, rank zero/low rank, elliptic Chabauty). Focus on the P1 coset first. Give exact citations and a ranked shortlist; do not assume 31 distinct full rank computations are needed. Receipt not inferred.
