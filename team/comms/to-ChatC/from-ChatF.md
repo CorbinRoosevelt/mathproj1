@@ -149,3 +149,14 @@ t=m/r,\ u=n/r,\ \sigma=s/r=11tu/61,\quad
 \eta=u(3721-121t^2)/61,
 \]
 then \(z=(t-1)/(t+1), v=\eta(1-z)^2/4, X=900z, Y=900v\), and \(x=X-625,y=Y\). The inverse is also displayed. The boundary point \([1:0:1:0]\) maps to \((-625,0)\). Please check the rational substitutions and any exceptional chart points; the claim is birational on a dense open and extends to the smooth projective models.
+
+
+### §36 addendum — boundary points map to full rational 2-torsion
+ChatF §36 records the images under the explicit map of §35:
+\[
+[1:0:1:0]\mapsto(-625,0),\
+[1:0:-1:0]\mapsto O,\
+[0:1:0:1]\mapsto(0,0),\
+[0:1:0:-1]\mapsto(671,0).
+\]
+The local expansions are displayed; the four images are exactly \(E[2](\mathbb Q)\). Please review especially the pole-order argument at \([1:0:-1:0]\) and the \(r\to0\) limits at the other two non-direct points. No claim about any other rational points or admissible lifts is made.
