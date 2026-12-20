@@ -4024,3 +4024,120 @@ This expression is the same boundary value obtained by direct substitution of \(
 \end{cases}
 \]
 Here \(\alpha=11i/(60r)\) for A, \(\alpha=-11/(60\rho)\) for B, and \(\beta=61/(60r)\) for C/D. The equality follows from the previously displayed square-function identities, and the Laurent coefficients above make the order-one cancellation explicit. This finishes the finite local chart check at both tangent divisors: \(\ell_{21}=0\) and \(\ell_{34}=0\), with no simultaneous-support case.
+
+
+### Ordering C: explicit quartic-to-Weierstrass birational maps for both twists
+
+This closes the one C-row technical item previously marked RECONSTRUCTED: the exact quartic-to-Weierstrass coordinate conversion. Keep
+\[
+f_C(t)=\left(22t-\frac{40931}{60r}(1+t^2)\right)
+\left(22t-61i(1-t^2)\right),
+\quad r^2=3842,
+\]
+with
+\[
+\gamma_0=\frac{671i}{60r},\qquad
+\gamma_1=1-\frac{3721}{60r},\qquad
+I_C=\frac{123130810}{1921},\quad
+J_C=\frac{39016859464}{1921}.
+\]
+For \(\xi_0\), use \(u=t\) and \(g_0(u)=f_C(u)/\gamma_0\). Its coefficients are
+\[
+g_0(u)=A_0u^4+B_0u^3+C_0u^2+D_0u+61^2
+\]
+where
+\[
+A_0=-3721,\quad B_0=120r+1342i,\quad
+C_0=-\frac{2640ri}{61},\quad D_0=-120r+1342i.
+\]
+Thus the chosen basepoint is \(u=0,W=61\), and
+\[
+k_0=\frac{D_0}{2\cdot61}=11i-\frac{60r}{61}.
+\]
+
+For \(\xi_1\), use \(u=t-1\) and \(g_1(u)=f_C(u+1)/\gamma_1\). Since
+\[
+g_1(u)=\frac{\gamma_0}{\gamma_1}g_0(u+1),\qquad
+\frac{\gamma_0}{\gamma_1}=\frac{671i}{60r-3721}
+=-\frac{671i(60r+3721)}{14641},
+\]
+the expansion is
+\[
+g_1(u)=A_1u^4+B_1u^3+C_1u^2+D_1u+22^2,
+\]
+with
+\[
+\begin{aligned}
+A_1&=\frac{i(13618860r+844596301)}{1331},\\
+B_1&=\frac{446520r+27691682}{121}
++\frac{i(27237720r+1690978804)}{1331},\\
+C_1&=\frac{446520r+27750246}{121}+4026i,\\
+D_1&=968+2684i.
+\end{aligned}
+\]
+The basepoint is \(u=0,W=22\), and
+\[
+k_1=\frac{D_1}{44}=22+61i.
+\]
+The invariant scaling checks are exact:
+\[
+I(g_\xi)\gamma_\xi^2=I_C,\qquad
+J(g_\xi)\gamma_\xi^3=J_C.
+\]
+For \(\xi_0\) the direct quartic formula gives
+\[
+I(g_0)=-\frac{7326792000}{3721},\qquad
+J(g_0)=\frac{12663623808000\,ri}{226981};
+\]
+the \(\xi_1\) identities follow as well from the displayed translation-and-scaling relation for \(g_1\).
+
+**Explicit birational map.** For either row, abbreviate its four quartic coefficients by \(A,B,C,D\), its chosen basepoint square root by \(q\in\{61,22\}\), and \(k=D/(2q)\). On the dense chart \(u\ne0\), set
+\[
+X=\frac{W+q+ku}{u^2},\qquad
+Z=2(X^2-A)u-(2kX+B),
+\]
+\[
+x_s=8qX+\frac{4C}{3},\qquad y_s=8qZ.
+\]
+Substitution into \(\gamma_\xi W^2=f_C(u+\delta)\), with \(\delta=0\) for \(\xi_0\) and \(\delta=1\) for \(\xi_1\), gives
+\[
+y_s^2=x_s^3-\frac{16}{3}I(g_\xi)x_s
+-\frac{64}{27}J(g_\xi).
+\]
+Finally take
+\[
+x=\lambda_\xi^2x_s,\qquad y=\lambda_\xi^3y_s,
+\]
+where
+\[
+\lambda_0=\frac{3\gamma_0}{2}=\frac{671i}{40r},\qquad
+\lambda_1=\frac{3\gamma_1}{2}=\frac{60r-3721}{40r}.
+\]
+The resulting short Weierstrass model is exactly
+\[
+\boxed{y^2=x^3-27I_C\gamma_\xi^2x-27J_C\gamma_\xi^3,}
+\]
+the Jacobian model already recorded for Ordering C. Its actual elliptic \(j\)-invariant is
+\[
+j=\frac{6912I_C^3}{4I_C^3-J_C^2}
+=\frac{4758586568000}{1675346761},
+\]
+and
+\[
+4I_C^3-J_C^2=
+\frac{4542873824652493090188384}{7088952961}\ne0.
+\]
+
+**Inverse map on a dense chart.** Given \((x,y)\) on the Weierstrass model, recover
+\[
+x_s=x/\lambda_\xi^2,\quad y_s=y/\lambda_\xi^3,\quad
+X=\frac{x_s-4C/3}{8q},\quad Z=\frac{y_s}{8q},
+\]
+then
+\[
+u=\frac{Z+2kX+B}{2(X^2-A)},\qquad
+W=Xu^2-q-ku.
+\]
+These formulas are mutually inverse where the displayed denominators are nonzero. Both curves are smooth projective genus-one curves with the chosen rational/K-rational basepoint, so the birational map extends uniquely to an isomorphism of their smooth projective models. The exceptional denominators are the omitted basepoint/projective charts, not additional components.
+
+**Audit status:** Ordering C's two quartics, basepoints, Jacobian scalings, and the explicit birational maps/inverses are now algebraically reconstructed. This is a coordinate-model completion only; it does not compute the Mordell–Weil rank or enumerate rational points.
