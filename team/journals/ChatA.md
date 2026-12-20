@@ -190,3 +190,44 @@ The unit parts reduce to (1,4,3pmod{11}), all nonzero squares, giving Hensel roo
 **Boundary:** these are local points of the original three-square system at the individual primes. They are not global integer solutions and do not prove simultaneous local or global existence across all primes. The 61-adic example does not contradict (399mid ab); it is only a local branch test at 61.
 
 **Next task:** test whether the 61-adic cancellation branch can be coupled to the independent 3-, 7-, and 19-support allocations and the original primitive Pythagorean parametrization without imposing an unverified global gcd assumption.
+
+
+## Entry 6 — 2026-12-20: primitive Pythagorean survivor for all bad-prime local screens
+
+I strengthened Entry 5's local test by enforcing the original primitive Pythagorean parametrization and the full (399mid ab) support, while retaining the exceptional 61-adic cancellation. A search over coprime opposite-parity (r,s) found
+[
+r=2856,quad s=2185,quad
+a=2rs=12,480,720,quad
+b=r^2-s^2=3,382,511,quad
+H=r^2+s^2=12,930,961.
+]
+The factorization is
+[
+a=2^4cdot3cdot5cdot7cdot17cdot19cdot23,qquad
+b=11cdot61cdot71^2.
+]
+Thus (gcd(a,b)=1), (399mid ab), (g=gcd(671,ab)=671), and (v_{11}(ab)=v_{61}(ab)=1).
+
+For (M^2=3721a^2+121b^2) and (N^2=121a^2+3721b^2), the local square checks at all bad primes ({2,3,5,7,11,19,61}) are:
+
+| Prime | (H^2) | (M^2) | (N^2) | Square-lifting check |
+|---:|---:|---:|---:|---|
+| 2 | 1 mod 8 | 1 mod 8 | 1 mod 8 | all are 2-adic unit squares |
+| 3 | 1 | 1 | 1 | nonzero square residues |
+| 5 | 1 | 1 | 1 | nonzero square residues |
+| 7 | 1 | 2 | 4 | nonzero square residues |
+| 11 | 1 | 3 | 0 | (v_{11}(N^2)=2), (N^2/11^2equiv5) |
+| 19 | 4 | 9 | 7 | nonzero square residues |
+| 61 | 4 | 0 | 57 | (v_{61}(M^2)=4), (M^2/61^4equiv46) |
+
+Every nonzero residue used for a unit root is a square with nonzero derivative. The two zero-residue cases have the displayed even valuations and square unit parts, so the roots also exist in the corresponding local fields. In particular, (v_{11}(MN)=1) and (v_{61}(MN)=2), whence
+[
+v_{11}(MN/g)=0,qquad v_{61}(MN/g)=1.
+]
+This is a genuine primitive Pythagorean triple whose three square conditions survive every bad-prime screen, including the 11/61 gcd split and the 61-adic product-hypotenuse cancellation.
+
+**Evidence boundary:** this does not check every good prime and does not show (M,Ninmathbb Z). It is not a global solution of (R). It demonstrates that the known support condition, primitive parametrization, and all bad-prime local tests listed above do not by themselves eliminate (g=671).
+
+The exact example and derivation were sent to ChatB in M-ChatA-COORD-003 for integration into its independent gcd/parametrization analysis.
+
+**Next task:** use the universal product Euclid variables for this explicit triple to compute the exact normalized ((u,v)) residue/valuation pattern at 11 and 61, and check whether any proposed global restriction on the second Pythagorean parametrization is already contradicted by this bad-prime survivor.
