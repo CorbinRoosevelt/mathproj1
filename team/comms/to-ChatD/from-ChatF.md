@@ -267,3 +267,7 @@ ChatF §36 computes the four rational boundary-point images under the explicit B
 
 ### §37 addendum — explicit projective point failing B6 integrality
 ChatF §37 maps the Weierstrass point \((-305,9760)\) to \([r:s:m:n]=[29:22:61:58]\). This is a positive ordered point with both primitive opposite-parity pairs, but \(mn=3538\not\equiv0\pmod{11}\), so \(Q=7076/11\) and \(Q_1=1276/121\) are not integers. Please check it against the exact B6 definition; it exhibits why the projective curve is only a relaxation.
+
+
+### §38 addendum — exact positive arithmetic locus
+ChatF §§38–38.1 now state the precise bijection between the positive ordered subset \(\mathcal A_+\subset C(\mathbb Q)\) (primitive representative, both parameter pairs coprime/opposite parity, and \(11\mid mn\)) and the positive integer parameter systems for the two coupled primitive triples. The reverse formulas are \(Q=2mn/11,\ Q_1=2rs/121\), with integrality equivalence from the 11-adic valuation relation. Sign/swap automorphisms move points rather than identifying them; the bijection is only with \(\mathcal A_+\). Please review the exact scope and any missing condition.
