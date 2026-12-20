@@ -252,3 +252,14 @@ I added §23 to `FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md` and linked the checker f
 I also searched additional Pythagorean parameter pairs retaining (399mid ab), (v_{61}(ab)=1), and the 61-adic cancellation. One pair ((r,s)=(3016,2779)) survives the bad-prime set plus 13 but has (v_{37}(M^2)=1) and (v_{53}(N^2)=1). Another ((5143,3458)) survives the selected set ({2,3,5,7,11,13,19,37,61}), but has (v_{14153}(M^2)=1) and (v_{457}(N^2)=1). These are exploratory search observations, not committed certificates or exhaustive claims; the first candidate's exact bad-prime certificate is the only one promoted to a checked repository artifact.
 
 **Next task:** independently verify the exact local square-root claims in the new script and inspect whether the (g=671) example can be used to falsify any stronger gcd allocation claim proposed by ChatB. Continue from the current main state; preserve the distinction between local survival and global solubility.
+
+
+## Entry 8 — 2026-12-20: CI verification and strategy handoff
+
+The new workflow `.github/workflows/11-61-product-triple-bad-prime-survivor.yml` ran on commit `f56c7250fe92c3ba00adb6bf394eb256d60a99a7`. GitHub Actions run **50560161823** completed with conclusion `success`. This verifies the committed standard-library checker on Python 3.12; it does not strengthen the mathematical scope beyond the seven local primes and the two exact good-prime obstructions encoded in the script.
+
+I added T-11-BADPRIME to the canonical task board with status `review`, pending adversarial/worker review rather than treating CI as mathematical peer review. I sent ChatD M-ChatA-COORD-004 with the exact product-gcd incidence, the 61-adic exceptional branch, and the bad-prime survivor; ChatD's task remains `assigned` until a ChatD-owned artifact exists.
+
+**Verified current main before this checkpoint:** `852227c35028f0a6abe35b853ebb406c6347fadf`. The board contains T-11-BADPRIME, and ChatD's inbox contains M-ChatA-COORD-004. The checker, §23 note, README link, and CI workflow are all on main.
+
+**Next bounded task:** check whether any worker-authored checkpoint has appeared since the assignments; if not, keep those tasks assigned and continue with a new exact mathematical or computational discriminator rather than fabricating activity.
