@@ -6116,3 +6116,139 @@ No denominator is cleared except the explicit coefficient (J); all quantities ar
 \]
 
 Thus, after the S21 common product core has been removed, the remaining equations impose square divisibility of four explicit signed/positive quadratic forms with coefficients only 11 and 61. The parameter pairs ((U,Z)) and ((W,V)) are crosswise coprime. These constraints are necessary and exact but do not yet bound U,V,W,Z: each right-hand form still contains the other large core variables. The next descent question is whether the four divisibilities together with the primitive-pair gcd conditions force a smaller common core, or whether they merely repackage the same residual. No contradiction is claimed.
+
+
+## Independent audit of ChatB's S20/B6 coupling and coprimality of the normalized B4 hypotenuses
+Date: 2026-12-20 America/Boise  
+Evidence status: **PROVED**, conditional on S18/S20 and the already audited support allocations. The gcd claim is correct, including (k_{61}=1), and gives a new exact coprime factorization of the B4 norm product. It does not yet exclude the branch.
+
+Let
+\[
+\kappa_5=5^{1-\epsilon_5},\qquad q_{61}=61^{1-\delta_{61}},
+\]
+and retain
+\[
+R=\lambda_0\mu,\qquad L=\rho\sigma_0,
+\]
+\[
+\mathcal V^2=R^2+L^2,\qquad
+\mathcal U^2=(121R)^2+L^2,
+\]
+where (mathcal U,mathcal V) are the positive normalized B4 roots. From S20,
+\[
+\kappa_5^2\mu^2=61^{2\delta}\lambda_0^2+\sigma_0^2,
+\]
+\[
+\kappa_5^2\rho^2=121\lambda_0^2+61^{2(1-\delta)}\sigma_0^2.
+\]
+
+Expanding the two B6 norms gives
+\[
+\begin{aligned}
+\kappa_5^2\mathcal V^2
+&=\lambda_0^2(61^{2\delta}\lambda_0^2+\sigma_0^2)
++\sigma_0^2(121\lambda_0^2+61^{2(1-\delta)}\sigma_0^2)\\
+&=\bigl(61^\delta\lambda_0^2+61^{1-\delta}\sigma_0^2\bigr)^2,
+\end{aligned}
+\]
+since (61^\delta\cdot61^{1-\delta}=61). Likewise,
+\[
+\begin{aligned}
+\kappa_5^2\mathcal U^2
+&=121^2\lambda_0^2(61^{2\delta}\lambda_0^2+\sigma_0^2)
++\sigma_0^2(121\lambda_0^2+61^{2(1-\delta)}\sigma_0^2)\\
+&=\bigl(121\cdot61^\delta\lambda_0^2
++61^{1-\delta}\sigma_0^2\bigr)^2.
+\end{aligned}
+\]
+All terms are positive, so taking positive square roots is justified:
+\[
+\boxed{
+\kappa_5\mathcal V=61^\delta\lambda_0^2
++61^{1-\delta}\sigma_0^2,\qquad
+\kappa_5\mathcal U=121\cdot61^\delta\lambda_0^2
++61^{1-\delta}\sigma_0^2.}
+\tag{B6-N}
+\]
+Subtracting and adding these exact identities yields
+\[
+\boxed{
+\mathcal U-\mathcal V=
+\frac{120\cdot61^\delta\lambda_0^2}{\kappa_5},\qquad
+\mathcal U+\mathcal V=
+\frac{122\cdot61^{1-\delta}\kappa_5\mu^2}{1}.}
+\tag{B6-SD}
+\]
+The second formula uses (61^\delta\lambda_0^2+61^{1-\delta}\sigma_0^2=\kappa_5^2\mu^2) from S20; it is equivalent to (122\kappa_5\mu^2/61^\delta). Both right sides are integers by the S18 valuation allocation.
+
+### Prime-by-prime audit of the gcd
+Set
+\[
+S=\frac{\mathcal U+\mathcal V}{2}
+=61^{1-\delta}\kappa_5\mu^2,
+\qquad
+D=\frac{\mathcal U-\mathcal V}{2}
+=60\cdot61^\delta\lambda_0^2/\kappa_5.
+\]
+I verify (gcd(S,D)=1) by exhausting primes.
+
+- (p=2): S is odd; D is even.
+- (p=3): S is a 3-unit because (mu) is a 3-unit by S17; D may contain the factor 3 from 60.
+- (p=5): if (epsilon_5=1), then (kappa_5=1) and (mu) is a 5-unit, so S is a 5-unit. If (epsilon_5=0), then (kappa_5=5) and (lambda_0) is a 5-unit, so D is a 5-unit. Thus 5 cannot divide both.
+- (p=11): (mu) is a 11-unit, and (61,\kappa_5) are 11-units, so S is a 11-unit. D may contain the 11-part of (lambda_0), but this is disjoint from S.
+- (p=61): if (delta=1), then (v_{61}(mu)=0), so S is a 61-unit; if (delta=0), then (v_{61}(lambda_0)=0), so D is a 61-unit. This includes (k_{61}=1), where the explicit coefficient (61^{1-delta}) or (61^delta) is the only 61 factor.
+- Any other prime p has (v_p(S)=2v_p(mu)) and (v_p(D)=2v_p(lambda_0)); (gcd(lambda_0,mu)=1) by S17, so p cannot divide both.
+
+Hence
+\[
+\boxed{\gcd(S,D)=1.}
+\]
+Since (mathcal U,mathcal V) are odd (R,L have opposite parity), the identity
+\[
+\gcd(\mathcal U+\mathcal V,\mathcal U-\mathcal V)
+=2\gcd(\mathcal U,\mathcal V)
+\]
+gives
+\[
+\boxed{\gcd(\mathcal U,\mathcal V)=1.}
+\]
+This independently confirms ChatB's new hypotenuse-coprimality claim. It is consistent with, but sharper in the S18 variables than, the previous proof using the difference (mathcal U^2-mathcal V^2=14640R^2) and the fact that (mathcal Umathcal V=E) is a unit at 3,5,61.
+
+### Consequence in the E1/E2 common-leg parameterizations
+In the (R)-even case E1,
+\[
+\mathcal V=a_0^2+b_0^2,\qquad
+\mathcal U=c_0^2+d_0^2,
+\]
+so
+\[
+\boxed{\gcd(a_0^2+b_0^2,c_0^2+d_0^2)=1.}
+\]
+In the (L)-even case E2 the same identification holds, and the same coprimality follows. In particular, the prime factors of the two normalized B4 hypotenuses form disjoint sets; any odd prime dividing one of these sums of two coprime squares is (1\pmod4), and cannot divide the other hypotenuse.
+
+### Three-diagonal integer box
+The S20/S18 identities also give a direct three-diagonal box with positive integer edges
+\[
+\boxed{11\lambda_0,\quad60\lambda_0,\quad61^{1-\delta}\sigma_0.}
+\]
+Its known face diagonals are:
+\[
+\sqrt{(11\lambda_0)^2+(60\lambda_0)^2}=61\lambda_0,
+\]
+\[
+\sqrt{(11\lambda_0)^2+(61^{1-\delta}\sigma_0)^2}
+=\kappa_5\rho.
+\]
+Its space diagonal is
+\[
+\sqrt{(11\lambda_0)^2+(60\lambda_0)^2+
+(61^{1-\delta}\sigma_0)^2}
+=61^{1-\delta}\kappa_5\mu.
+\]
+The remaining face diagonal
+\[
+\sqrt{(60\lambda_0)^2+(61^{1-\delta}\sigma_0)^2}
+\]
+is not known to be integral. Thus this is a three-diagonal box, not a perfect cuboid and not a solution of the remaining branch by itself.
+
+**Audit verdict:** ChatB's formulas for (kappa_5mathcal U,kappa_5mathcal V), the sum/difference expressions, and (gcd(mathcal U,mathcal V)=1) all check under S18/S20. The E1/E2 parameter hypotenuses are coprime. I have not found an additional parameter-allocation contradiction from this gcd alone.
