@@ -6,42 +6,42 @@
 ## 1. Fixed universal program language
 
 Fix, before observing evaluation tasks:
-- a prefix-free universal programming language/interpreter (U);
+- a prefix-free universal programming language/interpreter \(U\);
 - a task protocol and loss evaluator;
 - a resource cap, with timeout/failure assigned a bounded loss;
-- an iid task distribution (mu).
+- an iid task distribution \(\mu\).
 
-Let (mathcal P) be the countable set of valid programs. Each program p denotes a complete meta-policy (phi_p), including its object learner, information-acquisition rule, update mechanism, and stopping/resource policy. Programs that fail to produce a valid policy within the cap can be mapped to a fixed fallback policy with loss 1.
+Let \(\mathcal P\) be the countable set of valid programs. Each program p denotes a complete meta-policy \(\phi_p\), including its object learner, information-acquisition rule, update mechanism, and stopping/resource policy. Programs that fail to produce a valid policy within the cap can be mapped to a fixed fallback policy with loss 1.
 
 Because the valid program set is prefix-free, Kraft's inequality gives
-[
-sum_{p\in\mathcal P}2^{-|p|}\le1.
-]
-Assign prior mass (P(p)=2^{-|p|}) to each valid program and place any remaining mass on a fixed dummy policy. This is a normalized prior fixed before the sample.
+\[
+\sum_{p\in\mathcal P}2^{-|p|}\le1.
+\]
+Assign prior mass \(P(p)=2^{-|p|}\) to each valid program and place any remaining mass on a fixed dummy policy. This is a normalized prior fixed before the sample.
 
-For task (	au), let (Z(p,	au)=Z(phi_p,	au)\in[0,1]). Define
-[
+For task \(\tau\), let \(Z(p,\tau)=Z(\phi_p,\tau)\in[0,1]\). Define
+\[
 R(p)=\mathbb E_{\tau\sim\mu}Z(p,\tau),\qquad
 \widehat R_S(p)=\frac1m\sum_{j=1}^m Z(p,\tau_j).
-]
+\]
 
 ## 2. Data-dependent program synthesis is covered
 
-Let a synthesis algorithm inspect the sample S and output any valid program (p_S). This output may be entirely new relative to the finite list of candidates the researcher had explicitly written down before seeing S. Nevertheless, it is still an element of the fixed countable universal language.
+Let a synthesis algorithm inspect the sample S and output any valid program \(p_S\). This output may be entirely new relative to the finite list of candidates the researcher had explicitly written down before seeing S. Nevertheless, it is still an element of the fixed countable universal language.
 
-Apply the PAC-Bayes-Hoeffding theorem to the data-dependent point posterior (Q_S=\delta_{p_S}). Since
-[
+Apply the PAC-Bayes-Hoeffding theorem to the data-dependent point posterior \(Q_S=\delta_{p_S}\). Since
+\[
 \mathrm{KL}(\delta_{p_S}\Vert P)
 =\log\frac1{P(p_S)}
 =|p_S|\log2,
-]
-with probability at least (1-\delta), simultaneously for all sample-dependent program choices,
-[
-oxed{
+\]
+with probability at least \(1-\delta\), simultaneously for all sample-dependent program choices,
+\[
+\boxed{
 R(p_S)\le\widehat R_S(p_S)
 +\sqrt{\frac{|p_S|\log2+\log(1/\delta)}{2m}}.
 }
-]
+\]
 The simultaneous event is crucial: the program can be synthesized after inspecting the same sample used to compute its empirical risk. The price is its description length under the precommitted code.
 
 This is not a new PAC-Bayes theorem. It is the direct program-code specialization of the standard bound.
