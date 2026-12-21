@@ -1891,3 +1891,16 @@ The exact-rational script `research/scripts/epistemic_inquiry_noisy_feedback.py`
 Commits: script `298bb55c451476695ab14722932289fecdea587a`; note `b9165644f5e92c181ac6f53da3b1204896400f8a`; README `3ac7bd60fa7c47d9a55a7d3633a772e14fe5c1a1`; task board `8c8ccf4d5f6906c3b52056e3ad4389771dc9f6bf`.
 
 **Next task:** model policy-dependent sampling. A learner that probes only when its current model predicts high yield changes which route types it observes. The next analysis must distinguish the population prevalence (p), the prevalence among selected observations, and the counterfactual outcome distribution under an alternative search policy.
+
+
+## Entry 74 — 2026-12-21: policy-dependent inquiry creates selection bias
+
+Built an exact two-stratum counterexample to the assumption that the learner's observed route prevalence estimates the task-population prevalence. Two observable strata are equally common, with temporary-route rates (9/10) and (1/10). A policy probes the first stratum with probability (9/10) and the second with probability (1/10). The population temporary-route prevalence is (1/2), but among selected observations it is (41/50).
+
+The selected estimate crosses the noiseless inquiry model's (4/7) probe threshold and therefore recommends global probing. Under the actual population, that policy costs (49/20), worse than direct search at (12/5). If the observed stratum is retained and the method is conditional, probing A and directly querying B costs (457/200). If a stratum has zero selection probability, its route prevalence is unidentifiable from the selected data; this is the positivity failure.
+
+The exact rational script `research/scripts/epistemic_inquiry_selection_bias.py` was executed successfully. Full derivation: `research/POLICY_DEPENDENT_INQUIRY_SELECTION_BIAS.md`.
+
+Commits: script `f7a5675150669ec63e2bfe13e12e60562784f116`; note `a828cc42bd5100e0ceece8d42e34fcf2883eaa0a`; README `36807295d4059ef25645144db5e387e342f3e3cb`; task board `ccc39371f8ff4f05477d60755abc598453e38994`.
+
+**Next task:** build a sequential model where the learner's own query policy affects the observation law. Keep distinct the population task distribution, the policy-selected observation distribution, and the counterfactual outcome law under alternative acquisition policies. Establish what conditional models or randomized exploration are sufficient for identifying policy value.
