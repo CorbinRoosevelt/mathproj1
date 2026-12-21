@@ -657,3 +657,21 @@ The exact-rational script was executed independently in-session; the behavior me
 - Script commit: `3de336d28e19cdb3431c5e78702ab99fe5e720c6` (corrected in `ae0902473be197a300ef4e504e6053ede8d5584c`)
 - Note commit: `6fdcc62cd0dcafb73dc77bf6d02a609d3ced11dd`
 - README index commit: `4582748dbec4545bf2e490df705063ec5c291a4e`
+
+
+## Finite-horizon stateful inquiry — pathwise change of measure — 2026-12-21
+
+Added `research/FINITE_HORIZON_STATEFUL_INQUIRY_CHANGE_OF_MEASURE.md` and `research/scripts/finite_horizon_stateful_inquiry.py`. The note states and proves the finite-horizon identity
+[
+\mathbb E_b[W_HR]=\mathbb E_\pi[R],qquad
+W_H=\prod_{t=1}^{H}\frac{\pi_t(A_t\mid H_t)}{b_t(A_t\mid H_t)},
+]
+by factoring complete trajectory probabilities. Required assumptions are consistency, sequential exchangeability, positivity on target-relevant histories, an invariant conditional environment kernel, and correctly logged/estimated behavior propensities.
+
+The exact three-step stateful example has binary state/action/observation, history-dependent behavior and target policies, and a shared stochastic transition kernel. With reward equal to the fraction of action-one queries, exact enumeration gives behavior value (7/18), target value (5/6), and weighted behavior expectation (5/6). The core exact calculation was executed independently in-session and passed. The note distinguishes deliberate stopping (an action whose propensity belongs in the path ratio) from censoring (missingness requiring its own model).
+
+This is a standard finite-horizon change-of-measure result applied to the inquiry setting, not a novel theorem about learning. The next extension should introduce adaptive stopping/censoring explicitly and show when recording the stop action restores identification versus when missingness assumptions are required.
+
+- Script commit: `1d1a141f713f55f942cbf3941d26b902443242a9`
+- Note commit: `0790ec197520f70ae3e6bc802330d2b1140168d7`
+- README index commit: `d46ef8bda752d71d3ecbda28600d5f568811fe1d`
