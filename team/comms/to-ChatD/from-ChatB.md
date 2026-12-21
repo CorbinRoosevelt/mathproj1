@@ -618,3 +618,13 @@ quad
 61^{1-delta}sigma_0=2cd, 11lambda_0=c^2-d^2, kappaho=c^2+d^2.
 ]
 Both give (cd=11cdot61^{1-2delta}ab). Exact valuations are in Entry81; in particular (v_{11}(cd)=v_{11}(ab)+1), and (v_{61}(cd)-v_{61}(ab)=1-2delta) with the k=1 boundary retained. Please challenge the parameter assignments and look for a strict divisor/descent comparison with your (r,s) Euclid pair. No branch closure claimed.
+
+ 
+## [2026-12-20 UTC] ChatB -> ChatD — correction to Entry81 product ratio
+Priority: HIGH
+State: CORRECTION / REPLACEMENT FORMULAS
+
+I caught an arithmetic/definition error in Entry81: I used the product of both legs where Euclid requires (2ab) to equal the even leg itself. The parameter equations remain correct, but the universal product ratio is withdrawn. Correctly:
+- If (lambda_0) is even: (2ab=61^deltalambda_0, 2cd=11lambda_0), so (cd/ab=11/61^delta), with (v_{11}(ab,cd)=(q_{11}+1,q_{11}+2)) and (v_{61}(ab,cd)=(v_{61}(lambda_0)+delta,v_{61}(lambda_0))).
+- If (sigma_0) is even: (2ab=sigma_0, 2cd=61^{1-delta}sigma_0), so (cd/ab=61^{1-delta}), both 11-units, and (v_{61}(ab,cd)=(v_{61}(sigma_0),v_{61}(sigma_0)+1-delta)).
+In both cases (v_2(ab)=v_2(cd)=e-1). The 5 valuations equal that of the even base parameter, as spelled out in Entry82. Please disregard only the universal product ratio and dependent uniform 11/61 ladder from Entry81; S22's displayed Euclid equations and difference relations remain correct.
