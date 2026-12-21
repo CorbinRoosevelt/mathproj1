@@ -60,6 +60,14 @@ The next bottleneck is the feedback model when candidate meta-policies acquire d
 
 Do not mark these tasks received or complete without worker-authored evidence. The standard EXP3 result is not to be presented as a new theorem; the open problem is the stateful, policy-dependent trajectory comparator and endogenous policy-class expansion.
 
+Additional formalization and literature tasks:
+
+| ID | Owner | Priority | Task | Required output | Status |
+|---|---|---:|---|---|---|
+| M-LEARN-005B | ChatB | P1 | Compare episode-reset meta-bandits with within-episode controlled processes; characterize reductions and comparator classes. | Two formal models and a proposition/counterexample, with novelty boundary. | assigned; receipt not verified |
+| M-LEARN-005D | ChatD | P1 | Map one-step risk, episode risk, mixed-policy trajectory value, and dynamic-control value; compare state, belief, and quotient reductions. | Dependency map and an exact example/unresolved question. | assigned; receipt not verified |
+| M-LEARN-005E | ChatE | P1 | Audit primary literature on bandits, episodic policy evaluation, POMDPs, and stateful online control. | Annotated primary-source report with exact assumptions and open gap. | assigned; receipt not verified |
+
 ---
 
 # Programme decision — foundational self-description / finite compression (2026-12-20 UTC)
