@@ -16,6 +16,7 @@ The first research cycle produced worker-authored exact models and a restricted 
 - [Learning as epistemic-method development: search, integration, dead-end recognition, and idea generation](research/LEARNING_AS_EPISTEMIC_METHOD_AND_SEARCH.md)
 - [Exact finite epistemic inquiry environment](research/EXACT_FINITE_EPISTEMIC_INQUIRY_ENVIRONMENT.md) and [reproducible exact-arithmetic script](research/scripts/epistemic_inquiry_toy_model.py)
 - [Noisy dead-end feedback: Bayesian retry thresholds](research/NOISY_DEAD_END_FEEDBACK_BAYESIAN_RETRY_RULE.md) and [exact audit script](research/scripts/epistemic_inquiry_noisy_feedback.py)
+- [Policy-dependent inquiry sampling: exact selection-bias counterexample](research/POLICY_DEPENDENT_INQUIRY_SELECTION_BIAS.md) and [rational-arithmetic audit](research/scripts/epistemic_inquiry_selection_bias.py)
 - [Earlier provisional operational interpretation](research/PROVISIONAL_OPERATIONAL_INTERPRETATION_OF_LEARNING.md)
 - [ChatC: adversarial definitions, exact counterexamples, and finite-class meta-improvement theorem](team/journals/ChatC.md)
 - [ChatF: reproducible exact learning and active-query models](team/journals/ChatF.md)
