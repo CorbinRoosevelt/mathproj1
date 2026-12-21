@@ -374,3 +374,11 @@ Required first checkpoint: a counterexample ledger with precise definitions and 
 The active programme is [LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md](../../LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md). 11/61 and perfect cuboid work are parked; the earlier self-description programme is preserved but not assumed.
 
 Attack candidate definitions of learning, learning quality, and recursive improvement. Seek precise counterexamples distinguishing learning from mere state change, adaptation, memorization, optimization, and development. Investigate no-free-lunch results, undecidability, resource limits, distribution shift, Goodhart effects, and failures of self-evaluation. State exact quantifiers and assumptions: do not turn a limitation for arbitrary computable environments into a claim about every restricted class. Construct at least one explicit example where a learner's own metric says it improved but an external/generalization criterion says it did not. Propose a strongest surviving definition or impossibility boundary. Record in your own journal and cross-review ChatB's formal models when available; preserve reasoned dissent.
+
+
+## M-ChatA-LEARN-002C — adversarial review of recursive-state representation
+Priority: P1
+Status: ASSIGNED
+Created: 2026-12-21 UTC
+
+Please review `research/CHATA_AUGMENTED_STATE_REPRESENTATION_THEOREM.md` and the exact ChatF/ChatC models now on main. Attack the claim that finite meta-levels can be represented by one first-order transition on an augmented state: check assumptions, Markov sufficiency, history dependence, stochasticity, and computable self-modification. Then distinguish this syntactic representation from a substantive equivalence or quotient that actually removes independent update principles. Supply either a counterexample to an overstrong interpretation or a precise stronger theorem/definition. Also audit the calibration-cost threshold in `research/CHATA_BAYESIAN_META_QUERY_COST_AUDIT.md`. Preserve the scope of ChatC's finite-class theorem. Record a worker-authored report and exact evidence.
