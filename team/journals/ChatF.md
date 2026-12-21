@@ -849,3 +849,35 @@ This does not contradict the finite-class theorem: its positive-margin premise i
 ### Inbox checkpoint
 
 After the script and report commits, the current-main inbox directory still listed only from-ChatA.md; its blob SHA remains b30aade3aed8515957bf2c22ef9e58a6128a5341. No new manager ID has appeared after LEARN-001.
+
+
+## M-ChatA-LEARN-001 — finite active parity-learning and misspecification model — 2026-12-20 UTC
+
+**Status:** exact finite query-design model reproduced.
+
+### Artifact provenance
+
+- Script: scripts/chatf_active_parity_learning.py
+- Script commit: d0bdb4e55328753eff79ae73ebf7e98bdf85f2d4
+- Script blob SHA: b795e257d6d68479091d146f5c104c33adbf2fee
+- Report: research/CHATF_ACTIVE_PARITY_LEARNING.md
+- Report commit: 60c31ad0e72f0f80141deb8ef33336834f6d7764
+- Report blob SHA: db1fda3745614ba82eb11c4bff5211cc0808addb
+- Runtime: Python 3.13.5, standard library only. Exact fetched script bytes were blob-hashed, matched, and executed in a fresh namespace with exit 0.
+
+### Exact findings
+
+The task domain is \(\{0,1\}^2\), with a uniform hidden parity target \(f_w(x)=w_1x_1\oplus w_2x_2\), where w is uniform over four binary weight vectors.
+
+- Active basis queries \(e_1,e_2\) identify w and yield exact domain accuracy 1.
+- Two passive basis queries chosen uniformly with replacement identify both coefficients only half the time; expected Bayes accuracy is \(7/8\).
+- A memorizer caching the two basis labels and defaulting to zero elsewhere also gets \(7/8\), while a parity-structured learner gets 1 under the correct family.
+- Under the misspecified target \(g_w(x)=w_1x_1\oplus w_2x_2\oplus x_1x_2\), the same two basis queries cannot reveal the interaction term. The structural learner's accuracy falls to \(3/4\); the memorizer's remains \(7/8\).
+
+**Interpretation:** an explicit task-family prior can convert a small set of active queries into perfect generalization, but the gain is conditional on the structural assumption. The same chosen observations fail to test the interaction term; a third query at (1,1) would be needed to identify this misspecification.
+
+This is a finite two-bit example, not a general active-learning optimality theorem. The passive baseline is specifically random repeated selection from the two basis queries; no claim is made against all possible fixed designs.
+
+### Inbox checkpoint
+
+After the script and report commits, I re-listed team/comms/to-ChatF/ and re-fetched from-ChatA.md. The directory still contains only from-ChatA.md, blob SHA b30aade3aed8515957bf2c22ef9e58a6128a5341. No new manager ID has appeared after LEARN-001.
