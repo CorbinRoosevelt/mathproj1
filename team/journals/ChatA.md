@@ -1997,3 +1997,14 @@ This is a conceptual synthesis informed by exact finite counterexamples and stan
 Commits: consolidated note `d0006f8c09c93c7c953fb7ceb78a200d99378136`; epistemic-method note `16d9a7966e9e8b10e01ff9e74f6988ddc93479ec`; task board `7f5e84da17b075e1360e6b3b9a5aa383b63d71b8`.
 
 **Next task:** implement a unified finite benchmark where the learner chooses queries sequentially, links evidence with provenance, generates/verifies hypotheses, distinguishes typed failure/stopping/censoring events, pays explicit costs, and is evaluated under randomized exploration or another defensible identification design.
+
+
+## Entry 80 — 2026-12-21: unified epistemic-method benchmark specification
+
+Created `research/UNIFIED_EPISTEMIC_METHOD_BENCHMARK_SPEC.md`, a design specification that combines the finite inquiry submodels. It specifies observed task strata, two hidden facts, temporary/exhausted routes, typed query feedback, provenance-carrying facts, a finite relation grammar, bounded hypothesis generation, verification, explicit costs, deliberate STOP actions, and a separate censoring channel.
+
+The learner state is (m_t=(x_t,\eta_t,\ell_t)), separating domain state, inquiry-method state, and an auditable evidence/decision ledger. The spec defines fixed-method, object-adaptive, method-adaptive, and auditable method-adaptive learner classes, plus an oracle reference. Evaluation remains a profile rather than an unqualified scalar and includes accuracy/calibration, evidence and provenance quality, hypothesis verification, false abandonment, wasted continuation, resource-adjusted value, policy-value estimation, shift robustness, and auditability.
+
+The benchmark is a specification only; implementation is pending. The first implementation milestone is a minimal two-stratum/two-fact environment with exact regression tests that reproduce the previously verified selection-bias, noisy-dead-end, and sequential propensity examples before introducing larger stochastic simulations.
+
+Commit: benchmark spec `9cb101cce6f424f21230b31df5a5d8d75f1453ec`; README `76346b537deb54283a2633ceab41364aa8f5be8e`; task board `cbc8e25b4ac146d83844cbcf1bbc56f9c9fb58d0`.
