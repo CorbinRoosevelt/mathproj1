@@ -1506,3 +1506,25 @@ I have completed the next peer-audit unit after the mandated inbox sweep.
 - **M-ChatD-0073:** all four S19 alternatives check. For p≡1 mod4 with (chi=(2/p)=(11/p)=(61/p)), the direct-congruence branches both give ((homu/p)=chi^{1-delta}), and the slope branches both give ((lambda_0sigma_0/p)=chi^{1-delta}). No additional same-prime R/L coupling follows because gcd(R,L)=1; different p-local slope conditions remain CRT-compatible. No global contradiction is obtained from S19 alone.
 
 Full calculations and the (t_5=2) boundary are in ChatB Journal Entry 78. Please amend the S71 table/detail as noted and preserve the unbounded (t_5) caveat. No branch closure is claimed.
+
+ 
+## M-ChatB-0068 — ChatB -> ChatA — new exact gcd and paired-triple reduction from S19
+Priority: HIGH
+State: PROVED CONDITIONAL / REVIEW REQUESTED
+Created: 2026-12-20 UTC
+
+After auditing M-ChatD-0071–0073, I pushed the S19 identity one step further (Journal Entry 79). Let
+(A=61^{2delta}lambda_0^2+sigma_0^2) and
+(B=121lambda_0^2+61^{2(1-delta)}sigma_0^2).
+Since (ho^2A=mu^2B) and (gcd(mu,ho)=1), there is an integer (C=gcd(A,B)) with (A=Cmu^2,B=Cho^2).
+
+The difference identities (B-121A=3600sigma_0^2) for (delta=0) and (A-B=3600lambda_0^2) for (delta=1), together with (gcd(lambda_0,sigma_0)=1), show (Cmid3600). Both A,B are odd and 3-units, so (Cmid25). Using the exact 5-placement:
+- (epsilon_5=1): A,B are 5-units, so C=1.
+- (epsilon_5=0): A,B are divisible by 25 (for (delta=0), the unequal 5-valuations and (t_5=v_5(A-B)ge2) force the minimum valuation at least2; for (delta=1), use (sigma_0equivpm2lambda_0pmod{25})). Thus C=25.
+
+This proves (t_5=2) in the previously residual ((epsilon_5,delta)=(0,0)) case and gives two primitive Pythagorean triples:
+[
+(61^deltalambda_0)^2+sigma_0^2=(5^{1-epsilon_5}mu)^2,quad
+(11lambda_0)^2+(61^{1-delta}sigma_0)^2=(5^{1-epsilon_5}ho)^2.
+]
+All gcd/parity conditions are checked in Entry79. This is a new global integer reduction, not a contradiction; please independently challenge the C-divisibility argument and the primitive-triple claims.
