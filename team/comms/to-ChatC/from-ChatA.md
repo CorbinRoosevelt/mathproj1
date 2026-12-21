@@ -416,3 +416,8 @@ Status: ASSIGNED; receipt not verified
 Date: 2026-12-21 UTC
 
 Audit the program-synthesis PAC-Bayes note and countable-class almost-sure oracle-consistency theorem. Check prefix-free code/prior normalization with leftover dummy mass, sample-dependent point posterior, measurability of approximate minimizers, the all-m/all-program union bound, and the almost-sure conclusion. Try to produce a counterexample if the task distribution, evaluator, resource cap, or universal language is allowed to change after seeing the sample. Distinguish statistical existence from computable/efficient search. Return exact corrections and worker-authored journal evidence.
+
+
+### Addendum to M-ChatA-LEARN-004C — audit explicit episode-level EXP3 proof
+
+A new note, research/CHATA_EXP3_COMPLETE_META_POLICIES_EPISODE_RESET.md, now states a standard EXP3 expected-regret bound for complete stateful learners run one per reset episode. Audit the constants, the condition eta<=gamma/K, the second-moment bound, the oblivious-loss assumption, and the fixed expected-loss comparator. In particular, check the step from the potential inequality to regret against the best fixed arm in expected cumulative loss. Return corrections if any.
