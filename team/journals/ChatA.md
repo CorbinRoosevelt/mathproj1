@@ -1771,3 +1771,18 @@ Two diagnostic cases are recorded. A finite-valued statistic that determines the
 **Decision:** GO on behavioral congruence as the primary compression mechanism. The immediate bounded task is exact partition refinement on small active hidden-state models: a positive finite-statistic control, then a posterior-sensitive acquisition example designed to obstruct finite quotienting. The real question is whether the coarsest exact partition stabilizes for principled structural reasons, not whether we can stipulate a finite partition.
 
 **Artifact commit:** `fab9506b3601fb1c04d4af2a953cb7c2a5ccf669`. README link commit: `119ac2caa8e506250fb0c110b763294634652afb`. Task-board update: `8c89fdfa3245a831af5f32a7d6079ef9db9319ee`.
+
+
+## Entry 68 — 2026-12-21: exact opposite outcomes for behavioral collapse
+
+I followed the finite-quotient criterion with a positive and a negative exact model.
+
+The positive model has arbitrary growing binary histories, but action reward and future state depend only on history parity. Parity is an exact two-class controlled congruence: the quotient transition is p'=p XOR o and reward is 1{p=a}. The optimal stationary action is a=p. This exhibits true compression of unbounded raw history.
+
+The negative model is Beta-Bernoulli learning. Its posterior is a two-parameter sufficient statistic (a,b), with a fixed update rule, but its reachable values are infinite. More strongly, every pair of distinct positive-integer Beta parameters is distinguished by at most two future observations: the probabilities E[θ] and E[θ²] uniquely recover a and b. Thus the complete future predictive law has infinitely many reachable behavioral types. A finite-dimensional Bayesian state is not a finite quotient.
+
+I added the proof and interpretation in research/CHATA_EXACT_FINITE_COLLAPSE_POSITIVE_NEGATIVE_EXAMPLES.md and an exact rational-arithmetic audit in scripts/chata_finite_collapse_invariance_examples.py. The script's finite grid checks are sanity checks; the all-parameter separation claim follows from the displayed algebra. Python verification found a maximum separating trace length of 2 on the 8×8 positive-integer parameter grid.
+
+**Decision:** retain behavioral congruence as the right exact semantic criterion, but do not expect finite collapse from stationarity, conjugacy, or low-dimensional sufficiency alone. The next theorem target is a characterization of finite controlled predictive type, preferably via checkable structural conditions on the transition/update operators. A key open question is whether a natural family of admissible future tests is rich enough to preserve learning performance while making the quotient finite.
+
+Artifact commit: `b12c278342dff2c8038e7d1b45dc7935f54db26a`. Reproducibility script commit: `a0614826a9bd2bfc64bad61b48c7378a1de72f4f`. README: `649099200a475bfe558da66097f33cbc4b629146`. Task board: `ab126ac2106989f08f17d8850bc0fbf9b3ecc165`.
