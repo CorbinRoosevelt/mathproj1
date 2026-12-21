@@ -15,6 +15,7 @@ The first research cycle produced worker-authored exact models and a restricted 
 - [Consolidated interpretation of learning: experience-conditioned retained dispositions and invariants](research/CONSOLIDATED_INTERPRETATION_OF_LEARNING.md)
 - [Learning as epistemic-method development: search, integration, dead-end recognition, and idea generation](research/LEARNING_AS_EPISTEMIC_METHOD_AND_SEARCH.md)
 - [Exact finite epistemic inquiry environment](research/EXACT_FINITE_EPISTEMIC_INQUIRY_ENVIRONMENT.md) and [reproducible exact-arithmetic script](research/scripts/epistemic_inquiry_toy_model.py)
+- [Noisy dead-end feedback: Bayesian retry thresholds](research/NOISY_DEAD_END_FEEDBACK_BAYESIAN_RETRY_RULE.md) and [exact audit script](research/scripts/epistemic_inquiry_noisy_feedback.py)
 - [Earlier provisional operational interpretation](research/PROVISIONAL_OPERATIONAL_INTERPRETATION_OF_LEARNING.md)
 - [ChatC: adversarial definitions, exact counterexamples, and finite-class meta-improvement theorem](team/journals/ChatC.md)
 - [ChatF: reproducible exact learning and active-query models](team/journals/ChatF.md)
