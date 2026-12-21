@@ -760,3 +760,21 @@ The scope qualification is deliberate: finite confirmation is not universal law 
 - README update: `d6e386c39ecf16a6139894761647725c7b7c0f82`
 
 **Next implementation task:** connect relation proposals to the episode evidence store and implement learner policy classes. In particular, distinguish generating a relation candidate from selecting it, testing it, and retaining a confidence/provenance record after counterexamples.
+
+
+## Inquiry policy classes — fixed, calibrated, and meta-adaptive — 2026-12-21
+
+Added `research/epistemic_inquiry_policies.py`:
+- `DirectSearchPolicy` always queries both primitive facts;
+- `CalibratedProbePolicy` uses typed BLOCKED/EXHAUSTED feedback to retry only a temporary route;
+- `AdaptiveSearchPolicy` maintains Beta(1,1)-smoothed route prevalence by observed stratum, uses the (4/7) cost threshold, and retains epsilon-randomized exploration.
+
+The adaptive policy logs the actual selection propensity on the probe or direct-query choice and updates only from the observed probe signal, not by reading the hidden task route field. Its exploration probability is positive in every stratum, preserving overlap for this simple design. Added tests for exact policy costs (direct (12/5), calibrated temporary (21/10), calibrated exhausted (14/5)) and for a meta-policy update after a BLOCKED signal (posterior mean (2/3)). Core update arithmetic was independently checked in-session.
+
+This is an initial policy set, not yet the full fixed/object-adaptive/method-adaptive/auditable comparison. The remaining work is to add richer relation proposal/verification state, explicit censoring, policy-value evaluation, and object-level versus method-level adaptation controls.
+
+- Policy module commit: `8afe541df9d4a65d801f75515dcb49edba97925e`
+- Feedback-only update correction: `fd4cbfd549a7990eed8b9b30ac081e30a0294f67`
+- Policy tests commit: `1d76e02afa71216f818b1b77eeef036ac2dfa49c`
+- Benchmark spec update: `80bb40140586198dd3417fff00891a735065e0f4`
+- README update: `7d4bf5dd7353ffa7afe4fc7e5d80ae24d1af13e0`
