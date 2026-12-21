@@ -85,3 +85,56 @@ We now have two separate targets:
 - **Approximate collapse:** prove compactness/regularity and construct finite ε-abstractions with explicit value or regret error.
 
 The approximate route may be the more general practical theorem, but it must not be used to claim exact invariance or exact finite describability. The next task is to derive a concrete Wasserstein Lipschitz constant for the restricted Beta belief update and then quantify the resulting finite net size as a function of ε, δ, γ, and reward regularity.
+
+
+## 6. Explicit Lipschitz bound for the restricted Bernoulli belief update
+
+Take K=[δ,1−δ] with 0<δ<1/2, and equip the belief space P(K) with W1. For b∈P(K), write
+\[
+p_b=\int\theta\,b(d\theta),\qquad
+T_1(b)(d\theta)=\frac{\theta b(d\theta)}{p_b},\qquad
+T_0(b)(d\theta)=\frac{(1-\theta)b(d\theta)}{1-p_b}.
+\]
+Both normalizers are at least δ.
+
+For any 1-Lipschitz test function f on K, subtract a constant so that |f|≤diam(K)≤1. The function θ↦θf(θ) is 2-Lipschitz, and so is θ↦(1−θ)f(θ). Kantorovich duality gives
+\[
+\left|\int\theta f\,db-\int\theta f\,dc\right|\le 2W_1(b,c),
+\qquad |p_b-p_c|\le W_1(b,c).
+\]
+Using p_b,p_c≥δ and |∫θf\,dc|≤1, the normalized-ratio estimate yields
+\[
+W_1(T_1(b),T_1(c))
+\le \left(\frac{2}{\delta}+\frac{1}{\delta^2}\right)W_1(b,c).
+\]
+The identical argument applies to T_0.
+
+The belief transition kernel is
+\[
+\mathcal P(\cdot\mid b)
+=p_b\,\delta_{T_1(b)}+(1-p_b)\,\delta_{T_0(b)}.
+\]
+Couple the common mass of the two observation branches and bound the unmatched mass by |p_b-p_c|. Since the diameter of P(K) under W1 is at most 1, this gives the explicit (conservative) bound
+\[
+W_1(\mathcal P(\cdot\mid b),\mathcal P(\cdot\mid c))
+\le \left(1+\frac{2}{\delta}+\frac{1}{\delta^2}\right)W_1(b,c).
+\]
+Thus the general theorem applies to a belief-MDP with L_P no larger than this constant whenever
+\[
+\gamma\left(1+\frac{2}{\delta}+\frac{1}{\delta^2}\right)<1
+\]
+and the chosen reward is Lipschitz in the belief. This discount restriction is strong; the bound is sufficient, not sharp.
+
+## 7. A finite covering bound for the belief space
+
+Let D=1−2δ be the length of K. For 0<ε≤1, partition K into m=ceil(2D/ε) intervals of diameter at most ε/2 (if m=0, take m=1). Move each belief's mass to a representative point in its interval; this costs at most ε/2 in W1.
+
+Now quantize the resulting m probability masses to multiples of 1/L, where L=ceil(2m/ε), preserving total mass. The probability simplex has a grid with at most
+\[
+\binom{L+m-1}{m-1}\le (L+m)^m
+\]
+points. Every simplex point is within total-variation distance at most m/L≤ε/2 of a grid point. Since the diameter of K is at most 1, this contributes at most ε/2 additional W1 error.
+
+Therefore P(K) has an explicit ε-net of cardinality at most (L+m)^m. This is a crude bound, but it is finite and constructive. Combined with the preceding Lipschitz constant and the finite-net theorem, it yields an explicit finite approximate belief-state model for sufficiently small γ (under the stated reward regularity).
+
+The exact Beta posterior family remains infinite and pairwise distinguishable. The finite net is an ε-approximation, not an exact quotient.
