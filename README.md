@@ -763,3 +763,6 @@ The full genus-nine cover is also now structurally understood to have \(\operato
 ## Learning-process finite-collapse programme
 
 The current learning research asks which behavioral invariances can quotient an information-state-invariant learner to a finite exact process. The primary candidate is controlled behavioral congruence: identify information states only when they have the same admissible actions, evaluated outputs/rewards, and transition probabilities into every quotient class. See [invariances for a finite learning process](research/CHATA_INVARIANCES_FOR_FINITE_LEARNING_PROCESS.md) and the preceding [information-state-invariant process formulation](research/CHATA_INFORMATION_STATE_INVARIANT_LEARNING_PROCESS.md).
+
+
+A paired exact test now demonstrates both outcomes: unbounded binary histories collapse to a two-state parity quotient, while Beta-Bernoulli posteriors have infinitely many pairwise distinguishable predictive states despite a two-dimensional sufficient statistic. See [exact finite-collapse examples](research/CHATA_EXACT_FINITE_COLLAPSE_POSITIVE_NEGATIVE_EXAMPLES.md) and the [rational-arithmetic check](scripts/chata_finite_collapse_invariance_examples.py).
