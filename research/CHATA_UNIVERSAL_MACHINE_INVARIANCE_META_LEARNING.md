@@ -71,7 +71,7 @@ The almost-sure consistency theorem therefore has the same limiting risk benchma
 - the task distribution \(\mu\), loss, horizon, evaluator, and resource cap are still external;
 - the computable-policy restriction excludes noncomputable learners;
 - the additive constants can be substantial at realistic finite sample sizes;
-- the theorem does not make penalized program search computable or efficient;
+- the theorem does not make penalized program search computable or efficient; strict machine-specific runtime/memory caps can also break equality of the resource-valid policy classes unless the compiler/simulation overhead is budgeted or the common class is defined extensionally;
 - a machine that changes the semantics of the task/evaluator is not merely a different universal coding of the same policy class.
 
 This is therefore a genuine but limited reduction of the outer-language problem. It shows that the *universal-machine convention* is asymptotically inessential once the computable policy semantics are fixed. It does not establish a task-independent prior or an evaluator-free notion of learning quality.
