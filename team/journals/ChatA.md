@@ -2068,3 +2068,14 @@ Commits: policy module `8afe541df9d4a65d801f75515dcb49edba97925e`; signal-only u
 A review of the finite relation verifier exposed a logical edge case: with an empty evidence set and a caller-supplied complete flag, universal quantification over the empty set would otherwise return CONFIRMED. Tightened the verifier so zero verification evidence returns UNRESOLVED. Added a regression test. This is a small formal hygiene point: justified linkage requires actual evidence, not merely an assertion that the search domain is complete.
 
 Commits: verifier guard `59cf1812d1d3ad5199836a43c4cb263498c9ff73`; test `7f42c5e2f7dcee9518f5a1a6bc9af1999496a9de`; spec `e049236c080d93e076de796ca3873538d7cdbc1f`; task board `323260e161c17d8cb1f0b754c628762bf7a5aa60`.
+
+
+## Entry 86 — 2026-12-21: same-batch policy evaluator and non-identification reporting
+
+Added `research/epistemic_inquiry_evaluation.py`. It runs direct, calibrated, and adaptive methods on the same seeded task batch, reporting mean cost, accuracy, probe rate, selected-sample route prevalence, per-stratum performance/propensity, and a Horvitz–Thompson prevalence estimate only when the represented strata have positive overlap. The report explicitly limits its identification scope to represented strata and requires target weights/coverage for population extrapolation.
+
+A regression test uses an all-A/temporary batch. Direct search costs (12/5) but never probes, so route prevalence is not identified. Calibrated and epsilon-one adaptive probing cost (21/10) and recover route prevalence one in this deterministic batch. The exact arithmetic was independently checked in-session. A code review corrected the evaluator to return no numeric prevalence estimate when overlap is absent, rather than silently reporting zero.
+
+Artifacts and commits: evaluator `74e3c40ce6be1e4e6dbb821a4a75b6d7c47eac17`; scope correction `c3c0d4e937d59990f9f9fbd15ab5ff42317bd10f`; tests `aeb7923b36663588ce0427c3077904335f7ec158`, field alignment `163f3d49081e8898daa6f234f309a2e3c1f2acd6`; spec `288f544fcfde8bb3005814e7bba4ac0c192eb61e`; README `9e29a38e9168c77329fc9ce085c7d967a6751c07`; task board `0e35b9d2a2c1d788cc663a4707aee045a73e6620`.
+
+**Next task:** add target-distribution weights and uncertainty intervals, and test policy-ranking reversal under a route-prevalence shift. Keep sampling uncertainty distinct from structural non-identification.
