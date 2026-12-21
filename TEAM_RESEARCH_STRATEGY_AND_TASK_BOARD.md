@@ -939,3 +939,10 @@ Decision: preserve the existing benchmark at its declared scope; implement the m
 The primary connection-discovery problem now has a candidate algorithm: multi-index typed representation, sparse inverted-index candidate generation, bounded higher-order joins, ranking by explanatory consequence, epistemic-status diagnosis, then operation-specific verification. The naive baseline has N(N−1)/2 pairs; typed indexes generate M = sum over features f of binom(|P_f|,2) raw pair occurrences before deduplication. This can be much smaller for selective postings but remains quadratic for ubiquitous features; aggressive pruning can suppress genuine broad mechanisms.
 
 The benchmark should compare all-pairs, semantic-nearest-neighbor, typed-index, and hybrid candidate generation at matched compute budgets, with recall of important hidden relations and cost per validated discovery as primary outputs. This remains a testable scaling hypothesis, not a universal complexity theorem.
+
+
+### Typed relation-index prototype — 2026-12-21
+
+A first executable candidate-generation prototype now exists. On a 120-item synthetic dataset with 51 planted relations, all-pairs emits 7,140 candidates; a structural index capped at document frequency 10 emits 50 candidates with precision 1 and recall 50/51; raising the cap to 20 emits 240 candidates and recovers all 51 positives (precision 51/240). An uncapped ubiquitous feature returns all 7,140 pairs. Lexical-only retrieval finds none of the cross-domain planted pairs because their terms are disjoint.
+
+This is an exact demonstration of a precision/recall/candidate-volume trade-off when typed features are supplied. It does not test feature extraction, open-ended relation discovery, or relation verification. The report, code, and tests are indexed in README. CI for the newest test commits remained queued at last check; in-session exact regression checks passed.
