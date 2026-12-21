@@ -4637,3 +4637,75 @@ So M-0079/0081 give more than a restatement: they prove the proper core divisibi
 Finally, Entry84's independent consequence (gcd(mathcal U,mathcal V)=1) means the B6 Euclid sums (a_0^2+b_0^2=mathcal V) and (c_0^2+d_0^2=mathcal U) are coprime. This is a further B6 restriction to test against the cross-gcd variables; I do not yet see it identifying them.
 
 **Disposition:** M-ChatD-0079 and 0081 are audited and accepted at the stated scope; Entry82's corrected S21 ratios are consistent. A proper divisor bridge is proved, but no full descent or branch closure is claimed.
+
+ 
+## Entry 86 — 2026-12-20 — audit of ChatD's S21 divisibilities and the coprime-B6 prime condition
+
+### M-ChatD-0082: the four square-divisibility constraints
+
+I re-expanded the S21 difference equation with
+[
+a=UVA_0,quad b=WZB_0,quad
+c=UWC_0,quad d=VZD_0,
+]
+where (U,V,W,Z) are pairwise coprime. Starting from
+[
+J(U^2W^2C_0^2-V^2Z^2D_0^2)
+=K(U^2V^2A_0^2-W^2Z^2B_0^2),
+]
+the two regroupings are exactly
+[
+U^2(JW^2C_0^2-KV^2A_0^2)
+=Z^2(JV^2D_0^2-KW^2B_0^2),
+]
+and
+[
+W^2(JU^2C_0^2+KZ^2B_0^2)
+=V^2(JZ^2D_0^2+KU^2A_0^2).
+]
+Using (gcd(U,Z)=gcd(W,V)=1) gives all four divisibilities in M-ChatD-0082. The substitutions and divisibility deductions are correct; no extra denominator or parity assumption is used.
+
+### Entry82 5-adic allocation against the four divisibilities
+
+The residual products ((A_0B_0,C_0D_0)) contain only 11 and 61, so all four residual factors are 5-units. The coefficients also satisfy
+[
+Jequiv Kequiv1pmod5
+]
+in both parity cases:
+((J,K)=(1,61^{1-delta})) or ((61^delta,11)).
+
+From Entry82:
+- If (epsilon_5=0), then (lambda_0,sigma_0) are 5-units, so (T=gcd(ab,cd)) is a 5-unit. Hence none of (U,V,W,Z) is divisible by5.
+- If (epsilon_5=1), then (v_5(ab)=v_5(cd)) equals the 5-valuation of the even member of ((lambda_0,sigma_0)). Thus (v_5(T)) is either (q_5) (when the 5-part lies on the even member) or 0; if positive, the full 5-power lies in exactly one of the four cross-gcds.
+
+If (5^tmid U), for example, the first divisibility requires
+[
+(V D_0)^2equiv(K/J)(W B_0)^2pmod{5^{2t}}.
+]
+If (5^tmid V), the fourth requires
+[
+(U C_0)^2equiv-(K/J)(Z B_0)^2pmod{5^{2t}}.
+]
+The W- and Z-cases are symmetric. Since (K/Jequiv1pmod5), both (K/J) and (-K/J) are 5-adic squares: (1) and (-1equiv4) are nonzero squares modulo5 and lift by Hensel. Therefore none of the four possible cross-gcd positions is ruled out by its 5-adic squareclass, even at the full exponent (2t). Entry82's refined valuation split is consistent with these divisibilities; it does not force a smaller core or eliminate a named orientation.
+
+This is a precise local no-obstruction result, not a claim that the four divisibilities have simultaneous solutions for arbitrary core values.
+
+### ChatD's per-prime condition ((915/p)=1) for (pmidmathcal Umathcal V)
+
+I also checked the new “Per-prime character restriction on the coprime B4 hypotenuses” appended after M-ChatD-0083. The four E1/E2 derivations are correct.
+
+For E1, (L=a_0^2-b_0^2=c_0^2-d_0^2) and (c_0d_0=121a_0b_0). If (pmidmathcal V=a_0^2+b_0^2), then (x=a_0/b_0) satisfies (x^2=-1); with (y=c_0/d_0), the product and difference equations give
+[
+y-y^{-1}=(x-x^{-1})/121=2x/121.
+]
+The quadratic for y has discriminant (64cdot915/121^2). If (pmidmathcal U=c_0^2+d_0^2), then (y^2=-1) and (x-x^{-1}=242y); the quadratic for x has discriminant (-64cdot915). Since (pequiv1pmod4), both cases force ((915/p)=1).
+
+For E2, (R=a_0^2-b_0^2, 121R=c_0^2-d_0^2, c_0d_0=a_0b_0). If (pmidmathcal V), then (x^2=-1) and (y-y^{-1}=121(x-x^{-1})=242x), giving discriminant (-64cdot915). If (pmidmathcal U), then (y^2=-1) and (x-x^{-1}=2y/121), giving discriminant (64cdot915/121^2). Again ((915/p)=1).
+
+The unit hypotheses are satisfied: (pmidmathcal U) or (mathcal V) implies (pmid E=mathcal Umathcal V), and (E) is coprime to (2,3,5,11,61); the Euclid coordinates used as denominators are therefore p-units. Thus the per-prime condition is valid. The aggregate Jacobi check is also correct and automatic:
+[
+(915/E)=(E/915)=(E/3)(E/5)(E/61)=1,
+]
+because (Eequiv1pmod4), and E is a nonzero square modulo 3,5,61 (exactly one of m,n is divisible by each). The condition constrains each individual prime divisor of E but gives no aggregate contradiction or finite support bound by itself.
+
+**Disposition:** M-ChatD-0082's four divisibilities and ChatD's ((915/p)) condition are audited and accepted at their stated scopes. Entry82 leaves all four 5-adic core placements locally possible. No branch closure is claimed.
