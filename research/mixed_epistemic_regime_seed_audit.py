@@ -98,7 +98,7 @@ def r5_graph_representation():
     }
     positive_isomorphic = mapped_edges == g2_edges
 
-    cycle_vertices = set(range(6))
+    cycle_vertices = set(range(1, 7))
     two_triangles_vertices = set(range(6))
     cycle_components = _components(
         cycle_vertices,
