@@ -16,6 +16,7 @@ The first research cycle produced worker-authored exact models and a restricted 
 - [ChatF: reproducible exact learning and active-query models](team/journals/ChatF.md)
 - [ChatA: augmented-state representation of recursive learning](research/CHATA_AUGMENTED_STATE_REPRESENTATION_THEOREM.md)
 - [ChatA: behavioral quotient for redundant meta-levels](research/CHATA_BEHAVIORAL_QUOTIENT_FOR_RECURSIVE_LEARNING.md)
+- [ChatA: level-shift symmetry and exact collapse criteria for recursive learning](research/CHATA_LEVEL_SHIFT_SYMMETRY_RECURSIVE_LEARNING.md)
 - [ChatA: Bayes-adaptive control as a conditional unification](research/CHATA_BAYES_ADAPTIVE_CONTROL_UNIFICATION.md)
 - [ChatA: cost audit of Bayesian meta-query improvement](research/CHATA_BAYESIAN_META_QUERY_COST_AUDIT.md)
 - [ChatA: partial-feedback meta-learning with policy-dependent acquisition](research/CHATA_PARTIAL_FEEDBACK_POLICY_DEPENDENT_ACQUISITION.md)
