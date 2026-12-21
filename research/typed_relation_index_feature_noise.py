@@ -28,6 +28,25 @@ def _combine_pair_probabilities(rates, mode):
     raise ValueError("mode must be 'union' or 'intersection'")
 
 
+def compare_dropout_dependence(detection_rate, dropout_rate, channels):
+    """Compare independent versus item-level common dropout across channels."""
+    p = F(detection_rate)
+    c = F(dropout_rate)
+    if not 0 <= p <= 1 or not 0 <= c <= 1:
+        raise ValueError("detection and dropout rates must lie in [0,1]")
+    if not isinstance(channels, int) or isinstance(channels, bool) or channels < 1:
+        raise ValueError("channels must be an integer >= 1")
+
+    one_channel = ((1 - c) * p) ** 2
+    independent_dropout = 1 - (1 - one_channel) ** channels
+    common_dropout = (1 - c) ** 2 * (1 - (1 - p ** 2) ** channels)
+    return {
+        "one_channel": one_channel,
+        "independent_dropout_union": independent_dropout,
+        "common_dropout_union": common_dropout,
+    }
+
+
 def expected_candidate_counts(
     n_items,
     n_positive_pairs,
