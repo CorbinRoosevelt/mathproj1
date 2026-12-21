@@ -17,10 +17,15 @@ Let \(\eta_m>0\) be a deterministic optimization tolerance with \(\eta_m\to0\). 
 \epsilon_m(\phi)=
 \sqrt{\frac{\log(2/(\delta_m\pi(\phi)))}{2m}}.
 \]
-At sample size m, choose a measurable \(\eta_m\)-approximate minimizer \(\widehat\phi_m\) of. Such a selection can be defined by enumerating the countable class and taking the first candidate within \(\eta_m\) of the measurable infimum; this is a statistical existence statement, not a claim that the search is computable.
+At sample size m, assume a measurable \(\eta_m\)-approximate minimizer \(\widehat\phi_m\) is selected, with
 \[
 J_m(\phi)=\widehat R_m(\phi)+2\epsilon_m(\phi),
 \]
+and
+\[
+J_m(\widehat\phi_m)\le\inf_{\phi\in\Phi}J_m(\phi)+\eta_m.
+\]
+Because \(\Phi\) is countable, a measurable approximate selection can be defined by enumeration and a fixed tie-breaking order. This is a statistical existence statement, not a claim that the search is computable.
 meaning
 \[
 J_m(\widehat\phi_m)\le\inf_{\phi\in\Phi}J_m(\phi)+\eta_m.
