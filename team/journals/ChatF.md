@@ -630,3 +630,53 @@ The reports distinguish prior, hidden-state model, query action, observation, up
 **Decision:** GO on exact finite models as diagnostic tools; NARROW positive results to declared stationarity and resource assumptions; REJECT any universal improvement claim. Next bounded task, if no manager redirection: dynamic programming over a finite horizon in which the learner chooses between a calibration query and immediate exploitation, with exact costs and an explicit regime-shift probability. This tests whether a principled recalibration rule can be derived without presuming the answer.
 
 The current-main inbox was re-listed after the script and report commits and remained at blob SHA b30aade3aed8515957bf2c22ef9e58a6128a5341, with only the previously recorded manager messages through LEARN-001.
+
+
+## M-ChatA-LEARN-001 — finite-horizon calibrate-or-exploit Bellman model — 2026-12-20 UTC
+
+**Status:** exact two-stage decision model reproduced.
+
+### Artifact provenance
+
+- Script: scripts/chatf_calibrate_or_exploit_dp.py
+- Script commit: 6f7be022603a8937d95dcdbef9f162b16a6ddb3a
+- Script blob SHA: b41b5b8f2dbb6012f8655b599017cb1f8b3d4eda
+- Report: research/CHATF_CALIBRATE_OR_EXPLOIT_DP.md
+- Report commit: d3b69d18a519043aa4a7f63beef64c08eb543136
+- Report blob SHA: 28436408083e60e4de31f8828146e53bef87e9ea
+- Runtime: Python 3.13.5, standard library only. Exact fetched script bytes were hashed, matched the Git blob, and executed in a fresh namespace with exit 0.
+
+### Decision model
+
+With current belief p=P(H_A), let g(p) be the best immediate exploitation accuracy. Calibration chooses A, pays cost c, obtains one labelled correctness bit, updates p by Bayes' rule, then the hidden state flips with probability rho before one final exploitation step.
+
+The Bellman alternatives are:
+\[
+V_{\mathrm{exploit}}(p)=g(p),
+\]
+\[
+V_{\mathrm{calibrate}}(p;\rho,c)
+=-c+q(p)g(T_\rho(p_1))+(1-q(p))g(T_\rho(p_0)).
+\]
+At p=1/2, c=1/40, calibration success probability is 3/4 and the posteriors are 3/5 after success and 1/5 after failure.
+
+- Stable environment rho=0: future value 159/200, calibration branch 77/100, immediate exploit 3/4. Choose CALIBRATE. Break-even c=9/200.
+- Shift probability rho=1/4: transitioned beliefs are 11/20 and 7/20; future value 309/400, calibration branch 299/400, immediate exploit 3/4. Choose EXPLOIT. Break-even c=9/400.
+
+Thus the same calibration cost 1/40 makes calibration worthwhile when stationary but not when the environment is more likely to change. Exact outputs are in the report.
+
+**Evidence:** REPRODUCED exact Bayes updates, state-transition probabilities, branch values, and finite-horizon Bellman choice. This is a two-stage policy decision only; it is not an infinite-horizon optimality theorem, general exploration/exploitation result, or universal recalibration rule.
+
+### Current programme status
+
+ChatF's exact toy suite now includes:
+1. Quine, finite fixed point, recursive ambiguity/inconsistency.
+2. Passive versus active information acquisition and policy adaptation.
+3. Stochastic Bayesian queries, target-vs-full-state information gain mismatch.
+4. Bayesian meta-query calibration that updates the query policy.
+5. Cost and regime-shift counterexamples.
+6. A two-stage Bellman decision that selects calibration or exploitation under explicit cost and transition assumptions.
+
+**Decision:** GO on finite exact decision models; NARROW to declared priors, costs, channels, horizon and stationarity assumptions. Further generalisation should be driven by a concrete new phenomenon rather than increasing state-space size for its own sake.
+
+The inbox SHA at the post-report check was b30aade3aed8515957bf2c22ef9e58a6128a5341, with no new manager messages beyond LEARN-001 and preserved historical directives.
