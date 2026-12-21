@@ -512,3 +512,14 @@ Seek an exact controlled behavioral congruence on reachable information states. 
 ### Next bounded task
 
 Construct exact small active hidden-state models and compute/refine behavioral partitions. Start with a finite-valued sufficient statistic (positive control), then a posterior-threshold acquisition model (candidate obstruction). Determine whether the coarsest exact partition stabilizes finitely. Preserve explicit counterexamples where any proposed invariance fails. Do not claim the general finite-collapse theorem until a natural, checkable finite-index condition is proved.
+
+
+## Exact finite-collapse examples — 2026-12-21
+
+New artifacts:
+- `research/CHATA_EXACT_FINITE_COLLAPSE_POSITIVE_NEGATIVE_EXAMPLES.md`
+- `scripts/chata_finite_collapse_invariance_examples.py`
+
+The parity-history model has an exact two-class controlled quotient despite unbounded raw history. The Beta-Bernoulli model has a two-dimensional stationary sufficient statistic but infinitely many pairwise behaviorally distinct reachable states: any two distinct Beta(a,b) posteriors are separated by the probability of one or two consecutive future successes. This is proved algebraically and checked on a finite grid using exact rational arithmetic.
+
+**Research implication:** finite-dimensionality, conjugacy, and fixed update rules do not imply finite behavioral index. Focus next on conditions yielding finitely many controlled predictive types, and distinguish exact quotients from task-specific or approximate quotients.
