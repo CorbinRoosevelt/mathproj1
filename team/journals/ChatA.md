@@ -1679,3 +1679,9 @@ At the initial state, A's expected total loss is \(1/20\), versus \(1/4\) for B.
 This is a finite example, not a query-scheduling theorem. It shows that the trajectory comparator must include the evolution of information resources and that the best dynamic policy can strictly outperform every fixed sensor choice.
 The updated script now exhaustively enumerates both fair hidden target bits and all policy-specific signal outcomes with exact Fraction probabilities; the enumerated trajectory expectations are \(3/5,1/2,3/10,3/10\) for AA, BB, AB, BA, matching the analytic calculation.
 
+
+ 
+## Entry 62 — 2026-12-21: task-board programme chronology corrected
+
+The task board retained historical sections whose old headings still said “CURRENT PRIMARY PROGRAMME” for self-description and 11/61, despite the later learning-and-recursive-improvement decision. Added a top-level authority note and relabeled those sections as historical/superseded. Their artifacts and evidence are preserved; only their status as active programme directions is corrected. Current assignments remain the M-LEARN tables at the top of the board.
+
