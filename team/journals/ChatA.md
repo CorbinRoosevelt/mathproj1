@@ -1488,3 +1488,19 @@ The proof is a standard Occam/union-bound argument, not a novelty claim. Its val
 **Next target:** investigate a data-dependent posterior over programs via a PAC-Bayes or sample-splitting argument. That would address the central remaining gap: how the learner can construct or adapt its own hypothesis distribution without reusing evaluation data invalidly.
 
 **Artifact:** `research/CHATA_COUNTABLE_META_POLICY_ORACLE_BOUND.md`, commit `73407184734ac171417959cc737fd45cee568f5f`; verified on main with blob SHA `e847ef6ea6a122a37197400d0aad69e7fce7ba85`.
+
+
+## Entry 52 — 2026-12-21: data-dependent meta-policy selection via PAC-Bayes
+
+Followed Entry 51's next target and proved a one-sided PAC-Bayes-Hoeffding bound for a posterior over a fixed countable class of complete meta-policies. With iid tasks, bounded task loss (including query/computation costs), and a prior \(P\) fixed before the sample, with probability at least \(1-\delta\), simultaneously for every sample-dependent posterior \(Q\ll P\):
+\[
+R(Q)\le \widehat R_S(Q)+
+\sqrt{\frac{\mathrm{KL}(Q\Vert P)+\log(1/\delta)}{2m}}.
+\]
+The proof is explicit: Hoeffding's lemma for each fixed policy, integration over the prior, Markov's inequality, the Donsker–Varadhan change-of-measure inequality, then optimization over the exponential parameter. Since the high-probability event is prior-defined and uniform in Q, the posterior may depend on the observed task sample.
+
+This is a real advance over choosing one policy from a finite/countable list: it certifies data-dependent *reweighting* over a policy class. A recursively structured candidate can include object learning, query selection, updater adaptation, stopping, and further meta-adaptation; the theorem evaluates its complete external task loss without needing to inspect the internal hierarchy.
+
+The main unresolved gap is now sharper: posterior reweighting cannot create a candidate outside the support of the precommitted prior. The theorem does not explain how a learner invents or expands its own policy language, nor does it make the prior endogenous. Sequential policy-class expansion and computationally constrained posterior optimization are the next targets. This is not a universal learning theory and not a novelty claim; the underlying proof is standard PAC-Bayes.
+
+**Artifact:** `research/CHATA_PAC_BAYES_ADAPTIVE_META_POLICY_BOUND.md`, commit `5d0fc75225a91a4208544af94303a5ee09d7ad05`. Re-fetch and verify the committed file before relying on its blob SHA.
