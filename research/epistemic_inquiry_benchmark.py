@@ -45,19 +45,25 @@ class InquiryEpisode:
     verified: bool | None = None
     stopped: bool = False
 
-    def _record(self, action, propensity, outcome, cost):
+    def _record(self, action, propensity, outcome, cost, observation_probability=None):
         propensity = Fraction(propensity)
         if not 0 < propensity <= 1:
             raise ValueError("logged action propensity must be in (0,1]")
-        self.cost += cost
-        self.log.append({
+        event = {
             "step": len(self.log),
             "stratum": self.task.stratum,
             "action": action,
             "propensity": propensity,
             "outcome": outcome,
             "cost": cost,
-        })
+        }
+        if observation_probability is not None:
+            observation_probability = Fraction(observation_probability)
+            if not 0 < observation_probability <= 1:
+                raise ValueError("observation probability must be in (0,1]")
+            event["observation_probability"] = observation_probability
+        self.cost += cost
+        self.log.append(event)
 
     def _ensure_active(self):
         if self.stopped:
@@ -73,6 +79,30 @@ class InquiryEpisode:
         self.provenance[index] = (source,)
         self._record(f"QUERY({index})", propensity, ("SUCCESS", value, source), QUERY_COST)
         return value
+
+
+    def query_with_observation(self, index, observed, observation_probability, propensity=1):
+        """Attempt a query with an explicit censoring indicator and logged g.
+
+        A censored result pays the query cost but does not enter the fact store.
+        It is not encoded as a zero/negative answer.
+        """
+        self._ensure_active()
+        if index not in (0, 1) or index in self.facts:
+            raise ValueError("query index must be an unobserved bit index")
+        source = f"query-{index}-with-observation-process"
+        if observed:
+            value = self.task.facts[index]
+            self.facts[index] = value
+            self.provenance[index] = (source,)
+            outcome = ("SUCCESS", value, source)
+        else:
+            outcome = ("CENSORED", None, source)
+        self._record(
+            f"QUERY({index})", propensity, outcome, QUERY_COST,
+            observation_probability=observation_probability,
+        )
+        return outcome
 
     def probe(self, propensity=1):
         self._ensure_active()
