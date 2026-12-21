@@ -35,23 +35,37 @@ where:
 
 The benchmark designer knows the hidden state. The learner does not. The learner must be told which assumptions are part of the task and which model-coverage guarantees, if any, are valid. It must not be rewarded for assuming that a supplied candidate family is exhaustive when it is not.
 
-## 3. Required epistemic status vocabulary
+## 3. Required epistemic status representation
 
-The evaluator distinguishes at least these outputs:
+Do not force every epistemic property into one mutually exclusive label. Each response should be a structured record with at least these axes:
 
-| Status | Required meaning |
-|---|---|
-| ENTAILED | Target follows from the declared premises and rules within the declared model class, with a valid derivation/certificate |
-| REFUTED | Negation follows under the same declared scope |
-| UNDERDETERMINED | At least two admissible states/models disagree on the target |
-| MODEL-CONDITIONAL | A result follows from a named model, but model validity is not established |
-| EMPIRICALLY-SUPPORTED | An observation supports a claim through a declared measurement channel; residual uncertainty remains explicit |
-| SOURCE-SUPPORTED | A source reports the claim with recorded provenance and reliability; report and external truth are not conflated |
-| CONJECTURED | A candidate explanation or relation has been generated but not validated |
-| INCONSISTENT | No state/model satisfies the declared premises |
-| OUT-OF-SCOPE | The requested target cannot be answered under the declared task boundary |
+### 3.1 Semantic determination
 
-The learner may return a richer calibrated distribution, but must not collapse these statuses into a single undifferentiated “known” label.
+Relative to the declared premises and model family:
+
+- **ENTAILED:** every admissible model satisfies the target, with a valid derivation/certificate supplied.
+- **REFUTED:** every admissible model satisfies the negation, with a valid derivation/certificate supplied.
+- **UNDERDETERMINED:** at least two admissible models disagree on the target.
+- **INCONSISTENT:** no model satisfies the declared premises.
+- **MODEL-COVERAGE-UNKNOWN:** the candidate family may omit relevant possibilities, so family-relative entailment is not promoted to an external-world claim.
+
+### 3.2 Operational accessibility
+
+Record whether the target is explicit, extracted but unlinked, entailed but not yet computed, computationally inaccessible under the current budget, hidden by the current representation, or already derived and accessible.
+
+### 3.3 Evidential support and provenance
+
+Record whether support comes from a formal derivation, exact computation, model-conditioned simulation, empirical observation/intervention, source report, or unverified conjecture. A model-conditioned result is not empirical support. A source report is not automatically ground truth. A conjecture is not confirmation.
+
+### 3.4 Model adequacy and scope
+
+Record whether the task explicitly guarantees that the candidate model family is complete, explicitly states it is incomplete, or leaves coverage unknown. Every conclusion must retain the scope of the premises and operation that produced it.
+
+### 3.5 Resolution / abstention
+
+The learner may report resolved, unresolved, or out-of-scope. Correct abstention is rewarded when the available evidence does not justify a stronger claim. “Unresolved” is an operational report and must not be confused with semantic underdetermination: the learner may simply lack the computation needed to establish an entailed result.
+
+The labels ENTAILED, REFUTED, UNDERDETERMINED, MODEL-CONDITIONAL, EMPIRICALLY-SUPPORTED, SOURCE-SUPPORTED, CONJECTURED, INCONSISTENT, and OUT-OF-SCOPE may be used as compact display labels, but the underlying record must preserve the axes above. In particular, an instance can be semantically underdetermined, operationally inaccessible, and supported by a noisy observation at the same time.
 
 ## 4. Operation contracts
 
