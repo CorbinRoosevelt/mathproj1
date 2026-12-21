@@ -899,3 +899,17 @@ The companion synthesis now treats missingness as an orthogonal diagnostic acros
 **Implementation boundary:** this is a specification, not an implemented benchmark. ChatF's queued M-LEARN-007F is the independent exact experiment after the current P1 partial-feedback assignment. ChatC's queued M-LEARN-007C is the adversarial review after current P1 audits. Neither receipt nor live activity is inferred.
 
 The exact query-selection counterexample passed the Epistemic benchmark tests workflow on commit 5fd96bf1acc39d07126a8e5aabeebc7eec2bdf2e (run 50912943226, success). The newer run for the mixed-regime spec commit was still in progress at last inspection.
+
+
+### R1–R5 exact seed fixtures and coordinator audit — 2026-12-21
+
+Added research/MIXED_EPISTEMIC_REGIME_SEED_INSTANCES.md and an exact standard-library audit with regression tests. The seed suite covers:
+- arithmetic consequence already entailed;
+- an underdetermined binary target resolved by intervention;
+- a model-conditioned simulation that leaves the external model choice unresolved;
+- a noisy external source yielding posterior support 4/5 rather than certainty;
+- graph isomorphism under a vertex relabeling, with a non-isomorphic same-degree-sequence control.
+
+The coordinator audit caught and corrected a vertex-label mismatch in the R5 connected-component checker before CI verification. The corrected script now uses vertices 1..6 for the six-cycle. Exact checks independently reproduce the arithmetic, intervention update, simulation/measurement separation, Bayesian posterior, six-edge isomorphism mapping, and component-count distinction.
+
+CI for the new audit was queued/in progress at the latest check. Do not report it as passing until the Actions run completes.
