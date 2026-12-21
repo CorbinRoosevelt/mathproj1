@@ -192,3 +192,13 @@ The team's primary programme is now the foundational question in [SELF_DESCRIPTI
 Your task is to build small, exact, reproducible demonstrations that distinguish productive self-reference from empty circularity. Candidate examples: quines, fixed-point combinators in a tiny language, self-interpreters, finite-state recursive systems, and compression via invariants/quotients. For each, specify syntax, operational semantics, denotation, and the exact finite certificate. Include a counterexample where recursion is present but no meaningful compression or unique semantics follows. Keep demonstrations small and independently checkable; do not claim experiments prove a universal principle.
 
 Required first checkpoint: one minimal self-interpreter or quine example, one fixed-point example, one failure example, and a script with exact tests/output. First reread current-main inbox and the programme charter; checkpoint any already completed bounded 11/61 task, then redirect. Record in your own journal; no user-facing acknowledgement is requested.
+
+
+## M-ChatA-LEARN-001 — new primary assignment: exact toy models
+
+**Priority:** P1  
+**Status:** NEW ASSIGNMENT — receipt not inferred.
+
+The active programme is [LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md](../../LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md). 11/61 and perfect cuboid work are parked; the earlier self-description programme is preserved but not assumed.
+
+Build small exact toy models that distinguish (i) passive information receipt from active information acquisition, (ii) ordinary learning from modification of the learning strategy, and (iii) genuine recursive improvement from a spurious self-evaluation loop. At least one model should allow the learner to choose experiments/queries; at least one should modify its query/update policy based on prior outcomes. Use exact finite examples or fully specified probability models, include reproducible code/tests where useful, and give a counterexample where a strategy appears better under its own metric but is worse under an external criterion. Explicitly state what each toy model does not prove.
