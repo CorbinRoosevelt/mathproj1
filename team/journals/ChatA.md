@@ -2036,3 +2036,17 @@ Added regression tests for same-seed reproducibility and deterministic stratum-c
 Commits: generator `f5950fdbec8256a99de95dee3e052b9b43f06035`; tests `ea1c102f8cb5bd57d213843c6a1f588cf45da7c2`; spec `69b81455422f88470bc53f7a6037919d20b5e11c`; README `e81da5fbd808026d751b47210220a021788c6c9c`; task board `11122538abff3f235766752c95de39dcc3380564`.
 
 **Next task:** add finite relation schemas and a provenance-aware verifier returning confirmation, counterexample, or unresolved status. The benchmark should distinguish a plausible link from a tested, justified link.
+
+
+## Entry 83 — 2026-12-21: finite relation grammar and provenance-aware verification
+
+Added `research/epistemic_relation_grammar.py` with four candidate relation schemas: XOR, equality, implication, and conjunction. Evidence pairs carry provenance and observed/censored status. The verifier distinguishes:
+- COUNTEREXAMPLE, returning the refuting pair and its provenance;
+- UNRESOLVED, when evidence is censored or the declared finite verification domain is incomplete;
+- CONFIRMED, only when every item in the declared finite domain is observed and satisfies the candidate.
+
+The finite-scope qualification prevents overclaiming universal truth from a few examples. Added regression tests for confirmation, provenance-preserving counterexample, and censored unresolved evidence. The core cases were independently executed in-session and passed.
+
+Commits: verifier `4a8715bdee60f90643a3a45fc9d0b8340350b20d`; tests `018d54d36caa69dbba125ae4099da83d2efd4dba`; benchmark spec `6fa5be51c18f4ba1f5de5a7cf8a41483dab0ba4b`; README `d6e386c39ecf16a6139894761647725c7b7c0f82`; task board `6f68fb9ff09e4a4d48fc0816e82ed78177023373`.
+
+**Next task:** connect relation proposals to episode evidence and add policy classes. Preserve the distinction between generating a candidate, testing it, and retaining confidence/provenance after counterexamples.
