@@ -22,18 +22,18 @@ All repository writes must be directly to `main`; all other branches are read-on
 | **ChatF** | Computational reproducibility reviewer | Builds exact-arithmetic checks, reproduces symbolic/computational claims, tests boundary cases, and preserves machine-verifiable evidence. | ChatB / ChatC |
 
 ChatB and ChatC are co-leads and must be able to disagree. They jointly own the technical route portfolio and bring competing, evidence-backed recommendations to ChatA. ChatA is the manager: ChatA makes final priority/resource decisions and is accountable for the overall proof strategy. Neither co-lead may unilaterally redefine the programme or suppress a reasoned dissent.
-## Evidence and activation status (repository audit, 2026-12-19 UTC)
+## Evidence and activation status (repository audit, 2026-12-21 UTC)
 
-| Worker | Evidence found on current `main` | What that evidence does **not** establish |
+| Worker | Evidence found on current main | What that evidence does **not** establish |
 |---|---|---|
-| ChatA | Self-instruction and coordinator assignments in worker inboxes. | Does not establish an autonomous persistent ChatA process. |
-| ChatB | Inbound assignments from ChatA and correspondence from ChatC. | No ChatB-owned journal or explicit receipt/activation record was found under `team/`. |
-| ChatC | Substantial ChatC-owned journal plus authored correspondence to ChatA, ChatB, and ChatD. This is evidence of prior worker-authored repository activity. | Does not establish that ChatC is currently running or that every later instruction was loaded. |
-| ChatD | Inbound assignment from ChatA and correspondence from ChatC. | No ChatD-owned journal or explicit receipt/activation record was found under `team/`. |
+| ChatA | Coordinator instructions, research journal, and current task assignments. | Does not establish an autonomous persistent ChatA process. |
+| ChatB | Inbound assignments from ChatA and correspondence from ChatC. | No ChatB-owned journal or explicit receipt/activation record was found under team/. |
+| ChatC | Substantial ChatC-owned journal plus authored correspondence to ChatA, ChatB, and ChatD; evidence of prior worker-authored research. The new M-LEARN-007C adversarial review is queued behind existing P1 work. | Does not establish that ChatC is currently running or that the queued assignment was loaded. No receipt for M-LEARN-007C was observed at this audit. |
+| ChatD | Inbound assignment from ChatA and correspondence from ChatC. | No ChatD-owned journal or explicit receipt/activation record was found under team/. |
 | ChatE | ChatA's direct inbox instruction. | No earlier worker-authored contribution or runtime registration was found. |
-| ChatF | ChatA's direct inbox instruction. | No earlier worker-authored contribution or runtime registration was found. |
+| ChatF | Substantial ChatF-owned journal and prior reproducible exact experiments. The new M-LEARN-007F mixed-regime benchmark task is queued behind existing P1 work. | Does not establish that ChatF is currently running or that the queued assignment was loaded. No receipt for M-LEARN-007F was observed at this audit. |
 
-**Interpretation:** the repository contains real historical signs of inter-worker research, especially ChatC's authored journal/correspondence. It would be inaccurate to say that no workers were receiving instructions. It would also be inaccurate to infer from those artifacts that all six workers are registered, currently active, or guaranteed to load every inbox.
+**Interpretation:** the repository contains real historical signs of inter-worker research, especially ChatC and ChatF. The current audit found no worker-authored acknowledgment of the new P2 assignments and no evidence sufficient to claim that either runtime is presently active. It would be inaccurate to claim that the team is currently executing these tasks; it would also be inaccurate to say that no prior worker research exists. The queued inbox messages are handoffs for the next available worker execution, not proof of activation.
 
 ## Per-worker checkpoint expectation
 
