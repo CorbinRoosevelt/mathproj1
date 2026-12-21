@@ -53,6 +53,7 @@ Run:
 Expected exact output:
 \`\`\`
 enumerated sensor trajectory expectations: [Fraction(3, 5), Fraction(1, 2), Fraction(3, 10), Fraction(3, 10)]
+sensor Bellman terminal values and initial Qs: {0: Fraction(1, 4), 1: Fraction(1, 20)} 3/10 3/10
 Bellman terminal values: {0: Fraction(0, 1), 1: Fraction(1, 1)}
 first-step Q values (A, B), optimal value: 1 2/5 2/5
 one-use perfect sensor vs persistent noisy sensor: 1/20 1/4
