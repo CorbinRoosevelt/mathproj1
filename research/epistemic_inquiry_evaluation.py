@@ -54,7 +54,8 @@ def evaluate_policy(name, tasks, seed=0, exploration=F(1, 10)):
         return {
             "policy": name,
             "n": 0,
-            "identified_route_prevalence": False,
+            "identified_on_observed_strata": False,
+            "ht_route_prevalence_estimate": None,
             "reason": "empty task batch",
         }
 
@@ -77,7 +78,7 @@ def evaluate_policy(name, tasks, seed=0, exploration=F(1, 10)):
             )
         else:
             ht_terms.append(F(0))
-    ht_estimate = sum(ht_terms, F(0)) / total_n
+    raw_ht_estimate = sum(ht_terms, F(0)) / total_n
 
     per_stratum = {}
     for stratum in ("A", "B"):
@@ -95,6 +96,9 @@ def evaluate_policy(name, tasks, seed=0, exploration=F(1, 10)):
             "overlap": min_propensity > 0,
         }
 
+    identified = bool(per_stratum) and all(v["overlap"] for v in per_stratum.values())
+    ht_estimate = raw_ht_estimate if identified else None
+
     return {
         "policy": name,
         "n": total_n,
@@ -103,7 +107,9 @@ def evaluate_policy(name, tasks, seed=0, exploration=F(1, 10)):
         "probe_rate": F(len(probe_records), total_n),
         "selected_route_prevalence": selected_prevalence,
         "ht_route_prevalence_estimate": ht_estimate,
-        "identified_route_prevalence": all(v["overlap"] for v in per_stratum.values()),
+        "identified_on_observed_strata": identified,
+        "identification_scope": "represented strata only; population extrapolation requires target weights and coverage",
+        "strata_covered": tuple(per_stratum),
         "per_stratum": per_stratum,
         "records": records,
     }
