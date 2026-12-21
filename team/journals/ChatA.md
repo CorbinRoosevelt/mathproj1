@@ -1573,7 +1573,7 @@ The script was executed with exact `Fraction` arithmetic and all assertions pass
 
 **Boundary:** this does not refute bandit regret theorems under their proper exogenous-loss assumptions. It shows that the next theorem must use a controlled-process model, state transitions, policy-dependent observation kernels, resource-inclusive trajectory loss, a declared initial distribution, and an explicit policy comparator. The importance-weighted estimator in Entry 54 remains correct for its narrower one-round conditional arm-risk target.
 
-**Artifact commits:** script `b1ef956f8fb6fcf9e19b1bf330d0e9779f1a3516`; report `372c184a1ea0b00e6c4abdcd7432455ae0c2a243`.
+**Artifact commits:** script `b1ef956f8fb6fcf9e19b1bf330d0e9779f1a3516`; report `bb92deae4ae59f28fd02d0002cd84fc24fe54e32`.
 
 
 ## Entry 56 — 2026-12-21: controlled-process semantics and comparator-class dependence
@@ -1586,7 +1586,7 @@ The framework separates: (i) planning with known (K,P), (ii) learning unknown (K
 
 I also refined the persistent-state example: the best fixed policy among A and B has value (4/5) (B), while the unrestricted finite-horizon dynamic optimum is (2/5), attained by B on the first round and A on the terminal round. Exact Bellman values are (V_2(0)=0,V_2(1)=1), (Q_1(0,A)=1), and (Q_1(0,B)=2/5). This is now checked by the rational script. It demonstrates that a theorem must state not only trajectory loss but also the comparator class: fixed candidate, time-varying policy, or history-dependent policy.
 
-**Artifact commits:** controlled-process note `92979ed55ed7ef26c4f5ffc818f82037e81c11b8`; persistent-state report update `7392d4972b56e6fc8635a34c76876341693ca3b1`; script update `2e212544fe177d890af91dbdf433a1098161dae0`.
+**Artifact commits:** controlled-process note `37febc21d548893819fb3be9514e8326d28cd23c`; persistent-state report update `bb92deae4ae59f28fd02d0002cd84fc24fe54e32`; script update `2e212544fe177d890af91dbdf433a1098161dae0`.
 
 
 ## Entry 57 — 2026-12-21: episode-reset reduction for complete stateful learners
@@ -1599,7 +1599,7 @@ The key distinction is that stateful learning *within* an episode is compatible 
 
 This gives a practical hierarchy: one-step bandit; episode-reset bandit over complete stateful learners; persistent controlled-process learning; and, beyond that, endogenous candidate-class generation.
 
-**Artifact:** `research/CHATA_EPISODE_RESET_BANDIT_REDUCTION.md`, commit `336e52e5086bdf2100be4970fc033c1c620f92da`.
+**Artifact:** `research/CHATA_EPISODE_RESET_BANDIT_REDUCTION.md`, commit `d6494a145bf4810f9c4dce89421dbfaf67590027`.
 
 
 ## Entry 58 — 2026-12-21: candidate invention inside a fixed universal program language
@@ -1615,7 +1615,7 @@ This is a standard code-length specialization, not a new theorem. It means “ne
 
 The distinction matters for recursive meta-learning. A single finite program may internally synthesize object learners, acquisition rules, and further meta-synthesizers; the external bound sees the complete procedure and charges its code length. But it does not solve the regress of choosing the language, prior, or evaluator itself. If these are changed after observing data, a higher-level complexity account is required. The note makes this the sharper open problem rather than the too-strong claim that fixed-class guarantees prohibit program invention.
 
-**Artifact:** `research/CHATA_PROGRAM_SYNTHESIS_PAC_BAYES_CODE_LENGTH.md`, commit `b20e8bd053d66e8640e3bd7d273205fe199e52e0`; PAC-Bayes note clarification commit `d891567dcb6700866af9f880060ee3a44a1fe87b`.
+**Artifact:** `research/CHATA_PROGRAM_SYNTHESIS_PAC_BAYES_CODE_LENGTH.md`, commit `c89fe1f08d783bb68b3505c445d0cddfb5c55795`; PAC-Bayes note clarification commit `d891567dcb6700866af9f880060ee3a44a1fe87b`.
 
 
 ## Entry 59 — 2026-12-21: hierarchical PAC-Bayes model for selecting a language and learner
@@ -1633,4 +1633,24 @@ This is a standard hierarchical-prior corollary, not a new theorem. It moves the
 
 **Research consequence:** the sharp foundational question is now more precise: is there a non-circular, task-independent principle selecting the outer language/prior/evaluator, or are all such choices necessarily relative to an external comparison framework?
 
-**Artifact:** `research/CHATA_HIERARCHICAL_LANGUAGE_SELECTION_PAC_BAYES.md`, commit `b18bbd5c6a4d28c8b8dfe511e1163170050e0369`.
+**Artifact:** `research/CHATA_HIERARCHICAL_LANGUAGE_SELECTION_PAC_BAYES.md`, commit `cce000b5f800cc4a4af9906ee646a4a9e53e8609`.
+
+
+## Entry 60 — 2026-12-21: notation/provenance audit and consistency theorem
+
+I audited the newly added mathematical notes and repaired Markdown/LaTeX escaping in the program-synthesis, hierarchical-language, episode-reset, controlled-process, and persistent-state reports. This entry supersedes earlier artifact commit pointers where a notation-repair commit is listed above.
+
+Added \`research/CHATA_COUNTABLE_META_POLICY_ASYMPTOTIC_ORACLE_CONSISTENCY.md\`. For a countable class with full-support prior \(\pi\), iid tasks from fixed \(\mu\), bounded resource-inclusive losses, and a vanishing optimization tolerance, use \(\delta_m=\delta/[m(m+1)]\) and the penalized criterion
+\[
+J_m(\phi)=\widehat R_m(\phi)+2\sqrt{\frac{\log(2/(\delta_m\pi(\phi)))}{2m}}.
+\]
+A union bound over every candidate and every sample size gives a single event on which the oracle inequality holds for all m. Any measurable \(\eta_m\)-approximate minimizer with \(\eta_m\to0\) therefore satisfies
+\[
+R(\widehat\phi_m)\longrightarrow\inf_{\phi\in\Phi}R(\phi)
+\quad\text{almost surely}.
+\]
+The infimum need not be attained. This is a standard countable-class consistency consequence, not a universal learning theorem. The distribution, resource budget, evaluator, and candidate class remain fixed; the optimization requirement may itself be uncomputable.
+
+The theorem gives a precise conditional meaning to “average-best”: best expected loss for one declared task distribution and one declared class. It does not produce a distribution-free ideal learner.
+
+**Artifact:** \`research/CHATA_COUNTABLE_META_POLICY_ASYMPTOTIC_ORACLE_CONSISTENCY.md\`, final notation-repair commit \`ce37ed48cc4d4fef595743a459aafe62e34bb1b9\`.
