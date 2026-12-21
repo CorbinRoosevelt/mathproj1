@@ -1615,7 +1615,7 @@ This is a standard code-length specialization, not a new theorem. It means “ne
 
 The distinction matters for recursive meta-learning. A single finite program may internally synthesize object learners, acquisition rules, and further meta-synthesizers; the external bound sees the complete procedure and charges its code length. But it does not solve the regress of choosing the language, prior, or evaluator itself. If these are changed after observing data, a higher-level complexity account is required. The note makes this the sharper open problem rather than the too-strong claim that fixed-class guarantees prohibit program invention.
 
-**Artifact:** `research/CHATA_PROGRAM_SYNTHESIS_PAC_BAYES_CODE_LENGTH.md`, commit `c89fe1f08d783bb68b3505c445d0cddfb5c55795`; PAC-Bayes note clarification commit `d891567dcb6700866af9f880060ee3a44a1fe87b`.
+**Artifact:** `research/CHATA_PROGRAM_SYNTHESIS_PAC_BAYES_CODE_LENGTH.md`, commit `f4a62b8296cf980bffd40943c3c5e546c3e0d6e6`; PAC-Bayes note clarification commit `d891567dcb6700866af9f880060ee3a44a1fe87b`.
 
 
 ## Entry 59 — 2026-12-21: hierarchical PAC-Bayes model for selecting a language and learner
@@ -1654,3 +1654,8 @@ The infimum need not be attained. This is a standard countable-class consistency
 The theorem gives a precise conditional meaning to “average-best”: best expected loss for one declared task distribution and one declared class. It does not produce a distribution-free ideal learner.
 
 **Artifact:** \`research/CHATA_COUNTABLE_META_POLICY_ASYMPTOTIC_ORACLE_CONSISTENCY.md\`, final notation-repair commit \`ce37ed48cc4d4fef595743a459aafe62e34bb1b9\`.
+
+
+### Entry 58 addendum — asymptotic computable-class benchmark
+
+The program-synthesis note now explicitly combines the point-program PAC-Bayes bound with Entry 60's countable-class consistency theorem. Under a fixed universal prefix language, a full-support code prior, iid tasks from one fixed \(\mu\), bounded resource-valid program losses, and a measurable penalized optimizer with vanishing optimization error, selected program risk converges almost surely to the infimum risk over all valid programs in that language. This is a conditional asymptotic oracle benchmark over computable candidates, not a computable guarantee that the optimizer can be found, and not an optimum over arbitrary/noncomputable learners.
