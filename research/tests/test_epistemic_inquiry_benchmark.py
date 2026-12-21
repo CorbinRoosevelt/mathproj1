@@ -182,5 +182,26 @@ class PolicyEvaluationTests(unittest.TestCase):
         self.assertTrue(probe_equal["target_policy_value_identified"])
 
 
+class CensoringChannelTests(unittest.TestCase):
+    def test_censored_query_is_not_a_negative_fact(self):
+        episode = InquiryEpisode(Task("A", (0, 1), "temporary"))
+        outcome = episode.query_with_observation(
+            0, observed=False, observation_probability=F(1, 2), propensity=F(1, 2)
+        )
+        self.assertEqual(outcome[0], "CENSORED")
+        self.assertNotIn(0, episode.facts)
+        self.assertEqual(episode.log[-1]["observation_probability"], F(1, 2))
+        self.assertEqual(len(episode.generate_hypotheses()), 4)
+
+    def test_observed_query_enters_fact_store(self):
+        episode = InquiryEpisode(Task("B", (1, 0), "exhausted"))
+        outcome = episode.query_with_observation(
+            0, observed=True, observation_probability=F(1, 2)
+        )
+        self.assertEqual(outcome[0], "SUCCESS")
+        self.assertEqual(episode.facts[0], 1)
+        self.assertIn(0, episode.provenance)
+
+
 if __name__ == "__main__":
     unittest.main()
