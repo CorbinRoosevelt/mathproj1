@@ -146,7 +146,10 @@ class InquiryEpisode:
         return {
             "propensities_valid": propensities_valid,
             "provenance_complete": provenance_complete,
-            "all_actions_logged": all(\n                event.get("step") == i and "action" in event and "outcome" in event\n                for i, event in enumerate(self.log)\n            ),
+            "all_actions_logged": all(
+                event.get("step") == i and "action" in event and "outcome" in event
+                for i, event in enumerate(self.log)
+            ),
             "stopped": self.stopped,
             "verified": self.verified,
             "cost": self.cost,
