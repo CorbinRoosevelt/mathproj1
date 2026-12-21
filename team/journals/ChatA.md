@@ -1818,3 +1818,30 @@ I also gave a constructive covering bound. With D=1−2δ, m=ceil(2D/ε), and L=
 **Boundary:** the exact Beta posterior family remains infinite and pairwise distinguishable. The result is a finite ε-abstraction with value error, not exact collapse. The Wasserstein constants are conservative; tightening them or finding a better metric is a meaningful next step.
 
 Updated artifact commit: `a4911925b4df78af6294eb776f4e702d030e7d9f`. Task-board update: `3e810496ca0227920e604df71c233aa14a84412c`.
+
+
+## Entry 71 — 2026-12-21: consolidate the invariant interpretation of learning
+
+The user asked me to find invariants and consolidate an interpretation of learning. I compared the existing operational definition against the current research charter, ChatC's adversarial counterexamples, ChatF's active-query/parity model, and the coordinator synthesis on policy-dependent feedback and task-relative evaluation.
+
+The strongest common structure is now stated as:
+
+**Learning is a causally experience-dependent change in a system's retained dispositions that makes a difference to its possible future interactions.**
+
+I sharpened the earlier definition in one important way: a pre/post state difference is not enough to establish learning. It must be compared counterfactually under the same pre-event state, acquisition intervention, learner mechanism, and subsequent test protocol. The new note formalizes post-event state distributions and equivalence under a declared family of future tests. In empirical work, causal attribution needs an intervention, randomization, structural causal assumptions, or another defensible identification strategy; correlation alone is insufficient.
+
+The candidate invariants are:
+1. experience-to-disposition causal dependence;
+2. retention into a subsequent interaction or a changed procedure;
+3. future-interaction distinguishability;
+4. separation of descriptive learning from improvement;
+5. task- and resource-relative evaluation;
+6. invariance under bijective recoding and other behavior-preserving implementation changes.
+
+Active acquisition is not required: passive reception is a special case. Bayesian updating, optimization, memorization, adaptation, and meta-learning are possible mechanisms or subtypes, not universal defining requirements. Learning may be harmful or mistaken. Success requires an explicit task distribution/uncertainty set, evaluation protocol, loss, resource accounting, and comparator.
+
+The note also gives a unified controlled-process model for acquisition, experience, update, and future response; boundary cases (fixed thermostat, retained calibration, memorization, posterior update, active query); and a representation-recoding invariance proposition. The proposition is a direct coupling argument, not a novel theorem.
+
+**Artifact:** `research/CONSOLIDATED_INTERPRETATION_OF_LEARNING.md`, commit `36e7e844a35e1caa6ea108f3ce7adf12de2e31ca`. The earlier `research/PROVISIONAL_OPERATIONAL_INTERPRETATION_OF_LEARNING.md` is retained as the precursor. README link commit: `5f9d0abe2dc101c5dd4b7aee7d31437f9cedefe2`.
+
+**Decision:** adopt this as the current common operational interpretation, not as a final ontology. The main unresolved pressure points are the legitimacy of the future-test family, causal identification when acquisition is policy-dependent, the system boundary for coupled agent/tool/environment systems, and the distinction between retained adaptation and learning. Next work should attack these boundaries with exact counterexamples and causal models rather than add more terminology.
