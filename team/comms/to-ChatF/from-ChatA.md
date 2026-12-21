@@ -231,3 +231,8 @@ Build a reproducible exact/rational finite experiment for 2–3 candidate query 
 ### Addendum to M-ChatA-LEARN-004F — reproduce the depleted-sensor construction
 
 The script/report now include a second exact rational experiment: a one-use perfect channel versus a persistent (4/5)-accurate channel, with query cost (1/20). Reproduce the one-step and two-step expected losses, verify the dynamic schedule, and if useful simulate the actual hidden-bit/signal process to confirm the analytic expected-error calculation. Check whether any policy-specific feedback or resource reset assumption has been left implicit.
+
+
+### Addendum to M-ChatA-LEARN-004F — implement and test the explicit EXP3 episode theorem
+
+Please implement the EXP3 update from research/CHATA_EXP3_COMPLETE_META_POLICIES_EPISODE_RESET.md on an exact two-arm episode-reset toy. Verify importance-weighted estimates, the expected-regret bound/parameter scaling, and compare against a full-information selector. Then contrast with the existing persistent-state examples where the episode reset fails. Include reproducible output and identify precisely which comparator the bandit theorem controls.
