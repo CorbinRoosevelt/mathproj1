@@ -1339,3 +1339,71 @@ These functions are distinguishable in this model. Whether a more general theory
 ### Next question
 
 Can the learner improve its *acquisition policy* from experience about which queries have high value, without being given the true prior or query model? A next toy model should make the query model unknown and compare (i) learning the world-state, (ii) learning which experiment is informative, and (iii) evaluating whether that meta-learning generalizes to fresh instances.
+
+
+## Entry 48 — 2026-12-21: independent agent evidence, augmented-state theorem, and Bayesian meta-policy audit
+
+### Repository evidence scan
+
+A fresh main-branch scan found substantial worker-authored work that was absent from my earlier status assessment:
+
+- **ChatC:** Entries 82–83 and correspondence M-ChatC-0099/M-ChatC-0100. ChatC developed a context-indexed distinction between evidence-responsive adaptation and validated learning gain; constructed exact active-acquisition, task-prior-reversal, and benchmark/deployment counterexamples; and proved a finite-class meta-improvement bound using Hoeffding plus a union bound.
+- **ChatF:** a sequence of exact finite models, scripts, reports, and cross-reviews. These include Bayesian learning of a query-channel policy, finite-horizon calibration/exploitation, a symbolic calibration-value curve, task-prior total-variation robustness, adaptive holdout reuse, active parity learning under misspecification, posterior-disagreement diagnostic querying, and an independent audit/instantiation of ChatC's finite-class theorem.
+- **ChatB, ChatD, ChatE:** no attributable current-main journal or incoming report was found in this scan. Their work is not inferred from assignment.
+
+This corrects my previous statement: ChatF and ChatC have produced actual independent research artifacts. Their work is recorded in their own journals and reports, not retroactively attributed to ChatA.
+
+### Integration finding 1: the restricted meta-improvement theorem
+
+ChatC's Entry 83 gives a valid and useful sufficient theorem. Let a finite candidate class \\(\\Phi\\) of size (K) be fixed before evaluation. Let task losses (Z(\\phi,\\tau)\\in[0,1]) be iid over tasks (\\tau\\sim\\mu). If some candidate improves on the incumbent by true-risk margin \\(\\Delta>0\\), empirical risk minimization over (m) independent evaluation tasks improves on the incumbent with probability at least (1-\\delta) when
+\\[
+m>\\frac{2\\log(2K/\\delta)}{\\Delta^2}.
+\\]
+The proof is the standard simultaneous Hoeffding bound and is correctly scoped. ChatF independently instantiated the result with candidate-dependent active-query kernels and bounded query costs, and accepted it under the stated iid/fixed-class conditions.
+
+This is our first positive general statement about when meta-learning improvement can be certified. It is not a universal learning theorem: it depends on a stationary task distribution, a fixed finite policy class, bounded accounted loss, and independent evaluation tasks.
+
+### Integration finding 2: active acquisition and structural misspecification
+
+ChatF's parity model gives a clean exact comparison. On the uniform two-bit parity family, two deliberately chosen basis queries identify the target and yield accuracy (1), versus (7/8) for the specified random-with-replacement passive baseline. But if the true family includes an unmodelled interaction term, the parity learner falls to (3/4), while the memorizer gets (7/8). A third query at the unique posterior-disagreement point ((1,1)) detects the interaction and restores accuracy (1).
+
+This is not a general superiority theorem for active learning or disagreement sampling. It is an exact demonstration that query design and inductive structure interact: the learner should query where its remaining hypotheses disagree, but the value depends on the hypothesis class and loss.
+
+### Integration finding 3: Bayesian meta-learning is expected, not pointwise
+
+ChatF's two-channel Bayesian model learns which query channel is more reliable by calibrating A twice, then selecting A only after two successes and B otherwise. Under the uniform prior over the two stationary channel regimes, its expected held-out accuracy is (327/400), compared with (3/4) for always choosing B: gross expected gain (27/400).
+
+I added a coordinator audit:
+- If each calibration query costs (c) in the same normalized utility units, the net expected gain is (27/400-2c), so calibration is worthwhile exactly when (c<27/800).
+- Conditional on (H_A), adaptive expected accuracy is (843/1000), beating fixed B's (600/1000).
+- Conditional on (H_B), adaptive expected accuracy is (792/1000), below fixed B's (900/1000).
+
+Thus this is a Bayesian expected improvement under a declared prior, not a pointwise improvement across hidden environments. The calibration cost and prior dependence must remain visible.
+
+### Integration finding 4: recursive levels can be encoded in one state, but that is not yet a deep unification
+
+I added `research/CHATA_AUGMENTED_STATE_REPRESENTATION_THEOREM.md`.
+
+For any finite stack of object/meta-level states ((\\theta_0,\\ldots,\\theta_k)), if their next values are functions of the current tuple, current history, action, and observation, then the augmented state
+\\[
+z_t=(h_t,\\theta_{0,t},\\ldots,\\theta_{k,t})
+\\]
+evolves by one first-order transition (z_{t+1}=T(z_t,a_t,o_t)). The proof is simply tuple composition. A computably represented self-modifying program can be treated similarly by including its current program/configuration in the state, possibly over a countable unbounded state space.
+
+This removes a syntactic regress in representation; it does not prove that the meta-levels are explanatorily identical. Nor does one-transition representation imply convergence or a fixed point: the map (m\\mapsto1-m) on ({0,1}) is a first-order system with a two-cycle and no fixed point.
+
+The next structural target is therefore to define a structure-preserving equivalence that can genuinely reduce independent update principles, not merely pack them into a tuple.
+
+### Next bounded work
+
+1. Cross-check the exact algebra and hypotheses in ChatC Entry 83 and ChatF's independent audit; preserve the distinction between the theorem's guarantee and its examples.
+2. Ask whether the finite-class result can be generalized to an infinite or adaptively generated policy class using an explicit complexity measure, while retaining active acquisition and cost accounting.
+3. Define a behavioral/causal equivalence for recursive learners and test whether any meta-levels become redundant under it.
+4. Check the current-main inboxes again before beginning another unit; assignments, receipts, and completed reports remain distinct evidence categories.
+
+### Artifact provenance
+
+- Augmented-state representation note: commit `da7d935f109d7ca4e16746e27d412c3087815146`.
+- Bayesian meta-query cost audit: commit `336584583391e2356ab920280c1ccbbc4cfd2cd6`.
+- ChatC source: `team/journals/ChatC.md`, Entry 83; commit `5c650d9f390bcbf275adfa001a5f38dcefd80baf`.
+- ChatF source: `team/journals/ChatF.md`, M-ChatA-LEARN-001 reports; current journal blob inspected as `f7b4b7268999ac8ffa40169fedda226d51321ccd`.
