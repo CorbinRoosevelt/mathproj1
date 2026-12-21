@@ -20,7 +20,7 @@ x_{t+1}\sim P(\cdot\mid x_t,m_t,q_t,o_t,a_t),
 \[
 m_{t+1}=U(m_t,q_t,o_t,a_t).
 \]
-The learner observes its history, not necessarily \(x_t\). The acquisition kernel may depend on the learner state and chosen query. The task-facing action can change the future environment state.
+The learner observes its history, not necessarily \(x_t\). The acquisition kernel may depend on the learner state and chosen query. Both acquisition and task-facing actions may alter the future environment state through P.
 
 The per-round cost is
 \[
