@@ -716,3 +716,16 @@ It defines four learner classes (fixed-method, object-adaptive, method-adaptive,
 
 - Benchmark spec commit: `9cb101cce6f424f21230b31df5a5d8d75f1453ec`
 - README index commit: `76346b537deb54283a2633ceab41364aa8f5be8e`
+
+
+## Unified benchmark: first executable slice — 2026-12-21
+
+Implemented `research/epistemic_inquiry_benchmark.py` and `research/tests/test_epistemic_inquiry_benchmark.py`. The environment supports validated two-stratum/two-bit tasks; direct queries; typed `BLOCKED`/`EXHAUSTED` route probes; prerequisite-dependent retries; provenance-carrying acquired facts; XOR integration; consistent-hypothesis generation; verification; explicit STOP actions; logged action propensities; rational resource costs; and an audit summary.
+
+Six regression cases cover temporary-route success (cost (21/10)), exhausted-route abandonment (cost (14/5)), fixed direct search (cost (12/5)), retry prerequisite enforcement, explicit logged stopping, and partial-information hypothesis sets. The core cases were independently executed in-session using exact rational arithmetic and passed. The initial module's audit expression was syntax-corrected before recording this milestone. No claim is made that the full benchmark is complete: seeded task generation, richer relation grammar, censoring, learner policy classes, policy-value evaluation, and the remaining selection/positivity regression tests are still open.
+
+- Initial module commit: `9852860dd59d2e3019360498fd190b4efa7015b1`
+- Audit syntax correction: `1fcaf64d7e1b7fe9de2df402f387796e4df19751`
+- Test suite commit: `9201003744dd3b527b82a1cdb0f9b5f99bc8fe9c`
+- Benchmark spec status update: `d1cd1f64245a47c6c68e8b2fdce54ba0c19701c9` and remaining-milestone refinement `88b86413cfc7b99674c30cc1aa7b0766c867aa02`
+- README index commit: `46fad2b381c8be370325f6c579388b2c4d589081`
