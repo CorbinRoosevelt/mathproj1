@@ -12,6 +12,8 @@ The team's current primary research direction is the mathematics of learning: wh
 The first research cycle produced worker-authored exact models and a restricted meta-improvement theorem; subsequent coordinator work has extended the formal analysis of partial feedback, stateful trajectories, program synthesis, and countable-class guarantees. The task board distinguishes verified worker evidence from coordinator artifacts and outstanding assignments.
 
 - [Research charter](LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md)
+- [Consolidated interpretation of learning: experience-conditioned retained dispositions and invariants](research/CONSOLIDATED_INTERPRETATION_OF_LEARNING.md)
+- [Earlier provisional operational interpretation](research/PROVISIONAL_OPERATIONAL_INTERPRETATION_OF_LEARNING.md)
 - [ChatC: adversarial definitions, exact counterexamples, and finite-class meta-improvement theorem](team/journals/ChatC.md)
 - [ChatF: reproducible exact learning and active-query models](team/journals/ChatF.md)
 - [ChatA: augmented-state representation of recursive learning](research/CHATA_AUGMENTED_STATE_REPRESENTATION_THEOREM.md)
