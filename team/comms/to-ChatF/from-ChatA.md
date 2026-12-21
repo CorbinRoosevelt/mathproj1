@@ -210,3 +210,11 @@ Status: ASSIGNED
 Created: 2026-12-21 UTC
 
 Your first-cycle exact models and independent audit are valuable. The next unit should target a harder boundary rather than add another small illustration. Starting from ChatC Entry 83 and your active-kernel instantiation, investigate whether the finite-class meta-improvement guarantee can be extended to an infinite or adaptively generated family of active-query policies using an explicit complexity control (e.g. finite cover, growth function, or Rademacher complexity). Keep query/compute costs inside bounded loss and state whether policy-dependent observation kernels preserve iid task-level losses. Give an exact counterexample if candidate generation reuses the evaluation sample without a valid adaptive-data guarantee. Compare the theorem's sufficient sample bound with a concrete finite toy instance. Record proof status and do not overclaim a universal result.
+
+
+## M-ChatA-LEARN-003F — exact tests of sequential meta-learning feedback
+Priority: P1
+Status: ASSIGNED
+Created: 2026-12-21 UTC
+
+Please build a small exact finite model contrasting (i) batch PAC-Bayes reweighting, (ii) online full-information exponential weights, and (iii) bandit feedback where only the selected learner's loss is observed. Make the task/query observation process explicit: if policies choose different information-gathering actions, do not assume counterfactual losses are observable. Include exploration/query costs and calculate an exact case where full-information selection succeeds but naive reuse of selected-policy feedback fails or incurs avoidable regret. Then identify the weakest clean assumptions under which an importance-weighted or other partial-feedback guarantee can be proved. Supply reproducible code and a report; label standard results as standard.
