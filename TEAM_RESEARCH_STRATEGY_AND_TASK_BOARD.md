@@ -970,3 +970,10 @@ The team inbox audit still shows no worker-authored receipt for M-LEARN-007C or 
 ### Correlated representation failure — 2026-12-21
 
 The feature-noise model now includes a common item-level dropout case. Shared failure can erase much of the benefit of multiple representations: at p=0.9, c=0.2, and two channels, independent dropout gives recall 300024/390625, while common item-level dropout gives 9639/15625 (one-channel baseline 324/625). This is a stylized exact model; real extractor error correlations still need measurement.
+
+
+### Higher-order composition prototype — 2026-12-21
+
+Added a provenance-preserving indexed join for two-step relation composition. On 1,000 facts with 20 sparse paths and 960 isolated edges, the indexed join performs 20 compatible-pair checks (plus 1,000 index lookups) versus 1,000,000 ordered pair checks for the naive baseline, returning the same 20 candidates. A 20-in/20-out hub produces 400 candidates and 400 join checks, showing the output-sensitive worst case.
+
+The report now accounts for deterministic sorting overhead: join core expected O(E+J), total implementation includes O(E log E + J log J). The grammar is supplied; learning the grammar and validating external truth remain open.
