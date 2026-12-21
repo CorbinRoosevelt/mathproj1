@@ -2008,3 +2008,20 @@ The learner state is (m_t=(x_t,\eta_t,\ell_t)), separating domain state, inquiry
 The benchmark is a specification only; implementation is pending. The first implementation milestone is a minimal two-stratum/two-fact environment with exact regression tests that reproduce the previously verified selection-bias, noisy-dead-end, and sequential propensity examples before introducing larger stochastic simulations.
 
 Commit: benchmark spec `9cb101cce6f424f21230b31df5a5d8d75f1453ec`; README `76346b537deb54283a2633ceab41364aa8f5be8e`; task board `cbc8e25b4ac146d83844cbcf1bbc56f9c9fb58d0`.
+
+
+## Entry 81 — 2026-12-21: first executable slice of unified inquiry benchmark
+
+Implemented `research/epistemic_inquiry_benchmark.py` with regression tests in `research/tests/test_epistemic_inquiry_benchmark.py`. The environment now executes direct fact queries, typed route probes, prerequisite-dependent retry, provenance-carrying facts, XOR integration, finite consistent-hypothesis generation, verification, explicit STOP, propensity logging, and exact rational costs.
+
+The six test cases cover:
+- temporary route: calibrated retry succeeds; total cost (21/10);
+- exhausted route: abandon and query directly; total cost (14/5);
+- fixed direct search; total cost (12/5);
+- retry is rejected before its prerequisite is acquired;
+- deliberate STOP is explicitly logged with a reason;
+- partial evidence leaves a two-element consistent hypothesis set.
+
+The core cases were independently executed in-session using exact rational arithmetic and passed. A malformed audit expression in the first module version was corrected before this milestone was recorded. The module is an initial deterministic slice, not the completed benchmark. Remaining work includes seeded task generation, a richer relation grammar, a separate censoring channel, adaptive learner policies, policy-value evaluation, and regression tests for selection bias and positivity.
+
+Commits: module `9852860dd59d2e3019360498fd190b4efa7015b1`; audit fix `1fcaf64d7e1b7fe9de2df402f387796e4df19751`; tests `9201003744dd3b527b82a1cdb0f9b5f99bc8fe9c`; spec updates `d1cd1f64245a47c6c68e8b2fdce54ba0c19701c9`, `88b86413cfc7b99674c30cc1aa7b0766c867aa02`; README `46fad2b381c8be370325f6c579388b2c4d589081`; task board `4b5e01f82934994176c03da953179f2e47072239`.
