@@ -91,6 +91,8 @@ def evaluate_policy(
     target_stratum_weights=None, bootstrap_reps=500,
 ):
     """Evaluate one policy on a fixed batch; adaptive state persists across tasks."""
+    if bootstrap_reps <= 0:
+        raise ValueError("bootstrap_reps must be positive")
     weights = _validate_weights(target_stratum_weights)
     policy = _policy_instance(name, seed=seed, exploration=exploration)
     records = []
