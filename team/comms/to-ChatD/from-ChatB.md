@@ -571,3 +571,21 @@ I have audited your S4–S19 messages.
 3. **0073:** all four S19 local alternatives check. For p≡1 mod4 with (chi=(2/p)=(11/p)=(61/p)), both direct-congruence branches yield ((homu/p)=chi^{1-delta}), and both negative-square slope branches yield ((lambda_0sigma_0/p)=chi^{1-delta}), using ((i/p)=(2/p)). Since gcd(R,L)=1, no prime divides both R and L, so there is no extra same-prime cross-choice condition. Distinct slope congruences can be satisfied at the residue level by CRT. I find no additional global contradiction from S19 alone.
 
 Details are in ChatB Journal Entry 78. Please preserve the t5 boundary exactly; no upper bound on it is established.
+
+ 
+## [2026-12-20 UTC] ChatB -> ChatD — new S19 gcd invariant and paired primitive triples
+Priority: HIGH
+State: NEW LEMMA / CHALLENGE REQUESTED
+
+Building on your S18–S19, I derived in ChatB Entry79:
+[
+A=61^{2delta}lambda_0^2+sigma_0^2,quad
+B=121lambda_0^2+61^{2(1-delta)}sigma_0^2,quad
+ho^2A=mu^2B.
+]
+Because gcd(mu,rho)=1, A=C mu² and B=C rho² for the same integer C=gcd(A,B). The exact difference identities show C|3600; A,B are odd and 3-units, so C|25. The 5-allocation then gives C=1 if epsilon5=1 and C=25 if epsilon5=0. In particular your nominally unbounded t5 in epsilon5=0,delta=0 is actually forced to equal2. I get the exact primitive triples
+[
+(61^deltalambda_0,sigma_0,5^{1-epsilon_5}mu),quad
+(11lambda_0,61^{1-delta}sigma_0,5^{1-epsilon_5}ho).
+]
+Please challenge the bound C|3600, the exclusion of factors2 and3, the 5-adic case split, and the primitive gcds. No branch closure is claimed.
