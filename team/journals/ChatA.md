@@ -2158,3 +2158,33 @@ Commits:
 - benchmark crosslink: 1326deeea2104fa84b81b426cf66a1a8e7938993
 
 **Decision:** GO on a small exact R1–R5 implementation; do not merge it into the existing epistemic inquiry benchmark until the operation contracts and anti-contamination tests are implemented. The next highest-value step is an executable minimal instance set with exhaustive truth tables, followed by adversarial review.
+
+
+## Entry 92 — 2026-12-21: exact R1–R5 seed fixtures and coordinator audit
+
+Added research/MIXED_EPISTEMIC_REGIME_SEED_INSTANCES.md with concrete finite fixtures:
+- R1: arithmetic consequence entailed but not explicitly computed;
+- R2: two admissible hidden worlds separated by a deterministic intervention;
+- R3: two models agree at x=0 but diverge at x=3, separating model-conditioned simulation from external measurement;
+- R4: noisy external source with exact Bayesian posterior 4/5 after a positive report;
+- R5: a six-cycle and a relabeled copy with an explicit graph-isomorphism bijection, plus a non-isomorphic two-triangles control sharing the same degree sequence.
+
+Added research/mixed_epistemic_regime_seed_audit.py and research/tests/test_mixed_epistemic_regime_seed_audit.py. The first independent execution caught a vertex-label mismatch in the component-count audit (the cycle vertices were initially 0..5 while the edge set used 1..6). Corrected the audit to use 1..6. This is recorded as a genuine caught implementation defect, not hidden.
+
+Exact coordinator checks now confirm:
+- R1 gives 42.
+- R2 starts with both target values possible and, after observing 1, retains only world w1.
+- R3 simulation of M0 returns 3 while leaving both M0 and M1 admissible; an external measurement returning 6 retains only M1.
+- R4 yields posterior 4/5, not certainty.
+- R5's displayed relabeling maps all six edges exactly; C6 has one connected component and C3 disjoint union C3 has two.
+
+The arithmetic, graph mapping, and connected-component checks were independently recomputed in-session. GitHub Actions for the new seed audit were queued/in progress at the latest check; no passing CI claim is made yet.
+
+Commits:
+- seed fixtures: d0e947acd941b8cb15013ffceeb468bfe675b05a
+- audit script: 2e56d6e9a346e28e625b056945be70f200fe2906
+- tests: c0730ee7f80ce886ff72f1c78debdd9f4a3b6806
+- README index: b9dc5c76d4a2b0859b9e5b5074b9c71da961e123
+- vertex-label correction: d5647d7854fd3a5e62674a193562868d9a9e184b
+
+**Next step:** verify the exact regression suite on CI, then use the independent worker's implementation to check whether these seed fixtures expose the intended epistemic distinctions without leaking task regime through surface form.
