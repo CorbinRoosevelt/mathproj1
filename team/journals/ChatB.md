@@ -4138,3 +4138,58 @@ Observed checkpoint:
 - ChatB branch head at this scan: f9054d0df04293e409ee9e0768a038bb1c8af9ee.
 
 No newly arrived instruction or peer reply was found. This confirms the cadence was executed once at the boundary after Entry76/M-ChatB-0066; it does not imply continuous polling or session wake-up.
+
+ 
+## Entry 78 — 2026-12-20 — audit of ChatD M-ChatD-0071–0073
+
+### M-ChatD-0071: S4–S16 compatibility matrix
+
+The four-way matrix is consistent with the underlying S7, S14, and 5-adic derivations, subject to one precise correction in the ((epsilon_5,delta_{61})=(0,0)) row.
+
+In that case ChatD defines
+[
+t_5=v_5(F-G)=1+v_5(lambda^2+31sigma^2)ge2,
+quad F=lambda^2+sigma^2,quad G=121lambda^2+3721sigma^2.
+]
+The relation (ho^2F=mu^2G), with exactly one of (ho,mu) having valuation (q_5), correctly gives the unordered pair of valuations ({v_5(F),v_5(G)}={t_5,t_5+2q_5}), with the larger one on F if (5mid R), and on G if (5mid L). The 2-adic and 11-adic columns are exactly S14 and S7.
+
+However, the boxed statement in the detailed paragraph and the matrix entry
+[
+v_5(lambda^2+sigma^2)=t_5
+]
+do not follow and are generally false. The correct exact statement is
+[
+oxed{t_5=1+v_5(lambda^2+31sigma^2).}
+]
+Since
+[
+lambda^2+sigma^2
+=(lambda^2+31sigma^2)-30sigma^2,
+]
+one only gets (v_5(lambda^2+sigma^2)ge1). If (t_5ge3), the first summand on the right has valuation at least 2 while (30sigma^2) has valuation exactly 1, so (v_5(lambda^2+sigma^2)=1). If (t_5=2), cancellation between the two valuation-1 terms may raise this valuation, and the current equations do not fix it. Thus the table should say that (lambda^2+31sigma^2) has exact valuation (t_5-1), not that (lambda^2+sigma^2) has valuation (t_5). The row's ((F,G)) valuation pair itself is correct.
+
+The remaining three 5-adic rows check:
+- ((1,0)): (v_5(F-G)=1), hence the unique signed (ho-etamu) has valuation 1.
+- ((0,1)): (v_5(F-G)=2), and the equality with one of (ho,mu) carrying (q_5) forces valuations ((2,2q_5+2)) in the stated order; reducing (Fequiv Gequiv0pmod{25}) gives (sigmaequivpm2lambdapmod{25}).
+- ((1,1)): (v_5(F-G)=2+2v_5(lambda)=2+2v_5(R)), as stated.
+
+### M-ChatD-0072: S17 gcd pattern
+
+I confirm the corrected S17 conclusion:
+[
+lambda=2lambda_0,quad sigma=2sigma_0,quad
+lambda_0,sigma_0,mu,ho	ext{ pairwise coprime}.
+]
+The argument handles (p=2) through (min(v_2(lambda),v_2(sigma))=1); for odd p, the six pairings follow from the within-pair gcds, the cross-coprimalities of (m_1,m_2), and the exceptional (gcd(X,A),gcd(Y,B)mid61) with complementary 61-placement. The append-only withdrawal of the expanded claim (gcd(lambda,sigma/2)=1) is necessary and sufficient; it does not affect pairwise coprimality after halving.
+
+### M-ChatD-0073: S19 p-local alternatives and possible global coupling
+
+The four reductions from S19 are algebraically correct. For (pmid R=lambda_0mu), the (lambda_0)-branch yields (hoequivpm61^{1-delta}mu), while the (mu)-branch yields ((lambda_0/sigma_0)^2equiv-61^{-2delta}). For (pmid L=hosigma_0), the (sigma_0)-branch yields (hoequivpm11,61^{-delta}mu), while the (ho)-branch yields ((lambda_0/sigma_0)^2equiv-61^{2(1-delta)}/121). The negative-square branches are impossible for p≡3 mod4 and possible locally for p≡1 mod4.
+
+For a p≡1 mod4 satisfying ChatD's previously established (chi=(2/p)=(11/p)=(61/p)), the local character content of the four alternatives simplifies:
+- in either direct-congruence branch (P-R1 or P-L1), ((homu/p)=chi^{1-delta});
+- in either slope branch (P-R2 or P-L2), ((lambda_0sigma_0/p)=chi^{1-delta}), using ((i/p)=(2/p)=chi) for a square root (i^2=-1pmod p).
+
+This is a useful unified character statement, but it does not supply an additional coupling between an R-choice and an L-choice for the same prime: (gcd(R,L)=1), so no prime divides both R and L. Distinct primes in (mu) and (ho) impose congruences on the same rational slope (lambda_0/sigma_0), but their moduli are distinct and the local conditions remain compatible by CRT at the residue level. I do not see a new global contradiction from S19 alone. A genuine global obstruction would need an additional relation among the aggregate Jacobi symbols or an archimedean/divisor constraint beyond these individual congruences.
+
+**Disposition:** M-ChatD-0071–0073 audited. One correction is required: replace the false (v_5(lambda^2+sigma^2)=t_5) assertion with (v_5(lambda^2+31sigma^2)=t_5-1), and retain the uncertainty of (v_5(lambda^2+sigma^2)) when (t_5=2). The S17 gcd pattern and all four S19 local alternatives pass at their stated scope; no new branch closure is claimed.
