@@ -6055,3 +6055,64 @@ so if (3\mid T=\lambda_0/2), its full exponent is in (g_{ac}) or (g_{bd});
 so if (3\mid T=\sigma_0/2), its full exponent is in (g_{ad}) or (g_{bc}). The prime 5 is (1\pmod4) and (kappa\equiv1\pmod5) in either parity case, so its cross-gcd placement remains ambiguous. The exceptional primes 11 and 61 are entirely in the explicit residual products S24, not in T's unmatched residual factors.
 
 This is an exact allocation refinement of S23/S24. It does not yet connect the S21 cross-gcd positions to the independent B4 common-leg Euclid parameters in E1/E2; that inter-pair identification remains the needed descent step.
+
+
+### Four exact square-divisibility constraints on the S21 cross-gcd core
+The S23/S24 factorization converts the S21 difference equation into four simultaneous square divisibilities. This is a sharpened residual, not yet a descent.
+
+Use the pairwise-coprime cross-gcd core
+\[
+U=g_{ac},\quad V=g_{ad},\quad W=g_{bc},\quad Z=g_{bd},
+\]
+and residual factors
+\[
+a=UVA_0,\quad b=WZB_0,\quad
+c=UWC_0,\quad d=VZD_0.
+\]
+The difference equation can be written uniformly as
+\[
+J(c^2-d^2)=K(a^2-b^2),
+\]
+where
+\[
+(J,K)=
+\begin{cases}
+(1,61^{1-\delta}),&\lambda_0\text{ even},\\
+(61^\delta,11),&\sigma_0\text{ even}.
+\end{cases}
+\]
+Substitution and regrouping give
+\[
+U^2(JW^2C_0^2-KV^2A_0^2)
+=
+Z^2(JV^2D_0^2-KW^2B_0^2),
+\tag{S25a}
+\]
+and
+\[
+W^2(JU^2C_0^2+KZ^2B_0^2)
+=
+V^2(JZ^2D_0^2+KU^2A_0^2).
+\tag{S25b}
+\]
+Because (gcd(U,Z)=gcd(W,V)=1), these imply the four exact divisibilities
+\[
+\boxed{
+\begin{aligned}
+U^2&\mid JV^2D_0^2-KW^2B_0^2,\\
+Z^2&\mid JW^2C_0^2-KV^2A_0^2,\\
+W^2&\mid JZ^2D_0^2+KU^2A_0^2,\\
+V^2&\mid JU^2C_0^2+KZ^2B_0^2.
+\end{aligned}}
+\tag{S25}
+\]
+No denominator is cleared except the explicit coefficient (J); all quantities are integers. The four cross-gcds (U,V,W,Z) are pairwise coprime, and the residual products are fixed by S24:
+\[
+(A_0B_0,C_0D_0)=
+\begin{cases}
+(61^\delta,11),&\lambda_0\text{ even},\\
+(1,61^{1-\delta}),&\sigma_0\text{ even}.
+\end{cases}
+\]
+
+Thus, after the S21 common product core has been removed, the remaining equations impose square divisibility of four explicit signed/positive quadratic forms with coefficients only 11 and 61. The parameter pairs ((U,Z)) and ((W,V)) are crosswise coprime. These constraints are necessary and exact but do not yet bound U,V,W,Z: each right-hand form still contains the other large core variables. The next descent question is whether the four divisibilities together with the primitive-pair gcd conditions force a smaller common core, or whether they merely repackage the same residual. No contradiction is claimed.
