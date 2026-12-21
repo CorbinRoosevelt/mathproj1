@@ -18,8 +18,8 @@ class InformationItem:
     structural_features: tuple[tuple[str, str], ...] = ()
 
     def __post_init__(self):
-        if not self.item_id:
-            raise ValueError("item_id must be nonempty")
+        if not isinstance(self.item_id, str) or not self.item_id:
+            raise ValueError("item_id must be a nonempty string")
         if any(not isinstance(term, str) or not term for term in self.lexical_terms):
             raise ValueError("lexical terms must be nonempty strings")
         if len(set(self.lexical_terms)) != len(self.lexical_terms):
