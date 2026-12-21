@@ -86,6 +86,17 @@ class TypedRelationIndexTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             generate_candidates(items, max_df=1)
 
+    def test_malformed_features_and_kind_filter_are_rejected(self):
+        with self.assertRaises(ValueError):
+            InformationItem("bad-lexical", ("",))
+        with self.assertRaises(ValueError):
+            InformationItem("bad-structural", structural_features=(("mechanism",),))
+        items, _ = planted_dataset()
+        with self.assertRaises(ValueError):
+            generate_candidates(items, feature_kinds="mechanism")
+        with self.assertRaises(ValueError):
+            generate_candidates(items, max_df=2.5)
+
 
 if __name__ == "__main__":
     unittest.main()
