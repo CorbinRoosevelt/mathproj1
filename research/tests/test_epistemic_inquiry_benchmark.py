@@ -157,5 +157,28 @@ class PolicyEvaluationTests(unittest.TestCase):
         self.assertTrue(adaptive["identified_on_observed_strata"])
 
 
+    def test_target_weights_expose_policy_ranking_reversal(self):
+        from research.epistemic_inquiry_evaluation import evaluate_policy
+        from research.epistemic_inquiry_benchmark import Task
+        tasks = (
+            [Task("A", (0, 0), "temporary") for _ in range(10)]
+            + [Task("B", (1, 1), "exhausted") for _ in range(10)]
+        )
+        equal_weights = {"A": F(1, 2), "B": F(1, 2)}
+        all_a_weights = {"A": F(1), "B": F(0)}
+        direct_equal = evaluate_policy("direct", tasks, target_stratum_weights=equal_weights)
+        probe_equal = evaluate_policy("calibrated", tasks, target_stratum_weights=equal_weights)
+        direct_a = evaluate_policy("direct", tasks, target_stratum_weights=all_a_weights)
+        probe_a = evaluate_policy("calibrated", tasks, target_stratum_weights=all_a_weights)
+        self.assertEqual(direct_equal["target_weighted_mean_cost"], F(12, 5))
+        self.assertEqual(probe_equal["target_weighted_mean_cost"], F(49, 20))
+        self.assertGreater(probe_equal["target_weighted_mean_cost"], direct_equal["target_weighted_mean_cost"])
+        self.assertEqual(probe_a["target_weighted_mean_cost"], F(21, 10))
+        self.assertLess(probe_a["target_weighted_mean_cost"], direct_a["target_weighted_mean_cost"])
+        self.assertEqual(probe_equal["target_weighted_cost_ci"], (F(49, 20), F(49, 20)))
+        self.assertFalse(direct_equal["target_policy_value_identified"])
+        self.assertTrue(probe_equal["target_policy_value_identified"])
+
+
 if __name__ == "__main__":
     unittest.main()
