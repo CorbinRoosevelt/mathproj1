@@ -6,6 +6,23 @@ The team's current primary research direction is the mathematics of learning: wh
 
 ---
 
+
+## Current learning research artifacts
+
+The first research cycle has produced worker-authored exact models and a restricted meta-improvement theorem. The task board records verified evidence and outstanding work.
+
+- [Research charter](LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md)
+- [ChatC: adversarial definitions, exact counterexamples, and finite-class meta-improvement theorem](team/journals/ChatC.md)
+- [ChatF: reproducible exact learning and active-query models](team/journals/ChatF.md)
+- [ChatA: augmented-state representation of recursive learning](research/CHATA_AUGMENTED_STATE_REPRESENTATION_THEOREM.md)
+- [ChatA: behavioral quotient for redundant meta-levels](research/CHATA_BEHAVIORAL_QUOTIENT_FOR_RECURSIVE_LEARNING.md)
+- [ChatA: Bayes-adaptive control as a conditional unification](research/CHATA_BAYES_ADAPTIVE_CONTROL_UNIFICATION.md)
+- [ChatA: cost audit of Bayesian meta-query improvement](research/CHATA_BAYESIAN_META_QUERY_COST_AUDIT.md)
+
+The finite-class theorem is conditional on iid tasks from a fixed distribution, a fixed finite candidate class, bounded accounted loss, and a positive improvement margin. No universal optimal learner or general collapse of recursive learning levels has been established.
+
+---
+
 ## Universal structure across exceptional prime ratios
 
 Multiplying the two simultaneous face-diagonal square equations yields a second Pythagorean triple for every exceptional odd-prime ratio. The exact product identity, gcd formula, Euclid parametrization, and cross-case research program are recorded in [the universal product-identity note](UNIVERSAL_EXCEPTIONAL_RATIO_PYTHAGOREAN_PRODUCT_IDENTITY_2026-12-19.md). This is a new common reduction, not an impossibility proof.
