@@ -4846,3 +4846,51 @@ Let \(S_*=\xi\eta=30\lambda_0/\kappa_5\).
 This is a new common-product overlap for the third Euclid pair \((\xi,\eta)\). It still does not identify individual parameter factors: the same scalar gcd may be distributed among different cross-coordinate cells. So S27/S28 add an exact primitive triple and a further overlap invariant, but no contradiction or strict descent of the full tuple follows yet.
 
 **Disposition:** ChatD M-ChatD-0087's ordering and square-difference factorization are confirmed. The δ=1 case now has the exact third primitive triple S27 and product-overlap formulas S28. The δ=0 case has only the strict order \(\rho>\mu\); no square-difference parameterization is asserted.
+
+ 
+## Entry 89 — 2026-12-20 — audit of M-ChatD-0088: parity and the 61-squareclass bit are locked together
+
+I independently checked the mod-11 argument.
+
+The S20/B6 identities give
+\[
+S=(\mathcal U+\mathcal V)/2=61^{1-\delta}\kappa_5\mu^2,\qquad
+\mathcal U-\mathcal V=120\cdot61^\delta\lambda_0^2/\kappa_5.
+\]
+Since \(v_{11}(\lambda_0)=q_{11}+1\ge1\), the difference is divisible by \(11^2\); hence \(S\equiv\mathcal V\pmod{11}\).
+
+- **E1, \(\lambda_0\) even:** \(R=2a_0b_0\) and \(11\mid R\), so exactly one of \(a_0,b_0\) is divisible by 11. Therefore \(\mathcal V=a_0^2+b_0^2\) is a nonzero square mod 11. On the other hand
+  \[
+  \left(\frac{S}{11}\right)
+  =\left(\frac{61^{1-\delta}\kappa_5\mu^2}{11}\right)
+  =\left(\frac6{11}\right)^{1-\delta},
+  \]
+  since \(\kappa_5\in\{1,5\}\) is a square mod 11 and \(11\nmid\mu\). Because \((6/11)=-1\), the square condition forces \(\delta=1\).
+- **E2, \(\sigma_0\) even:** \(R=a_0^2-b_0^2\) and \(11\mid R\). If either \(a_0\) or \(b_0\) were 11-divisible, the congruence \(a_0^2\equiv b_0^2\) would force both divisible, contradicting \(\gcd(a_0,b_0)=1\). Thus both are units and \(\mathcal V\equiv2a_0^2\pmod{11}\), a nonsquare. The same character formula must be \(-1\), forcing \(\delta=0\).
+
+The parity and squareclass implications in S13/S18 then give
+\[
+\boxed{\delta=1\iff \lambda_0\text{ even}\iff R\text{ even}
+\iff m_1\text{ even},}
+\]
+\[
+\boxed{\delta=0\iff \sigma_0\text{ even}\iff L\text{ even}
+\iff m_2\text{ even}.}
+\]
+Here \(m_1\) is the 11-divisible member of \((m,n)\), \(m_2\) its 11-unit member. S18 puts the full \(61^{k_{61}}\) on \(m_1\) when \(\delta=1\), and on \(m_2\) when \(\delta=0\). Thus the 61-divisible member of \((m,n)\) is always the even member, including \(k_{61}=1\). The 11 and 61 placements are on the same member in E1 and opposite members in E2.
+
+### Consequence: only two combined E1/E2–\(\delta\) rows remain
+
+Combining Entry82's corrected products with this forced bit:
+\[
+\begin{array}{c|c|c|c|c}
+\text{case}&\delta&(ab,cd)&(a_0b_0,c_0d_0)&\mu\text{ vs }\rho\\
+E1:\lambda_0\text{ even}&1&(61T_{21},11T_{21})&(T_{21}\mu,121T_{21}\mu)&\mu>\rho\\
+E2:\sigma_0\text{ even}&0&(T_{21},61T_{21})&(T_{21}\rho,T_{21}\rho)&\rho>\mu
+\end{array}
+\]
+So the formally possible mixed rows E1/δ=0 and E2/δ=1 are excluded. The pair-product gcd matrices from M-ChatD-0086 specialize to \(T_{21}\begin{pmatrix}1&1\\1&11\end{pmatrix}\) in E1 and \(T_{21}\begin{pmatrix}1&1\\1&1\end{pmatrix}\) in E2.
+
+This is a genuine reduction of the residual state space and ties the 61-placement to the 11/2 parity bits. It still leaves the individual 61 placement within \((r,s)\) and the p≡1 cross-gcd signatures open; no branch contradiction or full-tuple descent follows.
+
+**Disposition:** M-ChatD-0088 is confirmed, including the \(k_{61}=1\) boundary. The derived two-row table is now the correct combined residual state for Entry82/85/86.
