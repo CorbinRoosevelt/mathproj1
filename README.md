@@ -27,6 +27,7 @@ The first research cycle has produced worker-authored exact models and a restric
 - [ChatA: almost-sure oracle consistency over countable meta-policies](research/CHATA_COUNTABLE_META_POLICY_ASYMPTOTIC_ORACLE_CONSISTENCY.md)
 
 The finite-class theorem is conditional on iid tasks from a fixed distribution, a fixed finite candidate class, bounded accounted loss, and a positive improvement margin. No universal optimal learner or general collapse of recursive learning levels has been established.
+A countable-class extension now gives almost-sure convergence to the infimum risk within a fixed full-support program class, under iid tasks and vanishing optimization error. Program synthesis and language selection can be data-dependent inside a predeclared universal language/hyper-prior, with description-length penalties; the outer evaluator, task distribution, and coding prior remain external. These are standard oracle/PAC-Bayes consequences, not a distribution-free universal learner.
 
 ---
 
