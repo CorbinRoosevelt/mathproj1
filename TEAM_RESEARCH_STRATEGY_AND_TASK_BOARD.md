@@ -69,6 +69,7 @@ Two further coordinator notes sharpen the recursive candidate-generation boundar
 - `research/CHATA_HIERARCHICAL_LANGUAGE_SELECTION_PAC_BAYES.md`: the learner may also choose among a predeclared countable family of languages using a hyper-prior, but the outer prior/evaluator remains external. Both are standard PAC-Bayes specializations, not novelty claims.
 - `research/CHATA_COUNTABLE_META_POLICY_ASYMPTOTIC_ORACLE_CONSISTENCY.md`: with iid tasks from a fixed distribution, bounded loss, full-support prior on a countable class, and vanishing optimization error, penalized selection converges almost surely to the class's infimum risk. This is conditional oracle consistency, not distribution-free universality.
 - `research/CHATA_COORDINATOR_SYNTHESIS_LEARNING_RECURSIVE_IMPROVEMENT_2026-12-21.md`: integrated synthesis and current GO/NARROW/REJECT decisions; the main open bottleneck is trajectory-level guarantees under persistent state and policy-dependent partial feedback.
+- `research/CHATA_UNIVERSAL_MACHINE_INVARIANCE_META_LEARNING.md`: for a common computable policy class, universal prefix-machine code penalties differ only by additive compiler constants, so the asymptotic oracle benchmark is invariant; strict machine-specific resource caps remain a caveat.
 
 Additional formalization and literature tasks:
 
