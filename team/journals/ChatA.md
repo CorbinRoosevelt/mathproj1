@@ -1742,3 +1742,17 @@ I added a concrete positive example to the symmetry note. On the one-sided chain
 
 This shows that the one-sided boundary does not rule out all exact compression. The possible outcome need not be a single state: there may be a finite residual phase structure. The case \(k=1\) gives total level collapse; \(k>1\) retains an observable periodic invariant. This is a deliberately simple exact example, not a model of a real meta-learner. The open task remains to derive (or refute) periodic/equivariant structure from actual recursive-learning semantics rather than assume it.
 
+
+
+## Entry 66 — 2026-12-21: reframe recursive improvement as one information-state-invariant process
+
+The user's proposed simplification changes the main target in a productive way. Rather than seek an infinite stack of meta-learners whose rules evolve as information accumulates, seek one fixed learning process that is defined for every reachable information state. Its knowledge, posterior, memory, and selected actions may change; its governing acquisition/update/decision rule does not.
+
+I added `research/CHATA_INFORMATION_STATE_INVARIANT_LEARNING_PROCESS.md`. It formalizes a state-conditioned stationary process with one acquisition kernel, one state-update kernel, and one decision rule. It distinguishes rule invariance from the much stronger and generally undesirable demand that actions remain identical when knowledge changes. A refinement-commutation condition is recorded as a stronger candidate notion, still requiring a careful choice of admissible representation maps.
+
+The standard anchor is finite discounted Markov decision theory: Bellman contraction yields a stationary deterministic optimal policy under finite-state/action, time-homogeneous, bounded-reward, discounted assumptions. Belief-state reduction supplies a corresponding prototype for partially observed problems; Bayesian model uncertainty can be included in the information state under a fixed model family/prior. These are established control results, not a new learning theorem.
+
+The key caveat is that “best” is relative to a declared task/model family, prior or uncertainty set, objective, acquisition/computation costs, and resources. A stationary policy can be optimal across all times for a fixed control problem while no single task-independent policy is best across arbitrary environments. Also, if the learner changes its evaluator, semantics, or outer representation language, it must account for that change inside the fixed process or acknowledge that the governing process changed.
+
+**Decision:** prioritize the information-state-invariant formulation over further abstract level-shift work. The next theorem target is to characterize when one stationary state-conditioned rule is simultaneously optimal across all reachable information states in a specified family, especially when acquisition changes future information and interventions alter persistent state. Do not claim the infinite regress is solved; the fixed-rule architecture is now the leading hypothesis to test.
+
