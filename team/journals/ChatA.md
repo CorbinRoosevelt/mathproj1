@@ -1961,3 +1961,20 @@ The note also distinguishes deliberate stopping (an action included in the path 
 Commits: script `19392a9f53cdfe8906301554b6be8f63ac670192`, strengthened script `1d1a141f713f55f942cbf3941d26b902443242a9`, note `0790ec197520f70ae3e6bc802330d2b1140168d7`, README `d46ef8bda752d71d3ecbda28600d5f568811fe1d`, task board `2c79ecf4316cfbbcdd7f9d0bd2c7e4e608770dc3`.
 
 **Next task:** add an explicit stop action and a separate censoring indicator to the finite-horizon process. Compare (i) fully logged policy stopping, (ii) conditionally independent censoring with known observation probabilities, and (iii) informative unlogged censoring. Identify exactly which terms must enter the likelihood ratio and which missingness assumptions are indispensable.
+
+
+## Entry 78 — 2026-12-21: intentional stopping and censoring are different evidence events
+
+Added an exact missing-data boundary analysis. Deliberate policy stopping is an observed `STOP` action and must be included in the action likelihood ratio when evaluating another policy. Censoring is missing outcome/record information and needs its own observation model. Under known conditional independent observation probability (g(H,A)>0), inverse-observation weighting (CY/g(H,A)) recovers the conditional outcome mean in expectation.
+
+An exact counterexample shows the limit: one world has (P(Y=1)=1/2) and observes each outcome with probability (1/2); another has (P(Y=1)=1/4), observes every positive and one-third of negatives. Both yield the same observed law (positive observed mass (1/4), negative observed mass (1/4), missing mass (1/2)), despite different latent means. Informative unlogged censoring is not identified by the observed data alone.
+
+Artifacts:
+- `research/INQUIRY_STOPPING_VERSUS_CENSORING.md`
+- `research/scripts/inquiry_stopping_vs_censoring.py`
+
+The exact rational calculations were independently executed in-session and passed. The key epistemic-method implication is that a learner must separately record chosen stopping, failed acquisition, missing records, and externally unavailable observations; otherwise it can misdiagnose both its environment and its own inquiry skill.
+
+Commits: script `472382078f8b223bc4743d75e8663a480c6d6163`; note `f06b2f8d7ef40e2351ed30dcabd1ae1d27930fb8`; README `3a229f2c242cadf8208781fe6603c06116f85148`; task board `5b49db7708b6d3b398074b31145cf0c27b1c3482`.
+
+**Next task:** revise the consolidated learning interpretation and epistemic-method profile to include a learner's retained capacity to preserve query propensities, stopping reasons, failure types, and censoring status for valid future self-evaluation.
