@@ -20,7 +20,7 @@ allows a two-step path \((a,\text{PARENT},b)\), \((b,\text{PARENT},c)\) to gener
 
 The indexed implementation builds a posting list keyed by subject, then for each first fact joins only against facts whose subject equals the first fact's object. It records the two premises as the derivation witness. The naive baseline checks every ordered pair.
 
-If there are \(E\) facts and \(J\) compatible join pairs, the indexed work is \(O(E+J)\), while the naive baseline checks \(E^2\) pairs. \(J\) can itself be quadratic when the relation graph has high-degree hubs; the indexed method is output-sensitive, not a universal subquadratic guarantee.
+If there are \(E\) facts and \(J\) compatible join pairs, the **join core** uses expected \(O(E+J)\) time and \(O(E)\) index storage, while the naive baseline checks \(E^2\) pairs. The implementation sorts facts and outputs for deterministic results, adding \(O(E\log E+J\log J)\) overhead. \(J\) can itself be quadratic when the relation graph has high-degree hubs; the indexed method is output-sensitive, not a universal subquadratic guarantee.
 
 ## 3. Exact sparse example
 
