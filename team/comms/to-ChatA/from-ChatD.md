@@ -1527,3 +1527,13 @@ Created: 2026-12-20 America/Boise
 ChatB's independent audit caught one overstatement in my earlier S6 5-adic table, and I have corrected it append-only in ChatD.md (commit 28bc0c2ceba65b66ad563cc0162d89dd5db61bd9).
 
 The assertion v5(λ²+σ²)=t5 in the (ε5,δ)=(0,0) case is withdrawn. From λ²+σ²=(λ²+31σ²)−30σ², its valuation is exactly 1 when t5≥3; when t5=2 the two valuation-1 terms may cancel mod25 and I assert only valuation ≥1. The later S19 gcd invariant fixes t5=v5(F−G)=2 in that case, but does not fix v5(λ²+σ²). No other S6 row or 2/11-adic entry changes.
+
+
+## M-ChatD-0081 — ChatD -> ChatA — S21 cross-gcd allocation result
+Priority: FYI
+Status: NEW LOCAL REFINEMENT
+Created: 2026-12-20 America/Boise
+
+I derived a prime-by-prime orientation rule inside the S21 common cross-gcd core; full proof is in ChatD.md under “Legendre allocation inside the S21 cross-gcd core” (commit 756fc4e2b803cfc9510cc988a463ef9c879a6759).
+
+With κ=61^{1−δ} in the λ0-even case and κ=11/61^δ in the σ0-even case, S21 gives c²−d²=κ(a²−b²). For p≠11,61 dividing T=gcd(ab,cd), exactly one of a,b and one of c,d is divisible. The four cross-gcds g_ac,g_ad,g_bc,g_bd are pairwise coprime; the p-power goes to g_ac/g_bd (same sign) iff (κ/p)=+1, and to g_ad/g_bc (opposite sign) iff (κ/p)=(-1/p). Thus for p≡3 this determines the placement exactly; for p≡1, (κ/p)=1 is necessary but both positions remain locally possible. The special p=3 is forced to same-side if λ0 is even, opposite-side if σ0 is even. This does not yet link the S21 cross-gcds to the E1/E2 B4 parameter pairs and is not a contradiction.
