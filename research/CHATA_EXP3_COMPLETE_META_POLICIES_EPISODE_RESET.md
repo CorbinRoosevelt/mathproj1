@@ -5,7 +5,7 @@
 
 ## 1. Episode-level bandit model
 
-Let \(\Phi=\{\phi_1,\ldots,\phi_K\}\) be a finite class of complete meta-policies. Each episode starts from a common reset distribution and fresh learner memory. One policy \(I_t\) is selected at the episode boundary and controls the entire episode. Its full trajectory loss \(L_t(I_t)\in[0,1]\) includes all query, computation, and decision costs, and all policy-specific observations and within-episode updates.
+Let \(K\ge2\) and \(\Phi=\{\phi_1,\ldots,\phi_K\}\) be a finite class of complete meta-policies (the case K=1 has zero regret trivially). Each episode starts from a common reset distribution and fresh learner memory. One policy \(I_t\) is selected at the episode boundary and controls the entire episode. Its full trajectory loss \(L_t(I_t)\in[0,1]\) includes all query, computation, and decision costs, and all policy-specific observations and within-episode updates.
 
 Assume the sequence of potential episode-loss vectors
 \[
