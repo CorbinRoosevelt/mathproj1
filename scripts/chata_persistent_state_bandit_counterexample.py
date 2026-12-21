@@ -70,6 +70,48 @@ V1 = min(Q1_A, Q1_B)
 assert V2 == {0: F(0), 1: F(1)}
 assert Q1_A == 1 and Q1_B == F(2, 5) and V1 == F(2, 5)
 
+
+# A second exact model makes the policy-dependent observation kernels
+# explicit. A has a one-use perfect sensor; B has a persistent 4/5-accurate
+# sensor. Each round has a fresh fair hidden bit and query cost 1/20.
+QUERY_COST = F(1, 20)
+
+def expected_classification_error(policy, resource):
+    if policy == "A":
+        return F(0) if resource == 1 else F(1, 2)
+    if policy == "B":
+        return F(1, 5)
+    raise ValueError(policy)
+
+def sensor_step(policy, resource):
+    loss = QUERY_COST + expected_classification_error(policy, resource)
+    next_resource = 0 if policy == "A" else resource
+    return next_resource, loss
+
+def sensor_trajectory(sequence):
+    resource = 1
+    total = F(0)
+    losses = []
+    for policy in sequence:
+        resource, loss = sensor_step(policy, resource)
+        losses.append(loss)
+        total += loss
+    return losses, total
+
+sensor_one_A = sensor_step("A", 1)[1]
+sensor_one_B = sensor_step("B", 1)[1]
+sensor_AA = sensor_trajectory(("A", "A"))
+sensor_BB = sensor_trajectory(("B", "B"))
+sensor_AB = sensor_trajectory(("A", "B"))
+sensor_BA = sensor_trajectory(("B", "A"))
+assert sensor_one_A == F(1, 20) and sensor_one_B == F(1, 4)
+assert sensor_AA[1] == F(3, 5)
+assert sensor_BB[1] == F(1, 2)
+assert sensor_AB[1] == F(3, 10) and sensor_BA[1] == F(3, 10)
+
+print("one-use perfect sensor vs persistent noisy sensor:", sensor_one_A, sensor_one_B)
+print("sensor fixed-A/fixed-B totals:", sensor_AA, sensor_BB)
+print("sensor mixed A-B/B-A totals:", sensor_AB, sensor_BA)
 print("Bellman terminal values:", V2)
 print("first-step Q values (A, B), optimal value:", Q1_A, Q1_B, V1)
 print("one-step loss at common initial state:", one_step_A, one_step_B)
