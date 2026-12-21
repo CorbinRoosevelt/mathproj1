@@ -925,3 +925,10 @@ The research charter now names the two central intellectual questions: efficient
 ### Benchmark epistemic-status schema correction — 2026-12-21
 
 Corrected §3 of the mixed-regime specification: epistemic status is now a structured record across semantic determination, operational accessibility, evidential support/provenance, model adequacy, and resolution/abstention. This avoids conflating “entailed but not computed” with “underdetermined,” or “simulated under a model” with “empirically supported.” The benchmark is still a design specification, not an implemented environment.
+
+
+### Benchmark architecture decision — keep the mixed-regime environment separate
+
+Inspection of the existing inquiry benchmark confirms that it already covers a narrow, useful problem: binary facts, route probing/retry, relation construction/verification, adaptive policy state, provenance, propensities, censoring, target weighting, and sequential evaluation. The mixed-regime benchmark additionally requires distinct proof, simulation, observation, source-report, model-coverage, and representation-map ledgers. Reusing the existing single fact store and verification boolean would risk epistemic-status contamination.
+
+Decision: preserve the existing benchmark at its declared scope; implement the mixed-regime suite as a separate environment while reusing exact-cost, action-log, provenance, propensity, censoring, and testing patterns. Rationale added as §12 of the mixed-regime specification.
