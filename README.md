@@ -18,6 +18,13 @@ The first research cycle has produced worker-authored exact models and a restric
 - [ChatA: behavioral quotient for redundant meta-levels](research/CHATA_BEHAVIORAL_QUOTIENT_FOR_RECURSIVE_LEARNING.md)
 - [ChatA: Bayes-adaptive control as a conditional unification](research/CHATA_BAYES_ADAPTIVE_CONTROL_UNIFICATION.md)
 - [ChatA: cost audit of Bayesian meta-query improvement](research/CHATA_BAYESIAN_META_QUERY_COST_AUDIT.md)
+- [ChatA: partial-feedback meta-learning with policy-dependent acquisition](research/CHATA_PARTIAL_FEEDBACK_POLICY_DEPENDENT_ACQUISITION.md)
+- [ChatA: persistent-state counterexample and comparator-class audit](research/CHATA_PERSISTENT_STATE_BANDIT_COUNTEREXAMPLE.md)
+- [ChatA: controlled-process semantics for recursive learners](research/CHATA_CONTROLLED_PROCESS_SEMANTICS_FOR_RECURSIVE_LEARNERS.md)
+- [ChatA: episode-reset bandit reduction](research/CHATA_EPISODE_RESET_BANDIT_REDUCTION.md)
+- [ChatA: program synthesis with PAC-Bayes code-length control](research/CHATA_PROGRAM_SYNTHESIS_PAC_BAYES_CODE_LENGTH.md)
+- [ChatA: hierarchical language selection with a hyper-prior](research/CHATA_HIERARCHICAL_LANGUAGE_SELECTION_PAC_BAYES.md)
+- [ChatA: almost-sure oracle consistency over countable meta-policies](research/CHATA_COUNTABLE_META_POLICY_ASYMPTOTIC_ORACLE_CONSISTENCY.md)
 
 The finite-class theorem is conditional on iid tasks from a fixed distribution, a fixed finite candidate class, bounded accounted loss, and a positive improvement margin. No universal optimal learner or general collapse of recursive learning levels has been established.
 
