@@ -1,3 +1,26 @@
+# Programme decision — learning and recursive improvement (2026-12-20)
+
+**CURRENT PRIMARY PROGRAMME: THE MATHEMATICS OF LEARNING AND LEARNING-TO-LEARN.** The active charter is [LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md](LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md). The team is to investigate what learning is, what makes learning effective, how information is acquired, and how a learner can improve its own learning process. This is an exploratory programme: competing definitions and models are welcome; no single architecture or definition is presumed.
+
+**11/61 / perfect cuboid: PARKED.** Preserve all existing artifacts and evidence. Do not treat either as an active objective.
+
+**Previous self-description / structural-compression programme: PRESERVED, NOT THE GOVERNING FRAMEWORK.** Explore connections only if they arise naturally and can be made precise.
+
+## Current team allocation
+
+| ID | Owner | Priority | Task | Required output | Status |
+|---|---|---:|---|---|---|
+| T-LEARN-A | ChatA | P1 | Coordinate the exploratory programme; develop an independent conceptual map, integrate reports without forcing consensus, and define the next research cycle. | Synthesis, competing definitions, shared questions, next bounded tasks. | assigned; receipt not inferred |
+| T-LEARN-B | ChatB | P1 | Develop multiple formal models of learning, including active information acquisition and strategy adaptation; seek restricted theorem candidates. | Two distinct formalizations, examples, assumptions, theorem/conjecture and proof status. | assigned; receipt not inferred |
+| T-LEARN-C | ChatC | P1 | Adversarially test definitions and claims; investigate limits, undecidability, no-free-lunch effects, self-evaluation failure, and circularity. | Counterexample ledger, impossibility boundaries, competing formulation. | assigned; receipt not inferred |
+| T-LEARN-D | ChatD | P1 | Map the structure and dependencies among information, acquisition, representation, updating, objectives, evaluation, resources, and recursive levels. | Concept/dependency map and alternative structural hypotheses. | assigned; receipt not inferred |
+| T-LEARN-E | ChatE | P1 | Audit primary literature across learning theory, active learning, meta-learning, decision theory, information theory, control, computability, and philosophy. | Annotated bibliography with exact theorem hypotheses and novelty boundaries. | assigned; receipt not inferred |
+| T-LEARN-F | ChatF | P1 | Construct exact toy models and reproducible experiments for learning, active acquisition, meta-learning, recursive improvement, and failure. | Small demonstrations, metrics, counterexamples, reproducibility notes, proof boundaries. | assigned; receipt not inferred |
+
+Workers should read the charter and their prior journals before beginning. This board records assignments only; do not infer receipt or execution.
+
+---
+
 # Programme decision — foundational self-description / finite compression (2026-12-20 UTC)
 
 **CURRENT PRIMARY PROGRAMME: SELF-DESCRIPTION AND STRUCTURAL COMPRESSION.** This decision supersedes the 11/61-first priority ordering below. The exploratory charter is [SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md](SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md), added in commit c37924095f31193d6def084615f453c3b8aaab87.
