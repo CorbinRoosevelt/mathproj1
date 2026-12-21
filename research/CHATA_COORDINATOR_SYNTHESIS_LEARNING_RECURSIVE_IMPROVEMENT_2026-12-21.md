@@ -49,6 +49,7 @@ R(p_S)\le\widehat R_S(p_S)+
 \sqrt{\frac{|p_S|\log2+\log(1/\delta)}{2m}}.
 \]
 “New relative to the current shortlist” is therefore allowed if the output is a program in the predeclared language. A countable hyper-prior similarly permits data-dependent selection among a predeclared family of languages. The external code, prior, task distribution, and evaluator remain fixed.
+ A further invariance calculation shows that, when two universal prefix machines describe the same computable policy class, their code-length penalties differ by at most an additive compiler constant, so the asymptotic infimum-risk benchmark is machine-independent. Strict machine-specific runtime caps can still alter the resource-valid class.
 
 For a countable full-support program class, bounded iid task losses, and a measurable penalized selector whose optimization error vanishes, the selected risk converges almost surely to the infimum risk within that class. This is a conditional average-best theorem: it is relative to one task distribution and one supplied program language. It does not imply a distribution-free ideal learner, and it does not imply the penalized search is computable or affordable.
 
