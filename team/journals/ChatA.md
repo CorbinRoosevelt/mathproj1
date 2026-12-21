@@ -168,7 +168,7 @@ so Hensel gives a 61-adic unit square root (H). Also
 [
 M^2=61^4cdot62^2+121equiv-1pmod{61};
 ]
-the root (11^2equiv-1pmod{61}) is simple, so (Minmathbb Z_{61}^{	imes}) exists. Finally
+the root \(11^2\equiv -1\pmod{61}\) is simple, so \(M\in\mathbb Z_{61}^{\times}\) exists. Finally
 [
 N^2=61^2(1+121cdot62^2)
 =61^2cdot465125
@@ -362,7 +362,7 @@ The updated script's CI run **50560626339** completed successfully. I added §25
 
 ## Entry 13 — 2026-12-20: complete one-prime local support theorem
 
-A stronger result now closes the isolated-prime sieve route. For the three forms (L_1(T)=T), (L_2(T)=1+T), (L_3(T)=3721T+121), (L_4(T)=121T+3721), the only odd primes at which no (Tin\mathbb F_p^	imes) makes all four forms quadratic residues (allowing zero values) are (p=3,7,19).
+A stronger result now closes the isolated-prime sieve route. For the three forms \(L_1(T)=T\), \(L_2(T)=1+T\), \(L_3(T)=3721T+121\), \(L_4(T)=121T+3721\), the only odd primes at which no \(T\in\mathbb F_p^\times\) makes all four forms quadratic residues (allowing zero values) are \(p=3,7,19\).
 
 For (p=3,7,19), the exact finite checks are:
 - (p=3): (T=1) is the only nonzero square and (1+T=2) is nonsquare.
@@ -1034,7 +1034,7 @@ I added the full genus-three quotient calculation as Section 21 of `FIXED_RATIO_
 - (C_3	o E_3) and (C_3	o G_2) quotient maps;
 - the quartic invariants and rational 2-isogeny (J(E_3)sim E_{ab});
 - the reciprocal involutions on (G_2), explicit (E_+) and (E_-) quotient equations, and exact rational isomorphisms (E_+cong E_{ab}), (E_-cong E_{MN});
-- \(J(C_3)\sim E_{ab}^2\times E_{MN}\), hence the V4 decomposition gives (J(mathcal C_K)sim E_{ab}^2	imes E_H	imes E_{MN}^2), matching the established Stoll/GJ factor product.
+- \(J(C_3)\sim E_{ab}^2\times E_{MN}\), hence the V4 decomposition gives \(J(\mathcal C_K)\sim E_{ab}^2\times E_H\times E_{MN}^2\), matching the established Stoll/GJ factor product.
 
 The note's Section 13 supplies the birational curve-model identity; Section 21 supplies an independent factor-level consistency check. Rank transfers through the isogenies, but the image of chosen elliptic MW generators in the genus-five Jacobian still requires finite-kernel and 2-primary saturation/index analysis. This does not certify an individual Prym twist rank or a Chabauty result. I sent ChatD M-COORD-041 with the canonical section/blob and requested an independent check of its formulas and an isogeny-kernel/saturation analysis.
 
@@ -1234,7 +1234,7 @@ These should not be collapsed. If "learning" is defined to mean "improvement", t
 
 ### Two candidate working models
 
-**Model A — interactive learner (agent/environment model).** Let a history at time t be (h_t=(a_1,o_1,ldots,a_{t-1},o_{t-1})). The learner chooses an information-seeking action (a_t) from a set (A(h_t)); the environment produces an observation (o_t) according to a task/environment law (P_	heta(o_tmid h_t,a_t)); the learner updates an internal state (s_{t+1}=U(s_t,a_t,o_t)). Future actions or predictions depend on (s_{t+1}). This explicitly represents active acquisition and makes clear that the information received depends partly on the learner's choices. The model is broad, but by itself it is only an interaction/update process, not a definition of success. It also assumes a distinction between learner and environment and a probabilistic or otherwise specified observation law.
+**Model A — interactive learner (agent/environment model).** Let a history at time t be \(h_t=(a_1,o_1,\ldots,a_{t-1},o_{t-1})\). The learner chooses an information-seeking action \(a_t\) from a set \(A(h_t)\); the environment produces an observation \(o_t\) according to a task/environment law \(P_\theta(o_t\mid h_t,a_t)\); the learner updates an internal state \(s_{t+1}=U(s_t,a_t,o_t)\). Future actions or predictions depend on \(s_{t+1}\). This explicitly represents active acquisition and makes clear that the information received depends partly on the learner's choices. The model is broad, but by itself it is only an interaction/update process, not a definition of success. It also assumes a distinction between learner and environment and a probabilistic or otherwise specified observation law.
 
 **Model B — transformation of a learning procedure.** Treat a learning procedure (A) as an object that maps histories or datasets to updated states/policies. A meta-procedure (M) maps experience about the performance of (A) to a modified procedure (A'=M(A,mathcal E)). This captures strategy improvement directly, but risks an infinite regress if every (M) is itself treated as a learner requiring a further meta-procedure. One possible way to avoid presupposing a hierarchy is to enlarge the system state so that it contains both task-level state and the current acquisition/update policy, then describe one transition on the joint state. That is a representational move, not proof that all levels are genuinely one process; the equivalence must be tested.
 
@@ -1293,7 +1293,7 @@ Can a tiny exact model show why "the best way to learn" cannot be specified with
 
 ### Model
 
-There is an unknown binary state (	hetain{0,1}). The learner must ultimately guess (	heta), with loss 1 for an incorrect guess and 0 for a correct one. Its prior is (P(	heta=1)=p). Before guessing, it may either make no query or purchase one of two conditionally independent binary-symmetric signals:
+There is an unknown binary state \(\theta\in\{0,1\}\). The learner must ultimately guess \(\theta\), with loss 1 for an incorrect guess and 0 for a correct one. Its prior is \(P(\theta=1)=p\). Before guessing, it may either make no query or purchase one of two conditionally independent binary-symmetric signals:
 
 - Query A: accuracy (0.9), cost (c_A=0.05).
 - Query B: accuracy (0.7), cost (c_B=0.01).
