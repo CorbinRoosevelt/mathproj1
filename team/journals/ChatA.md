@@ -1721,3 +1721,16 @@ The proof is the standard exponential-weights potential argument with importance
 
 
 **Artifact commit:** `4ae7f75da0e9983fe0ab952d9ddbba4569601da3` (parameter/comparator audit).
+
+## Entry 65 — 2026-12-21: level-shift symmetry as a conditional quotient mechanism
+
+I returned to the question whether the infinite stack of learner/meta-learner levels can be simplified by symmetry rather than merely stored in an augmented state. Added `research/CHATA_LEVEL_SHIFT_SYMMETRY_RECURSIVE_LEARNING.md`.
+
+The candidate structure is a level shift \(\sigma\) acting on a layered controlled system. If the shift is a genuine global automorphism and both the policy and the *joint* output/next-state kernel are equivariant, then states related by the shift have identical finite-horizon output laws. The orbit quotient is behaviorally exact. This is a standard symmetry/bisimulation argument, not a new theorem.
+
+The main obstruction is not cosmetic: the actual hierarchy is naturally one-sided, indexed by \(\mathbb N\), and has a base learner. The shift \(n\mapsto n+1\) is not a bijection of that tower. A bi-infinite shift-symmetric model is therefore an idealization, not a proof about the one-sided process. I added the correct one-sided test: the orbit relation must itself satisfy the behavioral-congruence equalities, including transition mass at the base boundary. Interior self-similarity alone does not establish this.
+
+An exact two-state-per-level-style counterexample is not needed to see the first failure: singleton levels with action \(a_n=n\bmod 2\) have identical internal state and trivial transitions, yet adjacent levels are observably different. Thus state-space similarity is weaker than policy equivariance.
+
+**Conclusion:** NARROW GO on level-shift symmetry as a candidate mechanism; no actual infinite collapse has been proved. The next decisive model must include a base boundary and genuine cross-level coupling. Either compute a boundary-compatible quotient or isolate an observable invariant that prevents it. This route should be tested against the actual recursive learner semantics rather than promoted as a universal principle.
+
