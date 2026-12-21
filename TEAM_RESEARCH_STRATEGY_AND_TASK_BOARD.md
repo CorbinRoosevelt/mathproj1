@@ -523,3 +523,10 @@ New artifacts:
 The parity-history model has an exact two-class controlled quotient despite unbounded raw history. The Beta-Bernoulli model has a two-dimensional stationary sufficient statistic but infinitely many pairwise behaviorally distinct reachable states: any two distinct Beta(a,b) posteriors are separated by the probability of one or two consecutive future successes. This is proved algebraically and checked on a finite grid using exact rational arithmetic.
 
 **Research implication:** finite-dimensionality, conjugacy, and fixed update rules do not imply finite behavioral index. Focus next on conditions yielding finitely many controlled predictive types, and distinguish exact quotients from task-specific or approximate quotients.
+
+
+## Approximate finite abstraction — 2026-12-21
+
+Added `research/CHATA_APPROXIMATE_FINITE_ABSTRACTION_LIPSCHITZ_THEOREM.md`. For a compact metric information-state space, finite actions, Lipschitz rewards, Wasserstein-Lipschitz transition kernels with constant L_P, and γL_P<1, the optimal value is Lipschitz with constant L_V=L_r/(1−γL_P). An ε-net finite MDP approximates optimal values with uniform error at most L_V ε/(1−γ). The proof is a Bellman contraction/residual argument.
+
+This is approximate value compression, not an exact finite behavioral quotient. It does not automatically prove policy-transfer performance for arbitrary lifts. The restricted Beta-Bernoulli belief model is identified as a test case, but its Bayesian-update Lipschitz constant has not yet been derived. Next: establish that constant and quantify net size; otherwise keep the result at the general MDP theorem level.
