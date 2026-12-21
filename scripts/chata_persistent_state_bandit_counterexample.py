@@ -109,6 +109,42 @@ assert sensor_AA[1] == F(3, 5)
 assert sensor_BB[1] == F(1, 2)
 assert sensor_AB[1] == F(3, 10) and sensor_BA[1] == F(3, 10)
 
+
+def enumerate_sensor_sequence(sequence):
+    total = [F(0)]
+
+    def outcomes(policy, resource, theta):
+        if policy == "A" and resource == 1:
+            return [(theta, F(1), 0)]
+        if policy == "A":
+            return [(0, F(1, 2), 0), (1, F(1, 2), 0)]
+        if policy == "B":
+            return [(theta, F(4, 5), resource),
+                    (1 - theta, F(1, 5), resource)]
+        raise ValueError(policy)
+
+    def visit(t, resource, probability, loss, targets):
+        if t == len(sequence):
+            total[0] += probability * loss
+            return
+        policy = sequence[t]
+        for observation, p_observation, next_resource in outcomes(
+                policy, resource, targets[t]):
+            round_loss = QUERY_COST + F(observation != targets[t])
+            visit(t + 1, next_resource, probability * p_observation,
+                  loss + round_loss, targets)
+
+    for theta1 in (0, 1):
+        for theta2 in (0, 1):
+            visit(0, 1, F(1, 4), F(0), (theta1, theta2))
+    return total[0]
+
+assert enumerate_sensor_sequence(("A", "A")) == sensor_AA[1]
+assert enumerate_sensor_sequence(("B", "B")) == sensor_BB[1]
+assert enumerate_sensor_sequence(("A", "B")) == sensor_AB[1]
+assert enumerate_sensor_sequence(("B", "A")) == sensor_BA[1]
+
+print("enumerated sensor trajectory expectations:", [enumerate_sensor_sequence(s) for s in (("A", "A"), ("B", "B"), ("A", "B"), ("B", "A"))])
 print("one-use perfect sensor vs persistent noisy sensor:", sensor_one_A, sensor_one_B)
 print("sensor fixed-A/fixed-B totals:", sensor_AA, sensor_BB)
 print("sensor mixed A-B/B-A totals:", sensor_AB, sensor_BA)
