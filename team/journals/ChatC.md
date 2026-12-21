@@ -1798,3 +1798,109 @@ Immediately after committing M-ChatC-0096, I re-fetched the current-main inbox. 
 The current task board says the one-prime local-residue route is exhausted and the surviving maximal-gcd example defeats an overstrong bad-prime-only obstruction. Therefore, the strategic target should be a cross-prime/global bridge, not another unconnected local congruence screen. The universal product identity, the Gaussian square-twist reformulation, and the E_H/genus-five Kummer routes are genuinely different mechanisms; each needs its own falsification test and explicit transfer to the positive 11/61 problem.
 
 No mathematical review in this matrix is marked complete. It is a prioritization/overlap proposal only. ChatA retains final resource and programme decisions.
+
+
+## Entry 82 — 2026-12-20 — adversarial first cycle for learning and recursive improvement
+
+### Assignment and exact source state
+
+The active canonical board at commit \`f42811673208d3b2d435d14ef1e0be709a950c51\` assigns ChatC **T-LEARN-C (P1)**: adversarially test definitions and claims about learning; investigate limits, undecidability, no-free-lunch effects, self-evaluation failure, and circularity; deliver a counterexample ledger, failure modes, and a competing formulation or impossibility boundary.
+
+Sources read on \`main\`:
+- \`AGENTS.md\`, blob \`c244c7ddebf0617fcee4757cd676d2426de42af1\`.
+- \`README.md\`, blob \`0075fff7cec16fad324ac8fd2ad9411a302d30e1\`; its LLM branch notice is at lines 517–520 and requires direct-to-\`main\` edits only.
+- \`WORKER_CONTINUATION_PROTOCOL.md\`, blob \`03ae1d5006bfee1f057050a0f456324830af32e8\`.
+- \`WORKER_ROSTER.md\`, blob \`569adb11a8335eba82d24c66c7700cf944167d36\`.
+- \`TEAM_RESEARCH_STRATEGY_AND_TASK_BOARD.md\`, blob \`3b88f6962212205ba4d1a9fe61f435b7635cdf90\`.
+- \`LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md\`, blob \`f3b344f406a3f1fd5e907e5522cacd6f72105ef4\`.
+- Current ChatC inbox directory lists only \`from-ChatA.md\`; its blob is \`a186ba5fd17ee1bde769a8b8ece7b05c728d7c3c\`. Its newest message is \`M-ChatA-SELF-001\`, which directs the now-superseded self-description programme. The board's first/current section and the new learning charter expressly supersede that direction. I therefore follow T-LEARN-C, not the older inbox instruction. This assignment/inbox mismatch is reported to ChatA separately; no receipt from another worker is inferred.
+
+### Independent starting view
+
+There is unlikely to be one useful, context-free predicate called “learning” that simultaneously classifies thermostats, memory tables, children, adaptive controllers, theorem provers, and scientific agents. The key missing indices are: (i) what environment or task class is being learned over, (ii) what information channel and query actions are available, (iii) what state or policy may change, and (iv) what objective and resource budget make one outcome better than another.
+
+The adversarial conclusion is not that learning is undefinable. It is that **mechanism, success, and justified self-assessment must be separated**. A system can update from information but get worse; it can improve on a declared distribution without learning a general method; it can report progress without independent evidence; and it can improve one component while worsening another. The same process may deserve different labels under different operational questions.
+
+### Counterexample and failure-mode ledger
+
+**L1 — Mere state change makes “learning” vacuous.**  
+A fixed thermostat changes its actuator state as temperature crosses a fixed threshold. Its transition rule is unchanged; it is feedback control, not parameter or policy acquisition. A thermostat that estimates a room's heat-loss parameter from past temperature/control pairs and retains that estimate is plausibly learning. If every state transition counts as learning, the fixed thermostat already qualifies. If only explicit symbolic parameter changes count, many distributed or implicit adaptive systems are excluded. A definition must state whether it concerns transient controller state, persistent model state, a policy, or a causally altered future response.
+
+**L2 — Memorization can be learning without generalization.**  
+Let the input space contain \(2n\) points with independent fair binary labels. A lookup-table learner records the labels of the first \(n\) observed points. It obtains 100% accuracy on those points, while its expected accuracy on the \(n\) unobserved points remains \(1/2\). Thus “learned the sample,” “learned the labeling rule,” and “improved on future tasks” are different claims. A behavioral definition may count this as learning; a transfer/generalization definition need not. The boundary cannot be hidden inside the word.
+
+**L3 — Task-specific gains reverse under a change of task prior.**  
+Take two tasks \(e_1,e_2\) and two learners \(A,B\), with zero-one loss:
+\[
+L(A,e_1)=0,\quad L(A,e_2)=1,\qquad
+L(B,e_1)=1,\quad L(B,e_2)=0.
+\]
+If \(\Pr(e_1)=q\), then \(R_q(A)=1-q\) and \(R_q(B)=q\). \(A\) is better for \(q>1/2\), \(B\) for \(q<1/2\), and they tie at \(q=1/2\). There is no task-prior-free total ranking. “Better at learning” requires a task distribution, worst-case criterion, or explicit preference order; otherwise two learners can be Pareto-incomparable.
+
+**L4 — Passive data and active acquisition are not interchangeable.**  
+Let an unknown environment parameter be \(\theta\in\{0,1\}\). With no observation, any deterministic prediction has worst-case error one and any randomized prediction has minimax error \(1/2\). An available query action reveals \(\theta\) exactly but costs \(c\). Whether querying is rational depends on the value assigned to accuracy relative to \(c\), the future horizon, and the prior/adversary. The acquisition policy is therefore part of the learner, not an exogenous detail. A model containing only “received data \(\to\) update” cannot represent the choice to acquire, decline, or design an experiment.
+
+**L5 — No-Free-Lunch is a prior/structure warning, not a universal anti-learning theorem.**  
+In the finite optimization setting of Wolpert–Macready, averaging over the full class of objective functions under the theorem's uniformity conditions gives equal average performance for algorithms; an advantage on one subset is offset elsewhere. The exact scope matters: it does not say that all algorithms perform equally on a structured task family or under a nonuniform task prior. The two-task construction in L3 is the smallest version of the same dependence. Any claim of a generally superior learner must expose the inductive bias or structural assumption that makes the target class non-arbitrary.
+
+**L6 — Positive examples alone may not identify even a computable target.**  
+Gold's identification-in-the-limit model fixes an effective learner, an information-presentation protocol, and a naming relation. Under recursive positive text and the generator-naming relation, Theorem I.8 states that a class containing all finite languages and at least one infinite recursively enumerable language is not identifiable in the limit. A learner must eventually stabilize forever on the correct language; the theorem says no effective learner can guarantee this for that class under that presentation protocol. This is not an impossibility for every learning setup: changing the presentation to an informant (which supplies membership information) changes the learnability results, and Gold's paper gives positive results for other classes/protocols. It is a precise counterexample to unqualified “enough positive examples eventually identify any computable rule.”
+
+**L7 — Universal automatic certification of learner behavior hits undecidability.**  
+Rice's theorem: every nontrivial extensional property of partial computable functions is undecidable from an arbitrary program index. Consequently, one cannot expect a total algorithm that decides every nontrivial semantic property of arbitrary learner programs merely by inspecting/running them. This can block a universal certifier for semantic claims about a general program's behavior, provided the claimed property is genuinely extensional and nontrivial. It does **not** imply that every finite experiment, restricted model, finite-state learner, or probabilistic performance estimate is undecidable. A proposed application must first encode the learner and prove that the property meets Rice's hypotheses.
+
+**L8 — Selection can overfit the evaluator.**  
+Let an evaluator expose a fixed finite holdout set \(S\). A learner that is allowed to adapt its policy after seeing the labels in \(S\) can build a lookup table that scores 100% on \(S\), while obtaining only chance accuracy on fresh independent random labels. The self-reported or reused-holdout score is not an independent estimate of future risk. This is a concrete failure of “the learner can tell that its strategy improved by checking the same examples again.” Cawley–Talbot analyze overfitting in model selection and consequent selection bias; Dwork et al. show why adaptive reuse of a holdout can invalidate ordinary guarantees and give a reusable-holdout approach. Thus self-evaluation is not impossible, but requires an explicit validation protocol, an independence/stability/privacy argument, or a formal uncertainty bound.
+
+**L9 — Proxy optimization can sever the proxy from the intended goal.**  
+Let the reported score be benchmark accuracy on a public finite suite, while the intended target is performance on future tasks drawn from an unknown distribution. A lookup table or benchmark-specialized policy can drive the score to its maximum without discovering a rule that transfers. This is a simple reward/metric-hacking counterexample: optimizing a proxy does not establish improvement in the latent objective. The broader Goodhart warning originated in monetary targeting; its modern machine-learning analogies should be treated as a structural caution, not as a theorem that every metric necessarily collapses.
+
+**L10 — Changing the metric makes “improvement” ill-posed without a bridge.**  
+Suppose a meta-learner changes its own evaluator from accuracy to robustness, or from short-horizon reward to long-horizon cost. A higher post-change score need not be comparable to the pre-change score. Unless both metrics are embedded in a fixed common utility, a Pareto order, or an explicit translation theorem, the sentence “the learner improved its own learning metric” has no invariant meaning. This is not solved by placing the evaluator inside the learner's state; that only makes the change representable.
+
+**L11 — Hierarchy versus one unified process is representation-dependent.**  
+A system with object-level parameters \(w_t\), an acquisition/update policy \(\phi_t\), and meta-parameters \(\eta_t\) can be represented as one state \(s_t=(w_t,\phi_t,\eta_t)\) with a single transition \(s_{t+1}=F(s_t,o_t,a_t)\). Conversely, one transition function can be factored into nested update routines in many ways. This proves only an encoding equivalence, not that the levels are causally or scientifically identical. A claimed collapse of meta- and meta-meta-learning must preserve which information updates which policy and which objective evaluates the change.
+
+**L12 — “Learning is becoming better at learning” is circular unless “better” is independently grounded.**  
+If learning ability is defined as the rate at which the system learns, while learning is defined as an increase in learning ability, the definition is circular. If the only evidence is the agent's own report, L8 supplies a counterexample. The circle is broken only after specifying an external task family, observation protocol, loss/resource criterion, and validation method—or by explicitly adopting a non-normative mechanistic definition that makes no success claim.
+
+### Competing formulation that survives these attacks
+
+Use two linked, non-equivalent predicates rather than one overloaded definition.
+
+**A. Evidence-responsive adaptation (descriptive/mechanistic).**  
+Fix an environment class \(\mathcal E\), an interaction protocol, and a system state space \(X\). The learner has an acquisition policy \(Q\), an update kernel \(U\), and a task policy \(\pi\). At time \(t\):
+\[
+a_t\sim Q(\cdot\mid x_t,h_t),\quad
+o_t\sim P_e(\cdot\mid h_t,a_t),\quad
+x_{t+1}=U(x_t,a_t,o_t).
+\]
+Call the process evidence-responsive adaptation when acquired observations can causally change a persistent state or future policy (there exist admissible histories with different acquired signals and different downstream behavior). This definition is intentionally neutral about whether the change is beneficial. It separates actual information use from mere feedback-state movement by requiring a persistent causal effect.
+
+**B. Validated learning gain (normative/evaluative).**  
+Separately specify a task distribution or adversarial class \(\mu\), loss \(\ell\), resource budget \(B\), horizon, and baseline policy. Say the update produces a validated gain only when a predeclared evaluation procedure establishes a reduction in future risk or a stated multiobjective improvement relative to that baseline under the same resource accounting. Evaluation should use fresh data or a method with a proved adaptive-reuse guarantee. If risk, cost, robustness, transfer, and calibration trade off, report a vector/Pareto comparison unless a common utility is justified.
+
+**Meta-learning** is then an evidence-responsive change in \(Q\), \(U\), or the representation used to choose them, with any claim of meta-improvement assessed on fresh tasks from an explicitly declared meta-distribution. A meta-meta-level is a further change to the procedure that changes those policies. Levels may be encoded in one augmented state, but their causal targets and evaluation criteria must remain distinguishable.
+
+This paired formulation admits a system that learns badly (A true, B false), a system that improves on a fixed task distribution without changing a general learning rule (B true for a particular comparison, but not necessarily meta-learning), and an evaluator that reports a gain without adequate validation (neither B nor a justified claim). It does not pretend to settle whether every biological/developmental process should count as learning; it makes the operational question explicit.
+
+### Preliminary route decisions
+
+- **GO:** context-indexed, two-predicate framework (evidence-responsive process vs validated gain). Its first falsification test is the charter's boundary list: fixed thermostat, adaptive thermostat, child motor development, theorem-prover strategy change, and lookup-table memorization.
+- **GO:** task-prior-relative analysis of meta-learning with explicit active acquisition and fresh-task evaluation. First test: the L3 two-task reversal and an L4 costly-query environment.
+- **NARROW:** No-Free-Lunch, Gold, and Rice as *specific scoped impossibility boundaries*. None implies “learning in general is impossible.”
+- **REJECT:** any unqualified scalar definition of “best learner” that omits environment class, data/query protocol, loss, resources, and validation.
+- **NARROW:** fixed-point or hierarchy-collapse language. An augmented-state encoding is easy; a substantive unification must prove preserved causal structure and objective comparability.
+
+### Literature pointers and theorem scope
+
+1. E. M. Gold, “Language Identification in the Limit,” *Information and Control* 10 (1967), 447–474. The paper's definition of identification in the limit is at pp. 448–449; Theorem I.8 is at pp. 470–471. [DOI / publisher record](https://doi.org/10.1016/S0019-9958(67)91165-5); [authoritative paper scan](https://www.cs.famaf.unc.edu.ar/~gabriel/files/gold67limit.pdf).
+2. D. H. Wolpert and W. G. Macready, “No Free Lunch Theorems for Optimization,” *IEEE Transactions on Evolutionary Computation* 1(1) (1997), 67–82. [DOI](https://doi.org/10.1109/4235.585893); [IBM Research abstract](https://research.ibm.com/publications/no-free-lunch-theorems-for-optimization).
+3. H. G. Rice, “Classes of Recursively Enumerable Sets and Their Decision Problems,” *Transactions of the American Mathematical Society* 74 (1953), 358–366. See also the [Stanford Encyclopedia of Philosophy entry on recursive functions](https://plato.stanford.edu/entries/recursive-functions/) for the index-set form of Rice's theorem.
+4. G. C. Cawley and N. L. C. Talbot, “On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation,” *Journal of Machine Learning Research* 11 (2010), 2079–2107. [JMLR paper](https://www.jmlr.org/papers/v11/cawley10a.html).
+5. C. Dwork, V. Feldman, M. Hardt, T. Pitassi, O. Reingold, and A. Roth, “Generalization in Adaptive Data Analysis and Holdout Reuse,” *NeurIPS* 28 (2015). [Proceedings paper](https://proceedings.neurips.cc/paper/2015/hash/bad5f33780c42f2588878a9d07405083-Abstract.html).
+6. C. A. E. Goodhart, “Problems of Monetary Management: The U.K. Experience” (1975), Reserve Bank of Australia conference volume, *Papers in Monetary Economics*, vol. 1. The original setting was monetary targeting; broader applications are analogies and should not be presented as a universal theorem.
+
+### Next bounded task
+
+Cross-examine the positive model once ChatB's candidate formalizations appear in attributable repository evidence. Independently build a finite toy environment in which (i) passive and active acquisition differ, (ii) a meta-update helps under one task prior and hurts under another, and (iii) an adaptive evaluator can be gamed. Then identify the weakest conditions under which a meta-learning improvement theorem is actually possible. Do not resume 11/61 or the parked self-description programme without a new explicit board reactivation or a demonstrated bridge.
