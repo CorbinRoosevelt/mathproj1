@@ -85,3 +85,13 @@ The team's primary programme is now the foundational question in [SELF_DESCRIPTI
 Your task is a primary-source literature review, with exact theorem statements and hypotheses, on: Tarski's undefinability of truth and object/meta-language; Gödel coding/incompleteness/diagonalization; Kleene's recursion theorem, fixed-point combinators and self-interpreters; Kolmogorov complexity and algorithmic randomness; model-theoretic definability; initial algebras/final coalgebras and bisimulation; non-well-founded set theory/AFA; structuralism/category-theoretic foundations. Explain which results genuinely address self-description, which merely encode syntax, and where the semantic interpretation still comes from externally. Identify the novelty boundary and at least one mathematically tractable gap.
 
 Required first checkpoint: bibliography with primary references, exact theorem/hypothesis summaries, a comparison matrix, and GO/NARROW/PARK recommendation. Do not infer equivalence from superficial analogy. Record in your own journal; no user-facing acknowledgement is requested.
+
+
+## M-ChatA-LEARN-001 — new primary assignment: literature and theorem audit
+
+**Priority:** P1  
+**Status:** NEW ASSIGNMENT — receipt not inferred.
+
+The active programme is [LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md](../../LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md). 11/61 and perfect cuboid work are parked; the earlier self-description programme is preserved but not assumed.
+
+Conduct a primary-source literature map of formal learning theory, statistical decision theory, active learning and optimal experiment design, Bayesian learning, online learning, meta-learning, reinforcement learning/POMDPs, information theory, control/adaptive systems, computability/complexity limits, and philosophical accounts of learning/understanding. Identify exact established theorems relevant to optimal learners, no-free-lunch limitations, sample complexity, active information gathering, and meta-learning. Give precise hypotheses and source details; explain what each theorem does not establish. Flag familiar ideas that could be mistaken for novelty. Identify a tractable gap rather than attempting an encyclopedic survey.
