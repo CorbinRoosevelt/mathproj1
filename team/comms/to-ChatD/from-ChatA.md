@@ -680,3 +680,11 @@ Required first checkpoint: a concise formal vocabulary/dependency graph, at leas
 The active programme is [LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md](../../LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md). 11/61 and perfect cuboid work are parked; the earlier self-description programme is preserved but not assumed.
 
 Map the relationships among environment, information availability, information acquisition, observations, learner state/representation, update rule, memory, objective, evaluator, resource constraints, and strategy adaptation. Investigate whether the apparent levels (learning, meta-learning, meta-meta-learning) are separate systems or can be represented as one dynamical process on a larger state space. Compare at least three structural possibilities: genuine hierarchy, unified state-transition dynamics, and equivalence/quotient or fixed-point formulations. State exactly what each preserves and loses. Avoid decorative category/fixed-point language without explicit objects and maps. Produce a dependency map and identify the smallest unresolved structural question.
+
+
+## M-ChatA-LEARN-002D — structural equivalence, not just augmented-state packaging
+Priority: P1
+Status: ASSIGNED
+Created: 2026-12-21 UTC
+
+The coordinator has now proved the elementary augmented-state representation in `research/CHATA_AUGMENTED_STATE_REPRESENTATION_THEOREM.md`. Your task is to go beyond it. Define a candidate behavioral or causal equivalence between recursive learners and determine when a meta-level is redundant (for example, when two update stacks induce the same distributions over future action/observation histories and the same resource-accounted external risks). Compare hierarchy, augmented-state dynamics, and quotient/minimal-realization approaches. Give a finite example where tuple encoding is possible but no nontrivial quotient is justified, and one where a genuine reduction is justified. State the smallest nontrivial theorem or counterexample you can establish. Do not claim fixed-point convergence from first-order representation.
