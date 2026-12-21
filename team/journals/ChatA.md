@@ -1600,3 +1600,19 @@ The key distinction is that stateful learning *within* an episode is compatible 
 This gives a practical hierarchy: one-step bandit; episode-reset bandit over complete stateful learners; persistent controlled-process learning; and, beyond that, endogenous candidate-class generation.
 
 **Artifact:** `research/CHATA_EPISODE_RESET_BANDIT_REDUCTION.md`, commit `336e52e5086bdf2100be4970fc033c1c620f92da`.
+
+
+## Entry 58 — 2026-12-21: candidate invention inside a fixed universal program language
+
+I revisited the limitation that PAC-Bayes only covers a fixed candidate class. The phrase “fixed class” can be misleading if read as “the learner cannot invent a new candidate after seeing data.” A fixed countable universal program language can contain programs not yet enumerated on the researcher's explicit shortlist. A data-dependent synthesizer may output any such program; the PAC-Bayes event is simultaneous over all posteriors, including the point mass on the synthesized program.
+
+For a fixed prefix-free universal interpreter U, assign each valid program p prior mass (P(p)=2^{-|p|}), placing leftover Kraft mass on a dummy policy. If (p_S) is synthesized from the evaluation sample and all programs induce bounded, resource-capped task losses, the point-posterior PAC-Bayes inequality gives
+[
+R(p_S)\le\widehat R_S(p_S)+
+\sqrt{\frac{|p_S|\log2+\log(1/\delta)}{2m}}.
+]
+This is a standard code-length specialization, not a new theorem. It means “new relative to our current shortlist” is allowed; “outside the predeclared language/interpreter/evaluator” is not covered.
+
+The distinction matters for recursive meta-learning. A single finite program may internally synthesize object learners, acquisition rules, and further meta-synthesizers; the external bound sees the complete procedure and charges its code length. But it does not solve the regress of choosing the language, prior, or evaluator itself. If these are changed after observing data, a higher-level complexity account is required. The note makes this the sharper open problem rather than the too-strong claim that fixed-class guarantees prohibit program invention.
+
+**Artifact:** `research/CHATA_PROGRAM_SYNTHESIS_PAC_BAYES_CODE_LENGTH.md`, commit `b20e8bd053d66e8640e3bd7d273205fe199e52e0`; PAC-Bayes note clarification commit `d891567dcb6700866af9f880060ee3a44a1fe87b`.
