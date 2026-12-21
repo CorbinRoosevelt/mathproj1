@@ -54,6 +54,9 @@ Expected exact output:
 \`\`\`
 Bellman terminal values: {0: Fraction(0, 1), 1: Fraction(1, 1)}
 first-step Q values (A, B), optimal value: 1 2/5 2/5
+one-use perfect sensor vs persistent noisy sensor: 1/20 1/4
+sensor fixed-A/fixed-B totals: ([Fraction(1, 20), Fraction(11, 20)], Fraction(3, 5)) ([Fraction(1, 4), Fraction(1, 4)], Fraction(1, 2))
+sensor mixed A-B/B-A totals: ([Fraction(1, 20), Fraction(1, 4)], Fraction(3, 10)) ([Fraction(1, 4), Fraction(1, 20)], Fraction(3, 10))
 one-step loss at common initial state: 0 2/5
 always-A states/losses/total: ([0, 1, 1], [Fraction(0, 1), Fraction(1, 1)], Fraction(1, 1))
 always-B states/losses/total: ([0, 0, 0], [Fraction(2, 5), Fraction(2, 5)], Fraction(4, 5))
@@ -94,3 +97,30 @@ The next formal target should be a finite controlled process with:
 6. feedback specifying what can be observed about unselected policies.
 
 Only after these are fixed does a regret or meta-improvement theorem have a well-defined target. The partial-feedback importance-weighting identity remains valid for a one-round conditional arm-risk objective, but it does not by itself provide trajectory-level regret.
+
+
+## Policy-dependent observation-kernel example: a one-use perfect sensor
+
+The previous deterministic construction isolates persistent-state effects. This second exact model makes the information-acquisition mechanism explicit.
+
+Each round has a fresh hidden bit \(\theta_t\sim\mathrm{Bernoulli}(1/2)\). The learner chooses one of two sensors and predicts \(\theta_t\) from its observation. There is a resource state \(r_t\in\{0,1\}\), initially 1, and each query costs \(1/20\).
+
+- **Sensor A:** if \(r_t=1\), it reveals \(\theta_t\) perfectly; if \(r_t=0\), it returns an independent fair bit. It consumes the resource, setting \(r_{t+1}=0\).
+- **Sensor B:** it returns a signal correct with probability \(4/5\), independent of r, and preserves the resource.
+
+Thus the expected one-round total losses (query cost plus classification error) at the common initial state are
+\[
+\mu_A(1)=1/20,\qquad \mu_B(1)=1/20+1/5=1/4.
+\]
+A is the better immediate choice. Over two rounds, however:
+\[
+J(AA)=1/20+11/20=3/5,\qquad
+J(BB)=1/4+1/4=1/2.
+\]
+The fixed B policy beats fixed A. A mixed policy uses the perfect sensor exactly once:
+\[
+J(AB)=J(BA)=1/20+1/4=3/10.
+\]
+This makes the comparator distinction concrete in an information-acquisition setting: best fixed sensor has value \(1/2\), while a time-varying policy that schedules the scarce perfect query has value \(3/10\).
+
+The script computes these expectations exactly with rational arithmetic. The model is deliberately simple: fresh independent target bits, a one-use resource, and two explicitly specified observation channels. It is not a general theorem about optimal query schedules.
