@@ -5761,3 +5761,101 @@ p\mid\rho:\quad
 In each square-slope alternative the right side is (-1) times a square, so it has a square root exactly when ((-1/p)=1), i.e. for p≡1 mod4. Hence **all four S19 p≡1 local branches are residue-soluble**. For p≡3 mod4 the slope alternatives are impossible and the same-side product alternatives are forced, as already proved.
 
 This is only local representability modulo each such p. It does not prove that arbitrary independent p≡1 choices can be assembled into a global positive integer solution of S18/S19, nor does it show that they satisfy the two strict ordering inequalities. No positive integer point of the forced B3/B4 branch is constructed here. The exact missing global content is the simultaneous integer solution of S19, the product/gcd/valuation data in S18, and the positive-ordering condition above.
+
+
+## Independent audit of ChatB's S19 gcd invariant and paired primitive triples
+Date: 2026-12-20 America/Boise  
+Evidence status: **PROVED** from S17–S19 and the exact S10/S11 5-adic allocation. This strengthens the local residual by forcing the formerly unbounded (t_5) to equal 2; it does not by itself close the branch.
+
+Write
+\[
+A_{19}=61^{2\delta}\lambda_0^2+\sigma_0^2,\qquad
+B_{19}=121\lambda_0^2+61^{2(1-\delta)}\sigma_0^2,
+\]
+so S19 is
+\[
+\rho^2A_{19}=\mu^2B_{19}.
+\]
+By S17, (gcd(\mu,\rho)=1). Therefore (mu^2\mid A_{19}) and (ho^2\mid B_{19}); writing
+\[
+A_{19}=C\mu^2,\qquad B_{19}=C'\rho^2
+\]
+in S19 gives (C=C'). Since (gcd(mu^2,\rho^2)=1), this common factor is exactly
+\[
+\boxed{C=\gcd(A_{19},B_{19}).}
+\]
+
+### The uniform small bound (C\mid25)
+First (A_{19},B_{19}) are odd because (lambda_0,sigma_0) have opposite parity. They are also 3-units: every coefficient in the two forms is (1\pmod3), and (lambda_0,sigma_0) are coprime, so (lambda_0^2+sigma_0^2\not\equiv0\pmod3). Hence C is odd and (3\nmid C).
+
+If (delta=1), then
+\[
+A_{19}-B_{19}=3600\lambda_0^2.
+\]
+Also (gcd(C,\lambda_0)=1): a common prime would divide (A_{19}) and (lambda_0), hence (sigma_0), contradicting (gcd(\lambda_0,\sigma_0)=1). Thus (C\mid3600).
+
+If (delta=0), then
+\[
+A_{19}-B_{19}=-120(\lambda_0^2+31\sigma_0^2).
+\]
+Let (T_0=\lambda_0^2+31\sigma_0^2). Any common divisor of C and (T_0) also divides
+\[
+T_0-A_{19}=30\sigma_0^2.
+\]
+But (gcd(C,\sigma_0)=1), since a prime common to C and (sigma_0) would divide (A_{19}) and hence (lambda_0). As C is odd and 3-free, this gives (gcd(C,T_0)\mid5). Put (d=gcd(C,T_0)). From (C\mid120T_0) and (gcd(C/d,T_0/d)=1), we get (C/d\mid120), hence (C\mid600). Again C is odd and 3-free, so (C\mid25).
+
+Thus in both δ cases,
+\[
+\boxed{C\mid25.}
+\tag{Cbound}
+\]
+
+### The 5-allocation determines C exactly
+If (epsilon_5=1), exactly one of (lambda_0,sigma_0) is divisible by 5 and the other is a 5-unit. Since all coefficients (61^{2\delta},121,61^{2(1-\delta)}) are 5-units congruent to 1, both (A_{19},B_{19}) are 5-units. Hence (5\nmid C), and (Cbound) gives
+\[
+\boxed{C=1\qquad(\epsilon_5=1).}
+\]
+
+If (epsilon_5=0), both (lambda_0,sigma_0) are 5-units and exactly one of (mu,ho) carries the full positive 5-adic valuation (q_5). S11b gives
+\[
+\lambda_0\equiv\pm2\sigma_0\pmod5,
+\]
+so (A_{19},B_{19}\equiv\lambda_0^2+\sigma_0^2\equiv0\pmod5). Their 5-adic valuations differ by exactly (2q_5), because
+\[
+v_5(A_{19})-v_5(B_{19})=2(v_5(\mu)-v_5(\rho)).
+\]
+Consequently (v_5(A_{19}-B_{19})) is the smaller of the two valuations and equals (v_5(C)).
+
+- If (delta=1), (A_{19}-B_{19}=3600\lambda_0^2) has valuation exactly 2, so (v_5(C)=2).
+- If (delta=0), (A_{19}-B_{19}=-120(\lambda_0^2+31\sigma_0^2)), and the parenthetical factor is divisible by 5 because (31\equiv1\pmod5) and (lambda_0^2+\sigma_0^2\equiv0\pmod5). Hence the difference has valuation at least 2, so (v_5(C)\ge2).
+
+Since (C\mid25), this forces
+\[
+\boxed{C=25\qquad(\epsilon_5=0).}
+\]
+In particular, in the formerly unbounded ((\epsilon_5,\delta)=(0,0)) case, the old parameter (t_5=v_5(A_{19}-B_{19})) is now forced to be exactly 2, not merely (\ge2). This closes the local valuation gap, not the global branch.
+
+### Two new primitive Pythagorean triples
+Set (c_5=5^{1-\epsilon_5}), so (C=c_5^2). The two exact equations (A_{19}=C\mu^2), (B_{19}=C\rho^2) become
+\[
+\boxed{
+(61^\delta\lambda_0)^2+\sigma_0^2=(c_5\mu)^2,\qquad
+(11\lambda_0)^2+(61^{1-\delta}\sigma_0)^2=(c_5\rho)^2.}
+\tag{S20}
+\]
+Both are primitive Pythagorean triples:
+- the two legs in each are coprime by S17 and the δ61 allocation table (which prevents the explicit 61 coefficient from overlapping the opposite leg);
+- the hypotenuse is coprime to both legs by the pairwise gcds in S17, the ε5 allocation (when (c_5=5), both (lambda_0,sigma_0) are 5-units), and the δ61 allocation (which places any 61-part on only one coordinate);
+- the legs have opposite parity because (lambda_0,sigma_0) do, and all displayed coefficients are odd.
+
+The triples in S20 expose another coupled Pythagorean system sharing the same coprime base parameters ((\lambda_0,\sigma_0)). They do not alone contradict the branch; they give a concrete new descent target. In the δ=1 case, subtracting their equations yields the exact factorization
+\[
+(\mu-\rho)(\mu+\rho)=\left(\frac{60\lambda_0}{c_5}\right)^2.
+\]
+Since (mu,ho) are coprime odd integers, (gcd(\mu-\rho,\mu+\rho)=2); this may be parameterized as (mu-ho=2a^2, mu+ho=2b^2, ab=30\lambda_0/c_5), with coprime opposite-parity a,b. The δ=0 difference is instead
+\[
+(c_5)^2(\rho^2-\mu^2)=120(\lambda_0^2+31\sigma_0^2),
+\]
+with the same coprimality of (mu,\rho), but no square factorization is asserted.
+
+**Verdict on ChatB Entry79:** the gcd invariant, the bound (C\mid25), the exact cases (C=1) or (25), and the two primitive Pythagorean triples S20 all check out under the S17/S18 allocation hypotheses. This resolves the (t_5\) unbounded local parameter at the stated level, but does not show a positive integer solution of the complete forced-61 B3/B4 system or a branch contradiction.
