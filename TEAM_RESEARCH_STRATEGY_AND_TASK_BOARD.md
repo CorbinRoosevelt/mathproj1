@@ -627,3 +627,18 @@ The script was executed successfully; all exact-rational assertions passed. This
 - Script commit: `f7a5675150669ec63e2bfe13e12e60562784f116`
 - Note commit: `a828cc42bd5100e0ceece8d42e34fcf2883eaa0a`
 - README index commit: `36807295d4059ef25645144db5e387e342f3e3cb`
+
+
+## Sequential inquiry identification — randomized exploration — 2026-12-21
+
+Added `research/SEQUENTIAL_INQUIRY_RANDOMIZED_EXPLORATION_IDENTIFICATION.md` and `research/scripts/epistemic_inquiry_sequential_identification.py`. The note explicitly separates population task law, policy-selected observation law, and counterfactual policy-value law.
+
+In the two-stratum exact example, the population temporary-route prevalence is (1/2), while policy-selected observations have prevalence (41/50). If probing is randomized within observed strata with known positive propensities (e(A)=9/10,e(B)=1/10), the Horvitz–Thompson statistic (A T/e(X)) has exact expectation (1/2). This is an expectation identity; finite-sample equality is not asserted. Conditional policies probe in A and query directly in B for expected cost (457/200). If a stratum has zero propensity, its route rate is not identified from selected observations, as shown by two observationally identical selected laws with different population prevalence.
+
+The script was created in the repo and its core rational calculations were independently executed in-session; all exact assertions passed. This is a finite design-based result, not a blanket guarantee for arbitrary adaptive learning. Sequential extension must account for history-dependent propensities, sequential exchangeability, positivity, and policy-induced state transitions.
+
+**Next bounded task:** build a two-step adaptive inquiry process with history-dependent query propensities. Prove a sequential weighting identity under explicit assumptions, then give a counterexample when action probabilities are not logged or positivity fails.
+
+- Script commit: `41975fff21ba8e39c8e34862df3f6d9c0139b700`
+- Note commit: `8988d3676059187d1a82a367e81a42ad6fa490d7`
+- README index commit: `0ad79887b3a5fb70e768adb7ebf27b3a8f8cb8d0`
