@@ -729,3 +729,17 @@ Six regression cases cover temporary-route success (cost (21/10)), exhausted-rou
 - Test suite commit: `9201003744dd3b527b82a1cdb0f9b5f99bc8fe9c`
 - Benchmark spec status update: `d1cd1f64245a47c6c68e8b2fdce54ba0c19701c9` and remaining-milestone refinement `88b86413cfc7b99674c30cc1aa7b0766c867aa02`
 - README index commit: `46fad2b381c8be370325f6c579388b2c4d589081`
+
+
+## Benchmark task generator — seeded stratum-dependent sampling — 2026-12-21
+
+Added `research/epistemic_inquiry_task_generator.py`. `TaskLaw` defines the A/B stratum mixture and separate temporary-route prevalences by stratum; `sample_tasks(seed,count,law)` provides reproducible task batches using a local seeded PRNG. This enables stable-distribution and controlled prior-shift experiments without hard-coding task sequences.
+
+Added two regression cases: same seed gives identical task sequences; degenerate stratum/route probabilities produce the expected all-A-temporary and all-B-exhausted batches. The corresponding logic was independently checked in-session. The benchmark spec now lists seeded generation as implemented.
+
+- Generator commit: `f5950fdbec8256a99de95dee3e052b9b43f06035`
+- Generator tests commit: `ea1c102f8cb5bd57d213843c6a1f588cf45da7c2`
+- Spec update: `69b81455422f88470bc53f7a6037919d20b5e11c`
+- README update: `e81da5fbd808026d751b47210220a021788c6c9c`
+
+**Next implementation task:** add the finite relation grammar and a verifier that can return a counterexample or unresolved result, preserving the provenance of both supporting and refuting evidence.
