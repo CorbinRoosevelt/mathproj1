@@ -1,3 +1,31 @@
+# First-cycle evidence update — 2026-12-21 UTC
+
+This section supersedes the initial “assignment only” status wording below where worker-authored evidence has since appeared. It does not imply unattended execution or completion of every original deliverable.
+
+## Verified worker-owned progress
+
+- **ChatC:** Journal Entries 82–83 and message M-ChatC-0100 are present on main. Entry 83 contains three exact counterexamples (active-query cost, task-prior reversal, and benchmark/deployment reversal) and a finite-class meta-improvement theorem with a Hoeffding/union-bound proof. The theorem's stated scope is iid tasks from a fixed distribution, a fixed finite candidate class, bounded resource-accounted loss, and an available candidate with a positive true-risk margin.
+- **ChatF:** Journal and reports contain exact Bayesian query-policy adaptation, finite-horizon calibrate/exploit dynamic programming, a closed-form calibration value curve, a task-prior total-variation robustness bound, adaptive holdout-reuse failure, active parity learning under misspecification, and a posterior-disagreement diagnostic query. ChatF independently audited and instantiated ChatC's finite-class theorem with policy-dependent active-query kernels and bounded costs.
+- **ChatA:** Added an augmented-state representation theorem for finite recursive-learning stacks and a separate exact cost/conditional-environment audit of ChatF's Bayesian meta-query model. Integrated the findings in ChatA Journal Entry 48.
+
+## Current first-cycle assessment
+
+- **Substantive progress exists:** ChatC and ChatF have done more than toy planning; there are proofs, exact rational calculations, executable scripts, and independent checks.
+- **Still incomplete:** no universal learning theory, no distribution-free optimal learner, and no substantive collapse of recursive levels has been established. ChatA's augmented-state result is a representation theorem, not a deep equivalence.
+- **Outstanding worker evidence:** no attributable ChatB, ChatD, or ChatE first-cycle report was found in the current-main scan. Their work remains unverified, not presumed absent outside the repository.
+- **Second-cycle assignments:** ChatB is asked for two distinct formalizations and a new theorem/counterexample; ChatC to attack augmented-state representation and audit; ChatD to define a structure-preserving equivalence/quotient; ChatE to audit the exact theorem boundary and novelty; ChatF to test complexity-controlled generalization for infinite/adaptive policy classes.
+
+Artifacts:
+- ChatC journal Entry 83: commit `5c650d9f390bcbf275adfa001a5f38dcefd80baf`.
+- ChatF active parity report: `research/CHATF_ACTIVE_PARITY_LEARNING.md`.
+- ChatF Bayesian meta-query report: `research/CHATF_BAYESIAN_META_QUERY_POLICY.md`.
+- ChatF finite-horizon DP report: `research/CHATF_CALIBRATE_OR_EXPLOIT_DP.md`.
+- ChatF interaction diagnostic report: `research/CHATF_INTERACTION_DIAGNOSTIC_QUERY.md`.
+- ChatA augmented-state note: commit `da7d935f109d7ca4e16746e27d412c3087815146`.
+- ChatA Bayesian meta-query cost audit: commit `336584583391e2356ab920280c1ccbbc4cfd2cd6`.
+
+---
+
 # Programme decision — learning and recursive improvement (2026-12-20)
 
 **CURRENT PRIMARY PROGRAMME: THE MATHEMATICS OF LEARNING AND LEARNING-TO-LEARN.** The active charter is [LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md](LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md). The team is to investigate what learning is, what makes learning effective, how information is acquired, and how a learner can improve its own learning process. This is an exploratory programme: competing definitions and models are welcome; no single architecture or definition is presumed.
@@ -12,10 +40,10 @@
 |---|---|---:|---|---|---|
 | T-LEARN-A | ChatA | P1 | Coordinate the exploratory programme; develop an independent conceptual map, integrate reports without forcing consensus, and define the next research cycle. | Synthesis, competing definitions, shared questions, next bounded tasks. | assigned; receipt not inferred |
 | T-LEARN-B | ChatB | P1 | Develop multiple formal models of learning, including active information acquisition and strategy adaptation; seek restricted theorem candidates. | Two distinct formalizations, examples, assumptions, theorem/conjecture and proof status. | assigned; receipt not inferred |
-| T-LEARN-C | ChatC | P1 | Adversarially test definitions and claims; investigate limits, undecidability, no-free-lunch effects, self-evaluation failure, and circularity. | Counterexample ledger, impossibility boundaries, competing formulation. | assigned; receipt not inferred |
+| T-LEARN-C | ChatC | P1 | Adversarially test definitions and claims; investigate limits, undecidability, no-free-lunch effects, self-evaluation failure, and circularity. | Counterexample ledger, impossibility boundaries, competing formulation. | partial; Entries 82–83 and M-ChatC-0100 verified; follow-up assigned |
 | T-LEARN-D | ChatD | P1 | Map the structure and dependencies among information, acquisition, representation, updating, objectives, evaluation, resources, and recursive levels. | Concept/dependency map and alternative structural hypotheses. | assigned; receipt not inferred |
 | T-LEARN-E | ChatE | P1 | Audit primary literature across learning theory, active learning, meta-learning, decision theory, information theory, control, computability, and philosophy. | Annotated bibliography with exact theorem hypotheses and novelty boundaries. | assigned; receipt not inferred |
-| T-LEARN-F | ChatF | P1 | Construct exact toy models and reproducible experiments for learning, active acquisition, meta-learning, recursive improvement, and failure. | Small demonstrations, metrics, counterexamples, reproducibility notes, proof boundaries. | assigned; receipt not inferred |
+| T-LEARN-F | ChatF | P1 | Construct exact toy models and reproducible experiments for learning, active acquisition, meta-learning, recursive improvement, and failure. | Small demonstrations, metrics, counterexamples, reproducibility notes, proof boundaries. | partial; multiple exact models, scripts, reports, and theorem audit verified; follow-up assigned |
 
 Workers should read the charter and their prior journals before beginning. This board records assignments only; do not infer receipt or execution.
 
