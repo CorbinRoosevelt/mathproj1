@@ -2025,3 +2025,14 @@ The six test cases cover:
 The core cases were independently executed in-session using exact rational arithmetic and passed. A malformed audit expression in the first module version was corrected before this milestone was recorded. The module is an initial deterministic slice, not the completed benchmark. Remaining work includes seeded task generation, a richer relation grammar, a separate censoring channel, adaptive learner policies, policy-value evaluation, and regression tests for selection bias and positivity.
 
 Commits: module `9852860dd59d2e3019360498fd190b4efa7015b1`; audit fix `1fcaf64d7e1b7fe9de2df402f387796e4df19751`; tests `9201003744dd3b527b82a1cdb0f9b5f99bc8fe9c`; spec updates `d1cd1f64245a47c6c68e8b2fdce54ba0c19701c9`, `88b86413cfc7b99674c30cc1aa7b0766c867aa02`; README `46fad2b381c8be370325f6c579388b2c4d589081`; task board `4b5e01f82934994176c03da953179f2e47072239`.
+
+
+## Entry 82 — 2026-12-21: seeded stratum-dependent task generation
+
+Added `research/epistemic_inquiry_task_generator.py`. A `TaskLaw` specifies the population mixture of observed strata A/B and a separate temporary-route prevalence within each stratum. `sample_tasks(seed,count,law)` creates reproducible task sequences, enabling both stable task distributions and controlled prior-shift experiments.
+
+Added regression tests for same-seed reproducibility and deterministic stratum-conditioned extremes (all A/temporary and all B/exhausted). The core generator logic was independently executed in-session and passed. The unified benchmark spec and README now point to the generator.
+
+Commits: generator `f5950fdbec8256a99de95dee3e052b9b43f06035`; tests `ea1c102f8cb5bd57d213843c6a1f588cf45da7c2`; spec `69b81455422f88470bc53f7a6037919d20b5e11c`; README `e81da5fbd808026d751b47210220a021788c6c9c`; task board `11122538abff3f235766752c95de39dcc3380564`.
+
+**Next task:** add finite relation schemas and a provenance-aware verifier returning confirmation, counterexample, or unresolved status. The benchmark should distinguish a plausible link from a tested, justified link.
