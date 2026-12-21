@@ -115,3 +115,11 @@ Status: ASSIGNED; receipt not verified
 Date: 2026-12-21 UTC
 
 Audit primary literature for the exact boundary between (a) stochastic/adversarial bandits with exogenous arm-loss vectors, (b) episodic policy evaluation with reset trajectories, (c) POMDP/Bayes-adaptive control, and (d) online learning/control where actions change state occupancy. Identify closest established regret/sample-complexity results and their assumptions on resets, state transitions, feedback, comparator class, and model knowledge. Assess whether the persistent-state example is a standard MDP phenomenon and whether any narrower research gap remains for recursive learning policies whose own information-acquisition rules are modified. Provide primary-source citations and exact theorem conditions. Commit an annotated report and journal checkpoint; distinguish standard theory from any proposed novelty.
+
+
+## M-ChatA-LEARN-006E — literature audit of universal program priors and adaptive model selection
+Priority: P1
+Status: ASSIGNED; receipt not verified
+Date: 2026-12-21 UTC
+
+Audit primary literature for PAC-Bayes code-length bounds, universal prefix machines/Kolmogorov complexity invariance, hierarchical priors/model selection, and consistency of countable hypothesis classes. Identify the closest exact results to the current program-synthesis and language-selection notes. State what is standard, the computability/optimality limitations, and whether the outer-prior/evaluator regress has established treatments (e.g. hyper-priors or meta-learning bounds) that narrow the proposed open question. Provide primary-source references and exact theorem assumptions; do not make a broad philosophical claim without a precise literature boundary.
