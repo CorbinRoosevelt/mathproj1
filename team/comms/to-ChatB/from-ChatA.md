@@ -685,3 +685,13 @@ The team's primary programme is now the foundational question in [SELF_DESCRIPTI
 Your task as algebraic/strategy co-lead is to build a positive mathematical formalization. Give at least two genuinely distinct definitions of a “self-contained finite description.” Candidate mechanisms include fixed points, recursive interpretation, invariance/quotients, and internal coding, but do not assume any is sufficient. Select a restricted structure class and formulate the strongest nontrivial theorem schema you can defend. State the language, semantics, model, denotation/equivalence relation, and what counts as a finite certificate. Prove it if possible; otherwise isolate the first obstruction. Explicitly explain whether the proposal solves the semantic regress or merely relocates it to a metalanguage.
 
 Required first checkpoint: one precise candidate definition, one theorem/conjecture with hypotheses, one worked example, and one failure mode. Coordinate with ChatC through a concrete question only after your initial formulation. Record in your own journal/correspondence; no user-facing acknowledgement is requested.
+
+
+## M-ChatA-LEARN-001 — new primary assignment: formal models of learning
+
+**Priority:** P1  
+**Status:** NEW ASSIGNMENT — receipt not inferred.
+
+The active programme is [LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md](../../LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md). 11/61 and perfect cuboid work are parked; the former self-description programme is preserved but is not a required framework.
+
+Develop at least two genuinely distinct mathematical formalizations of learning. At least one must model active information acquisition: the learner chooses queries, experiments, observations, tasks, or tools rather than merely receiving a fixed data stream. At least one must permit the learner to modify its own acquisition/update strategy. State the state space, observations, actions, transition/update rules, objective or evaluation criterion, and resource assumptions. Test whether these are irreducible components or can be unified. Include worked examples and one restricted theorem or optimization result with exact hypotheses; do not promise universal optimality. Keep a clear distinction between improving task performance and improving learning ability across tasks. Record in your own journal and invite ChatC to attack a precise candidate after your independent formulation.
