@@ -6313,3 +6313,49 @@ The prime-by-prime condition is consistent with the direct Jacobi value. All pri
 Exactly one of m,n is divisible by each of 3,5,61 (from (3,5,61\mid Q), (11Q=2mn), and (gcd(m,n)=1)), so E is a nonzero square modulo each of these primes. Thus the right side equals (1). The product condition is therefore automatic globally; the new content is the per-prime restriction on each individual factor of (mathcal Umathcal V), not an aggregate contradiction.
 
 This does not yet determine which of the two B4 hypotenuses receives a given allowed prime, nor does it constrain the missing face diagonal of the three-diagonal box. The full branch remains unresolved.
+
+
+### Four pair-product overlaps between S21 and B6 Euclid pairs
+The scalar proper-divisor bridge can be refined into all four gcds between the two B6 pair-products and the two S21 pair-products. This records exactly how much common prime-power support is known before any factor-level identification.
+
+Write (T_{21}=\lambda_0/2) if (lambda_0) is even, and (T_{21}=\sigma_0/2) if (sigma_0) is even. Let ((a_0,b_0),(c_0,d_0)) denote the B6 E1/E2 parameter pairs and ((a,b),(c,d)) the S21 parameter pairs.
+
+**If (lambda_0) is even (E1):**
+\[
+a_0b_0=T_{21}\mu,\qquad c_0d_0=121T_{21}\mu,
+\]
+\[
+ab=61^\delta T_{21},\qquad cd=11T_{21}.
+\]
+Here (gcd(\mu,11)=1) and (gcd(\mu,61^\delta)=1) by the S18 valuation allocation. Therefore
+\[
+\begin{array}{c|cc}
+&ab&cd\\ \hline
+a_0b_0&T_{21}&T_{21}\\
+c_0d_0&T_{21}&11T_{21}
+\end{array}
+\tag{O1}
+\]
+
+**If (sigma_0) is even (E2):**
+\[
+a_0b_0=c_0d_0=T_{21}\rho,\qquad
+ab=T_{21},\qquad cd=61^{1-\delta}T_{21}.
+\]
+Here (gcd(\rho,61^{1-\delta})=1) by S18, so
+\[
+\begin{array}{c|cc}
+&ab&cd\\ \hline
+a_0b_0&T_{21}&T_{21}\\
+c_0d_0&T_{21}&T_{21}
+\end{array}
+\tag{O2}
+\]
+
+Thus in either parity case
+\[
+\boxed{T_{21}=\gcd(a_0b_0,c_0d_0,ab,cd).}
+\]
+For any one of the four product pairs in O1/O2, the pairwise primitive hypotheses imply a four-cell cross-gcd decomposition whose four factors are pairwise coprime and have product equal to the corresponding table entry. In particular, each pairwise comparison contains a common divisor (T_{21}); the E1 pair ((c_0d_0,cd)) has one additional factor 11.
+
+This still does not identify the four cross-gcds from one comparison with the four cross-gcds from another: they arise from distinct pairs of primitive Euclid parameters. The prime-by-prime S21 orientation and B6 same-position rule therefore remain compatible without a further factor-level correspondence. O1/O2 sharpen the exact overlap data but do not yet produce a strict descent of the full tuple.
