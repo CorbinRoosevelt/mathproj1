@@ -155,6 +155,7 @@ assert Q1_sensor_A == F(3, 10) and Q1_sensor_B == F(3, 10)
 
 
 print("enumerated sensor trajectory expectations:", [enumerate_sensor_sequence(s) for s in (("A", "A"), ("B", "B"), ("A", "B"), ("B", "A"))])
+print("sensor Bellman terminal values and initial Qs:", V2_sensor, Q1_sensor_A, Q1_sensor_B)
 print("one-use perfect sensor vs persistent noisy sensor:", sensor_one_A, sensor_one_B)
 print("sensor fixed-A/fixed-B totals:", sensor_AA, sensor_BB)
 print("sensor mixed A-B/B-A totals:", sensor_AB, sensor_BA)
