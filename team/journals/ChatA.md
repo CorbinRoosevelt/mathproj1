@@ -1659,3 +1659,12 @@ The theorem gives a precise conditional meaning to “average-best”: best expe
 ### Entry 58 addendum — asymptotic computable-class benchmark
 
 The program-synthesis note now explicitly combines the point-program PAC-Bayes bound with Entry 60's countable-class consistency theorem. Under a fixed universal prefix language, a full-support code prior, iid tasks from one fixed \(\mu\), bounded resource-valid program losses, and a measurable penalized optimizer with vanishing optimization error, selected program risk converges almost surely to the infimum risk over all valid programs in that language. This is a conditional asymptotic oracle benchmark over computable candidates, not a computable guarantee that the optimizer can be found, and not an optimum over arbitrary/noncomputable learners.
+
+
+## Entry 61 — 2026-12-21: integrated synthesis and next mathematical bottleneck
+
+Added the coordinator synthesis at research/CHATA_COORDINATOR_SYNTHESIS_LEARNING_RECURSIVE_IMPROVEMENT_2026-12-21.md and linked it from README. It consolidates the verified evidence into four comparator levels: one-step arm risk, reset-episode trajectory risk, mixed-policy within-episode value, and unrestricted dynamic-control value. It also separates descriptive adaptation, validated learning gain, and learning-to-learn.
+
+The synthesis draws a strict line between standard tools already used (Hoeffding/ERM, countable oracle bounds, PAC-Bayes, exponential weights, importance weighting, belief-state sufficiency, Bellman recursion) and the actual open research problem. The main bottleneck is now persistent partial feedback under policy-dependent state occupancy and observation histories, with a trajectory-level comparator. A second bottleneck is endogenizing the language/prior/evaluator without simply moving the external assumption one level upward.
+
+**Decision:** GO on exact finite controlled-process models and independent adversarial audits; NARROW program-class consistency to fixed distributions/languages and bounded resources; REJECT universal-best and self-score claims without external validation. The prior structural-compression hypotheses remain preserved but are not assumed.
