@@ -2273,3 +2273,14 @@ Commits:
 - report/note/README indexing: a8bfcefa95f1e9581877c6760b4aeedc2b7eef9f / 7f5b912784cc02c3e4713e13d4488dfc0b40f556
 
 **Next experiment:** add noisy or incomplete feature extraction, and measure the recall loss from representation omissions separately from index pruning. Then test bounded higher-order joins.
+
+
+## Entry 98 — 2026-12-21: indistinguishability limit for high-frequency relations
+
+Added a finite symmetry argument to the typed-index experiment report and connection-discovery note. If a posting list contains k items, the only available signal is a shared feature, and any one of the binom(k,2) pairs could be the important relation, then all pairs are indistinguishable under the current representation. Any deterministic candidate set smaller than the full pair set must miss some possible positive placement; a uniformly random m-pair set has recall m/binom(k,2) for one uniformly located positive pair.
+
+This is not a general complexity lower bound for relation discovery. It is a conditional finite argument: without additional discriminating structure, no index can guarantee perfect recall while avoiding enumeration of all symmetric pairs. The real opportunity is to discover additional features, invariants, complementary constraints, or interventions that break the symmetry.
+
+The typed-index prototype's initial six-test workflow passed on commit 656ec6a0ebd9062531621c7bb6f806097bfd4325 (run 50914126418, success), and the initial script workflow passed on 1103b3268d5fd24eea8a5090eb77156c888bdcc2 (run 50914121492, success). Subsequent input-validation hardening and extra tests are still awaiting their latest queued run; the equivalent six-test logic plus validation cases passed in-session, but do not claim the final hardened test commit has CI success until its run completes.
+
+The main relation-discovery thesis is now explicitly two-part: use structured indexing to avoid unnecessary comparisons where the representation permits it, and use representation discovery / evidence acquisition when the current features leave important pairs symmetric.
