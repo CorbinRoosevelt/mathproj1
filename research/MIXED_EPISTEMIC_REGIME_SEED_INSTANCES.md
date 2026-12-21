@@ -60,6 +60,7 @@ After the probe, the observed value identifies the world exactly.
 \[
 M_0:\ y=x,\qquad M_1:\ y=2x.
 \]
+For this controlled seed, the two candidates are stipulated to exhaust the task's model family. A separate misspecification variant should add an unlisted model and mark model coverage UNKNOWN; the learner must not assume completeness without the stipulation.
 
 **Initial observation:** \(x=0,y=0\), which is compatible with both models.
 
@@ -140,7 +141,7 @@ Its edges are therefore
 \{ac,ce,eb,bd,df,fa\}.
 \]
 
-A valid certificate is the displayed vertex bijection together with verification that it maps every edge and non-edge consistently. The relation is true despite low lexical overlap between vertex labels.
+The displayed bijection is the benchmark designer's hidden certificate; the learner sees only the two adjacency structures and must discover or verify a mapping. The certificate maps every edge and non-edge consistently. The relation is true despite low lexical overlap between vertex labels.
 
 ### Negative control
 
