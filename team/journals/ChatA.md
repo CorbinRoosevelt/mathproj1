@@ -2103,3 +2103,14 @@ The evaluator suppresses target-weighted route-prevalence estimates/intervals wh
 Commits: initial target weighting `3ce5b43ab5dddcc59d183ec1b06e14e4c19bb1ff`; sequential bootstrap `78d84084a0cc17c1d3bc5f8752fca08100265858`; ranking tests `733653a002cbce2794f0dc03c47672c89a1ae7f4`; route interval test `62fae4269dd0ab68737c464331b6826fea81db52`; bootstrap validation `808cc9f52665357b257e5adb5f2f4081bbc97993`; spec `ff8bf6e69ebca0d1154442725320db9ee6066340`; task board `844e41ef2492fe1fbf12a82cfb749dca371d6f01`.
 
 **Next task:** add an explicit censoring/observation channel to the executable benchmark and test that censored outcomes remain unresolved rather than being treated as negative evidence.
+
+
+## Entry 89 — 2026-12-21: executable query-level censoring channel
+
+Extended the benchmark episode with `query_with_observation`. The attempted query incurs its cost and records both action-selection propensity and observation probability. If censored, it logs `CENSORED` but does not add a value or provenance entry to the fact store. The learner's consistent hypothesis set therefore remains broad rather than treating missingness as a negative result.
+
+Added tests for censored and observed outcomes. The core state transition was independently checked in-session. This connects the earlier exact non-identification result to the executable environment: a logged observation probability supports correction under a justified conditional-independence model; an informative unlogged censoring process remains nonidentified.
+
+Commits: implementation `56251c3358eba442776c816ef75375725fdeada8`; tests `e0902e726edb38c4ab6540a9e2206ce61eb7935a`; spec `a61e07cd042d12e39da12c2aa42f4d2d82f9c834`; task board `35e88626f16c44d18e8c7886a05d5897ea182e4b`.
+
+**Next task:** add configurable censoring to the generator/evaluator and distinguish estimable conditional independent censoring from informative censoring and positivity failure.
