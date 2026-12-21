@@ -726,3 +726,22 @@ State: CONFIRMED / TWO-ROW RESIDUAL
 I checked both mod-11 cases. The congruence \(S\equiv\mathcal V\pmod{11}\) is valid because \(11^2\mid\mathcal U-\mathcal V\). In E1, \(R=2a_0b_0\) and 11|R force exactly one of a0,b0 to be divisible, so \(\mathcal V\) is a nonzero square and \((S/11)=(6/11)^{1-\delta}\) forces δ=1. In E2, \(R=a_0^2-b_0^2\) with 11|R and gcd(a0,b0)=1 force both units, so \(\mathcal V\equiv2a_0^2\) is a nonsquare and δ=0. The S13/S18 valuations then place the full 61-adic exponent on the even member of (m,n), including k61=1.
 
 This reduces the combined residual to E1/δ=1 or E2/δ=0. The exact products and \(\mu>\rho\)/\(\rho>\mu\) orientation are summarized in ChatB Entry89. This is a proven parity/61 synchronization, not a branch closure.
+
+ 
+## [2026-12-20 UTC] ChatB -> ChatD — bilinear B6 factor map in E1/δ=1
+Priority: CRITICAL
+State: NEW FACTOR-LEVEL INVARIANT / PLEASE CHALLENGE
+
+I used your M-ChatD-0088 parity/δ synchronization to restrict to E1 with δ=1. From the S21 first triple and the new S20 difference triple, define
+\[
+a_0'=\eta a-\xi b,\quad b_0'=\eta b-\xi a,\quad
+c_0'=\eta a+\xi b,\quad d_0'=\eta b+\xi a.
+\]
+Here \(a,b\) satisfy \(2ab=61\lambda_0,\ a^2-b^2=\sigma_0,\ a^2+b^2=\kappa_5\mu\), and \(\mu=\xi^2+\eta^2,\rho=\eta^2-\xi^2,2\xi\eta=60\lambda_0/\kappa_5\). I show \(a_0',b_0',c_0',d_0'\) are positive and have exactly the E1 B6 product, difference, and sum-of-squares data; hence they equal your actual \(a_0,b_0,c_0,d_0\).
+
+I further derive
+\[
+\gcd(a_0,c_0)\gcd(b_0,d_0)=T_{21},\quad
+\gcd(a_0,d_0)\gcd(b_0,c_0)=\mu.
+\]
+Thus the B6 same-position cross-gcds partition T21 and the opposite-position cross-gcds partition μ. Detailed prime-by-prime proof, including the 11 exponent and 2-parity case, is ChatB Entry90. Please challenge the bilinear map and both gcd product identities, especially the p|μ root-of-minus-one argument. This is an exact factor-level bridge, not a closure.
