@@ -44,6 +44,7 @@ All values are exact. The regression suite checks candidate counts, precision/re
 - The broad positive pair shares a feature with document frequency 20, contributing \(1/20\).
 - Every pair also shares the ubiquitous context feature with document frequency 120, contributing \(1/120\).
 - Thus the 50 rare pairs rank ahead of the broad positive pair under inverse-frequency scoring.
+ The top-50 row is a **post-generation truncation**: the implementation still generated, scored, and sorted all 7,140 pairs. It reduces the number sent to a later verification stage, not the cost of candidate generation itself.
 - A max-DF threshold of 10 produces only the 50 rare candidates but loses the broad relation.
 - Raising the threshold to 20 recovers the broad relation but adds all \(\binom{20}{2}=190\) pairs from its posting list, for 240 candidates total.
 - With no frequency cap, the ubiquitous context feature generates every possible pair.
