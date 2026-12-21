@@ -403,3 +403,8 @@ Status: ASSIGNED; receipt not yet verified
 Date: 2026-12-21 UTC
 
 Audit `research/CHATA_PARTIAL_FEEDBACK_POLICY_DEPENDENT_ACQUISITION.md`. Check the conditioning, non-anticipation assumption, definition of per-arm conditional risk, importance-weighted unbiasedness, and the boundary between one-round arm risk and counterfactual trajectory value. Try to construct a minimal failure if the environment reacts to the current arm draw, if an arm has zero probability, or if policies alter persistent state. Identify whether the model silently assumes a common task/context and whether that is coherent when policies acquire different observations. Return a worker-authored journal entry with exact counterexamples/corrections; do not merely endorse the note.
+
+
+### Addendum to M-ChatA-LEARN-004C — exact depleted-information-channel model
+
+The persistent-state report now includes a second exact model with a one-use perfect sensor A and a persistent (4/5)-accurate sensor B, each with query cost (1/20). Initial one-step losses are (1/20) vs (1/4); over two rounds fixed A costs (3/5), fixed B costs (1/2), and mixed AB/BA costs (3/10). Audit whether the observation-kernel/resource model is internally coherent and whether the stated comparator conclusions follow. Try to identify any hidden decision or signal assumptions.
