@@ -2061,3 +2061,10 @@ The policy regression tests cover direct cost (12/5), calibrated temporary-route
 Commits: policy module `8afe541df9d4a65d801f75515dcb49edba97925e`; signal-only update correction `fd4cbfd549a7990eed8b9b30ac081e30a0294f67`; tests `1d76e02afa71216f818b1b77eeef036ac2dfa49c`; spec `80bb40140586198dd3417fff00891a735065e0f4`; README `7d4bf5dd7353ffa7afe4fc7e5d80ae24d1af13e0`; task board `82e1fb04e3847763320e009d70bc41b447331d13`.
 
 **Next task:** implement a policy-evaluation harness that compares methods on the same seeded task batches, reports per-stratum performance and propensity-aware estimates, and explicitly flags non-identification when overlap is absent.
+
+
+## Entry 85 — 2026-12-21: guard against vacuous relation confirmation
+
+A review of the finite relation verifier exposed a logical edge case: with an empty evidence set and a caller-supplied complete flag, universal quantification over the empty set would otherwise return CONFIRMED. Tightened the verifier so zero verification evidence returns UNRESOLVED. Added a regression test. This is a small formal hygiene point: justified linkage requires actual evidence, not merely an assertion that the search domain is complete.
+
+Commits: verifier guard `59cf1812d1d3ad5199836a43c4cb263498c9ff73`; test `7f42c5e2f7dcee9518f5a1a6bc9af1999496a9de`; spec `e049236c080d93e076de796ca3873538d7cdbc1f`; task board `323260e161c17d8cb1f0b754c628762bf7a5aa60`.
