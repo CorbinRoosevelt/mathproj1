@@ -79,5 +79,34 @@ class TaskGeneratorTests(unittest.TestCase):
         self.assertTrue(all(t.stratum == "B" and t.route_type == "exhausted" for t in all_b_exhausted))
 
 
+class RelationGrammarTests(unittest.TestCase):
+    def test_finite_confirmation_is_scope_limited(self):
+        from research.epistemic_relation_grammar import PairEvidence, verify_relation
+        evidence = [
+            PairEvidence(0, 1, "query-pair-01"),
+            PairEvidence(1, 0, "query-pair-10"),
+        ]
+        result = verify_relation("XOR", evidence, declared_complete=True)
+        self.assertEqual(result["status"], "CONFIRMED")
+        self.assertEqual(result["scope"], "declared finite verification domain only")
+
+    def test_counterexample_retains_provenance(self):
+        from research.epistemic_relation_grammar import PairEvidence, verify_relation
+        evidence = [PairEvidence(0, 0, "heldout-query-00")]
+        result = verify_relation("XOR", evidence, declared_complete=True)
+        self.assertEqual(result["status"], "COUNTEREXAMPLE")
+        self.assertEqual(result["provenance"], "heldout-query-00")
+
+    def test_censored_evidence_forces_unresolved(self):
+        from research.epistemic_relation_grammar import PairEvidence, verify_relation
+        evidence = [
+            PairEvidence(0, 1, "observed-01"),
+            PairEvidence(1, 1, "missing-11", status="CENSORED"),
+        ]
+        result = verify_relation("XOR", evidence, declared_complete=True)
+        self.assertEqual(result["status"], "UNRESOLVED")
+        self.assertEqual(result["censored_provenance"], ("missing-11",))
+
+
 if __name__ == "__main__":
     unittest.main()
