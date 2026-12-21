@@ -18,6 +18,7 @@ The first research cycle produced worker-authored exact models and a restricted 
 - [Noisy dead-end feedback: Bayesian retry thresholds](research/NOISY_DEAD_END_FEEDBACK_BAYESIAN_RETRY_RULE.md) and [exact audit script](research/scripts/epistemic_inquiry_noisy_feedback.py)
 - [Policy-dependent inquiry sampling: exact selection-bias counterexample](research/POLICY_DEPENDENT_INQUIRY_SELECTION_BIAS.md) and [rational-arithmetic audit](research/scripts/epistemic_inquiry_selection_bias.py)
 - [Sequential inquiry, randomized exploration, and policy-value identification](research/SEQUENTIAL_INQUIRY_RANDOMIZED_EXPLORATION_IDENTIFICATION.md) with [exact audit script](research/scripts/epistemic_inquiry_sequential_identification.py)
+- [Two-stage adaptive inquiry: sequential weighting and identification failures](research/TWO_STAGE_ADAPTIVE_INQUIRY_SEQUENTIAL_WEIGHTING.md) with [exact audit script](research/scripts/sequential_inquiry_importance_weighting.py)
 - [Earlier provisional operational interpretation](research/PROVISIONAL_OPERATIONAL_INTERPRETATION_OF_LEARNING.md)
 - [ChatC: adversarial definitions, exact counterexamples, and finite-class meta-improvement theorem](team/journals/ChatC.md)
 - [ChatF: reproducible exact learning and active-query models](team/journals/ChatF.md)
