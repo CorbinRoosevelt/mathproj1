@@ -675,3 +675,18 @@ This is a standard finite-horizon change-of-measure result applied to the inquir
 - Script commit: `1d1a141f713f55f942cbf3941d26b902443242a9`
 - Note commit: `0790ec197520f70ae3e6bc802330d2b1140168d7`
 - README index commit: `d46ef8bda752d71d3ecbda28600d5f568811fe1d`
+
+
+## Inquiry stopping versus censoring — exact identification boundary — 2026-12-21
+
+Added `research/INQUIRY_STOPPING_VERSUS_CENSORING.md` and `research/scripts/inquiry_stopping_vs_censoring.py`. The note separates deliberate policy stopping (an observed `STOP` action whose probability belongs in the action-policy ratio) from censoring (an outcome/record not observed, requiring a separate observation model).
+
+Under known conditional independent observation probability (g(H,A)>0), (CY/g(H,A)) has conditional expectation (E[Y\mid H,A]). The exact Bernoulli example with outcome mean 1/2 and observation probability 1/2 recovers the mean. Conversely, two worlds with latent means 1/2 and 1/4 produce the identical observed law: observed positive mass 1/4, observed negative mass 1/4, missing mass 1/2. Informative unlogged censoring is therefore nonidentified without additional assumptions/design. The note cautions that combined action/observation weights depend on the estimand and cannot be appended mechanically.
+
+The exact script was independently checked in-session; all rational assertions passed. This result adds a distinction to dead-end recognition: intentional stopping, failed acquisition, and missing records must not be conflated.
+
+**Next bounded task:** integrate these distinctions into the consolidated operational definition of learning and the epistemic-method profile. Specify how a learner's retained method state should represent query propensities, stopping reasons, failures, and censoring so that later self-evaluation is possible.
+
+- Script commit: `472382078f8b223bc4743d75e8663a480c6d6163`
+- Note commit: `f06b2f8d7ef40e2351ed30dcabd1ae1d27930fb8`
+- README index commit: `3a229f2c242cadf8208781fe6603c06116f85148`
