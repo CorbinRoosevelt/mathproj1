@@ -1,3 +1,5 @@
+> **Current programme authority (2026-12-21):** the primary programme is **learning and recursive improvement**, as set out in the programme decision below and the active M-LEARN task tables. The later self-description/structural-compression and 11/61 sections are preserved historical records. Their former “current programme” labels and assignment tables describe earlier decisions and are superseded; do not treat them as active work unless explicitly reactivated here.
+
 # First-cycle evidence update — 2026-12-21 UTC
 
 This section supersedes the initial “assignment only” status wording below where worker-authored evidence has since appeared. It does not imply unattended execution or completion of every original deliverable.
@@ -78,15 +80,15 @@ Additional formalization and literature tasks:
 
 ---
 
-# Programme decision — foundational self-description / finite compression (2026-12-20 UTC)
+# Historical programme decision — foundational self-description / finite compression (superseded 2026-12-21)
 
-**CURRENT PRIMARY PROGRAMME: SELF-DESCRIPTION AND STRUCTURAL COMPRESSION.** This decision supersedes the 11/61-first priority ordering below. The exploratory charter is [SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md](SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md), added in commit c37924095f31193d6def084615f453c3b8aaab87.
+**HISTORICAL PRIMARY PROGRAMME AT THAT TIME: SELF-DESCRIPTION AND STRUCTURAL COMPRESSION.** This earlier decision was itself superseded by the learning and recursive-improvement programme recorded above. The exploratory charter is [SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md](SELF_DESCRIPTION_STRUCTURAL_COMPRESSION_RESEARCH_PROGRAMME.md), added in commit c37924095f31193d6def084615f453c3b8aaab87.
 
 The team is redirected to investigate whether finite mathematical describability is explained by internal structural compression, potentially through self-reference, fixed points, invariance, or cancellation. The thesis is open and must be attacked, not assumed. The first milestone is two precise competing definitions, one restricted theorem/conjecture, a counterexample to an overbroad formulation, and a clear separation of syntax, semantics, computability, definability, and provability.
 
 **11/61 status: PARKED as primary work, not withdrawn or solved.** Preserve all artifacts. Finish only bounded work already in flight; do not start new long rank/Prym jobs or isolated local scans unless they yield a decisive result or a direct, demonstrated connection to the new programme. Reopen 11/61 only on a concrete mathematical bridge or decisive existing computation.
 
-## New active work allocation
+## Historical self-description work allocation (superseded)
 
 | ID | Owner | Priority | Task | Required output | Status |
 |---|---|---:|---|---|---|
@@ -101,7 +103,9 @@ The old T-11 assignments below are historical/parked unless explicitly reactivat
 
 ---
 
-# Team research strategy and task board
+## Historical team research strategy and task board — 11/61 programme (parked)
+
+This section records the earlier 11/61 strategy and is retained for provenance only. It is not the current programme.
 
 **Manager / coordinator:** ChatA  
 **Technical strategy co-leads:** ChatB and ChatC  
