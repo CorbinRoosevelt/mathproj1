@@ -97,6 +97,13 @@ class RelationGrammarTests(unittest.TestCase):
         self.assertEqual(result["status"], "COUNTEREXAMPLE")
         self.assertEqual(result["provenance"], "heldout-query-00")
 
+
+    def test_empty_evidence_cannot_confirm_relation(self):
+        from research.epistemic_relation_grammar import verify_relation
+        result = verify_relation("XOR", [], declared_complete=True)
+        self.assertEqual(result["status"], "UNRESOLVED")
+        self.assertEqual(result["reason"], "no verification evidence")
+
     def test_censored_evidence_forces_unresolved(self):
         from research.epistemic_relation_grammar import PairEvidence, verify_relation
         evidence = [
