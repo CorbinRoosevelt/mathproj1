@@ -13,6 +13,7 @@ The first research cycle produced worker-authored exact models and a restricted 
 
 - [Research charter](LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md)
 - [Consolidated interpretation of learning: experience-conditioned retained dispositions and invariants](research/CONSOLIDATED_INTERPRETATION_OF_LEARNING.md)
+- [Learning as epistemic-method development: search, integration, dead-end recognition, and idea generation](research/LEARNING_AS_EPISTEMIC_METHOD_AND_SEARCH.md)
 - [Earlier provisional operational interpretation](research/PROVISIONAL_OPERATIONAL_INTERPRETATION_OF_LEARNING.md)
 - [ChatC: adversarial definitions, exact counterexamples, and finite-class meta-improvement theorem](team/journals/ChatC.md)
 - [ChatF: reproducible exact learning and active-query models](team/journals/ChatF.md)
