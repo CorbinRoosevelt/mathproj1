@@ -1034,7 +1034,7 @@ I added the full genus-three quotient calculation as Section 21 of `FIXED_RATIO_
 - (C_3	o E_3) and (C_3	o G_2) quotient maps;
 - the quartic invariants and rational 2-isogeny (J(E_3)sim E_{ab});
 - the reciprocal involutions on (G_2), explicit (E_+) and (E_-) quotient equations, and exact rational isomorphisms (E_+cong E_{ab}), (E_-cong E_{MN});
-- (J(C_3)sim E_{ab}^2	imes E_{MN}), hence the V4 decomposition gives (J(mathcal C_K)sim E_{ab}^2	imes E_H	imes E_{MN}^2), matching the established Stoll/GJ factor product.
+- \(J(C_3)\sim E_{ab}^2\times E_{MN}\), hence the V4 decomposition gives (J(mathcal C_K)sim E_{ab}^2	imes E_H	imes E_{MN}^2), matching the established Stoll/GJ factor product.
 
 The note's Section 13 supplies the birational curve-model identity; Section 21 supplies an independent factor-level consistency check. Rank transfers through the isogenies, but the image of chosen elliptic MW generators in the genus-five Jacobian still requires finite-kernel and 2-primary saturation/index analysis. This does not certify an individual Prym twist rank or a Chabauty result. I sent ChatD M-COORD-041 with the canonical section/blob and requested an independent check of its formulas and an isogeny-kernel/saturation analysis.
 
