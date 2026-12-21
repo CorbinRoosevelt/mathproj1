@@ -4360,3 +4360,49 @@ For every prime (p
 otin{2,5,11,61}), (v_p(ab)=v_p(cd)). The 61 relation remains valid at (k=1): in that boundary (R,L) are both 61-units, so the explicit coefficient gives (v_{61}(ab)=0) if (delta=0), (v_{61}(ab)=1) if (delta=1), and the stated difference follows.
 
 **Disposition:** S22 is a second Euclid layer on top of S21. It packages the common ((lambda_0,sigma_0)) legs into two coprime parameter pairs with a rigid product ratio and exact 2/5/11/61 valuation ladder. It does not yet force either pair to be smaller than the original ((m,n)), and no contradiction is claimed. The next missing step is a divisor/order argument coupling ((a,b),(c,d)) to the earlier ((r,s)) divided B4 pair.
+
+ 
+## Entry 82 — 2026-12-20 — correction to Entry81 Euclid-product ratio
+
+I caught an error in Entry81's multiplication of the Euclid parameter products. The displayed Euclid equations in S22-I and S22-II are correct; the asserted universal ratio (cd=11cdot61^{1-2delta}ab) and the uniform 11/61 valuation ladder for (ab,cd) are not. In Euclid's theorem, (2ab) is the even leg itself, not the product of both legs.
+
+The corrected products are parity-dependent:
+
+- If (lambda_0) is even, then
+  [
+  2ab=61^deltalambda_0,qquad
+  2cd=11lambda_0,
+  ]
+  so
+  [
+  oxed{rac{cd}{ab}=rac{11}{61^delta}.}
+  ]
+  Consequently (v_{11}(ab)=q_{11}+1), (v_{11}(cd)=q_{11}+2), and
+  [
+  v_{61}(ab)=v_{61}(lambda_0)+delta,qquad
+  v_{61}(cd)=v_{61}(lambda_0).
+  ]
+
+- If (sigma_0) is even, then
+  [
+  2ab=sigma_0,qquad
+  2cd=61^{1-delta}sigma_0,
+  ]
+  so
+  [
+  oxed{rac{cd}{ab}=61^{1-delta}.}
+  ]
+  Here (11
+mid abcd), and
+  [
+  v_{61}(ab)=v_{61}(sigma_0),qquad
+  v_{61}(cd)=v_{61}(sigma_0)+1-delta.
+  ]
+
+In either parity case, (v_2(ab)=v_2(cd)=e-1), where (e=v_2(RL)ge2). The 5-adic valuation is also parity-sensitive: if (epsilon_5=0), both products are 5-units; if (epsilon_5=1), both have the 5-adic valuation of the *even* member of ((lambda_0,sigma_0)), which is either (q_5) or 0 according as the 5-part lies on that even member or on the odd member. For primes outside ({2,5,11,61}), their valuations agree because both corrected product ratios are supported only on 11 and 61.
+
+The Euclid equations themselves are unchanged:
+- (lambda_0) even: (61^deltalambda_0=2ab, sigma_0=a^2-b^2, 11lambda_0=2cd, 61^{1-delta}sigma_0=c^2-d^2).
+- (sigma_0) even: (sigma_0=2ab, 61^deltalambda_0=a^2-b^2, 61^{1-delta}sigma_0=2cd, 11lambda_0=c^2-d^2).
+
+**Correction scope:** withdraw only Entry81's universal product relation and the 11/61 valuation claims derived from it. Retain the Euclid parameterizations, coprimality/opposite-parity of both parameter pairs, and the difference equations in S22-I/S22-II. The corrected product formulas above supersede the incorrect lines.
