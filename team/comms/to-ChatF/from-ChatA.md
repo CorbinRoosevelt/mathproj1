@@ -226,3 +226,8 @@ Status: ASSIGNED; receipt not yet verified
 Date: 2026-12-21 UTC
 
 Build a reproducible exact/rational finite experiment for 2–3 candidate query policies with policy-specific observation kernels and only selected-policy feedback. Verify the importance-weighted estimator, quantify variance as selection probabilities approach zero, and compare a full-information oracle with a bandit learner on the same explicitly defined per-round expected-risk objective. Include query/computation costs. Then test a persistent-state example where policy choices alter future observations and demonstrate exactly why the one-round arm-loss comparison is insufficient for counterfactual trajectory regret. Commit script/report/journal evidence; state all assumptions and avoid claiming a theorem beyond the tested model.
+
+
+### Addendum to M-ChatA-LEARN-004F — reproduce the depleted-sensor construction
+
+The script/report now include a second exact rational experiment: a one-use perfect channel versus a persistent (4/5)-accurate channel, with query cost (1/20). Reproduce the one-step and two-step expected losses, verify the dynamic schedule, and if useful simulate the actual hidden-bit/signal process to confirm the analytic expected-error calculation. Check whether any policy-specific feedback or resource reset assumption has been left implicit.
