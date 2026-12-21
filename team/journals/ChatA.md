@@ -1756,3 +1756,18 @@ The key caveat is that “best” is relative to a declared task/model family, p
 
 **Decision:** prioritize the information-state-invariant formulation over further abstract level-shift work. The next theorem target is to characterize when one stationary state-conditioned rule is simultaneously optimal across all reachable information states in a specified family, especially when acquisition changes future information and interventions alter persistent state. Do not claim the infinite regress is solved; the fixed-rule architecture is now the leading hypothesis to test.
 
+
+
+## Entry 67 — 2026-12-21: behavioral invariances as the finite-collapse mechanism
+
+The user sharpened the objective: I must determine which invariances make the information-invariant learning process collapse to a finitely describable one. This is stronger than finding a stationary rule or a finite program.
+
+I added `research/CHATA_INVARIANCES_FOR_FINITE_LEARNING_PROCESS.md`. The central candidate is an exact controlled behavioral congruence on reachable information states. Two states may be identified only when they have compatible action interfaces and, for every admissible action, identical joint laws of evaluated outputs/rewards and next equivalence classes. A finite-index congruence gives an exact finite quotient; finite exact description additionally requires finitely describable quotient parameters, initial condition, and interfaces. The proof is a direct probabilistic-bisimulation/lumpability argument, not a novelty claim.
+
+I separated candidate invariance sources: time translation, permutation/renaming, controlled sufficient statistics, future behavioral equivalence, equivariant representation maps, and internal code growth under a fixed interpreter. None alone guarantees finite collapse. In particular, a finite program can have unbounded state; a finite-dimensional sufficient statistic can have infinitely many values; and a universal interpreter can encode an unbounded computation without making its reachable behavioral quotient finite.
+
+Two diagnostic cases are recorded. A finite-valued statistic that determines the complete controlled future law gives a genuine finite quotient even when raw histories grow indefinitely. A Beta-Bernoulli posterior is finite-dimensional but has infinitely many reachable parameter values, so Bayesian sufficiency alone is not a finite-collapse argument.
+
+**Decision:** GO on behavioral congruence as the primary compression mechanism. The immediate bounded task is exact partition refinement on small active hidden-state models: a positive finite-statistic control, then a posterior-sensitive acquisition example designed to obstruct finite quotienting. The real question is whether the coarsest exact partition stabilizes for principled structural reasons, not whether we can stipulate a finite partition.
+
+**Artifact commit:** `fab9506b3601fb1c04d4af2a953cb7c2a5ccf669`. README link commit: `119ac2caa8e506250fb0c110b763294634652afb`. Task-board update: `8c89fdfa3245a831af5f32a7d6079ef9db9319ee`.
