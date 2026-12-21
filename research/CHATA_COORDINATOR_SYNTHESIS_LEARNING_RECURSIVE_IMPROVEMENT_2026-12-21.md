@@ -35,7 +35,7 @@ Four distinct objectives now appear in the repo:
 - **Mixed-policy within-episode value:** switch candidates while persistent environment/learner state is carried forward. The next candidate inherits the state created by earlier choices.
 - **Dynamic-control value:** optimize a time-varying/history-dependent policy over the full controlled process.
 
-The exact two-step counterexample demonstrates that these rankings can differ. At the common initial state, A has loss 0 and B has loss \(2/5\). Over two rounds, always-A costs 1 while always-B costs \(4/5\). If arbitrary time-varying actions are allowed, B then A costs only \(2/5\). Thus even “trajectory value” is incomplete until the comparator class is specified.
+Two exact examples demonstrate that these rankings can differ. In the deterministic two-state example, at the common initial state A has loss 0 and B has loss \(2/5\); over two rounds, always-A costs 1 while always-B costs \(4/5\), and a dynamic policy B then A costs \(2/5\). In the information-resource example, a one-use perfect sensor has immediate loss \(1/20\) versus \(1/4\) for a persistent noisy sensor, but over two rounds the fixed policies cost \(3/5\) and \(1/2\), while using the perfect sensor exactly once costs \(3/10\). Thus even “trajectory value” is incomplete until the comparator class is specified.
 
 The episode-reset reduction is the clean bridge to ordinary bandits: one candidate controls the whole episode, all relevant state resets between episodes, and the comparator is the best fixed complete candidate across episodes. Persistent cross-episode state requires a controlled-process model.
 
