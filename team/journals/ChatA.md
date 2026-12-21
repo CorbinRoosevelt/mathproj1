@@ -1574,3 +1574,16 @@ The script was executed with exact `Fraction` arithmetic and all assertions pass
 **Boundary:** this does not refute bandit regret theorems under their proper exogenous-loss assumptions. It shows that the next theorem must use a controlled-process model, state transitions, policy-dependent observation kernels, resource-inclusive trajectory loss, a declared initial distribution, and an explicit policy comparator. The importance-weighted estimator in Entry 54 remains correct for its narrower one-round conditional arm-risk target.
 
 **Artifact commits:** script `b1ef956f8fb6fcf9e19b1bf330d0e9779f1a3516`; report `372c184a1ea0b00e6c4abdcd7432455ae0c2a243`.
+
+
+## Entry 56 — 2026-12-21: controlled-process semantics and comparator-class dependence
+
+Added `research/CHATA_CONTROLLED_PROCESS_SEMANTICS_FOR_RECURSIVE_LEARNERS.md`. It defines a finite controlled partially observed process with environment state (x_t), learner memory (m_t), acquisition action (q_t), observation (o_t), task action (a_t), observation kernel (K), transition kernel (P), and memory update (U). The trajectory objective is resource-inclusive expected cost from a declared initial distribution over a fixed horizon.
+
+For a known finite model, the belief state is sufficient and yields the standard finite-horizon Bellman recursion. This is a standard POMDP construction, not a novel result. Its role here is to put acquisition, persistent learner state, and recursive update into one semantics and make explicit that the Bellman equation depends on the action/observation order.
+
+The framework separates: (i) planning with known (K,P), (ii) learning unknown (K,P) while acting, and (iii) improving the learning procedure/policy class. These are distinct mathematical problems.
+
+I also refined the persistent-state example: the best fixed policy among A and B has value (4/5) (B), while the unrestricted finite-horizon dynamic optimum is (2/5), attained by B on the first round and A on the terminal round. Exact Bellman values are (V_2(0)=0,V_2(1)=1), (Q_1(0,A)=1), and (Q_1(0,B)=2/5). This is now checked by the rational script. It demonstrates that a theorem must state not only trajectory loss but also the comparator class: fixed candidate, time-varying policy, or history-dependent policy.
+
+**Artifact commits:** controlled-process note `92979ed55ed7ef26c4f5ffc818f82037e81c11b8`; persistent-state report update `7392d4972b56e6fc8635a34c76876341693ca3b1`; script update `2e212544fe177d890af91dbdf433a1098161dae0`.
