@@ -24,6 +24,14 @@ def query_partition_value(states, coordinate):
     return total
 
 
+def information_bits(coordinate):
+    outcomes = {state[coordinate] for state in STATES}
+    count = len(outcomes)
+    if count == 0 or count & (count - 1):
+        raise ValueError("this exact bit-count helper requires a power-of-two outcome count")
+    return count.bit_length() - 1
+
+
 def evaluate():
     baseline = optimal_guess_value(STATES)
     value_a = query_partition_value(STATES, 0)
@@ -34,8 +42,8 @@ def evaluate():
     net_b = gross_b - COST_B
     result = {
         "baseline_decision_value": baseline,
-        "query_A_information_bits": 1,
-        "query_B_information_bits": 2,
+        "query_A_information_bits": information_bits(0),
+        "query_B_information_bits": information_bits(1),
         "query_A_post_query_value": value_a,
         "query_B_post_query_value": value_b,
         "query_A_gross_decision_gain": gross_a,
