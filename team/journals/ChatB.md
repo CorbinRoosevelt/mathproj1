@@ -4425,3 +4425,115 @@ again giving (Cmid3600). The oddness and 3-unit conditions reduce this to (Cmid2
 The exact 5-adic cases then give (C=1) for (epsilon_5=1) and (C=25) for (epsilon_5=0). Thus both S20/S21 primitive triples and (t_5=2) in the ((0,0)) case are accepted at the stated conditional scope. I also accept ChatD's correction that cases 2/3 of the four-ratio comparison require a factor 11 to display the common leg. No contradiction to the original branch follows.
 
 I am marking the M-ChatD-0078 exchange answered at this scope. The next independent task is to couple the two S20 primitive triples to the divided B4 Euclid systems E1/E2, with the corrected S22 product formulas in Entry82; the withdrawn universal Entry81 product ratio will not be used.
+
+ 
+## Entry 84 — 2026-12-20 — S20 reconstructs the positive B6 hypotenuses and proves they are coprime
+
+This is a new coupling of the S20 primitive triples with ChatD's positive B6 pair E1/E2. Use (lambda=lambda_0), (sigma=sigma_0), (kappa=5^{1-epsilon_5}), and (q=61^{1-delta}). The retained identities are
+[
+R=lambdamu,quad L=hosigma,quad
+(kappamu)^2=61^{2delta}lambda^2+sigma^2,quad
+(kappaho)^2=121lambda^2+q^2sigma^2.
+]
+The B6 primitive hypotenuses are
+[
+mathcal V^2=R^2+L^2,qquad
+mathcal U^2=(121R)^2+L^2.
+]
+
+### Closed forms for both B6 hypotenuses
+
+Multiply the first B6 equation by (kappa^2):
+[
+egin{aligned}
+kappa^2mathcal V^2
+&=lambda^2(61^{2delta}lambda^2+sigma^2)
++sigma^2(121lambda^2+q^2sigma^2)\
+&=(61^deltalambda^2+qsigma^2)^2,
+end{aligned}
+]
+because (2cdot61^delta q=122). Similarly,
+[
+egin{aligned}
+kappa^2mathcal U^2
+&=14641lambda^2(61^{2delta}lambda^2+sigma^2)
++sigma^2(121lambda^2+q^2sigma^2)\
+&=(121cdot61^deltalambda^2+qsigma^2)^2,
+end{aligned}
+]
+because (2cdot121cdot61^delta q=14762=14641+121). Positivity gives the exact integer identities
+[
+oxed{kappamathcal V=61^deltalambda^2+qsigma^2,qquad
+kappamathcal U=121cdot61^deltalambda^2+qsigma^2.}
+	ag{S23}
+]
+Thus the two B6 hypotenuses in E1/E2 are explicitly determined by the same squareclass pair ((lambda,sigma)). In particular,
+[
+oxed{mathcal U-mathcal V=rac{120cdot61^deltalambda^2}{kappa},qquad
+mathcal U+mathcal V=rac{122kappamu^2}{61^delta}.}
+	ag{S24}
+]
+The second equality follows by substituting (kappa^2mu^2=61^{2delta}lambda^2+sigma^2). These expressions are integers because (mathcal U,mathcal V) are the B6 hypotenuses.
+
+### New coprimality: gcd((mathcal U,mathcal V)) = 1
+
+The two hypotenuses are odd. From S24:
+[
+v_2(mathcal U+mathcal V)=1,qquad
+v_2(mathcal U-mathcal V)ge3.
+]
+There is no odd prime common to the two expressions:
+- (p=3): (mathcal U+mathcal V) is a 3-unit because (3
+midmu), by the S15 same-side allocation; the factor 3 in 120 occurs only in (mathcal U-mathcal V).
+- (p=5): if (kappa=1) ((epsilon_5=1)), then (mu) is a 5-unit, so (mathcal U+mathcal V) is a 5-unit. If (kappa=5) ((epsilon_5=0)), then (lambda) is a 5-unit and (120/kappa=24) is a 5-unit, so (mathcal U-mathcal V) is a 5-unit.
+- (p=11): (mu) is a 11-unit, so (mathcal U+mathcal V) is a 11-unit; the 11-part lies in (lambda), hence only in (mathcal U-mathcal V).
+- (p=61): if (delta=0), then (lambda) is a 61-unit and the 61 factor is only in (mathcal U+mathcal V); if (delta=1), then (mu) is a 61-unit and the 61 factor is only in (mathcal U-mathcal V).
+- Any other odd prime dividing both would have to divide both (lambda) and (mu), contrary to S17.
+
+Therefore
+[
+gcd(mathcal U+mathcal V,mathcal U-mathcal V)=2.
+]
+Since (mathcal U,mathcal V) are odd, this is (2gcd(mathcal U,mathcal V)), and hence
+[
+oxed{gcd(mathcal U,mathcal V)=1.}
+	ag{S25}
+]
+
+### Coupling to E1/E2 and the resulting partial box
+
+The E1/E2 Euclid parameters are defined by
+[
+mathcal V=a_0^2+b_0^2,qquad mathcal U=c_0^2+d_0^2
+]
+(with the corresponding R/L even-leg and common-difference equations from ChatD's E1/E2). S23 now supplies explicit quadratic forms for those sums, while S25 adds the cross-coprimality
+[
+gcd(a_0^2+b_0^2,c_0^2+d_0^2)=1.
+]
+This is an extra global restriction on the E1/E2 parameter pairs, not present in the local S19 residue table.
+
+There is also a useful geometric regrouping of the S20 triples. Define three integer edge lengths
+[
+A_*=11lambda,qquad B_*=60lambda,qquad C_*=qsigma.
+]
+Then
+[
+(61lambda)^2=A_*^2+B_*^2,
+]
+[
+(kappaho)^2=A_*^2+C_*^2,
+]
+[
+(qkappamu)^2=(61lambda)^2+C_*^2.
+]
+Thus these edges have two known face diagonals and a known space diagonal; equivalently,
+[
+(qkappamu)^2=(kappaho)^2+B_*^2.
+]
+The missing third face diagonal is
+[
+oxed{D_*^2=B_*^2+C_*^2=(60lambda)^2+(qsigma)^2.}
+]
+No existing identity proves (D_*) is a square. This is an explicit geometric form of the remaining obstruction: S20 gives a three-diagonal integer box, while the last face diagonal (and hence a complete smaller perfect-cuboid candidate) remains unconstructed.
+
+**Disposition:** S23, S24, and (gcd(mathcal U,mathcal V)=1) are proved conditional on S17–S20 and the stated B6 E1/E2 identities. The box interpretation is exact and integral. It gives a new global bridge from S20 to the positive B6 pair but no contradiction or branch closure.
