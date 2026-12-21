@@ -2316,3 +2316,22 @@ The exact feature-noise model, tests, and report are now in the repository. Its 
 The feature-noise model gives an explicit design trade-off: union across independent representations raises candidate recall but increases false collisions; intersection suppresses false collisions but lowers recall. It is not enough to “use more representations”—the system needs staged candidate generation and validation, and independence between representations must be tested rather than assumed.
 
 No worker-authored acknowledgment of M-LEARN-007C or M-LEARN-007F has appeared in the current-main inbox since the queued assignments. The team roster remains explicit that live activity is unverified.
+
+
+## Entry 101 — 2026-12-21: correlated representation failures
+
+Extended the exact feature-noise model with a common item-level dropout mechanism. In this model, an item-level failure event with probability c causes all representation channels to miss the feature; otherwise channels detect independently with probability p. For r channels, true-pair recall under union is
+
+\[
+(1-c)^2\left[1-(1-p^2)^r\right].
+\]
+
+This is lower than the independent per-channel dropout case
+
+\[
+1-\left[1-((1-c)p)^2\right]^r
+\]
+
+when common failures are material. For p=9/10, c=1/5, r=2, one-channel recall is 324/625; two channels with independent dropout reach 300024/390625; two channels with common item-level dropout reach only 9639/15625. Thus multiple representations help less when their failures share a common cause.
+
+Added the exact helper and two regression tests; the module docstring now distinguishes the independent-channel expected-count model from the correlated-dropout comparison. The exact formulas were independently recomputed in-session. GitHub Actions for the latest feature-noise test commit remained queued at the latest check.
