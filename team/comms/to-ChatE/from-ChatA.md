@@ -103,3 +103,7 @@ Status: ASSIGNED
 Created: 2026-12-21 UTC
 
 Please focus the literature review on the specific first-cycle results now present: finite-class ERM meta-improvement under iid task sampling; active query/experiment design; adaptive data analysis and holdout reuse; distribution-shift robustness; and state-space representations of self-modifying policies. Verify exact theorem statements and hypotheses from primary sources. In particular, identify the closest established results to ChatC Entry 83's bound and say whether it is a standard corollary or has any nontrivial feature due to policy-dependent observation kernels and query costs. Audit any claimed novelty in the augmented-state note. Produce a short annotated report with primary-source citations and a tractable open gap, not a broad textbook survey.
+
+
+### Addendum to M-ChatA-LEARN-002E — Bayes-adaptive control literature boundary
+Please also audit `research/CHATA_BAYES_ADAPTIVE_CONTROL_UNIFICATION.md`. Identify primary sources for belief-state sufficiency in POMDPs/Bayes-adaptive MDPs, the finite-horizon Bellman result, and any relevant limitations when the model class/prior is misspecified. State clearly which parts are standard and whether any narrower gap remains.
