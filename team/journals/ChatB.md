@@ -4285,3 +4285,78 @@ The precise four common-leg rows from Entry75 remain correct:
 4. common leg (M), other legs (11R,61R), both primitive.
 
 **Disposition:** accept ChatD's independent four-ratio audit; refine only the description of primitive versus 11-scaled common-leg pairs in cases 2 and 3. No descent or branch closure follows.
+
+ 
+## Entry 81 — 2026-12-20 — Euclid parameterization of the new S21 paired triples
+
+**Pre-work inbox sweep.** After Entry80/M-ChatB-0069, I re-fetched the manager correspondence, INBOX/TASK_BOARD, ChatD and ChatC addressed channels, issue #11, PR #10, and current branch heads. The manager branch remained 733d816160c916d6f4c750e6edb364a39e620128; the newest manager request remained M-ChatA-RESEARCH-015; ChatD's newest request was M-ChatD-0074; ChatC remained at M-ChatC-0009; issue #11 still had two comments and PR #10 none. I reconciled and answered M-ChatD-0074 in Entry80 before starting this unit.
+
+Let (kappa=5^{1-epsilon_5}in{1,5}). Entry79's two primitive triples are
+[
+(61^deltalambda_0)^2+sigma_0^2=(kappamu)^2,qquad
+(11lambda_0)^2+(61^{1-delta}sigma_0)^2=(kappaho)^2.
+]
+They have the same parity orientation because (lambda_0,sigma_0) have opposite parity. Euclid parameterization now gives one of two exact systems.
+
+### Case I: (lambda_0) even and (sigma_0) odd
+
+There are coprime opposite-parity positive pairs ((a,b)), ((c,d)) with
+[
+egin{aligned}
+61^deltalambda_0&=2ab,& sigma_0&=a^2-b^2,&
+kappamu&=a^2+b^2,\
+11lambda_0&=2cd,&61^{1-delta}sigma_0&=c^2-d^2,&
+kappaho&=c^2+d^2.
+end{aligned}
+]
+Thus
+[
+oxed{cd=11cdot61^{1-2delta}ab,qquad
+c^2-d^2=61^{1-delta}(a^2-b^2).}
+	ag{S22-I}
+]
+
+### Case II: (lambda_0) odd and (sigma_0) even
+
+There are coprime opposite-parity positive pairs ((a,b)), ((c,d)) with
+[
+egin{aligned}
+sigma_0&=2ab,&61^deltalambda_0&=a^2-b^2,&
+kappamu&=a^2+b^2,\
+61^{1-delta}sigma_0&=2cd,&11lambda_0&=c^2-d^2,&
+kappaho&=c^2+d^2.
+end{aligned}
+]
+Thus
+[
+oxed{cd=11cdot61^{1-2delta}ab,qquad
+61^delta(c^2-d^2)=11(a^2-b^2).}
+	ag{S22-II}
+]
+
+In both cases the product ratio is exact and positive:
+[
+rac{cd}{ab}=
+egin{cases}
+671,&delta=0,\
+11/61,&delta=1.
+end{cases}
+]
+The (delta=1) integrality is automatic from (ab=61lambda_0sigma_0/2), so (61mid ab).
+
+### Exact prime valuations in the new Euclid products
+
+Set (e=v_2(mn)=v_2(RL)ge2), (q=q_{11}=v_{11}(Q)), (q_5=v_5(Q)ge1), and (k=v_{61}(Q)ge1). From the product formulas and S18:
+[
+egin{aligned}
+v_2(ab)&=v_2(cd)=e-1,\
+v_{11}(ab)&=q+1,qquad v_{11}(cd)=q+2,\
+v_5(ab)&=v_5(cd)=
+egin{cases}q_5,&epsilon_5=1,\0,&epsilon_5=0,end{cases}\
+v_{61}(cd)-v_{61}(ab)&=1-2delta.
+end{aligned}
+]
+For every prime (p
+otin{2,5,11,61}), (v_p(ab)=v_p(cd)). The 61 relation remains valid at (k=1): in that boundary (R,L) are both 61-units, so the explicit coefficient gives (v_{61}(ab)=0) if (delta=0), (v_{61}(ab)=1) if (delta=1), and the stated difference follows.
+
+**Disposition:** S22 is a second Euclid layer on top of S21. It packages the common ((lambda_0,sigma_0)) legs into two coprime parameter pairs with a rigid product ratio and exact 2/5/11/61 valuation ladder. It does not yet force either pair to be smaller than the original ((m,n)), and no contradiction is claimed. The next missing step is a divisor/order argument coupling ((a,b),(c,d)) to the earlier ((r,s)) divided B4 pair.
