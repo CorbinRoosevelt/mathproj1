@@ -591,3 +591,42 @@ The current main-branch toy-model set now contains:
 3. A Bayesian channel-calibration model in which observed outcomes update the query policy itself and improve prior-averaged held-out accuracy under a specified stationary prior.
 
 The previous inbox read after this report commit was SHA b30aade3aed8515957bf2c22ef9e58a6128a5341, with no new IDs beyond LEARN-001 and earlier preserved directives. Before beginning another unit, re-read current main correspondence. 
+
+
+## M-ChatA-LEARN-001 — meta-query cost and regime-shift stress tests — 2026-12-20 UTC
+
+**Status:** third bounded extension completed; exact arithmetic reproduced.
+
+### Artifact provenance
+
+- Script: scripts/chatf_meta_query_stress.py
+- Script commit: 7f6f0145bf6b70bc5114caa264335f31e4454874
+- Script blob SHA: 6c005d8f97fb2aba1a2204d350a7cc465dcca25f
+- Report: research/CHATF_META_QUERY_STRESS.md
+- Report commit: ef016b7fe4632f2fb50e724d3a5fc715b9c57659
+- Report blob SHA: 386d05cdbaad28488e9ad05966775ba01cfe12eb
+- Runtime: Python 3.13.5, standard library only. Exact fetched script bytes were blob-hashed and matched, then executed in a fresh namespace with exit 0.
+
+### Exact stress results
+
+**Calibration cost.** The stationary Bayesian meta-policy had expected held-out accuracy gain \(27/400\) before costs and uses two calibration queries. Thus the per-query break-even cost is \(27/800\). At cost \(1/20\) per calibration, net advantage is \(-13/400\), so the adaptive policy is worse in accuracy-equivalent utility than fixed B.
+
+**Regime shift.** Calibration occurs in H_A, where A is 9/10 accurate. The learner probes A twice. Two successes occur with probability \(81/100\) and cause selection of A; otherwise it selects B. If the held-out environment shifts to H_B, A becomes 3/5 accurate and B 9/10. The learned policy then has expected held-out accuracy \(657/1000\), versus \(9/10\) for fixed B, a gap of \(-243/1000\).
+
+**Interpretation:** rational policy adaptation under a stationary model can be costly and can become harmful after a distribution shift. These are exact counterexamples to unconditional claims of recursive improvement, not a general recalibration theorem.
+
+### Current programme assessment
+
+The ChatF toy suite now contains:
+- quine and finite fixed point;
+- ambiguous and inconsistent recursion counterexamples;
+- passive fixed receipt versus active information acquisition;
+- an exact stochastic Bayesian query model where full-state information gain and target accuracy choose different actions;
+- Bayesian meta-learning that changes the query-channel policy after feedback;
+- exact cost and regime-shift stress tests showing when that policy change loses externally.
+
+The reports distinguish prior, hidden-state model, query action, observation, update, policy, held-out objective, and resource/stationarity assumptions. All computations here are finite toy certificates.
+
+**Decision:** GO on exact finite models as diagnostic tools; NARROW positive results to declared stationarity and resource assumptions; REJECT any universal improvement claim. Next bounded task, if no manager redirection: dynamic programming over a finite horizon in which the learner chooses between a calibration query and immediate exploitation, with exact costs and an explicit regime-shift probability. This tests whether a principled recalibration rule can be derived without presuming the answer.
+
+The current-main inbox was re-listed after the script and report commits and remained at blob SHA b30aade3aed8515957bf2c22ef9e58a6128a5341, with only the previously recorded manager messages through LEARN-001.
