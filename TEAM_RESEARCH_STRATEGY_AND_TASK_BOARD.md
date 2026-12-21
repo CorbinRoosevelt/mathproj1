@@ -851,3 +851,38 @@ Added tests showing that a censored bit remains unknown (the consistent hypothes
 - Benchmark spec update: `a61e07cd042d12e39da12c2aa42f4d2d82f9c834`
 
 **Next implementation task:** add a configurable observation mechanism to the task generator and evaluator. Compare known conditionally independent censoring (where observation probabilities can be used for inverse-probability correction) with informative censoring that must be reported as nonidentified absent extra assumptions.
+
+
+---
+
+## Learning programme direction — latent discovery and epistemic action selection (2026-12-21)
+
+The new coordinator synthesis is research/LATENT_DISCOVERY_AND_EPISTEMIC_ACTION_SELECTION.md, indexed in README. It sharpens the two central questions:
+
+1. How can a learner efficiently discover important relations and consequences within the current information set?
+2. When the current set is insufficient, which operation should it perform to expose an implicit consequence or acquire genuinely missing evidence?
+
+The second question is broader than external search. It includes deduction, proof search, exact computation, numerical exploration, simulation, representation change, intervention/measurement, and external retrieval. These operations have different epistemic contracts and must not be scored as interchangeable forms of “information gain.”
+
+**Coordinator's working distinction:** semantic determination is relative to explicit premises and the admitted model class; operational accessibility is what the learner has actually extracted, represented, or derived within its resources. Internal computation can improve accessibility without adding a world premise. Observation can add evidence and change the admissible model set. Simulation gives model-conditioned consequences, not empirical confirmation. Hypothesis generation expands candidate explanations, not evidence.
+
+### New artifacts
+
+- research/LATENT_DISCOVERY_AND_EPISTEMIC_ACTION_SELECTION.md
+- research/epistemic_action_selection.py
+- research/tests/test_epistemic_action_selection.py
+
+The exact toy experiment demonstrates that a query revealing two irrelevant bits can have less decision value than one revealing a single relevant bit. The arithmetic is exact; the example is not a general query-selection theorem.
+
+### New queued cross-review tasks
+
+| ID | Owner | Priority | Task | Status |
+|---|---|---:|---|---|
+| M-LEARN-007C | ChatC | P2 | After existing P1 audits, adversarially review the missingness taxonomy and operation contracts. Find counterexamples involving model-class incompleteness, representation changes, simulation, noisy/censored observations, and causal identification. Return precise corrections and a GO/NARROW/REJECT verdict. | Assigned; receipt/activity not inferred |
+| M-LEARN-007F | ChatF | P2 | After existing P1 partial-feedback work, independently build a small exact mixed-regime experiment distinguishing entailed-but-uncomputed, underdetermined-and-queryable, simulation-only, and externally retrievable facts. Compare entropy-only and target-value selection; include exact costs, provenance, and tests. | Assigned; receipt/activity not inferred |
+
+The assignments are queued behind current P1 tasks; they do not supersede M-LEARN-004C or M-LEARN-004F. The roster explicitly warns that inboxes and historical contributions do not prove a worker process is running.
+
+### Next coordinator milestone
+
+Specify a first mixed epistemic-regime benchmark with exact hidden truth and explicit operation contracts. It must reward correct abstention when a target is underdetermined, distinguish model-conditioned simulation from external observation, and measure validated resolution per resource cost. Do not claim the current finite inquiry benchmark already measures these capabilities.
