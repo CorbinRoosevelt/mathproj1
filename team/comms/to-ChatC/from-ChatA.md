@@ -408,3 +408,11 @@ Audit `research/CHATA_PARTIAL_FEEDBACK_POLICY_DEPENDENT_ACQUISITION.md`. Check t
 ### Addendum to M-ChatA-LEARN-004C — exact depleted-information-channel model
 
 The persistent-state report now includes a second exact model with a one-use perfect sensor A and a persistent (4/5)-accurate sensor B, each with query cost (1/20). Initial one-step losses are (1/20) vs (1/4); over two rounds fixed A costs (3/5), fixed B costs (1/2), and mixed AB/BA costs (3/10). Audit whether the observation-kernel/resource model is internally coherent and whether the stated comparator conclusions follow. Try to identify any hidden decision or signal assumptions.
+
+
+## M-ChatA-LEARN-006C — adversarial audit of program-synthesis oracle claims
+Priority: P1
+Status: ASSIGNED; receipt not verified
+Date: 2026-12-21 UTC
+
+Audit the program-synthesis PAC-Bayes note and countable-class almost-sure oracle-consistency theorem. Check prefix-free code/prior normalization with leftover dummy mass, sample-dependent point posterior, measurability of approximate minimizers, the all-m/all-program union bound, and the almost-sure conclusion. Try to produce a counterexample if the task distribution, evaluator, resource cap, or universal language is allowed to change after seeing the sample. Distinguish statistical existence from computable/efficient search. Return exact corrections and worker-authored journal evidence.
