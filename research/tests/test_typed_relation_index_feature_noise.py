@@ -1,7 +1,10 @@
 import unittest
 from fractions import Fraction as F
 
-from research.typed_relation_index_feature_noise import expected_candidate_counts
+from research.typed_relation_index_feature_noise import (
+    compare_dropout_dependence,
+    expected_candidate_counts,
+)
 
 
 class TypedRelationIndexFeatureNoiseTests(unittest.TestCase):
@@ -44,6 +47,26 @@ class TypedRelationIndexFeatureNoiseTests(unittest.TestCase):
             union["false_pair_candidate_probability"],
             intersection["false_pair_candidate_probability"],
         )
+
+    def test_common_dropout_reduces_multi_channel_gain(self):
+        result = compare_dropout_dependence(F(9, 10), F(1, 5), 2)
+        self.assertEqual(result["one_channel"], F(324, 625))
+        self.assertEqual(result["independent_dropout_union"], F(300024, 390625))
+        self.assertEqual(result["common_dropout_union"], F(9639, 15625))
+        self.assertLess(
+            result["common_dropout_union"],
+            result["independent_dropout_union"],
+        )
+        self.assertGreater(
+            result["common_dropout_union"],
+            result["one_channel"],
+        )
+
+    def test_invalid_dropout_parameters_are_rejected(self):
+        with self.assertRaises(ValueError):
+            compare_dropout_dependence(F(3, 2), F(1, 5), 2)
+        with self.assertRaises(ValueError):
+            compare_dropout_dependence(F(9, 10), F(1, 5), 0)
 
     def test_invalid_inputs_are_rejected(self):
         with self.assertRaises(ValueError):
