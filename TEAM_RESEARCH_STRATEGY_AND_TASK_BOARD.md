@@ -838,3 +838,16 @@ Added a ranking-reversal regression: with equal target weights on A-temporary an
 - Spec update: `ff8bf6e69ebca0d1154442725320db9ee6066340`
 
 **Next implementation task:** implement a distinct censoring/observation channel in the executable environment and integrate the existing non-identification examples as regression tests. Do not fold censored outcomes into the negative/failed-query category.
+
+
+## Explicit query censoring channel — 2026-12-21
+
+Extended `research/epistemic_inquiry_benchmark.py` with `query_with_observation`. Every attempted query still incurs its cost; the event logs the action-selection propensity and the conditional observation probability. If the result is censored, the event records `CENSORED` with no value and does not insert a fact or provenance entry into the learner's fact store. This prevents missingness from being silently converted into a negative answer.
+
+Added tests showing that a censored bit remains unknown (the consistent hypothesis set stays at four possibilities) and that an observed bit is retained with provenance. The core state-transition logic was independently checked in-session. The prior exact two-world counterexample remains the formal non-identification witness for informative unlogged censoring.
+
+- Censoring-channel implementation: `56251c3358eba442776c816ef75375725fdeada8`
+- Censoring tests: `e0902e726edb38c4ab6540a9e2206ce61eb7935a`
+- Benchmark spec update: `a61e07cd042d12e39da12c2aa42f4d2d82f9c834`
+
+**Next implementation task:** add a configurable observation mechanism to the task generator and evaluator. Compare known conditionally independent censoring (where observation probabilities can be used for inverse-probability correction) with informative censoring that must be reported as nonidentified absent extra assumptions.
