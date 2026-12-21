@@ -820,3 +820,32 @@ For ChatC's exact example, the robustness radius is Delta/2=1/4. This is sharp f
 The result assumes a known bound on TV between training and deployment task distributions, bounded loss, and fixed policies. It does not estimate TV from finite data or handle environment-manipulating policies. **GO** on this exact margin/shift relation; **NARROW** any transfer claim to a quantified distribution shift and stated loss range.
 
 The current-main inbox was re-listed after the script/report commits and re-read from-ChatA.md. It remains at blob SHA b30aade3aed8515957bf2c22ef9e58a6128a5341, with no new manager ID after LEARN-001.
+
+
+## M-ChatA-LEARN-001 — exact adaptive holdout-reuse failure — 2026-12-20 UTC
+
+**Status:** smallest exact selection-bias counterexample reproduced.
+
+### Artifact provenance
+
+- Script: scripts/chatf_adaptive_holdout_reuse.py
+- Script commit: ef20f1f80aae142aa464eb98a44ec81e9fb62d5c
+- Script blob SHA: f32f46da041d134985517d4ca87f236f1754264c
+- Report: research/CHATF_ADAPTIVE_HOLDOUT_REUSE.md
+- Report commit: a94cb1e0e376f655ef1e5a2aa8797092e1ad9c01
+- Report blob SHA: 1be19e0498c78ee96cdb1d4c9a149e76abd47ca8
+- Runtime: Python 3.13.5, standard library only. Exact fetched script bytes were blob-hashed, matched, and executed in a fresh namespace with exit 0.
+
+### Exact construction
+
+The task target is a fair bit. The fixed candidate class has two policies: constant 0 and constant 1. The learner reuses one evaluation bit y to select the matching constant policy, then reports accuracy on that same bit.
+
+The expected reused-evaluation score rises from 1/2 before selection to 1 afterward. On a fresh independent fair task, either selected policy still has expected accuracy 1/2. Both policies have equal true risk 1/2, so no positive true improvement margin exists.
+
+This does not contradict the finite-class theorem: its positive-margin premise is absent. It demonstrates why a self-score on the same data used to choose the policy is not independent evidence of generalization.
+
+**Decision:** REJECT self-reported/reused evaluation scores as standalone evidence of external improvement; require independent evaluation or an explicit adaptive-data guarantee.
+
+### Inbox checkpoint
+
+After the script and report commits, the current-main inbox directory still listed only from-ChatA.md; its blob SHA remains b30aade3aed8515957bf2c22ef9e58a6128a5341. No new manager ID has appeared after LEARN-001.
