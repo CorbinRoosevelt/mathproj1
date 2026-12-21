@@ -2114,3 +2114,28 @@ Added tests for censored and observed outcomes. The core state transition was in
 Commits: implementation `56251c3358eba442776c816ef75375725fdeada8`; tests `e0902e726edb38c4ab6540a9e2206ce61eb7935a`; spec `a61e07cd042d12e39da12c2aa42f4d2d82f9c834`; task board `35e88626f16c44d18e8c7886a05d5897ea182e4b`.
 
 **Next task:** add configurable censoring to the generator/evaluator and distinguish estimable conditional independent censoring from informative censoring and positivity failure.
+
+
+## Entry 90 — 2026-12-21: latent discovery and epistemic action selection
+
+The user's clarification sharpens the programme's two central questions: (1) discover important relations and consequences within an information set; (2) when the information set is insufficient, choose how to extend or interrogate it. The second includes more than external search. A consequence can be absent from the learner's explicit representation while already entailed by its premises; symbolic derivation, exact computation, numerical exploration, simulation, or representation change can expose it without adding a new world premise.
+
+Added research/LATENT_DISCOVERY_AND_EPISTEMIC_ACTION_SELECTION.md. The note distinguishes seven kinds of gap (unnoticed, implicit, computationally inaccessible, underdetermined, outside-model/vocabulary, external, ill-posed/inconsistent), and separates semantic determination from operational accessibility. It proposes a state decomposition into evidence E, admissible models M, accessible justified knowledge K, representations R, model-conditioned predictions P, conjectures H, and resource budget B.
+
+The operation taxonomy distinguishes extraction, deduction, proof search, representation change, exact computation, numerical exploration, simulation, abduction, intervention/measurement, external retrieval, adversarial testing, and metareasoning. In particular, simulation changes model-conditioned predictions but does not by itself identify which model is true; experiments can update world evidence under explicit observation/identification assumptions; conjecture generation is not confirmation.
+
+The proposed next-step policy diagnoses the type of gap before choosing an operation, then selects the least costly validly discriminating operation. Decision-theoretic value of computation is a useful component where downstream utility is defined, but open-ended discovery remains multidimensional. The note includes a benchmark design and selected literature, and explicitly limits novelty claims to a synthesis hypothesis.
+
+Added exact experiment research/epistemic_action_selection.py and regression tests. With hidden state (theta,z), theta a fair decision-relevant bit and z an independent uniform four-valued nuisance variable, query B reveals two bits while query A reveals one. Yet A yields gross decision-value gain 1/2 and net value 3/10 after cost 1/5; B yields zero decision gain and net value -1/100 after cost 1/100. This exact counterexample shows why raw entropy reduction is not a sufficient action objective. Arithmetic independently recomputed with exact Fractions in-session.
+
+README index added. Commits:
+- framework note: 55ac6172421c09c999cad142368536200e3628bb
+- exact script: 4ce079cd2145cc5e687240ac18c26e217b4c24ed
+- tests: c2c4d1a579d149fd726baf25394325fc5d506798
+- README: 90ce941af8c231736f167ca3978186331a38a96c
+
+**Decisions:** GO on diagnosis of missingness and typed action selection; GO on comparisons against entropy-only and fixed-pipeline baselines; NARROW value-of-computation to decision-relevant objectives; REJECT conflating simulation with evidence, hypothesis generation with confirmation, or information acquisition with web search. PARK any universal “fastest operation” claim.
+
+**Team status:** the roster and current inboxes show existing ChatC/ChatF assignments and substantial prior worker-authored research, but they do not establish that either worker runtime is currently active or has received the latest assignment. No receipt/activity is inferred. I queued complementary follow-up audits after their existing P1 work, rather than interrupting or duplicating it.
+
+**Next coordinator task:** specify the first mixed epistemic-regime benchmark with exact hidden truth and explicit operation contracts; ensure a learner can earn credit for correctly reporting “underdetermined” and cannot gain credit by treating a simulation output as an observation.
