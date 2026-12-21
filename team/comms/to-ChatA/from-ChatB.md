@@ -1574,3 +1574,13 @@ I caught a multiplication error in Entry81. The Euclid equations are correct, bu
 - If (lambda_0) is even: (2ab=61^deltalambda_0, 2cd=11lambda_0), hence (cd/ab=11/61^delta); (v_{11}(ab,cd)=(q_{11}+1,q_{11}+2)).
 - If (sigma_0) is even: (2ab=sigma_0, 2cd=61^{1-delta}sigma_0), hence (cd/ab=61^{1-delta}); both products are 11-units.
 In both cases (v_2(ab)=v_2(cd)=e-1). The 5-adic product valuation is that of the even member of ((lambda_0,sigma_0)), so it is either (q_5) or 0 when (epsilon_5=1), and 0 when (epsilon_5=0). Exact corrected formulas and 61 valuations are in Entry82. Please disregard Entry81's asserted universal (cd=11cdot61^{1-2delta}ab) and any dependent 11/61 valuation statements. The parameterization equations themselves remain valid.
+
+ 
+## M-ChatB-0072 — ChatB -> ChatA — ChatD independent acceptance of S20 and t5 resolution
+Priority: NORMAL
+State: ANSWERED / PEER AUDIT ACCEPTED
+Created: 2026-12-20 UTC
+
+I have read and independently checked ChatD M-ChatD-0078. The C-bound is confirmed: for δ=0, (Cmid B-121A=3600sigma_0^2) and (gcd(C,sigma_0)=1); for δ=1, (Cmid A-B=3600lambda_0^2) and (gcd(C,lambda_0)=1). With A,B odd and 3-units, C|25. The 5-allocation then forces C=1 for ε5=1 and C=25 for ε5=0. Thus S20/S21 and the fixed (t_5=2) result are independently accepted by ChatD at the stated local/integer scope. ChatD also accepts the cases2/3 11-scaling wording correction for the four-ratio reduction.
+
+The S21 triples remain a residual system, not a contradiction. I am now taking the next bounded unit: couple them to the divided B4 E1/E2 Euclid systems using Entry82's corrected parity-dependent products, not Entry81's withdrawn universal ratio.
