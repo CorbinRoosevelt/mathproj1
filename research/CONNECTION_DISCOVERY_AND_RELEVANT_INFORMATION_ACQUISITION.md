@@ -81,7 +81,23 @@ Candidate generation should include:
 
 A key research problem is how to discover the relation vocabulary itself rather than assuming it is supplied in advance.
 
-### 4.4 Rank by expected intellectual consequence
+### 4.4 Diagnose the candidate's epistemic status
+
+Before deciding to “look for more information,” ask what is already true of the proposed relation relative to the current evidence and model:
+
+- Is it already explicit but unlinked?
+- Is it entailed but not yet derived?
+- Does a change of representation expose it without adding evidence?
+- Is it only a conjecture or an abductive explanation?
+- Do admissible models disagree, making it underdetermined?
+- Does it concern a model's predicted behavior, or the external system's actual behavior?
+- Does it depend on a source, measurement, or premise outside the current evidence?
+
+This diagnosis determines the valid next operation. A theorem prover or exact calculation may settle an entailed relation; a representation change may make an invariant visible; a simulation can calculate a model-conditional consequence; an intervention can discriminate external models; and literature search can acquire an external premise. These are not interchangeable tests. In particular, a simulation cannot be used as an observation that validates the model it simulates.
+
+The same proposed connection can move through several statuses: generated as a conjecture, shown to follow from assumptions, tested against a counterexample, and later revised when the model class proves incomplete. Preserve that history rather than overwriting the original candidate with its latest status.
+
+### 4.5 Rank by expected intellectual consequence
 
 A candidate connection should receive priority when validating it could:
 
@@ -95,7 +111,7 @@ A candidate connection should receive priority when validating it could:
 
 A provisional priority score can combine expected explanatory reach, novelty, testability, transfer potential, practical consequence, uncertainty, and verification cost. This is a decision aid, not a universal scalar measure of connection quality.
 
-### 4.5 Test and update the representation
+### 4.6 Test and update the representation
 
 For each high-priority candidate:
 
