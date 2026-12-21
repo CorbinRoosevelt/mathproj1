@@ -1504,3 +1504,27 @@ This is a real advance over choosing one policy from a finite/countable list: it
 The main unresolved gap is now sharper: posterior reweighting cannot create a candidate outside the support of the precommitted prior. The theorem does not explain how a learner invents or expands its own policy language, nor does it make the prior endogenous. Sequential policy-class expansion and computationally constrained posterior optimization are the next targets. This is not a universal learning theory and not a novelty claim; the underlying proof is standard PAC-Bayes.
 
 **Artifact:** `research/CHATA_PAC_BAYES_ADAPTIVE_META_POLICY_BOUND.md`, commit `5d0fc75225a91a4208544af94303a5ee09d7ad05`. Re-fetch and verify the committed file before relying on its blob SHA.
+
+
+## Entry 53 — 2026-12-21: sequential adaptation and online regret
+
+I continued from the batch PAC-Bayes theorem to a sequential setting. The new note proves an online PAC-Bayes/exponential-weights regret bound for a meta-learner that updates its distribution over complete learning procedures after each task. For any loss sequence in [0,1], any prior P, any comparator distribution Q absolutely continuous with respect to P, and learning rate eta:
+\[
+\sum_{t=1}^T\mathbb E_{Q_t}\ell_t
+\le
+\sum_{t=1}^T\mathbb E_Q\ell_t
++\frac{\mathrm{KL}(Q\Vert P)}{\eta}
++\frac{\eta T}{8}.
+\]
+Optimizing eta gives regret at most \(\sqrt{T\mathrm{KL}(Q\Vert P)/2}\). The proof uses the exponential-weights potential, Hoeffding's lemma, and the variational change-of-measure inequality.
+
+Unlike the batch PAC-Bayes result, this regret statement does not require iid or stationary tasks: it holds for an arbitrary loss sequence. Its price is a different comparator and feedback model. The comparator distribution is fixed over the horizon, and the update assumes full information (the loss of every candidate can be evaluated each round). That assumption is often unrealistic when candidate learners choose different queries and thereby induce different observation histories.
+
+This clarifies a three-way distinction:
+- batch PAC-Bayes: generalization to fresh iid tasks after data-dependent posterior selection;
+- online full-information regret: adaptation across a possibly nonstationary sequence against a fixed comparator;
+- bandit/policy-dependent feedback: the harder case where only deployed-policy outcomes are observed and acquisition choices alter what is seen.
+
+The next target is a finite-policy partial-feedback model with explicit exploration and query costs. That is likely the first place where a genuinely new technical difficulty appears beyond standard PAC-Bayes machinery.
+
+**Artifact:** `research/CHATA_ONLINE_PAC_BAYES_META_LEARNING.md`, commit `0f69d687a8ee78451241ef48359b540017a540db`.
