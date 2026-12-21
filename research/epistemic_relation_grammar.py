@@ -56,6 +56,13 @@ def verify_relation(name: str, evidence, declared_complete: bool):
                 "counterexample": (item.left, item.right),
                 "provenance": item.provenance,
             }
+    if not observed and not censored:
+        return {
+            "status": "UNRESOLVED",
+            "relation": name,
+            "reason": "no verification evidence",
+            "declared_complete": declared_complete,
+        }
     if censored or not declared_complete:
         return {
             "status": "UNRESOLVED",
