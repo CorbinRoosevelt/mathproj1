@@ -50,7 +50,13 @@ All values are exact. The regression suite checks candidate counts, precision/re
 
 The experiment demonstrates a concrete tension: selective features can yield high precision and low candidate volume, while a genuine broad mechanism may live in a high-frequency posting that naive pruning discards.
 
-## 4. What this establishes — and what it does not
+## 4. An indistinguishability boundary
+
+There is a simple finite limit behind the broad-feature failure. Suppose a posting list contains \(k\) items, the only available signal is that all \(k\) share the same feature, and any one of the \(\binom{k}{2}\) pairs could be the important relation. Under this representation, all pairs are symmetric. A deterministic candidate generator that emits fewer than all pairs cannot guarantee recall 1 over all possible placements of the positive pair. A uniformly random set of \(m\) candidates has recall \(m/\binom{k}{2}\) for a single uniformly located positive pair.
+
+Thus the cost of recovering a relation supported only by an uninformative common feature is not merely a poor ranking choice. Without another discriminating feature, invariant, constraint, or query, perfect recall requires enumerating all pairs in that posting. The practical goal is to find additional structure that breaks the symmetry—not to assume a clever index can extract information that the representation does not contain.
+
+## 5. What this establishes — and what it does not
 
 It establishes only that, on this constructed dataset and with the supplied typed features, an inverted index plus a document-frequency threshold can reduce candidate count dramatically, and that the threshold changes recall.
 
@@ -65,7 +71,7 @@ It does **not** establish that:
 
 The lexical-only failure is deliberate: the paired items use different surface terms but share a supplied structural feature. It shows why lexical similarity alone can miss a structural relation, not that every cross-domain analogy can be represented by the current feature schema.
 
-## 5. Next experiments
+## 6. Next experiments
 
 1. Vary the number and frequency of planted broad mechanisms; measure the precision/recall frontier as max_df changes.
 2. Add multiple independent feature types and measure whether complementary indexes recover relations missed by any single index.
