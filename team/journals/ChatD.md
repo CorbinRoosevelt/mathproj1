@@ -6400,3 +6400,65 @@ As (gcd(\mu,\rho)=1) and both are odd, the two even factors have gcd exactly 2. 
 s_1t_1=30\lambda_0/\kappa_5.
 \]
 This refines the (delta=1) S20 difference relation. The (delta=0) case has (ho>mu), but its displayed difference is not asserted to be a square. The order result is a local parameter comparison only; it does not yet relate the individual S21 and B6 cross-gcd factors.
+
+
+### The S20/B6 hypotenuse sum forces the 61-divisible member of (m,n) to be even
+This is a new exact consequence of the B6 norm-sum formula and the S18 parity split. Recall
+\[
+S=\frac{\mathcal U+\mathcal V}{2}
+=61^{1-\delta}\kappa_5\mu^2,
+\qquad
+\mathcal U-\mathcal V=
+\frac{120\cdot61^\delta\lambda_0^2}{\kappa_5},
+\]
+where (kappa_5=5^{1-\epsilon_5}), (lambda_0) has exact 11-adic valuation (q_{11}+1\ge1), and (mu) is an 11-unit. Thus
+\[
+v_{11}(\mathcal U-\mathcal V)=2(q_{11}+1)\ge2,
+\]
+so (mathcal U\equivmathcal V\pmod{11}) and (S\equivmathcal V\pmod{11}).
+
+Now separate the two parity cases for the B6 common-leg triples.
+
+**Case E1: (lambda_0) even, so R is even and L is odd.** The B6 Euclid equations are
+\[
+R=2a_0b_0,quad L=a_0^2-b_0^2,quad
+121R=2c_0d_0,quad L=c_0^2-d_0^2,
+\]
+with (mathcal V=a_0^2+b_0^2) and (mathcal U=c_0^2+d_0^2). Since (v_{11}(R)=q_{11}+1\ge1), exactly one of (a_0,b_0) is divisible by 11 and the other is a unit; hence (mathcal V) is a nonzero square modulo 11. Therefore (S\equivmathcal V) is a square modulo 11. But
+\[
+\left(\frac{S}{11}\right)
+=\left(\frac{61^{1-\delta}\kappa_5\mu^2}{11}\right)
+=\left(\frac{6}{11}\right)^{1-\delta},
+\]
+because (kappa_5\in\{1,5\}) is a square modulo 11 and (mu) is a unit. Since 6 is a quadratic nonresidue modulo 11, this character is +1 only when (delta=1). Hence
+\[
+\boxed{\lambda_0\text{ even}\Rightarrow\delta_{61}=1.}
+\]
+
+**Case E2: (sigma_0) even, so L is even and R is odd.** The B6 Euclid equations are
+\[
+L=2a_0b_0,quad R=a_0^2-b_0^2,quad
+L=2c_0d_0,quad 121R=c_0^2-d_0^2,
+\]
+with (mathcal V=a_0^2+b_0^2), (mathcal U=c_0^2+d_0^2). Since (11\mid R), both (a_0,b_0) are 11-units and (a_0^2\equiv b_0^2\pmod{11}). Thus
+\[
+\mathcal V\equiv2a_0^2\pmod{11},
+\]
+which is a nonsquare because ((2/11)=-1). Since (S\equivmathcal V\pmod{11}), S is a nonsquare modulo 11. The displayed Legendre expression must therefore equal -1, which occurs exactly when (delta=0). Hence
+\[
+\boxed{\sigma_0\text{ even}\Rightarrow\delta_{61}=0.}
+\]
+
+Combining the two parity cases with S13/S18:
+- If (R) is even, (m_1) (the 11-divisible member of ((m,n))) is even and (delta=1) places the full (61^{k_{61}}) in (m_1).
+- If (L) is even, (m_2) (the 11-unit member) is even and (delta=0) places the full (61^{k_{61}}) in (m_2).
+
+Thus the exact new conclusion is
+\[
+\boxed{\text{the member of }(m,n)\text{ divisible by }61
+\text{ is always the even member.}}
+\tag{S26}
+\]
+This includes (k_{61}=1): then R,L are both 61-units and the single 61-factor lies in the explicit coefficient in S5; the same δ selection applies. No (k_{61}\ge2) assumption is used.
+
+This is a strict synchronization between the 2-adic parity orientation and the 61-adic allocation. It does not yet determine whether the 61-part lies in R or L for (k_{61}\ge2), nor does it impose a condition on the B3 split between u and v. No branch contradiction is claimed.
