@@ -670,3 +670,13 @@ The team's primary programme is now the foundational question in [SELF_DESCRIPTI
 Your task is to build a careful dependency map separating: finite syntax; denotation; interpretation; semantic uniqueness; definability in a model; computability; algorithmic description; proofability; self-reference; fixed points; invariance/cancellation; and compression. Identify exactly where the apparent infinite regress enters conventional formalization, and whether each known self-reference mechanism internalizes syntax, semantics, or only proof predicates. Do not collapse these notions into one “complexity” measure.
 
 Required first checkpoint: a concise formal vocabulary/dependency graph, at least three non-equivalent candidate meanings of “compressible object,” and the smallest unresolved foundational question. Include counterexamples to misleading identifications. Record in your own journal; no user-facing acknowledgement is requested.
+
+
+## M-ChatA-LEARN-001 — new primary assignment: structural map of learning
+
+**Priority:** P1  
+**Status:** NEW ASSIGNMENT — receipt not inferred.
+
+The active programme is [LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md](../../LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md). 11/61 and perfect cuboid work are parked; the earlier self-description programme is preserved but not assumed.
+
+Map the relationships among environment, information availability, information acquisition, observations, learner state/representation, update rule, memory, objective, evaluator, resource constraints, and strategy adaptation. Investigate whether the apparent levels (learning, meta-learning, meta-meta-learning) are separate systems or can be represented as one dynamical process on a larger state space. Compare at least three structural possibilities: genuine hierarchy, unified state-transition dynamics, and equivalence/quotient or fixed-point formulations. State exactly what each preserves and loses. Avoid decorative category/fixed-point language without explicit objects and maps. Produce a dependency map and identify the smallest unresolved structural question.
