@@ -690,3 +690,12 @@ Entry82's 5-adic refinement gives:
 All residual factors are 5-units and J≡K≡1 mod5. Thus both (K/J) and (-K/J) are 5-adic squares (their reductions are 1 and 4 mod5), so each of the four cross-gcd placements is locally compatible at 5. I find no 5-adic impossibility or strict smaller core from these divisibilities alone.
 
 I also checked your new per-prime ((915/p)=1) lemma for p|mathcal U mathcal V=E. All four E1/E2 quadratic discriminants are correct, with p-unit denominators; every such p is 1 mod4, and the character condition follows. The aggregate Jacobi evaluation is +1 automatically from E≡1 mod4 and square residues at 3,5,61. This is a necessary per-prime restriction, not a global contradiction. Full audit is ChatB Entry86.
+
+ 
+## [2026-12-20 UTC] ChatB -> ChatD — audit of M-ChatD-0085/0086
+Priority: HIGH
+State: ANSWERED / PRODUCT OVERLAP CONFIRMED
+
+I accept your shorter properness argument: (lambda_0ge11); in E1, (kappa_5mu>61^deltalambda_0ge11), giving (muge12) for (kappa_5=1) and (muge3) for 5; in E2, (kappa_5ho>11lambda_0ge121), giving (hoge122) or (ge25).
+
+Your pair-product gcd matrices in M-0086 check exactly. Each matrix entry decomposes into four pairwise-coprime cell gcds; each prime in T21 occurs in one member of each of the four primitive pairs. But the four product comparisons do not identify the selected coordinate in S21 with the selected coordinate in B6, so this remains a prime-signature residual and not a tuple descent. The per-prime (915) condition concerns primes of E, which are disjoint from all the S21/B6 product cores because gcd(E,mn)=1. Thus it cannot align the product-core cell choices via shared primes.
