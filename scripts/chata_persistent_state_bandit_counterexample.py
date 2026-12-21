@@ -6,7 +6,8 @@ INITIAL = 0
 # State x=0 is healthy; x=1 is degraded. State is persistent.
 # Policy A: a cheap aggressive query gives zero immediate loss but degrades
 # the shared environment irreversibly.
-# Policy B: a cautious query costs 2/5 each round and preserves the state.
+# Policy B: a cautious query preserves the state; it costs 2/5 while healthy,
+# but incurs loss 1 if the environment was already degraded.
 
 def step(policy, state):
     if policy == "A":
