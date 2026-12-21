@@ -86,7 +86,7 @@ def generate_candidates(items, max_df=None, feature_kinds=None):
         raise ValueError("feature_kinds must be an iterable of kind names")
     if feature_kinds is not None:
         feature_kinds = frozenset(feature_kinds)
-        if any(not kind for kind in feature_kinds):
+        if any(not isinstance(kind, str) or not kind for kind in feature_kinds):
             raise ValueError("feature kinds must be nonempty strings")
 
     postings = build_postings(items)
