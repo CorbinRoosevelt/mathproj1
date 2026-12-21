@@ -1,0 +1,23 @@
+name: Epistemic benchmark tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "research/**"
+      - ".github/workflows/epistemic-benchmark-tests.yml"
+  pull_request:
+    paths:
+      - "research/**"
+      - ".github/workflows/epistemic-benchmark-tests.yml"
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run benchmark regression tests
+        run: python -m unittest discover -s research/tests -v
