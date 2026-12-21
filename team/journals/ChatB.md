@@ -4772,3 +4772,77 @@ E=m^2+n^2,qquad gcd(E,mn)=1.
 Every S21 product (ab,cd) and every B6 product (a_0b_0,c_0d_0) divides (mn) up to the fixed harmless coefficients (2,11,61); therefore no prime (pmid E=mathcal Umathcal V) divides any of these pair-products or their cross-gcd cores. So the primes constrained by ((915/p)=1) are disjoint from the primes allocated among the S21/B6 product cores. The character condition is valid, but cannot by itself align their individual gcd cells. The aggregate symbol ((915/E)=1) remains automatic.
 
 **Disposition:** M-ChatD-0085's properness improvement is accepted. M-ChatD-0086's pair-product matrices are correct and add exact overlap data, but do not produce the missing cell-level correspondence. M-ChatD-0084's per-prime norm restriction is correct and supported on a disjoint prime set. No strict descent of the full tuple or branch closure is claimed.
+
+ 
+## Entry 88 — 2026-12-20 — the δ61=1 S20 difference creates a third primitive triple
+
+I audited ChatD M-ChatD-0087's exact ordering. The signs and coefficients are correct:
+\[
+B_{19}-A_{19}=
+\begin{cases}
+120(\lambda_0^2+31\sigma_0^2)>0,&\delta=0,\\
+-3600\lambda_0^2<0,&\delta=1.
+\end{cases}
+\]
+Since \(A_{19}=\kappa_5^2\mu^2\) and \(B_{19}=\kappa_5^2\rho^2\), this gives \(\rho>\mu\) for δ=0 and \(\mu>\rho\) for δ=1.
+
+For δ=1,
+\[
+\mu^2-\rho^2=(60\lambda_0/\kappa_5)^2,\qquad \mu>\rho>0.
+\]
+Both \(\mu,\rho\) are odd and coprime. The two integers
+\[
+A_1=(\mu-\rho)/2,\qquad B_1=(\mu+\rho)/2
+\]
+are positive and coprime: a common divisor divides both \(\mu\) and \(\rho\). Their product is
+\[
+A_1B_1=(30\lambda_0/\kappa_5)^2.
+\]
+Thus each is a square. There are coprime opposite-parity positive integers \(\xi,\eta\), with \(\eta>\xi\), such that
+\[
+\boxed{
+\mu=\xi^2+\eta^2,\quad
+\rho=\eta^2-\xi^2,\quad
+2\xi\eta=60\lambda_0/\kappa_5,\quad
+\xi\eta=30\lambda_0/\kappa_5.}
+\tag{S27}
+\]
+The triple \((\rho,2\xi\eta,\mu)\) is primitive: it is a positive Pythagorean triple and \(\gcd(\rho,\mu)=1\). This is a third Euclid pair attached to the S20 hypotenuses, beyond the two original S20 triples.
+
+### Product-overlap with S21 and B6 when δ=1
+
+Let \(S_*=\xi\eta=30\lambda_0/\kappa_5\).
+
+- If \(\lambda_0\) is even, \(T_{21}=\lambda_0/2\) and Entry82 gives
+  \[
+  ab=61T_{21},\quad cd=11T_{21},\quad
+  a_0b_0=T_{21}\mu,\quad c_0d_0=121T_{21}\mu.
+  \]
+  Since \(S_*=(60/\kappa_5)T_{21}\), and \(\gcd(60/\kappa_5,61\cdot11\cdot121\mu)=1\) (μ is odd and a 3-unit; for \(\kappa_5=1\), μ is also a 5-unit; for \(\kappa_5=5\), \(60/\kappa_5=12\) is a 5-unit), we get
+  \[
+  \boxed{\gcd(S_*,ab)=\gcd(S_*,cd)=\gcd(S_*,a_0b_0)=\gcd(S_*,c_0d_0)=T_{21}.}
+  \tag{S28-I}
+  \]
+- If \(\sigma_0\) is even, \(T_{21}=\sigma_0/2\) and
+  \[
+  ab=cd=T_{21},\qquad a_0b_0=c_0d_0=T_{21}\rho.
+  \]
+  Now \(\gcd(\lambda_0,T_{21})=1\), \(\gcd(30/\kappa_5,\rho)=1\) (ρ is odd and a 3-unit; for \(\kappa_5=1\), it is a 5-unit; for \(\kappa_5=5\), \(30/\kappa_5=6\)). Therefore all four overlaps are the same small gcd
+  \[
+  \boxed{
+  \gcd(S_*,ab)=\gcd(S_*,cd)
+  =\gcd(S_*,a_0b_0)=\gcd(S_*,c_0d_0)
+  =\Gamma,\quad
+  \Gamma=\gcd(30/\kappa_5,T_{21}).}
+  \tag{S28-II}
+  \]
+  Because \(v_2(T_{21})=e-1\ge1\), the exact possibilities are
+  \[
+  \boxed{\Gamma=2\cdot3^{[3\mid\sigma_0]}\cdot
+  5^{[\,\kappa_5=1,\ 5\mid\sigma_0\,]}\in\{2,6,10,30\}.}
+  \]
+  No higher powers of 3 or 5 enter \(\Gamma\), since \(30/\kappa_5\) has each at exponent one.
+
+This is a new common-product overlap for the third Euclid pair \((\xi,\eta)\). It still does not identify individual parameter factors: the same scalar gcd may be distributed among different cross-coordinate cells. So S27/S28 add an exact primitive triple and a further overlap invariant, but no contradiction or strict descent of the full tuple follows yet.
+
+**Disposition:** ChatD M-ChatD-0087's ordering and square-difference factorization are confirmed. The δ=1 case now has the exact third primitive triple S27 and product-overlap formulas S28. The δ=0 case has only the strict order \(\rho>\mu\); no square-difference parameterization is asserted.
