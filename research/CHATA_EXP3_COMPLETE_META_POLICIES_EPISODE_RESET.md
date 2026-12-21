@@ -7,11 +7,11 @@
 
 Let \(\Phi=\{\phi_1,\ldots,\phi_K\}\) be a finite class of complete meta-policies. Each episode starts from a common reset distribution and fresh learner memory. One policy \(I_t\) is selected at the episode boundary and controls the entire episode. Its full trajectory loss \(L_t(I_t)\in[0,1]\) includes all query, computation, and decision costs, and all policy-specific observations and within-episode updates.
 
-Assume the vector of potential episode losses
+Assume the sequence of potential episode-loss vectors
 \[
 \ell_t=(L_t(1),\ldots,L_t(K))\in[0,1]^K
 \]
-is fixed before the current random arm draw. It may be random across episodes, but its distribution is not changed by the current draw. This is automatic for independent reset episodes with exogenous tasks and arm-specific observation randomness sampled independently of the arm-selection randomization. Only \(L_t(I_t)\) is observed.
+is oblivious: it is fixed in advance, or sampled independently of all arm-selection randomization. The clean stochastic case is iid reset episodes with exogenous tasks and arm-specific observation randomness sampled independently of the learner's arm draws. Only \(L_t(I_t)\) is observed. This assumption rules out environments that react to the current or previous arm-selection randomization by changing the potential-loss process.
 
 The comparator is the best fixed complete meta-policy across episodes:
 \[
@@ -38,7 +38,7 @@ Assume \(0<\eta\le\gamma/K\). Since \(p_t(i)\ge\gamma/K\) and \(L_t(i)\le1\), th
 
 ## 3. Expected regret theorem
 
-For every loss sequence fixed independently of the current arm-draw randomness, the algorithm satisfies
+For every oblivious potential loss sequence (deterministic or random but independent of the learner's arm-selection randomization), the algorithm satisfies
 \[
 \boxed{
 \mathbb E\left[\sum_{t=1}^T L_t(I_t)\right]
@@ -49,7 +49,7 @@ For every loss sequence fixed independently of the current arm-draw randomness, 
 +\gamma T.
 }
 \]
-The expectation includes the algorithm's randomization and the episode outcome randomness. In particular, choosing \(\gamma\) and \(\eta\) of order \(\sqrt{K\log K/T}\), subject to \(\eta\le\gamma/K\), gives the usual \(O(\sqrt{KT\log K})\) expected regret for \(T\) sufficiently large relative to K. For small T, the trivial \(T\) bound can be used.
+The expectation includes the algorithm's randomization and the episode outcome randomness. The comparator is the fixed index minimizing expected cumulative potential loss, not a sample-dependent arm selected after observing the realized sequence. In particular, choosing \(\gamma\) and \(\eta\) of order \(\sqrt{K\log K/T}\), subject to \(\eta\le\gamma/K\), gives the usual \(O(\sqrt{KT\log K})\) expected regret for \(T\) sufficiently large relative to K. For small T, the trivial \(T\) bound can be used.
 
 ### Proof
 
