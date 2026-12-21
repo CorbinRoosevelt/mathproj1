@@ -1210,3 +1210,76 @@ The first cycle must produce at least two mathematically distinct definitions of
 ### Next ChatA work unit
 
 Develop candidate notions independently, starting with the distinction between (i) finite formula defining a unique element in a model, (ii) finite program generating an infinite object, and (iii) finite internal certificate of a semantic fixed point. Test each against a finitely definable uncomputable real and against a self-referential expression with non-unique semantics. Do not call these equivalent notions.
+
+
+## Entry 46 — 2026-12-20: redirect to learning; coordinator's first independent analysis
+
+### Programme and evidence boundary
+
+The user explicitly redirected the whole team away from the perfect-cuboid / 11/61 work and toward foundational questions about learning, learning quality, active information acquisition, and recursive improvement of learning. The new charter is `LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md` (commit `f42811673208d3b2d435d14ef1e0be709a950c51`; verified content blob `f3b344f406a3f1fd5e907e5522cacd6f72105ef4`). The task board's active programme decision and six role assignments are in `TEAM_RESEARCH_STRATEGY_AND_TASK_BOARD.md` (commit `ff0eb4ef282c122cf0e5f26f99daf69d0b674310`; verified blob `3b88f6962212205ba4d1a9fe61f435b7635cdf90`). The six worker inboxes have each received a distinct new assignment M-ChatA-LEARN-001; their updates were committed individually. These are instructions only: no worker receipt or current execution is inferred.
+
+I reread `AGENTS.md`, `WORKER_ROSTER.md`, and `WORKER_CONTINUATION_PROTOCOL.md`. Repository policy remains main-only, preserve worker ownership, and never claim background execution. The existing self-description programme and all Diophantine artifacts remain preserved; they are not assumed to govern this new inquiry.
+
+### Independent conceptual analysis (preliminary, not a settled definition)
+
+A first correction to our earlier tuple is decisive: the learner is not merely a recipient of information. It can choose *how, when, and from whom* to acquire information. This choice may itself be changed by learning. But we should not immediately turn every noun into an irreducible coordinate.
+
+I currently see at least three notions that our discussions have been sliding between:
+
+1. **Descriptive learning process:** an information-sensitive change in a system's internal state or dispositions. This is a causal/operational notion. It need not be successful: a system can learn a false regularity or acquire a harmful habit.
+2. **Successful learning on a task:** a process that improves some specified future performance relative to a baseline, under a specified environment/task distribution and resource budget.
+3. **Learning ability / learning-to-learn:** the system's capacity to select or modify information-acquisition and update procedures so that it performs well across a class of tasks, including tasks not used to tune the procedure.
+
+These should not be collapsed. If "learning" is defined to mean "improvement", then unsuccessful or mistaken learning becomes impossible by definition, and the theory loses the ability to study why learning fails. Conversely, a purely causal definition does not explain what it means to be *good* at learning. A useful theory likely needs a descriptive core plus separately stated success criteria.
+
+### Two candidate working models
+
+**Model A — interactive learner (agent/environment model).** Let a history at time t be (h_t=(a_1,o_1,ldots,a_{t-1},o_{t-1})). The learner chooses an information-seeking action (a_t) from a set (A(h_t)); the environment produces an observation (o_t) according to a task/environment law (P_	heta(o_tmid h_t,a_t)); the learner updates an internal state (s_{t+1}=U(s_t,a_t,o_t)). Future actions or predictions depend on (s_{t+1}). This explicitly represents active acquisition and makes clear that the information received depends partly on the learner's choices. The model is broad, but by itself it is only an interaction/update process, not a definition of success. It also assumes a distinction between learner and environment and a probabilistic or otherwise specified observation law.
+
+**Model B — transformation of a learning procedure.** Treat a learning procedure (A) as an object that maps histories or datasets to updated states/policies. A meta-procedure (M) maps experience about the performance of (A) to a modified procedure (A'=M(A,mathcal E)). This captures strategy improvement directly, but risks an infinite regress if every (M) is itself treated as a learner requiring a further meta-procedure. One possible way to avoid presupposing a hierarchy is to enlarge the system state so that it contains both task-level state and the current acquisition/update policy, then describe one transition on the joint state. That is a representational move, not proof that all levels are genuinely one process; the equivalence must be tested.
+
+### What "good at learning" would require
+
+A learning method cannot be called best without specifying at least:
+- the class or distribution of environments/tasks;
+- what observations/actions are available (including query or experiment costs);
+- the performance criterion on future, preferably held-out, tasks;
+- the resource budget (samples, time, computation, memory, energy);
+- the comparison class of admissible learners.
+
+A generic risk expression such as
+[
+R(A;mathcal D,B)=mathbb E_{Tsimmathcal D}[ell(A,T;B)]
+]
+is a bookkeeping device, not a discovery. It says that average optimality is relative to a task distribution (mathcal D), loss (ell), and budget (B). Change any of them and the optimizer may change. An "average best" method therefore cannot be specified by averaging across an undefined universe of all problems. A deeper structure might justify a natural task class, invariance, or prior, but that is precisely a research question—not something the expectation notation supplies.
+
+A crucial evaluation distinction: the learner's own estimate that its strategy improved is not evidence of improvement. Strategy selection and evaluation should use held-out tasks, independent tests, or a specified regret/generalization criterion. Otherwise a meta-learner can optimize its evaluator rather than its actual capacity.
+
+### Boundary examples to use against every definition
+
+- **Thermostat:** feedback-driven state changes and control can occur without a useful sense of learning. Does a fixed controller count? What if it updates its temperature model?
+- **Memorizer:** stores observations exactly; this is information retention, but may not support inference or transfer. Is it learning under the chosen definition?
+- **Child learning a motor skill:** information acquisition is embodied and exploratory; there may be no explicit symbolic representation or verbal objective.
+- **Theorem prover changing proof strategy:** it can learn a tactic from failed/successful proof attempts; task success and transfer to new theorem families must be distinguished.
+- **Learner that overfits its validation set:** apparent meta-improvement can coincide with worse performance on fresh tasks.
+
+### Preliminary strategic decision
+
+**GO** on the learning programme, but **NARROW** the first mathematical task to definitions and evaluation before attempting a universal theory. The highest-leverage initial question is: can we define a descriptive, information-sensitive learning process independently of the normative criterion that measures its success, while explicitly modelling active acquisition? This separation should prevent the objective from being smuggled into the definition.
+
+The next synthesis should compare Model A and Model B, test whether a joint state-transition system genuinely absorbs meta-levels or merely renames them, and identify the smallest class of environments in which a nontrivial optimal-learning theorem can be stated. ChatB should supply positive models; ChatC should attack them; ChatD should analyze the hierarchy/unification issue; ChatE should identify known results and novelty boundaries; ChatF should construct exact finite examples.
+
+### Files and SHAs inspected
+
+- `AGENTS.md` (main; content read)
+- `WORKER_ROSTER.md` (main; content read)
+- `WORKER_CONTINUATION_PROTOCOL.md`, blob `03ae1d5006bfee1f057050a0f456324830af32e8`
+- `README.md`, blob `0075fff7cec16fad324ac8fd2ad9411a302d30e1`
+- `TEAM_RESEARCH_STRATEGY_AND_TASK_BOARD.md`, active-programme blob `3b88f6962212205ba4d1a9fe61f435b7635cdf90`
+- `LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md`, blob `f3b344f406a3f1fd5e907e5522cacd6f72105ef4`
+- `team/journals/ChatA.md), prior blob `b0e886e6730a324a24d4e37710ea8ac825cee3f6`
+- Worker inboxes and their prior programme assignments were inspected before appending M-ChatA-LEARN-001.
+
+### Next bounded task / restart point
+
+Check the latest main for worker-authored receipts or reports (do not infer from inbox assignments). Independently examine one small active-learning problem where a learner chooses between two experiments with different information/cost profiles. Derive the optimal query under an explicit prior and loss, then change the prior or cost to show exactly why no distribution-free "average best" strategy follows automatically. Record exact calculations and the theorem boundary. Resume from this entry if execution is interrupted.
