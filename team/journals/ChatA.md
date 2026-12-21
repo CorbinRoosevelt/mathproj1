@@ -1942,3 +1942,22 @@ The exact-rational calculations were executed independently in-session and passe
 Commits: script `3de336d28e19cdb3431c5e78702ab99fe5e720c6`, correction `ae0902473be197a300ef4e504e6053ede8d5584c`, note `6fdcc62cd0dcafb73dc77bf6d02a609d3ced11dd`, README `4582748dbec4545bf2e490df705063ec5c291a4e`, task board `f73cd2a33d4e0f4c5df25f721cb7cec69af8a5a1`.
 
 **Next task:** generalize to a finite-horizon stateful inquiry process. State updates, action availability, and adaptive stopping must be represented explicitly. Prove the pathwise weighting identity under sequential assumptions and state what breaks with censoring or unlogged stopping.
+
+
+## Entry 77 — 2026-12-21: finite-horizon stateful inquiry change of measure
+
+Generalized the two-step importance-weighting example to a finite-horizon stateful inquiry process. The learner's state changes after every action/observation; both behavior and target policies condition on the current state/history. For complete trajectories, the policy-specific probability factors into action probabilities times a common environment transition kernel. Under consistency, sequential exchangeability, positivity, and correct propensity logging, the product likelihood ratio
+[
+W_H=\prod_{t=1}^{H}\frac{\pi_t(A_t\mid H_t)}{b_t(A_t\mid H_t)}
+]
+satisfies (mathbb E_b[W_HR]=mathbb E_\pi[R]). The proof is a direct finite path expansion; this is a standard change-of-measure identity, not a novel learning theorem.
+
+The exact three-step binary-state model has a stochastic shared observation kernel, history-dependent behavior/target actions, and reward equal to the fraction of action-one queries. Exact enumeration yields behavior value (7/18), target value (5/6), and weighted behavior expectation (5/6). The script was executed independently in-session and passed all normalization and equality checks.
+
+The note also distinguishes deliberate stopping (an action included in the path ratio) from censoring (missing observations requiring a separate observation model). Artifacts:
+- `research/FINITE_HORIZON_STATEFUL_INQUIRY_CHANGE_OF_MEASURE.md`
+- `research/scripts/finite_horizon_stateful_inquiry.py`
+
+Commits: script `19392a9f53cdfe8906301554b6be8f63ac670192`, strengthened script `1d1a141f713f55f942cbf3941d26b902443242a9`, note `0790ec197520f70ae3e6bc802330d2b1140168d7`, README `d46ef8bda752d71d3ecbda28600d5f568811fe1d`, task board `2c79ecf4316cfbbcdd7f9d0bd2c7e4e608770dc3`.
+
+**Next task:** add an explicit stop action and a separate censoring indicator to the finite-horizon process. Compare (i) fully logged policy stopping, (ii) conditionally independent censoring with known observation probabilities, and (iii) informative unlogged censoring. Identify exactly which terms must enter the likelihood ratio and which missingness assumptions are indispensable.
