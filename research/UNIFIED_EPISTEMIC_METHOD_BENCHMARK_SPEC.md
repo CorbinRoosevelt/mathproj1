@@ -126,7 +126,9 @@ Each hypothesis should be tested with predeclared task distributions, costs, bud
 
 ## 10. Benchmark status and next implementation steps
 
-This is a specification assembled from the exact submodels, not a completed implementation. The next coding milestone should implement a minimal two-stratum/two-fact version with:
+The first executable slice is now implemented in `research/epistemic_inquiry_benchmark.py`, with regression tests in `research/tests/test_epistemic_inquiry_benchmark.py`. It supports direct queries, typed route probes, prerequisite-dependent retries, provenance-carrying facts, XOR linking, consistent-hypothesis generation, verification, explicit STOP, propensity logging, and an audit summary. The deterministic core is intentionally separate from noisy feedback and censoring extensions.
+
+The current regression tests cover temporary-route success, exhausted-route abandonment, fixed direct search, prerequisite enforcement, explicit stopping, and partial-information hypothesis sets. Their exact costs reproduce (21/10), (14/5), and (12/5). The core cases were executed independently in-session with exact rational arithmetic. The next coding milestone is to add:
 1. explicit finite task generator and seeded episode logs;
 2. query and typed feedback API;
 3. provenance-carrying fact store and finite relation grammar;
