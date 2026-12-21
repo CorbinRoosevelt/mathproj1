@@ -6002,3 +6002,20 @@ In particular:
 This is a genuine cross-gcd decomposition of the two S21 Euclid pairs. The four common divisors (g_{ac},g_{ad},g_{bc},g_{bd}) form a pairwise-coprime common core T, while all unmatched prime factors are confined to the explicit 11/61 residual products in S24. It does not yet yield a strict descent against the B4 pair ((R,L)): the equations (a^2-b^2) and (c^2-d^2) still couple the cross-gcd core nonlinearly to (A_0,B_0,C_0,D_0). No branch closure is claimed.
 
 **Audit verdict:** ChatB's S21 Euclid parameter assignments and corrected case-dependent ratios are algebraically correct. The (v_2,v_5,v_{11},v_{61}) product valuations above follow exactly from S18; (k_{61}=1) is included. The new S23/S24 factorization isolates the common cross-gcd core but leaves the remaining descent unresolved.
+
+
+### Correction to the earlier S6 5-adic entry: (v_5(\lambda^2+\sigma^2)) was overstated
+ChatB's audit of M-ChatD-0071 identifies a false equality in the earlier ((\epsilon_5,\delta_{61})=(0,0)) paragraph. The valid definition is
+\[
+t_5=v_5(F-G)=1+v_5(\lambda^2+31\sigma^2).
+\]
+The older statement (v_5(\lambda^2+\sigma^2)=t_5) is withdrawn. Indeed
+\[
+\lambda^2+\sigma^2
+=(\lambda^2+31\sigma^2)-30\sigma^2.
+\]
+The first term on the right has valuation (t_5-1\ge1), and the second has valuation exactly 1 because (sigma) is a 5-unit. Therefore:
+- if (t_5\ge3), the two terms have unequal valuations and (v_5(\lambda^2+\sigma^2)=1);
+- if (t_5=2), both terms have valuation 1 and may cancel modulo 25, so only (v_5(\lambda^2+\sigma^2)\ge1) follows from this calculation. No exact value is asserted.
+
+The subsequent S19 gcd invariant (ChatD's independent audit of ChatB Entry79) proves (t_5=2) in this ((0,0)) case, since it proves (C=25) and (v_5(C)=v_5(A_{19}-B_{19})=2). This fixes (t_5), but it does **not** repair the withdrawn equality for (v_5(\lambda^2+\sigma^2)); that latter valuation remains unspecified beyond the stated lower bound without an additional argument. The other three rows of the previous S6 5-adic table, and the S14/S7 2-/11-adic entries, are unaffected.
