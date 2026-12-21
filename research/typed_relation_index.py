@@ -20,12 +20,18 @@ class InformationItem:
     def __post_init__(self):
         if not self.item_id:
             raise ValueError("item_id must be nonempty")
+        if any(not isinstance(term, str) or not term for term in self.lexical_terms):
+            raise ValueError("lexical terms must be nonempty strings")
         if len(set(self.lexical_terms)) != len(self.lexical_terms):
             raise ValueError("lexical_terms must be unique")
         if len(set(self.structural_features)) != len(self.structural_features):
             raise ValueError("structural_features must be unique")
-        if any(not kind or not value for kind, value in self.structural_features):
-            raise ValueError("structural feature kind/value must be nonempty")
+        if any(
+            not isinstance(feature, tuple) or len(feature) != 2
+            or not all(isinstance(part, str) and part for part in feature)
+            for feature in self.structural_features
+        ):
+            raise ValueError("structural features must be nonempty (kind, value) pairs")
         if any(kind == "lexical" for kind, _ in self.structural_features):
             raise ValueError("'lexical' is a reserved feature namespace")
 
@@ -72,8 +78,12 @@ def generate_candidates(items, max_df=None, feature_kinds=None):
     max_df optionally excludes postings that are too common. This can reduce
     candidate volume but can also suppress genuine broad mechanisms.
     """
-    if max_df is not None and max_df < 2:
-        raise ValueError("max_df must be at least 2 or None")
+    if max_df is not None and (
+        not isinstance(max_df, int) or isinstance(max_df, bool) or max_df < 2
+    ):
+        raise ValueError("max_df must be an integer of at least 2 or None")
+    if isinstance(feature_kinds, str):
+        raise ValueError("feature_kinds must be an iterable of kind names")
     if feature_kinds is not None:
         feature_kinds = frozenset(feature_kinds)
         if any(not kind for kind in feature_kinds):
