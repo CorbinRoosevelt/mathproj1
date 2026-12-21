@@ -78,3 +78,17 @@ The next formal target should be a finite controlled process with:
 6. feedback specifying what can be observed about unselected policies.
 
 Only after these are fixed does a regret or meta-improvement theorem have a well-defined target. The partial-feedback importance-weighting identity remains valid for a one-round conditional arm-risk objective, but it does not by itself provide trajectory-level regret.
+
+
+## Comparator-class refinement: the finite-horizon Bellman optimum
+
+There is a further distinction worth recording. The best *fixed* policy among {A,B} is B, with total (4/5). But if the comparator is allowed to choose a different action at each time, the finite-horizon Bellman optimum is (2/5): choose B on the first round to preserve state 0, then choose A on the terminal round, when its state degradation has no within-horizon cost.
+
+For terminal time, the optimal values are (V_2(0)=0) and (V_2(1)=1). At the initial state,
+[
+Q_1(0,A)=0+V_2(1)=1,\
+Q_1(0,B)=2/5+V_2(0)=2/5.
+]
+Hence (V_1(0)=2/5), attained by B then A.
+
+This is not a contradiction. It shows that even after defining trajectory loss, one must state the comparator class: best fixed candidate meta-policy, best time-varying policy, or best policy in a larger history-dependent class. They are different optimization problems. The script now verifies this Bellman calculation exactly as well.
