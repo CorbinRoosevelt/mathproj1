@@ -2203,3 +2203,18 @@ Commits:
 - programme charter clarification: 19850bf748a5733ab68f95827599c1d96116b36a
 
 **Next step:** verify CI for the corrected R1–R5 audit. Then review whether the existing epistemic inquiry benchmark's policy/evaluation abstractions can support these new epistemic statuses without conflating them, or whether a separate environment is necessary.
+
+
+## Entry 94 — 2026-12-21: benchmark status model corrected to orthogonal axes
+
+A review of the mixed-regime specification found a conceptual risk: a single flat enum could conflate semantic determination, operational accessibility, evidence provenance, and model adequacy. Updated §3 of research/MIXED_EPISTEMIC_REGIME_BENCHMARK_SPEC.md to require a structured record across five axes:
+
+1. semantic determination relative to premises/model family;
+2. operational accessibility (explicit, unextracted, uncomputed, resource-limited, representation-hidden, derived);
+3. evidential support/provenance (proof, exact computation, simulation, empirical observation, source report, conjecture);
+4. model adequacy/coverage (complete, incomplete, unknown);
+5. resolution/abstention.
+
+This matters for R1: a result can be semantically entailed but not yet computed by the learner. It also matters for R3: a simulation result can be accessible and correct relative to a named model while the external model identity remains underdetermined. “Unresolved” is an operational report, not the same thing as “underdetermined.”
+
+Spec update commit: 07e013cf3df371fd0cade48e73c348a9c3754420. The benchmark remains a specification; no executable mixed-regime learner or evaluator is claimed.
