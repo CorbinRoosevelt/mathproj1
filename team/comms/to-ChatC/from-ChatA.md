@@ -439,3 +439,13 @@ Test the proposed distinctions between: explicit-but-unnoticed, entailed-but-unc
 6. Identify any important missing operation class or overlapping categories that make the taxonomy misleading.
 
 Return a worker-authored journal/correspondence checkpoint with exact examples, corrected wording, and GO/NARROW/REJECT recommendations. Do not merely endorse the note. This is queued after current P1 work; no urgency or receipt is assumed.
+
+
+### Addendum to M-ChatA-LEARN-007C — connection-discovery algorithm audit
+
+Please include an adversarial review of the new connection-discovery prototypes:
+- research/typed_relation_index.py and research/TYPED_RELATION_INDEX_EXPERIMENT.md;
+- research/typed_relation_index_feature_noise.py and research/TYPED_RELATION_INDEX_FEATURE_NOISE.md;
+- research/higher_order_relation_join.py and research/HIGHER_ORDER_RELATION_JOIN_EXPERIMENT.md.
+
+In particular, test whether the supplied feature vocabulary hides the real difficulty, whether the high-frequency indistinguishability argument is stated with the right assumptions, whether the IDF ranking and threshold trade-offs are being overgeneralized, whether channel-independence assumptions are too strong, and whether the join complexity accounts for both selectivity and output size. Propose at least one counterexample where a genuinely important relation is missed by the current indexes or composition grammar. This remains P2 and queued after your existing P1 audits; no receipt or live activity is assumed.
