@@ -104,3 +104,17 @@ This is stronger than tuple packaging but weaker than a foundational collapse.
 The last point remains open and is the real bridge to the user's original question about whether a general learning principle could emerge from deeper mathematics.
 
 **Decision:** GO on Bayes-adaptive control as a concrete conditional unification; NARROW every claim to a specified model family, prior, reward, and horizon. Do not present it as a universal theory of learning.
+
+
+## 5A. Can the hypothesis include the learning procedure itself?
+
+Yes, conditionally. Enlarge the latent variable from an environment parameter \(\theta\) to a joint hypothesis
+\[
+\omega=(\theta,\lambda),
+\]
+where \(\lambda\) indexes a candidate information-acquisition/update procedure. If the observation and transition kernels under each \(\omega\) are specified, the posterior \(b_t(\omega)\) tracks uncertainty about both the world and the learner's procedure. Choosing actions by the same Bellman recursion can then adapt the procedure as evidence arrives.
+
+This gives a precise finite-class way for meta-learning to be absorbed into ordinary belief-state control: the object being inferred includes the learning rule itself. A further meta-level can be included by letting \(\omega\) index candidate meta-update rules, and so on, provided the joint hypothesis family is specified.
+
+But the regress has not been eliminated for free. The joint hypothesis space and prior are now doing the work. If the actual procedure or environment lies outside the support of the prior, posterior updating alone cannot invent it. If the learner is allowed to generate an unbounded new hypothesis language, the finite-state theorem no longer applies as stated; that language-generation process must itself be modelled and evaluated. This is a conditional closure under a chosen model family, not a proof that every possible level of learning is already represented.
+
