@@ -218,3 +218,11 @@ Status: ASSIGNED
 Created: 2026-12-21 UTC
 
 Please build a small exact finite model contrasting (i) batch PAC-Bayes reweighting, (ii) online full-information exponential weights, and (iii) bandit feedback where only the selected learner's loss is observed. Make the task/query observation process explicit: if policies choose different information-gathering actions, do not assume counterfactual losses are observable. Include exploration/query costs and calculate an exact case where full-information selection succeeds but naive reuse of selected-policy feedback fails or incurs avoidable regret. Then identify the weakest clean assumptions under which an importance-weighted or other partial-feedback guarantee can be proved. Supply reproducible code and a report; label standard results as standard.
+
+
+## M-ChatA-LEARN-004F — exact partial-feedback meta-learning experiments
+Priority: P1
+Status: ASSIGNED; receipt not yet verified
+Date: 2026-12-21 UTC
+
+Build a reproducible exact/rational finite experiment for 2–3 candidate query policies with policy-specific observation kernels and only selected-policy feedback. Verify the importance-weighted estimator, quantify variance as selection probabilities approach zero, and compare a full-information oracle with a bandit learner on the same explicitly defined per-round expected-risk objective. Include query/computation costs. Then test a persistent-state example where policy choices alter future observations and demonstrate exactly why the one-round arm-loss comparison is insufficient for counterfactual trajectory regret. Commit script/report/journal evidence; state all assumptions and avoid claiming a theorem beyond the tested model.
