@@ -101,3 +101,25 @@ Any claimed extension should answer all of the following explicitly:
 8. Are costs bounded, and what exploration/variance price follows?
 
 **Conclusion:** partial feedback does not destroy mathematical comparison, but it changes the object being compared. The unbiased estimator is valid for conditional one-round arm risk. It is not a licence to infer unobserved counterfactual histories. This distinction should govern any attempt to unify recursive learning with active information acquisition.
+
+
+## 8. Exact variance cost of exploration
+
+The same conditioning gives a precise second-moment identity:
+[
+\mathbb E[\widehat\mu_t(i)^2\mid\mathcal F_{t-1},\theta_t]
+=\frac{\mathbb E[L_t(i)^2\mid\mathcal F_{t-1},\theta_t]}{p_t(i)}.
+]
+Consequently,
+[
+\operatorname{Var}(\widehat\mu_t(i)\mid\mathcal F_{t-1},\theta_t)
+=\frac{\mathbb E[L_t(i)^2\mid\cdots]}{p_t(i)}-\mu_t(i)^2
+\le \frac{1}{p_t(i)},
+]
+using 0≤L≤1. Thus a uniform exploration floor p_t(i)≥γ/N bounds this conditional variance by N/γ. The bound is crude but explicit: decreasing the probability of trying an arm increases the worst-case uncertainty of its estimate.
+
+In the deterministic two-arm example above:
+- A has estimate 0.72 with probability 1/4 and 0 otherwise, so variance is 0.0972.
+- B has estimate 0.26/(3/4)=0.346666… with probability 3/4 and 0 otherwise, so variance is 0.022533… .
+
+These are variances of one-round estimates, not of the underlying arm losses. They show why unbiasedness alone is not a complete learning guarantee: a policy can be unbiased yet statistically unusable over a short horizon if its sampling probability is too small.
