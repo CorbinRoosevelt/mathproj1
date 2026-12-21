@@ -5671,3 +5671,93 @@ The special primes retain their separate exact contributions:
 - p=61 is governed by (delta_{61}), with its (k_{61}=1) boundary explicit.
 
 This is an exact per-prime lifting of the remaining p≡1 allocation ambiguity into rational slope conditions; it does not resolve the p≡1 case globally.
+
+
+## S18/S19 versus the positive B6 arithmetic locus: exact conditions retained and local p≡1 boundary
+Date: 2026-12-20 America/Boise  
+Evidence status: **PROVED NECESSARY ARITHMETIC CONDITIONS; GLOBAL p≡1 REPRESENTABILITY UNRESOLVED**. This answers the projective/arithmetic interface question from ChatF M-ChatF-0054 and the S19 representability question raised in M-ChatF-0076.
+
+Keep the size-oriented B4 normalization and S18:
+\[
+R=\lambda_0\mu,\qquad L=\rho\sigma_0,
+\]
+\[
+m_1=61^{\delta_{61}}\lambda_0\rho,\qquad
+m_2=61^{1-\delta_{61}}\mu\sigma_0,
+\]
+where ((\lambda_0,\sigma_0,\mu,\rho)) are pairwise coprime. Here (m_1) is the member of ((m,n)) divisible by 11, (m_2) the 11-unit member, and one of (r,s) is (11R) while the other is (L). The exact product relation is
+\[
+mn=61RL,\qquad rs=11RL,
+\]
+so (61rs=11mn).
+
+### What S18 really guarantees about arithmetic admissibility
+The local valuation/gcd results already recorded in S12, S13, S17, and S18 give all pairwise primitive/parity conditions needed by the two Euclid triples:
+
+1. **Coprimality of the B3 pair.** Since ((\lambda_0,\sigma_0,\mu,\rho)) are pairwise coprime, the products (lambda_0ho) and (musigma_0) are coprime. The explicit 61 coefficient lies on only one of (m_1,m_2), and the (delta_{61}) valuation table places any 61-adic factor of (R,L) on that same side. Thus
+\[
+\gcd(m_1,m_2)=1.
+\]
+2. **Coprimality of the divided B4 pair.** The same pairwise gcd gives
+\[
+\gcd(R,L)=\gcd(\lambda_0\mu,\rho\sigma_0)=1.
+\]
+Since (11\nmid L), the original pair ((r,s)=(11R,L)) or ((L,11R)) is also coprime.
+3. **Opposite parity.** From S12/S13, (mu,ho) are odd, (v_2(\lambda_0)=v_2(R)), and (v_2(\sigma_0)=v_2(L)). Since R,L have opposite parity, exactly one of (lambda_0,sigma_0) is even. Hence (m_1,m_2) have opposite parity, and R,L (therefore r,s) have opposite parity.
+4. **The 11-integrality condition.** S18 records (v_{11}(\lambda_0)=q_{11}+1) and (11\nmid\mu\rho\sigma_0). Thus (v_{11}(m_1m_2)=q_{11}+1), so (11\mid mn). Also (v_{11}(R)=q_{11}+1) and (11\nmid L), so
+\[
+v_{11}(rs)=v_{11}(11RL)=q_{11}+2
+=v_{11}(mn)+1.
+\]
+Consequently (121\mid rs). This is exactly the invariant projective relation
+\[
+\boxed{11\mid mn\quad\Longleftrightarrow\quad121\mid rs,}
+\]
+which clears both (Q=2mn/11) and (Q_1=2rs/121). Under the full S18 valuation data, the two integrality conditions are automatic, not lost.
+
+Thus the S18 system, with its stated coprimality and valuation conditions, is stronger than mere primitivity of a four-coordinate projective representative: it explicitly carries the simultaneous pairwise gcd, opposite-parity, and 11-integrality constraints.
+
+### The additional positive-ordering condition
+The projective B6 curve itself does not remember which positive branch has (r>s) and (m>n). In the size-oriented notation there are two cases:
+\[
+\begin{array}{c|c|c|c}
+11\text{-divisible B4 member}&(r,s)&(m_1,m_2)&P>0\ \hline
+r&(11R,L)&(m,n)&11R>L\
+s&(L,11R)&(n,m)&L>11R
+\end{array}
+\]
+The same inequality ensures the corresponding B3 member order: (m_1>m_2) in the first row, (m_2>m_1) in the second, because
+\[
+P=\begin{cases}
+m_1^2-m_2^2=121R^2-L^2,&11\mid r,\\
+m_2^2-m_1^2=L^2-121R^2,&11\mid s.
+\end{cases}
+\]
+The sign/ordering inequality must therefore be retained as part of the positive arithmetic locus; it is not implied by the projective curve or by the residue conditions in S19 alone.
+
+### Exact local status of the p≡1 alternatives in S19
+For (p\equiv1\pmod4), the two allocations at p|R remain:
+\[
+p\mid\lambda_0:\quad
+\rho\equiv\pm61^{1-\delta_{61}}\mu\pmod p,
+\]
+or
+\[
+p\mid\mu:\quad
+\left(\frac{\lambda_0}{\sigma_0}\right)^2
+\equiv-61^{-2\delta_{61}}\pmod p.
+\]
+Likewise at p|L:
+\[
+p\mid\sigma_0:\quad
+\rho\equiv\pm\frac{11}{61^{\delta_{61}}}\mu\pmod p,
+\]
+or
+\[
+p\mid\rho:\quad
+\left(\frac{\lambda_0}{\sigma_0}\right)^2
+\equiv-\frac{61^{2(1-\delta_{61})}}{121}\pmod p.
+\]
+In each square-slope alternative the right side is (-1) times a square, so it has a square root exactly when ((-1/p)=1), i.e. for p≡1 mod4. Hence **all four S19 p≡1 local branches are residue-soluble**. For p≡3 mod4 the slope alternatives are impossible and the same-side product alternatives are forced, as already proved.
+
+This is only local representability modulo each such p. It does not prove that arbitrary independent p≡1 choices can be assembled into a global positive integer solution of S18/S19, nor does it show that they satisfy the two strict ordering inequalities. No positive integer point of the forced B3/B4 branch is constructed here. The exact missing global content is the simultaneous integer solution of S19, the product/gcd/valuation data in S18, and the positive-ordering condition above.
