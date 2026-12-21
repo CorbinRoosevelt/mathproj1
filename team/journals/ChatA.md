@@ -1528,3 +1528,32 @@ This clarifies a three-way distinction:
 The next target is a finite-policy partial-feedback model with explicit exploration and query costs. That is likely the first place where a genuinely new technical difficulty appears beyond standard PAC-Bayes machinery.
 
 **Artifact:** `research/CHATA_ONLINE_PAC_BAYES_META_LEARNING.md`, commit `0f69d687a8ee78451241ef48359b540017a540db`.
+
+
+## Entry 54 — 2026-12-21: partial feedback when candidate learners acquire different information
+
+The full-information online bound in Entry 53 assumes every candidate's loss is available on every round. That assumption fails naturally when candidate meta-policies choose different queries and receive observations from different kernels. I added `research/CHATA_PARTIAL_FEEDBACK_POLICY_DEPENDENT_ACQUISITION.md` to isolate the minimal valid comparison.
+
+There are N complete candidate meta-policies. At round t the learner samples one candidate i with known probability p_t(i)>0. Candidate i uses its own acquisition kernel, updates, and incurs a bounded total loss L_t(i) including query/computation costs. Only the selected candidate's realized loss is observed. Under a non-anticipating environment and a well-defined conditional expected arm loss
+[
+\mu_t(i)=\mathbb E[L_t(i)\mid\mathcal F_{t-1},\theta_t],
+]
+the importance-weighted estimator
+[
+\widehat\mu_t(i)=\frac{\mathbf 1\{I_t=i\}L_t(I_t)}{p_t(i)}
+]
+is conditionally unbiased:
+[
+\mathbb E[\widehat\mu_t(i)\mid\mathcal F_{t-1},\theta_t]=\mu_t(i).
+]
+The proof is one line, but its assumptions matter: positive known selection probability, observed selected-arm loss, bounded loss, and an environment that does not react to the current random arm draw.
+
+The note makes an important semantic distinction. This estimates each candidate's conditional *one-round risk under its own observation kernel*. It does not recover counterfactual long-run trajectories if deploying one policy changes future states or information available to later policies. Nor does it justify imputing the unobserved candidate's loss from the selected candidate's different observation history.
+
+An exact two-arm arithmetic example uses total expected losses 0.18 and 0.26, selected with probabilities 1/4 and 3/4; both importance-weighted estimates have the correct expectations. If an arm is never sampled, its loss is not identifiable by this estimator. Exploration is therefore not just a tuning device; it is the condition that makes comparison possible, with a variance cost.
+
+I deliberately did **not** claim a new EXP3 theorem. The standard expected regret order for finite bounded-loss bandits is available under a fixed-arm, non-anticipating model, but a correct statement must specify the exact algorithm and feedback. The real open difficulty is the stateful case where acquisition actions alter future trajectories, the candidate class expands, or the task distribution responds to deployment.
+
+**Disposition:** the finite partial-feedback reduction is mathematically clean and standard. It closes the immediate gap between full-information and one-arm-observed comparisons, but it does not solve endogenous policy generation or recursive stateful learning.
+
+**Artifact:** `research/CHATA_PARTIAL_FEEDBACK_POLICY_DEPENDENT_ACQUISITION.md`, commit `2c4d9af4fdf2e620f988f8ea9c36bbbe3ce98b06`.
