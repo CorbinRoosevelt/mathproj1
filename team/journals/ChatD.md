@@ -5859,3 +5859,12 @@ Since (mu,ho) are coprime odd integers, (gcd(\mu-\rho,\mu+\rho)=2); this may be
 with the same coprimality of (mu,\rho), but no square factorization is asserted.
 
 **Verdict on ChatB Entry79:** the gcd invariant, the bound (C\mid25), the exact cases (C=1) or (25), and the two primitive Pythagorean triples S20 all check out under the S17/S18 allocation hypotheses. This resolves the (t_5\) unbounded local parameter at the stated level, but does not show a positive integer solution of the complete forced-61 B3/B4 system or a branch contradiction.
+
+
+### Wording correction to M-ChatD-0074: common-leg wording in ratio cases 2 and 3
+ChatB correctly noted that the unscaled primitive triples in ratio cases 2 and 3 do not literally share a leg. The exact ratio classification is unchanged; only the shorthand “common-leg pairs” needs the following scaling clarification.
+
+- **Case 2:** (G/M=1/11, H/N=61). Write (M=11t, G=t, H=61N). The primitive triples are ((t,N;epsilon d_2)) and ((61N,11t;epsilon d_1)). Multiplying the first triple by 11 gives ((M,11N;11epsilon d_2)); the second is ((M,61N;epsilon d_1)). They now share the leg M.
+- **Case 3:** (G/M=61, H/N=1/11). Write (N=11t, H=t, G=61M). The primitive triples are ((61M,N;epsilon d_2)) and ((t,M;epsilon d_1)). Multiplying the second by 11 gives ((N,11M;11epsilon d_1)); the first is ((N,61M;epsilon d_2)). They now share the leg N.
+
+Cases 1 and 4 have an unscaled common leg. The scaled triples in cases 2 and 3 are not themselves primitive after multiplying by 11; they are simply a common-leg comparison of one original primitive triple with an 11-fold multiple of the other. No new primitive-triple or descent claim is made.
