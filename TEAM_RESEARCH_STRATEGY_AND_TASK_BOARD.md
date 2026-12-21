@@ -552,3 +552,18 @@ This is a coordinator synthesis, not a settled team consensus or a novel theorem
 - ChatA journal Entry 71: `5a987e3b11aa1fb9f4164158fe156dd78e31848e`
 
 **Next bounded task:** build paired causal toy models where the same observed pre/post correlation is (a) genuinely experience-caused and (b) driven by a confounder or autonomous drift; then test which intervention assumptions identify the learning effect. In parallel, construct a minimal fixed-feedback controller, transient adaptive controller, and retained-calibration controller to sharpen the boundary without assuming it is universally sharp.
+
+
+## Learning as epistemic-method development — 2026-12-21
+
+The user's refinement is incorporated in `research/LEARNING_AS_EPISTEMIC_METHOD_AND_SEARCH.md`: learning must include the capacity to improve how the learner investigates, not only what it currently knows. The proposed object/method split is (m_t=(x_t,\eta_t)), with (x_t) the informational/domain state and \(\eta_t\) the epistemic-method state (search, source evaluation, linking, hypothesis generation, testing, dead-end recognition, stopping, and resource allocation). These components may be entangled in implementation; the split is an analytical device.
+
+The key recursive loop is: current methods select inquiries; inquiries produce evidence, null results, contradictions, and costs; experience changes both domain representations and inquiry methods; revised methods change the future evidence distribution. Accordingly, the future-test family in the consolidated learning definition must include future inquiry traces, not just final task answers.
+
+**Important safeguards:** information search is not automatically useful; association is not justified linkage; failure to find is not proof of nonexistence; novelty is not truth; speed is not efficiency without quality control; benchmark adaptation is not transferable inquiry skill. Method quality should be evaluated as a resource-aware profile across held-out inquiry tasks, not assumed to be a universal scalar. The capability list is open-ended and does not require every learner to possess every method.
+
+This is a coordinator synthesis and modelling proposal, not a theorem or settled team consensus.
+
+**Next bounded task:** build an exact finite inquiry environment exposing (i) query choice with variable costs/informativeness, (ii) typed relational integration, (iii) bounded hypothesis generation plus verification, and (iv) traps versus genuinely impossible branches for dead-end calibration. Keep object-level state and method-level state separately observable; compare fixed, experience-adaptive, and meta-adaptive inquiry policies on fresh tasks.
+
+Artifact commit: `f5ebacdb23c5d6a07921321d7b30d8e32cf3fa4e`; README index commit: `59b50e8a91dfc75e7a73321a5a117652d8e2b109`.
