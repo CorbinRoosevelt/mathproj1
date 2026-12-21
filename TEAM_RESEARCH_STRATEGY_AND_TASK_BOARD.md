@@ -567,3 +567,22 @@ This is a coordinator synthesis and modelling proposal, not a theorem or settled
 **Next bounded task:** build an exact finite inquiry environment exposing (i) query choice with variable costs/informativeness, (ii) typed relational integration, (iii) bounded hypothesis generation plus verification, and (iv) traps versus genuinely impossible branches for dead-end calibration. Keep object-level state and method-level state separately observable; compare fixed, experience-adaptive, and meta-adaptive inquiry policies on fresh tasks.
 
 Artifact commit: `f5ebacdb23c5d6a07921321d7b30d8e32cf3fa4e`; README index commit: `59b50e8a91dfc75e7a73321a5a117652d8e2b109`.
+
+
+## Exact finite epistemic inquiry model — 2026-12-21
+
+Added `research/EXACT_FINITE_EPISTEMIC_INQUIRY_ENVIRONMENT.md` and `research/scripts/epistemic_inquiry_toy_model.py`. The finite task has a hidden two-bit target and a route that is either temporarily blocked or genuinely exhausted. The learner must search, distinguish the two failure types, integrate the acquired bits through a typed XOR relation, generate the consistent hypothesis set, and verify the unique candidate. All action costs are rational.
+
+The exact expected costs are:
+- Direct fixed search: (12/5).
+- Calibrated route probe: (14/5-(7/10)p), where (p) is the prevalence of temporary routes.
+- The probe is strictly preferable exactly when (p>4/7); equality is a tie.
+- Retrying every failure wastes resources on impossible routes; abandoning every failure misses the temporary shortcut.
+
+A Beta(1,1) prevalence estimate gives a simple experience-updated method selector, but an exact prior-shift counterexample shows that a method learned under (papprox1) can be worse than direct search at deployment (p=0). This is a small exact model, not a general learning theorem or a claim about human creativity. The script exhaustively checks all target/route-type/policy combinations using standard-library rational arithmetic. The core episode and expected-cost calculations were also independently checked in-session.
+
+**Next bounded task:** introduce noisy route feedback and derive the optimal decision threshold, separating false abandonment from wasted continuation. Then add policy-dependent route sampling to test selection bias in the learner's estimate of route prevalence.
+
+- Model note commit: `7c9e1da153eab990aa7ca67272310bd5b37b15e3`
+- Script commit: `812f9d32173d4427c2b829eef2a731679e3604cf`
+- README index commit: `6feb92e57f4017b9d946e8b3eb2f8d810ac6daa4`
