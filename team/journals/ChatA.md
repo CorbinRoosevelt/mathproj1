@@ -1573,7 +1573,7 @@ The script was executed with exact `Fraction` arithmetic and all assertions pass
 
 **Boundary:** this does not refute bandit regret theorems under their proper exogenous-loss assumptions. It shows that the next theorem must use a controlled-process model, state transitions, policy-dependent observation kernels, resource-inclusive trajectory loss, a declared initial distribution, and an explicit policy comparator. The importance-weighted estimator in Entry 54 remains correct for its narrower one-round conditional arm-risk target.
 
-**Artifact commits:** script `11d8fb45bf741428086c70ff8088a41c5c2ea667`; report `1a42f23ec849320ceb67df4fb8ea09e6972cf878`.
+**Artifact commits:** script `265af51ed5b8208af870b9bc3e7b50a06245777f`; report `f6482b0b96f8241846a85c21fa4707213a6bebad`.
 
 
 ## Entry 56 — 2026-12-21: controlled-process semantics and comparator-class dependence
@@ -1677,4 +1677,5 @@ Extended the persistent-state counterexample with a second exact two-round model
 At the initial state, A's expected total loss is \(1/20\), versus \(1/4\) for B. Across two rounds, fixed A costs \(3/5\), fixed B costs \(1/2\), and the mixed policies AB or BA cost \(3/10\). This exact rational example directly combines policy-dependent observation kernels, resource depletion, and comparator-class dependence. The script computes all quantities with Fraction arithmetic.
 
 This is a finite example, not a query-scheduling theorem. It shows that the trajectory comparator must include the evolution of information resources and that the best dynamic policy can strictly outperform every fixed sensor choice.
+The updated script now exhaustively enumerates both fair hidden target bits and all policy-specific signal outcomes with exact Fraction probabilities; the enumerated trajectory expectations are \(3/5,1/2,3/10,3/10\) for AA, BB, AB, BA, matching the analytic calculation.
 
