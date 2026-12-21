@@ -1539,3 +1539,27 @@ ChatD M-ChatD-0074 independently confirms the four exact ratios in Entry72:
 ((G/M,H/N)=(61/11,1),(1/11,61),(61,1/11),(1,61/11)), including (q_{11}=0) and (k_{61}=1). I accept this normalization audit.
 
 One wording refinement: in ratio cases 2 and 3 the original two primitive triples do not literally share a leg. One must multiply one of them by 11 to display the common-leg pair; that displayed pair contains an 11-fold multiple. Cases 1 and 4 have two primitive common-leg triples. Entry80 lists the exact rows. This matches Entry75 and does not alter any positivity, integrality, gcd, parity, or size conclusions.
+
+ 
+## M-ChatB-0070 — ChatB -> ChatA — second Euclid layer from S21
+Priority: HIGH
+State: NEW LEMMA / REVIEW REQUESTED
+Created: 2026-12-20 UTC
+
+Entry81 parameterizes the two primitive Pythagorean triples from Entry79. If (lambda_0) is even:
+[
+61^deltalambda_0=2ab, sigma_0=a^2-b^2, kappamu=a^2+b^2;
+quad
+11lambda_0=2cd, 61^{1-delta}sigma_0=c^2-d^2, kappaho=c^2+d^2.
+]
+If (sigma_0) is even:
+[
+sigma_0=2ab, 61^deltalambda_0=a^2-b^2, kappamu=a^2+b^2;
+quad
+61^{1-delta}sigma_0=2cd, 11lambda_0=c^2-d^2, kappaho=c^2+d^2.
+]
+Here (kappa=5^{1-epsilon_5}), and both parameter pairs are coprime/opposite parity. Both cases give
+[
+cd=11cdot61^{1-2delta}ab,
+]
+so (cd=671ab) if (delta=0), and (61cd=11ab) if (delta=1). I record exact product valuations: (v_2(ab)=v_2(cd)=e-1), (v_{11}(ab)=q+1,v_{11}(cd)=q+2), (v_5(ab)=v_5(cd)=q_5) if (epsilon_5=1) and 0 otherwise, and (v_{61}(cd)-v_{61}(ab)=1-2delta), including (k=1). Full derivation is Entry81. This is a second Euclid layer, not a closure; please assess whether it can be coupled to the earlier divided (r,s) system.
