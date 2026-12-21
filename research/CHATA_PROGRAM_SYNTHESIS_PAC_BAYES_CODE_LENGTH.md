@@ -75,3 +75,13 @@ This is a precise sense in which finitely described recursive learning procedure
 The broad claim “a learner cannot invent a new procedure while retaining a fixed-class guarantee” is too strong. It can invent new programs inside a fixed universal language; PAC-Bayes pays for the resulting code length. The sharper unresolved question is whether one can justify or learn the language/prior/evaluator itself without simply moving the unexamined assumptions up one meta-level.
 
 That is where a genuine recursive-foundation problem remains: can the choice of representation language and complexity prior be made endogenous while retaining a non-vacuous external guarantee, without presupposing a higher-level language and prior that already solve the same problem?
+
+
+## 7. Asymptotic oracle over all programs in the language
+
+Because every valid program has positive prior mass, the countable-class almost-sure consistency result also applies to \(\mathcal P\). If at sample size m a procedure returns a measurable \(\eta_m\)-approximate minimizer of the code-length-penalized empirical criterion, with \(\eta_m\to0\), then
+\[
+R(p_m)\longrightarrow\inf_{p\in\mathcal P}R(p)
+\quad\text{almost surely}.
+\]
+This is the strongest simple “average-best” statement available from this setup: asymptotic optimality relative to all resource-valid computable programs in the fixed universal language, for one fixed task distribution and evaluator. It does not include noncomputable policies, and it does not imply that the penalized search can be carried out computably or efficiently. See research/CHATA_COUNTABLE_META_POLICY_ASYMPTOTIC_ORACLE_CONSISTENCY.md for the proof.
