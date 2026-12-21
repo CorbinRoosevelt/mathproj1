@@ -6359,3 +6359,44 @@ Thus in either parity case
 For any one of the four product pairs in O1/O2, the pairwise primitive hypotheses imply a four-cell cross-gcd decomposition whose four factors are pairwise coprime and have product equal to the corresponding table entry. In particular, each pairwise comparison contains a common divisor (T_{21}); the E1 pair ((c_0d_0,cd)) has one additional factor 11.
 
 This still does not identify the four cross-gcds from one comparison with the four cross-gcds from another: they arise from distinct pairs of primitive Euclid parameters. The prime-by-prime S21 orientation and B6 same-position rule therefore remain compatible without a further factor-level correspondence. O1/O2 sharpen the exact overlap data but do not yet produce a strict descent of the full tuple.
+
+
+### Relative order of the S20 hypotenuses (mu,ho) is fixed by (delta_{61})
+The S19 equality
+\[
+\rho^2 A_{19}=\mu^2 B_{19},\qquad
+A_{19}=61^{2\delta}\lambda_0^2+\sigma_0^2,quad
+B_{19}=121\lambda_0^2+61^{2(1-\delta)}\sigma_0^2
+\]
+determines the order of the two S20 hypotenuse parameters without any local approximation:
+\[
+B_{19}-A_{19}=
+\begin{cases}
+120(\lambda_0^2+31\sigma_0^2)>0,&\delta=0,\\
+-3600\lambda_0^2<0,&\delta=1.
+\end{cases}
+\]
+Since (A_{19},B_{19}>0), ((\rho/\mu)^2=B_{19}/A_{19}). Hence
+\[
+\boxed{\delta=0\Rightarrow\rho>\mu,\qquad
+\delta=1\Rightarrow\mu>\rho.}
+\]
+More precisely, with (kappa_5=5^{1-\epsilon_5}),
+\[
+\rho^2-\mu^2=
+\begin{cases}
+120(\lambda_0^2+31\sigma_0^2)/\kappa_5^2,&\delta=0,\\
+-3600\lambda_0^2/\kappa_5^2,&\delta=1.
+\end{cases}
+\]
+In the (delta=1) case this gives the exact square-difference factorization
+\[
+(\mu-\rho)(\mu+\rho)=(60\lambda_0/\kappa_5)^2.
+\]
+As (gcd(\mu,\rho)=1) and both are odd, the two even factors have gcd exactly 2. Dividing by 2 produces coprime integers with square product, so for positive integers (s_1,t_1),
+\[
+\mu-\rho=2s_1^2,\qquad
+\mu+\rho=2t_1^2,qquad
+s_1t_1=30\lambda_0/\kappa_5.
+\]
+This refines the (delta=1) S20 difference relation. The (delta=0) case has (ho>mu), but its displayed difference is not asserted to be a square. The order result is a local parameter comparison only; it does not yet relate the individual S21 and B6 cross-gcd factors.
