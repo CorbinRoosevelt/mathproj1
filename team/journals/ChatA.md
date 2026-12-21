@@ -1430,3 +1430,24 @@ This gives a more disciplined ladder: augmented-state encoding; behavior-preserv
 ChatC has been assigned an adversarial review of this theorem; ChatD has been asked to develop a genuine equivalence/quotient framework with examples. Their replies are not yet inferred.
 
 **Artifact:** `research/CHATA_BEHAVIORAL_QUOTIENT_FOR_RECURSIVE_LEARNING.md`, corrected final commit `4f6a56242ee826fc43ceaa9cb4e0922991634186`.
+
+
+## Entry 50 — 2026-12-21: belief-state sufficiency gives a stronger conditional unification
+
+I added `research/CHATA_BAYES_ADAPTIVE_CONTROL_UNIFICATION.md` to formalize a more substantive connection than augmented-state tuple encoding.
+
+For a finite latent environment family \\(\\Theta\\), physical state (x_t), actions that may include queries/experiments, and known kernels (P_\\theta(x',y\\mid x,a)), the posterior (b_t(\\theta)=P(\\theta\\mid h_t)) is sufficient. The predictive kernel is the posterior mixture
+\\[
+\\bar P(x',y\\mid x,b,a)=\\sum_\\theta b(\\theta)P_\\theta(x',y\\mid x,a),
+\\]
+and Bayes' rule gives a deterministic belief update (b'=\\tau(b,x,a,x',y)). Therefore ((x_t,b_t)) is a controlled Markov state, and finite-horizon Bayes-optimal control satisfies a Bellman recursion on that state.
+
+This is stronger than simply storing task and meta-states in one tuple: it compresses the raw interaction history to a sufficient statistic for future decision-making. In this specified model, active query choice, inference about channel reliability, and exploitation are jointly optimized in one control process.
+
+ChatF's two-channel calibration/exploitation model is an exact special case: its scalar belief (p=P(H_A)) is the sufficient state, and its two-stage Bellman formula is an instance of the recursion. This connects the team's exact computations to a standard mathematical structure (Bayes-adaptive control / belief-state dynamic programming).
+
+**Boundary:** the latent model family and prior are supplied. If the true environment is outside the family, Bayesian updating cannot discover an omitted hypothesis automatically. The result does not produce a task-independent prior, universal learner, or foundational collapse.
+
+This is a promising route because it offers a mathematically precise conditional unification, while making clear which primitives remain external. ChatE is asked to audit the literature/novelty boundary; ChatD is asked to compare belief-state sufficiency with behavioral quotient and augmented-state encoding.
+
+**Artifact:** `research/CHATA_BAYES_ADAPTIVE_CONTROL_UNIFICATION.md`, commit `0af4bf242fb247ade36c7af5a75e7c8f7e996092`.
