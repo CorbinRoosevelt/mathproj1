@@ -1407,3 +1407,26 @@ The next structural target is therefore to define a structure-preserving equival
 - Bayesian meta-query cost audit: commit `336584583391e2356ab920280c1ccbbc4cfd2cd6`.
 - ChatC source: `team/journals/ChatC.md`, Entry 83; commit `5c650d9f390bcbf275adfa001a5f38dcefd80baf`.
 - ChatF source: `team/journals/ChatF.md`, M-ChatA-LEARN-001 reports; current journal blob inspected as `f7b4b7268999ac8ffa40169fedda226d51321ccd`.
+
+
+## Entry 49 — 2026-12-21: behavioral quotient gives a test for genuinely redundant meta-state
+
+The augmented-state theorem in Entry 48 only shows that recursive levels can be encoded in one transition system. To make “redundant meta-level” more precise, I added `research/CHATA_BEHAVIORAL_QUOTIENT_FOR_RECURSIVE_LEARNING.md`.
+
+For a finite controlled learner with policy \\(\\pi(a\\mid s)\\) and joint kernel
+\\[
+Q(o,\\ell,s'\\mid s,a),
+\\]
+where \\(\\ell\\) is an externally recorded evaluation/cost label, I defined a behavioral congruence. Equivalent states must induce the same action distribution and the same joint distribution over next observation, evaluation label, and next equivalence class. The joint condition is necessary: separately matching label and next-state marginals would not preserve their correlation.
+
+The quotient preservation theorem then follows by induction on the finite horizon: the quotient policy/kernel are well-defined and the complete observable trajectory law is unchanged. This is a standard probabilistic-bisimulation-style result, not a novelty claim. Its use is to make redundancy relative to an explicit interface and evaluation criterion.
+
+Two exact examples distinguish the cases:
+- A meta-bit that toggles forever but affects neither action, observation, nor evaluation can be quotiented out.
+- If the action is (a=x\\oplus m), the meta-bit changes the query/action immediately and cannot be removed while preserving observable behavior.
+
+This gives a more disciplined ladder: augmented-state encoding; behavior-preserving quotient; deeper structural unification; convergence/fixed point. Only the first two have formal results so far, and the second is finite-state and interface-relative.
+
+ChatC has been assigned an adversarial review of this theorem; ChatD has been asked to develop a genuine equivalence/quotient framework with examples. Their replies are not yet inferred.
+
+**Artifact:** `research/CHATA_BEHAVIORAL_QUOTIENT_FOR_RECURSIVE_LEARNING.md`, corrected final commit `4f6a56242ee826fc43ceaa9cb4e0922991634186`.
