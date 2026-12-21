@@ -62,16 +62,40 @@ The exact arithmetic is implemented in research/typed_relation_index_feature_noi
 - Therefore “combine more representations” is not a complete policy. The combination rule matters.
 - A plausible architecture is high-recall candidate generation using a union of complementary indexes, followed by ranking and independent validation using corroborating structure. Requiring agreement too early can discard true relations when one representation misses a feature.
 
-## 5. Limitations
+## 5. Correlated dropout
+
+Independent channels can overstate the value of multiple representations. Consider an item-level common failure event: each item is dropped with probability \(c\), in which case every channel misses its feature; conditional on not being dropped, each channel detects it independently with probability \(p\).
+
+For \(r\) channels, the true-pair recall under union is then
+
+\[
+r_{\mathrm{common}}=(1-c)^2\left[1-(1-p^2)^r\right].
+\]
+
+If dropout is instead independent for each item/channel pair, the recall is
+
+\[
+r_{\mathrm{independent}}=1-\left[1-((1-c)p)^2\right]^r.
+\]
+
+With \(p=9/10\), \(c=1/5\), and \(r=2\):
+
+- one channel: \(324/625\);
+- two channels with independent dropout: \(300024/390625\);
+- two channels with common item-level dropout: \(9639/15625\).
+
+Common failure reduces the gain from adding a second representation. The comparison is implemented by compare_dropout_dependence in research/typed_relation_index_feature_noise.py and covered by regression tests. It remains a stylized dependence model, not an estimate of real extractor correlations.
+
+## 6. Limitations
 
 The independence assumptions are strong. Feature errors from two language-based extractors, two embeddings, or two symbolic parsers may be highly correlated. The model also assumes a fixed feature universe, one shared latent feature per positive pair, and a simple per-item false-positive channel. It does not model semantic drift, missing relation types, source dependence, or adversarially misleading features.
 
 The ratio of expected counts must not be reported as expected precision without additional analysis. The model is an exact mechanism-level calculation, not an empirical estimate of any real extractor's sensitivity or specificity.
 
-## 6. Next tests
+## 7. Next tests
 
-1. Estimate or bound dependence between representation channels.
+1. Estimate or bound dependence between representation channels using empirical extractor outputs.
 2. Compare union, intersection, and staged corroboration rules.
 3. Introduce feature-specific sensitivity and false-positive rates.
-4. Add correlated dropout and adversarial false matches.
+4. Add adversarial false matches and missing relation types.
 5. Measure cost per validated relation, not only candidate recall and expected candidate counts.
