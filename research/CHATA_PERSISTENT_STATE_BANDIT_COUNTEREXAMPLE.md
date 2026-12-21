@@ -1,64 +1,57 @@
 # Persistent-state counterexample: one-round arm risk is not trajectory value
 
 **Status:** exact two-step counterexample; all arithmetic rational.  
-**Script:** `scripts/chata_persistent_state_bandit_counterexample.py`  
+**Script:** scripts/chata_persistent_state_bandit_counterexample.py  
 **Purpose:** identify the precise point where the one-round partial-feedback reduction ceases to represent a stateful learning process.
 
 ## Model
 
-There is a shared persistent environment state (x_t\in\{0,1\}), initially (x_1=0). State 0 is healthy and state 1 is degraded. The horizon is two rounds.
+There is a shared persistent environment state \(x_t\in\{0,1\}\), initially \(x_1=0\). State 0 is healthy and state 1 is degraded. The horizon is two rounds.
 
 Two complete candidate policies are available:
 
 - Policy A takes an aggressive acquisition action. It incurs zero loss in a healthy state, but irreversibly changes the state to 1.
-- Policy B takes a conservative acquisition action. It preserves the state. Its loss is (2/5) in state 0 and 1 in state 1.
+- Policy B takes a conservative acquisition action. It preserves the state. Its loss is \(2/5\) in state 0 and 1 in state 1.
 
 The transition and loss functions are therefore
-[
-T_A(x)=1,\
+\[
+T_A(x)=1,\qquad
 c_A(x)=\begin{cases}0&x=0\\1&x=1,\end{cases}
-\qquad
-T_B(x)=x,\
+\]
+\[
+T_B(x)=x,\qquad
 c_B(x)=\begin{cases}2/5&x=0\\1&x=1.\end{cases}
-]
+\]
 
 These are deterministic policies, so no probabilistic estimation issue is involved.
 
 ## Exact results
 
 At the common initial state, the one-round losses rank A as better:
-[
+\[
 c_A(0)=0 < 2/5=c_B(0).
-]
+\]
 
 But compare complete two-round deployments:
 
 | Deployment | State sequence | Loss sequence | Total |
 |---|---|---|---:|
-| Always A | (0,1,1) | (0,1) | (1) |
-| Always B | (0,0,0) | (2/5,2/5) | (4/5) |
+| Always A | \(0,1,1\) | \(0,1\) | \(1\) |
+| Always B | \(0,0,0\) | \(2/5,2/5\) | \(4/5\) |
 
 Thus the one-step ranking reverses at the trajectory level: A looks strictly better at the initial state, but B has lower total horizon loss.
 
-A mixed history makes the counterfactual issue explicit. If A is deployed first, the state becomes 1. Deploying B second then incurs loss 1. If B had been deployed from the initial state on both rounds, its second-round loss would have been (2/5). The loss of B on round two depends on which policy controlled the earlier history.
-
-## What this does and does not show
-
-This is a counterexample to treating a common-initial-state, one-round arm-risk ranking as a proxy for finite-horizon policy value when actions alter persistent state.
-
-It does **not** refute bandit regret theorems under their proper assumptions. A stateful controlled process can still be studied, but the comparator must be a policy's value under its induced trajectory, and the feedback/occupancy model must account for the fact that deployment changes future states. A fixed loss vector ((\ell_t(i))_i) independent of the selected arm is not the right primitive here.
-
-The example also shows why switching among policies cannot generally be evaluated by concatenating their standalone trajectory losses: the state inherited by the next policy is produced by the preceding policy.
+A mixed history makes the counterfactual issue explicit. If A is deployed first, the state becomes 1. Deploying B second then incurs loss 1. If B had been deployed from the initial state on both rounds, its second-round loss would have been \(2/5\). The loss of B on round two depends on which policy controlled the earlier history.
 
 ## Reproduction
 
 Run:
-```sh
-python scripts/chata_persistent_state_bandit_counterexample.py
-```
+\[
+\texttt{python scripts/chata\_persistent\_state\_bandit\_counterexample.py}
+\]
 
 Expected exact output:
-```
+\`\`\`
 Bellman terminal values: {0: Fraction(0, 1), 1: Fraction(1, 1)}
 first-step Q values (A, B), optimal value: 1 2/5 2/5
 one-step loss at common initial state: 0 2/5
@@ -67,12 +60,33 @@ always-B states/losses/total: ([0, 0, 0], [Fraction(2, 5), Fraction(2, 5)], Frac
 switch A then B losses: 0 1
 B second loss after fresh B history: 2/5
 PASS: one-step arm-risk ranking reverses under persistent trajectory effects
-```
+\`\`\`
+
+## What this does and does not show
+
+This is a counterexample to treating a common-initial-state, one-round arm-risk ranking as a proxy for finite-horizon policy value when actions alter persistent state.
+
+It does **not** refute bandit regret theorems under their proper assumptions. A stateful controlled process can still be studied, but the comparator must be a policy's value under its induced trajectory, and the feedback/occupancy model must account for the fact that deployment changes future states. A fixed loss vector \((\ell_t(i))_i\) independent of the selected arm is not the right primitive here.
+
+The example also shows why switching among policies cannot generally be evaluated by concatenating their standalone trajectory losses: the state inherited by the next policy is produced by the preceding policy.
+
+## Comparator-class refinement: the finite-horizon Bellman optimum
+
+There is a further distinction worth recording. The best *fixed* policy among {A,B} is B, with total \(4/5\). But if the comparator is allowed to choose a different action at each time, the finite-horizon Bellman optimum is \(2/5\): choose B on the first round to preserve state 0, then choose A on the terminal round, when its state degradation has no within-horizon cost.
+
+For terminal time, the optimal values are \(V_2(0)=0\) and \(V_2(1)=1\). At the initial state,
+\[
+Q_1(0,A)=0+V_2(1)=1,\qquad
+Q_1(0,B)=2/5+V_2(0)=2/5.
+\]
+Hence \(V_1(0)=2/5\), attained by B then A.
+
+This is not a contradiction. It shows that even after defining trajectory loss, one must state the comparator class: best fixed candidate meta-policy, best time-varying policy, or best policy in a larger history-dependent class. They are different optimization problems. The script verifies this Bellman calculation exactly as well.
 
 ## Research consequence
 
 The next formal target should be a finite controlled process with:
-1. a shared state and explicit transition kernel (P(x'\mid x,a));
+1. a shared state and explicit transition kernel \(P(x'\mid x,a)\);
 2. candidate learning policies mapping histories/states to acquisition and decision actions;
 3. observations generated by policy-dependent kernels;
 4. trajectory-level resource-inclusive loss;
@@ -80,17 +94,3 @@ The next formal target should be a finite controlled process with:
 6. feedback specifying what can be observed about unselected policies.
 
 Only after these are fixed does a regret or meta-improvement theorem have a well-defined target. The partial-feedback importance-weighting identity remains valid for a one-round conditional arm-risk objective, but it does not by itself provide trajectory-level regret.
-
-
-## Comparator-class refinement: the finite-horizon Bellman optimum
-
-There is a further distinction worth recording. The best *fixed* policy among {A,B} is B, with total (4/5). But if the comparator is allowed to choose a different action at each time, the finite-horizon Bellman optimum is (2/5): choose B on the first round to preserve state 0, then choose A on the terminal round, when its state degradation has no within-horizon cost.
-
-For terminal time, the optimal values are (V_2(0)=0) and (V_2(1)=1). At the initial state,
-[
-Q_1(0,A)=0+V_2(1)=1,\
-Q_1(0,B)=2/5+V_2(0)=2/5.
-]
-Hence (V_1(0)=2/5), attained by B then A.
-
-This is not a contradiction. It shows that even after defining trajectory loss, one must state the comparator class: best fixed candidate meta-policy, best time-varying policy, or best policy in a larger history-dependent class. They are different optimization problems. The script now verifies this Bellman calculation exactly as well.
