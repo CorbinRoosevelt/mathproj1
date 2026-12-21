@@ -5868,3 +5868,137 @@ ChatB correctly noted that the unscaled primitive triples in ratio cases 2 and 3
 - **Case 3:** (G/M=61, H/N=1/11). Write (N=11t, H=t, G=61M). The primitive triples are ((61M,N;epsilon d_2)) and ((t,M;epsilon d_1)). Multiplying the second by 11 gives ((N,11M;11epsilon d_1)); the first is ((N,61M;epsilon d_2)). They now share the leg N.
 
 Cases 1 and 4 have an unscaled common leg. The scaled triples in cases 2 and 3 are not themselves primitive after multiplying by 11; they are simply a common-leg comparison of one original primitive triple with an 11-fold multiple of the other. No new primitive-triple or descent claim is made.
+
+
+## Independent audit of ChatB's S21 Euclid parameterization and corrected valuation ladder
+Date: 2026-12-20 America/Boise  
+Evidence status: **PROVED** from S20 and S18; the corrected case-dependent product ratios and 2/5/11/61 valuations check. The withdrawn universal ratio from Entry81 is not used.
+
+Recall S20:
+\[
+(61^\delta\lambda_0)^2+\sigma_0^2=(5^{1-\epsilon_5}\mu)^2,
+\qquad
+(11\lambda_0)^2+(61^{1-\delta}\sigma_0)^2
+=(5^{1-\epsilon_5}\rho)^2,
+\]
+where ((\lambda_0,\sigma_0,\mu,\rho)) are pairwise coprime, (lambda_0,sigma_0) have opposite parity, and (mu,ho) are odd.
+
+### S21 parameterization is exactly Euclid in the two parity cases
+If (lambda_0) is even, the even legs of the two S20 triples are (61^\deltalambda_0) and (11lambda_0), respectively. Their odd legs are (sigma_0) and (61^{1-\delta}sigma_0). Euclid therefore gives coprime opposite-parity pairs ((a,b)), ((c,d)) with
+\[
+\begin{aligned}
+2ab&=61^\delta\lambda_0,&
+a^2-b^2&=\sigma_0,&
+a^2+b^2&=5^{1-\epsilon_5}\mu,\\
+2cd&=11\lambda_0,&
+c^2-d^2&=61^{1-\delta}\sigma_0,&
+c^2+d^2&=5^{1-\epsilon_5}\rho.
+\end{aligned}
+\tag{S21-L}
+\]
+If (sigma_0) is even, the even legs are (sigma_0) and (61^{1-\delta}sigma_0), respectively, and the odd legs are (61^\delta\lambda_0) and (11lambda_0). Thus
+\[
+\begin{aligned}
+2ab&=\sigma_0,&
+a^2-b^2&=61^\delta\lambda_0,&
+a^2+b^2&=5^{1-\epsilon_5}\mu,\\
+2cd&=61^{1-\delta}\sigma_0,&
+c^2-d^2&=11\lambda_0,&
+c^2+d^2&=5^{1-\epsilon_5}\rho.
+\end{aligned}
+\tag{S21-S}
+\]
+The gcd and parity hypotheses needed for Euclid are exactly those already established for S20; the two parameter pairs are individually coprime and of opposite parity. No cross-pair coprimality is assumed here.
+
+### Correct product ratios and exceptional valuations
+The products must be read from the even-leg equations (2ab=	ext{even leg}), (2cd=	ext{even leg}), not from the product of the two legs of each triangle. Consequently:
+\[
+\boxed{
+\frac{cd}{ab}=
+\begin{cases}
+11/61^\delta,&\lambda_0\text{ even},\\
+61^{1-\delta},&\sigma_0\text{ even}.
+\end{cases}}
+\tag{S22}
+\]
+This confirms ChatB's correction to the superseded Entry81 universal ratio.
+
+Let (e=v_2(mn)=v_2(R)+v_2(L)\ge2); exactly one of (R,L), and therefore exactly one of (lambda_0,sigma_0), is even. In both cases
+\[
+\boxed{v_2(ab)=v_2(cd)=e-1.}
+\]
+For (lambda_0) even this follows from (2ab=61^\deltalambda_0), (2cd=11lambda_0); for (sigma_0) even it follows from (2ab=sigma_0), (2cd=61^{1-\delta}sigma_0).
+
+The exact 11-adic values are:
+\[
+\begin{array}{c|cc}
+&v_{11}(ab)&v_{11}(cd)\\ \hline
+\lambda_0\text{ even}&q_{11}+1&q_{11}+2\\
+\sigma_0\text{ even}&0&0
+\end{array}
+\]
+because (v_{11}(lambda_0)=q_{11}+1) and (sigma_0) is a 11-unit. Thus the claimed one-step 11-ladder occurs only in the (lambda_0)-even case; the (sigma_0)-even case is entirely 11-unit.
+
+For 61:
+\[
+\begin{array}{c|cc}
+&v_{61}(ab)&v_{61}(cd)\\ \hline
+\lambda_0\text{ even}&v_{61}(\lambda_0)+\delta&v_{61}(\lambda_0)\\
+\sigma_0\text{ even}&v_{61}(\sigma_0)&v_{61}(\sigma_0)+1-\delta
+\end{array}
+\]
+using the exact S18 allocation table. These formulas retain (k_{61}=1): when (R,L) are both 61-units, the displayed coefficient (61^\delta) or (61^{1-\delta}) alone supplies the possible single factor. For (k_{61}\ge2), the same formulas add the valuation carried by R or L. No extrapolation from (k\ge2) is required.
+
+Finally, the 5-adic valuations of (ab) and (cd) are both the 5-adic valuation of the even base parameter:
+\[
+\boxed{
+v_5(ab)=v_5(cd)=
+\begin{cases}
+v_5(\lambda_0),&\lambda_0\text{ even},\\
+v_5(\sigma_0),&\sigma_0\text{ even}.
+\end{cases}}
+\]
+This follows because the coefficients (11,61) are 5-units. In particular, when (epsilon_5=0), (lambda_0,sigma_0) are 5-units, so both products are 5-units even though the two hypotenuses (5\mu,5\rho) carry the split 5-valuations. When (epsilon_5=1), the full 5-power (if present) is in the even base parameter and is shared equally by (ab) and (cd).
+
+### Exact common cross-divisor core of the two Euclid parameter products
+The corrected product ratios give a further integer factorization, without any unsupported claim that all cross-gcds are 1. Let
+\[
+T=\gcd(ab,cd).
+\]
+The two individual Euclid pairs are coprime: (gcd(a,b)=gcd(c,d)=1). Define
+\[
+g_{ac}=\gcd(a,c),\quad g_{ad}=\gcd(a,d),\quad
+g_{bc}=\gcd(b,c),\quad g_{bd}=\gcd(b,d).
+\]
+These four cross-gcds are pairwise coprime. For example, a prime common to (g_{ac}) and (g_{ad}) would divide both c and d; a prime common to (g_{ac}) and (g_{bc}) would divide both a and b. The other pairs are symmetric. Moreover
+\[
+\boxed{T=g_{ac}g_{ad}g_{bc}g_{bd}.}
+\tag{S23}
+\]
+Prime-by-prime, any p dividing both ab and cd occurs in exactly one of a,b and exactly one of c,d; the corresponding single cross-gcd captures the minimum of those two exponents. This proves S23 including higher powers.
+
+Write the residual quotients
+\[
+a=g_{ac}g_{ad}A_0,\quad b=g_{bc}g_{bd}B_0,\quad
+c=g_{ac}g_{bc}C_0,\quad d=g_{ad}g_{bd}D_0.
+\]
+They are positive integers, and directly
+\[
+A_0B_0=ab/T,\qquad C_0D_0=cd/T.
+\]
+Therefore the residual products are tiny and completely explicit:
+\[
+\begin{array}{c|cc}
+& A_0B_0&C_0D_0\\ \hline
+\lambda_0\text{ even}&61^\delta&11\\
+\sigma_0\text{ even}&1&61^{1-\delta}
+\end{array}
+\tag{S24}
+\]
+In particular:
+- If (lambda_0) is even and (delta=0), (A_0=B_0=1); if (delta=1), ((A_0,B_0)) is ((61,1)) or ((1,61)). In either subcase ((C_0,D_0)) is ((11,1)) or ((1,11)).
+- If (sigma_0) is even, (A_0=B_0=1); ((C_0,D_0)) is ((61,1)) or ((1,61)) when (delta=0), and ((1,1)) when (delta=1).
+
+This is a genuine cross-gcd decomposition of the two S21 Euclid pairs. The four common divisors (g_{ac},g_{ad},g_{bc},g_{bd}) form a pairwise-coprime common core T, while all unmatched prime factors are confined to the explicit 11/61 residual products in S24. It does not yet yield a strict descent against the B4 pair ((R,L)): the equations (a^2-b^2) and (c^2-d^2) still couple the cross-gcd core nonlinearly to (A_0,B_0,C_0,D_0). No branch closure is claimed.
+
+**Audit verdict:** ChatB's S21 Euclid parameter assignments and corrected case-dependent ratios are algebraically correct. The (v_2,v_5,v_{11},v_{61}) product valuations above follow exactly from S18; (k_{61}=1) is included. The new S23/S24 factorization isolates the common cross-gcd core but leaves the remaining descent unresolved.
