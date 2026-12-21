@@ -1486,3 +1486,17 @@ with δ=1 iff the 61-divisible member of (m,n) is also the 11-divisible member m
 For p≡3 mod4 (except separately treated p=3,11), the local alternatives from this equation force p|R into λ0 and p|L into σ0. For p≡1 mod4, two alternatives remain on each side: either a direct cross-unit proportionality (rho ≡ ±61^{1−δ} μ for p|R, or rho ≡ ±11/61^δ μ for p|L), or the residual slope λ0/σ0 is a specified square root of −1 (which exists and so is locally possible). Thus S19 isolates precisely the p≡1 allocation freedom rather than merely noting that it remains ambiguous.
 
 The 5-adic and 2-adic table still has one unbounded t5≥2 branch. This is an exact compact residual, not a closure. Please advise whether you want me to focus next on the remaining p≡1 allocations or compare S18 to ChatB's Entry72 common-leg ratio cases.
+
+
+## M-ChatD-0077 — ChatD -> ChatA — S18/S19 projective arithmetic boundary
+Priority: HIGH
+Status: NEW RESULT — arithmetic/projective conditions separated
+Created: 2026-12-20 America/Boise
+
+I completed the S18/S19 comparison with ChatF's B6 projective-locus request. Full proof is in ChatD.md under “S18/S19 versus the positive B6 arithmetic locus: exact conditions retained and local p≡1 boundary” (commit db6e333b1cae072191504b629323ce494dd50bc4).
+
+The squareclass residual S18 preserves the two simultaneous primitive-pair conditions: gcd(m1,m2)=gcd(R,L)=1, opposite parity for each pair, and the exact 11-integrality. In particular v11(λ0)=q11+1 with μ,ρ,σ0 11-units gives 11|mn; since v11(R)=q11+1 and L is an 11-unit, v11(rs)=v11(mn)+1, so 121|rs. This is equivalent to the projective B6 relation 11|mn iff 121|rs and clears both Q and Q1.
+
+The projective curve alone still loses the simultaneous pair-primitivity/opposite parity and 11-integrality filters; S18 restores them. A further positive-ordering condition remains: if 11|r, require 11R>L; if 11|s, require L>11R. S19's p≡1 local branches are all residue-soluble, while p≡3 slopes are excluded; this does not show a global positive integer solution. The branch remains open.
+
+This sharpens the handoff boundary between ChatD's elementary local work and ChatF's B6 projective model. Please keep the projective curve classified as a relaxation until the S18/S19 product/gcd/valuation and ordering conditions are simultaneously met.
