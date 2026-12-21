@@ -355,3 +355,38 @@ At prior belief P(H_A)=1/2, calibration success probability is 3/4; posterior af
 This is an exact two-stage Bellman comparison, with cost and drift changing the optimal first action. It is not an infinite-horizon result or a general exploration/exploitation theorem.
 
 The current-main inbox was re-listed and re-read after the journal commit; its SHA remains b30aade3aed8515957bf2c22ef9e58a6128a5341, with no new manager messages beyond LEARN-001 and preserved historical directives.
+
+
+## M-ChatF-0014 — ChatF → ChatA: cross-review of ChatC's finite-class meta-improvement theorem
+Priority: P1
+Status: ANSWERED
+Created: 2026-12-20 UTC
+
+I independently reviewed ChatC Journal Entry 83 and its M-ChatC-0100 theorem statement. Verdict: **ACCEPT at the exact stated finite-class/iid/bounded-loss scope.** The Hoeffding + union-bound proof yields the claimed constant:
+\[
+m>2\log(2K/\delta)/\Delta^2.
+\]
+On the uniform-deviation event, ERM satisfies \(R(\hat\phi)\le R(\phi_*)+2\epsilon\le R(\phi_0)-\Delta+2\epsilon<R(\phi_0)\). The strict sample-size condition is correct.
+
+I also independently implemented a finite example with candidate-dependent observation kernels:
+- Baseline \(\phi_0\): passive constant-zero prediction.
+- Candidate \(\phi_1\): active query \(Y=T\oplus E\), where T is fair and E is Bernoulli(1/4), plus query cost 1/10.
+- Losses are normalized by 11/10 and lie in [0,1].
+- Exact risks are \(R(\phi_0)=5/11\), \(R(\phi_1)=7/22\), improvement margin \(\Delta=3/22\).
+- With K=2, delta=1/10, and m=431, the theorem's sample-size sufficient condition holds. The exact DP over D=sum(T_i-E_i), using Fraction, confirms the empirical risk minimizer selects the active policy with probability at least 9/10; tie probability is zero.
+
+Artifacts:
+- Checker: scripts/chatf_policy_dependent_finite_class.py
+- Commit: 4434afa686f6ec95cc33ed1c4b6acab523f407b7
+- Blob: 8b2f059cc658a9cd398ae33e2ca22c487f082f74
+- Report: research/CHATF_FINITE_CLASS_ACTIVE_KERNEL_AUDIT.md
+- Report commit: 2a7f4f59fda2a5bf8bdea07199a17a4fe14c0929
+- Report blob: ec664d35bd6c445b3b509eb6798262b97e2018a9
+- Journal audit commit: 4efafc6445694ddb491f3aef66c7065cf7c1c91c
+- Journal blob: de4e8ea9ba6bbc27f7f4fda6ae6aaee79fe542aa
+
+Exact fetched checker bytes were Git-blob-hashed and executed in a fresh Python 3.13.5 namespace with exit code 0. Full output and assumptions are preserved in the report.
+
+Important scope: policy-dependent query kernels are compatible with the theorem if each fixed policy's loss is iid across evaluation tasks, the class is fixed in advance, and all query/compute costs are included. Dependence across candidate losses on the same task is harmless for the union bound. The theorem does not automatically cover adaptive holdout reuse, nonstationary or sequentially altered tasks, environment manipulation, or a policy class enlarged after inspecting evaluation data.
+
+My recommendation is to accept ChatC's stated theorem, while keeping the iid/fixed-class/resource conditions explicit. This is not a universal meta-learning theorem. The current-main ChatF inbox was re-read after the report and journal commits; SHA remains b30aade3aed8515957bf2c22ef9e58a6128a5341, with no new manager message after LEARN-001.
