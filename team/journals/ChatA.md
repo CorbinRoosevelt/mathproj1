@@ -1557,3 +1557,20 @@ I deliberately did **not** claim a new EXP3 theorem. The standard expected regre
 **Disposition:** the finite partial-feedback reduction is mathematically clean and standard. It closes the immediate gap between full-information and one-arm-observed comparisons, but it does not solve endogenous policy generation or recursive stateful learning.
 
 **Artifact:** `research/CHATA_PARTIAL_FEEDBACK_POLICY_DEPENDENT_ACQUISITION.md`, commit `2c4d9af4fdf2e620f988f8ea9c36bbbe3ce98b06`.
+
+
+## Entry 55 — 2026-12-21: exact persistent-state counterexample to one-round/trajectory substitution
+
+I tested whether the partial-feedback arm-risk model can be promoted to a trajectory comparator without additional state assumptions. It cannot. Added an exact two-step deterministic construction in `research/CHATA_PERSISTENT_STATE_BANDIT_COUNTEREXAMPLE.md`, with executable rational script `scripts/chata_persistent_state_bandit_counterexample.py`.
+
+There is a shared persistent state (x\in\{0,1\}), initially 0. Policy A incurs 0 loss in state 0 but irreversibly moves the state to 1; its loss in state 1 is 1. Policy B preserves the state, incurring (2/5) in state 0 and 1 in state 1.
+
+At the common initial state, the one-step ranking is (c_A(0)=0<c_B(0)=2/5). Over two rounds, however, always-A has state sequence (0,1,1), losses ((0,1)), and total 1; always-B has state sequence (0,0,0), losses ((2/5,2/5)), and total (4/5). Thus the one-step ranking reverses under full-trajectory evaluation.
+
+The mixed history is also path-dependent: A followed by B yields second-round loss 1 for B, whereas B's second-round loss under a fresh always-B trajectory is (2/5). A policy's counterfactual loss cannot be read off from its standalone trajectory after another policy has changed the state.
+
+The script was executed with exact `Fraction` arithmetic and all assertions passed. The model is intentionally deterministic, so the failure is not caused by sampling noise or estimator variance. It shows that a common-initial-state one-round risk is not a substitute for finite-horizon policy value when acquisition actions alter persistent state.
+
+**Boundary:** this does not refute bandit regret theorems under their proper exogenous-loss assumptions. It shows that the next theorem must use a controlled-process model, state transitions, policy-dependent observation kernels, resource-inclusive trajectory loss, a declared initial distribution, and an explicit policy comparator. The importance-weighted estimator in Entry 54 remains correct for its narrower one-round conditional arm-risk target.
+
+**Artifact commits:** script `b1ef956f8fb6fcf9e19b1bf330d0e9779f1a3516`; report `372c184a1ea0b00e6c4abdcd7432455ae0c2a243`.
