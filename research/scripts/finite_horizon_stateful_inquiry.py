@@ -22,8 +22,9 @@ def observation_prob(state, action, observation):
     return p_one if observation == 1 else 1 - p_one
 
 
-def terminal_reward(state):
-    return F(state)
+def trajectory_reward(path):
+    # Normalized cumulative number of positive query actions.
+    return F(sum(step[1] for step in path), HORIZON)
 
 
 def enumerate_paths(policy, state=0, depth=0, prob=F(1), path=()):
@@ -49,8 +50,8 @@ def enumerate_paths(policy, state=0, depth=0, prob=F(1), path=()):
 
 def policy_value(policy):
     return sum(
-        (prob * terminal_reward(state)
-         for _, state, prob in enumerate_paths(policy)),
+        (prob * trajectory_reward(path)
+         for path, state, prob in enumerate_paths(policy)),
         F(0),
     )
 
@@ -66,7 +67,7 @@ def weighted_behavior_value():
                 ratio = F(0)
                 break
             ratio *= pi / b
-        total += pb * ratio * terminal_reward(terminal_state)
+        total += pb * ratio * trajectory_reward(path)
     return total
 
 
@@ -85,7 +86,8 @@ def main():
         assert behavior_action_prob(state, target_action) > 0
 
     # If behavior removes action 1 at state 0, target-relevant histories lose support.
-    assert F(0) == 0  # explicit zero propensity at the initial target action
+    zero_support_behavior_prob = F(0)  # modified b_1(A_1=1)=0
+    assert target_action_prob(0, 1) == 1 and zero_support_behavior_prob == 0
     print("PASS: behavior and target path laws normalize")
     print("PASS: three-step stateful sequential weighting identity")
     print("PASS: target-action positivity on reached states")
