@@ -6019,3 +6019,39 @@ The first term on the right has valuation (t_5-1\ge1), and the second has valuat
 - if (t_5=2), both terms have valuation 1 and may cancel modulo 25, so only (v_5(\lambda^2+\sigma^2)\ge1) follows from this calculation. No exact value is asserted.
 
 The subsequent S19 gcd invariant (ChatD's independent audit of ChatB Entry79) proves (t_5=2) in this ((0,0)) case, since it proves (C=25) and (v_5(C)=v_5(A_{19}-B_{19})=2). This fixes (t_5), but it does **not** repair the withdrawn equality for (v_5(\lambda^2+\sigma^2)); that latter valuation remains unspecified beyond the stated lower bound without an additional argument. The other three rows of the previous S6 5-adic table, and the S14/S7 2-/11-adic entries, are unaffected.
+
+
+### Legendre allocation inside the S21 cross-gcd core
+The S23/S24 decomposition gives an exact prime-by-prime description of which cross-gcd receives each prime power of (T=gcd(ab,cd)). Set
+\[
+\kappa=
+\begin{cases}
+61^{1-\delta},&\lambda_0\text{ even},\\
+11/61^\delta,&\sigma_0\text{ even}.
+\end{cases}
+\]
+In either case the S21 odd-leg difference equation is
+\[
+c^2-d^2=\kappa(a^2-b^2).
+\]
+Fix an odd prime (p\ne11,61) dividing T. Since (gcd(a,b)=gcd(c,d)=1), exactly one of a,b and exactly one of c,d is divisible by p. The p-power in T is then carried by exactly one of the four pairwise-coprime cross-gcds:
+\[
+g_{ac},\quad g_{ad},\quad g_{bc},\quad g_{bd}.
+\]
+If p divides (g_{ac}) or (g_{bd}), the p-divisible parameter occupies the same sign position in both pairs; reduction of the difference quotient gives ((\kappa/p)=+1). If p divides (g_{ad}) or (g_{bc}), it occupies opposite sign positions and the quotient is a negative square, giving ((\kappa/p)=(-1/p)).
+
+Therefore:
+- For (p\equiv3\pmod4), the allocation is forced: (pmid g_{ac}g_{bd}) if ((\kappa/p)=+1), and (pmid g_{ad}g_{bc}) if ((\kappa/p)=-1). The full exponent (v_p(T)) lies in the unique one of these four cross-gcds.
+- For (p\equiv1\pmod4), a necessary condition is ((\kappa/p)=+1). If it holds, both same-sign and opposite-sign placements are locally possible because (-1) is a square; if it fails, no placement is possible.
+
+The special support prime (p=3) is included in the first rule:
+\[
+\lambda_0\text{ even}:\quad \kappa=61^{1-\delta}\equiv1\pmod3,
+\]
+so if (3\mid T=\lambda_0/2), its full exponent is in (g_{ac}) or (g_{bd});
+\[
+\sigma_0\text{ even}:\quad \kappa=11/61^\delta\equiv2\pmod3,
+\]
+so if (3\mid T=\sigma_0/2), its full exponent is in (g_{ad}) or (g_{bc}). The prime 5 is (1\pmod4) and (kappa\equiv1\pmod5) in either parity case, so its cross-gcd placement remains ambiguous. The exceptional primes 11 and 61 are entirely in the explicit residual products S24, not in T's unmatched residual factors.
+
+This is an exact allocation refinement of S23/S24. It does not yet connect the S21 cross-gcd positions to the independent B4 common-leg Euclid parameters in E1/E2; that inter-pair identification remains the needed descent step.
