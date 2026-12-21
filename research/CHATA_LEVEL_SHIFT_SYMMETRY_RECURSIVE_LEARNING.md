@@ -86,7 +86,19 @@ Therefore the shift is not a behavioral symmetry. Any quotient that identifies a
 
 A second immediate obstruction occurs if the evaluation output explicitly records the level index (n), or if resource costs depend on depth. In that case even an otherwise identical policy/kernel cannot be quotiented while preserving the declared evaluation.
 
-## 6. Relation to the existing quotient and fixed-point routes
+## 6. Exact one-sided example: periodic levels collapse to finitely many phases
+
+The boundary obstruction does not mean every one-sided tower is irreducible. Consider the simplest level state space \(X=\mathbb N\), with deterministic transition \(n\mapsto n+1\). Let the action policy and complete output law depend on the level only through its residue modulo a fixed integer \(k\ge1\). For example, the action can be \(a_n=n\bmod k\), and the output can include any fixed distribution \(G_{n\bmod k}\).
+
+Define
+\[
+n\approx m\quad\Longleftrightarrow\quad n\equiv m\pmod k.
+\]
+Equivalent levels choose the same action and have the same output law. Their successors remain equivalent because \(n+1\equiv m+1\pmod k\). Hence this is a behavioral congruence, and the infinite one-sided chain has an exact quotient with just \(k\) states, forming a directed cycle. No global bijection of \(\mathbb N\) is required; the quotient criterion is checked directly.
+
+For \(k=1\), all levels collapse to one behavioral state. For \(k>1\), the residual phase is real and cannot be removed if the action/output distinguishes residues. This example gives a precise intermediate possibility: an infinite hierarchy may reduce to a finite periodic skeleton rather than a single fixed point. It is an exact toy model, not evidence that a real recursive learner has periodic level semantics.
+
+## 7. Relation to the existing quotient and fixed-point routes
 
 The existing behavioral quotient can merge states when their observable action and joint output/quotient-transition laws agree. Level-shift symmetry is a *structured way to propose* such equivalences: it supplies candidate pairs (x,sigma x), rather than searching over all possible equivalence relations.
 
@@ -94,7 +106,7 @@ A fixed point is stronger and different. If a meta-learning operator (M) acts on
 
 Also, an infinite stack can be shift-symmetric while still containing infinitely much state. Quotienting the *level index* is a genuine reduction only if each equivalence class has a well-defined finite or otherwise tractable representative. The theorem preserves behaviour; it does not guarantee a finite encoding or efficient computation.
 
-## 7. A sharper research test
+## 8. A sharper research test
 
 For a proposed recursive learner, write its complete transition as
 [
@@ -110,7 +122,7 @@ where (z_t) contains all levels and persistent resources. Then seek a candidate 
 
 A failure at steps 1–4 disproves this particular symmetry proposal. Passing them gives exact behavioral reduction, but not yet a universal theory of learning.
 
-## 8. Current conclusion
+## 9. Current conclusion
 
 **NARROW GO:** level-shift symmetry is a precise candidate mechanism for collapsing recursive levels. The exact theorem is conditional and essentially a behavioral-bisimulation result. The one-sided base boundary is a genuine obstruction that must be handled, not waved away.
 
