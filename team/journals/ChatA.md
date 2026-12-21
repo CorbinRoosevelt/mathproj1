@@ -2302,3 +2302,17 @@ On N=120, M=51, p=9/10, q=1/20:
 The exact arithmetic confirms a familiar but important design trade-off: union improves recall but increases false candidates; intersection suppresses false collisions but loses true relations when any channel misses. The report carefully labels the precision-like statistic as a ratio of expected counts, not expected precision. Independence across channels is a strong assumption; correlated extraction errors remain a key open issue.
 
 The arithmetic was independently recomputed in-session with exact Fractions. GitHub Actions for the new test file had not yet completed at the latest check.
+
+
+## Entry 100 — 2026-12-21: typed-index CI verification and feature-noise checkpoint
+
+GitHub Actions now confirms the typed relation index prototype and its hardened regression suite passed:
+- prototype script commit 1103b3268d5fd24eea8a5090eb77156c888bdcc2, run 50914121492: success;
+- initial tests commit 656ec6a0ebd9062531621c7bb6f806097bfd4325, run 50914126418: success;
+- final validation/test-hardening commit a44a2d3bda0499dd30ad9afbec9b7fbeb190dd03, run 50914338739: success.
+
+The exact feature-noise model, tests, and report are now in the repository. Its five regression cases were independently re-executed in-session with exact Fractions and passed. The GitHub Actions run for the feature-noise test commit 286308a525d44240f5d51ee746a71a34cc91b17e remained queued at the latest check; no CI pass is claimed for that module yet.
+
+The feature-noise model gives an explicit design trade-off: union across independent representations raises candidate recall but increases false collisions; intersection suppresses false collisions but lowers recall. It is not enough to “use more representations”—the system needs staged candidate generation and validation, and independence between representations must be tested rather than assumed.
+
+No worker-authored acknowledgment of M-LEARN-007C or M-LEARN-007F has appeared in the current-main inbox since the queued assignments. The team roster remains explicit that live activity is unverified.
