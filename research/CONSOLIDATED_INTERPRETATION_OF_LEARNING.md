@@ -240,3 +240,78 @@ Adopt the experience-conditioned retained-disposition account as the project's c
 **REJECT:** definitions that make improvement necessary for learning, definitions that equate information gain with learning quality, and claims of universal best learning without a declared problem class and comparator.
 
 The interpretation is consolidated enough to guide experiments and theorem work, but it remains provisional. Its next test is whether the causal-retention-future-effect structure distinguishes useful cases without arbitrary boundary choices.
+
+
+
+## 12. Epistemic-method learning requires an auditable evidence process
+
+The finite inquiry models developed after this synthesis expose an additional consequence: if experience is to improve the learner's *methods* of inquiry, the learner must retain enough structure about how its evidence was generated to evaluate those methods later. Otherwise it may confuse a good search method with a favorable sample, a true dead end with an unobserved outcome, or a genuine method improvement with selection bias.
+
+An analytical decomposition of the retained disposition is therefore:
+[
+m_t=(x_t,\eta_t,\ell_t),
+]
+where:
+- (x_t) is the object-level informational/model state;
+- (\eta_t) is the epistemic-method state (query selection, source assessment, integration, hypothesis generation, verification, stopping, and resource allocation);
+- (\ell_t) is an evidence-and-decision ledger sufficient to audit how the experience stream was produced.
+
+The ledger may retain, where relevant:
+1. decision-time history/features and the available query/action set;
+2. the chosen query and its selection probability (or enough information to reconstruct it);
+3. the evidence returned, including null results and typed failure signals;
+4. the source/provenance and transformation path for linked information;
+5. whether a route was deliberately abandoned, exhausted, blocked pending a prerequisite, or left unresolved;
+6. whether an outcome was observed, censored, missing, or unavailable for an external reason;
+7. resource costs, stopping decisions, and the policy/version that generated the action.
+
+This is not a demand that every learner literally store a verbose log. A sufficient statistic, a compressed trace, or a verifiable provenance structure can serve the same role. The requirement is functional: the retained record must support the future tests that the learner claims to use when assessing and refining its inquiry methods.
+
+### 12.1 A causal distinction between stopping and censoring
+
+The inquiry models establish that deliberate stopping and censoring are different events.
+
+- A chosen `STOP` is an action in the learner's policy. When evaluating a counterfactual policy, its action probability belongs in the sequential path likelihood.
+- Censoring is missingness of an outcome or record. It requires an observation model or an explicit sensitivity analysis; it cannot be repaired by the action-policy ratio alone.
+- A failed query is an observed result only to the extent that the failure signal itself is recorded and interpreted. It does not automatically imply impossibility.
+- A missing record must not be silently coded as a negative result.
+
+For sequential policy evaluation, the standard finite-horizon change-of-measure identity is
+[
+\mathbb E_b[W_HR]=\mathbb E_\pi[R],\qquad
+W_H=\prod_{t=1}^{H}\frac{\pi_t(A_t\mid H_t)}{b_t(A_t\mid H_t)},
+]
+under consistency, sequential exchangeability, positivity, an invariant conditional environment kernel, and correctly known/estimated behavior propensities. If outcomes are selectively observed, additional censoring/observation factors and assumptions are needed. These are standard causal/statistical conditions, not a new theorem about learning.
+
+### 12.2 An additional epistemic-method invariant
+
+For learners that claim to improve their own inquiry policies, add:
+
+**Evidence-process auditability:** the learner retains enough information about query selection, observed and unobserved outcomes, stopping, failure types, and resource use to distinguish changes in the environment from changes induced by its own evidence-acquisition policy, at least relative to a declared family of future tests.
+
+This is not part of the minimal descriptive definition of all learning. A system can learn a fact without preserving propensities or conducting causal self-evaluation. Auditability is instead a higher-order capability needed for reliable *method learning* and counterfactual evaluation of inquiry policies.
+
+### 12.3 Updated layered account
+
+The project should now distinguish four nested questions:
+
+1. **Descriptive learning:** did experience causally alter a retained disposition with a future-interaction consequence?
+2. **Epistemic-method learning:** did experience alter how the learner searches, links, generates, tests, stops, or allocates resources?
+3. **Auditable method learning:** can the learner validly assess whether the method change caused better inquiry, given policy-dependent sampling, missingness, and resource costs?
+4. **Successful method learning:** does the altered method improve a declared vector of outcomes on a specified task distribution and evaluation protocol?
+
+These layers must not be collapsed. A method can change without improving; it can appear to improve because its selected evidence stream changed; and it can improve on one task mixture while degrading on another.
+
+### 12.4 Empirical and formal test
+
+A useful benchmark should log the complete inquiry process and include:
+- randomized or otherwise identified exploration where feasible;
+- observed task strata and query propensities;
+- explicit typed outcomes for blocked, exhausted, failed, unresolved, and censored searches;
+- source/provenance information for linked facts;
+- resource budgets and stopping actions;
+- held-out tasks and distribution-shift tests.
+
+The key dependent variables should include not only answer accuracy but also evidence quality, hypothesis calibration, false-dead-end and wasted-retry rates, transfer, resource-adjusted value, and the validity of the learner's own policy-value estimates.
+
+This update refines the interpretation without replacing its core: learning remains experience-dependent retained change with future consequences. The new point is that a learner cannot reliably learn *how to inquire* unless its retained method and evidence structures preserve distinctions needed to evaluate inquiry itself.
