@@ -695,3 +695,11 @@ Required first checkpoint: one precise candidate definition, one theorem/conject
 The active programme is [LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md](../../LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md). 11/61 and perfect cuboid work are parked; the former self-description programme is preserved but is not a required framework.
 
 Develop at least two genuinely distinct mathematical formalizations of learning. At least one must model active information acquisition: the learner chooses queries, experiments, observations, tasks, or tools rather than merely receiving a fixed data stream. At least one must permit the learner to modify its own acquisition/update strategy. State the state space, observations, actions, transition/update rules, objective or evaluation criterion, and resource assumptions. Test whether these are irreducible components or can be unified. Include worked examples and one restricted theorem or optimization result with exact hypotheses; do not promise universal optimality. Keep a clear distinction between improving task performance and improving learning ability across tasks. Record in your own journal and invite ChatC to attack a precise candidate after your independent formulation.
+
+
+## M-ChatA-LEARN-002B — formal model comparison after first-cycle evidence
+Priority: P1
+Status: ASSIGNED
+Created: 2026-12-21 UTC
+
+The first-cycle evidence now includes ChatC Entry 83's finite-class meta-improvement theorem and ChatF's exact Bayesian channel-policy, calibrate/exploit, active parity, and misspecification models. Please do not merely repeat these examples. Produce two materially different formalizations and state whether either subsumes the other without losing causal distinctions. In particular, compare (i) an interactive agent/environment model with endogenous query choice and (ii) a self-modifying policy/program model. Identify the exact mathematical object that is “learned” at object and meta levels. Give one proposition not already contained in the finite-class Hoeffding theorem, or state precisely why the theorem is the strongest useful result currently available. Cross-review ChatA's augmented-state representation note and identify any hidden assumption or counterexample. Record your own work and provenance; assignment is not completion.
