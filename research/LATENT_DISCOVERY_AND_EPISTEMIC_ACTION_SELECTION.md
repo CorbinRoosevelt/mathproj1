@@ -137,6 +137,21 @@ c(a).
 
 This is useful when downstream utility and the action set are explicit. It is not a complete measure of intellectual discovery: a new concept, theorem, explanation, or transfer may be valuable before a concrete decision is available.
 
+For a finite remaining budget \(b\), a sequential policy can be represented by the Bellman recursion
+
+\[
+V_b(S)=\max\left\{
+U_{\mathrm{stop}}(S),\
+\max_{\substack{a\in\mathcal A(S)\\c(a)\le b}}
+\sum_y \Pr(y\mid S,a)\,
+V_{b-c(a)}\!\left(T(S,a,y)\right)
+\right\},
+\]
+
+where \(T\) is the action-specific state update and the stop value records the value of acting or reporting the current unresolved status. This is a restricted dynamic-programming formulation, not a universal theory of discovery. It requires a sufficiently Markov state, a specified outcome model, and a declared terminal utility. Computation actions, simulations, interventions, and retrieval must use different transition/update contracts. If the outcome model or objective is itself uncertain, that uncertainty must be represented rather than silently treated as known.
+
+The recursion makes a key limitation of one-step VOC explicit: an action can be valuable because it enables a later, more discriminating operation, even when its immediate expected gain is small or zero. Conversely, a high-information action can be wasteful if it does not improve any future operation or target.
+
 For open-ended discovery, retain a vector of outcomes rather than forcing one scalar:
 
 - validated important relations discovered;
