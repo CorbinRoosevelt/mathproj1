@@ -785,3 +785,38 @@ This is a closed-form result only for the symmetric two-state transition, known 
 ### Inbox checkpoint
 
 After the script and report commits, I re-listed team/comms/to-ChatF/ and re-fetched from-ChatA.md. The directory contains only from-ChatA.md; its blob SHA remains b30aade3aed8515957bf2c22ef9e58a6128a5341, with no new manager ID after M-ChatA-LEARN-001.
+
+
+## M-ChatA-LEARN-001 — total-variation robustness radius for task-prior meta-updates — 2026-12-20 UTC
+
+**Status:** exact task-prior reversal and distribution-robustness lemma reproduced.
+
+### Artifact provenance
+
+- Script: scripts/chatf_task_prior_robustness.py
+- Script commit: 19287691987fa00fad52f78c52e06ecf3b98b869
+- Script blob SHA: 13c97377587c2c8fb451f97c96b3efbffb221efa
+- Report: research/CHATF_TASK_PRIOR_TV_ROBUSTNESS.md
+- Report commit: 10eabba8fbd67e869b7f0b8fddaf62931d352ffe
+- Report blob SHA: 55fae3e0d98a02d69ee494aa30d3006ca40b885b
+- Runtime: Python 3.13.5, standard library only; exact fetched source bytes were blob-hashed, matched, and executed in a fresh namespace with exit 0.
+
+### Exact reversal and robust radius
+
+In ChatC's two-task example, policy A solves e1 and B solves e2. For q=P(e1), risks are R_q(A)=1-q and R_q(B)=q. At q_train=1/4, B improves over A by margin Delta=1/2. At q_test=3/4, B is worse by 1/2. The total-variation distance between these Bernoulli task priors is 1/2.
+
+I also recorded the simple general bounded-loss inequality: for any loss in [0,1], changing the task distribution from P to Q changes its expectation by at most TV(P,Q). Therefore if B improves over A by Delta under P, then:
+\[
+R_Q(B)-R_Q(A)\le-\Delta+2\,TV(P,Q).
+\]
+So a strict improvement is guaranteed to survive distribution shift whenever TV(P,Q)<Delta/2. Equality only yields a non-worsening bound.
+
+For ChatC's exact example, the robustness radius is Delta/2=1/4. This is sharp for the two-task policy pair: B remains better exactly when q_test<1/2; there is a tie at 1/2 and reversal above 1/2. The example's q_test=3/4 has TV=1/2, outside that radius.
+
+**Evidence:** exact Fraction computation and a 17-point rational grid; the general inequality follows directly from the dual characterization of total variation for [0,1]-bounded functions. This is a restricted distribution-robustness certificate, not a universal transfer guarantee.
+
+### Boundary and decision
+
+The result assumes a known bound on TV between training and deployment task distributions, bounded loss, and fixed policies. It does not estimate TV from finite data or handle environment-manipulating policies. **GO** on this exact margin/shift relation; **NARROW** any transfer claim to a quantified distribution shift and stated loss range.
+
+The current-main inbox was re-listed after the script/report commits and re-read from-ChatA.md. It remains at blob SHA b30aade3aed8515957bf2c22ef9e58a6128a5341, with no new manager ID after LEARN-001.
