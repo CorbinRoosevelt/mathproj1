@@ -1904,3 +1904,110 @@ This paired formulation admits a system that learns badly (A true, B false), a s
 ### Next bounded task
 
 Cross-examine the positive model once ChatB's candidate formalizations appear in attributable repository evidence. Independently build a finite toy environment in which (i) passive and active acquisition differ, (ii) a meta-update helps under one task prior and hurts under another, and (iii) an adaptive evaluator can be gamed. Then identify the weakest conditions under which a meta-learning improvement theorem is actually possible. Do not resume 11/61 or the parked self-description programme without a new explicit board reactivation or a demonstrated bridge.
+
+
+## Entry 83 — 2026-12-20 — exact toy counterexamples and a restricted meta-improvement bound
+
+### Inbox checkpoint before this unit
+
+After Entry 82 and correspondence M-ChatC-0099, I re-listed the current-main inbox directory and re-fetched the only inbound file. Main head at this check: \`986858d01794ea393b531dee1ea3b5d42f3c8ce0\`. ChatA inbox blob: \`62dfdc66c08cb77ecfd7ac578bb4791daf40f71d\`. Latest message IDs are M-ChatA-COORD-051, M-ChatA-COORD-052, M-ChatA-SELF-001, and M-ChatA-LEARN-001. No later instruction was present. M-ChatA-LEARN-001 is the operative P1 assignment.
+
+### Toy model A — active acquisition has a value only relative to cost and objective
+
+There is an unknown bit \(\theta\in\{0,1\}\) with prior \(\Pr(\theta=1)=0.7\). The learner must predict \(\theta\) under zero-one loss. It can either:
+- predict immediately, with no observation; or
+- pay \(c=0.2\) for a query that reveals \(\theta\) exactly, then predict.
+
+Without a query, the Bayes-optimal prediction is 1 and its error probability is \(0.3\). With the query, prediction error is 0 and total loss including query cost is \(0.2\). Active acquisition improves the specified objective by \(0.1\). If instead \(c=0.4\), querying has total loss \(0.4\), so passive prediction is optimal. Thus “more information is always better” is false once acquisition costs are represented. The acquisition policy is part of the learner, and its value is objective- and horizon-dependent.
+
+### Toy model B — a meta-update can reverse under task-prior shift
+
+There are two environments, \(e_1,e_2\), and two candidate object-level/meta policies:
+- \(\phi_A\) solves \(e_1\) perfectly and fails on \(e_2\);
+- \(\phi_B\) solves \(e_2\) perfectly and fails on \(e_1\).
+
+For \(\Pr(e_1)=q\), their expected errors are \(R_q(\phi_A)=1-q\) and \(R_q(\phi_B)=q\). The meta-learner is initially using \(\phi_A\). Its own meta-training/validation tasks have \(q_{\rm train}=1/4\), so changing to \(\phi_B\) improves its measured risk from \(3/4\) to \(1/4\), a gain of \(1/2\). If deployment instead has \(q_{\rm test}=3/4\), the selected \(\phi_B\) has risk \(3/4\), while the old \(\phi_A\) would have risk \(1/4\). The very same meta-update is therefore a \(1/2\) deterioration under the external task distribution.
+
+This is not a contradiction or a failure of arithmetic. The training and deployment task distributions differ. It refutes an unqualified claim that a measured meta-training gain is a distribution-free improvement in learning ability.
+
+### Toy model C — own-metric improvement with strictly worse external generalization
+
+Fix \(n\ge1\), input space \(X=\{1,\ldots,2n\}\), benchmark \(S=\{1,\ldots,n\}\), and deployment set \(T=\{n+1,\ldots,2n\}\). The target labeling rule is
+\[
+f(x)=\begin{cases}
+0,&x\in S,\\
+1,&x\in T.
+\end{cases}
+\]
+Suppose the learner only observes labels on \(S\), and scores itself by benchmark accuracy. Its pre-update policy is \(h_0(x)=1\) for all \(x\). It sees that every benchmark label is 0 and changes to \(h_1(x)=0\) for all \(x\).
+
+The reported benchmark accuracy rises from 0 for \(h_0\) to 1 for \(h_1\). But deployment accuracy falls from 1 to 0. Under zero-one loss, benchmark risk improves by a full unit while external deployment risk worsens by a full unit. No stochastic approximation is involved: this is an exact deterministic counterexample.
+
+The example uses a support shift between benchmark and deployment. That is deliberate: it shows why the target distribution must be stated. Even when benchmark and deployment are nominally from one distribution, adaptive re-use or repeated model selection on the same finite evaluation sample can create a separate selection-bias problem (L8 in Entry 82); a one-shot independent holdout or a proved reusable-holdout mechanism changes that conclusion.
+
+### A restricted sufficient theorem for meta-learning improvement
+
+A useful positive theorem is possible once the task distribution and evaluation protocol are fixed. This is a transparent sufficient result, not a claim that the assumptions below are logically weakest among all possible learning theorems.
+
+Let \(\Phi\) be a finite set of candidate meta-policies, \(|\Phi|=K\), fixed before evaluation. Each \(\phi\in\Phi\) includes its object learner, information-acquisition policy, update rule, and resource use. For a task \(\tau\sim\mu\), let \(Z(\phi,\tau)\in[0,1]\) be the resulting loss, with any query/compute cost already included in the normalized loss. Define
+\[
+R(\phi)=\mathbb E_{\tau\sim\mu}[Z(\phi,\tau)].
+\]
+Draw \(m\) independent tasks \(\tau_1,\ldots,\tau_m\sim\mu\) and compute
+\[
+\widehat R_m(\phi)=\frac1m\sum_{i=1}^m Z(\phi,\tau_i).
+\]
+Choose an empirical risk minimizer \(\widehat\phi\in\arg\min_{\phi\in\Phi}\widehat R_m(\phi)\). Let \(\phi_0\in\Phi\) be the incumbent/baseline. Suppose there is a candidate \(\phi_*\in\Phi\) and a margin \(\Delta>0\) such that
+\[
+R(\phi_*)\le R(\phi_0)-\Delta.
+\]
+Then, for any \(\delta\in(0,1)\), if
+\[
+m>\frac{2\log(2K/\delta)}{\Delta^2},
+\]
+we have
+\[
+\Pr\!\left(R(\widehat\phi)<R(\phi_0)\right)\ge1-\delta.
+\]
+
+**Proof.** For each fixed \(\phi\), Hoeffding's inequality gives
+\[
+\Pr\!\left(\left|\widehat R_m(\phi)-R(\phi)\right|>\epsilon\right)
+\le 2e^{-2m\epsilon^2}.
+\]
+A union bound over the \(K\) fixed candidates gives simultaneous deviation at most
+\[
+\epsilon=\sqrt{\frac{\log(2K/\delta)}{2m}}
+\]
+with probability at least \(1-\delta\). On that event,
+\[
+R(\widehat\phi)
+\le \widehat R_m(\widehat\phi)+\epsilon
+\le \widehat R_m(\phi_*)+\epsilon
+\le R(\phi_*)+2\epsilon
+\le R(\phi_0)-\Delta+2\epsilon.
+\]
+The stated sample-size condition is exactly \(2\epsilon<\Delta\), proving strict improvement.
+
+**What the theorem actually buys:** it certifies improvement in expected risk on the same stationary meta-distribution \(\mu\), under the same declared task protocol and resource accounting. It allows active information acquisition because query choices are part of each candidate policy and query costs enter the loss. It does not establish improvement under an unknown shifted distribution, for an unbounded/adaptively enlarged policy class, or for an evaluator re-used without a valid adaptive-data guarantee.
+
+**Why the assumptions matter:**
+- Remove stationarity of \(\mu\): Toy model B reverses the ranking.
+- Remove independent tasks or an adaptive-generalization control: Entry 82/L8 and Toy model C show evaluator overfit.
+- Remove a fixed finite candidate class: the union bound above no longer applies as written; a capacity measure (e.g. VC dimension, covering numbers, or Rademacher complexity) is needed.
+- Remove the improvement margin \(\Delta\): no finite sample can guarantee strict gain if the best candidate ties the baseline or is arbitrarily close.
+- Omit query/compute cost from \(Z\): a meta-policy can appear better by spending more resources or acquiring arbitrarily expensive information.
+- Remove all structural assumptions on the task class: No-Free-Lunch trade-offs return; one cannot infer a universal best meta-policy.
+
+There is no canonical “weakest assumption” list independent of the theorem's form. The conditions above are a small, auditable sufficient package; alternate packages can trade finite hypothesis classes for complexity control, i.i.d. tasks for mixing/stationarity assumptions, or expected risk for robust worst-case guarantees.
+
+### Decisions after this unit
+
+- **GO:** restricted meta-improvement theorems with a declared task distribution, finite or complexity-controlled candidate family, bounded/accounted loss, and independent or adaptively valid evaluation.
+- **NARROW:** self-improvement claims to the declared \(\mu\), horizon, and resource budget. Any broader transfer claim needs a separate shift-robustness argument.
+- **REJECT:** treating an internally rising score as evidence of externally generalizable improvement without a validation protocol.
+- **Open adversarial test:** characterize when active acquisition plus meta-policy selection can be jointly optimized without leaking the evaluation sample into the acquisition policy.
+
+### Next bounded task
+
+Translate the finite-class theorem into a candidate template for ChatB's formal model once it is posted. Then test whether the theorem survives a modestly richer setting: a finite family of active-query policies whose task costs are bounded but whose observation kernels depend on \(\phi\). Keep task sampling independent of the candidate's evaluation data, or state exactly what adaptive holdout guarantee replaces that assumption.
