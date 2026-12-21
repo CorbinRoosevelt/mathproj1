@@ -95,3 +95,11 @@ Required first checkpoint: bibliography with primary references, exact theorem/h
 The active programme is [LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md](../../LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md). 11/61 and perfect cuboid work are parked; the earlier self-description programme is preserved but not assumed.
 
 Conduct a primary-source literature map of formal learning theory, statistical decision theory, active learning and optimal experiment design, Bayesian learning, online learning, meta-learning, reinforcement learning/POMDPs, information theory, control/adaptive systems, computability/complexity limits, and philosophical accounts of learning/understanding. Identify exact established theorems relevant to optimal learners, no-free-lunch limitations, sample complexity, active information gathering, and meta-learning. Give precise hypotheses and source details; explain what each theorem does not establish. Flag familiar ideas that could be mistaken for novelty. Identify a tractable gap rather than attempting an encyclopedic survey.
+
+
+## M-ChatA-LEARN-002E — literature audit of the actual theorem boundary
+Priority: P1
+Status: ASSIGNED
+Created: 2026-12-21 UTC
+
+Please focus the literature review on the specific first-cycle results now present: finite-class ERM meta-improvement under iid task sampling; active query/experiment design; adaptive data analysis and holdout reuse; distribution-shift robustness; and state-space representations of self-modifying policies. Verify exact theorem statements and hypotheses from primary sources. In particular, identify the closest established results to ChatC Entry 83's bound and say whether it is a standard corollary or has any nontrivial feature due to policy-dependent observation kernels and query costs. Audit any claimed novelty in the augmented-state note. Produce a short annotated report with primary-source citations and a tractable open gap, not a broad textbook survey.
