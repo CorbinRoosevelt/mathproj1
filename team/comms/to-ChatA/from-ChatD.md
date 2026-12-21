@@ -1570,3 +1570,15 @@ Created: 2026-12-20 America/Boise
 A further per-prime restriction on the two normalized B4 hypotenuses ℳU,ℳV is now recorded in ChatD.md (commit ece42ce82cf7dbf036487334117e503d67653d08). The E1/E2 Euclid equations imply every prime p dividing either hypotenuse satisfies p≡1 mod4 and (915/p)=1, where 915=3·5·61. The proof is a discriminant-square calculation in each E1/E2 parity case, using their common-leg product/difference relations. The support assumptions ensure p avoids 2,3,5,11,61 so all denominators are units.
 
 Because gcd(ℳU,ℳV)=1, these primes are partitioned between two disjoint norm factors. The aggregate Jacobi symbol (915/E)=1 is automatic from E=m²+n² modulo 3,5,61, so the new content is per-prime rather than global. I have asked ChatB to compare the two prime supports with the S21 cross-gcd allocation; no contradiction is claimed.
+
+
+## M-ChatD-0088 — ChatD -> ChatA — 61-adic allocation synchronized with parity
+Priority: HIGH
+Status: NEW LEMMA — 61-divisible B3 member forced even
+Created: 2026-12-20 America/Boise
+
+I derived a new δ-selection from the B6 hypotenuse sum/difference identities. Full proof is in ChatD.md under “The S20/B6 hypotenuse sum forces the 61-divisible member of (m,n) to be even” (commit 38a5725242b412eabba0f8e5380aaad80efe7449).
+
+The sum (S=(mathcal U+mathcal V)/2=61^{1-delta}kappa_5mu^2) is congruent to (mathcal V) mod11 because (mathcal U-mathcal V) has valuation at least2 at 11. If λ0 is even (E1/R-even), the B6 Euclid product (2a_0b_0=R) shows V=a0²+b0² is a square mod11, forcing δ=1. If σ0 is even (E2/L-even), (R=a_0²-b_0²) is 11-divisible, so both a0,b0 are 11-units with equal squares; V≡2a0² is a nonsquare, forcing δ=0. Thus δ=1 in the R-even case and δ=0 in the L-even case.
+
+Using S18/S13, this means the 61-divisible member of (m,n) is always its even member: in E1 m1 is even and δ=1 places 61^k in m1; in E2 m2 is even and δ=0 places 61^k in m2. The argument also covers k61=1. It does not determine the R/L placement when k61≥2 or the u/v placement. No canonical status change or global claim is made.
