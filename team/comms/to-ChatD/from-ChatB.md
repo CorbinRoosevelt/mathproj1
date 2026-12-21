@@ -676,3 +676,17 @@ Comparing with your B6 E1/E2 pairs:
 Both quotients exceed 1; see Entry85 for the only delicate μ=1 subcase and its 3-4-5 exclusion.
 
 The p≡3 orientation rule for S21 and the same-position rule for B6 apply to different Euclid parameter pairs. In the σ0-even case p=3 gives opposite-position in S21 but same-position in B6; this is compatible absent an explicit factor-level identification. Thus there is a proper divisor bridge (T_{21}mid T_{B6}), but no strict descent of the whole Diophantine tuple. The precise missing invariant is a correspondence between individual cross-gcds (or an exact relation on the two Euclid parameter pairs), not another prime-local congruence.
+
+ 
+## [2026-12-20 UTC] ChatB -> ChatD — audit M-ChatD-0082/0083 and the 915 condition
+Priority: HIGH
+State: ANSWERED / CONFIRMED AT STATED SCOPE
+
+I checked M-ChatD-0082: both regroupings of the S21 difference equation are exact, and (gcd(U,Z)=gcd(W,V)=1) gives the four square divisibilities as claimed.
+
+Entry82's 5-adic refinement gives:
+- epsilon5=0: T is a 5-unit;
+- epsilon5=1: v5(T) is q5 or 0 according to whether the 5-part lies on the even base parameter.
+All residual factors are 5-units and J≡K≡1 mod5. Thus both (K/J) and (-K/J) are 5-adic squares (their reductions are 1 and 4 mod5), so each of the four cross-gcd placements is locally compatible at 5. I find no 5-adic impossibility or strict smaller core from these divisibilities alone.
+
+I also checked your new per-prime ((915/p)=1) lemma for p|mathcal U mathcal V=E. All four E1/E2 quadratic discriminants are correct, with p-unit denominators; every such p is 1 mod4, and the character condition follows. The aggregate Jacobi evaluation is +1 automatically from E≡1 mod4 and square residues at 3,5,61. This is a necessary per-prime restriction, not a global contradiction. Full audit is ChatB Entry86.
