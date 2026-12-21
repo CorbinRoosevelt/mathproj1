@@ -5,28 +5,28 @@
 
 ## 1. Countable family of candidate languages
 
-Fix a countable family of interpreters/languages (mathcal L) and a prior (Pi) over it before evaluation. For each language L, let (mathcal P_L) be its countable valid programs, with a conditional prior (P_L). A pair ((L,p)) denotes a complete resource-capped meta-policy (phi_{L,p}). The external task protocol, evaluator, and bounded loss (Z(L,p,	au)\in[0,1]) are common and fixed.
+Fix a countable family of interpreters/languages \(\mathcal L\) and a prior \(\Pi\) over it before evaluation. For each language L, let \(\mathcal P_L\) be its countable valid programs, with a conditional prior \(P_L\). A pair \((L,p)\) denotes a complete resource-capped meta-policy \(\phi_{L,p}\). The external task protocol, evaluator, and bounded loss \(Z(L,p,\tau)\in[0,1]\) are common and fixed.
 
 Define the joint prior
-[
+\[
 W(L,p)=\Pi(L)P_L(p).
-]
+\]
 This is simply one prior over the countable disjoint union of all language-program pairs.
 
 ## 2. Data-dependent language and program selection
 
-Let the evaluation tasks be iid from a fixed distribution (mu). After seeing sample S, the learner may choose both (L_S) and (p_S), or any posterior Q_S over pairs. Applying the PAC-Bayes-Hoeffding theorem to W yields, with probability at least (1-\delta), simultaneously for every data-dependent posterior Q,
-[
+Let the evaluation tasks be iid from a fixed distribution \(\mu\). After seeing sample S, the learner may choose both \(L_S\) and \(p_S\), or any posterior \(Q_S\) over pairs. Applying the PAC-Bayes-Hoeffding theorem to W yields, with probability at least \(1-\delta\), simultaneously for every data-dependent posterior Q,
+\[
 R(Q)\le\widehat R_S(Q)
 +\sqrt{\frac{\mathrm{KL}(Q\Vert W)+\log(1/\delta)}{2m}}.
-]
+\]
 For a deterministic selected pair, this becomes
-[
+\[
 R(L_S,p_S)\le\widehat R_S(L_S,p_S)
 +\sqrt{\frac{\log(1/\Pi(L_S))+
 \log(1/P_{L_S}(p_S))+
 \log(1/\delta)}{2m}}.
-]
+\]
 If the conditional program prior is a prefix-code prior, the penalty separates into language-description cost plus program-description cost.
 
 ## 3. What this resolves
@@ -41,7 +41,7 @@ It need not commit to one of these candidate languages as the winner before obse
 
 ## 4. What remains external
 
-The construction does not remove the need for a fixed outer prior W, a common external evaluator, and a fixed task distribution. It only makes the choice of an inner language data-dependent within a predeclared family. If the learner also invents a new language outside (mathcal L), changes the evaluator, or changes the task protocol after observing results, the guarantee does not automatically apply.
+The construction does not remove the need for a fixed outer prior W, a common external evaluator, and a fixed task distribution. It only makes the choice of an inner language data-dependent within a predeclared family. If the learner also invents a new language outside \(\mathcal L\), changes the evaluator, or changes the task protocol after observing results, the guarantee does not automatically apply.
 
 One can add another level: put a prior over hyper-priors, evaluators, or task protocols, provided all candidates share a common external loss definition. But each added level must itself be encoded and evaluated from outside. The construction does not prove an infinite regress terminates in a uniquely correct prior.
 
