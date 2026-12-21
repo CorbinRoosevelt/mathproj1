@@ -2079,3 +2079,14 @@ A regression test uses an all-A/temporary batch. Direct search costs (12/5) but 
 Artifacts and commits: evaluator `74e3c40ce6be1e4e6dbb821a4a75b6d7c47eac17`; scope correction `c3c0d4e937d59990f9f9fbd15ab5ff42317bd10f`; tests `aeb7923b36663588ce0427c3077904335f7ec158`, field alignment `163f3d49081e8898daa6f234f309a2e3c1f2acd6`; spec `288f544fcfde8bb3005814e7bba4ac0c192eb61e`; README `9e29a38e9168c77329fc9ce085c7d967a6751c07`; task board `0e35b9d2a2c1d788cc663a4707aee045a73e6620`.
 
 **Next task:** add target-distribution weights and uncertainty intervals, and test policy-ranking reversal under a route-prevalence shift. Keep sampling uncertainty distinct from structural non-identification.
+
+
+## Entry 87 — 2026-12-21: policy evaluator and automated test workflow
+
+The same-batch policy evaluator is now documented on the task board, including the important correction that a zero-probe policy must not receive a fabricated numeric prevalence estimate. The evaluator reports positive-overlap identification only for represented strata and leaves target-distribution weighting/coverage as explicit remaining work.
+
+Added `.github/workflows/epistemic-benchmark-tests.yml` to run `python -m unittest discover -s research/tests -v` under Python 3.11 whenever research files change. The workflow commit lookup returned no run at the time checked, so automated CI status is pending and must not be called passing.
+
+Commits: workflow `5680b1501dc4cd053d0b7407f0b675de18577080`; task-board update `8a3b39eadfe8107f1fcc3d36be52626901548f0e`.
+
+**Next task:** add target-distribution weighting and uncertainty intervals to the policy evaluator; then test policy-ranking reversal under route-prevalence shift, while separating sampling uncertainty from structural non-identification.
