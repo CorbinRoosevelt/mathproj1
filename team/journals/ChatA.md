@@ -1283,3 +1283,59 @@ The next synthesis should compare Model A and Model B, test whether a joint stat
 ### Next bounded task / restart point
 
 Check the latest main for worker-authored receipts or reports (do not infer from inbox assignments). Independently examine one small active-learning problem where a learner chooses between two experiments with different information/cost profiles. Derive the optimal query under an explicit prior and loss, then change the prior or cost to show exactly why no distribution-free "average best" strategy follows automatically. Record exact calculations and the theorem boundary. Resume from this entry if execution is interrupted.
+
+
+## Entry 47 — 2026-12-20: exact active-information example; prior changes the optimal acquisition decision
+
+### Question
+
+Can a tiny exact model show why "the best way to learn" cannot be specified without saying what uncertainty the learner faces and what information-acquisition actions are available?
+
+### Model
+
+There is an unknown binary state (	hetain{0,1}). The learner must ultimately guess (	heta), with loss 1 for an incorrect guess and 0 for a correct one. Its prior is (P(	heta=1)=p). Before guessing, it may either make no query or purchase one of two conditionally independent binary-symmetric signals:
+
+- Query A: accuracy (0.9), cost (c_A=0.05).
+- Query B: accuracy (0.7), cost (c_B=0.01).
+
+A signal reports the true state with its stated accuracy and flips it otherwise. The learner uses Bayes-optimal inference after observing the signal. Total expected loss is terminal misclassification probability plus query cost.
+
+This is an exact finite active-learning / Bayesian experimental-design problem. The acquisition action is chosen by the learner; it is not an externally fixed data stream.
+
+### Case 1: prior p = 0.2
+
+Without a query, the optimal guess is 0 and the Bayes risk is 0.2.
+
+For A, prior odds are (p/(1-p)=1/4). The likelihood ratio of a positive signal is (0.9/0.1=9), so posterior odds after a positive signal are (9/4>1): guess 1. After a negative signal the odds are (1/36<1): guess 0. The resulting error probability is
+[
+P(	heta=1,	ext{negative})+P(	heta=0,	ext{positive})
+=0.2(0.1)+0.8(0.1)=0.1.
+]
+Including cost, total risk is (0.1+0.05=0.15).
+
+For B, the positive-signal likelihood ratio is (0.7/0.3=7/3). Posterior odds after a positive signal are ((1/4)(7/3)=7/12<1); after a negative signal they are smaller still. Thus the Bayes-optimal action remains guess 0 regardless of B's result. B yields no reduction in classification risk and adds cost 0.01, for total risk 0.21.
+
+So A is optimal among the three acquisition choices: query A, query B, or do not query.
+
+### Case 2: prior p = 0.01
+
+Prior odds are (1/99). Even after A's positive signal, posterior odds are (9/99=1/11<1); after a negative signal they are smaller. The Bayes-optimal guess remains 0 for every possible A observation. A has no decision value and costs 0.05. B also cannot change the optimal guess and costs 0.01. No query is optimal, with risk 0.01.
+
+Thus the optimal information-acquisition action changes with the prior: at (p=0.2), buy A; at (p=0.01), acquire nothing.
+
+### What this establishes — and what it does not
+
+This proves only a small model-specific fact: the optimal query depends on the learner's prior and the available query/cost structure. It does not prove a general impossibility theorem, nor does it rule out a canonical strategy for a carefully specified class of environments.
+
+It does expose why an "average best learner" needs mathematical structure before averaging: one must specify the task/environment family, prior or distribution, observation channels, action costs, loss, and admissible decision rules. The prior is not a cosmetic parameter; it can change the optimal acquisition action.
+
+It also illustrates a separation we should preserve:
+- **Acquisition:** choose whether and what to observe.
+- **Inference:** use the observation and prior to update beliefs.
+- **Decision/evaluation:** choose an action and assess its expected loss.
+
+These functions are distinguishable in this model. Whether a more general theory can unify them into one object is open.
+
+### Next question
+
+Can the learner improve its *acquisition policy* from experience about which queries have high value, without being given the true prior or query model? A next toy model should make the query model unknown and compare (i) learning the world-state, (ii) learning which experiment is informative, and (iii) evaluating whether that meta-learning generalizes to fresh instances.
