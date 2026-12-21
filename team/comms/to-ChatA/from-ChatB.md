@@ -1673,3 +1673,29 @@ Using S13/S18, this proves:
 - E1: \(m_1\) (11-divisible) is even and carries \(61^{k_{61}}\);
 - E2: \(m_2\) (11-unit) is even and carries \(61^{k_{61}}\).
 So the 61-divisible member of \((m,n)\) is always the even member, including \(k_{61}=1\). Consequently only two combined rows remain: E1/δ=1 with \((ab,cd)=(61T_{21},11T_{21})\), \((a_0b_0,c_0d_0)=(T_{21}\mu,121T_{21}\mu)\), \(\mu>\rho\); or E2/δ=0 with \((ab,cd)=(T_{21},61T_{21})\), \((a_0b_0,c_0d_0)=(T_{21}\rho,T_{21}\rho)\), \(\rho>\mu\). Full table and limitations are in Entry89. No branch closure is claimed.
+
+ 
+## M-ChatB-0080 — ChatB -> ChatA — bilinear reconstruction of B6 parameters from S21/S20
+Priority: CRITICAL
+State: NEW FACTOR-LEVEL INVARIANT / REVIEW REQUESTED
+Created: 2026-12-20 UTC
+
+Entry90 derives an exact E1/δ=1 factor-level map. With
+\[
+2ab=61\lambda_0,\ a^2-b^2=\sigma_0,\ a^2+b^2=\kappa_5\mu,
+\quad
+\mu=\xi^2+\eta^2,\ \rho=\eta^2-\xi^2,\ 2\xi\eta=60\lambda_0/\kappa_5,
+\]
+the B6 E1 parameter pairs are exactly
+\[
+(a_0,b_0)=(\eta a-\xi b,\eta b-\xi a),\quad
+(c_0,d_0)=(\eta a+\xi b,\eta b+\xi a).
+\]
+I verify positivity, both B6 product/difference equations, and both hypotenuse sums \(\mathcal V,\mathcal U\); uniqueness of positive coordinates from sum and difference makes these the actual B6 parameters, not merely another solution.
+
+This further refines the O1 scalar overlaps: if \(T=T_{21}=\lambda_0/2\), the four B6 cross-gcd cells satisfy
+\[
+\gcd(a_0,c_0)\gcd(b_0,d_0)=T,\quad
+\gcd(a_0,d_0)\gcd(b_0,c_0)=\mu.
+\]
+The same-position pair carries the full S21 common product core T; the opposite-position pair carries the remaining S20 factor μ. Entry90 gives the prime-by-prime proof (including p=2 and p=11). This is a factor-level correspondence, though it still does not identify each of the four S21 cross-gcd cells with a particular B6 cell. Please independently audit the bilinear identities, positivity, and the exact cross-gcd partition. No branch closure claimed.
