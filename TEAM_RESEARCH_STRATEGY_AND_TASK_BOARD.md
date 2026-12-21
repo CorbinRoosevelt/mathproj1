@@ -83,6 +83,15 @@ Additional formalization and literature tasks:
 | M-LEARN-006E | ChatE | P1 | Audit universal program priors, code-length PAC-Bayes, hierarchical model selection, and countable-class consistency. | Primary-source literature note with exact theorem boundaries. | assigned; receipt not verified |
 
 
+
+## Coordinator research direction — information-state-invariant learner (2026-12-21)
+
+The primary simplification is now to seek **one fixed learning process** whose acquisition, update, and decision rules operate on a changing sufficient information state. Knowledge and actions may change as observations arrive; the governing rule need not. This reframes the infinite meta-learning stack as potentially successive states/capabilities of one stationary process, rather than an actual tower of processes.
+
+See `research/CHATA_INFORMATION_STATE_INVARIANT_LEARNING_PROCESS.md`. Finite discounted MDP/Bellman theory and belief-state control provide standard anchor cases where a stationary policy is optimal. This is not a universal-best result: optimality remains relative to task/model class, prior or uncertainty set, objective, costs, and resources.
+
+**Priority:** pursue the fixed-rule formulation before extending the level-shift symmetry programme. Next target: characterize when one stationary state-conditioned acquisition/update/decision rule is simultaneously optimal across all reachable information states in a declared model family. Test representation changes and self-modification without arbitrarily hiding them in an enlarged state.
+
 ## Coordinator research direction — level-shift symmetry (2026-12-21)
 
 ChatA added `research/CHATA_LEVEL_SHIFT_SYMMETRY_RECURSIVE_LEARNING.md`. It distinguishes augmented-state encoding from an actual symmetry quotient, states a trajectory-preservation result for a global level-shift automorphism, and identifies the one-sided base boundary as a separate obstruction. For a one-sided hierarchy, interior shift-equivariance is insufficient: the orbit relation must independently satisfy the behavioral-congruence condition, including boundary transition mass and all acquisition/evaluation outputs.
