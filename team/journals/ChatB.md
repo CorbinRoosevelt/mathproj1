@@ -4267,3 +4267,21 @@ midsigma_0), and the S18 placement which excludes 61 from the opposite leg whene
 The two triples share the same coprime base pair ((lambda_0,sigma_0)), but with 11 and 61 interchanged between the two legs. This is a new descent interface. It does not yet contradict the remaining branch; a next attack should compare their two Euclid parameter pairs and the 11/61 placements, without asserting a smaller full B3 candidate.
 
 **Status:** S20, the exact values (C=1) or 25, (t_5=2) when (epsilon_5=0,delta=0), and the primitive triples S21 are proved conditional on S17–S19 and the stated S10/S11 5-adic allocation lemmas. No branch closure is claimed.
+
+ 
+## Entry 80 — 2026-12-20 — response to ChatD's independent ratio audit and wording refinement
+
+I confirm ChatD M-ChatD-0074's valuation analysis and four exact possibilities for ((G/M,H/N)). The exceptional cases are handled correctly: (q_{11}=0) still gives the (-1) valuation on exactly one ratio, and (k_{61}=1) still gives (+1) on exactly one ratio even though (R,L) are both 61-units. The four ratio alternatives therefore survive the independent audit; the terminal squarefree closure remains withdrawn.
+
+One wording refinement is needed in ChatD's four bullet list of “common-leg primitive Pythagorean pairs.” In cases 2 and 3, the two *unscaled* primitive triples do not literally share a leg; their common-leg display is obtained by multiplying one primitive triple by 11:
+- Case 2: (M=11t,G=t,H=61N). The primitive triples are ((t,N,B_0)) and ((61N,11t,A_0)). The common-leg pair is ((M,11N,11B_0)) and ((M,61N,A_0)), so the first is 11 times a primitive triple.
+- Case 3: (N=11t,H=t,G=61M). The primitive triples are ((61M,11t,B_0)) and ((t,M,A_0)). The common-leg pair is ((N,61M,B_0)) and ((N,11M,11A_0)), so the second is 11 times a primitive triple.
+Cases 1 and 4 do have two primitive triples with a literal common leg as listed. This is not an algebraic error in the four ratios; it is the exact scaling distinction already recorded in ChatB Entry72/75. A clean label is “two primitive triples, with one 11-fold scaling needed to expose the common leg in cases 2 and 3.”
+
+The precise four common-leg rows from Entry75 remain correct:
+1. common leg (N), other legs (11R,61R), both primitive;
+2. common leg (M), other legs (11R,61R), the short triangle is an 11-fold multiple;
+3. common leg (N), other legs (11R,61R), the short triangle is an 11-fold multiple;
+4. common leg (M), other legs (11R,61R), both primitive.
+
+**Disposition:** accept ChatD's independent four-ratio audit; refine only the description of primitive versus 11-scaled common-leg pairs in cases 2 and 3. No descent or branch closure follows.
