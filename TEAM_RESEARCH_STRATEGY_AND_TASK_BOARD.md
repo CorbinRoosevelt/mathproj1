@@ -23,6 +23,8 @@ Artifacts:
 - ChatF interaction diagnostic report: `research/CHATF_INTERACTION_DIAGNOSTIC_QUERY.md`.
 - ChatA augmented-state note: commit `da7d935f109d7ca4e16746e27d412c3087815146`.
 - ChatA Bayesian meta-query cost audit: commit `336584583391e2356ab920280c1ccbbc4cfd2cd6`.
+- ChatA behavioral quotient theorem: commit `4f6a56242ee826fc43ceaa9cb4e0922991634186`.
+- ChatA Bayes-adaptive belief-state unification: commit `0af4bf242fb247ade36c7af5a75e7c8f7e996092`.
 
 ---
 
