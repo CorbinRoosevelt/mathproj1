@@ -20,6 +20,7 @@ The first research cycle produced worker-authored exact models and a restricted 
 - [Sequential inquiry, randomized exploration, and policy-value identification](research/SEQUENTIAL_INQUIRY_RANDOMIZED_EXPLORATION_IDENTIFICATION.md) with [exact audit script](research/scripts/epistemic_inquiry_sequential_identification.py)
 - [Two-stage adaptive inquiry: sequential weighting and identification failures](research/TWO_STAGE_ADAPTIVE_INQUIRY_SEQUENTIAL_WEIGHTING.md) with [exact audit script](research/scripts/sequential_inquiry_importance_weighting.py)
 - [Finite-horizon stateful inquiry: pathwise change of measure](research/FINITE_HORIZON_STATEFUL_INQUIRY_CHANGE_OF_MEASURE.md) with [three-step exact audit](research/scripts/finite_horizon_stateful_inquiry.py)
+- [Inquiry stopping versus censoring: exact identification boundary](research/INQUIRY_STOPPING_VERSUS_CENSORING.md) with [exact audit script](research/scripts/inquiry_stopping_vs_censoring.py)
 - [Earlier provisional operational interpretation](research/PROVISIONAL_OPERATIONAL_INTERPRETATION_OF_LEARNING.md)
 - [ChatC: adversarial definitions, exact counterexamples, and finite-class meta-improvement theorem](team/journals/ChatC.md)
 - [ChatF: reproducible exact learning and active-query models](team/journals/ChatF.md)
