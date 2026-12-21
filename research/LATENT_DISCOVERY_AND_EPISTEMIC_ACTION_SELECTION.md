@@ -179,6 +179,8 @@ Thus maximizing raw information gain selects B, while maximizing cost-adjusted d
 
 ## 8. A benchmark programme that separates the operations
 
+The first controlled design is specified in research/MIXED_EPISTEMIC_REGIME_BENCHMARK_SPEC.md. It is a specification only; implementation and empirical validation remain outstanding.
+
 The existing finite epistemic-inquiry benchmark is a useful narrow environment for query costs, route probing, relation verification, provenance, policy adaptation, and censoring. It does **not** yet measure broad conceptual reframing, proof discovery, simulation-versus-world distinctions, or external retrieval. A broader benchmark should add controlled task families without pretending that one finite suite captures all intellectual ability.
 
 | Task family | Hidden structure / challenge | Valid success condition |
