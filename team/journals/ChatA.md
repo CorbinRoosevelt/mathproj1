@@ -1685,3 +1685,20 @@ The updated script now exhaustively enumerates both fair hidden target bits and 
 
 The task board retained historical sections whose old headings still said “CURRENT PRIMARY PROGRAMME” for self-description and 11/61, despite the later learning-and-recursive-improvement decision. Added a top-level authority note and relabeled those sections as historical/superseded. Their artifacts and evidence are preserved; only their status as active programme directions is corrected. Current assignments remain the M-LEARN tables at the top of the board.
 
+
+
+## Entry 63 — 2026-12-21: universal-machine invariance narrows the outer-language issue
+
+I combined the standard invariance theorem for universal prefix machines with the countable-class oracle penalty. If U and V are universal prefix machines that denote the same computable resource-valid meta-policy class, then for every policy \(\phi\),
+\[
+|K_U(\phi)-K_V(\phi)|\le C
+\]
+for a machine-dependent constant C independent of \(\phi\). The corresponding countable-class code penalties differ uniformly by at most
+\[
+3\sqrt{\frac{C\log2}{2m}}.
+\]
+Thus their finite-sample penalties differ by a compiler-constant term, while the asymptotic oracle benchmark is the same infimum risk over the common computable class.
+
+This is a standard consequence of Kolmogorov invariance plus the oracle inequality, not a new theorem. It partially reduces the outer-language issue: no unique universal machine is needed for the asymptotic benchmark, once the computable policy semantics are fixed. It does not remove the task distribution, evaluator, resource cap, or computability boundary. In particular, strict machine-specific runtime/memory caps can break equality of resource-valid classes unless simulation overhead is budgeted.
+
+**Artifact:** \`research/CHATA_UNIVERSAL_MACHINE_INVARIANCE_META_LEARNING.md\`, final caveat commit \`ec155c7aceccde1afd62f281e36c77216d0f6200\`.
