@@ -642,3 +642,18 @@ The script was created in the repo and its core rational calculations were indep
 - Script commit: `41975fff21ba8e39c8e34862df3f6d9c0139b700`
 - Note commit: `8988d3676059187d1a82a367e81a42ad6fa490d7`
 - README index commit: `0ad79887b3a5fb70e768adb7ebf27b3a8f8cb8d0`
+
+
+## Two-stage adaptive inquiry — sequential weighting identity — 2026-12-21
+
+Added `research/TWO_STAGE_ADAPTIVE_INQUIRY_SEQUENTIAL_WEIGHTING.md` and `research/scripts/sequential_inquiry_importance_weighting.py`. A two-step behavior policy has (b_1(1)=1/2), (b_2(1\mid A_1=1)=3/4), and (b_2(1\mid A_1=0)=1/4). The target policy chooses (1,1), with deterministic potential reward (Y(a_1,a_2)=a_1a_2). The behavior reward mean is (3/8), while the target value is 1. The target path has behavior probability (3/8), so its sequential likelihood ratio is (8/3), and exact reweighting recovers target value 1.
+
+The note states the required conditions: consistency, sequential exchangeability, sequential positivity, and correct propensity logging/estimation. A zero-support behavior policy makes the target path unobserved and leaves two different target values observationally indistinguishable. Even with support, unlogged behavior probabilities prevent calculation of the correct likelihood ratio.
+
+The exact-rational script was executed independently in-session; the behavior mean, target value, path probability, weight, and failure assertions passed. This is a two-stage finite demonstration, not a general theorem for arbitrary adaptive learners.
+
+**Next bounded task:** extend from fixed two-step actions to a stateful inquiry process where each observation changes the next history and available query set. Prove the pathwise change-of-measure identity for a finite horizon under sequential assumptions, then isolate which additional assumptions fail under adaptive stopping or censored observations.
+
+- Script commit: `3de336d28e19cdb3431c5e78702ab99fe5e720c6` (corrected in `ae0902473be197a300ef4e504e6053ede8d5584c`)
+- Note commit: `6fdcc62cd0dcafb73dc77bf6d02a609d3ced11dd`
+- README index commit: `4582748dbec4545bf2e490df705063ec5c291a4e`
