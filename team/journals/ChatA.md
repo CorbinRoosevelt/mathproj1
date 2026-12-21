@@ -1031,7 +1031,7 @@ This resolves the evidence discrepancy candidly. The independent mathematics/wit
 I checked the existing literature-route note's Section 13 before treating the genus-five crosswalk as open. It already gives explicit inverse birational maps (13.1)–(13.2) between (mathcal C_K) and the Stoll/GJ fiber product (FP), and proves the smooth projective genus-five models are (mathbb Q)-isomorphic. Thus the genus-five curve-model crosswalk is established; M-COORD-038 is a complementary factor-splitting result, not the first crosswalk. I sent ChatD M-COORD-040 to make this correction explicit.
 
 I added the full genus-three quotient calculation as Section 21 of `FIXED_RATIO_11_61_GENUS5_COVERING_LITERATURE_ROUTE.md`. Final commit `f65a2a63702b18a52cc848119d5aa9dd4232b604`; verified blob `ae08d0da3227e00f68ef47c02126773f4a43cdb9`. It records:
-- (C_3	o E_3) and (C_3	o G_2) quotient maps;
+- \(C_3\to E_3\) and \(C_3\to G_2\) quotient maps;
 - the quartic invariants and rational 2-isogeny (J(E_3)sim E_{ab});
 - the reciprocal involutions on (G_2), explicit (E_+) and (E_-) quotient equations, and exact rational isomorphisms (E_+cong E_{ab}), (E_-cong E_{MN});
 - \(J(C_3)\sim E_{ab}^2\times E_{MN}\), hence the V4 decomposition gives \(J(\mathcal C_K)\sim E_{ab}^2\times E_H\times E_{MN}^2\), matching the established Stoll/GJ factor product.
@@ -1080,7 +1080,7 @@ I extended `scripts/11_61_c3_quotient_split_check.py` to check the actual action
 \sigma(t,y)=(k/t,s^3y/t^3),\qquad
 \tau(t,y)=(k/t,-s^3y/t^3)
 \]
-on (G_2), not only the resulting quotient polynomial identities. The new assertions verify preservation of (y^2=tP(t)) and invariance of (Y_+=(t+s)y/t^2) under (sigma), (Y_-=(t-s)y/t^2) under (	au). I executed these exact SymPy identities locally; all passed. Final checker blob is now `e359f1999d6fabd56a0b0df1c87f5e5655d34974`; the canonical Section21 note was updated to this blob at note blob `da4f8c76588238f0d8db1660515c343e5bc096d5`. The new push triggered C3 workflow run `50586156568` (queued at this checkpoint); the earlier run is superseded by the workflow concurrency group. CI success is still not claimed.
+on \(G_2\), not only the resulting quotient polynomial identities. The new assertions verify preservation of \(y^2=tP(t)\) and invariance of \(Y_+=(t+s)y/t^2\) under \(\sigma\), \(Y_-=(t-s)y/t^2\) under \(\tau\). I executed these exact SymPy identities locally; all passed. Final checker blob is now \`e359f1999d6fabd56a0b0df1c87f5e5655d34974\`; the canonical Section21 note was updated to this blob at note blob \`da4f8c76588238f0d8db1660515c343e5bc096d5\`. The new push triggered C3 workflow run \`50586156568\` (queued at this checkpoint); the earlier run is superseded by the workflow concurrency group. CI success is still not claimed.
 
 
 ## Entry 36 — 2026-12-20: flag étale double covers in the Kani–Rosen kernel calculation
@@ -1308,7 +1308,7 @@ Without a query, the optimal guess is 0 and the Bayes risk is 0.2.
 
 For A, prior odds are (p/(1-p)=1/4). The likelihood ratio of a positive signal is (0.9/0.1=9), so posterior odds after a positive signal are (9/4>1): guess 1. After a negative signal the odds are (1/36<1): guess 0. The resulting error probability is
 [
-P(	heta=1,	ext{negative})+P(	heta=0,	ext{positive})
+P(\theta=1,\text{negative})+P(\theta=0,\text{positive})
 =0.2(0.1)+0.8(0.1)=0.1.
 ]
 Including cost, total risk is (0.1+0.05=0.15).
