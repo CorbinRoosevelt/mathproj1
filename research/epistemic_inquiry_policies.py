@@ -61,11 +61,11 @@ class AdaptiveSearchPolicy:
         choose_probe = self.rng.random() < float(p_probe)
 
         if choose_probe:
-            episode.probe(p_probe)
-            self.temporary[stratum] += int(episode.task.route_type == "temporary")
-            self.exhausted[stratum] += int(episode.task.route_type == "exhausted")
+            signal = episode.probe(p_probe)
+            self.temporary[stratum] += int(signal == "BLOCKED")
+            self.exhausted[stratum] += int(signal == "EXHAUSTED")
             episode.query(1)
-            if episode.task.route_type == "temporary":
+            if signal == "BLOCKED":
                 episode.retry()
             else:
                 episode.query(0)
