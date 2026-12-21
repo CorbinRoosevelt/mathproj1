@@ -758,3 +758,8 @@ The full genus-nine cover is also now structurally understood to have \(\operato
 - [11/61 quadratic-only Prym rank screen](scripts/11_61_stoll_quadratic_only_prym_rank.py) — fast first pass over the eight twists descending to quadratic subfields; skips the two full-quartic models so their more expensive descents can be isolated.
 
 **Number-field rank caveat:** the PARI bnfellrank screens certify base-field BNFs with bnfcertify and label the generic 2-torsion-free branch as GRH-dependent; do not treat a generic-branch upper bound as unconditional.
+
+
+## Learning-process finite-collapse programme
+
+The current learning research asks which behavioral invariances can quotient an information-state-invariant learner to a finite exact process. The primary candidate is controlled behavioral congruence: identify information states only when they have the same admissible actions, evaluated outputs/rewards, and transition probabilities into every quotient class. See [invariances for a finite learning process](research/CHATA_INVARIANCES_FOR_FINITE_LEARNING_PROCESS.md) and the preceding [information-state-invariant process formulation](research/CHATA_INFORMATION_STATE_INVARIANT_LEARNING_PROCESS.md).
