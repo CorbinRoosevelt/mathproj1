@@ -2188,3 +2188,18 @@ Commits:
 - vertex-label correction: d5647d7854fd3a5e62674a193562868d9a9e184b
 
 **Next step:** verify the exact regression suite on CI, then use the independent worker's implementation to check whether these seed fixtures expose the intended epistemic distinctions without leaking task regime through surface form.
+
+
+## Entry 93 — 2026-12-21: integrate latent expansion into connection-discovery agenda
+
+Updated research/CONNECTION_DISCOVERY_AND_RELEVANT_INFORMATION_ACQUISITION.md so “relevant information acquisition” is no longer read as external search alone. It now distinguishes evidence acquisition, latent consequence discovery, representational expansion, and hypothesis expansion, and inserts gap diagnosis plus valid operation selection into the connection-discovery cycle.
+
+Added §10 to LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md. It makes the user's two questions explicit at the programme level: efficient discovery of relations/consequences within an information set, and selection of the next operation when the current set is insufficient. It emphasizes that derivation, proof search, exact computation, numerical exploration, simulation, and representation change can expose implicit consequences without adding world evidence; interventions and external sources are needed when the target is genuinely underdetermined or external.
+
+The five-regime seed audit was independently recomputed with exact rational arithmetic and graph invariants after fixing the R5 vertex-label bug. All R1–R5 assertions now hold in the independent execution. The GitHub Actions test workflow for the corrected commit was still queued at the latest inspection; the earlier successful run preceded the new test file and therefore does not validate it.
+
+Commits:
+- connection-note integration: 42c4ca7ac808c91f950d726f5d82096689bd478b
+- programme charter clarification: 19850bf748a5733ab68f95827599c1d96116b36a
+
+**Next step:** verify CI for the corrected R1–R5 audit. Then review whether the existing epistemic inquiry benchmark's policy/evaluation abstractions can support these new epistemic statuses without conflating them, or whether a separate environment is necessary.
