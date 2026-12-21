@@ -1573,7 +1573,7 @@ The script was executed with exact `Fraction` arithmetic and all assertions pass
 
 **Boundary:** this does not refute bandit regret theorems under their proper exogenous-loss assumptions. It shows that the next theorem must use a controlled-process model, state transitions, policy-dependent observation kernels, resource-inclusive trajectory loss, a declared initial distribution, and an explicit policy comparator. The importance-weighted estimator in Entry 54 remains correct for its narrower one-round conditional arm-risk target.
 
-**Artifact commits:** script `b1ef956f8fb6fcf9e19b1bf330d0e9779f1a3516`; report `bb92deae4ae59f28fd02d0002cd84fc24fe54e32`.
+**Artifact commits:** script `11d8fb45bf741428086c70ff8088a41c5c2ea667`; report `1a42f23ec849320ceb67df4fb8ea09e6972cf878`.
 
 
 ## Entry 56 — 2026-12-21: controlled-process semantics and comparator-class dependence
@@ -1668,3 +1668,13 @@ Added the coordinator synthesis at research/CHATA_COORDINATOR_SYNTHESIS_LEARNING
 The synthesis draws a strict line between standard tools already used (Hoeffding/ERM, countable oracle bounds, PAC-Bayes, exponential weights, importance weighting, belief-state sufficiency, Bellman recursion) and the actual open research problem. The main bottleneck is now persistent partial feedback under policy-dependent state occupancy and observation histories, with a trajectory-level comparator. A second bottleneck is endogenizing the language/prior/evaluator without simply moving the external assumption one level upward.
 
 **Decision:** GO on exact finite controlled-process models and independent adversarial audits; NARROW program-class consistency to fixed distributions/languages and bounded resources; REJECT universal-best and self-score claims without external validation. The prior structural-compression hypotheses remain preserved but are not assumed.
+
+
+### Entry 55 addendum — exact policy-dependent observation kernels
+
+Extended the persistent-state counterexample with a second exact two-round model in which the state is an information resource. A one-use sensor A is perfect while the resource is available, then becomes a fair random channel after it is consumed; sensor B has accuracy \(4/5\) and preserves the resource. Both cost \(1/20\) per query and each round has a fresh fair hidden bit.
+
+At the initial state, A's expected total loss is \(1/20\), versus \(1/4\) for B. Across two rounds, fixed A costs \(3/5\), fixed B costs \(1/2\), and the mixed policies AB or BA cost \(3/10\). This exact rational example directly combines policy-dependent observation kernels, resource depletion, and comparator-class dependence. The script computes all quantities with Fraction arithmetic.
+
+This is a finite example, not a query-scheduling theorem. It shows that the trajectory comparator must include the evolution of information resources and that the best dynamic policy can strictly outperform every fixed sensor choice.
+
