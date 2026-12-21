@@ -1606,11 +1606,11 @@ This gives a practical hierarchy: one-step bandit; episode-reset bandit over com
 
 I revisited the limitation that PAC-Bayes only covers a fixed candidate class. The phrase “fixed class” can be misleading if read as “the learner cannot invent a new candidate after seeing data.” A fixed countable universal program language can contain programs not yet enumerated on the researcher's explicit shortlist. A data-dependent synthesizer may output any such program; the PAC-Bayes event is simultaneous over all posteriors, including the point mass on the synthesized program.
 
-For a fixed prefix-free universal interpreter U, assign each valid program p prior mass (P(p)=2^{-|p|}), placing leftover Kraft mass on a dummy policy. If (p_S) is synthesized from the evaluation sample and all programs induce bounded, resource-capped task losses, the point-posterior PAC-Bayes inequality gives
-[
+For a fixed prefix-free universal interpreter \(U\), assign each valid program \(p\) prior mass \(P(p)=2^{-|p|}\), placing leftover Kraft mass on a dummy policy. If \(p_S\) is synthesized from the evaluation sample and all programs induce bounded, resource-capped task losses, the point-posterior PAC-Bayes inequality gives
+\[
 R(p_S)\le\widehat R_S(p_S)+
 \sqrt{\frac{|p_S|\log2+\log(1/\delta)}{2m}}.
-]
+\]
 This is a standard code-length specialization, not a new theorem. It means “new relative to our current shortlist” is allowed; “outside the predeclared language/interpreter/evaluator” is not covered.
 
 The distinction matters for recursive meta-learning. A single finite program may internally synthesize object learners, acquisition rules, and further meta-synthesizers; the external bound sees the complete procedure and charges its code length. But it does not solve the regress of choosing the language, prior, or evaluator itself. If these are changed after observing data, a higher-level complexity account is required. The note makes this the sharper open problem rather than the too-strong claim that fixed-class guarantees prohibit program invention.
@@ -1620,13 +1620,13 @@ The distinction matters for recursive meta-learning. A single finite program may
 
 ## Entry 59 — 2026-12-21: hierarchical PAC-Bayes model for selecting a language and learner
 
-Extended Entry 58 by allowing data-dependent selection of the representation language itself, within a predeclared countable family. Fix a hyper-prior (Pi(L)) over languages/interpreters and a conditional program prior (P_L(p)). Each pair ((L,p)) denotes a complete resource-capped meta-policy under one common external task protocol and bounded evaluator. The joint prior (W(L,p)=Pi(L)P_L(p)) is simply a prior over the disjoint union of all candidate pairs.
+Extended Entry 58 by allowing data-dependent selection of the representation language itself, within a predeclared countable family. Fix a hyper-prior \(\Pi(L)\) over languages/interpreters and a conditional program prior \(P_L(p)\). Each pair \((L,p)\) denotes a complete resource-capped meta-policy under one common external task protocol and bounded evaluator. The joint prior \(W(L,p)=\Pi(L)P_L(p)\) is simply a prior over the disjoint union of all candidate pairs.
 
 The standard PAC-Bayes theorem then gives, simultaneously for data-dependent choices of language and program,
-[
+\[
 R(L_S,p_S)\le\widehat R_S(L_S,p_S)+
 \sqrt{\frac{\log(1/\Pi(L_S))+\log(1/P_{L_S}(p_S))+\log(1/\delta)}{2m}}.
-]
+\]
 Thus a learner may select among representation languages and their programs after seeing evaluation data, provided the family and hyper-prior were fixed in advance. If languages are computably describable, an outer universal prefix language can encode the interpreter and its program together, charging both code lengths.
 
 This is a standard hierarchical-prior corollary, not a new theorem. It moves the external commitment up one level rather than eliminating it. The common evaluator/task protocol and outer hyper-prior remain fixed. One can add further levels only by specifying how the next-level choices are encoded and evaluated. The invariance of universal-machine description length gives only additive compiler overhead, not a unique canonical prior with no external assumptions.
