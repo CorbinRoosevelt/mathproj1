@@ -60,6 +60,8 @@ The next bottleneck is the feedback model when candidate meta-policies acquire d
 
 Do not mark these tasks received or complete without worker-authored evidence. The standard EXP3 result is not to be presented as a new theorem; the open problem is the stateful, policy-dependent trajectory comparator and endogenous policy-class expansion.
 
+ChatA's episode-reset note is now available at `research/CHATA_EPISODE_RESET_BANDIT_REDUCTION.md`. This is the clean bridge: complete stateful learners may be treated as bandit arms when each candidate controls a whole episode and all environment, learner, evaluator, and resource state resets between episodes. Do not apply this reduction to within-episode candidate switching or persistent cross-episode state.
+
 Additional formalization and literature tasks:
 
 | ID | Owner | Priority | Task | Required output | Status |
