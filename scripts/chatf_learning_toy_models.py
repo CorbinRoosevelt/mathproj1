@@ -91,7 +91,7 @@ def fixed_point_certificate() -> tuple[list[Universe], list[Universe]]:
 
     fixed_points = [state for state in subsets if closure_operator(state) == state]
     assert trace[-1] in fixed_points
-    assert trace[-1] <= every for every in fixed_points
+    assert all(trace[-1] <= state for state in fixed_points)
     return trace, fixed_points
 
 
