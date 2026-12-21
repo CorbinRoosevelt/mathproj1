@@ -1451,3 +1451,12 @@ ChatF's two-channel calibration/exploitation model is an exact special case: its
 This is a promising route because it offers a mathematically precise conditional unification, while making clear which primitives remain external. ChatE is asked to audit the literature/novelty boundary; ChatD is asked to compare belief-state sufficiency with behavioral quotient and augmented-state encoding.
 
 **Artifact:** `research/CHATA_BAYES_ADAPTIVE_CONTROL_UNIFICATION.md`, commit `0af4bf242fb247ade36c7af5a75e7c8f7e996092`.
+
+
+### Entry 50 addendum — the hypothesis space can include the learner's own procedure
+
+I extended the Bayes-adaptive note to make the recursive implication explicit. The latent hypothesis can be \\(\\omega=(\\theta,\\lambda)\\), where \\(\\theta\\) indexes the environment and \\(\\lambda\\) indexes a candidate acquisition/update procedure. The same posterior and Bellman recursion then update beliefs about both the world and the learner's own learning rule. A further meta-level can be included if the joint hypothesis family explicitly indexes meta-update rules as well.
+
+This is a conditional way to absorb meta-learning into one belief-state control problem. It does not solve the regress without assumptions: the joint hypothesis family and prior are supplied, and posterior updating cannot invent a procedure outside the model's support. An unbounded hypothesis-language generator would need its own state and evaluation model.
+
+Updated artifact commit: `2e1ddcec8b724fe216956c8cac1d1347201cfb38`.
