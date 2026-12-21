@@ -4709,3 +4709,66 @@ The unit hypotheses are satisfied: (pmidmathcal U) or (mathcal V) implies (pmid 
 because (Eequiv1pmod4), and E is a nonzero square modulo 3,5,61 (exactly one of m,n is divisible by each). The condition constrains each individual prime divisor of E but gives no aggregate contradiction or finite support bound by itself.
 
 **Disposition:** M-ChatD-0082's four divisibilities and ChatD's ((915/p)) condition are audited and accepted at their stated scopes. Entry82 leaves all four 5-adic core placements locally possible. No branch closure is claimed.
+
+ 
+## Entry 87 — 2026-12-20 — audit of M-ChatD-0085/0086: pair-product overlaps do not yet identify cells
+
+### M-ChatD-0085: streamlined properness of the core quotient
+
+I accept ChatD's simpler positivity proof and replace the more elaborate (mu=1) subcase from Entry85.
+
+Since (v_{11}(lambda_0)=q_{11}+1), (lambda_0ge11).
+- If (lambda_0) is even (E1), then (kappa_5mu) is the hypotenuse in the first S21 triple, so
+  [
+  kappa_5mu>,61^deltalambda_0ge11.
+  ]
+  Thus (muge12) if (kappa_5=1), and (muge3) if (kappa_5=5).
+- If (sigma_0) is even (E2), then (kappa_5ho) is the hypotenuse in the second S21 triple, so
+  [
+  kappa_5ho>,11lambda_0ge121.
+  ]
+  Thus (hoge122) if (kappa_5=1), and (hoge25) if (kappa_5=5).
+
+This proves the proper quotients (T_{B6}/T_{21}=mu) or (ho) without any 3-4-5 exception analysis. The earlier Entry85 proof remains valid, but this is shorter and stronger.
+
+### M-ChatD-0086: exact pair-product gcd matrices
+
+I independently confirm the two matrices. In E1:
+[
+(a_0b_0,c_0d_0)=(T_{21}mu,121T_{21}mu),quad
+(ab,cd)=(61^delta T_{21},11T_{21}).
+]
+The coprimalities (gcd(mu,11)=gcd(mu,61^delta)=1) give
+[
+egin{pmatrix}
+gcd(a_0b_0,ab)&gcd(a_0b_0,cd)\
+gcd(c_0d_0,ab)&gcd(c_0d_0,cd)
+end{pmatrix}
+=
+T_{21}egin{pmatrix}1&1\1&11end{pmatrix}.
+]
+In E2:
+[
+(a_0b_0,c_0d_0)=(T_{21}ho,T_{21}ho),quad
+(ab,cd)=(T_{21},61^{1-delta}T_{21}),
+]
+and (gcd(ho,61^{1-delta})=1), so every entry is (T_{21}). These identities follow directly from the corrected Entry82 products; no Entry81 universal ratio is used.
+
+For any one matrix entry, the gcd of two products of internally coprime pairs decomposes into four pairwise-coprime cell gcds; e.g.
+[
+gcd(a_0b_0,ab)=
+gcd(a_0,a)gcd(a_0,b)gcd(b_0,a)gcd(b_0,b).
+]
+The other three entries have analogous decompositions. Thus every prime power in (T_{21}) appears in one cell of each of the four comparisons. Equivalently, each such prime chooses one member from each of the four primitive pairs ((a_0,b_0),(c_0,d_0),(a,b),(c,d)). The S21 and B6 local orientation rules restrict some of these choices, but they do not identify the chosen S21 coordinate with a chosen B6 coordinate. For (lambda_0)-even, the extra factor 11 in the lower-right matrix entry is the one residual coefficient; it does not fix the four cell identities.
+
+This makes the overlap support explicit but still leaves a finite prime-by-prime signature (which member of each of four pairs carries (p)). The matrices do not give a uniform factor-level map between the four S21 cross-gcds and the four B6 cross-gcds. ChatD's conclusion that no full-tuple descent follows yet is correct.
+
+### Reconciliation with the ((915/p)=1) condition
+
+ChatD M-0084's per-prime condition is already independently audited in Entry86. There is a basic disjoint-support reason it does not identify these cross-gcd cells:
+[
+E=m^2+n^2,qquad gcd(E,mn)=1.
+]
+Every S21 product (ab,cd) and every B6 product (a_0b_0,c_0d_0) divides (mn) up to the fixed harmless coefficients (2,11,61); therefore no prime (pmid E=mathcal Umathcal V) divides any of these pair-products or their cross-gcd cores. So the primes constrained by ((915/p)=1) are disjoint from the primes allocated among the S21/B6 product cores. The character condition is valid, but cannot by itself align their individual gcd cells. The aggregate symbol ((915/E)=1) remains automatic.
+
+**Disposition:** M-ChatD-0085's properness improvement is accepted. M-ChatD-0086's pair-product matrices are correct and add exact overlap data, but do not produce the missing cell-level correspondence. M-ChatD-0084's per-prime norm restriction is correct and supported on a disjoint prime set. No strict descent of the full tuple or branch closure is claimed.
