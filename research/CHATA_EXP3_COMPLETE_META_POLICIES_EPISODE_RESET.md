@@ -49,7 +49,7 @@ For every oblivious potential loss sequence (deterministic or random but indepen
 +\gamma T.
 }
 \]
-The expectation includes the algorithm's randomization and the episode outcome randomness. The comparator is the fixed index minimizing expected cumulative potential loss, not a sample-dependent arm selected after observing the realized sequence. In particular, choosing \(\gamma\) and \(\eta\) of order \(\sqrt{K\log K/T}\), subject to \(\eta\le\gamma/K\), gives the usual \(O(\sqrt{KT\log K})\) expected regret for \(T\) sufficiently large relative to K. For small T, the trivial \(T\) bound can be used.
+The expectation includes the algorithm's randomization and the episode outcome randomness. The comparator is the fixed index minimizing expected cumulative potential loss, not a sample-dependent arm selected after observing the realized sequence. For \(T\) sufficiently large relative to K, choosing \(\gamma\) of order \(\sqrt{K\log K/T}\) and \(\eta\) of order \(\sqrt{\log K/(KT)}\) (so \(\eta\le\gamma/K\)) gives the usual \(O(\sqrt{KT\log K})\) expected regret. For small T, the trivial T bound can be used.
 
 ### Proof
 
@@ -77,7 +77,7 @@ and
 \le\sum_i\frac{q_t(i)}{(1-\gamma)q_t(i)}
 =\frac{K}{1-\gamma}.
 \]
-Taking expectations in the potential inequality therefore bounds the q-weighted loss gap by
+Choose a deterministic index \(j^*\) minimizing \(\mathbb E\sum_tL_t(j)\), which exists because K is finite. Applying the potential inequality to this fixed comparator and taking expectations therefore bounds the q-weighted loss gap by
 \[
 \frac{\log K}{\eta}+\frac{\eta K T}{2(1-\gamma)}.
 \]
