@@ -144,6 +144,16 @@ assert enumerate_sensor_sequence(("B", "B")) == sensor_BB[1]
 assert enumerate_sensor_sequence(("A", "B")) == sensor_AB[1]
 assert enumerate_sensor_sequence(("B", "A")) == sensor_BA[1]
 
+V2_sensor = {
+    0: min(sensor_step("A", 0)[1], sensor_step("B", 0)[1]),
+    1: min(sensor_step("A", 1)[1], sensor_step("B", 1)[1]),
+}
+Q1_sensor_A = sensor_step("A", 1)[1] + V2_sensor[0]
+Q1_sensor_B = sensor_step("B", 1)[1] + V2_sensor[1]
+assert V2_sensor == {0: F(1, 4), 1: F(1, 20)}
+assert Q1_sensor_A == F(3, 10) and Q1_sensor_B == F(3, 10)
+
+
 print("enumerated sensor trajectory expectations:", [enumerate_sensor_sequence(s) for s in (("A", "A"), ("B", "B"), ("A", "B"), ("B", "A"))])
 print("one-use perfect sensor vs persistent noisy sensor:", sensor_one_A, sensor_one_B)
 print("sensor fixed-A/fixed-B totals:", sensor_AA, sensor_BB)
