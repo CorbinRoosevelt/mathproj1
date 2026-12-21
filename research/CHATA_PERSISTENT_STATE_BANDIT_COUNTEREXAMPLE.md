@@ -59,12 +59,14 @@ python scripts/chata_persistent_state_bandit_counterexample.py
 
 Expected exact output:
 ```
+Bellman terminal values: {0: Fraction(0, 1), 1: Fraction(1, 1)}
+first-step Q values (A, B), optimal value: 1 2/5 2/5
 one-step loss at common initial state: 0 2/5
 always-A states/losses/total: ([0, 1, 1], [Fraction(0, 1), Fraction(1, 1)], Fraction(1, 1))
 always-B states/losses/total: ([0, 0, 0], [Fraction(2, 5), Fraction(2, 5)], Fraction(4, 5))
 switch A then B losses: 0 1
 B second loss after fresh B history: 2/5
-PASS
+PASS: one-step arm-risk ranking reverses under persistent trajectory effects
 ```
 
 ## Research consequence
