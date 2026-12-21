@@ -2244,3 +2244,32 @@ This is explicitly a scaling hypothesis, not a general complexity theorem. The p
 Also completed a current team activation audit in WORKER_ROSTER.md. ChatC and ChatF have substantial prior worker-authored research, but no acknowledgment of the new P2 assignments or live runtime evidence was found. The new tasks remain queued behind their existing P1 work; I do not claim active parallel execution.
 
 Commit: e01cb077a10bc4418ed4fd3c5c6343d2fa834eea (connection note). Worker roster audit commit: 8680b031116f518c34f49bb6224902dcf0f434e6.
+
+
+## Entry 97 — 2026-12-21: typed relation-index prototype and exact trade-off experiment
+
+Implemented research/typed_relation_index.py with typed inverted postings, candidate-pair generation, inverse-document-frequency weights, optional maximum document-frequency pruning, deterministic ranking, all-pairs baseline, and exact precision/recall evaluation. Added regression tests and report research/TYPED_RELATION_INDEX_EXPERIMENT.md; README and the main connection-discovery note now link to them.
+
+Synthetic construction: 120 items, 51 planted important pairs, 50 rare structural features each shared by one cross-domain pair, one broad mechanism feature shared by 20 items (one important pair among them), and one ubiquitous context feature shared by all items. Lexical terms are disjoint across planted pairs.
+
+Exact results:
+- all-pairs: 7,140 candidates;
+- lexical-only with max_df=10: 0 candidates, recall 0;
+- structural mechanism index max_df=10: 50 candidates, precision 1, recall 50/51;
+- structural mechanism index max_df=20: 240 candidates, precision 51/240, recall 1;
+- all typed features without cap: 7,140 candidates, precision 51/7140, recall 1;
+- top 50 by inverse-frequency score: all 50 rare planted pairs, but the broad relation is missed (recall 50/51).
+
+The prototype's exact arithmetic and six regression-test behaviors were independently recomputed in-session; all passed. The result is deliberately narrow: typed features are supplied, positives are planted, and relation verification is outside the script. It demonstrates a candidate-volume/recall trade-off and a failure mode of naive high-frequency pruning, not that typed indexes can automatically extract features or solve open-ended analogy.
+
+The current GitHub Actions test runs for the latest research commits remained queued at the latest inspection. Do not claim CI passed for this new code until a completed success run is observed.
+
+Commits:
+- prototype: 1103b3268d5fd24eea8a5090eb77156c888bdcc2
+- initial tests: 656ec6a0ebd9062531621c7bb6f806097bfd4325
+- validation hardening: 582d85b2c56d7a544d648b4dcc170d1fd80bbcde
+- final test hardening: a44a2d3bda0499dd30ad9afbec9b7fbeb190dd03
+- experiment report: 493e46348bc6e90d72d511082c9a18fdc106ef1a
+- report/note/README indexing: a8bfcefa95f1e9581877c6760b4aeedc2b7eef9f / 7f5b912784cc02c3e4713e13d4488dfc0b40f556
+
+**Next experiment:** add noisy or incomplete feature extraction, and measure the recall loss from representation omissions separately from index pruning. Then test bounded higher-order joins.
