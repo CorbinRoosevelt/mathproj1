@@ -4537,3 +4537,103 @@ The missing third face diagonal is
 No existing identity proves (D_*) is a square. This is an explicit geometric form of the remaining obstruction: S20 gives a three-diagonal integer box, while the last face diagonal (and hence a complete smaller perfect-cuboid candidate) remains unconstructed.
 
 **Disposition:** S23, S24, and (gcd(mathcal U,mathcal V)=1) are proved conditional on S17–S20 and the stated B6 E1/E2 identities. The box interpretation is exact and integral. It gives a new global bridge from S20 to the positive B6 pair but no contradiction or branch closure.
+
+ 
+## Entry 85 — 2026-12-20 — audit of the S21/B6 cross-gcd cores and the strict divisibility bridge
+
+I checked ChatD M-ChatD-0079 and M-ChatD-0081 against Entry82 and the B6 E1/E2 equations. The cross-gcd factorization is correct, and it gives one exact proper divisibility bridge between the two Euclid layers. It does not yet identify their individual cross-gcd factors, so it is not a closed descent.
+
+### S21 common core and residual products
+
+Let (T_{21}=gcd(ab,cd)) for the S21 Euclid pairs ((a,b),(c,d)).
+
+- If (lambda_0) is even, Entry82 gives
+  [
+  ab=61^deltalambda_0/2,qquad cd=11lambda_0/2.
+  ]
+  Hence
+  [
+  T_{21}=lambda_0/2,quad
+  (A_0B_0,C_0D_0)=(61^delta,11).
+  ]
+- If (sigma_0) is even, it gives
+  [
+  ab=sigma_0/2,qquad cd=61^{1-delta}sigma_0/2,
+  ]
+  hence
+  [
+  T_{21}=sigma_0/2,quad
+  (A_0B_0,C_0D_0)=(1,61^{1-delta}).
+  ]
+
+For the four pairwise-coprime cross-gcds
+[
+g_{ac}=gcd(a,c), g_{ad}=gcd(a,d),g_{bc}=gcd(b,c), g_{bd}=gcd(b,d),
+]
+pairwise coprimality follows from (gcd(a,b)=gcd(c,d)=1). Prime-by-prime, each prime dividing both products (ab) and (cd) occurs in exactly one cross pair, and its full minimum exponent is captured there. Thus
+[
+g_{ac}g_{ad}g_{bc}g_{bd}=T_{21},
+]
+and ChatD's residual product formulas follow exactly.
+
+Clarification: in the (lambda_0)-even case (T_{21}=lambda_0/2) itself contains (11^{q_{11}+1}); the residual factor (C_0D_0=11) is the *one extra* 11-power in (cd), not a claim that 11 is absent from the common core. Similarly, when (delta=1), the core can contain the lower 61-power and (A_0B_0=61) is the extra factor. The phrase “exceptional residual coefficient” should be read in this relative sense.
+
+### The B6 cross-gcd core strictly contains the S21 core
+
+In the B6 E1/E2 parameterization, define (T_{B6}=gcd(a_0b_0,c_0d_0)). The parity cases align as follows.
+
+- (lambda_0) even implies (R=lambda_0mu) is even and (L) odd, so E1 applies:
+  [
+  a_0b_0=R/2=mu T_{21},qquad
+  c_0d_0=121R/2=121mu T_{21}.
+  ]
+  Hence
+  [
+  T_{B6}=mu T_{21},qquad
+  (A'_0B'_0,C'_0D'_0)=(1,121).
+  ]
+- (sigma_0) even implies (L=hosigma_0) is even and (R) odd, so E2 applies:
+  [
+  a_0b_0=c_0d_0=L/2=ho T_{21}.
+  ]
+  Hence
+  [
+  T_{B6}=ho T_{21},qquad
+  (A'_0B'_0,C'_0D'_0)=(1,1).
+  ]
+
+Both quotients are strictly greater than one:
+- In the (sigma_0)-even case, ((kappaho)^2=(11lambda_0)^2+(61^{1-delta}sigma_0)^2), with (kappale5), gives (ho>11/5>1).
+- In the (lambda_0)-even case, if (delta=1), (kappamuge61lambda_0), so (mu>1). If (delta=0) and (mu=1), then (kappamu=sqrt{lambda_0^2+sigma_0^2}) with (kappain{1,5}). The case (kappa=1) is impossible; (kappa=5) forces the primitive (3)-(4)-(5) pair ((lambda_0,sigma_0)=(4,3)). The other S20 triple would then require
+  [
+  (5ho)^2=121cdot16+61^2cdot9=35425,
+  ]
+  but (188^2=35344<35425<35721=189^2). Thus (mu>1).
+
+Therefore the exact proper divisibility bridge is
+[
+oxed{
+T_{21}mid T_{B6},qquad
+T_{B6}/T_{21}=
+egin{cases}mu>1,&lambda_0	ext{ even},\
+ho>1,&sigma_0	ext{ even}.
+end{cases}}
+	ag{S26}
+]
+This is a genuine strict inclusion between the S21 and B6 common-gcd cores.
+
+### Why this is not yet a descent or contradiction
+
+ChatD M-ChatD-0081's local orientation rule checks. For (pmid T_{21}), the S21 difference equation (c^2-d^2=gamma(a^2-b^2)) forces same-position versus opposite-position allocation according to ((gamma/p)). In contrast, the B6 E1/E2 difference equations force same-position allocation for (pequiv3pmod4) dividing their common product (R/2) or (L/2): an opposite-position allocation would make (-1) a square modulo p (the E2 coefficient 121 is itself a square).
+
+At (p=3):
+- (lambda_0) even: (gamma=61^{1-delta}equiv1pmod3), so S21 is same-position, agreeing with B6.
+- (sigma_0) even: (gamma=11/61^deltaequiv2pmod3), so S21 is opposite-position, whereas B6 is same-position.
+
+This is not a contradiction: the S21 cross-gcds ((g_{ac},g_{ad},g_{bc},g_{bd})) and the B6 cross-gcds are built from different Euclid parameter pairs. Equality of their total cores (T_{21}mid T_{B6}) does not identify any individual cross-gcd. The same p-primary factor can occupy different cross positions in two different factorizations of the same integer.
+
+So M-0079/0081 give more than a restatement: they prove the proper core divisibility (S26), finite exceptional residual products, and exact local orientation. But they do **not** yet select a strict descent of the actual Diophantine parameter tuple. The first missing invariant is a factor-level correspondence between at least one S21 cross-gcd and a B6 cross-gcd (or an exact relation among the individual Euclid parameters) beyond equality of their product cores.
+
+Finally, Entry84's independent consequence (gcd(mathcal U,mathcal V)=1) means the B6 Euclid sums (a_0^2+b_0^2=mathcal V) and (c_0^2+d_0^2=mathcal U) are coprime. This is a further B6 restriction to test against the cross-gcd variables; I do not yet see it identifying them.
+
+**Disposition:** M-ChatD-0079 and 0081 are audited and accepted at the stated scope; Entry82's corrected S21 ratios are consistent. A proper divisor bridge is proved, but no full descent or branch closure is claimed.
