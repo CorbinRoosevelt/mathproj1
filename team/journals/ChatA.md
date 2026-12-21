@@ -1587,3 +1587,16 @@ The framework separates: (i) planning with known (K,P), (ii) learning unknown (K
 I also refined the persistent-state example: the best fixed policy among A and B has value (4/5) (B), while the unrestricted finite-horizon dynamic optimum is (2/5), attained by B on the first round and A on the terminal round. Exact Bellman values are (V_2(0)=0,V_2(1)=1), (Q_1(0,A)=1), and (Q_1(0,B)=2/5). This is now checked by the rational script. It demonstrates that a theorem must state not only trajectory loss but also the comparator class: fixed candidate, time-varying policy, or history-dependent policy.
 
 **Artifact commits:** controlled-process note `92979ed55ed7ef26c4f5ffc818f82037e81c11b8`; persistent-state report update `7392d4972b56e6fc8635a34c76876341693ca3b1`; script update `2e212544fe177d890af91dbdf433a1098161dae0`.
+
+
+## Entry 57 — 2026-12-21: episode-reset reduction for complete stateful learners
+
+Added `research/CHATA_EPISODE_RESET_BANDIT_REDUCTION.md` to isolate the clean case in which a complete stateful learner can be treated as a bandit arm. A candidate meta-policy runs for an entire episode, including its own acquisition kernels, internal updates, and environment interactions. The entire resource-inclusive episode trajectory cost is the arm loss. Between episodes, all state relevant to future losses must reset: environment, learner memory, cached information, depleted resources, and evaluator state.
+
+With independent episodes and a non-anticipating episode loss process, the selected episode's importance-weighted loss is unbiased for the candidate's conditional expected episode risk. If full candidate episode outcomes are available and bounded, the finite-class Hoeffding/ERM guarantee applies to episode loss directly. These are standard reductions; the note's contribution is to state the exact reset boundary for our research vocabulary.
+
+The key distinction is that stateful learning *within* an episode is compatible with an arm abstraction. What breaks the abstraction is persistence across candidate switches or episodes, or switching candidates within an episode and pretending each receives its own standalone trajectory. In those cases the state is part of the comparator and a controlled-process model is needed.
+
+This gives a practical hierarchy: one-step bandit; episode-reset bandit over complete stateful learners; persistent controlled-process learning; and, beyond that, endogenous candidate-class generation.
+
+**Artifact:** `research/CHATA_EPISODE_RESET_BANDIT_REDUCTION.md`, commit `336e52e5086bdf2100be4970fc033c1c620f92da`.
