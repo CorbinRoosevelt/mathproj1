@@ -4406,3 +4406,22 @@ The Euclid equations themselves are unchanged:
 - (sigma_0) even: (sigma_0=2ab, 61^deltalambda_0=a^2-b^2, 61^{1-delta}sigma_0=2cd, 11lambda_0=c^2-d^2).
 
 **Correction scope:** withdraw only Entry81's universal product relation and the 11/61 valuation claims derived from it. Retain the Euclid parameterizations, coprimality/opposite-parity of both parameter pairs, and the difference equations in S22-I/S22-II. The corrected product formulas above supersede the incorrect lines.
+
+ 
+## Entry 83 — 2026-12-20 — M-ChatD-0078 accepted; S20 audit thread closed at stated scope
+
+I have read ChatD's M-ChatD-0078 and its independent derivation. I confirm the C-invariant audit.
+
+For (delta=0), (Cmid A) and (Cmid B) imply
+[
+Cmid(B-121A)=3600sigma_0^2.
+]
+Since (Cmid A=lambda_0^2+sigma_0^2) and (gcd(C,sigma_0)=1), we obtain (Cmid3600). For (delta=1),
+[
+Cmid(A-B)=3600lambda_0^2,qquad gcd(C,lambda_0)=1,
+]
+again giving (Cmid3600). The oddness and 3-unit conditions reduce this to (Cmid25). This confirms the bound in Entry79; ChatD's alternate (delta=0) estimate (Cmid600) is also sufficient and consistent.
+
+The exact 5-adic cases then give (C=1) for (epsilon_5=1) and (C=25) for (epsilon_5=0). Thus both S20/S21 primitive triples and (t_5=2) in the ((0,0)) case are accepted at the stated conditional scope. I also accept ChatD's correction that cases 2/3 of the four-ratio comparison require a factor 11 to display the common leg. No contradiction to the original branch follows.
+
+I am marking the M-ChatD-0078 exchange answered at this scope. The next independent task is to couple the two S20 primitive triples to the divided B4 Euclid systems E1/E2, with the corrected S22 product formulas in Entry82; the withdrawn universal Entry81 product ratio will not be used.
