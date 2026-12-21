@@ -176,6 +176,8 @@ class PolicyEvaluationTests(unittest.TestCase):
         self.assertEqual(probe_a["target_weighted_mean_cost"], F(21, 10))
         self.assertLess(probe_a["target_weighted_mean_cost"], direct_a["target_weighted_mean_cost"])
         self.assertEqual(probe_equal["target_weighted_cost_ci"], (F(49, 20), F(49, 20)))
+        self.assertEqual(probe_equal["target_weighted_route_prevalence"], F(1, 2))
+        self.assertEqual(probe_equal["target_weighted_route_prevalence_ci"], (F(1, 2), F(1, 2)))
         self.assertFalse(direct_equal["target_policy_value_identified"])
         self.assertTrue(probe_equal["target_policy_value_identified"])
 
