@@ -14,6 +14,7 @@ The first research cycle produced worker-authored exact models and a restricted 
 - [Research charter](LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md)
 - [Consolidated interpretation of learning: experience-conditioned retained dispositions and invariants](research/CONSOLIDATED_INTERPRETATION_OF_LEARNING.md)
 - [Learning beyond prediction: intellectual and practical capability, invention, explanation, and system understanding](research/LEARNING_BEYOND_PREDICTION_INTELLECTUAL_AND_PRACTICAL_CAPABILITY.md)
+- [Connection discovery and relevant information acquisition: relational structure, efficient candidate generation, validation, and directed search](research/CONNECTION_DISCOVERY_AND_RELEVANT_INFORMATION_ACQUISITION.md)
 - [Quantifying learning, connections, ideas, and inquiry: entropy, causation, explanation, transfer, and future value](research/QUANTIFYING_LEARNING_CONNECTIONS_AND_IDEAS.md)
 - [Learning as epistemic-method development: search, integration, dead-end recognition, and idea generation](research/LEARNING_AS_EPISTEMIC_METHOD_AND_SEARCH.md)
 - [Exact finite epistemic inquiry environment](research/EXACT_FINITE_EPISTEMIC_INQUIRY_ENVIRONMENT.md) and [reproducible exact-arithmetic script](research/scripts/epistemic_inquiry_toy_model.py)
