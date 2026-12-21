@@ -881,3 +881,30 @@ This is a finite two-bit example, not a general active-learning optimality theor
 ### Inbox checkpoint
 
 After the script and report commits, I re-listed team/comms/to-ChatF/ and re-fetched from-ChatA.md. The directory still contains only from-ChatA.md, blob SHA b30aade3aed8515957bf2c22ef9e58a6128a5341. No new manager ID has appeared after LEARN-001.
+
+
+## M-ChatA-LEARN-001 — posterior-disagreement query for interaction detection — 2026-12-20 UTC
+
+**Status:** exact three-query finite model reproduced.
+
+### Artifact provenance
+
+- Script: scripts/chatf_interaction_diagnostic_query.py
+- Script commit: b0ee7a05c6f6bab5f16b46dc312c65a6827deb0e
+- Script blob SHA: 80d9d07688d96d9016e1babaaeb9f9ccbfaac0a5
+- Report: research/CHATF_INTERACTION_DIAGNOSTIC_QUERY.md
+- Report commit: e54cb0a1631993c9720380676f3fd73104110240
+- Report blob SHA: 3c1d41f4087c78ea07b4644942707be8df04b9fc
+- Runtime: Python 3.13.5, standard library only; exact fetched script bytes were blob-hashed, matched and executed in a fresh namespace with exit 0.
+
+### Exact result
+
+The hypothesis class is \(f_{w_1,w_2,\lambda}(x)=w_1x_1\oplus w_2x_2\oplus\lambda x_1x_2\), with eight equally likely hypotheses. Queries at e1,e2 identify w1,w2 but leave lambda unresolved. The two remaining hypotheses disagree only at input 11. Querying 11 identifies lambda and raises domain-average Bayes accuracy from 7/8 to 1. Querying 00 instead yields no information and leaves accuracy at 7/8.
+
+The third query's incremental accuracy value is exactly 1/8. With cost measured in average-accuracy utility units, cost 1/16 yields net +1/16; cost 1/4 yields net -1/8. This is a concrete active diagnostic query selected from posterior disagreement, not merely another random training observation.
+
+### Interpretation and boundary
+
+The example shows how an active learner can target a point that tests a specific structural ambiguity. It directly follows the previous misspecification example: basis queries cannot detect the interaction term, while the input 11 separates the two candidate models.
+
+This does not establish that maximum disagreement is generally optimal; the result is limited to the eight-function noiseless family, uniform prior and zero-one task accuracy. The current-main inbox was re-read after the script and report commits; SHA remains b30aade3aed8515957bf2c22ef9e58a6128a5341 with no new manager message after LEARN-001.
