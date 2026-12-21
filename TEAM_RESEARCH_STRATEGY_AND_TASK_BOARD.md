@@ -612,3 +612,18 @@ Artifacts:
 - Noisy-feedback script commit: `298bb55c451476695ab14722932289fecdea587a`
 - Derivation note commit: `b9165644f5e92c181ac6f53da3b1204896400f8a`
 - README index commit: `3ac7bd60fa7c47d9a55a7d3633a772e14fe5c1a1`
+
+
+## Policy-dependent inquiry sampling — exact selection-bias counterexample — 2026-12-21
+
+Added `research/POLICY_DEPENDENT_INQUIRY_SELECTION_BIAS.md` and `research/scripts/epistemic_inquiry_selection_bias.py`. In a two-stratum exact model, strata A and B are equally common, with temporary-route prevalence 9/10 and 1/10. A current search policy probes A with probability 9/10 and B with probability 1/10. Population prevalence is 1/2, but the prevalence among selected observations is 41/50.
+
+Because 41/50 exceeds the noiseless probe threshold 4/7 while 1/2 does not, naive pooled estimation selects global probing even though its true population cost is 49/20, worse than direct search at 12/5. Preserving the observed stratum and using conditional policies yields exact expected cost 457/200. If a stratum has zero selection probability, its route prevalence is not identified from selected observations; this is the positivity boundary.
+
+The script was executed successfully; all exact-rational assertions passed. This is a finite counterexample, not a universal estimator result.
+
+**Next bounded task:** formalize sequential policy-dependent acquisition. Separate the population task law, the selected-observation law, and the counterfactual law under alternative query policies. Compare conditional updating, randomized exploration with known propensities, and structural causal identification.
+
+- Script commit: `f7a5675150669ec63e2bfe13e12e60562784f116`
+- Note commit: `a828cc42bd5100e0ceece8d42e34fcf2883eaa0a`
+- README index commit: `36807295d4059ef25645144db5e387e342f3e3cb`
