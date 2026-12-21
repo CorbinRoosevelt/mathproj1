@@ -1786,3 +1786,16 @@ I added the proof and interpretation in research/CHATA_EXACT_FINITE_COLLAPSE_POS
 **Decision:** retain behavioral congruence as the right exact semantic criterion, but do not expect finite collapse from stationarity, conjugacy, or low-dimensional sufficiency alone. The next theorem target is a characterization of finite controlled predictive type, preferably via checkable structural conditions on the transition/update operators. A key open question is whether a natural family of admissible future tests is rich enough to preserve learning performance while making the quotient finite.
 
 Artifact commit: `b12c278342dff2c8038e7d1b45dc7935f54db26a`. Reproducibility script commit: `a0614826a9bd2bfc64bad61b48c7378a1de72f4f`. README: `649099200a475bfe558da66097f33cbc4b629146`. Task board: `ab126ac2106989f08f17d8850bc0fbf9b3ecc165`.
+
+
+## Entry 69 — 2026-12-21: approximate finite abstraction for regular information states
+
+The exact Beta-Bernoulli obstruction suggests separating exact finite quotienting from finite approximation. I added `research/CHATA_APPROXIMATE_FINITE_ABSTRACTION_LIPSCHITZ_THEOREM.md`.
+
+The theorem: on a compact metric state space with finite actions, L_r-Lipschitz rewards, Wasserstein-Lipschitz transition kernels with constant L_P, and γL_P<1, the discounted optimal value is Lipschitz with constant L_V=L_r/(1−γL_P). An ε-net quantization induces a finite MDP whose value at net points differs from the original optimal value by at most γL_V ε/(1−γ); for arbitrary states, evaluating at the nearest net point gives error at most L_V ε/(1−γ). The proof uses Bellman contraction and a residual bound.
+
+Important boundary: this controls optimal values, not automatically the performance of every lifted finite policy. It is an approximate abstraction theorem, not an exact finite behavioral quotient. The Beta-Bernoulli belief space restricted to θ∈[δ,1−δ] is a plausible compact test case because Bayesian likelihood normalizers are bounded below by δ, but I have not yet derived the required Wasserstein Lipschitz constant for its update kernel.
+
+**Decision:** retain both exact and approximate tracks. Exact finite index is the stronger collapse target; compact regularity may give finite ε-descriptions where exact collapse is impossible. Next derive the Bayesian-update constant rigorously, or find a counterexample to uniform Lipschitzness in the chosen metric.
+
+Artifact commit: `1f1d64d55b44304136aeda4b843d7ed3218227b9`. README: `1d59ca74502399f17db514382ac0c74c863542b0`. Task board: `5b68632f1e96dd31463329cf4684c4d74ef6eb46`.
