@@ -965,3 +965,8 @@ A second exact model now separates index behavior from feature extraction. Under
 The typed relation index prototype and final validation/test-hardening suite passed the GitHub Actions Epistemic benchmark tests workflow (run 50914338739, success; head commit a44a2d3bda0499dd30ad9afbec9b7fbeb190dd03). The exact feature-noise model and its five tests pass independent in-session Fraction checks; the corresponding GitHub Actions run remained queued at the latest inspection. Do not claim that newer module has CI success yet.
 
 The team inbox audit still shows no worker-authored receipt for M-LEARN-007C or M-LEARN-007F. The assignments remain queued behind existing P1 work, and no live worker execution is claimed.
+
+
+### Correlated representation failure — 2026-12-21
+
+The feature-noise model now includes a common item-level dropout case. Shared failure can erase much of the benefit of multiple representations: at p=0.9, c=0.2, and two channels, independent dropout gives recall 300024/390625, while common item-level dropout gives 9639/15625 (one-channel baseline 324/625). This is a stylized exact model; real extractor error correlations still need measurement.
