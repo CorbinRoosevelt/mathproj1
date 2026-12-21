@@ -12,7 +12,7 @@ Let U and V be universal prefix machines. For a computable meta-policy \(\phi\),
 K_U(\phi)=\min\{|p|:U(p)\text{ denotes }\phi\},\qquad
 K_V(\phi)=\min\{|q|:V(q)\text{ denotes }\phi\}.
 \]
-Assume both machines describe the same class \(\Phi_{\mathrm{comp}}\) of resource-valid computable meta-policies.
+Assume both machines describe the same class \(\Phi_{\mathrm{comp}}\) of resource-valid computable meta-policies. For each machine, choose one shortest valid codeword per policy. These codewords form a subset of the prefix-free program domain, so Kraft's inequality gives \(\sum_{\phi\in\Phi_{\mathrm{comp}}}2^{-K_U(\phi)}\le1\) (and similarly for V); any leftover mass can be assigned to a dummy policy. Thus the code-length penalties correspond to valid countable-class priors.
 
 The prefix-machine invariance theorem gives constants \(c_{UV},c_{VU}\), independent of \(\phi\), such that
 \[
