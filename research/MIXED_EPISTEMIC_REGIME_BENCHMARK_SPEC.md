@@ -228,3 +228,14 @@ A second ablation should provide an incomplete model class without telling the l
 This document is a specification, not evidence that the benchmark exists or that a proposed policy is optimal. The first executable implementation should be small enough for exhaustive checking. Use exact finite worlds, rational costs, deterministic observation channels initially, and explicit provenance. Add noise, adaptive sampling, and sequential-state effects only after the base semantics pass tests.
 
 The existing epistemic inquiry benchmark remains a separate narrow environment. It should not be relabeled as this broader mixed-regime benchmark until the required regimes and anti-contamination checks are implemented.
+
+
+## 12. Relationship to the existing epistemic-inquiry benchmark
+
+Keep this as a **separate environment**, not a relabeling or silent expansion of the current epistemic-inquiry benchmark.
+
+The existing environment has a useful, tested scope: binary primitive facts, task strata, route probing/retry, query costs, provenance-carrying observations, XOR relation construction, finite hypothesis generation, verification, adaptive query policies, propensities, censoring, target weighting, and sequential policy evaluation.
+
+The mixed-regime benchmark adds different semantic objects and validity conditions: proof-bearing derivations, model-family coverage, model-conditioned simulations, empirical interventions, external source reports with reliability, representation maps/invariants, and structured epistemic-status records. Forcing these into the existing single fact store and verification boolean would risk treating simulation outputs, source reports, conjectures, and observations as interchangeable facts.
+
+Reuse implementation patterns where appropriate—exact rational costs, explicit action logs, provenance, randomized propensity records, censoring, exhaustive finite audits, and regression tests—but keep the state model and benchmark claims separate. The existing benchmark remains valid at its narrow declared scope.
