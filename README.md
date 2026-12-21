@@ -1,3 +1,11 @@
+# Active research programme — learning and recursive improvement
+
+The team's current primary research direction is the mathematics of learning: what it means for a system to learn, how it acquires information, what makes learning effective, and how a learner can improve its own learning process. The programme is exploratory and does not assume a final definition or architecture. See the [learning and recursive improvement research charter](LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md) and [team task board](TEAM_RESEARCH_STRATEGY_AND_TASK_BOARD.md).
+
+**Perfect-cuboid / 11/61 work is parked, not solved or discarded.** Preserve all prior proofs, computations, and evidence. The earlier self-description / structural-compression programme is also preserved but is not the assumed framework for the learning inquiry.
+
+---
+
 ## Universal structure across exceptional prime ratios
 
 Multiplying the two simultaneous face-diagonal square equations yields a second Pythagorean triple for every exceptional odd-prime ratio. The exact product identity, gcd formula, Euclid parametrization, and cross-case research program are recorded in [the universal product-identity note](UNIVERSAL_EXCEPTIONAL_RATIO_PYTHAGOREAN_PRODUCT_IDENTITY_2026-12-19.md). This is a new common reduction, not an impossibility proof.
