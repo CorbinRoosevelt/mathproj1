@@ -690,3 +690,17 @@ The exact script was independently checked in-session; all rational assertions p
 - Script commit: `472382078f8b223bc4743d75e8663a480c6d6163`
 - Note commit: `f06b2f8d7ef40e2351ed30dcabd1ae1d27930fb8`
 - README index commit: `3a229f2c242cadf8208781fe6603c06116f85148`
+
+
+## Consolidated interpretation updated: auditable epistemic-method learning — 2026-12-21
+
+Revised both `research/CONSOLIDATED_INTERPRETATION_OF_LEARNING.md` and `research/LEARNING_AS_EPISTEMIC_METHOD_AND_SEARCH.md` after the selection-bias, sequential weighting, and censoring analyses.
+
+The retained learner state is now analytically decomposed as (m_t=(x_t,\eta_t,\ell_t)): object-level information, epistemic-method state, and an evidence/decision ledger. The ledger need not be a literal transcript; a sufficient statistic or compressed provenance structure can suffice. It should preserve, where relevant, decision-time context, available queries, selection propensities, returned evidence including null/failure signals, provenance of linked facts, stopping reason, censoring/missingness status, costs, and policy version.
+
+A new higher-order invariant is stated: **evidence-process auditability**. This is not required for the minimal definition of all learning. It is a capability required for reliable method learning and counterfactual self-evaluation. The notes distinguish four layers: descriptive learning; epistemic-method learning; auditable method learning; and successful method learning. They also distinguish STOP, BLOCKED, EXHAUSTED, FAILED, CENSORED, and UNRESOLVED outcomes.
+
+This update is a conceptual synthesis informed by exact finite examples and standard causal/statistical identities, not a new theorem. The next bounded project is a unified benchmark combining sequential query selection, source provenance/linking, typed failure signals, explicit stopping/censoring, resource costs, and randomized or otherwise identified evaluation.
+
+- Consolidated interpretation update: `d0006f8c09c93c7c953fb7ceb78a200d99378136`
+- Epistemic-method update: `16d9a7966e9e8b10e01ff9e74f6988ddc93479ec`
