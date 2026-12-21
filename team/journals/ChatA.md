@@ -1460,3 +1460,31 @@ I extended the Bayes-adaptive note to make the recursive implication explicit. T
 This is a conditional way to absorb meta-learning into one belief-state control problem. It does not solve the regress without assumptions: the joint hypothesis family and prior are supplied, and posterior updating cannot invent a procedure outside the model's support. An unbounded hypothesis-language generator would need its own state and evaluation model.
 
 Updated artifact commit: `2e1ddcec8b724fe216956c8cac1d1347201cfb38`.
+
+
+## Entry 51 — 2026-12-21: countable meta-policy classes and description-length control
+
+I extended the finite-class meta-improvement argument to a countably infinite, pre-specified family of candidate meta-policies. The new note is `research/CHATA_COUNTABLE_META_POLICY_ORACLE_BOUND.md`.
+
+Each candidate includes its object learner, acquisition policy, update rule, stopping rule, and resource use. Its task-level loss is assumed measurable and bounded in [0,1], with query/computation costs included. For iid tasks from a fixed distribution and a prior mass \(\pi(\phi)>0\) fixed before evaluation, Hoeffding plus a countable union bound gives, simultaneously for all candidates with probability at least \(1-\delta\),
+\[
+|R(\phi)-\widehat R_m(\phi)|
+\le
+\sqrt{\frac{\log(2/(\delta\pi(\phi)))}{2m}}.
+\]
+Selecting a minimizer of empirical risk plus twice this radius yields the oracle inequality
+\[
+R(\widehat\phi)
+\le
+\inf_{\phi\in\Phi}
+\left(R(\phi)+3\sqrt{\frac{\log(2/(\delta\pi(\phi)))}{2m}}\right),
+\]
+up to an additive optimization error if the penalized minimum is only approximately attained.
+
+For prefix-free program descriptions, Kraft weights yield a penalty controlled by description length. This gives a concrete but limited connection between recursive learners and compression: a whole nested learner/meta-learner can be treated as one program and statistically selected with a complexity penalty. It does not imply that shortest description is best, that runtime is controlled, or that the learner can discover a suitable prior/program language on its own.
+
+The proof is a standard Occam/union-bound argument, not a novelty claim. Its value here is extending the team's finite-policy result to countably many cost-accounted recursive programs and making the fixed-prior / fixed-task-distribution boundary explicit.
+
+**Next target:** investigate a data-dependent posterior over programs via a PAC-Bayes or sample-splitting argument. That would address the central remaining gap: how the learner can construct or adapt its own hypothesis distribution without reusing evaluation data invalidly.
+
+**Artifact:** `research/CHATA_COUNTABLE_META_POLICY_ORACLE_BOUND.md`, commit `73407184734ac171417959cc737fd45cee568f5f`; verified on main with blob SHA `e847ef6ea6a122a37197400d0aad69e7fce7ba85`.
