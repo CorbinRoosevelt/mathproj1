@@ -155,7 +155,7 @@ The proposed computational architecture is therefore:
 6. choose a valid derivation, transformation, computation, simulation, intervention, retrieval, or falsification operation;
 7. retain validated and rejected candidates with provenance, then update the indexes and relation grammar.
 
-This is a scaling hypothesis, not an established complexity improvement for arbitrary information sets. A benchmark must compare all-pairs, semantic-nearest-neighbor, typed-index, and hybrid candidate generation at matched compute budgets, reporting both recall of important hidden relations and cost per validated discovery. An exact synthetic prototype with a planted broad-mechanism failure mode is documented in [Typed Relation Index — Exact Prototype Experiment](TYPED_RELATION_INDEX_EXPERIMENT.md); it tests candidate volume/recall only, with features supplied rather than learned.
+This is a scaling hypothesis, not an established complexity improvement for arbitrary information sets. A benchmark must compare all-pairs, semantic-nearest-neighbor, typed-index, and hybrid candidate generation at matched compute budgets, reporting both recall of important hidden relations and cost per validated discovery. An exact synthetic prototype with a planted broad-mechanism failure mode is documented in [Typed Relation Index — Exact Prototype Experiment](TYPED_RELATION_INDEX_EXPERIMENT.md); it tests candidate volume/recall only, with features supplied rather than learned. The feature-extraction uncertainty is separately analyzed in [Typed Relation Index — Exact Feature-Extraction Noise Model](TYPED_RELATION_INDEX_FEATURE_NOISE.md), which contrasts union and intersection across independent representations.
 
 ## 5. Relevant information acquisition and latent expansion
 
