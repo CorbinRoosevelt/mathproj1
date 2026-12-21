@@ -1,7 +1,8 @@
-"""Exact feature-extraction noise model for typed relation candidate generation.
+"""Exact feature-extraction noise models for typed relation candidate generation.
 
-Assumptions: feature detections are independent across endpoints and channels.
-This is an analytical toy model, not an empirical feature-extraction model.
+The expected-count model assumes independent detections across endpoints and
+channels. A separate function compares independent versus common item-level
+dropout. These are analytical toy models, not empirical extractor estimates.
 """
 
 from fractions import Fraction as F
