@@ -920,3 +920,8 @@ CI for the new audit was queued/in progress at the latest check. Do not report i
 The connection-discovery note now explicitly distinguishes evidence acquisition from latent consequence discovery, representational expansion, and hypothesis expansion. Its discovery loop includes gap diagnosis and valid epistemic-operation selection rather than treating every gap as a request for external search.
 
 The research charter now names the two central intellectual questions: efficient relation/consequence discovery within current information, and efficient selection of an operation when current information is insufficient. This is a refinement of the programme, not a final theory. The current mixed-regime benchmark remains separate from the narrow executable inquiry benchmark until status ledgers and operation contracts are implemented and tested.
+
+
+### Benchmark epistemic-status schema correction — 2026-12-21
+
+Corrected §3 of the mixed-regime specification: epistemic status is now a structured record across semantic determination, operational accessibility, evidential support/provenance, model adequacy, and resolution/abstention. This avoids conflating “entailed but not computed” with “underdetermined,” or “simulated under a model” with “empirically supported.” The benchmark is still a design specification, not an implemented environment.
