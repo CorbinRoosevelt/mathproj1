@@ -787,3 +787,18 @@ Tightened `research/epistemic_relation_grammar.py`: an empty evidence set now re
 - Verifier guard commit: `59cf1812d1d3ad5199836a43c4cb263498c9ff73`
 - Regression test commit: `7f42c5e2f7dcee9518f5a1a6bc9af1999496a9de`
 - Spec update: `e049236c080d93e076de796ca3873538d7cdbc1f`
+
+
+## Same-batch policy evaluator — propensity-aware reporting — 2026-12-21
+
+Added `research/epistemic_inquiry_evaluation.py`. It evaluates direct, calibrated, and adaptive policies on the same seeded task batch; reports mean cost, accuracy, probe rate, selected-sample route prevalence, per-stratum cost/accuracy/propensity, and a Horvitz–Thompson route-prevalence estimate when positive overlap exists. Adaptive policy state persists across the task sequence. The evaluator does not report a numeric HT estimate when observed-stratum overlap fails, and it labels the scope as represented strata only; extrapolation to a broader population requires target weights and coverage.
+
+Added a regression test on an all-A/temporary task batch: direct search costs (12/5) and has zero probe propensity, so route prevalence is not identified; calibrated and epsilon-one adaptive probing cost (21/10), have positive propensity, and recover route prevalence one in this deterministic batch. The exact test arithmetic was independently checked in-session.
+
+- Evaluator commit: `74e3c40ce6be1e4e6dbb821a4a75b6d7c47eac17`
+- Identification-scope correction: `c3c0d4e937d59990f9f9bd15ab5ff42317bd10f`
+- Evaluation tests: `aeb7923b36663588ce0427c3077904335f7ec158` and field-name alignment `163f3d49081e8898daa6f234f309a2e3c1f2acd6`
+- Spec update: `288f544fcfde8bb3005814e7bba4ac0c192eb61e`
+- README update: `9e29a38e9168c77329fc9ce085c7d967a6751c07`
+
+**Next implementation task:** add target-distribution weights and uncertainty intervals, then test policy ranking reversal under a route-prevalence shift. Keep finite-batch estimation uncertainty separate from structural non-identification.
