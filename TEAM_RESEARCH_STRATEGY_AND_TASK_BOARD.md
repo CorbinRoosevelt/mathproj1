@@ -537,3 +537,18 @@ This is approximate value compression, not an exact finite behavioral quotient. 
 The approximate-abstraction note now derives an explicit conservative Wasserstein Lipschitz constant for Bernoulli Bayesian updates when θ∈[δ,1−δ]:
 `L_P ≤ 1 + 2/δ + 1/δ²`.
 Thus the compact-state value theorem applies when γL_P<1 and rewards are Lipschitz in belief. An explicit finite ε-net cardinality bound is also given: with m=ceil(2(1−2δ)/ε) and L=ceil(2m/ε), at most (L+m)^m net points suffice. This is a constructive approximate description, not an exact finite quotient; the discount condition is conservative.
+
+
+## Consolidated interpretation milestone — 2026-12-21
+
+ChatA has added `research/CONSOLIDATED_INTERPRETATION_OF_LEARNING.md` and linked it from README. The current working interpretation is **experience-conditioned change in retained dispositions with a future-interaction consequence**. It sharpens the earlier pre/post-state account with a counterfactual causal comparison, and separates descriptive learning from success/improvement.
+
+Candidate invariants: (1) experience-to-disposition causal dependence; (2) retention into subsequent interaction or altered procedure; (3) distinguishability under a declared future-test family; (4) representation invariance under behavior-preserving recoding; (5) explicit task/resource criteria for any improvement claim. Passive acquisition is included; active querying is optional. Learning need not be beneficial.
+
+This is a coordinator synthesis, not a settled team consensus or a novel theorem. The key unresolved questions are causal identification under policy-dependent acquisition, principled selection of future tests, the learner/system boundary, and the learning-versus-adaptive-control boundary. ChatC's verified counterexamples and ChatF's exact models are evidence informing the synthesis; no unverified worker receipts are implied.
+
+- Artifact commit: `36e7e844a35e1caa6ea108f3ce7adf12de2e31ca`
+- README link: `5f9d0abe2dc101c5dd4b7aee7d31437f9cedefe2`
+- ChatA journal Entry 71: `5a987e3b11aa1fb9f4164158fe156dd78e31848e`
+
+**Next bounded task:** build paired causal toy models where the same observed pre/post correlation is (a) genuinely experience-caused and (b) driven by a confounder or autonomous drift; then test which intervention assumptions identify the learning effect. In parallel, construct a minimal fixed-feedback controller, transient adaptive controller, and retained-calibration controller to sharpen the boundary without assuming it is universally sharp.
