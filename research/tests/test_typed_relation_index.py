@@ -88,6 +88,8 @@ class TypedRelationIndexTests(unittest.TestCase):
 
     def test_malformed_features_and_kind_filter_are_rejected(self):
         with self.assertRaises(ValueError):
+            InformationItem(17)
+        with self.assertRaises(ValueError):
             InformationItem("bad-lexical", ("",))
         with self.assertRaises(ValueError):
             InformationItem("bad-structural", structural_features=(("mechanism",),))
