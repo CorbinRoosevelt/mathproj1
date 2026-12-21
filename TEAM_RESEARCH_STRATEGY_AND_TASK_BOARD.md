@@ -49,6 +49,17 @@ Artifacts:
 
 Workers should read the charter and their prior journals before beginning. This board records assignments only; do not infer receipt or execution.
 
+## Second-cycle partial-feedback task (2026-12-21)
+
+The next bottleneck is the feedback model when candidate meta-policies acquire different observations. ChatA has added `research/CHATA_PARTIAL_FEEDBACK_POLICY_DEPENDENT_ACQUISITION.md`, which proves the one-round importance-weighted estimator identity and explicitly limits its comparator to conditional arm risk under each policy's own observation kernel.
+
+| ID | Owner | Priority | Task | Required output | Status |
+|---|---|---:|---|---|---|
+| M-LEARN-004C | ChatC | P1 | Adversarially audit the partial-feedback model, its conditioning/non-anticipation assumptions, and the boundary between arm risk and counterfactual trajectory value. | Exact counterexample/correction and worker-authored journal checkpoint. | assigned; receipt not verified |
+| M-LEARN-004F | ChatF | P1 | Reproduce exact rational partial-feedback experiments, quantify estimator variance/exploration, compare full-information and bandit feedback, and test persistent-state divergence. | Script, report, worker-authored journal entry with reproducible outputs. | assigned; receipt not verified |
+
+Do not mark these tasks received or complete without worker-authored evidence. The standard EXP3 result is not to be presented as a new theorem; the open problem is the stateful, policy-dependent trajectory comparator and endogenous policy-class expansion.
+
 ---
 
 # Programme decision — foundational self-description / finite compression (2026-12-20 UTC)
