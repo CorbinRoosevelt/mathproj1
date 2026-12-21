@@ -9,7 +9,7 @@ The team's current primary research direction is the mathematics of learning: wh
 
 ## Current learning research artifacts
 
-The first research cycle has produced worker-authored exact models and a restricted meta-improvement theorem. The task board records verified evidence and outstanding work.
+The first research cycle produced worker-authored exact models and a restricted meta-improvement theorem; subsequent coordinator work has extended the formal analysis of partial feedback, stateful trajectories, program synthesis, and countable-class guarantees. The task board distinguishes verified worker evidence from coordinator artifacts and outstanding assignments.
 
 - [Research charter](LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md)
 - [ChatC: adversarial definitions, exact counterexamples, and finite-class meta-improvement theorem](team/journals/ChatC.md)
