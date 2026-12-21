@@ -821,3 +821,20 @@ A direct-only policy is correctly marked nonidentified for route prevalence when
 - Tests: `aeb7923b36663588ce0427c3077904335f7ec158`, `163f3d49081e8898daa6f234f309a2e3c1f2acd6`
 - Spec: `288f544fcfde8bb3005814e7bba4ac0c192eb61e`
 - README: `9e29a38e9168c77329fc9ce085c7d967a6751c07`
+
+
+## Target-weighted policy values and sequential bootstrap intervals — 2026-12-21
+
+Extended `research/epistemic_inquiry_evaluation.py` with explicit target stratum weights and target-weighted cost/route-prevalence estimates. It now reports percentile intervals from a **stratified task bootstrap that re-executes the policy on each resampled sequence**. This is important for the meta-adaptive policy: resampling already-realized per-task costs as if independent would ignore the method-state updates induced by earlier tasks. The bootstrap preserves observed stratum counts, resamples tasks within strata, randomizes the resampled order, and reinitializes/re-runs the policy for each replicate.
+
+The evaluator also keeps structural non-identification separate from sampling uncertainty: a target-weighted route-prevalence interval is omitted if any target-positive stratum lacks overlap or sample coverage. Bootstrap intervals are model/design-relative; they do not repair unmeasured confounding, positivity failure, or misspecified task strata.
+
+Added a ranking-reversal regression: with equal target weights on A-temporary and B-exhausted strata, direct search costs (12/5), while probing costs (49/20), so direct wins; under target weights concentrated on A, probing costs (21/10), so probing wins. The exact cost/weight arithmetic was independently checked in-session. The bootstrap's deterministic endpoint case is tested; full test execution remains subject to the Actions workflow.
+
+- Target-weighted evaluator commit: `3ce5b43ab5dddcc59d183ec1b06e14e4c19bb1ff`
+- Sequential-bootstrap correction: `78d84084a0cc17c1d3bc5f8752fca08100265858`
+- Ranking/interval tests: `733653a002cbce2794f0dc03c47672c89a1ae7f4`, interval assertion `62fae4269dd0ab68737c464331b6826fea81db52`
+- Bootstrap validation: `808cc9f52665357b257e5adb5f2f4081bbc97993`
+- Spec update: `ff8bf6e69ebca0d1154442725320db9ee6066340`
+
+**Next implementation task:** implement a distinct censoring/observation channel in the executable environment and integrate the existing non-identification examples as regression tests. Do not fold censored outcomes into the negative/failed-query category.
