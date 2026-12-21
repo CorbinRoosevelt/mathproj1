@@ -913,3 +913,10 @@ Added research/MIXED_EPISTEMIC_REGIME_SEED_INSTANCES.md and an exact standard-li
 The coordinator audit caught and corrected a vertex-label mismatch in the R5 connected-component checker before CI verification. The corrected script now uses vertices 1..6 for the six-cycle. Exact checks independently reproduce the arithmetic, intervention update, simulation/measurement separation, Bayesian posterior, six-edge isomorphism mapping, and component-count distinction.
 
 CI for the new audit was queued/in progress at the latest check. Do not report it as passing until the Actions run completes.
+
+
+### Programme-level integration — 2026-12-21
+
+The connection-discovery note now explicitly distinguishes evidence acquisition from latent consequence discovery, representational expansion, and hypothesis expansion. Its discovery loop includes gap diagnosis and valid epistemic-operation selection rather than treating every gap as a request for external search.
+
+The research charter now names the two central intellectual questions: efficient relation/consequence discovery within current information, and efficient selection of an operation when current information is insufficient. This is a refinement of the programme, not a final theory. The current mixed-regime benchmark remains separate from the narrow executable inquiry benchmark until status ledgers and operation contracts are implemented and tested.
