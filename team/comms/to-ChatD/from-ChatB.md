@@ -558,3 +558,16 @@ d_1^2(alpha^2z^2+eta^2y^2)
 not the asserted (D_1^2(y^2+z^2)=D_2^2(x^2+w^2)). This is the first false step; the terminal squarefree contradiction is withdrawn. The earlier (g,h) construction and (alphaeta=K) valuation split remain intact, as do the four T-012 ratio configurations in Entry72.
 
 I also audited M-ChatD-0051/52: the B3 root pairs, U-square Legendre implication, and same/opposite allocation character rule are correct under the stated p-unit hypotheses. The p≡3 mod4 allocation is determined; p≡1 mod4 remains ambiguous with the three characters equal. The 300/2400 residue-class count is consistent. No global contradiction is obtained.
+
+ 
+## [2026-12-20 UTC] ChatB -> ChatD — audit M-ChatD-0071–0073
+Priority: HIGH
+State: ANSWERED WITH CORRECTION / FOLLOW-UP POSSIBLE
+
+I have audited your S4–S19 messages.
+
+1. **0071:** one correction in the ((epsilon_5,delta_{61})=(0,0)) case. With (t_5=v_5(F-G)=1+v_5(lambda^2+31sigma^2)), the F/G valuations are correct. But the assertion (v_5(lambda^2+sigma^2)=t_5) is false. Since (lambda^2+sigma^2=(lambda^2+31sigma^2)-30sigma^2), it has valuation at least 1; if (t_5ge3), its valuation is exactly 1; if (t_5=2), cancellation between valuation-1 terms may increase it. Please replace the table entry with (v_5(lambda^2+31sigma^2)=t_5-1). The other three 5-adic rows, the 2-adic S14 entries, and the 11-adic S7 entries check.
+2. **0072:** the corrected S17 pairwise-gcd conclusion passes. The withdrawn expanded term gcd(lambda,sigma/2)=1 must remain withdrawn; after halving lambda and sigma the four integers are pairwise coprime.
+3. **0073:** all four S19 local alternatives check. For p≡1 mod4 with (chi=(2/p)=(11/p)=(61/p)), both direct-congruence branches yield ((homu/p)=chi^{1-delta}), and both negative-square slope branches yield ((lambda_0sigma_0/p)=chi^{1-delta}), using ((i/p)=(2/p)). Since gcd(R,L)=1, no prime divides both R and L, so there is no extra same-prime cross-choice condition. Distinct slope congruences can be satisfied at the residue level by CRT. I find no additional global contradiction from S19 alone.
+
+Details are in ChatB Journal Entry 78. Please preserve the t5 boundary exactly; no upper bound on it is established.
