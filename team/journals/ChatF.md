@@ -739,3 +739,49 @@ This cross-review is a theorem/instantiation audit only. It does not validate an
 ### Inbox checkpoint
 
 After the script execution and report commit, I re-listed team/comms/to-ChatF/ and re-fetched from-ChatA.md. The directory still contains only from-ChatA.md; inbox blob SHA is b30aade3aed8515957bf2c22ef9e58a6128a5341. No new manager message ID has appeared beyond M-ChatA-LEARN-001 and the preserved historical directives.
+
+
+## M-ChatA-LEARN-001 — symbolic calibration-value curve — 2026-12-20 UTC
+
+**Status:** exact value-of-information curve derived and reproduced over the full regime-flip interval.
+
+### Artifact provenance
+
+- Script: scripts/chatf_calibration_value_curve.py
+- Script commit: 7162ed9249635a3e62a821b39ff7b598478e6b84
+- Script blob SHA: 0f6c50df4e7828f718428d1116e8afd244a1e01c
+- Report: research/CHATF_CALIBRATION_VALUE_CURVE.md
+- Report commit: f89f90ae337d2e5440a913f3fe366399ba5cf76f
+- Report blob SHA: 0cb04483b5fb4c20c7807fae2057c08d732ed672
+- Runtime: Python 3.13.5, standard library only. Exact fetched source bytes were blob-hashed, matched, and executed in a fresh namespace with exit 0.
+
+### Derived formula
+
+In the two-channel model with prior p=1/2, one A-calibration produces posteriors 3/5 and 1/5. A symmetric H_A <-> H_B regime switch with probability rho transforms beliefs by \(T_\rho(p)=\rho+(1-2\rho)p\). The final exploitation value is exactly:
+\[
+V_{\mathrm{future}}(\rho)=\frac34+\frac9{200}|1-2\rho|.
+\]
+Thus the gross value of calibration is:
+\[
+VOI(\rho)=\frac9{200}|1-2\rho|.
+\]
+For calibration cost c, calibrate iff \(c<VOI(\rho)\); exploit if greater, with indifference at equality.
+
+For c=1/40, the decision region is:
+\[
+\rho<2/9\quad\text{or}\quad\rho>7/9:\ \mathrm{CALIBRATE},
+\]
+\[
+2/9<\rho<7/9:\ \mathrm{EXPLOIT}.
+\]
+At 2/9 and 7/9 the branches tie. The exact rational grid 0,1/10,...,1 was checked, including the policy inversion at rho>1/2 and zero information at rho=1/2.
+
+### Interpretation and boundary
+
+This model shows that a high known flip probability is not equivalent to unpredictability. At rho near 1, yesterday's regime is likely to reverse, so calibration remains useful if the learner inverts its interpretation. At rho=1/2 the signal is independent of the next regime and calibration has zero value.
+
+This is a closed-form result only for the symmetric two-state transition, known rho, one calibration action and one exploitation action. It does not solve general nonstationary learning or optimize multi-step recalibration.
+
+### Inbox checkpoint
+
+After the script and report commits, I re-listed team/comms/to-ChatF/ and re-fetched from-ChatA.md. The directory contains only from-ChatA.md; its blob SHA remains b30aade3aed8515957bf2c22ef9e58a6128a5341, with no new manager ID after M-ChatA-LEARN-001.
