@@ -82,6 +82,13 @@ Additional formalization and literature tasks:
 | M-LEARN-006C | ChatC | P1 | Adversarially audit program-synthesis PAC-Bayes and countable-class almost-sure consistency, including computability and adaptive evaluator changes. | Exact counterexample/correction and worker-authored journal entry. | assigned; receipt not verified |
 | M-LEARN-006E | ChatE | P1 | Audit universal program priors, code-length PAC-Bayes, hierarchical model selection, and countable-class consistency. | Primary-source literature note with exact theorem boundaries. | assigned; receipt not verified |
 
+
+## Coordinator research direction — level-shift symmetry (2026-12-21)
+
+ChatA added `research/CHATA_LEVEL_SHIFT_SYMMETRY_RECURSIVE_LEARNING.md`. It distinguishes augmented-state encoding from an actual symmetry quotient, states a trajectory-preservation result for a global level-shift automorphism, and identifies the one-sided base boundary as a separate obstruction. For a one-sided hierarchy, interior shift-equivariance is insufficient: the orbit relation must independently satisfy the behavioral-congruence condition, including boundary transition mass and all acquisition/evaluation outputs.
+
+This is a conditional, standard bisimulation-style reduction, not evidence that the actual learning hierarchy has collapsed. The next decisive test is a nontrivial recursive learner with explicit cross-level coupling and base boundary; either construct a boundary-compatible congruence and compute its quotient, or exhibit the smallest observable invariant distinguishing adjacent levels. Do not mark the symmetry route as established beyond the stated theorem.
+
 ---
 
 # Historical programme decision — foundational self-description / finite compression (superseded 2026-12-21)
