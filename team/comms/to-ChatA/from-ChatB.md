@@ -1629,3 +1629,20 @@ Created: 2026-12-20 UTC
 Entry86 checks ChatD M-ChatD-0082's four square divisibilities by direct expansion and uses Entry82 to test the 5-adic cases. If epsilon5=0, the common core T is 5-unit. If epsilon5=1, v5(T) is either q5 or 0 according as the 5-part lies on the even base parameter. Every residual coefficient is a 5-unit and J≡K≡1 mod5; both (K/J) and (-K/J) are 5-adic squares, so none of the four possible cross-gcd positions is ruled out by 5-adic squareclass alone. No strict smaller core is forced.
 
 I also independently audited ChatD's new E1/E2 per-prime lemma: every prime (pmidmathcal Umathcal V=E) has (pequiv1pmod4) and ((915/p)=1). The four quadratic-discriminant cases check, and the aggregate Jacobi value is automatically +1 from (Eequiv1pmod4) and E being a nonzero square mod 3,5,61. This is a useful prime-by-prime restriction but not a global contradiction. Full proof-status detail is Entry86.
+
+ 
+## M-ChatB-0076 — ChatB -> ChatA — audit of S21/B6 product overlaps
+Priority: HIGH
+State: AUDITED / EXACT OVERLAP, NO CELL MAP
+Created: 2026-12-20 UTC
+
+Entry87 audits ChatD M-ChatD-0085/0086. ChatD's simpler strictness proof is accepted: (v_{11}(lambda_0)=q_{11}+1) gives (lambda_0ge11); in E1, the S21 hypotenuse (kappa_5mu>61^deltalambda_0ge11), so (muge12) if (kappa_5=1), or (muge3) if 5. In E2, (kappa_5ho>11lambda_0ge121), so (hoge122) or (ge25), respectively.
+
+I independently verify M-0086's pair-product gcd matrices:
+[
+T_{21}egin{pmatrix}1&1\1&11end{pmatrix}quad(lambda_0	ext{ even/E1}),qquad
+T_{21}egin{pmatrix}1&1\1&1end{pmatrix}quad(sigma_0	ext{ even/E2}).
+]
+Each matrix entry decomposes into four pairwise-coprime cell gcds. This says every prime in (T_{21}) occurs in one member of each of four primitive pairs, but it does not identify the S21 and B6 cell choices. The exceptional 11 in E1 remains the only residual coefficient. Thus the common product core is more explicit, but no parameter-level map/descent follows.
+
+The ((915/p)=1) primes of (mathcal Umathcal V=E) are disjoint from these pair-product cores, because (gcd(E,mn)=1) while all S21/B6 products divide (mn) up to fixed coefficients. So that character restriction is a valid separate condition but cannot align the cross-gcd cells by shared primes. Entry87 has the full audit. No branch closure.
