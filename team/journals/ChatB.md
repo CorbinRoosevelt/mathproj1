@@ -4894,3 +4894,100 @@ So the formally possible mixed rows E1/δ=0 and E2/δ=1 are excluded. The pair-p
 This is a genuine reduction of the residual state space and ties the 61-placement to the 11/2 parity bits. It still leaves the individual 61 placement within \((r,s)\) and the p≡1 cross-gcd signatures open; no branch contradiction or full-tuple descent follows.
 
 **Disposition:** M-ChatD-0088 is confirmed, including the \(k_{61}=1\) boundary. The derived two-row table is now the correct combined residual state for Entry82/85/86.
+
+ 
+## Entry 90 — 2026-12-20 — bilinear reconstruction identifies the B6 E1 parameters
+
+Entry89 leaves only E1 with \(\delta=1\): \(\lambda_0\) is even. Put \(\lambda=\lambda_0,\ \sigma=\sigma_0,\ \kappa=\kappa_5\). The S21 Euclid parameters from Entry82 and the S20 difference triple from Entry88 satisfy
+\[
+2ab=61\lambda,\quad a^2-b^2=\sigma,\quad a^2+b^2=\kappa\mu,
+\]
+\[
+\mu=\xi^2+\eta^2,\quad \rho=\eta^2-\xi^2,\quad
+2\xi\eta=60\lambda/\kappa,\quad \eta>\xi.
+\]
+The second S21 triple gives \(\kappa\rho=c^2+d^2\) and \(c^2-d^2=\sigma\).
+
+Define four positive candidates
+\[
+\begin{aligned}
+\tilde a_0&=\eta a-\xi b,&
+\tilde b_0&=\eta b-\xi a,\\
+\tilde c_0&=\eta a+\xi b,&
+\tilde d_0&=\eta b+\xi a.
+\end{aligned}
+\tag{S29}
+\]
+Positivity is exact: \(\tilde a_0>0\) follows from \(\eta>\xi\) and \(a>b\); \(\tilde b_0>0\) follows from
+\[
+(\eta b)^2-(\xi a)^2
+=\frac{(\eta^2+\xi^2)(b^2-a^2)+(\eta^2-\xi^2)(a^2+b^2)}2
+=\frac{\mu(\kappa\rho-\sigma)}2>0,
+\]
+because \((\kappa\rho)^2=\sigma^2+(11\lambda)^2\). Also \(\tilde a_0>\tilde b_0\) and \(\tilde c_0>\tilde d_0\).
+
+Direct expansion gives
+\[
+\begin{aligned}
+\tilde a_0^2-\tilde b_0^2
+&=(\eta^2-\xi^2)(a^2-b^2)=\rho\sigma=L,\\
+2\tilde a_0\tilde b_0
+&=2\mu(ab-\kappa\xi\eta)
+=2\mu(61\lambda/2-30\lambda)=R,\\
+\tilde a_0^2+\tilde b_0^2
+&=\kappa\mu^2-4ab\xi\eta\\
+&=(3721\lambda^2+\sigma^2-3660\lambda^2)/\kappa
+=(61\lambda^2+\sigma^2)/\kappa=\mathcal V.
+\end{aligned}
+\]
+Similarly,
+\[
+\begin{aligned}
+\tilde c_0^2-\tilde d_0^2&=\rho\sigma=L,\\
+2\tilde c_0\tilde d_0
+&=2\mu(ab+\kappa\xi\eta)
+=2\mu(61\lambda/2+30\lambda)=121R,\\
+\tilde c_0^2+\tilde d_0^2
+&=\kappa\mu^2+4ab\xi\eta
+=(7381\lambda^2+\sigma^2)/\kappa=\mathcal U.
+\end{aligned}
+\]
+These are exactly the E1 B6 equations and the exact B6 hypotenuse sums. Positive parameters are uniquely recovered from their sum and difference of squares, so
+\[
+\boxed{
+a_0=\eta a-\xi b,\quad b_0=\eta b-\xi a,\quad
+c_0=\eta a+\xi b,\quad d_0=\eta b+\xi a.}
+\tag{S30}
+\]
+This is an explicit bilinear factor-level correspondence between the S21 first Euclid pair, the new S20 difference-triple pair, and the B6 E1 pairs.
+
+### Exact decomposition of all four B6 cross-gcd cells
+
+Write
+\[
+G_{ac}=\gcd(a_0,c_0),\quad G_{ad}=\gcd(a_0,d_0),\quad
+G_{bc}=\gcd(b_0,c_0),\quad G_{bd}=\gcd(b_0,d_0).
+\]
+The O1 product core gives
+\[
+a_0b_0=T\mu,\qquad c_0d_0=121T\mu,\qquad
+T=T_{21}=\lambda/2,\qquad \gcd(T,\mu)=1.
+\]
+The four cell gcds are pairwise coprime and their product is
+\(\gcd(a_0b_0,c_0d_0)=T\mu\).
+
+The bilinear formulas split the primes of this product into two exact groups:
+
+- If \(p\mid T\), then \(p\mid ab\) and \(p\mid\xi\eta\), with exactly one factor in each primitive pair. The formulas (S30) show \(p\) can occur only in the same-position B6 cells \(G_{ac}\) or \(G_{bd}\): if \(p\mid a\), then \(a_0,c_0\) are the possible divisible coordinates; if \(p\mid b\), then \(b_0,d_0\) are. The same conclusion holds whether \(p\mid\xi\) or \(p\mid\eta\). For \(p=2\), the opposite-parity pairs \((a,b)\), \((\xi,\eta)\) give the same-position even B6 pair directly. The O1 valuations show the exponent in the selected cell is exactly \(v_p(T)\), including \(p=11\), where \(c_0d_0\) has the extra \(11^2\) but the gcd with \(a_0b_0\) remains at the \(T\)-exponent.
+- If \(p\mid\mu\), then \(p\nmid T\), \(p\) is odd, and \(p\mid a^2+b^2=\kappa\mu\) as well as \(p\mid\xi^2+\eta^2=\mu\). Both \(a/b\) and \(\xi/\eta\) are square roots of \(-1\) mod \(p\). If \(a/b\equiv\xi/\eta\), then \(p\mid a_0,d_0\); if \(a/b\equiv-\xi/\eta\), then \(p\mid b_0,c_0\). Thus these primes occur only in the opposite-position cells \(G_{ad}\) or \(G_{bc}\), with exact exponent \(v_p(\mu)\) because both B6 product valuations are \(v_p(\mu)\) for \(p\nmid11\) (and \(11\nmid\mu\)).
+
+Consequently the four cell products are exactly
+\[
+\boxed{
+G_{ac}G_{bd}=T_{21},\qquad
+G_{ad}G_{bc}=\mu.}
+\tag{S31}
+\]
+The two factors in each product are coprime. This is stronger than the scalar O1 matrix: it identifies which B6 cross-gcd pair carries the S21 common core \(T_{21}\), and which carries the remaining S20 factor \(\mu\).
+
+**Proof boundary:** this is an exact factor-level reconstruction, but it has not yet compared the individual S21 cross-gcd cells \(\gcd(a,c),\gcd(a,d),\gcd(b,c),\gcd(b,d)\) with the B6 cells. The S21 side choice still enters through the p-adic ratio \(a/b\), while the \(\xi/\eta\) root choice determines which same/opposite B6 cell receives that prime. No branch closure is claimed.
