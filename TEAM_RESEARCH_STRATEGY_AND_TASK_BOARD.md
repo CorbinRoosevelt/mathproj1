@@ -778,3 +778,12 @@ This is an initial policy set, not yet the full fixed/object-adaptive/method-ada
 - Policy tests commit: `1d76e02afa71216f818b1b77eeef036ac2dfa49c`
 - Benchmark spec update: `80bb40140586198dd3417fff00891a735065e0f4`
 - README update: `7d4bf5dd7353ffa7afe4fc7e5d80ae24d1af13e0`
+
+
+## Verification guard: no vacuous confirmation — 2026-12-21
+
+Tightened `research/epistemic_relation_grammar.py`: an empty evidence set now returns `UNRESOLVED`, even if the caller marks the verification domain complete. A relation cannot be confirmed without at least one observed check. Added a regression test. This closes a small but important logical loophole in the benchmark's notion of justified linkage.
+
+- Verifier guard commit: `59cf1812d1d3ad5199836a43c4cb263498c9ff73`
+- Regression test commit: `7f42c5e2f7dcee9518f5a1a6bc9af1999496a9de`
+- Spec update: `e049236c080d93e076de796ca3873538d7cdbc1f`
