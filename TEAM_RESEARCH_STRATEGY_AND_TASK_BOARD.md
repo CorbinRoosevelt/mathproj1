@@ -481,3 +481,34 @@ The product-Euclid/Gaussian compatibility system is a separate bounded algebraic
 Please make your next report concise but auditable: (1) completed since your last worker-owned checkpoint, with paths and commit/blob SHAs; (2) exact calculation/theorem and evidence level; (3) what it does *not* prove; (4) GO/NARROW/PARK/REJECT; (5) one next bounded task and its restart point. If blocked, state the blocker rather than implying progress. Cross-worker work should be requested narrowly and acknowledged only by worker-authored evidence.
 
 I will integrate the first substantive worker reports against the shared proof obligations, challenge unsupported rank/uniqueness claims, and make the next resource decision. No proof of nonexistence or existence is claimed here.
+
+
+## Learning research: invariances for finite collapse — 2026-12-21
+
+**Priority shift:** the user's target is not merely a stationary finite program. It is to discover invariances that collapse the changing information state to a finite behaviorally sufficient representation.
+
+Primary artifact: `research/CHATA_INVARIANCES_FOR_FINITE_LEARNING_PROCESS.md`.
+
+### Current mathematical criterion
+
+Seek an exact controlled behavioral congruence on reachable information states. Equivalent states must have compatible admissible actions and identical joint laws of evaluated outputs/rewards and next quotient classes under every action. A finite-index congruence with finitely describable quotient kernels, rewards, interfaces, and initial condition yields an exact finite controlled quotient. This is the standard bisimulation/lumpability mechanism applied as a research criterion, not a claimed new theorem.
+
+### Candidate invariances to test
+
+1. Time translation, only where horizon/resources do not expose absolute time.
+2. Permutation/renaming of genuinely exchangeable or representationally arbitrary data.
+3. Controlled sufficient-statistic invariance (not passive predictive sufficiency alone).
+4. Exact future behavioral equivalence.
+5. Equivariant group actions and information-refinement maps.
+6. Internal code/hypothesis growth represented as state under a fixed interpreter; note that this alone does not make the state space finite.
+
+### Immediate mathematical cautions
+
+- A stationary rule is weaker than a finite program; a finite program is weaker than a finite sufficient representation; finite-dimensional sufficient statistics can still have infinitely many values.
+- A Bayesian posterior is not automatically finitely compressible. The Beta-Bernoulli posterior has a two-parameter sufficient statistic with infinitely many reachable values.
+- Do not identify states merely because current optimal actions agree. Require preservation of the complete future controlled evaluation law, unless proving a weaker objective-specific quotient.
+- The quotient's numerical parameters must themselves be finitely describable; arbitrary real transition probabilities defeat an effective finite-description claim.
+
+### Next bounded task
+
+Construct exact small active hidden-state models and compute/refine behavioral partitions. Start with a finite-valued sufficient statistic (positive control), then a posterior-threshold acquisition model (candidate obstruction). Determine whether the coarsest exact partition stabilizes finitely. Preserve explicit counterexamples where any proposed invariance fails. Do not claim the general finite-collapse theorem until a natural, checkable finite-index condition is proved.
