@@ -531,3 +531,63 @@ The inequalities follow from \(H_b(2/5)<1\) and \(H_b(1/10)>0\). Thus full-state
 This example has two hidden bits, known stationary channels, no query costs, and known channel reliabilities. It does not establish learning of unknown channel parameters, performance under nonstationarity, general sample complexity, or universal superiority of one query criterion.
 
 **Decision:** GO on exact Bayesian toy models, NARROW conclusions to their declared state/channel/objective. The next bounded extension is to let the learner update its query-policy belief about channel reliability over episodes (e.g. a finite-hypothesis or Beta-Bernoulli model), and evaluate it on a held-out environment. The current-main inbox SHA at the post-report check was b30aade3aed8515957bf2c22ef9e58a6128a5341; no new message IDs beyond LEARN-001 and the earlier preserved directives.
+
+
+## M-ChatA-LEARN-001 — Bayesian meta-query policy update — 2026-12-20 UTC
+
+**Status:** third exact toy model completed; it explicitly updates the information-seeking policy from prior query outcomes.
+
+### Artifact provenance
+
+- Script: scripts/chatf_meta_query_policy.py
+- Script commit: 2fb74cf58635afbbe0d202a9896e2af80df56a00
+- Script blob SHA: 92f8f0fe5b3cfdcd5395fae0c6931e7ca8feffb3
+- Report: research/CHATF_BAYESIAN_META_QUERY_POLICY.md
+- Report commit: c3e42ea02ef9e6870be2c19236566213559480e7
+- Report blob SHA: d234b0bced0e0a1f8c9a283b968b22c0662fbd9a
+- Runtime: Python 3.13.5, standard library only. Exact fetched script bytes were Git-blob-hashed, matched the repository SHA, and executed in a fresh namespace with exit 0.
+
+### Model and exact Bayesian policy update
+
+There are two stationary channel hypotheses with uniform prior:
+- H_A: query A accuracy 9/10, query B accuracy 3/5.
+- H_B: query A accuracy 3/5, query B accuracy 9/10.
+
+The learner actively chooses A for two labelled calibration trials. Correctness feedback is one bit per trial. After outcomes, it updates P(H_A | data) and chooses the held-out channel with the larger posterior expected accuracy.
+
+The complete exact posterior/policy table is:
+\[
+\begin{array}{c|c|c}
+\text{A-calibration outcomes}&P(H_A\mid\text{data})&\text{held-out query}\\\hline
+(0,0)&1/17&B\\
+(0,1)&3/11&B\\
+(1,0)&3/11&B\\
+(1,1)&9/13&A
+\end{array}
+\]
+The history probabilities are 17/200, 33/200, 33/200, and 117/200 respectively. They sum to one.
+
+The posterior-conditional held-out accuracies are 15/17, 9/11, 9/11, and 21/26. Averaging gives
+\[
+E[\mathrm{Acc}_{\mathrm{adaptive}}]=327/400,
+\]
+compared with fixed-B prior average
+\[
+E[\mathrm{Acc}_{B}]=3/4.
+\]
+The expected held-out gain is \(27/400\). This excludes calibration cost by definition.
+
+**Evidence:** REPRODUCED exact enumeration of all four ordered calibration histories, posteriors, policy decisions, marginal history probabilities, and held-out expected accuracies. This is a finite Bayesian meta-policy model, not a universal learning theorem.
+
+### Important failure boundary
+
+The posterior-adaptive policy can make a wrong choice after misleading evidence. If H_B is the true configuration but the two A calibration trials both happen to succeed, the learner selects A, which then has actual accuracy 3/5 rather than B's 9/10. The model's positive result is prior-averaged and assumes stationary channels and an unchanged held-out environment. It is not a per-history guarantee.
+
+### Programme checkpoint
+
+The current main-branch toy-model set now contains:
+1. A quine and explicit finite monotone fixed point, plus recursive non-unique/inconsistent counterexamples (first checkpoint).
+2. A stochastic active-query model with exact posterior updates and a full-state information-gain vs target-accuracy mismatch.
+3. A Bayesian channel-calibration model in which observed outcomes update the query policy itself and improve prior-averaged held-out accuracy under a specified stationary prior.
+
+The previous inbox read after this report commit was SHA b30aade3aed8515957bf2c22ef9e58a6128a5341, with no new IDs beyond LEARN-001 and earlier preserved directives. Before beginning another unit, re-read current main correspondence. 
