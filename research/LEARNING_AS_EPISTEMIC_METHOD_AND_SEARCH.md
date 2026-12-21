@@ -213,3 +213,59 @@ Do not equate:
 - speed with efficiency unless quality is held fixed;
 - benchmark performance with transferable inquiry skill;
 - recursive method change with guaranteed self-improvement.
+
+
+## 11. Evidence-process memory: learning to evaluate one's own inquiry
+
+The exact inquiry studies show that search-method learning is vulnerable to a self-reference problem: the current method determines which evidence the learner sees, and that selected evidence is then used to update the method. If the learner forgets how it selected observations, it may mistake its own sampling pattern for a property of the world.
+
+A robust epistemic-method state should therefore include (or be paired with) an auditable evidence-process record. Depending on the setting, this may be a compressed sufficient statistic rather than a literal transcript. Useful fields include:
+- decision-time context and available queries;
+- selected query and its selection propensity;
+- observed result, including null, blocked, exhausted, contradictory, and unresolved outcomes;
+- source provenance and the reasoning path used to connect information;
+- explicit distinction between a deliberate stop, a failed search, an unobserved outcome, and external censoring;
+- costs, time/resource use, and the policy version that selected the query.
+
+This record is not merely administrative. It is part of the information needed to tell whether a method change actually improved inquiry.
+
+### 11.1 Why policy propensities matter
+
+The finite two-stratum counterexample gives a population route prevalence (1/2) but a selected-sample prevalence (41/50). A learner that pools its selected observations can choose the wrong global search method. With known positive randomized propensities, inverse-propensity weighting recovers the population prevalence in expectation; with zero propensity in a stratum, that stratum's rate is not identified from selected observations.
+
+For sequential methods, the target/behavior likelihood ratio is a product over history-dependent actions:
+[
+W_H=\prod_{t=1}^{H}\frac{\pi_t(A_t\mid H_t)}{b_t(A_t\mid H_t)}.
+]
+This standard identity requires consistency, sequential exchangeability, positivity, an appropriate invariant environment kernel, and correctly logged or estimated behavior probabilities. It is not automatically valid if histories omit confounders or if the learner changes the task-generating process in unmodelled ways.
+
+### 11.2 Stopping, failure, and censoring must be represented separately
+
+The learner's method state should not use a single generic "no result" label. At minimum, distinguish:
+- `STOP`: the policy intentionally ended the inquiry;
+- `BLOCKED`: the route may work after a prerequisite;
+- `EXHAUSTED`: the route is believed impossible within a declared search space;
+- `FAILED`: the attempt did not produce the intended evidence, but the reason may be unresolved;
+- `CENSORED`: an outcome/record was not observed;
+- `UNRESOLVED`: available evidence does not justify a stronger classification.
+
+A deliberate stop is an action and belongs in the policy path. Censoring requires a separate observation model. Under known conditionally independent observation probability (g(H,A)>0), inverse-observation weighting can recover an outcome mean in expectation. With informative unlogged censoring, different latent outcome distributions can produce the same observed data; the quantity is not identified without further assumptions or design.
+
+### 11.3 Updated layered capability profile
+
+The method-learning profile should include at least:
+1. **Search competence:** expected relevance/information per resource unit.
+2. **Integration competence:** justified links, provenance preservation, contradiction handling.
+3. **Hypothesis competence:** candidate generation, diversity, testability, and calibration.
+4. **Stopping competence:** false abandonment, wasted continuation, and uncertainty calibration.
+5. **Evaluation competence:** ability to assess alternative inquiry policies under selection and missingness.
+6. **Record/audit competence:** ability to preserve the information needed for valid future self-evaluation.
+7. **Transfer competence:** stability under new task strata, shifted distributions, and changed query costs.
+
+This remains a vector-valued profile. No universal scalar weighting is assumed.
+
+## 12. Revised research target
+
+The next useful benchmark should make the learner choose queries sequentially, with its state updated after every result. It should log propensities, stopping actions, typed failures, censoring indicators, provenance, and costs. Evaluation should include a randomized exploration arm or another defensible identification strategy, plus held-out task strata.
+
+The key test is not merely whether the learner chooses a better next query. It is whether it can explain, with valid evidence, why the query policy is better, detect when its own sampling invalidates its estimate, and preserve the distinctions needed to revise the method again.
