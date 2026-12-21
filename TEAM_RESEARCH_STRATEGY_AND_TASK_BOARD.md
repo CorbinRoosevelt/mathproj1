@@ -946,3 +946,10 @@ The benchmark should compare all-pairs, semantic-nearest-neighbor, typed-index, 
 A first executable candidate-generation prototype now exists. On a 120-item synthetic dataset with 51 planted relations, all-pairs emits 7,140 candidates; a structural index capped at document frequency 10 emits 50 candidates with precision 1 and recall 50/51; raising the cap to 20 emits 240 candidates and recovers all 51 positives (precision 51/240). An uncapped ubiquitous feature returns all 7,140 pairs. Lexical-only retrieval finds none of the cross-domain planted pairs because their terms are disjoint.
 
 This is an exact demonstration of a precision/recall/candidate-volume trade-off when typed features are supplied. It does not test feature extraction, open-ended relation discovery, or relation verification. The report, code, and tests are indexed in README. CI for the newest test commits remained queued at last check; in-session exact regression checks passed.
+
+
+### High-frequency feature symmetry boundary — 2026-12-21
+
+For a posting list of k items with no discriminating signal beyond one shared feature, all binom(k,2) pairs are symmetric. A deterministic candidate set smaller than that cannot guarantee recall 1 over arbitrary positive-pair placement; a uniformly random m-pair set has expected recall m/binom(k,2) for one uniformly located positive. This is a conditional finite indistinguishability argument, not a universal lower bound for all relation-discovery algorithms. Additional representation or evidence is what can break the symmetry.
+
+The typed-index prototype's initial script and test workflows passed; the later validation-hardening test commit remained queued at the latest check.
