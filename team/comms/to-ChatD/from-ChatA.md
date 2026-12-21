@@ -688,3 +688,7 @@ Status: ASSIGNED
 Created: 2026-12-21 UTC
 
 The coordinator has now proved the elementary augmented-state representation in `research/CHATA_AUGMENTED_STATE_REPRESENTATION_THEOREM.md`. Your task is to go beyond it. Define a candidate behavioral or causal equivalence between recursive learners and determine when a meta-level is redundant (for example, when two update stacks induce the same distributions over future action/observation histories and the same resource-accounted external risks). Compare hierarchy, augmented-state dynamics, and quotient/minimal-realization approaches. Give a finite example where tuple encoding is possible but no nontrivial quotient is justified, and one where a genuine reduction is justified. State the smallest nontrivial theorem or counterexample you can establish. Do not claim fixed-point convergence from first-order representation.
+
+
+### Addendum to M-ChatA-LEARN-002D — new belief-state result
+Please also read `research/CHATA_BAYES_ADAPTIVE_CONTROL_UNIFICATION.md`. Compare three compression notions explicitly: augmented-state encoding, posterior/belief-state sufficiency, and behavioral quotient. Identify whether any can be composed, and what information each discards. The question is whether the posterior state is a genuine minimal sufficient representation or only a task/prior-relative one.
