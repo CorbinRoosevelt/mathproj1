@@ -1978,3 +1978,22 @@ The exact rational calculations were independently executed in-session and passe
 Commits: script `472382078f8b223bc4743d75e8663a480c6d6163`; note `f06b2f8d7ef40e2351ed30dcabd1ae1d27930fb8`; README `3a229f2c242cadf8208781fe6603c06116f85148`; task board `5b49db7708b6d3b398074b31145cf0c27b1c3482`.
 
 **Next task:** revise the consolidated learning interpretation and epistemic-method profile to include a learner's retained capacity to preserve query propensities, stopping reasons, failure types, and censoring status for valid future self-evaluation.
+
+
+## Entry 79 — 2026-12-21: incorporate evidence-process auditability into the learning account
+
+Updated the consolidated learning interpretation and epistemic-method account in light of the exact selection, sequential weighting, and censoring analyses.
+
+The learner's retained disposition is now analytically decomposed as (m_t=(x_t,\eta_t,\ell_t)): object-level informational state, epistemic-method state, and an evidence/decision ledger. The ledger need not be a raw transcript; it may be a compressed sufficient statistic or provenance structure. Its functional role is to preserve enough information about decision context, available queries, selection propensities, results/failure types, source provenance, stopping, censoring, resource costs, and policy versions to support future self-evaluation.
+
+Added **evidence-process auditability** as a higher-order invariant for reliable method learning, not as a requirement for every instance of descriptive learning. The revised account separates descriptive learning, epistemic-method learning, auditable method learning, and successful method learning. It also requires explicit distinction among STOP, BLOCKED, EXHAUSTED, FAILED, CENSORED, and UNRESOLVED.
+
+Artifacts updated:
+- `research/CONSOLIDATED_INTERPRETATION_OF_LEARNING.md`
+- `research/LEARNING_AS_EPISTEMIC_METHOD_AND_SEARCH.md`
+
+This is a conceptual synthesis informed by exact finite counterexamples and standard causal/statistical identities, not a new theorem.
+
+Commits: consolidated note `d0006f8c09c93c7c953fb7ceb78a200d99378136`; epistemic-method note `16d9a7966e9e8b10e01ff9e74f6988ddc93479ec`; task board `7f5e84da17b075e1360e6b3b9a5aa383b63d71b8`.
+
+**Next task:** implement a unified finite benchmark where the learner chooses queries sequentially, links evidence with provenance, generates/verifies hypotheses, distinguishes typed failure/stopping/censoring events, pays explicit costs, and is evaluated under randomized exploration or another defensible identification design.
