@@ -16,6 +16,7 @@ The first research cycle produced worker-authored exact models and a restricted 
 - [Learning beyond prediction: intellectual and practical capability, invention, explanation, and system understanding](research/LEARNING_BEYOND_PREDICTION_INTELLECTUAL_AND_PRACTICAL_CAPABILITY.md)
 - [Connection discovery and relevant information acquisition: relational structure, efficient candidate generation, validation, and directed search](research/CONNECTION_DISCOVERY_AND_RELEVANT_INFORMATION_ACQUISITION.md)
 - [Typed relation index prototype](research/typed_relation_index.py) with [tests](research/tests/test_typed_relation_index.py) — sparse candidate generation, inverse-frequency ranking, and recall/cost trade-offs
+- [Indexed higher-order relation composition](research/higher_order_relation_join.py) with [tests](research/tests/test_higher_order_relation_join.py) — provenance-preserving joins and sparse-versus-hub cost behavior
 - [Typed relation index exact experiment report](research/TYPED_RELATION_INDEX_EXPERIMENT.md) — 120-item synthetic test showing the precision/recall cost of pruning common structural features
 - [Exact feature-extraction noise model](research/typed_relation_index_feature_noise.py) with [tests](research/tests/test_typed_relation_index_feature_noise.py) — independent feature channels, union/intersection candidate rules, and exact recall/false-positive trade-offs
 - [Feature-noise experiment report](research/TYPED_RELATION_INDEX_FEATURE_NOISE.md) — exact recall/false-collision analysis for union versus intersection
