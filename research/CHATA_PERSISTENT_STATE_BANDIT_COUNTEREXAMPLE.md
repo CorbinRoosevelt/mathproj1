@@ -125,3 +125,16 @@ J(AB)=J(BA)=1/20+1/4=3/10.
 This makes the comparator distinction concrete in an information-acquisition setting: best fixed sensor has value \(1/2\), while a time-varying policy that schedules the scarce perfect query has value \(3/10\).
 
 The script computes these expectations exactly with rational arithmetic and independently enumerates all hidden-bit and signal outcomes to verify the same totals. The model is deliberately simple: fresh independent target bits, a one-use resource, and two explicitly specified observation channels. It is not a general theorem about optimal query schedules.
+
+
+The exact dynamic-programming values for the sensor model are also immediate. At the final round,
+\[
+V_2(0)=\min\{11/20,1/4\}=1/4,\qquad
+V_2(1)=\min\{1/20,1/4\}=1/20.
+\]
+At the initial resource state,
+\[
+Q_1(1,A)=1/20+V_2(0)=3/10,\qquad
+Q_1(1,B)=1/4+V_2(1)=3/10.
+\]
+Thus either order is optimal, with value \(3/10\). The dynamic program explicitly prices the option value of preserving the one-use information resource.
