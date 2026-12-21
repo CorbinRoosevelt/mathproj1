@@ -108,5 +108,28 @@ class RelationGrammarTests(unittest.TestCase):
         self.assertEqual(result["censored_provenance"], ("missing-11",))
 
 
+class InquiryPolicyTests(unittest.TestCase):
+    def test_direct_and_calibrated_policy_costs(self):
+        from research.epistemic_inquiry_policies import DirectSearchPolicy, CalibratedProbePolicy
+        direct = DirectSearchPolicy().run(InquiryEpisode(Task("A", (1, 0), "temporary")))
+        probed = CalibratedProbePolicy().run(InquiryEpisode(Task("A", (1, 0), "temporary")))
+        exhausted = CalibratedProbePolicy().run(InquiryEpisode(Task("B", (0, 1), "exhausted")))
+        self.assertEqual(direct.cost, F(12, 5))
+        self.assertEqual(probed.cost, F(21, 10))
+        self.assertEqual(exhausted.cost, F(14, 5))
+
+    def test_adaptive_policy_updates_from_logged_feedback(self):
+        from research.epistemic_inquiry_policies import AdaptiveSearchPolicy
+        policy = AdaptiveSearchPolicy(seed=4, exploration=F(1))
+        episode = policy.run(InquiryEpisode(Task("A", (1, 1), "temporary")))
+        self.assertEqual(policy.temporary["A"], 1)
+        self.assertEqual(policy.exhausted["A"], 0)
+        self.assertEqual(policy.posterior_mean("A"), F(2, 3))
+        self.assertEqual(policy.probe_probability("A"), F(1))
+        probe_event = next(event for event in episode.log if event["action"] == "PROBE(route)")
+        self.assertEqual(probe_event["propensity"], F(1))
+        self.assertTrue(episode.verified)
+
+
 if __name__ == "__main__":
     unittest.main()
