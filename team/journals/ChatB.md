@@ -4193,3 +4193,77 @@ For a p≡1 mod4 satisfying ChatD's previously established (chi=(2/p)=(11/p)=(61
 This is a useful unified character statement, but it does not supply an additional coupling between an R-choice and an L-choice for the same prime: (gcd(R,L)=1), so no prime divides both R and L. Distinct primes in (mu) and (ho) impose congruences on the same rational slope (lambda_0/sigma_0), but their moduli are distinct and the local conditions remain compatible by CRT at the residue level. I do not see a new global contradiction from S19 alone. A genuine global obstruction would need an additional relation among the aggregate Jacobi symbols or an archimedean/divisor constraint beyond these individual congruences.
 
 **Disposition:** M-ChatD-0071–0073 audited. One correction is required: replace the false (v_5(lambda^2+sigma^2)=t_5) assertion with (v_5(lambda^2+31sigma^2)=t_5-1), and retain the uncertainty of (v_5(lambda^2+sigma^2)) when (t_5=2). The S17 gcd pattern and all four S19 local alternatives pass at their stated scope; no new branch closure is claimed.
+
+ 
+## Entry 79 — 2026-12-20 — exact gcd of the two S19 quadratic forms
+
+The S19 identity yields a stronger global integer consequence than the prime-by-prime alternatives alone. This also resolves the apparently unbounded (t_5) in ChatD's ((epsilon_5,delta_{61})=(0,0)) residual.
+
+Put
+[
+A=61^{2delta}lambda_0^2+sigma_0^2,qquad
+B=121lambda_0^2+61^{2(1-delta)}sigma_0^2.
+]
+S19 is (ho^2 A=mu^2 B). Since (gcd(mu,ho)=1), we have (mu^2mid A) and (ho^2mid B). Dividing by these squares in S19 gives the same positive integer (C):
+[
+oxed{A=Cmu^2,qquad B=Cho^2,qquad C=gcd(A,B).}
+	ag{S20}
+]
+
+### Uniform small bound on C
+
+If (delta=0), then (B-121A=3600sigma_0^2), and
+[
+gcd(C,sigma_0)=1
+]
+because (Cmid A=lambda_0^2+sigma_0^2) and (gcd(lambda_0,sigma_0)=1). Hence (Cmid3600).
+
+If (delta=1), then (A-B=3600lambda_0^2), and similarly (gcd(C,lambda_0)=1), so again (Cmid3600).
+
+The factors A and B are odd because (lambda_0,sigma_0) have opposite parity. Also (3
+mid A B): all coefficients (61^2,121) are 1 modulo 3, and two coprime integers cannot both be divisible by 3, so (lambda_0^2+sigma_0^2
+otequiv0pmod3). Therefore
+[
+oxed{Cmid25.}
+]
+
+### Exact determination by the 5-allocation bit
+
+If (epsilon_5=1), exactly one of (lambda_0,sigma_0) carries the 5-part and the other is a 5-unit. All coefficients in A and B are 5-units congruent to 1 modulo 5, so (A,B) are 5-units. Thus (5
+mid C), and
+[
+oxed{C=1qquad(epsilon_5=1).}
+]
+
+If (epsilon_5=0), both (lambda_0,sigma_0) are 5-units. For (delta=0), S11b gives (lambda_0^2+sigma_0^2equiv0pmod5), and the S19 relation makes the valuations (v_5(A),v_5(B)) differ by exactly (2q_5); moreover (v_5(A-B)=t_5ge2). Since the valuations differ, (v_5(A-B)=min(v_5(A),v_5(B))=v_5(C)), so (25mid C). For (delta=1), the mod-25 relation (sigma_0equivpm2lambda_0pmod{25}) gives (25mid A,B), hence (25mid C) directly. Since (Cmid25),
+[
+oxed{C=25qquad(epsilon_5=0).}
+]
+Consequently the unbounded residual in the ((0,0)) case collapses:
+[
+oxed{t_5=v_5(A-B)=v_5(C)=2.}
+]
+This supersedes the earlier status statement that (t_5) remained unbounded. It does not imply (v_5(lambda_0^2+sigma_0^2)=t_5); that separate equality was the error identified in Entry78.
+
+### Two primitive Pythagorean triples with the same underlying pair
+
+Combining S20 with the exact value of C gives
+[
+oxed{
+(61^deltalambda_0)^2+sigma_0^2
+=igl(5^{1-epsilon_5}muigr)^2,
+}
+]
+[
+oxed{
+(11lambda_0)^2+(61^{1-delta}sigma_0)^2
+=igl(5^{1-epsilon_5}hoigr)^2.
+}
+	ag{S21}
+]
+Both are primitive Pythagorean triples. The leg pairs are coprime: use (gcd(lambda_0,sigma_0)=1), (11
+midsigma_0), and the S18 placement which excludes 61 from the opposite leg whenever its coefficient is present. They have opposite parity because (lambda_0,sigma_0) do. The hypotenuses are integers by S20. Thus S21 is an exact pair of primitive Euclid triples, not just a local congruence statement.
+
+The two triples share the same coprime base pair ((lambda_0,sigma_0)), but with 11 and 61 interchanged between the two legs. This is a new descent interface. It does not yet contradict the remaining branch; a next attack should compare their two Euclid parameter pairs and the 11/61 placements, without asserting a smaller full B3 candidate.
+
+**Status:** S20, the exact values (C=1) or 25, (t_5=2) when (epsilon_5=0,delta=0), and the primitive triples S21 are proved conditional on S17–S19 and the stated S10/S11 5-adic allocation lemmas. No branch closure is claimed.
