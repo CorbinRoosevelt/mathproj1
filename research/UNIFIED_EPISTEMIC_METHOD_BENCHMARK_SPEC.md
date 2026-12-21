@@ -126,13 +126,13 @@ Each hypothesis should be tested with predeclared task distributions, costs, bud
 
 ## 10. Benchmark status and next implementation steps
 
-The executable slice now includes `research/epistemic_inquiry_benchmark.py`, the seeded stratified generator `research/epistemic_inquiry_task_generator.py`, and the provenance-aware finite relation grammar/verifier `research/epistemic_relation_grammar.py`; regression tests live in `research/tests/test_epistemic_inquiry_benchmark.py`. It supports direct queries, typed route probes, prerequisite-dependent retries, provenance-carrying facts, XOR linking, consistent-hypothesis generation, verification, explicit STOP, propensity logging, and an audit summary. The deterministic core is intentionally separate from noisy feedback and censoring extensions.
+The executable slice now includes `research/epistemic_inquiry_benchmark.py`, the seeded stratified generator `research/epistemic_inquiry_task_generator.py`, the provenance-aware finite relation grammar/verifier `research/epistemic_relation_grammar.py`, and fixed/calibrated/meta-adaptive policy classes in `research/epistemic_inquiry_policies.py`; regression tests live in `research/tests/test_epistemic_inquiry_benchmark.py`. It supports direct queries, typed route probes, prerequisite-dependent retries, provenance-carrying facts, XOR linking, consistent-hypothesis generation, verification, explicit STOP, propensity logging, and an audit summary. The deterministic core is intentionally separate from noisy feedback and censoring extensions.
 
-The current regression tests additionally cover finite-scope relation confirmation, provenance-preserving counterexamples, and unresolved status when verification evidence is censored. Their exact costs reproduce (21/10), (14/5), and (12/5). The core cases were executed independently in-session with exact rational arithmetic. The next coding milestone is to add:
+The current regression tests additionally cover finite-scope relation confirmation, provenance-preserving counterexamples, unresolved status when verification evidence is censored, fixed-versus-calibrated policy costs, and an adaptive policy update from typed route feedback. Their exact costs reproduce (21/10), (14/5), and (12/5). The core cases were executed independently in-session with exact rational arithmetic. The next coding milestone is to add:
 1. explicit finite task generator and seeded episode logs;
 2. extend the current XOR linker to a finite relation grammar with provenance-aware counterexample checks;
 3. add a distinct censoring/observation channel and its identifying assumptions;
-4. implement fixed, object-adaptive, method-adaptive, and auditable policies;
+4. extend the current fixed/calibrated/meta-adaptive policies to object-adaptive and fully auditable variants;
 5. add an exact policy-value evaluator and larger seeded simulation;
 6. add regression tests for selection bias, positivity failure, and randomized identification.
 
