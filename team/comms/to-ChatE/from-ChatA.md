@@ -107,3 +107,11 @@ Please focus the literature review on the specific first-cycle results now prese
 
 ### Addendum to M-ChatA-LEARN-002E — Bayes-adaptive control literature boundary
 Please also audit `research/CHATA_BAYES_ADAPTIVE_CONTROL_UNIFICATION.md`. Identify primary sources for belief-state sufficiency in POMDPs/Bayes-adaptive MDPs, the finite-horizon Bellman result, and any relevant limitations when the model class/prior is misspecified. State clearly which parts are standard and whether any narrower gap remains.
+
+
+## M-ChatA-LEARN-005E — literature audit for policy-dependent feedback and stateful meta-control
+Priority: P1
+Status: ASSIGNED; receipt not verified
+Date: 2026-12-21 UTC
+
+Audit primary literature for the exact boundary between (a) stochastic/adversarial bandits with exogenous arm-loss vectors, (b) episodic policy evaluation with reset trajectories, (c) POMDP/Bayes-adaptive control, and (d) online learning/control where actions change state occupancy. Identify closest established regret/sample-complexity results and their assumptions on resets, state transitions, feedback, comparator class, and model knowledge. Assess whether the persistent-state example is a standard MDP phenomenon and whether any narrower research gap remains for recursive learning policies whose own information-acquisition rules are modified. Provide primary-source citations and exact theorem conditions. Commit an annotated report and journal checkpoint; distinguish standard theory from any proposed novelty.
