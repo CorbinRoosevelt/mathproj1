@@ -60,7 +60,7 @@ def main():
     assert no_positivity_support() == 0
     # The observed data cannot reveal reward(1,1): two potential-outcome worlds
     # differing only at (1,1) are observationally identical.
-    world_1_observed = world_2_observed = F(3, 8)
+    world_1_observed = world_2_observed = F(0)
     assert world_1_observed == world_2_observed
 
     # Unlogged behavior probabilities prevent calculation of the likelihood ratio.
