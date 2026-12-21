@@ -2218,3 +2218,14 @@ A review of the mixed-regime specification found a conceptual risk: a single fla
 This matters for R1: a result can be semantically entailed but not yet computed by the learner. It also matters for R3: a simulation result can be accessible and correct relative to a named model while the external model identity remains underdetermined. “Unresolved” is an operational report, not the same thing as “underdetermined.”
 
 Spec update commit: 07e013cf3df371fd0cade48e73c348a9c3754420. The benchmark remains a specification; no executable mixed-regime learner or evaluator is claimed.
+
+
+## Entry 95 — 2026-12-21: separate mixed-regime environment from existing inquiry benchmark
+
+Inspected the existing unified epistemic-inquiry specification, environment, policies, evaluator, and regression tests. Its current scope is useful and coherent: binary primitive facts, route probing/retry, query costs, provenance, XOR relation generation, finite hypothesis sets, verification, adaptive policy state, propensities, censoring, target weighting, and sequential bootstrap evaluation.
+
+It does not represent several new epistemic objects needed for the mixed-regime benchmark: proof-bearing derivations, explicit model-family coverage, model-conditioned simulation records separate from evidence, empirical interventions, external source reports with reliability, representation maps/invariants, and structured epistemic-status axes. Its single fact store and verification boolean would risk conflating these objects if extended without a larger state redesign.
+
+Decision: **NARROW** the existing benchmark to its declared method-adaptation/inquiry scope; **GO** on a separate mixed-regime environment. Reuse exact-cost, action-log, provenance, propensity, censoring, exhaustive-audit, and regression-test patterns, but do not relabel existing metrics as broad epistemic understanding.
+
+Added this rationale as §12 of research/MIXED_EPISTEMIC_REGIME_BENCHMARK_SPEC.md (commit 80f20758053967151d70012056c0e2b85a98bac7). This remains a design decision, not an implemented benchmark.
