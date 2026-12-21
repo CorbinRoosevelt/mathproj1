@@ -130,12 +130,10 @@ The first executable slice is now implemented in `research/epistemic_inquiry_ben
 
 The current regression tests cover temporary-route success, exhausted-route abandonment, fixed direct search, prerequisite enforcement, explicit stopping, and partial-information hypothesis sets. Their exact costs reproduce (21/10), (14/5), and (12/5). The core cases were executed independently in-session with exact rational arithmetic. The next coding milestone is to add:
 1. explicit finite task generator and seeded episode logs;
-2. query and typed feedback API;
-3. provenance-carrying fact store and finite relation grammar;
-4. bounded hypothesis generation and verifier;
-5. separate policy-stop and censoring channels;
-6. fixed, object-adaptive, method-adaptive, and auditable policies;
-7. exact small-instance evaluator plus larger seeded simulation;
-8. tests that verify known selection bias, positivity failure, and randomized identification.
+2. extend the current XOR linker to a finite relation grammar with provenance-aware counterexample checks;
+3. add a distinct censoring/observation channel and its identifying assumptions;
+4. implement fixed, object-adaptive, method-adaptive, and auditable policies;
+5. add an exact policy-value evaluator and larger seeded simulation;
+6. add regression tests for selection bias, positivity failure, and randomized identification.
 
 The benchmark should first reproduce the already established exact examples as regression tests before adding stochastic complexity. This prevents an integrated implementation from silently changing the semantics of the smaller verified models.
