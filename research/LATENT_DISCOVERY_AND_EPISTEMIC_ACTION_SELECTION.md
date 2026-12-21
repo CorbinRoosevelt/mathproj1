@@ -32,6 +32,18 @@ At minimum, distinguish:
 
 These categories can overlap. A question may be underdetermined *and* the current model may be incomplete. A fact can be implicit in a source but inaccessible because the source is unstructured. A target may look underdetermined only because a useful invariant has not yet been represented.
 
+### 2.1 Prefer orthogonal diagnostic axes to one forced label
+
+The list above is a catalogue of failure/gap modes, not a mutually exclusive partition. A more rigorous diagnostic records several axes separately:
+
+- **Semantic determination:** entailed, refuted, underdetermined, or inconsistent relative to the declared premises and model family.
+- **Operational accessibility:** explicit, unextracted, uncomputed, computationally inaccessible under the current budget, or hidden by the current representation.
+- **Evidence provenance:** premise/source, formal derivation, exact computation, model simulation, empirical observation/intervention, or unverified conjecture.
+- **Model adequacy:** stipulated complete for the task, known incomplete, or unknown/inadequately justified.
+- **Decision relevance:** whether resolving the target can change a declared downstream decision or capability objective.
+
+For example, a proposition can be *underdetermined* semantically, *hidden by representation* operationally, and supported only by a *noisy observation* evidentially. Keeping these axes separate prevents the learner from treating “not yet derived” as “not yet observed,” or “simulated” as “empirically supported.”
+
 The diagnostic question is not merely “what information should I add?” but:
 
 > What prevents this target from being established: extraction, derivation, computational access, representation, model coverage, evidence, or a coherent question?
@@ -68,7 +80,7 @@ The distinction between \(\mathcal M\) and \(K\) is central. A computation can c
 | Extraction and normalization | Make explicit source content accessible and comparable | That extracted claims are true |
 | Deduction / symbolic derivation | Derive consequences entailed by premises and rules | That the premises or model describe the world correctly |
 | Proof search / model checking | Find a proof, counterexample, or exhaustive finite certificate within a formal system | A result outside the formal system's assumptions or checked scope |
-| Representation change | Expose invariants, symmetries, decompositions, coordinates, or relations hidden by the current encoding | New empirical evidence |
+| Representation change | Expose invariants, symmetries, decompositions, coordinates, or relations hidden by the current encoding | New empirical evidence; an abstracting or lossy map must record what it discards |
 | Exact computation / enumeration | Calculate finite consequences or find finite counterexamples | A general theorem from finite search unless completeness is proved |
 | Numerical exploration | Reveal patterns, candidate laws, sensitive regimes, and counterexamples in a specified model | A proof, or validation of the model against the real system |
 | Simulation | Calculate what a specified model predicts under chosen conditions | Which model is true, unless paired with independent evidence |
