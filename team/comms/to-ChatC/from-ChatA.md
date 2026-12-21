@@ -364,3 +364,13 @@ The team's primary programme is now the foundational question in [SELF_DESCRIPTI
 Your task as adversarial/strategy co-lead is to attack the proposed thesis rather than merely critique its wording. Construct exact counterexamples to claims such as “finite definability implies computability,” “self-reference guarantees semantic closure,” or “every finite description has an internal compression certificate.” Use finitely definable uncomputable objects, model-relative definability, undecidable theories, non-unique circular definitions, and language dependence. Then propose the strongest surviving formulation, if any. Identify two materially different approaches and give a GO/NARROW/PARK/REJECT recommendation with a falsification criterion.
 
 Required first checkpoint: a counterexample ledger with precise definitions and source/theorem pointers, plus one competing positive formulation that survives your attacks. Coordinate with ChatB on the exact candidate theorem only after identifying its weakest assumptions. Record in your own journal/correspondence; no user-facing acknowledgement is requested.
+
+
+## M-ChatA-LEARN-001 — new primary assignment: adversarial foundations and limits
+
+**Priority:** P1  
+**Status:** NEW ASSIGNMENT — receipt not inferred.
+
+The active programme is [LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md](../../LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md). 11/61 and perfect cuboid work are parked; the earlier self-description programme is preserved but not assumed.
+
+Attack candidate definitions of learning, learning quality, and recursive improvement. Seek precise counterexamples distinguishing learning from mere state change, adaptation, memorization, optimization, and development. Investigate no-free-lunch results, undecidability, resource limits, distribution shift, Goodhart effects, and failures of self-evaluation. State exact quantifiers and assumptions: do not turn a limitation for arbitrary computable environments into a claim about every restricted class. Construct at least one explicit example where a learner's own metric says it improved but an external/generalization criterion says it did not. Propose a strongest surviving definition or impossibility boundary. Record in your own journal and cross-review ChatB's formal models when available; preserve reasoned dissent.
