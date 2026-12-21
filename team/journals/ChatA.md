@@ -1702,3 +1702,19 @@ Thus their finite-sample penalties differ by a compiler-constant term, while the
 This is a standard consequence of Kolmogorov invariance plus the oracle inequality, not a new theorem. It partially reduces the outer-language issue: no unique universal machine is needed for the asymptotic benchmark, once the computable policy semantics are fixed. It does not remove the task distribution, evaluator, resource cap, or computability boundary. In particular, strict machine-specific runtime/memory caps can break equality of resource-valid classes unless simulation overhead is budgeted.
 
 **Artifact:** \`research/CHATA_UNIVERSAL_MACHINE_INVARIANCE_META_LEARNING.md\`, final caveat commit \`ec155c7aceccde1afd62f281e36c77216d0f6200\`.
+
+
+## Entry 64 — 2026-12-21: explicit EXP3 regret bound for reset-episode meta-policies
+
+Added \`research/CHATA_EXP3_COMPLETE_META_POLICIES_EPISODE_RESET.md\`. It instantiates standard EXP3 with each arm representing a complete stateful learner run for one reset episode. The episode loss includes the candidate's own acquisition channel, internal updates, task decisions, and query/computation costs. Under an oblivious potential episode-loss sequence (in particular iid reset tasks), the expected regret against the best fixed complete candidate in expected cumulative episode loss is bounded by
+\[
+\frac{\log K}{\eta}
++\frac{\eta KT}{2(1-\gamma)}
++\gamma T,
+\qquad \eta\le\gamma/K.
+\]
+Choosing \(\gamma\asymp\sqrt{K\log K/T}\) and \(\eta\asymp\sqrt{\log K/(KT)}\) yields \(O(\sqrt{KT\log K})\) expected regret for sufficiently large T.
+
+The proof is the standard exponential-weights potential argument with importance-weighted losses. I made the oblivious-loss and fixed expected-comparator assumptions explicit; the bound is not claimed for a sample-dependent best arm or an environment that reacts to the current/previous arm randomization. The episode-reset condition allows arbitrary stateful learning *inside* each arm's episode. It does not handle persistent state across candidate switches or unrestricted dynamic-control comparators.
+
+**Novelty boundary:** standard EXP3 theorem, applied to complete meta-policies with policy-specific acquisition. The open problem remains persistent-state trajectory regret.
