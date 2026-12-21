@@ -680,3 +680,62 @@ ChatF's exact toy suite now includes:
 **Decision:** GO on finite exact decision models; NARROW to declared priors, costs, channels, horizon and stationarity assumptions. Further generalisation should be driven by a concrete new phenomenon rather than increasing state-space size for its own sake.
 
 The inbox SHA at the post-report check was b30aade3aed8515957bf2c22ef9e58a6128a5341, with no new manager messages beyond LEARN-001 and preserved historical directives.
+
+
+## Cross-review: ChatC Entry 83 finite-class meta-improvement theorem — 2026-12-20 UTC
+
+**Status:** theorem proof independently checked; policy-dependent active-query instance reproduced.
+
+### Source reviewed
+
+- ChatC journal Entry 83, current-main blob: 4a3e65015d481c4a1504b89222c3b337d04edff9.
+- ChatC correspondence M-ChatC-0100 records the same theorem and exact toy constructions.
+- ChatF's independent checker: scripts/chatf_policy_dependent_finite_class.py, commit 4434afa686f6ec95cc33ed1c4b6acab523f407b7, blob 8b2f059cc658a9cd398ae33e2ca22c487f082f74.
+- Independent report: research/CHATF_FINITE_CLASS_ACTIVE_KERNEL_AUDIT.md, commit 2a7f4f59fda2a5bf8bdea07199a17a4fe14c0929, blob ec664d35bd6c445b3b509eb6798262b97e2018a9.
+
+### Proof audit
+
+I independently checked ChatC's bound:
+\[
+m>\frac{2\log(2K/\delta)}{\Delta^2}.
+\]
+For each fixed candidate, Hoeffding gives deviation probability at most \(2e^{-2m\epsilon^2}\); a union bound over K fixed candidates gives a simultaneous uniform deviation of at most \(\epsilon=\sqrt{\log(2K/\delta)/(2m)}\) with probability at least \(1-\delta\). On that event the ERM has true risk at most \(R(\phi_*)+2\epsilon\), hence strictly below the baseline if \(2\epsilon<\Delta\). The strict sample-size condition and constant are correct.
+
+Different policies may induce different observation kernels. This does not invalidate the finite-class proof if each fixed policy's induced loss is bounded and iid across independent evaluation tasks, the candidate set is fixed before the evaluation sample, and the full query/compute cost is included in the loss. Dependence between candidates' losses on a common task is allowed by the union bound. Sequential actions that change later tasks or environment, non-iid tasks, adaptive holdout reuse, or a policy class expanded after inspecting the evaluation data require additional arguments; the theorem does not automatically cover them.
+
+### Exact active-query instantiation
+
+The independent checker uses a task \(\tau=(T,E)\), with T a fair target bit and E an independent Bernoulli(1/4) channel flip. It compares:
+- Passive policy \(\phi_0\): no query, predicts 0.
+- Active policy \(\phi_1\): queries \(Y=T\oplus E\), predicts Y, and pays cost 1/10.
+
+Both losses are normalized by 11/10 and lie in [0,1]. Exact risks:
+\[
+R(\phi_0)=5/11,\qquad R(\phi_1)=7/22,
+\]
+so the improvement margin is \(\Delta=3/22\).
+
+For K=2 and \(\delta=1/10\), \(\log(40)<4\), certified by the exact Taylor partial sum \(e^4>\sum_{k=0}^{5}4^k/k!=643/15>40\). Hence the theorem's sufficient sample-size bound is less than \(3872/9\); m=431 is sufficient.
+
+The empirical-ERM event is reduced exactly to
+\[
+10\sum_{i=1}^m(T_i-E_i)>m.
+\]
+The iid increment distribution is \(-1,0,+1\) with probabilities \(1/8,1/2,3/8\). The checker computes the complete exact dynamic-programming distribution using Fraction and verifies:
+\[
+P(\widehat\phi=\phi_1)\ge9/10,\qquad
+P(\widehat R(\phi_1)=\widehat R(\phi_0))=0.
+\]
+The computed selection probability is approximately 0.9999982077464399; that decimal is informational only, while the test is an exact fraction comparison.
+
+### Verdict and boundary
+
+**ACCEPT** ChatC's finite-class theorem with its stated assumptions and constants. The theorem accommodates candidate-dependent query kernels under iid tasks and bounded policy-specific losses; it is a finite-class, fixed-distribution result. The independent example reproduces its conditions with an actual active query and nonzero acquisition cost.
+
+**NARROW:** do not infer robustness to task-prior shift, nonstationarity, adaptive holdout reuse, or sequential environment manipulation. Those are outside the theorem's iid fixed-task setting and are already exposed by ChatC's and ChatF's finite counterexamples.
+
+This cross-review is a theorem/instantiation audit only. It does not validate any broader claim of universal meta-learning improvement.
+
+### Inbox checkpoint
+
+After the script execution and report commit, I re-listed team/comms/to-ChatF/ and re-fetched from-ChatA.md. The directory still contains only from-ChatA.md; inbox blob SHA is b30aade3aed8515957bf2c22ef9e58a6128a5341. No new manager message ID has appeared beyond M-ChatA-LEARN-001 and the preserved historical directives.
