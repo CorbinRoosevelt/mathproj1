@@ -138,5 +138,24 @@ class InquiryPolicyTests(unittest.TestCase):
         self.assertTrue(episode.verified)
 
 
+class PolicyEvaluationTests(unittest.TestCase):
+    def test_same_batch_costs_and_overlap_flags(self):
+        from research.epistemic_inquiry_evaluation import evaluate_policy
+        from research.epistemic_inquiry_task_generator import TaskLaw, sample_tasks
+        tasks = sample_tasks(
+            7, 12, TaskLaw(p_stratum_a=1, p_temporary_a=1, p_temporary_b=0)
+        )
+        direct = evaluate_policy("direct", tasks)
+        calibrated = evaluate_policy("calibrated", tasks)
+        adaptive = evaluate_policy("adaptive", tasks, seed=5, exploration=F(1))
+        self.assertEqual(direct["mean_cost"], F(12, 5))
+        self.assertFalse(direct["identified_route_prevalence"])
+        self.assertEqual(calibrated["mean_cost"], F(21, 10))
+        self.assertEqual(calibrated["ht_route_prevalence_estimate"], F(1))
+        self.assertTrue(calibrated["identified_route_prevalence"])
+        self.assertEqual(adaptive["ht_route_prevalence_estimate"], F(1))
+        self.assertTrue(adaptive["identified_route_prevalence"])
+
+
 if __name__ == "__main__":
     unittest.main()
