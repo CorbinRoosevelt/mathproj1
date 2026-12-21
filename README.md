@@ -766,3 +766,6 @@ The current learning research asks which behavioral invariances can quotient an 
 
 
 A paired exact test now demonstrates both outcomes: unbounded binary histories collapse to a two-state parity quotient, while Beta-Bernoulli posteriors have infinitely many pairwise distinguishable predictive states despite a two-dimensional sufficient statistic. See [exact finite-collapse examples](research/CHATA_EXACT_FINITE_COLLAPSE_POSITIVE_NEGATIVE_EXAMPLES.md) and the [rational-arithmetic check](scripts/chata_finite_collapse_invariance_examples.py).
+
+
+For continuous information-state spaces, an exact finite quotient may fail while a finite approximation remains possible. A compact-state Lipschitz theorem now gives an explicit finite-net optimal-value error bound; see [approximate finite abstraction theorem](research/CHATA_APPROXIMATE_FINITE_ABSTRACTION_LIPSCHITZ_THEOREM.md).
