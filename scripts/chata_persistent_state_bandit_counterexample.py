@@ -13,7 +13,7 @@ def step(policy, state):
         loss = F(0) if state == 0 else F(1)
         next_state = 1
     elif policy == "B":
-        loss = F(2, 5)
+        loss = F(2, 5) if state == 0 else F(1)
         next_state = state
     else:
         raise ValueError(policy)
