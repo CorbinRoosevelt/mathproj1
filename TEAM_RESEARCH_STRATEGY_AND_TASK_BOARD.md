@@ -932,3 +932,10 @@ Corrected §3 of the mixed-regime specification: epistemic status is now a struc
 Inspection of the existing inquiry benchmark confirms that it already covers a narrow, useful problem: binary facts, route probing/retry, relation construction/verification, adaptive policy state, provenance, propensities, censoring, target weighting, and sequential evaluation. The mixed-regime benchmark additionally requires distinct proof, simulation, observation, source-report, model-coverage, and representation-map ledgers. Reusing the existing single fact store and verification boolean would risk epistemic-status contamination.
 
 Decision: preserve the existing benchmark at its declared scope; implement the mixed-regime suite as a separate environment while reusing exact-cost, action-log, provenance, propensity, censoring, and testing patterns. Rationale added as §12 of the mixed-regime specification.
+
+
+### Connection-discovery scaling hypothesis — 2026-12-21
+
+The primary connection-discovery problem now has a candidate algorithm: multi-index typed representation, sparse inverted-index candidate generation, bounded higher-order joins, ranking by explanatory consequence, epistemic-status diagnosis, then operation-specific verification. The naive baseline has N(N−1)/2 pairs; typed indexes generate M = sum over features f of binom(|P_f|,2) raw pair occurrences before deduplication. This can be much smaller for selective postings but remains quadratic for ubiquitous features; aggressive pruning can suppress genuine broad mechanisms.
+
+The benchmark should compare all-pairs, semantic-nearest-neighbor, typed-index, and hybrid candidate generation at matched compute budgets, with recall of important hidden relations and cost per validated discovery as primary outputs. This remains a testable scaling hypothesis, not a universal complexity theorem.
