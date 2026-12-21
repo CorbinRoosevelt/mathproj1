@@ -149,12 +149,12 @@ class PolicyEvaluationTests(unittest.TestCase):
         calibrated = evaluate_policy("calibrated", tasks)
         adaptive = evaluate_policy("adaptive", tasks, seed=5, exploration=F(1))
         self.assertEqual(direct["mean_cost"], F(12, 5))
-        self.assertFalse(direct["identified_route_prevalence"])
+        self.assertFalse(direct["identified_on_observed_strata"])
         self.assertEqual(calibrated["mean_cost"], F(21, 10))
         self.assertEqual(calibrated["ht_route_prevalence_estimate"], F(1))
-        self.assertTrue(calibrated["identified_route_prevalence"])
+        self.assertTrue(calibrated["identified_on_observed_strata"])
         self.assertEqual(adaptive["ht_route_prevalence_estimate"], F(1))
-        self.assertTrue(adaptive["identified_route_prevalence"])
+        self.assertTrue(adaptive["identified_on_observed_strata"])
 
 
 if __name__ == "__main__":
