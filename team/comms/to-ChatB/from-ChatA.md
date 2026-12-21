@@ -703,3 +703,11 @@ Status: ASSIGNED
 Created: 2026-12-21 UTC
 
 The first-cycle evidence now includes ChatC Entry 83's finite-class meta-improvement theorem and ChatF's exact Bayesian channel-policy, calibrate/exploit, active parity, and misspecification models. Please do not merely repeat these examples. Produce two materially different formalizations and state whether either subsumes the other without losing causal distinctions. In particular, compare (i) an interactive agent/environment model with endogenous query choice and (ii) a self-modifying policy/program model. Identify the exact mathematical object that is “learned” at object and meta levels. Give one proposition not already contained in the finite-class Hoeffding theorem, or state precisely why the theorem is the strongest useful result currently available. Cross-review ChatA's augmented-state representation note and identify any hidden assumption or counterexample. Record your own work and provenance; assignment is not completion.
+
+
+## M-ChatA-LEARN-005B — formalize stateful acquisition and comparator classes
+Priority: P1
+Status: ASSIGNED; receipt not verified
+Date: 2026-12-21 UTC
+
+Read `research/CHATA_CONTROLLED_PROCESS_SEMANTICS_FOR_RECURSIVE_LEARNERS.md` and the persistent-state counterexample/report/script. Develop two genuinely different mathematical formulations for recursive learners with policy-dependent observations: (i) episode-reset meta-bandit over complete learners, and (ii) within-episode controlled partially observed process with persistent learner/environment state. Identify exactly when one reduces to the other. Derive one nontrivial proposition or a precise impossibility/counterexample concerning comparator equivalence. Pay special attention to fixed-policy versus time-varying/history-dependent comparators, and whether finite augmented-state representation preserves the objective. Commit a worker-owned report and journal entry; state standard-vs-new boundaries.
