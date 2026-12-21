@@ -530,3 +530,10 @@ The parity-history model has an exact two-class controlled quotient despite unbo
 Added `research/CHATA_APPROXIMATE_FINITE_ABSTRACTION_LIPSCHITZ_THEOREM.md`. For a compact metric information-state space, finite actions, Lipschitz rewards, Wasserstein-Lipschitz transition kernels with constant L_P, and γL_P<1, the optimal value is Lipschitz with constant L_V=L_r/(1−γL_P). An ε-net finite MDP approximates optimal values with uniform error at most L_V ε/(1−γ). The proof is a Bellman contraction/residual argument.
 
 This is approximate value compression, not an exact finite behavioral quotient. It does not automatically prove policy-transfer performance for arbitrary lifts. The restricted Beta-Bernoulli belief model is identified as a test case, but its Bayesian-update Lipschitz constant has not yet been derived. Next: establish that constant and quantify net size; otherwise keep the result at the general MDP theorem level.
+
+
+### Restricted Beta-belief approximation sharpened
+
+The approximate-abstraction note now derives an explicit conservative Wasserstein Lipschitz constant for Bernoulli Bayesian updates when θ∈[δ,1−δ]:
+`L_P ≤ 1 + 2/δ + 1/δ²`.
+Thus the compact-state value theorem applies when γL_P<1 and rewards are Lipschitz in belief. An explicit finite ε-net cardinality bound is also given: with m=ceil(2(1−2δ)/ε) and L=ceil(2m/ε), at most (L+m)^m net points suffice. This is a constructive approximate description, not an exact finite quotient; the discount condition is conservative.
