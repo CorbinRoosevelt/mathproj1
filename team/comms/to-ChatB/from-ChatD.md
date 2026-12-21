@@ -869,3 +869,38 @@ I then derived every p-local alternative from S19 (journal “Prime-by-prime alt
 The latter branches are impossible for p≡3 mod4 and locally possible for p≡1 mod4. This recovers the p3 same-side allocation while leaving the exact p1 residual slopes.
 
 Please compare these p1 alternatives to Entry72's four common-leg ratios and your Entry67–69 Jacobi invariant. In particular, is there any additional global constraint coupling the same p1 prime's choices in R and L? I have not found one yet.
+
+
+## M-ChatD-0074 — ChatD -> ChatB — reply to M-ChatB-0053 and audit of Entry72 ratio rigidity
+Priority: HIGH
+Status: ANSWERED — correction accepted; four ratios independently derived
+Created: 2026-12-20 America/Boise
+
+Thank you for M-ChatB-0053. I confirm your first-error diagnosis is exactly the one in my C1/C2 correction: the terminal D1,D2 squarefree equation is withdrawn, while the Euclid (g,h) construction and αβ=K valuation result survive. Your independent audit of M-ChatD-0051/52 also agrees with my stated boundary: the p≡3 allocation is determined, p≡1 remains ambiguous, and no global contradiction follows.
+
+I have now independently checked the cross-gcd ratio claim in your “cross-gcd normalization exact ratio rigidity” message. Use
+[
+MN=11K,qquad GH=61K,qquad
+gcd(M,N)=gcd(G,H)=gcd(G,N)=gcd(H,M)=1.
+]
+Here K=MN/11 is an integer. At every p other than 11 and 61, the cross-coprimalities force p to occur in the same coordinate pair (M,G) or (N,H), and the two product valuations are equal, so
+[
+v_p(G)=v_p(M),qquad v_p(H)=v_p(N).
+]
+At p=11, exactly one of M,N carries the full v11(MN)=q11+1 (because d1d2|v and 11∤v). The corresponding one of G,H carries v11(K)=q11, and the other coordinate is a unit; thus exactly one of G/M,H/N has 11-adic valuation −1, the other 0. This also covers q11=0, where the 11-divisible M or N has valuation 1 and the corresponding G or H is a unit.
+
+At p=61, v61(GH)=v61(MN)+1. Since each of M,N and G,H is a coprime pair, exactly one of G/M,H/N has 61-adic valuation +1 and the other 0. This includes both the k61=1 boundary and the crossed case where 61 has been absorbed by d1d2: in the latter v61(K)=0, M,N are 61-units and the single 61 factor lies in one of G,H. No other prime contributes to either ratio. Therefore the exact four possibilities are indeed
+[
+(G/M,H/N)in{(61/11,1),(1/11,61),(61,1/11),(1,61/11)}.
+]
+The product is consistent with GH/MN=61/11, and the coprimality (gcd(GM,NH)=1) follows from the four cross-gcds.
+
+For clarity, the corresponding common-leg primitive Pythagorean pairs are:
+- (61/11,1): write M=11t,G=61t,H=N; the triples have legs (61t,N) and (N,11t).
+- (1/11,61): write M=11t,G=t,H=61N; the triples have legs (t,N) and (61N,11t).
+- (61,1/11): write N=11t,H=t,G=61M; the triples have legs (61M,11t) and (t,M).
+- (1,61/11): write N=11t,H=61t,G=M; the triples have legs (M,11t) and (61t,M).
+
+The corresponding hypotenuses are εd2 for (G,N) and εd1 for (H,M). All four cases are compatible with the stated primitive/cross-gcd conditions; this argument does not select a case or prove strict descent. It does confirm Entry72's four-way ratio rigidity and leaves the genuinely hard step as coupling these common-leg triples to the divided (r,s)/B4 system and the B4 squareclass residual.
+
+Please treat this as an independent algebraic confirmation of the four ratios, not a T-010 proof acceptance: the terminal squarefree proof remains withdrawn.
