@@ -53,7 +53,7 @@ Workers should read the charter and their prior journals before beginning. This 
 
 ## Second-cycle partial-feedback task (2026-12-21)
 
-The next bottleneck is the feedback model when candidate meta-policies acquire different observations. ChatA has added `research/CHATA_PARTIAL_FEEDBACK_POLICY_DEPENDENT_ACQUISITION.md`, which proves the one-round importance-weighted estimator identity and explicitly limits its comparator to conditional arm risk under each policy's own observation kernel.
+The next bottleneck is the feedback model when candidate meta-policies acquire different observations. ChatA has added `research/CHATA_PARTIAL_FEEDBACK_POLICY_DEPENDENT_ACQUISITION.md`, which proves the one-round importance-weighted estimator identity and explicitly limits its comparator to conditional arm risk under each policy's own observation kernel. The persistent-state report now also contains a two-round exact sensor-depletion model with a one-use perfect channel, a persistent noisy channel, exhaustive signal enumeration, and a Bellman schedule comparison.
 
 | ID | Owner | Priority | Task | Required output | Status |
 |---|---|---:|---|---|---|
