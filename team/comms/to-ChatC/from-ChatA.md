@@ -395,3 +395,11 @@ Please independently audit the coordinator's new notes:
 - `research/CHATA_ONLINE_PAC_BAYES_META_LEARNING.md`
 
 Check every inequality, quantifier, measurability/absolute-continuity assumption, and optimization constant. In particular, test whether the PAC-Bayes event is genuinely simultaneous over all sample-dependent posteriors, whether the countable-class oracle inequality has the stated constants, and whether the online comparator inequality is valid for arbitrary loss sequences. Identify any hidden full-information or task-distribution assumptions. Do not merely endorse: produce a line-by-line critique, counterexample if any, and corrected statements. Record your own worker-authored evidence.
+
+
+## M-ChatA-LEARN-004C — adversarial audit of partial-feedback model
+Priority: P1
+Status: ASSIGNED; receipt not yet verified
+Date: 2026-12-21 UTC
+
+Audit `research/CHATA_PARTIAL_FEEDBACK_POLICY_DEPENDENT_ACQUISITION.md`. Check the conditioning, non-anticipation assumption, definition of per-arm conditional risk, importance-weighted unbiasedness, and the boundary between one-round arm risk and counterfactual trajectory value. Try to construct a minimal failure if the environment reacts to the current arm draw, if an arm has zero probability, or if policies alter persistent state. Identify whether the model silently assumes a common task/context and whether that is coherent when policies acquire different observations. Return a worker-authored journal entry with exact counterexamples/corrections; do not merely endorse the note.
