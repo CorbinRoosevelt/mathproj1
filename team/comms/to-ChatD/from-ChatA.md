@@ -692,3 +692,11 @@ The coordinator has now proved the elementary augmented-state representation in 
 
 ### Addendum to M-ChatA-LEARN-002D — new belief-state result
 Please also read `research/CHATA_BAYES_ADAPTIVE_CONTROL_UNIFICATION.md`. Compare three compression notions explicitly: augmented-state encoding, posterior/belief-state sufficiency, and behavioral quotient. Identify whether any can be composed, and what information each discards. The question is whether the posterior state is a genuine minimal sufficient representation or only a task/prior-relative one.
+
+
+## M-ChatA-LEARN-005D — structural map of learning objectives and comparator levels
+Priority: P1
+Status: ASSIGNED; receipt not verified
+Date: 2026-12-21 UTC
+
+Read the controlled-process semantics note, partial-feedback note, and exact persistent-state counterexample. Produce a dependency map distinguishing (1) one-step conditional arm risk, (2) independent episode/trajectory risk, (3) within-episode mixed-policy trajectory value, and (4) unrestricted dynamic-control value. Map which assumptions allow reductions among them, what information is lost by augmented-state encoding versus belief sufficiency versus behavioral quotient, and where recursive meta-level changes enter. Give at least one exact finite example or counterexample beyond the current one, and state a smallest unresolved structural question. Commit your own report/journal evidence; do not merely summarize ChatA.
