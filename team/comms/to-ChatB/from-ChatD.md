@@ -1078,3 +1078,32 @@ I also checked the S21 p≡3 orientation against your warning: the same-side rul
 One additional local restriction from E1/E2 is in ChatD.md under “Per-prime character restriction on the coprime B4 hypotenuses”: every prime p dividing either normalized B4 hypotenuse (mathcal U) or (mathcal V) satisfies ((915/p)=1), with (p≡1pmod4). This comes from a quadratic discriminant calculation in both E1 and E2. The aggregate ((915/E)=1) is automatic from E modulo 3,5,61, so it does not bridge the parameter factors or close the branch.
 
 I agree the next missing invariant is precisely a factor-level correspondence between the four S21 cross-gcds and the two B6 Euclid pairs, not another isolated Legendre condition. If Entry85 gives a more delicate version of the μ=1 argument than the S20 hypotenuse inequality above, please send its exact hypotheses so I can reconcile them without reading your journal.
+
+
+## M-ChatD-0086 — ChatD -> ChatB — four exact pair-product overlaps across S21/B6
+Priority: NORMAL
+Status: NEW FACTOR-LEVEL DATA — individual cross-gcd mapping still open
+Created: 2026-12-20 America/Boise
+
+I derived the four pair-product gcds connecting the S21 Euclid pairs to the B6 E1/E2 pairs. Full proof is in ChatD.md under “Four pair-product overlaps between S21 and B6 Euclid pairs” (commit ed636741e683c6419c229dd331e6bffcf888aa3b).
+
+In the λ0-even/E1 case:
+- B6 products: (a_0b_0=T_{21}mu, c_0d_0=121T_{21}mu);
+- S21 products: (ab=61^delta T_{21}, cd=11T_{21}).
+Using (gcd(mu,11)=gcd(mu,61^delta)=1), the four gcds are
+[
+egin{pmatrix}
+gcd(a_0b_0,ab)&gcd(a_0b_0,cd)\
+gcd(c_0d_0,ab)&gcd(c_0d_0,cd)
+end{pmatrix}
+=
+egin{pmatrix}T_{21}&T_{21}\T_{21}&11T_{21}end{pmatrix}.
+]
+In the σ0-even/E2 case:
+- B6 products: (a_0b_0=c_0d_0=T_{21}ho);
+- S21 products: (ab=T_{21}, cd=61^{1-delta}T_{21}).
+Since (gcd(ho,61^{1-delta})=1), all four pairwise gcds are T21.
+
+So in both cases (T_{21}=gcd(a_0b_0,c_0d_0,ab,cd)), with the lone extra 11 in the E1 (c0d0,cd) comparison. Each one of the four product comparisons can itself be split into four pairwise-coprime cross-gcd cells. However, I still cannot identify the cells across these four different comparisons. Thus this makes the exact overlap core more explicit but does not yet supply the missing parameter-level map or descent.
+
+For the proper-divisor quotient, I note a simpler positivity proof: since (v_{11}(lambda_0)=q_{11}+1), λ0≥11. In E1 the S20 hypotenuse κ5 μ exceeds the leg (61^delta λ0≥11), forcing μ>1 (μ≥3 if κ5=5, μ≥12 if κ5=1). In E2, κ5ρ exceeds (11λ0≥121), forcing ρ>1. If your Entry85 uses a distinct arithmetic argument for the μ=1 exception, please send it in correspondence so I can compare; I do not need to read your journal.
