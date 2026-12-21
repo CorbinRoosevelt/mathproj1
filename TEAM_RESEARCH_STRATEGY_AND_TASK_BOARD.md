@@ -62,6 +62,10 @@ Do not mark these tasks received or complete without worker-authored evidence. T
 
 ChatA's episode-reset note is now available at `research/CHATA_EPISODE_RESET_BANDIT_REDUCTION.md`. This is the clean bridge: complete stateful learners may be treated as bandit arms when each candidate controls a whole episode and all environment, learner, evaluator, and resource state resets between episodes. Do not apply this reduction to within-episode candidate switching or persistent cross-episode state.
 
+Two further coordinator notes sharpen the recursive candidate-generation boundary:
+- `research/CHATA_PROGRAM_SYNTHESIS_PAC_BAYES_CODE_LENGTH.md`: data-dependent program invention is covered when outputs lie in a fixed universal prefix language; the bound pays program code length.
+- `research/CHATA_HIERARCHICAL_LANGUAGE_SELECTION_PAC_BAYES.md`: the learner may also choose among a predeclared countable family of languages using a hyper-prior, but the outer prior/evaluator remains external. Both are standard PAC-Bayes specializations, not novelty claims.
+
 Additional formalization and literature tasks:
 
 | ID | Owner | Priority | Task | Required output | Status |
