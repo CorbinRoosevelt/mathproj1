@@ -62,5 +62,22 @@ class InquiryBenchmarkTests(unittest.TestCase):
         self.assertEqual(len(episode.generate_hypotheses()), 2)
 
 
+class TaskGeneratorTests(unittest.TestCase):
+    def test_seed_reproducibility(self):
+        from research.epistemic_inquiry_task_generator import sample_tasks
+        self.assertEqual(sample_tasks(2026, 20), sample_tasks(2026, 20))
+
+    def test_stratum_conditioned_route_extremes(self):
+        from research.epistemic_inquiry_task_generator import TaskLaw, sample_tasks
+        all_a_temporary = sample_tasks(
+            1, 10, TaskLaw(p_stratum_a=1, p_temporary_a=1, p_temporary_b=0)
+        )
+        self.assertTrue(all(t.stratum == "A" and t.route_type == "temporary" for t in all_a_temporary))
+        all_b_exhausted = sample_tasks(
+            1, 10, TaskLaw(p_stratum_a=0, p_temporary_a=1, p_temporary_b=0)
+        )
+        self.assertTrue(all(t.stratum == "B" and t.route_type == "exhausted" for t in all_b_exhausted))
+
+
 if __name__ == "__main__":
     unittest.main()
