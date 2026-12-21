@@ -2090,3 +2090,16 @@ Added `.github/workflows/epistemic-benchmark-tests.yml` to run `python -m unitte
 Commits: workflow `5680b1501dc4cd053d0b7407f0b675de18577080`; task-board update `8a3b39eadfe8107f1fcc3d36be52626901548f0e`.
 
 **Next task:** add target-distribution weighting and uncertainty intervals to the policy evaluator; then test policy-ranking reversal under route-prevalence shift, while separating sampling uncertainty from structural non-identification.
+
+
+## Entry 88 — 2026-12-21: target-weighted policy evaluation and sequential bootstrap
+
+Extended the evaluator with target stratum weights, target-weighted cost and route-prevalence estimates, and percentile uncertainty intervals. The bootstrap now resamples tasks within each observed stratum and re-executes the policy on each resampled sequence. This avoids treating realized costs from an adaptive learner as independent after its method state has been updated by earlier tasks.
+
+A new exact ranking-reversal test compares A-temporary and B-exhausted strata. Under equal target weights, direct search costs (12/5) and calibrated probing costs (49/20), so direct wins. Under target weights concentrated on A, calibrated probing costs (21/10), so probing wins. This is a concrete demonstration that method quality is distribution-relative.
+
+The evaluator suppresses target-weighted route-prevalence estimates/intervals when a target-positive stratum lacks coverage or overlap. Bootstrap intervals quantify sampling variation under the specified design; they do not fix structural non-identification or unmeasured confounding. Exact cost/weight arithmetic was independently checked in-session.
+
+Commits: initial target weighting `3ce5b43ab5dddcc59d183ec1b06e14e4c19bb1ff`; sequential bootstrap `78d84084a0cc17c1d3bc5f8752fca08100265858`; ranking tests `733653a002cbce2794f0dc03c47672c89a1ae7f4`; route interval test `62fae4269dd0ab68737c464331b6826fea81db52`; bootstrap validation `808cc9f52665357b257e5adb5f2f4081bbc97993`; spec `ff8bf6e69ebca0d1154442725320db9ee6066340`; task board `844e41ef2492fe1fbf12a82cfb749dca371d6f01`.
+
+**Next task:** add an explicit censoring/observation channel to the executable benchmark and test that censored outcomes remain unresolved rather than being treated as negative evidence.
