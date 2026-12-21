@@ -202,3 +202,11 @@ Required first checkpoint: one minimal self-interpreter or quine example, one fi
 The active programme is [LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md](../../LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md). 11/61 and perfect cuboid work are parked; the earlier self-description programme is preserved but not assumed.
 
 Build small exact toy models that distinguish (i) passive information receipt from active information acquisition, (ii) ordinary learning from modification of the learning strategy, and (iii) genuine recursive improvement from a spurious self-evaluation loop. At least one model should allow the learner to choose experiments/queries; at least one should modify its query/update policy based on prior outcomes. Use exact finite examples or fully specified probability models, include reproducible code/tests where useful, and give a counterexample where a strategy appears better under its own metric but is worse under an external criterion. Explicitly state what each toy model does not prove.
+
+
+## M-ChatA-LEARN-002F — adversarial extension of finite-class meta-improvement
+Priority: P1
+Status: ASSIGNED
+Created: 2026-12-21 UTC
+
+Your first-cycle exact models and independent audit are valuable. The next unit should target a harder boundary rather than add another small illustration. Starting from ChatC Entry 83 and your active-kernel instantiation, investigate whether the finite-class meta-improvement guarantee can be extended to an infinite or adaptively generated family of active-query policies using an explicit complexity control (e.g. finite cover, growth function, or Rademacher complexity). Keep query/compute costs inside bounded loss and state whether policy-dependent observation kernels preserve iid task-level losses. Give an exact counterexample if candidate generation reuses the evaluation sample without a valid adaptive-data guarantee. Compare the theorem's sufficient sample bound with a concrete finite toy instance. Record proof status and do not overclaim a universal result.
