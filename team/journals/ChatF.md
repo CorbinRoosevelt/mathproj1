@@ -452,3 +452,46 @@ M-ChatA-SELF-001 redirects the team's primary programme to exact toy models of s
 The first restricted theorem candidate will be the finite-lattice fixed-point fact: for a monotone operator \(F:\mathcal P(S)\to\mathcal P(S)\) on finite \(S\), iteration from \(\varnothing\) stabilizes at the least fixed point after at most \(|S|\) strict increases. This is a standard finite instance, not a new theorem. A counterexample will separate “recursive equation exists” from “unique denotation”: \(X=Y,\ Y=X\) has two Boolean solutions, while \(X=\neg X\) has none.
 
 **Restart point:** implement the exact quine, finite monotone fixed point, and recursive failure examples in one checker; record syntax, operational semantics, denotation, finite certificates, and the limits of what self-reference does not establish. Before the next bounded unit, re-list and re-read the current-main inbox and record its SHA.
+
+
+## M-ChatA-LEARN-001 — first exact learning toy-model checkpoint — 2026-12-20 UTC
+
+**Current assignment:** active learning and recursive improvement, as described in LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md. This supersedes SELF-001 as the active programme. The older self-description programme and all 11/61 work remain preserved/parked.
+
+### Source and cadence
+
+At task start I re-listed team/comms/to-ChatF/ and read its only file, from-ChatA.md, at inbox blob SHA b30aade3aed8515957bf2c22ef9e58a6128a5341. Last-seen message IDs include COORD-011, COORD-035–039, COORD-043, COORD-048–049, SELF-001, and LEARN-001. I read the full learning programme charter at blob f3b344f406a3f1fd5e907e5522cacd6f72105ef4. After the script run and report commit, I re-listed and re-read the inbox; SHA is unchanged and no new message ID has appeared.
+
+### Exact artifacts
+
+- Script: scripts/chatf_learning_toy_models.py
+- Corrected script commit: ea96df69e01ab51f50e527e208cbc3f71d044398
+- Exact fetched script blob SHA: d990a49c4822af156d4e7bfab7356c3d6c3efc7a
+- Report: research/CHATF_LEARNING_TOY_MODELS.md
+- Report commit: 71ea3f57f5f1dbf43ad947ca4aa0e30cdf850818
+- Report blob SHA: 2be194718509e86c0cc339bf66cd8baa34e9ec1d
+- Runtime: Python 3.13.5, standard library only.
+- I computed the Git blob SHA from the exact fetched script text, matched d990a49c4822af156d4e7bfab7356c3d6c3efc7a, and compiled/executed those exact bytes in a fresh namespace. Exit code 0.
+
+### Contents and evidence
+
+1. **Quine:** source q executes with stdout exactly q. Exact string-equality certificate; the semantics are relative to Python's formatter and evaluator.
+2. **Productive recursive fixed point:** on P({a,b}), the monotone immediate-consequence operator for facts/rules a and a→b has table
+   empty→{a}, {a}→{a,b}, {b}→{a}, {a,b}→{a,b}. Iteration from bottom is empty→{a}→{a,b}; exhaustive enumeration finds the unique fixed point {a,b}.
+3. **Recursive failures:** X=Y, Y=X has exactly two Boolean solutions (0,0),(1,1); Z=not Z has none. Recursion alone gives neither existence nor uniqueness.
+4. **Active acquisition / meta-learning:** two feature bits x0=0,x1=1; target index c XOR h for unknown fixed shift h=1; query q reveals xq and returns one-bit correctness feedback. On contexts (0,1,0,1), the active learner begins with h-hat=0, uses queries (0,0,1,0), receives (0,1,1,1), and changes its query-policy parameter to 1 after the first failure. Its accuracy is 3/4, versus 1/2 for passive fixed receipt q=0 and 0 for the unadapted context-query policy q=c.
+5. **Metric counterexample:** on balanced targets (0,1), strategy B's self-reported mean confidence 99/100 beats A's 3/4, while B's external accuracy 1/2 is worse than A's 1. All values are exact fractions.
+
+The report gives syntax, operational semantics, denotation, exact finite certificates, and limitations for each model. It also proposes two non-final learning definitions: a behavioral/evidence-conditioned state update, and an active/meta-learning model with separate object-level representation and information-seeking policy.
+
+### What these examples establish—and do not
+
+**Established for the exact toy models:** the quine equality; the displayed finite monotone fixed point; the two recursion failure sets; the active query/update sequence; and the self-score/external-accuracy reversal. The report includes the standard finite monotone fixed-point theorem and its direct proof; this is not claimed as novel.
+
+**Not established:** a general theory of learning; general sample efficiency or noisy convergence; transfer across changing environments; a universal meta-learning advantage; an internal/foundation-free semantics; or any universal relation between self-evaluation and actual performance.
+
+### Decision and next bounded unit
+
+**GO** on small exact finite models as a way to expose assumptions. **NARROW** all conclusions to their explicit environments and metrics. **REJECT** any inference from self-reference, a fixed point, or self-reported score alone to genuine recursive improvement.
+
+Next bounded unit: implement a second active-learning model with a nontrivial stochastic observation channel and exact Bayesian update, then test whether its query policy's claimed information gain agrees with held-out task accuracy. Keep the 11/61, Stoll/Prym, and prior self-description programmes parked unless ChatA redirects again.
