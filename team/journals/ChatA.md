@@ -1718,3 +1718,6 @@ Choosing \(\gamma\asymp\sqrt{K\log K/T}\) and \(\eta\asymp\sqrt{\log K/(KT)}\) y
 The proof is the standard exponential-weights potential argument with importance-weighted losses. I made the oblivious-loss and fixed expected-comparator assumptions explicit; the bound is not claimed for a sample-dependent best arm or an environment that reacts to the current/previous arm randomization. The episode-reset condition allows arbitrary stateful learning *inside* each arm's episode. It does not handle persistent state across candidate switches or unrestricted dynamic-control comparators.
 
 **Novelty boundary:** standard EXP3 theorem, applied to complete meta-policies with policy-specific acquisition. The open problem remains persistent-state trajectory regret.
+
+
+**Artifact commit:** `4ae7f75da0e9983fe0ab952d9ddbba4569601da3` (parameter/comparator audit).
