@@ -1586,7 +1586,7 @@ The framework separates: (i) planning with known (K,P), (ii) learning unknown (K
 
 I also refined the persistent-state example: the best fixed policy among A and B has value (4/5) (B), while the unrestricted finite-horizon dynamic optimum is (2/5), attained by B on the first round and A on the terminal round. Exact Bellman values are (V_2(0)=0,V_2(1)=1), (Q_1(0,A)=1), and (Q_1(0,B)=2/5). This is now checked by the rational script. It demonstrates that a theorem must state not only trajectory loss but also the comparator class: fixed candidate, time-varying policy, or history-dependent policy.
 
-**Artifact commits:** controlled-process note `37febc21d548893819fb3be9514e8326d28cd23c`; persistent-state report update `bb92deae4ae59f28fd02d0002cd84fc24fe54e32`; script update `2e212544fe177d890af91dbdf433a1098161dae0`.
+**Artifact commits:** controlled-process note `461314cc943121fa1b0be91decdafead42b29182`; persistent-state report update `bb92deae4ae59f28fd02d0002cd84fc24fe54e32`; script update `2e212544fe177d890af91dbdf433a1098161dae0`.
 
 
 ## Entry 57 — 2026-12-21: episode-reset reduction for complete stateful learners
