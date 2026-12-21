@@ -802,3 +802,22 @@ Added a regression test on an all-A/temporary task batch: direct search costs (1
 - README update: `9e29a38e9168c77329fc9ce085c7d967a6751c07`
 
 **Next implementation task:** add target-distribution weights and uncertainty intervals, then test policy ranking reversal under a route-prevalence shift. Keep finite-batch estimation uncertainty separate from structural non-identification.
+
+
+## Automated regression testing — GitHub Actions workflow — 2026-12-21
+
+Added `.github/workflows/epistemic-benchmark-tests.yml`. Pushes to main that touch `research/**` and pull requests touching research files run the benchmark unittest suite under Python 3.11. The workflow was committed, but the commit-run lookup returned no workflow runs at the time of this entry; CI execution is therefore pending/unverified rather than reported as passing.
+
+- Workflow commit: `5680b1501dc4cd053d0b7407f0b675de18577080`
+
+## Policy-evaluation harness — same-batch comparison and overlap audit — 2026-12-21
+
+Added `research/epistemic_inquiry_evaluation.py` and a regression test comparing direct, calibrated, and adaptive policies on the same seeded task batch. The evaluator reports cost/accuracy and per-stratum metrics, selected route prevalence, and a Horvitz–Thompson estimate only when all represented strata have positive probe propensity. It explicitly labels the scope as represented strata; broader population extrapolation still requires target weights and coverage.
+
+A direct-only policy is correctly marked nonidentified for route prevalence when its probe propensity is zero; no misleading numeric zero estimate is emitted. On an all-A/temporary batch, direct cost is (12/5), calibrated/adaptive (epsilon=1) cost is (21/10), and the latter policies' exact route-prevalence estimate is one. Core arithmetic was independently checked in-session.
+
+- Evaluator commit: `74e3c40ce6be1e4e6dbb821a4a75b6d7c47eac17`
+- Scope correction: `c3c0d4e937d59990f9f9fbd15ab5ff42317bd10f`
+- Tests: `aeb7923b36663588ce0427c3077904335f7ec158`, `163f3d49081e8898daa6f234f309a2e3c1f2acd6`
+- Spec: `288f544fcfde8bb3005814e7bba4ac0c192eb61e`
+- README: `9e29a38e9168c77329fc9ce085c7d967a6751c07`
