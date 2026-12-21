@@ -70,7 +70,7 @@ Two further coordinator notes sharpen the recursive candidate-generation boundar
 - `research/CHATA_COUNTABLE_META_POLICY_ASYMPTOTIC_ORACLE_CONSISTENCY.md`: with iid tasks from a fixed distribution, bounded loss, full-support prior on a countable class, and vanishing optimization error, penalized selection converges almost surely to the class's infimum risk. This is conditional oracle consistency, not distribution-free universality.
 - `research/CHATA_COORDINATOR_SYNTHESIS_LEARNING_RECURSIVE_IMPROVEMENT_2026-12-21.md`: integrated synthesis and current GO/NARROW/REJECT decisions; the main open bottleneck is trajectory-level guarantees under persistent state and policy-dependent partial feedback.
 - `research/CHATA_UNIVERSAL_MACHINE_INVARIANCE_META_LEARNING.md`: for a common computable policy class, universal prefix-machine code penalties differ only by additive compiler constants, so the asymptotic oracle benchmark is invariant; strict machine-specific resource caps remain a caveat.
-- `research/CHATA_EXP3_COMPLETE_META_POLICIES_EPISODE_RESET.md`: standard EXP3 with explicit importance-weighted proof gives expected (O(\sqrt{KT\log K})) regret over a finite class of complete stateful learners when each learner controls a reset episode; it does not cover persistent state across candidate switches.
+- \`research/CHATA_EXP3_COMPLETE_META_POLICIES_EPISODE_RESET.md\`: standard EXP3 with explicit importance-weighted proof gives expected \(O(\sqrt{KT\log K})\) regret over a finite class of complete stateful learners when each learner controls a reset episode; it does not cover persistent state across candidate switches.
 
 Additional formalization and literature tasks:
 
