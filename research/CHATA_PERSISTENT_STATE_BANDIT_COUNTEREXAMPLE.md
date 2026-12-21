@@ -52,6 +52,7 @@ Run:
 
 Expected exact output:
 \`\`\`
+enumerated sensor trajectory expectations: [Fraction(3, 5), Fraction(1, 2), Fraction(3, 10), Fraction(3, 10)]
 Bellman terminal values: {0: Fraction(0, 1), 1: Fraction(1, 1)}
 first-step Q values (A, B), optimal value: 1 2/5 2/5
 one-use perfect sensor vs persistent noisy sensor: 1/20 1/4
@@ -123,4 +124,4 @@ J(AB)=J(BA)=1/20+1/4=3/10.
 \]
 This makes the comparator distinction concrete in an information-acquisition setting: best fixed sensor has value \(1/2\), while a time-varying policy that schedules the scarce perfect query has value \(3/10\).
 
-The script computes these expectations exactly with rational arithmetic. The model is deliberately simple: fresh independent target bits, a one-use resource, and two explicitly specified observation channels. It is not a general theorem about optimal query schedules.
+The script computes these expectations exactly with rational arithmetic and independently enumerates all hidden-bit and signal outcomes to verify the same totals. The model is deliberately simple: fresh independent target bits, a one-use resource, and two explicitly specified observation channels. It is not a general theorem about optimal query schedules.
