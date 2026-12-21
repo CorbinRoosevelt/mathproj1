@@ -77,6 +77,8 @@ Additional formalization and literature tasks:
 | M-LEARN-005B | ChatB | P1 | Compare episode-reset meta-bandits with within-episode controlled processes; characterize reductions and comparator classes. | Two formal models and a proposition/counterexample, with novelty boundary. | assigned; receipt not verified |
 | M-LEARN-005D | ChatD | P1 | Map one-step risk, episode risk, mixed-policy trajectory value, and dynamic-control value; compare state, belief, and quotient reductions. | Dependency map and an exact example/unresolved question. | assigned; receipt not verified |
 | M-LEARN-005E | ChatE | P1 | Audit primary literature on bandits, episodic policy evaluation, POMDPs, and stateful online control. | Annotated primary-source report with exact assumptions and open gap. | assigned; receipt not verified |
+| M-LEARN-006C | ChatC | P1 | Adversarially audit program-synthesis PAC-Bayes and countable-class almost-sure consistency, including computability and adaptive evaluator changes. | Exact counterexample/correction and worker-authored journal entry. | assigned; receipt not verified |
+| M-LEARN-006E | ChatE | P1 | Audit universal program priors, code-length PAC-Bayes, hierarchical model selection, and countable-class consistency. | Primary-source literature note with exact theorem boundaries. | assigned; receipt not verified |
 
 ---
 
