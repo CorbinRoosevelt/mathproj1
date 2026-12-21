@@ -1904,3 +1904,20 @@ The exact rational script `research/scripts/epistemic_inquiry_selection_bias.py`
 Commits: script `f7a5675150669ec63e2bfe13e12e60562784f116`; note `a828cc42bd5100e0ceece8d42e34fcf2883eaa0a`; README `36807295d4059ef25645144db5e387e342f3e3cb`; task board `ccc39371f8ff4f05477d60755abc598453e38994`.
 
 **Next task:** build a sequential model where the learner's own query policy affects the observation law. Keep distinct the population task distribution, the policy-selected observation distribution, and the counterfactual outcome law under alternative acquisition policies. Establish what conditional models or randomized exploration are sufficient for identifying policy value.
+
+
+## Entry 75 — 2026-12-21: randomized exploration and identification under selected inquiry
+
+Advanced the selection-bias analysis from a static counterexample to a design-based identification calculation. The model keeps three objects separate: the population task law, the selected observation law induced by the current inquiry policy, and the counterfactual policy-value law.
+
+With two equally common strata, temporary-route prevalence (9/10) in A and (1/10) in B, and known randomized probe propensities (e(A)=9/10,e(B)=1/10), the population prevalence is (1/2), while the selected sample prevalence is (41/50). The Horvitz–Thompson statistic (I(mathrm{probe})T/e(X)) has exact expectation (1/2), recovering the population rate under randomization conditional on observed stratum and positive propensities. This is an expectation identity, not finite-sample exact recovery.
+
+Preserving strata gives a conditional method policy (probe A, direct-query B) with exact expected cost (457/200). Setting the B propensity to zero destroys identification: two different B route rates induce the same selected observations.
+
+Artifacts:
+- `research/SEQUENTIAL_INQUIRY_RANDOMIZED_EXPLORATION_IDENTIFICATION.md`
+- `research/scripts/epistemic_inquiry_sequential_identification.py`
+
+The core exact-rational calculations were executed independently in-session and passed. The script is a reproducibility artifact. Full repo commits: script `41975fff21ba8e39c8e34862df3f6d9c0139b700`; note `8988d3676059187d1a82a367e81a42ad6fa490d7`; README `0ad79887b3a5fb70e768adb7ebf27b3a8f8cb8d0`; task board `0cab47880393ac783739b650858de0742368530a`.
+
+**Next task:** construct a two-step adaptive inquiry process with history-dependent propensities. Prove a sequential weighting identity under explicit assumptions, then exhibit failure when propensities are unlogged or positivity is violated.
