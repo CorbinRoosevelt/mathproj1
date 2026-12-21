@@ -1921,3 +1921,24 @@ Artifacts:
 The core exact-rational calculations were executed independently in-session and passed. The script is a reproducibility artifact. Full repo commits: script `41975fff21ba8e39c8e34862df3f6d9c0139b700`; note `8988d3676059187d1a82a367e81a42ad6fa490d7`; README `0ad79887b3a5fb70e768adb7ebf27b3a8f8cb8d0`; task board `0cab47880393ac783739b650858de0742368530a`.
 
 **Next task:** construct a two-step adaptive inquiry process with history-dependent propensities. Prove a sequential weighting identity under explicit assumptions, then exhibit failure when propensities are unlogged or positivity is violated.
+
+
+## Entry 76 — 2026-12-21: two-stage adaptive inquiry and sequential weighting
+
+Built a two-decision exact model with a history-dependent behavior policy:
+[
+b_1(1)=\tfrac12,quad b_2(1\mid A_1=1)=\tfrac34,quad b_2(1\mid A_1=0)=\tfrac14.
+]
+The target policy deterministically selects path (1,1), and the potential reward is (Y(a_1,a_2)=a_1a_2). The behavior mean is (3/8); the target path occurs with probability (3/8), so the sequential likelihood ratio is (8/3). Exact reweighting gives target value one.
+
+The note records the assumptions needed for the change-of-measure argument: consistency, sequential exchangeability, positivity at every target-relevant history, and correctly logged/estimated behavior propensities. A zero-support behavior policy makes the target path unobserved; two potential-outcome worlds then have identical observed distributions but different target values. Without propensity logs, even a supported path has an unknown likelihood ratio.
+
+Artifacts:
+- `research/TWO_STAGE_ADAPTIVE_INQUIRY_SEQUENTIAL_WEIGHTING.md`
+- `research/scripts/sequential_inquiry_importance_weighting.py`
+
+The exact-rational calculations were executed independently in-session and passed. The script had a corrected zero-support observed-reward assertion before the derivation was committed.
+
+Commits: script `3de336d28e19cdb3431c5e78702ab99fe5e720c6`, correction `ae0902473be197a300ef4e504e6053ede8d5584c`, note `6fdcc62cd0dcafb73dc77bf6d02a609d3ced11dd`, README `4582748dbec4545bf2e490df705063ec5c291a4e`, task board `f73cd2a33d4e0f4c5df25f721cb7cec69af8a5a1`.
+
+**Next task:** generalize to a finite-horizon stateful inquiry process. State updates, action availability, and adaptive stopping must be represented explicitly. Prove the pathwise weighting identity under sequential assumptions and state what breaks with censoring or unlogged stopping.
