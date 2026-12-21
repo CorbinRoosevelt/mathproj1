@@ -6252,3 +6252,64 @@ The remaining face diagonal
 is not known to be integral. Thus this is a three-diagonal box, not a perfect cuboid and not a solution of the remaining branch by itself.
 
 **Audit verdict:** ChatB's formulas for (kappa_5mathcal U,kappa_5mathcal V), the sum/difference expressions, and (gcd(mathcal U,mathcal V)=1) all check under S18/S20. The E1/E2 parameter hypotenuses are coprime. I have not found an additional parameter-allocation contradiction from this gcd alone.
+
+
+### Per-prime character restriction on the coprime B4 hypotenuses
+The E1/E2 parameterization and (gcd(\mathcal U,\mathcal V)=1) yield a further necessary condition on every prime divisor of (E=\mathcal U\mathcal V). Namely,
+\[
+\boxed{p\mid\mathcal U\mathcal V\quad\Longrightarrow\quad
+p\equiv1\pmod4,\qquad
+\left(\frac{915}{p}\right)=1,}
+\]
+where (915=3\cdot5\cdot61). This is proved directly from E1/E2 and the common-leg parameterizations; it is not a finite-search observation.
+
+First (E=m^2+n^2) is odd, and (\gcd(E,Q)=1): if a prime divided both E and Q, the identity (E^2-P^2=121Q^2) would force it to divide P, contradicting (gcd(P,Q)=1). Also (11\nmid E), since (11\nmid P) and (E^2\equiv P^2\pmod{11}). Since (3,5,61\mid Q), none of (2,3,5,11,61) divides E.
+
+Every prime p dividing either normalized hypotenuse is a prime divisor of a primitive sum of two coprime squares, so p is odd and (p\equiv1\pmod4). It remains to show ((915/p)=1). Use the E1/E2 notation below, with the two B4 Euclid pairs ((a_0,b_0)), ((c_0,d_0)).
+
+**Case R even (E1).** We have
+\[
+L=a_0^2-b_0^2=c_0^2-d_0^2,qquad
+c_0d_0=121a_0b_0,
+\]
+and (mathcal V=a_0^2+b_0^2, mathcal U=c_0^2+d_0^2).
+
+- If (p\mid\mathcal V), put (x=a_0/b_0), (y=c_0/d_0) in (mathbb F_p). Then (x^2=-1), while (c_0d_0=121a_0b_0) and equality of differences give
+  [
+  121(y-y^{-1})=x-x^{-1}=2x.
+  ]
+  Thus (y) satisfies (y^2-(2x/121)y-1=0), whose discriminant is
+  [
+  (2x/121)^2+4=4(1-1/121^2)=64\cdot915/121^2.
+  ]
+  Since p avoids 2,11,61, the squareclass of this discriminant is 915, which must be a quadratic residue.
+- If (p\mid\mathcal U), then (y^2=-1). The same product and difference equations give (x-x^{-1}=242y), so x satisfies (x^2-242yx-1=0), with discriminant
+  [
+  242^2y^2+4=-64\cdot915.
+  ]
+  Since (p\equiv1\pmod4), (-1) is a square, so again ((915/p)=1).
+
+**Case L even (E2).** Here
+\[
+R=a_0^2-b_0^2,qquad
+121R=c_0^2-d_0^2,qquad
+c_0d_0=a_0b_0.
+\]
+- If (p\mid\mathcal V), then (x=a_0/b_0) has (x^2=-1), and (y=c_0/d_0) satisfies (y-y^{-1}=121(x-x^{-1})=242x). Its quadratic discriminant is (-64\cdot915).
+- If (p\mid\mathcal U), then (y=c_0/d_0) has (y^2=-1), and the equations give (x-x^{-1}=2y/121). The discriminant for x is (64\cdot915/121^2).
+
+In both cases the same condition ((915/p)=1) follows. The coprimality (gcd(\mathcal U,\mathcal V)=1) ensures the prime factors of E are partitioned between these two hypotenuses; every such prime has the stated character.
+
+### Aggregate reciprocity check: the new per-prime condition gives no global Jacobi obstruction
+The prime-by-prime condition is consistent with the direct Jacobi value. All prime divisors of E are (1\pmod4), so (E\equiv1\pmod4). Quadratic reciprocity gives
+\[
+\left(\frac{915}{E}\right)=
+\left(\frac{E}{915}\right)
+=
+\left(\frac{E}{3}\right)
+\left(\frac{E}{5}\right)
+\left(\frac{E}{61}\right).
+\]
+Exactly one of m,n is divisible by each of 3,5,61 (from (3,5,61\mid Q), (11Q=2mn), and (gcd(m,n)=1)), so E is a nonzero square modulo each of these primes. Thus the right side equals (1). The product condition is therefore automatic globally; the new content is the per-prime restriction on each individual factor of (mathcal Umathcal V), not an aggregate contradiction.
+
+This does not yet determine which of the two B4 hypotenuses receives a given allowed prime, nor does it constrain the missing face diagonal of the three-diagonal box. The full branch remains unresolved.
