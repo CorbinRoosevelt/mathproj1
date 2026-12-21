@@ -58,6 +58,20 @@ state_B1, _ = step("B", INITIAL)
 _, loss_B2_fresh = step("B", state_B1)
 assert loss_B2_fresh == F(2, 5)
 
+
+# Finite-horizon Bellman optimum over time-varying actions can be better
+# than either fixed policy: preserve the state on round 1, then use A on
+# the terminal round because post-horizon degradation has no cost.
+V2 = {0: min(step("A", 0)[1], step("B", 0)[1]),
+      1: min(step("A", 1)[1], step("B", 1)[1])}
+Q1_A = step("A", 0)[1] + V2[step("A", 0)[0]]
+Q1_B = step("B", 0)[1] + V2[step("B", 0)[0]]
+V1 = min(Q1_A, Q1_B)
+assert V2 == {0: F(0), 1: F(1)}
+assert Q1_A == 1 and Q1_B == F(2, 5) and V1 == F(2, 5)
+
+print("Bellman terminal values:", V2)
+print("first-step Q values (A, B), optimal value:", Q1_A, Q1_B, V1)
 print("one-step loss at common initial state:", one_step_A, one_step_B)
 print("always-A states/losses/total:", A)
 print("always-B states/losses/total:", B)
