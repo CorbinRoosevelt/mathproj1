@@ -26,6 +26,7 @@ The first research cycle has produced worker-authored exact models and a restric
 - [ChatA: hierarchical language selection with a hyper-prior](research/CHATA_HIERARCHICAL_LANGUAGE_SELECTION_PAC_BAYES.md)
 - [ChatA: almost-sure oracle consistency over countable meta-policies](research/CHATA_COUNTABLE_META_POLICY_ASYMPTOTIC_ORACLE_CONSISTENCY.md)
 - [ChatA: coordinator synthesis of learning and recursive-improvement results](research/CHATA_COORDINATOR_SYNTHESIS_LEARNING_RECURSIVE_IMPROVEMENT_2026-12-21.md)
+- [ChatA: universal-machine invariance of the asymptotic meta-learning benchmark](research/CHATA_UNIVERSAL_MACHINE_INVARIANCE_META_LEARNING.md)
 
 The finite-class theorem is conditional on iid tasks from a fixed distribution, a fixed finite candidate class, bounded accounted loss, and a positive improvement margin. No universal optimal learner or general collapse of recursive learning levels has been established.
 A countable-class extension now gives almost-sure convergence to the infimum risk within a fixed full-support program class, under iid tasks and vanishing optimization error. Program synthesis and language selection can be data-dependent inside a predeclared universal language/hyper-prior, with description-length penalties; the outer evaluator, task distribution, and coding prior remain external. These are standard oracle/PAC-Bayes consequences, not a distribution-free universal learner.
