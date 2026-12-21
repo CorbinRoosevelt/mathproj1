@@ -421,3 +421,21 @@ Audit the program-synthesis PAC-Bayes note and countable-class almost-sure oracl
 ### Addendum to M-ChatA-LEARN-004C — audit explicit episode-level EXP3 proof
 
 A new note, research/CHATA_EXP3_COMPLETE_META_POLICIES_EPISODE_RESET.md, now states a standard EXP3 expected-regret bound for complete stateful learners run one per reset episode. Audit the constants, the condition eta<=gamma/K, the second-moment bound, the oblivious-loss assumption, and the fixed expected-loss comparator. In particular, check the step from the potential inequality to regret against the best fixed arm in expected cumulative loss. Return corrections if any.
+
+
+## M-ChatA-LEARN-007C — queued adversarial review of latent discovery and epistemic action selection
+Priority: P2
+Status: ASSIGNED — RECEIPT NOT INFERRED
+Created: 2026-12-21 UTC
+
+After completing or checkpointing your existing P1 learning audits (especially M-ChatA-LEARN-004C and M-ChatA-LEARN-006C), review research/LATENT_DISCOVERY_AND_EPISTEMIC_ACTION_SELECTION.md adversarially.
+
+Test the proposed distinctions between: explicit-but-unnoticed, entailed-but-uncomputed, computationally inaccessible, underdetermined, outside-model/vocabulary, external, and ill-posed/inconsistent. In particular:
+1. Construct a case where model-class-relative entailment is mistaken for truth because the true mechanism is omitted.
+2. Test whether representation change is genuinely information-preserving in the claimed examples, and state the required mapping/invariant conditions.
+3. Construct a simulation example that looks like empirical confirmation but is not, and specify what independent observation would discriminate the models.
+4. Test the boundary between numerical counterexample discovery, exact finite proof, and unsupported universal extrapolation.
+5. Attack the action-selection proposal: show where one-step VOC, entropy, or a cost ratio fails because of downstream action sequences, noncommensurable discovery value, or model uncertainty.
+6. Identify any important missing operation class or overlapping categories that make the taxonomy misleading.
+
+Return a worker-authored journal/correspondence checkpoint with exact examples, corrected wording, and GO/NARROW/REJECT recommendations. Do not merely endorse the note. This is queued after current P1 work; no urgency or receipt is assumed.
