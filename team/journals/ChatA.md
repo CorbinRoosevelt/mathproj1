@@ -1799,3 +1799,22 @@ Important boundary: this controls optimal values, not automatically the performa
 **Decision:** retain both exact and approximate tracks. Exact finite index is the stronger collapse target; compact regularity may give finite ε-descriptions where exact collapse is impossible. Next derive the Bayesian-update constant rigorously, or find a counterexample to uniform Lipschitzness in the chosen metric.
 
 Artifact commit: `1f1d64d55b44304136aeda4b843d7ed3218227b9`. README: `1d59ca74502399f17db514382ac0c74c863542b0`. Task board: `5b68632f1e96dd31463329cf4684c4d74ef6eb46`.
+
+
+## Entry 70 — 2026-12-21: explicit compact-belief constants
+
+I pushed the approximate track one step further. For Bernoulli latent parameters restricted to K=[δ,1−δ], the belief space P(K) is compact in W1. The Bayesian posterior maps T1(b)∝θb and T0(b)∝(1−θ)b have normalizers at least δ. A Kantorovich-dual ratio estimate gives the conservative update bound
+[
+W_1(T_y(b),T_y(c))le(2/δ+1/δ^2)W_1(b,c).
+]
+The stochastic belief-transition kernel mixes the two posterior branches with weights p_b and 1−p_b; coupling common branch mass and bounding the unmatched mass gives
+[
+L_Ple1+2/δ+1/δ^2.
+]
+Thus the preceding finite-net value theorem applies if γ(1+2/δ+1/δ²)<1 and the belief reward is Lipschitz. The discount restriction is strong and only sufficient.
+
+I also gave a constructive covering bound. With D=1−2δ, m=ceil(2D/ε), and L=ceil(2m/ε), a finite ε-net for P(K) can be chosen with at most (L+m)^m points by discretizing support locations and then the probability simplex. This makes the approximate finite representation explicit rather than relying only on compactness.
+
+**Boundary:** the exact Beta posterior family remains infinite and pairwise distinguishable. The result is a finite ε-abstraction with value error, not exact collapse. The Wasserstein constants are conservative; tightening them or finding a better metric is a meaningful next step.
+
+Updated artifact commit: `a4911925b4df78af6294eb776f4e702d030e7d9f`. Task-board update: `3e810496ca0227920e604df71c233aa14a84412c`.
