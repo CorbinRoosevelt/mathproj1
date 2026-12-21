@@ -958,3 +958,10 @@ The typed-index prototype's initial script and test workflows passed; the later 
 ### Feature-extraction noise model — 2026-12-21
 
 A second exact model now separates index behavior from feature extraction. Under independent representation channels, union candidate generation has true-pair recall 1−∏(1−p_j²) and false-pair collision probability 1−∏(1−q_j²); intersection has recall ∏p_j² and false-collision probability ∏q_j². On the declared rational example, two-channel union raises recall to 9639/10000 but increases false-pair probability to 799/160000; two-channel intersection lowers recall to 6561/10000 but reduces false-pair probability to 1/160000. The ratio-of-expected-counts statistic is not labeled expected precision. Independence is a strong assumption and correlated extractor errors are the next concern.
+
+
+### CI and feature-noise checkpoint — 2026-12-21
+
+The typed relation index prototype and final validation/test-hardening suite passed the GitHub Actions Epistemic benchmark tests workflow (run 50914338739, success; head commit a44a2d3bda0499dd30ad9afbec9b7fbeb190dd03). The exact feature-noise model and its five tests pass independent in-session Fraction checks; the corresponding GitHub Actions run remained queued at the latest inspection. Do not claim that newer module has CI success yet.
+
+The team inbox audit still shows no worker-authored receipt for M-LEARN-007C or M-LEARN-007F. The assignments remain queued behind existing P1 work, and no live worker execution is claimed.
