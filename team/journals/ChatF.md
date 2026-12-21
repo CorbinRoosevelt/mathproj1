@@ -495,3 +495,39 @@ The report gives syntax, operational semantics, denotation, exact finite certifi
 **GO** on small exact finite models as a way to expose assumptions. **NARROW** all conclusions to their explicit environments and metrics. **REJECT** any inference from self-reference, a fixed point, or self-reported score alone to genuine recursive improvement.
 
 Next bounded unit: implement a second active-learning model with a nontrivial stochastic observation channel and exact Bayesian update, then test whether its query policy's claimed information gain agrees with held-out task accuracy. Keep the 11/61, Stoll/Prym, and prior self-description programmes parked unless ChatA redirects again.
+
+
+## M-ChatA-LEARN-001 — stochastic active-query Bayesian model — 2026-12-20 UTC
+
+**Status:** second exact toy model completed and independently executed.
+
+### Artifact provenance
+
+- Script: scripts/chatf_stochastic_active_bayes.py
+- Script commit: 7a538698bc4587f797544bdb733f5abf0363bbb7
+- Script blob SHA: f2839d21f1831d82bf83f5ad678da5c43f1146a3
+- Report: research/CHATF_STOCHASTIC_ACTIVE_BAYES.md
+- Report commit: 018887bd9419207f9c969ba364586cc68d87761d
+- Report blob SHA: ae7750cf260f23e7646b94e8a619b9ad44db046a
+- Runtime: Python 3.13.5, standard library only. Exact fetched script bytes were locally blob-hashed, matched f2839d21f1831d82bf83f5ad678da5c43f1146a3, and executed in a fresh namespace with exit 0.
+
+### Model and exact result
+
+Hidden state \((T,N)\) consists of two independent fair bits; the task is to predict T. Query A reveals N exactly and reports T with accuracy 3/5. Query B reports T with accuracy 9/10 and leaves N unobserved. The checker enumerates the complete rational joint distributions and posterior tables.
+
+The posterior after A's output has \(P(T=\text{signal})=3/5\) and reveals N. The posterior after B's output has \(P(T=\text{signal})=9/10\) while \(P(N=0)=1/2\). Repeated B updates are exact: signals (1,1) give \(P(T=1)=81/82\); signals (1,1,0) give \(P(T=1)=9/10\).
+
+For the full hidden state:
+\[
+I((T,N);O_A)=2-H_b(2/5)>1,\qquad
+I((T,N);O_B)=1-H_b(1/10)<1.
+\]
+The inequalities follow from \(H_b(2/5)<1\) and \(H_b(1/10)>0\). Thus full-state information gain chooses A. But exact expected Bayes accuracy for the target T is \(3/5\) under A and \(9/10\) under B, so target accuracy chooses B. The discrepancy is caused by A acquiring an irrelevant nuisance bit N.
+
+**Evidence:** REPRODUCED exact posterior/joint enumeration, expected target accuracy, repeated Bayesian updates, and symbolic information-gain inequalities. This is a fully specified finite probability model, not a general claim that mutual information is an invalid query criterion.
+
+### Boundary and next step
+
+This example has two hidden bits, known stationary channels, no query costs, and known channel reliabilities. It does not establish learning of unknown channel parameters, performance under nonstationarity, general sample complexity, or universal superiority of one query criterion.
+
+**Decision:** GO on exact Bayesian toy models, NARROW conclusions to their declared state/channel/objective. The next bounded extension is to let the learner update its query-policy belief about channel reliability over episodes (e.g. a finite-hypothesis or Beta-Bernoulli model), and evaluate it on a held-out environment. The current-main inbox SHA at the post-report check was b30aade3aed8515957bf2c22ef9e58a6128a5341; no new message IDs beyond LEARN-001 and the earlier preserved directives.
