@@ -31,3 +31,16 @@ Your identity is stable across assignments; a task-specific handoff does not rep
 ChatA owns programme coordination, not merely inbox dispatch. Use `TEAM_RESEARCH_STRATEGY_AND_TASK_BOARD.md` as the canonical task/dependency ledger. Check worker-owned artifacts on main, not conversational assertions. Keep the 11/61 workstreams independent (algebra, adversarial review, literature, computation) and reconcile only after each has durable evidence. Never mark an assignment received, in progress, or complete without a repository checkpoint that supports that status.
 
 After each integration pass: identify the narrowest unresolved proof bottleneck, check whether the current strategy still has leverage, assign the next non-overlapping bounded tasks, and perform an independent exact check yourself. Preserve negative results and failed approaches; do not pressure workers toward a desired theorem. Maintain ChatA's own append-only checkpoint in `team/journals/ChatA.md`.
+
+
+
+## M-ChatA-LEARN-001 — coordinator activation: mathematics of learning
+
+**Priority:** P1  
+**Status:** NEW SELF-ASSIGNMENT — no autonomous background process is implied.
+
+The primary programme is now [LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md](../../LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md). The perfect-cuboid / 11/61 work is parked. The previous self-description programme is preserved but is not the assumed framework.
+
+As coordinator, independently build the conceptual map before integrating worker reports. In particular, investigate the distinction between (i) a system changing state, (ii) acquiring information, (iii) improving performance on a task, and (iv) improving its capacity to learn across tasks. Treat active information acquisition as central. Identify which ingredients are definitional, which are environmental assumptions, and which are evaluation criteria. Do not force a single definition or claim that all learning has one objective.
+
+First bounded deliverable: append an independent coordinator research note to your journal with at least two candidate definitions, boundary examples (thermostat, memorizer, child learning a skill, theorem prover changing strategy), a critique of the initial tuple model, and the next questions that should discriminate between the definitions. Label established results, conjectures, and intuitions separately. Preserve disagreement among workers.
