@@ -109,7 +109,7 @@ For each high-priority candidate:
 
 The loop should permit rejection. A system that only accumulates links will produce an increasingly dense but unreliable network.
 
-## 5. Relevant information acquisition as a downstream operation
+## 5. Relevant information acquisition and latent expansion
 
 Once a candidate connection or explanatory gap is explicit, formulate the next search as a question that could change a belief, model, or action.
 
@@ -127,6 +127,19 @@ High-value search targets often include:
 Search priority should reflect expected change in the relevant understanding or decision, not just expected reduction in abstract uncertainty. A fact can reduce uncertainty but be irrelevant to the current problem; another fact can have modest information gain yet decisively distinguish two important models.
 
 Search must also account for source reliability, access cost, latency, observation/censoring, and the risk that the query process itself changes what is observed.
+
+### 5.1 External evidence acquisition is only one kind of expansion
+
+Not every gap calls for a new source or observation. Sometimes the next operation is internal derivation, exact computation, proof search, numerical exploration, simulation, or representation change. These can expose consequences already implicit in the current premises or model, improving the learner's accessible knowledge without adding a new world-evidence premise.
+
+It is useful to distinguish:
+
+- **Evidence acquisition:** add a new observation, source report, measurement, or externally supplied premise, with provenance and uncertainty.
+- **Latent consequence discovery:** derive or compute a consequence already fixed by the current premises/model.
+- **Representational expansion:** change variables, abstraction, coordinates, or relation vocabulary so that a previously inaccessible structure becomes expressible or discoverable.
+- **Hypothesis expansion:** add candidate explanations or models that may account for current observations; this expands the search space, not the evidence.
+
+These operations can be interleaved. The next action should be selected only after diagnosing which kind of gap is present. The broader taxonomy, state separation, and exact examples are developed in [Latent Discovery and Epistemic Action Selection](LATENT_DISCOVERY_AND_EPISTEMIC_ACTION_SELECTION.md).
 
 ## 6. The proposed coupling
 
