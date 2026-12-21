@@ -586,3 +586,29 @@ A Beta(1,1) prevalence estimate gives a simple experience-updated method selecto
 - Model note commit: `7c9e1da153eab990aa7ca67272310bd5b37b15e3`
 - Script commit: `812f9d32173d4427c2b829eef2a731679e3604cf`
 - README index commit: `6feb92e57f4017b9d946e8b3eb2f8d810ac6daa4`
+
+
+## Noisy dead-end feedback — exact Bayesian retry rule — 2026-12-21
+
+Extended the finite inquiry environment to imperfect diagnostic feedback. The route is temporary with prior probability (p), and a symmetric signal error (epsilonin[0,1/2]) can confuse `BLOCKED` and `EXHAUSTED`. After signal (s), retry is optimal exactly when the posterior probability (q_s=P(T\mid s)) exceeds the retry-cost threshold (3/10).
+
+The two exact prevalence thresholds are:
+[
+p_B^*(\epsilon)=\frac{3\epsilon}{7-4\epsilon},\qquad
+p_E^*(\epsilon)=\frac{3(1-\epsilon)}{3+4\epsilon}.
+]
+For (p_B^*<p\le p_E^*), retry only after `BLOCKED`; above (p_E^*), retry after either signal; below (p_B^*), abandon after either. The expected cost is
+[
+C_{\rm noisy}=\frac95+\sum_{s\in\{B,E\}}\min\{P(s),\tfrac3{10}P(s)+P(I,s)\}.
+]
+This explicitly balances false abandonment against wasted continuation. The exact script checks the threshold decisions, perfect-signal limit, uninformative-signal limit, and examples on both sides of the direct-query cost. It was executed successfully; all assertions passed.
+
+Artifacts:
+- `research/NOISY_DEAD_END_FEEDBACK_BAYESIAN_RETRY_RULE.md`
+- `research/scripts/epistemic_inquiry_noisy_feedback.py`
+
+**Next bounded task:** let the learner's search policy affect which route types it encounters. Compare naive prevalence estimation with policy-conditioned or counterfactual estimates; determine when the learner's own acquisition choices make its observed feedback distribution unrepresentative of alternative search policies.
+
+- Noisy-feedback script commit: `298bb55c451476695ab14722932289fecdea587a`
+- Derivation note commit: `b9165644f5e92c181ac6f53da3b1204896400f8a`
+- README index commit: `3ac7bd60fa7c47d9a55a7d3633a772e14fe5c1a1`
