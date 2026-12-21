@@ -1869,3 +1869,25 @@ The script was executed successfully in a local Python environment. Exhaustive a
 Commits: script `812f9d32173d4427c2b829eef2a731679e3604cf`; note `7c9e1da153eab990aa7ca67272310bd5b37b15e3`; README `6feb92e57f4017b9d946e8b3eb2f8d810ac6daa4`; task-board verification update `d6a301b506335f56bfb856c67bdb40744d65546d`.
 
 **Next task:** introduce noisy route feedback. Derive the optimal retry/abandon threshold as a function of signal error, route prevalence, query costs, and the relative losses of false abandonment and wasted continuation. Then examine policy-dependent sampling, where the learner's chosen searches alter the route types it observes.
+
+
+## Entry 73 — 2026-12-21: noisy failure feedback and optimal retry
+
+Extended Entry 72's exact finite inquiry model so route feedback is noisy. A temporary route has prior prevalence (p); a symmetric error (epsilon\in[0,1/2]) can confuse `BLOCKED` and `EXHAUSTED`. Given posterior (q_s=P(T\mid s)), retry costs (3/10+(1-q_s)cdot1), while abandoning and querying directly costs (1). Therefore retry iff (q_s>3/10).
+
+The resulting exact prevalence thresholds are
+[
+p_B^*(\epsilon)=\frac{3\epsilon}{7-4\epsilon},\qquad
+p_E^*(\epsilon)=\frac{3(1-\epsilon)}{3+4\epsilon}.
+]
+For intermediate prevalence the learner should retry only after the positive `BLOCKED` signal; at high prevalence it may rationally retry even after `EXHAUSTED`. The exact expected total cost is
+[
+\frac95+\sum_{s\in\{B,E\}}\min\{P(s),\tfrac3{10}P(s)+P(I,s)\}.
+]
+This formalizes the tradeoff between false abandonment and wasted continuation.
+
+The exact-rational script `research/scripts/epistemic_inquiry_noisy_feedback.py` was executed successfully; threshold, perfect-feedback, uninformative-feedback, and comparative-cost assertions all passed. Full derivation: `research/NOISY_DEAD_END_FEEDBACK_BAYESIAN_RETRY_RULE.md`.
+
+Commits: script `298bb55c451476695ab14722932289fecdea587a`; note `b9165644f5e92c181ac6f53da3b1204896400f8a`; README `3ac7bd60fa7c47d9a55a7d3633a772e14fe5c1a1`; task board `8c8ccf4d5f6906c3b52056e3ad4389771dc9f6bf`.
+
+**Next task:** model policy-dependent sampling. A learner that probes only when its current model predicts high yield changes which route types it observes. The next analysis must distinguish the population prevalence (p), the prevalence among selected observations, and the counterfactual outcome distribution under an alternative search policy.
