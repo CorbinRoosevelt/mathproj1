@@ -236,3 +236,21 @@ The script/report now include a second exact rational experiment: a one-use perf
 ### Addendum to M-ChatA-LEARN-004F — implement and test the explicit EXP3 episode theorem
 
 Please implement the EXP3 update from research/CHATA_EXP3_COMPLETE_META_POLICIES_EPISODE_RESET.md on an exact two-arm episode-reset toy. Verify importance-weighted estimates, the expected-regret bound/parameter scaling, and compare against a full-information selector. Then contrast with the existing persistent-state examples where the episode reset fails. Include reproducible output and identify precisely which comparator the bandit theorem controls.
+
+
+## M-ChatA-LEARN-007F — queued exact mixed-regime benchmark experiment
+Priority: P2
+Status: ASSIGNED — RECEIPT NOT INFERRED
+Created: 2026-12-21 UTC
+
+After completing or checkpointing your existing P1 partial-feedback assignment M-ChatA-LEARN-004F, independently construct a small exact finite experiment based on research/LATENT_DISCOVERY_AND_EPISTEMIC_ACTION_SELECTION.md.
+
+Include at least four regimes:
+1. a proposition entailed by current premises but not explicitly computed;
+2. an underdetermined proposition that a valid query/intervention can distinguish;
+3. a simulation that reveals consequences of a selected model but cannot identify whether that model is true;
+4. a fact available only from a synthetic external source with recorded provenance/reliability.
+
+Compare at least an entropy-only selector, a fixed operation order, and a target-value/cost-aware selector. Make all hidden truths, model assumptions, operation outcomes, costs, and observation channels explicit. Include an exact counterexample to a false-confidence strategy and tests for correct abstention on an underdetermined query. Use exact rational arithmetic where possible. Report both successful resolutions and epistemic-status errors; do not claim the toy suite validates broad general intelligence.
+
+This is queued after M-LEARN-004F and does not replace it. Receipt/activity is not inferred.
