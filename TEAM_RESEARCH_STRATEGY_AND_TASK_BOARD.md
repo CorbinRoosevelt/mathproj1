@@ -878,7 +878,7 @@ The exact toy experiment demonstrates that a query revealing two irrelevant bits
 
 | ID | Owner | Priority | Task | Status |
 |---|---|---:|---|---|
-| M-LEARN-007C | ChatC | P2 | After existing P1 audits, adversarially review the missingness taxonomy and operation contracts. Find counterexamples involving model-class incompleteness, representation changes, simulation, noisy/censored observations, and causal identification. Return precise corrections and a GO/NARROW/REJECT verdict. | Assigned; receipt/activity not inferred |
+| M-LEARN-007C | ChatC | P2 | After existing P1 audits, adversarially review the missingness taxonomy, operation contracts, and typed relation-index / higher-order join prototypes. Find counterexamples involving model-class incompleteness, representation changes, simulation, noisy/censored observations, causal identification, feature omissions, high-frequency pruning, correlated channels, and join hubs. Return precise corrections and a GO/NARROW/REJECT verdict. | Assigned; receipt/activity not inferred |
 | M-LEARN-007F | ChatF | P2 | After existing P1 partial-feedback work, independently build a small exact mixed-regime experiment distinguishing entailed-but-uncomputed, underdetermined-and-queryable, simulation-only, and externally retrievable facts. Compare entropy-only and target-value selection; include exact costs, provenance, and tests. | Assigned; receipt/activity not inferred |
 
 The assignments are queued behind current P1 tasks; they do not supersede M-LEARN-004C or M-LEARN-004F. The roster explicitly warns that inboxes and historical contributions do not prove a worker process is running.
