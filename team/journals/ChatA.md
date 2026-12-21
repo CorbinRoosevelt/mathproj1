@@ -2335,3 +2335,20 @@ This is lower than the independent per-channel dropout case
 when common failures are material. For p=9/10, c=1/5, r=2, one-channel recall is 324/625; two channels with independent dropout reach 300024/390625; two channels with common item-level dropout reach only 9639/15625. Thus multiple representations help less when their failures share a common cause.
 
 Added the exact helper and two regression tests; the module docstring now distinguishes the independent-channel expected-count model from the correlated-dropout comparison. The exact formulas were independently recomputed in-session. GitHub Actions for the latest feature-noise test commit remained queued at the latest check.
+
+
+## Entry 102 — 2026-12-21: indexed higher-order relation composition
+
+Added research/higher_order_relation_join.py, tests, and research/HIGHER_ORDER_RELATION_JOIN_EXPERIMENT.md. The prototype composes two typed facts through a shared middle entity using a supplied rule such as PARENT∘PARENT→GRANDPARENT. It retains both source facts and their provenance in every derived candidate.
+
+Exact sparse case: 1,000 facts, including 20 disjoint two-edge paths and 960 isolated edges. The indexed join performs 1,000 subject-index lookups and 20 compatible-pair checks, returning the same 20 candidates as the naive all-ordered-pairs baseline, which performs 1,000,000 checks.
+
+Hub stress case: 20 incoming and 20 outgoing edges around one node produce 400 derived candidates and 400 compatible-pair checks. The method is output-sensitive; it cannot avoid enumerating a genuinely quadratic result set.
+
+Corrected the report's complexity statement: the join core is expected O(E+J) with O(E) index storage, but this deterministic implementation also sorts facts and candidates, adding O(E log E + J log J). The result is a controlled algorithmic example, not a claim of general subquadratic relation discovery. The composition grammar is supplied and is not learned.
+
+The feature-noise module's expanded tests now pass GitHub Actions:
+- script commit 18e8bdc989431a72866b0aeac79a348e38b8f509, run 50914890641: success;
+- test commit 4b29f01f9fde578e6a98364a00ca27f4435fc9f9, run 50914900930: success.
+
+The higher-order join tests were independently executed in-session and passed. Their GitHub Actions run remained queued at the latest inspection.
