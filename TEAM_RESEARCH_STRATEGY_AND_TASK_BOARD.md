@@ -743,3 +743,20 @@ Added two regression cases: same seed gives identical task sequences; degenerate
 - README update: `e81da5fbd808026d751b47210220a021788c6c9c`
 
 **Next implementation task:** add the finite relation grammar and a verifier that can return a counterexample or unresolved result, preserving the provenance of both supporting and refuting evidence.
+
+
+## Finite relation grammar and provenance-aware verifier — 2026-12-21
+
+Added `research/epistemic_relation_grammar.py` with a finite schema set `XOR`, `EQUAL`, `IMPLIES`, and `AND`. Each evidence pair carries provenance and an observed/censored status. The verifier returns:
+- `COUNTEREXAMPLE` immediately when an observed pair refutes the candidate, retaining its provenance;
+- `UNRESOLVED` if evidence is censored or the declared finite verification domain is incomplete;
+- `CONFIRMED` only when all evidence in the explicitly declared finite domain is observed and satisfies the relation.
+
+The scope qualification is deliberate: finite confirmation is not universal law discovery. Added regression tests for all three statuses. Core cases were independently checked in-session.
+
+- Verifier commit: `4a8715bdee60f90643a3a45fc9d0b8340350b20d`
+- Tests commit: `018d54d36caa69dbba125ae4099da83d2efd4dba`
+- Benchmark spec update: `6fa5be51c18f4ba1f5de5a7cf8a41483dab0ba4b`
+- README update: `d6e386c39ecf16a6139894761647725c7b7c0f82`
+
+**Next implementation task:** connect relation proposals to the episode evidence store and implement learner policy classes. In particular, distinguish generating a relation candidate from selecting it, testing it, and retaining a confidence/provenance record after counterexamples.
