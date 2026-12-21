@@ -1845,3 +1845,27 @@ The note also gives a unified controlled-process model for acquisition, experien
 **Artifact:** `research/CONSOLIDATED_INTERPRETATION_OF_LEARNING.md`, commit `36e7e844a35e1caa6ea108f3ce7adf12de2e31ca`. The earlier `research/PROVISIONAL_OPERATIONAL_INTERPRETATION_OF_LEARNING.md` is retained as the precursor. README link commit: `5f9d0abe2dc101c5dd4b7aee7d31437f9cedefe2`.
 
 **Decision:** adopt this as the current common operational interpretation, not as a final ontology. The main unresolved pressure points are the legitimacy of the future-test family, causal identification when acquisition is policy-dependent, the system boundary for coupled agent/tool/environment systems, and the distinction between retained adaptation and learning. Next work should attack these boundaries with exact counterexamples and causal models rather than add more terminology.
+
+
+## Entry 72 — 2026-12-21: exact finite inquiry model for epistemic-method learning
+
+The user's refinement requires the learner to improve how it searches, links information, detects dead ends, generates ideas, and allocates resources. I instantiated a first finite model rather than leave this as a capability list.
+
+The environment has a hidden two-bit target and a route that is either temporarily blocked or genuinely exhausted. A route probe returns a typed diagnostic; after acquiring one prerequisite bit, a blocked route can reveal the other bit cheaply, while an exhausted route cannot. The learner must choose queries, interpret the failure type, link the two facts by XOR, generate the consistent hypothesis set, and verify its unique member. All costs are rational.
+
+The exact comparison is:
+- direct fixed search: (12/5);
+- probe with calibrated retry/abandon decision: (14/5-(7/10)p), where (p) is temporary-route prevalence;
+- exact break-even: (p=4/7).
+
+Thus the model makes dead-end recognition a decision problem: retrying every failure wastes cost on impossible routes, while abandoning every failure wastes the temporary shortcut. A Beta(1,1) posterior-mean estimate of (p) supplies a minimal experience-updated meta-policy. The exact prior-shift counterexample shows a policy trained at high temporary-route prevalence can be worse than direct search at deployment prevalence zero.
+
+Artifacts:
+- `research/EXACT_FINITE_EPISTEMIC_INQUIRY_ENVIRONMENT.md`
+- `research/scripts/epistemic_inquiry_toy_model.py`
+
+The script was executed successfully in a local Python environment. Exhaustive assertions passed for all four hidden targets, both route types, and all four policies; the typed XOR relation, singleton generated hypothesis, verification, exact threshold, and prior-shift counterexample all passed. This is an exact toy-model result, not a general theorem about intelligence, creativity, or real-world dead-end detection.
+
+Commits: script `812f9d32173d4427c2b829eef2a731679e3604cf`; note `7c9e1da153eab990aa7ca67272310bd5b37b15e3`; README `6feb92e57f4017b9d946e8b3eb2f8d810ac6daa4`; task-board verification update `d6a301b506335f56bfb856c67bdb40744d65546d`.
+
+**Next task:** introduce noisy route feedback. Derive the optimal retry/abandon threshold as a function of signal error, route prevalence, query costs, and the relative losses of false abandonment and wasted continuation. Then examine policy-dependent sampling, where the learner's chosen searches alter the route types it observes.
