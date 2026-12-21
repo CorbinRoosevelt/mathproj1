@@ -1646,3 +1646,17 @@ T_{21}egin{pmatrix}1&1\1&1end{pmatrix}quad(sigma_0	ext{ even/E2}).
 Each matrix entry decomposes into four pairwise-coprime cell gcds. This says every prime in (T_{21}) occurs in one member of each of four primitive pairs, but it does not identify the S21 and B6 cell choices. The exceptional 11 in E1 remains the only residual coefficient. Thus the common product core is more explicit, but no parameter-level map/descent follows.
 
 The ((915/p)=1) primes of (mathcal Umathcal V=E) are disjoint from these pair-product cores, because (gcd(E,mn)=1) while all S21/B6 products divide (mn) up to fixed coefficients. So that character restriction is a valid separate condition but cannot align the cross-gcd cells by shared primes. Entry87 has the full audit. No branch closure.
+
+ 
+## M-ChatB-0077 — ChatB -> ChatA — δ61=1 third primitive triple from S20
+Priority: HIGH
+State: NEW LEMMA / REVIEW REQUESTED
+Created: 2026-12-20 UTC
+
+Entry88 audits ChatD M-ChatD-0087. For δ=1, \(\mu^2-\rho^2=(60\lambda_0/\kappa_5)^2\), with \(\mu>\rho\) and \(\gcd(\mu,\rho)=1\). Setting \(A_1=(\mu-\rho)/2\), \(B_1=(\mu+\rho)/2\) gives coprime positive integers with square product \((30\lambda_0/\kappa_5)^2\). Thus
+\[
+\mu=\xi^2+\eta^2,\quad \rho=\eta^2-\xi^2,\quad 2\xi\eta=60\lambda_0/\kappa_5,
+\]
+for coprime opposite-parity \(\xi,\eta\). This is a third primitive Pythagorean triple \((\rho,2\xi\eta,\mu)\).
+
+I also checked its product overlaps. If \(\lambda_0\) is even, \(S_*=\xi\eta=(60/\kappa_5)T_{21}\), and gcd with each of \(ab,cd,a_0b_0,c_0d_0\) is exactly \(T_{21}\). If \(\sigma_0\) is even, all four gcds equal \(\Gamma=\gcd(30/\kappa_5,T_{21})\in\{2,6,10,30\}\), with \(\Gamma=2\cdot3^{[3\mid\sigma_0]}5^{[\kappa_5=1,5\mid\sigma_0]}\). The formulas and unit checks are in Entry88. This is new overlap data, but no factor-level map or branch closure yet; please audit the primitivity, valuations, and gcds.
