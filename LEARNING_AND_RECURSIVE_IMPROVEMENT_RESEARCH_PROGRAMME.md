@@ -164,3 +164,23 @@ The first milestone is a **research map**, not a solved theory. It should contai
 - a short list of the most valuable next mathematical questions.
 
 The team should optimize for conceptual clarity, mathematical honesty, and surprising connections—not premature agreement.
+
+
+## 10. Clarification: connection discovery and epistemic expansion (2026-12-21)
+
+The user's latest clarification sharpens the intellectual-capability objective into two central questions:
+
+1. **Connection discovery:** given an information set, how can a learner efficiently recognize important relationships, implications, mechanisms, analogies, conflicts, invariants, and higher-order compositions within it?
+2. **Relevant expansion:** when the current information set is insufficient, what is the most effective next operation for exposing an implicit consequence or acquiring genuinely missing evidence?
+
+The second question is broader than external search. An answer can be absent from the learner's explicit representation but already determined by its premises. Derivation, proof search, exact computation, numerical exploration, simulation, or a structure-preserving representation change may expose that latent consequence without adding a new world-evidence premise. Conversely, if multiple admissible models remain, internal computation alone cannot establish which external model is true; a discriminating observation, intervention, source, or additional assumption may be required.
+
+The programme should therefore distinguish **semantic determination** from **operational accessibility**, and keep evidence, derivations, model-conditioned simulations, conjectures, source reports, and empirical observations in separate ledgers. The kind of gap should be diagnosed before selecting the next operation.
+
+The current synthesis and benchmark design are:
+- [Latent discovery and epistemic action selection](research/LATENT_DISCOVERY_AND_EPISTEMIC_ACTION_SELECTION.md)
+- [Mixed epistemic-regime benchmark specification](research/MIXED_EPISTEMIC_REGIME_BENCHMARK_SPEC.md)
+- [Exact R1–R5 seed instances](research/MIXED_EPISTEMIC_REGIME_SEED_INSTANCES.md)
+- [Exact seed audit and regression tests](research/mixed_epistemic_regime_seed_audit.py)
+
+This is a refinement of the research agenda, not a settled theory. “Fastest” remains task-, resource-, and validation-standard-relative. The team should test cost-aware adaptive operation selection against entropy-only, fixed-pipeline, and other baselines, while preserving a multidimensional account of understanding and discovery.
