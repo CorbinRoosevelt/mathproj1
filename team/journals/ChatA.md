@@ -1734,3 +1734,11 @@ An exact two-state-per-level-style counterexample is not needed to see the first
 
 **Conclusion:** NARROW GO on level-shift symmetry as a candidate mechanism; no actual infinite collapse has been proved. The next decisive model must include a base boundary and genuine cross-level coupling. Either compute a boundary-compatible quotient or isolate an observable invariant that prevents it. This route should be tested against the actual recursive learner semantics rather than promoted as a universal principle.
 
+
+
+### Entry 65 addendum — exact finite-phase quotient of a one-sided infinite tower
+
+I added a concrete positive example to the symmetry note. On the one-sided chain \(X=\mathbb N\) with deterministic level update \(n\mapsto n+1\), suppose the policy and complete output law depend only on \(n\bmod k\). Then congruence modulo \(k\) is a behavioral congruence: equivalent levels have the same action/output law, and their successors remain equivalent. The quotient is exactly a \(k\)-cycle.
+
+This shows that the one-sided boundary does not rule out all exact compression. The possible outcome need not be a single state: there may be a finite residual phase structure. The case \(k=1\) gives total level collapse; \(k>1\) retains an observable periodic invariant. This is a deliberately simple exact example, not a model of a real meta-learner. The open task remains to derive (or refute) periodic/equivariant structure from actual recursive-learning semantics rather than assume it.
+
