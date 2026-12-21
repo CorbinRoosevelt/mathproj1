@@ -704,3 +704,15 @@ This update is a conceptual synthesis informed by exact finite examples and stan
 
 - Consolidated interpretation update: `d0006f8c09c93c7c953fb7ceb78a200d99378136`
 - Epistemic-method update: `16d9a7966e9e8b10e01ff9e74f6988ddc93479ec`
+
+
+## Unified epistemic-method benchmark specification — 2026-12-21
+
+Created `research/UNIFIED_EPISTEMIC_METHOD_BENCHMARK_SPEC.md`. This is a design specification, not an implementation. It combines the exact subproblems into one finite task family with two hidden facts, observed task strata, typed temporary/exhausted routes, finite relation grammar, provenance-carrying evidence, bounded hypothesis generation, verification, explicit query costs, STOP actions, and a separate censoring channel.
+
+It defines four learner classes (fixed-method, object-adaptive, method-adaptive, auditable method-adaptive) plus a task-stratum oracle reference. Evaluation is vector-valued: accuracy/calibration, evidence quality, relation/provenance validity, hypothesis verification, false abandonment, wasted continuation, unresolved calibration, resource-adjusted value, policy-value estimation, shift robustness, and auditability. It requires randomized/identified evaluation and treats positivity failure as non-identification rather than a score to be guessed.
+
+**Next implementation milestone:** build the minimal two-stratum/two-fact environment, with exact regression tests reproducing the previous selection-bias, noisy-dead-end, and propensity-weighting examples before adding simulation complexity.
+
+- Benchmark spec commit: `9cb101cce6f424f21230b31df5a5d8d75f1453ec`
+- README index commit: `76346b537deb54283a2633ceab41364aa8f5be8e`
