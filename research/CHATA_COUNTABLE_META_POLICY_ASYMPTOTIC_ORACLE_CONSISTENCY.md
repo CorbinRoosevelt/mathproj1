@@ -96,7 +96,7 @@ If all these are encoded as candidate programs with positive prior mass and boun
 
 ## 5. Exact limitations
 
-This is **not** a universal best learner across all possible task distributions. The task distribution \(\mu\) is fixed. It is not a guarantee for distribution shift, non-iid task sequences, persistent cross-episode state, or a changing external evaluator. It does not prove that the approximate minimizer can be found computably; \(\eta_m\)-optimization is an algorithmic requirement, not a consequence of the statistical bound. If the program language omits the best procedure, consistency is only relative to the misspecified class.
+This is **not** a universal best learner across all possible task distributions. The task distribution \(\mu\) is fixed. It is not a guarantee for distribution shift, non-iid task sequences, persistent cross-episode state, or a changing external evaluator. It does not prove that the approximate minimizer can be found computably; \(\eta_m\)-optimization is an algorithmic requirement, not a consequence of the statistical bound. The theorem also does not account for the cost of the outer search/selection algorithm unless that cost is explicitly added to the evaluated meta-level loss. If the program language omits the best procedure, consistency is only relative to the misspecified class.
 
 The theorem also does not show strict improvement at every finite m. It is an asymptotic oracle statement; finite-sample guarantees retain the explicit complexity penalty.
 
