@@ -2050,3 +2050,14 @@ The finite-scope qualification prevents overclaiming universal truth from a few 
 Commits: verifier `4a8715bdee60f90643a3a45fc9d0b8340350b20d`; tests `018d54d36caa69dbba125ae4099da83d2efd4dba`; benchmark spec `6fa5be51c18f4ba1f5de5a7cf8a41483dab0ba4b`; README `d6e386c39ecf16a6139894761647725c7b7c0f82`; task board `6f68fb9ff09e4a4d48fc0816e82ed78177023373`.
 
 **Next task:** connect relation proposals to episode evidence and add policy classes. Preserve the distinction between generating a candidate, testing it, and retaining confidence/provenance after counterexamples.
+
+
+## Entry 84 — 2026-12-21: fixed and meta-adaptive inquiry policies
+
+Added `research/epistemic_inquiry_policies.py` with direct fixed search, calibrated probing, and a meta-adaptive policy. The adaptive policy maintains Beta(1,1)-smoothed temporary-route prevalence separately by observed stratum, uses the exact (4/7) method-choice threshold, and randomizes exploration with positive propensity. It updates from the observed BLOCKED/EXHAUSTED signal rather than inspecting the hidden route type.
+
+The policy regression tests cover direct cost (12/5), calibrated temporary-route cost (21/10), calibrated exhausted-route cost (14/5), and posterior mean (2/3) after one BLOCKED observation. Core update arithmetic was independently checked in-session. This is an initial set of policies; the complete object-adaptive/method-adaptive/auditable comparison and censoring-aware policy-value evaluator remain open.
+
+Commits: policy module `8afe541df9d4a65d801f75515dcb49edba97925e`; signal-only update correction `fd4cbfd549a7990eed8b9b30ac081e30a0294f67`; tests `1d76e02afa71216f818b1b77eeef036ac2dfa49c`; spec `80bb40140586198dd3417fff00891a735065e0f4`; README `7d4bf5dd7353ffa7afe4fc7e5d80ae24d1af13e0`; task board `82e1fb04e3847763320e009d70bc41b447331d13`.
+
+**Next task:** implement a policy-evaluation harness that compares methods on the same seeded task batches, reports per-stratum performance and propensity-aware estimates, and explicitly flags non-identification when overlap is absent.
