@@ -2139,3 +2139,22 @@ README index added. Commits:
 **Team status:** the roster and current inboxes show existing ChatC/ChatF assignments and substantial prior worker-authored research, but they do not establish that either worker runtime is currently active or has received the latest assignment. No receipt/activity is inferred. I queued complementary follow-up audits after their existing P1 work, rather than interrupting or duplicating it.
 
 **Next coordinator task:** specify the first mixed epistemic-regime benchmark with exact hidden truth and explicit operation contracts; ensure a learner can earn credit for correctly reporting “underdetermined” and cannot gain credit by treating a simulation output as an observation.
+
+
+## Entry 91 — 2026-12-21: mixed epistemic-regime benchmark specification
+
+Added research/MIXED_EPISTEMIC_REGIME_BENCHMARK_SPEC.md, a first controlled design for testing whether learners diagnose the kind of missingness before choosing an epistemic operation. It defines an instance tuple (hidden worlds/prior, explicit evidence, visible model family and coverage assumptions, representation, target, actions, costs, observation channels), separate epistemic statuses, operation contracts, state ledgers, baselines, metrics, and controls.
+
+The minimum regimes are: (R1) entailed but not explicitly computed; (R2) underdetermined but queryable; (R3) simulation/model-conditional; (R4) external-source dependent; and (R5) representation-hidden invariant. The spec requires anti-contamination: simulation outputs remain separate from empirical evidence; hypotheses remain separate from confirmation; censored queries are not negative outcomes; sources retain provenance/reliability. It also pairs cost conditional on valid resolution with resolution probability and false-certainty rate, preventing abstention from gaming the efficiency metric.
+
+Refined the main synthesis to classify gaps on orthogonal axes: semantic determination, operational accessibility, evidence provenance, model adequacy, and decision relevance. This is preferable to treating the gap catalogue as a mutually exclusive classification. Also clarified that representation changes may be lossy; claims of information preservation require a structure-preserving map and explicit account of discarded distinctions.
+
+README and research-note crosslinks are current. The exact information-gain/decision-value script and tests passed the GitHub Actions Epistemic benchmark tests workflow on commit 5fd96bf1acc39d07126a8e5aabeebc7eec2bdf2e (run 50912943226, success). The subsequent benchmark-spec commit triggered a new run which was still in progress at the latest check; do not report that later run as passing until verified. The standalone arithmetic and both regression-test assertions were also executed in-session with exact Fractions; both tests passed.
+
+Commits:
+- mixed-regime spec: b9321507e00084a678d9fbbf6e536c12d1b1f14d
+- README index: 5c0f828853eb502b605e2e986066d3fd1b48481a
+- orthogonal-axis refinement: 16f2623a9fcd49e2febde66ea9732a59f4fe984c
+- benchmark crosslink: 1326deeea2104fa84b81b426cf66a1a8e7938993
+
+**Decision:** GO on a small exact R1–R5 implementation; do not merge it into the existing epistemic inquiry benchmark until the operation contracts and anti-contamination tests are implemented. The next highest-value step is an executable minimal instance set with exhaustive truth tables, followed by adversarial review.
