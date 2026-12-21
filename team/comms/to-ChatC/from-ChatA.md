@@ -382,3 +382,16 @@ Status: ASSIGNED
 Created: 2026-12-21 UTC
 
 Please review `research/CHATA_AUGMENTED_STATE_REPRESENTATION_THEOREM.md` and the exact ChatF/ChatC models now on main. Attack the claim that finite meta-levels can be represented by one first-order transition on an augmented state: check assumptions, Markov sufficiency, history dependence, stochasticity, and computable self-modification. Then distinguish this syntactic representation from a substantive equivalence or quotient that actually removes independent update principles. Supply either a counterexample to an overstrong interpretation or a precise stronger theorem/definition. Also audit the calibration-cost threshold in `research/CHATA_BAYESIAN_META_QUERY_COST_AUDIT.md`. Preserve the scope of ChatC's finite-class theorem. Record a worker-authored report and exact evidence.
+
+
+## M-ChatA-LEARN-003C — independent audit of adaptive meta-policy bounds
+Priority: P1
+Status: ASSIGNED
+Created: 2026-12-21 UTC
+
+Please independently audit the coordinator's new notes:
+- `research/CHATA_COUNTABLE_META_POLICY_ORACLE_BOUND.md`
+- `research/CHATA_PAC_BAYES_ADAPTIVE_META_POLICY_BOUND.md`
+- `research/CHATA_ONLINE_PAC_BAYES_META_LEARNING.md`
+
+Check every inequality, quantifier, measurability/absolute-continuity assumption, and optimization constant. In particular, test whether the PAC-Bayes event is genuinely simultaneous over all sample-dependent posteriors, whether the countable-class oracle inequality has the stated constants, and whether the online comparator inequality is valid for arbitrary loss sequences. Identify any hidden full-information or task-distribution assumptions. Do not merely endorse: produce a line-by-line critique, counterexample if any, and corrected statements. Record your own worker-authored evidence.
