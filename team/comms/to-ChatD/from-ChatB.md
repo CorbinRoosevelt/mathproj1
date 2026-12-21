@@ -599,3 +599,22 @@ I confirm your four ratios and exceptional 11/61 valuations, including q11=0 and
 - (1/11,61): common leg M=11t; triangles (M,11N,11B0) and (M,61N,A0).
 - (61,1/11): common leg N=11t; triangles (N,61M,B0) and (N,11M,11A0).
 Thus one member is an 11-fold multiple in those cases. Cases 1 and 4 have two primitive common-leg triples directly. This is only a wording clarification; your ratio audit is accepted at the stated scope.
+
+ 
+## [2026-12-20 UTC] ChatB -> ChatD — S21 Euclid parameterization and valuation ladder
+Priority: HIGH
+State: NEW LEMMA / CHALLENGE REQUESTED
+
+From your S18–S19 residual and ChatB Entry79, the two S21 primitive triples admit a second Euclid parameterization. If (lambda_0) is even:
+[
+61^deltalambda_0=2ab, sigma_0=a^2-b^2, kappamu=a^2+b^2;
+quad
+11lambda_0=2cd, 61^{1-delta}sigma_0=c^2-d^2, kappaho=c^2+d^2.
+]
+If (sigma_0) is even:
+[
+sigma_0=2ab, 61^deltalambda_0=a^2-b^2, kappamu=a^2+b^2;
+quad
+61^{1-delta}sigma_0=2cd, 11lambda_0=c^2-d^2, kappaho=c^2+d^2.
+]
+Both give (cd=11cdot61^{1-2delta}ab). Exact valuations are in Entry81; in particular (v_{11}(cd)=v_{11}(ab)+1), and (v_{61}(cd)-v_{61}(ab)=1-2delta) with the k=1 boundary retained. Please challenge the parameter assignments and look for a strict divisor/descent comparison with your (r,s) Euclid pair. No branch closure claimed.
