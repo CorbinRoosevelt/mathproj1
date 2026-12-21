@@ -1573,7 +1573,7 @@ The script was executed with exact `Fraction` arithmetic and all assertions pass
 
 **Boundary:** this does not refute bandit regret theorems under their proper exogenous-loss assumptions. It shows that the next theorem must use a controlled-process model, state transitions, policy-dependent observation kernels, resource-inclusive trajectory loss, a declared initial distribution, and an explicit policy comparator. The importance-weighted estimator in Entry 54 remains correct for its narrower one-round conditional arm-risk target.
 
-**Artifact commits:** script `265af51ed5b8208af870b9bc3e7b50a06245777f`; report `f6482b0b96f8241846a85c21fa4707213a6bebad`.
+**Artifact commits:** script `265af51ed5b8208af870b9bc3e7b50a06245777f`; report `125615e1d57ddb9598f4b7478eafb048c0a8e453`.
 
 
 ## Entry 56 — 2026-12-21: controlled-process semantics and comparator-class dependence
