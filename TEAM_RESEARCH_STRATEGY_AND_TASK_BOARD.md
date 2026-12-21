@@ -886,3 +886,16 @@ The assignments are queued behind current P1 tasks; they do not supersede M-LEAR
 ### Next coordinator milestone
 
 Specify a first mixed epistemic-regime benchmark with exact hidden truth and explicit operation contracts. It must reward correct abstention when a target is underdetermined, distinguish model-conditioned simulation from external observation, and measure validated resolution per resource cost. Do not claim the current finite inquiry benchmark already measures these capabilities.
+
+
+### Mixed-regime benchmark design checkpoint — 2026-12-21
+
+Added research/MIXED_EPISTEMIC_REGIME_BENCHMARK_SPEC.md. The first implementation target is five controlled regimes: entailed-but-uncomputed, underdetermined-but-queryable, simulation/model-conditional, external-source-dependent, and representation-hidden invariant. The spec separates the benchmark designer's hidden truth from the learner-visible model family and requires distinct ledgers for evidence, candidate models, derivations, representations, simulation outputs, source reports, hypotheses, and costs.
+
+The primary metric is a vector. In particular, expected cost conditional on valid resolution must be paired with resolution probability and false-certainty rate, so a policy cannot appear efficient merely by abstaining on difficult tasks. The benchmark must reward correct UNDERDETERMINED reports and penalize simulation outputs being recorded as world observations.
+
+The companion synthesis now treats missingness as an orthogonal diagnostic across semantic determination, operational accessibility, evidence provenance, model adequacy, and decision relevance. Representation changes are not automatically information-preserving; any claim of preservation requires an explicit structure-preserving map and account of discarded distinctions.
+
+**Implementation boundary:** this is a specification, not an implemented benchmark. ChatF's queued M-LEARN-007F is the independent exact experiment after the current P1 partial-feedback assignment. ChatC's queued M-LEARN-007C is the adversarial review after current P1 audits. Neither receipt nor live activity is inferred.
+
+The exact query-selection counterexample passed the Epistemic benchmark tests workflow on commit 5fd96bf1acc39d07126a8e5aabeebc7eec2bdf2e (run 50912943226, success). The newer run for the mixed-regime spec commit was still in progress at last inspection.
