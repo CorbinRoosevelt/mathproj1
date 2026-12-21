@@ -15,7 +15,7 @@ Let:
 A finite controlled partially observed model is specified by:
 \[
 o_t\sim K(\cdot\mid x_t,m_t,q_t),\qquad
-x_{t+1}\sim P(\cdot\mid x_t,a_t),
+x_{t+1}\sim P(\cdot\mid x_t,m_t,q_t,o_t,a_t),
 \]
 \[
 m_{t+1}=U(m_t,q_t,o_t,a_t).
@@ -52,7 +52,7 @@ b^o(x)=\frac{b(x)K(o\mid x,m,q)}
 \]
 After task action a, the predictive next belief is
 \[
-b'(x')=\sum_x b^o(x)P(x'\mid x,a).
+b'(x')=\sum_x b^o(x)P(x'\mid x,m,q,o,a).
 \]
 The finite-horizon optimal value obeys the Bellman recursion
 \[
