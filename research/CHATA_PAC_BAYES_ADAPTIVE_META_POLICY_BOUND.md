@@ -112,3 +112,13 @@ A useful exact experiment should compare:
 This will expose exactly which form of recursive adaptation the fixed-class guarantee covers and where new theory is needed.
 
 **Novelty boundary:** the proof is a standard PAC-Bayes-Hoeffding change-of-measure argument, not claimed as new. The research contribution here is to state its precise scope for recursively structured, cost-accounted meta-policies and identify the policy-generation gap. A literature audit is required before novelty claims.
+
+
+## 7. Program synthesis inside a fixed universal language
+
+A data-dependent synthesizer may output a program that was not on the researcher's explicit shortlist. This is still covered if all outputs belong to a fixed prefix-free universal language chosen before evaluation. With prior mass (P(p)=2^{-|p|}) on valid codewords (and leftover Kraft mass assigned to a dummy policy), the point-posterior choice (Q_S=\delta_{p_S}) gives
+[
+R(p_S)\le\widehat R_S(p_S)
++\sqrt{\frac{|p_S|\log2+\log(1/\delta)}{2m}}.
+]
+See `research/CHATA_PROGRAM_SYNTHESIS_PAC_BAYES_CODE_LENGTH.md` for the full statement and boundaries. The fixed-class assumption therefore does not forbid new programs relative to a working shortlist; it forbids moving outside the predeclared language/prior/evaluator. This is a standard code-length corollary, not a new PAC-Bayes result.
