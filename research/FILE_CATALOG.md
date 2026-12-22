@@ -1,6 +1,7 @@
 ## Fixed ratio 5/13 — paired factorization and local support
 ## Learning research — constructional correspondence and generation
 - [Constructional homology and open-ended concept generation](CONSTRUCTIONAL_HOMOLOGY_AND_OPEN_ENDED_CONCEPT_GENERATION.md) — provisional synthesis of context substitution, structural-role correspondence, explanatory compression, and open-ended formal-object generation.
+- [Structural connection discovery](STRUCTURAL_CONNECTION_DISCOVERY.md) — simplified working objective and coarse-to-fine procedure for discovering and demonstrating meaningful correspondences between abstractions.
 - [Constructional correspondence benchmark](CONSTRUCTIONAL_CORRESPONDENCE_BENCHMARK.md) — adversarial benchmark design covering common-foundation vacuity, tailored contexts, structural preservation, transfer, and novelty generation. Design only; no empirical results yet.
 - [Constructional correspondence literature crosswalk](CONSTRUCTIONAL_CORRESPONDENCE_LITERATURE_CROSSWALK.md) — preliminary source-grounded comparison with analogy, anti-unification, category theory, parametricity, semantics, and MDL; no novelty claim.
 - [Constructional interestingness counterexamples](CONSTRUCTIONAL_INTERESTINGNESS_COUNTEREXAMPLES.md) — falsifies naive length, compression, and selectivity scores; proposes a certified construction package and conservative evaluation protocol.
