@@ -13,6 +13,7 @@ The first research cycle produced worker-authored exact models and a restricted 
 
 - [Research charter](LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md)
 - [Structural connection discovery](research/STRUCTURAL_CONNECTION_DISCOVERY.md) — working objective and practical search procedure for finding meaningful correspondences between mathematical abstractions.
+- [Finite cyclic group-action correspondence experiment](research/CYCLIC_GROUP_ACTION_CORRESPONDENCE_EXPERIMENT.md) with [prototype](research/cyclic_group_actions.py) and [tests](research/tests/test_cyclic_group_actions.py) — demonstrates why actions, not only abstract symmetry groups, matter for equivariant structural correspondence.
 - [Consolidated interpretation of learning: experience-conditioned retained dispositions and invariants](research/CONSOLIDATED_INTERPRETATION_OF_LEARNING.md)
 - [Learning beyond prediction: intellectual and practical capability, invention, explanation, and system understanding](research/LEARNING_BEYOND_PREDICTION_INTELLECTUAL_AND_PRACTICAL_CAPABILITY.md)
 - [Connection discovery and relevant information acquisition: relational structure, efficient candidate generation, validation, and directed search](research/CONNECTION_DISCOVERY_AND_RELEVANT_INFORMATION_ACQUISITION.md)
