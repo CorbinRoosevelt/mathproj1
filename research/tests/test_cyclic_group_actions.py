@@ -3,6 +3,7 @@ import unittest
 from research.cyclic_group_actions import (
     cyclic_action, cyclic_group_homomorphism_images,
     enumerate_equivariant_maps, count_equivariant_maps,
+    compose_equivariant_map_certificates,
 )
 
 
@@ -87,6 +88,38 @@ class CyclicGroupActionTests(unittest.TestCase):
         many_fixed = cyclic_action(1, 12, tuple(range(12)))
         ten_fixed = cyclic_action(1, 10, tuple(range(10)))
         self.assertEqual(count_equivariant_maps(many_fixed, ten_fixed, generator_image=0), 10**12)
+
+
+    def test_composition_preserves_mediated_equivariance(self):
+        source = cyclic_action(2, 2, (1, 0))
+        middle = cyclic_action(4, 4, (1, 2, 3, 0))
+        target = cyclic_action(4, 4, (1, 2, 3, 0))
+        first = next(
+            m for m in enumerate_equivariant_maps(source, middle, 2)
+            if dict(m.mapping)["0"] == "0"
+        )
+        second = next(
+            m for m in enumerate_equivariant_maps(middle, target, 1)
+            if dict(m.mapping)["0"] == "1"
+        )
+        composite = compose_equivariant_map_certificates(first, second)
+        self.assertEqual(composite.generator_image, 2)
+        composed = dict(composite.mapping)
+        target_step = target.apply_generator_power(composite.generator_image)
+        for source_index, source_label in enumerate(source.carrier):
+            next_index = source.generator[source_index]
+            next_label = source.carrier[next_index]
+            self.assertEqual(
+                target_step[target.carrier.index(composed[source_label])],
+                target.carrier.index(composed[next_label]),
+            )
+
+    def test_composition_rejects_incompatible_middle_group(self):
+        from research.cyclic_group_actions import EquivariantMapCertificate
+        first = EquivariantMapCertificate(2, 3, 0, (("x", "y"),), 1)
+        second = EquivariantMapCertificate(4, 5, 0, (("y", "z"),), 1)
+        with self.assertRaises(ValueError):
+            compose_equivariant_map_certificates(first, second)
 
 
 if __name__ == "__main__":
