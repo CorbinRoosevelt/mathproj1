@@ -7,6 +7,7 @@
 - [Finite constructional correspondence experiment](FINITE_CONSTRUCTIONAL_CORRESPONDENCE_EXPERIMENT.md) — executable finite-algebra seed: exhaustive homomorphism and term-context transfer checks, explicit counterexample witnesses, and small-instance enumeration.
 - [Finite constructional correspondence verifier](constructional_correspondence.py) with [tests](tests/test_constructional_correspondence.py) — dependency-free prototype over finite algebras; tests include the quotient map Z/4Z→Z/2Z and degenerate-map failure.
 - [Cyclic correspondence generation and degeneracy audit](CYCLIC_CORRESPONDENCE_GENERATION_AND_DEGENERACY_AUDIT.md) — enumerates homomorphisms between small cyclic groups, checks the gcd count oracle, and labels constant/singleton-target degeneracies.
+- [Symmetry groups and constructional correspondence](SYMMETRY_GROUPS_AND_CONSTRUCTIONAL_CORRESPONDENCE.md) — established theory of automorphism groups, group actions, equivariance, representations, and reconstruction; proposed experiments for symmetry-aware discovery.
 - [Cyclic correspondence generator/auditor](constructional_correspondence_audit.py) with [tests](tests/test_constructional_correspondence_audit.py).
 
 - [Factorization audit](../FIXED_RATIO_5_13_FACTOR_AUDIT.md) — exact paired factorization of both face-diagonal equations; squarefree branches reduce to \((1,1),(1,5),(5,1)\); the original \((1,1)\) branch is now excluded modulo 25, leaving only the two asymmetric branches.
