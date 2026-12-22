@@ -2,7 +2,7 @@ import unittest
 
 from research.cyclic_group_actions import (
     cyclic_action, cyclic_group_homomorphism_images,
-    enumerate_equivariant_maps,
+    enumerate_equivariant_maps, count_equivariant_maps,
 )
 
 
@@ -73,6 +73,20 @@ class CyclicGroupActionTests(unittest.TestCase):
                             for i in range(len(source.carrier))
                         ))
                 self.assertEqual(optimized, brute_force)
+
+
+    def test_count_matches_enumeration_and_scales_without_materializing(self):
+        source = cyclic_action(2, 2, (1, 0))
+        target = cyclic_action(4, 4, (1, 2, 3, 0))
+        for image in cyclic_group_homomorphism_images(2, 4):
+            self.assertEqual(
+                count_equivariant_maps(source, target, image),
+                len(enumerate_equivariant_maps(source, target, image)),
+            )
+
+        many_fixed = cyclic_action(1, 12, tuple(range(12)))
+        ten_fixed = cyclic_action(1, 10, tuple(range(10)))
+        self.assertEqual(count_equivariant_maps(many_fixed, ten_fixed), 10**12)
 
 
 if __name__ == "__main__":
