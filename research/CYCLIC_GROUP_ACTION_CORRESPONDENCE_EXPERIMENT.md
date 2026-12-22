@@ -150,9 +150,19 @@ images, then materializes each returned map. This is output-sensitive and
 can be dramatically smaller than brute-force function enumeration, but the
 output itself can still be exponential in the number of source orbits.
 
+The module also exposes a count-only operation. If the source orbit lengths
+are \(d_1,\ldots,d_r\), and \(a_i\) target points are fixed by the
+corresponding target-step power, it returns \(\prod_i a_i\) without
+constructing the maps. For example, between a trivial action on 12 points and
+a trivial action on 10 points there are \(10^{12}\) equivariant maps; the
+count-only operation obtains this integer without allocating a trillion
+mapping records.
+
 The test suite cross-checks the orbit-based enumerator against an independent
 brute-force definition on several small actions and all homomorphisms between
-their acting cyclic groups. This is an exact finite regression check, not a
+their acting cyclic groups, and checks count-only results against enumeration
+where enumeration is tractable. It also tests a count far too large to
+materialize. These are exact finite regression checks, not a broad
 scalability benchmark. The prototype takes generator permutations as input;
 it does not enumerate all possible actions or compute full automorphism
 groups. For larger carriers, partial-map backtracking and further orbit
