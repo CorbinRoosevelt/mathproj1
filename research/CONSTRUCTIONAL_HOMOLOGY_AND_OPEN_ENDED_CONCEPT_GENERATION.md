@@ -177,9 +177,13 @@ The difference estimates description savings under a declared coding scheme. But
 
 Compression is evidence of shared regularity under a coding model, not a universal measure of mathematical significance.
 
-### 7.2 Candidate dimensions of connection value
+### 7.2 Optional analysis, not a required catalogue
 
-Keep a vector rather than prematurely collapsing all qualities into one scalar:
+The dimensions below can be useful when comparing candidates for a particular research purpose, but they are not mandatory measurements attached to every connection. The minimal working account is simpler: identify the structures or roles being related, state the correspondence, demonstrate its use in a meaningful construction, and record what has actually been preserved or transferred.
+
+A connection need not receive a numerical score or a complete profile before it can be understood. Additional dimensions should be introduced when they answer a concrete question—for example, why one candidate is more useful for a task, how robust a proposed transfer is, or how much search effort a discovery required.
+
+When such analysis is useful, possible dimensions include:
 
 - **Novelty:** was the schema or correspondence already explicit in the learner's state?
 - **Structural depth:** how many meaningful components, operations, and dependencies participate?
@@ -346,6 +350,16 @@ Build controlled tasks with:
 - encoding perturbations to test representation robustness.
 
 Measure candidate recall, false-link rate, proof/verification success, transfer success, novel consequence quality, schema generality, robustness, search cost, and performance under distribution shift. Include human review for significance judgments, while recording disagreement rather than pretending that “interestingness” has an objective universal label.
+
+## 14. Simplified working objective: structural connection discovery
+
+The current coordinator/user synthesis is developed in [Structural connection discovery between mathematical abstractions](STRUCTURAL_CONNECTION_DISCOVERY.md). The working objective is to discover and demonstrate meaningful structural correspondences between abstractions derived from a common axiomatic foundation.
+
+The minimal picture is deliberately economical: a candidate connection identifies possible homologous structures or roles; an established connection demonstrates how their correspondence matters in a meaningful construction and states what is preserved, transformed, or lost. A common foundation is the search environment, not evidence of substantive connectivity.
+
+The proposed search is coarse-to-fine: generate points of contact, compare roles at multiple levels, change representations or construct intermediate abstractions when direct comparison fails, test substitutions in meaningful contexts, and follow verified consequences. Symmetry is one useful heuristic among several. Failed candidates and precise obstructions are also informative.
+
+The dimensions in §7.2 are optional analytical tools for particular research questions, not a required scorecard or part of the minimal definition. The theory should acquire additional complexity only when examples and experiments demonstrate a need for it.
 
 ## 13. Provisional synthesis
 
