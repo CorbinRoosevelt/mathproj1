@@ -141,6 +141,41 @@ def enumerate_equivariant_maps(source: CyclicAction, target: CyclicAction,
         ))
     return tuple(found)
 
+def count_equivariant_maps(source: CyclicAction, target: CyclicAction,
+                           generator_image: int = 1) -> int:
+    """Count equivariant maps without materializing them.
+
+    For each source orbit of length d, count target points fixed by the
+    corresponding target-step power. Independent orbit choices multiply.
+    """
+    if generator_image not in cyclic_group_homomorphism_images(
+        source.group_order, target.group_order
+    ):
+        raise ValueError("generator_image does not define a group homomorphism")
+    unseen = set(range(len(source.carrier)))
+    count = 1
+    while unseen:
+        representative = min(unseen)
+        orbit = []
+        current = representative
+        while current not in orbit:
+            orbit.append(current)
+            unseen.discard(current)
+            current = source.generator[current]
+        if current != representative:
+            raise ValueError("source permutation produced an invalid orbit")
+        target_power = target.apply_generator_power(
+            generator_image * len(orbit)
+        )
+        admissible = sum(
+            target_power[y] == y for y in range(len(target.carrier))
+        )
+        count *= admissible
+        if count == 0:
+            return 0
+    return count
+
+
 def cyclic_action(group_order: int, carrier_size: int,
                   generator: tuple[int, ...]) -> CyclicAction:
     """Convenience constructor with stable integer-string carrier labels."""
