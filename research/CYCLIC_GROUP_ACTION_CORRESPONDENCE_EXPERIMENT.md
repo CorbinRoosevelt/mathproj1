@@ -131,3 +131,15 @@ compare structured actions and then verify what the resulting maps preserve
 in the constructions that matter. This remains a heuristic inside the wider
 goal of discovering homologous structures, not a definition of structural
 homology.
+
+## Search cost and scope
+
+The map enumerator considers \(|Y|^{|X|}\) functions and checks at most
+\(|X|\) generator equations per function, so its straightforward running
+cost is \(O(|Y|^{|X|}|X|)\), with output storage proportional to the number
+of maps returned. This is an exhaustive small-instance oracle, not a scalable
+search strategy. The prototype also takes the generator permutations as input;
+it does not enumerate all possible actions or compute full automorphism groups.
+For larger carriers, orbit/stabilizer constraints and partial-map backtracking
+would be natural pruning mechanisms, but should be benchmarked against this
+simple exact baseline before being adopted.
