@@ -1,0 +1,45 @@
+import unittest
+
+from research.cyclic_group_actions import (
+    cyclic_action, cyclic_group_homomorphism_images,
+    enumerate_equivariant_maps,
+)
+
+
+class CyclicGroupActionTests(unittest.TestCase):
+    def test_same_group_different_actions_have_different_orbits(self):
+        trivial = cyclic_action(2, 2, (0, 1))
+        regular = cyclic_action(2, 2, (1, 0))
+        self.assertEqual(trivial.orbit_partition(), (("0",), ("1",)))
+        self.assertEqual(regular.orbit_partition(), (("0", "1"),))
+        self.assertEqual(trivial.fixed_point_counts(), (2, 2))
+        self.assertEqual(regular.fixed_point_counts(), (2, 0))
+
+    def test_equivariant_map_counts_are_directional(self):
+        trivial = cyclic_action(2, 2, (0, 1))
+        regular = cyclic_action(2, 2, (1, 0))
+        self.assertEqual(len(enumerate_equivariant_maps(trivial, regular)), 0)
+        self.assertEqual(len(enumerate_equivariant_maps(regular, trivial)), 2)
+
+    def test_homomorphism_mediated_equivariance(self):
+        source = cyclic_action(2, 2, (1, 0))
+        target = cyclic_action(4, 4, (1, 2, 3, 0))
+        self.assertEqual(cyclic_group_homomorphism_images(2, 4), (0, 2))
+        maps = enumerate_equivariant_maps(source, target, generator_image=2)
+        self.assertEqual(len(maps), 4)
+        self.assertEqual(len(enumerate_equivariant_maps(
+            source, target, generator_image=0)), 0)
+
+    def test_invalid_action_and_homomorphism_are_rejected(self):
+        with self.assertRaises(ValueError):
+            cyclic_action(2, 2, (1, 0))  # valid action; control below is invalid
+        with self.assertRaises(ValueError):
+            cyclic_action(3, 2, (1, 0))
+        source = cyclic_action(2, 2, (1, 0))
+        target = cyclic_action(4, 4, (1, 2, 3, 0))
+        with self.assertRaises(ValueError):
+            enumerate_equivariant_maps(source, target, generator_image=1)
+
+
+if __name__ == "__main__":
+    unittest.main()
