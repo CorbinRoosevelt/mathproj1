@@ -82,30 +82,64 @@ def cyclic_group_homomorphism_images(source_order: int, target_order: int):
 
 def enumerate_equivariant_maps(source: CyclicAction, target: CyclicAction,
                                generator_image: int = 1):
-    """Enumerate maps f with f(gx)=phi(g)f(x), exhaustively.
+    """Enumerate maps f with f(gx)=phi(g)f(x), using source orbits.
 
     The homomorphism phi sends the source generator to the requested power
-    of the target generator.  Invalid generator images are rejected.
+    of the target generator. On a source orbit of length d, the image of one
+    representative must be fixed by the d-th power of the target step.
+    Choosing such an image determines the whole orbit map. This avoids
+    enumerating all |Y|^|X| functions when the action constraints are strong.
     """
     if generator_image not in cyclic_group_homomorphism_images(
         source.group_order, target.group_order
     ):
         raise ValueError("generator_image does not define a group homomorphism")
     target_step = target.apply_generator_power(generator_image)
-    found = []
-    for images in product(range(len(target.carrier)), repeat=len(source.carrier)):
-        if all(images[source.generator[i]] == target_step[images[i]]
-               for i in range(len(source.carrier))):
-            mapping = tuple(
-                (source.carrier[i], target.carrier[images[i]])
-                for i in range(len(source.carrier))
-            )
-            found.append(EquivariantMapCertificate(
-                source.group_order, target.group_order, generator_image,
-                mapping, len(source.carrier)
-            ))
-    return tuple(found)
 
+    # Store each source orbit as (representative index, ordered orbit indices).
+    unseen = set(range(len(source.carrier)))
+    orbit_data = []
+    while unseen:
+        representative = min(unseen)
+        orbit = []
+        current = representative
+        while current not in orbit:
+            orbit.append(current)
+            unseen.discard(current)
+            current = source.generator[current]
+        if current != representative:
+            raise ValueError("source permutation produced an invalid orbit")
+        orbit_data.append((representative, tuple(orbit)))
+
+    choices_by_orbit = []
+    for _, orbit in orbit_data:
+        orbit_length = len(orbit)
+        allowed = tuple(
+            y for y in range(len(target.carrier))
+            if target.apply_generator_power(generator_image * orbit_length)[y] == y
+        )
+        choices_by_orbit.append(allowed)
+
+    if any(not choices for choices in choices_by_orbit):
+        return ()
+
+    found = []
+    for representatives in product(*choices_by_orbit):
+        images = [None] * len(source.carrier)
+        for (_, orbit), initial_image in zip(orbit_data, representatives):
+            current_image = initial_image
+            for source_index in orbit:
+                images[source_index] = current_image
+                current_image = target_step[current_image]
+        mapping = tuple(
+            (source.carrier[i], target.carrier[images[i]])
+            for i in range(len(source.carrier))
+        )
+        found.append(EquivariantMapCertificate(
+            source.group_order, target.group_order, generator_image,
+            mapping, len(source.carrier)
+        ))
+    return tuple(found)
 
 def cyclic_action(group_order: int, carrier_size: int,
                   generator: tuple[int, ...]) -> CyclicAction:
