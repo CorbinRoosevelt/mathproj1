@@ -27,8 +27,12 @@ class CyclicGroupActionTests(unittest.TestCase):
         self.assertEqual(cyclic_group_homomorphism_images(2, 4), (0, 2))
         maps = enumerate_equivariant_maps(source, target, generator_image=2)
         self.assertEqual(len(maps), 4)
-        self.assertEqual(len(enumerate_equivariant_maps(
-            source, target, generator_image=0)), 4)
+        self.assertTrue(all(len(set(dict(m.mapping).values())) == 2 for m in maps))
+        trivial_image_maps = enumerate_equivariant_maps(
+            source, target, generator_image=0)
+        self.assertEqual(len(trivial_image_maps), 4)
+        self.assertTrue(all(len(set(dict(m.mapping).values())) == 1
+                            for m in trivial_image_maps))
 
     def test_invalid_action_and_homomorphism_are_rejected(self):
         with self.assertRaises(ValueError):
