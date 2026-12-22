@@ -31,6 +31,14 @@ Relevance:
 Open question for this project:
 - Can the analogy map be generated from construction schemas with proof obligations, and can the system also invent new formal objects rather than only map already represented source and target domains?
 
+### Primary references worth preserving
+
+- G. D. Plotkin, *A Further Note on Inductive Generalization*: https://homepages.inf.ed.ac.uk/gdp/publications/MI6_further_note.pdf
+- *Anti-unification and Generalization: A Survey* (IJCAI 2023): https://ijcai.org/proceedings/2023/736
+- *Higher-Order Pattern Anti-Unification in Linear Time*: https://pmc.ncbi.nlm.nih.gov/articles/PMC6109779/
+
+The IJCAI survey is particularly useful because it places first-order syntactic generalization in a broader family of generalization problems. The higher-order work matters because a common construction may require abstracting over operations/functions, not only replacing object-level constants with variables.
+
 ## 3. Anti-unification and common generalization
 
 Anti-unification finds a least general generalization of terms or expressions: a common pattern from which examples can be obtained by substitution. This is close to the user's motivating example of replacing components in a statement or construction.
@@ -64,6 +72,12 @@ Thus the project should use preservation profiles rather than one generic label 
 Potential formal target:
 A typed schema is a diagram or program in a signature. An instance maps schema positions into a target structure. A correspondence between instances is acceptable when specified operations and relations are preserved and the required diagrams commute. The exact preservation requirements are part of the claim.
 
+### Primary reference
+
+- John C. Reynolds, *Types, Abstraction and Parametric Polymorphism* (1983): https://people.mpi-sws.org/~dreyer/ats/papers/reynolds.pdf
+
+Reynolds explicitly motivates generalizing homomorphic functions to relations in order to handle higher-order abstraction. This is conceptually close to the project's deliberate shift from identity/equality to relational preservation across substitutions.
+
 ## 5. Parametricity and relational interpretations
 
 Parametricity is especially relevant because it explains why a term or program must behave uniformly across types/relations under suitable type-theoretic assumptions. Rather than checking arbitrary substitutions independently, one can derive relational properties from the polymorphic form of a definition.
@@ -81,6 +95,12 @@ Research implications:
 
 Potential caution:
 Parametricity is not a universal theory of all mathematical analogy. Its guarantees depend on the type theory, logical relation, and assumptions in the system.
+
+### Useful orientation
+
+- Simulation and bisimulation overview: https://www.pls-lab.org/Simulation_and_Bisimulation
+
+This source gives the transition-system condition: each transition on one side must be matched by a corresponding transition on the other, with successor states remaining related. This is a good formal model for behavioral preservation, especially when a construction is a multi-step process rather than a single function.
 
 ## 6. Contextual equivalence, simulation, and bisimulation
 
