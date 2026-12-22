@@ -31,10 +31,10 @@ The implementation checks its enumeration against this count for every pair. The
 
 Run:
 
-\`\`\`bash
+```bash
 python -m unittest research.tests.test_constructional_correspondence
 python -m unittest research.tests.test_constructional_correspondence_audit
-\`\`\`
+```
 
 The tests include:
 1. A map C_4 → C_1 that is a valid homomorphism but is explicitly flagged as singleton-target, constant, and non-injective.
