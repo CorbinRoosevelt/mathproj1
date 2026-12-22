@@ -43,5 +43,37 @@ class CyclicGroupActionTests(unittest.TestCase):
             enumerate_equivariant_maps(source, target, generator_image=1)
 
 
+    def test_orbit_enumerator_matches_brute_force_on_small_actions(self):
+        from itertools import product
+
+        cases = [
+            (cyclic_action(2, 2, (0, 1)), cyclic_action(2, 2, (1, 0))),
+            (cyclic_action(2, 2, (1, 0)), cyclic_action(4, 4, (1, 2, 3, 0))),
+            (cyclic_action(3, 3, (1, 2, 0)), cyclic_action(3, 3, (0, 1, 2))),
+            (cyclic_action(3, 3, (0, 1, 2)), cyclic_action(3, 3, (1, 2, 0))),
+        ]
+        for source, target in cases:
+            for image in cyclic_group_homomorphism_images(
+                    source.group_order, target.group_order):
+                optimized = {
+                    certificate.mapping
+                    for certificate in enumerate_equivariant_maps(
+                        source, target, generator_image=image)
+                }
+                target_step = target.apply_generator_power(image)
+                brute_force = set()
+                for assignment in product(
+                        range(len(target.carrier)), repeat=len(source.carrier)):
+                    if all(
+                        assignment[source.generator[i]] == target_step[assignment[i]]
+                        for i in range(len(source.carrier))
+                    ):
+                        brute_force.add(tuple(
+                            (source.carrier[i], target.carrier[assignment[i]])
+                            for i in range(len(source.carrier))
+                        ))
+                self.assertEqual(optimized, brute_force)
+
+
 if __name__ == "__main__":
     unittest.main()
