@@ -41,6 +41,13 @@ map, and number of point equations checked. They establish equivariance for
 the supplied finite actions; they do not by themselves establish preservation
 of additional operations, relations, or useful mathematical constructions.
 
+For finite actions of a cyclic group, the multiset of orbit sizes is in fact a
+complete invariant of the action up to equivariant isomorphism: every orbit is
+\(C_m/H\), and a cyclic group has exactly one subgroup of each possible
+index dividing \(m\). This is a special advantage of the cyclic test case,
+not a general rule for arbitrary groups, where stabilizer conjugacy classes
+carry information that orbit cardinalities alone can miss.
+
 ## Hand-checkable examples
 
 ### Same abstract group, different actions
