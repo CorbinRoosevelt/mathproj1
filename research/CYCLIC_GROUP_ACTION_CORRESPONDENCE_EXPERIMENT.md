@@ -140,7 +140,21 @@ uses the source orbit decomposition instead. For a source orbit of length
 \(d\), an equivariant map is determined by the image \(y\) of one
 representative, and that image must satisfy
 \(\phi(g)^d\cdot y=y\). Each allowed representative image determines the
-map on the entire orbit. Choices on distinct source orbits are independent.
+map on the entire orbit. Choices on distinct source orbits are independent. If the source has orbit
+lengths \(d_1,\ldots,d_r\), and \(\tau\) is the target generator
+permutation, the exact count is
+
+\[
+\left|\operatorname{Eq}_\phi(X,Y)\right|
+=\prod_{i=1}^{r}\left|\operatorname{Fix}
+\left(\tau^{h d_i}\right)\right|,
+\]
+
+where \(h\) is the target-generator exponent chosen as the image of the
+source generator under \(\phi\). This follows because an equivariant map
+must send a source orbit representative to a point fixed by
+\(\tau^{h d_i}\), and every such choice extends uniquely around that orbit.
+The product follows from independent choices on disjoint source orbits.
 
 If the source has orbit lengths \(d_1,\ldots,d_r\), and \(a_i\) target
 points are fixed by the corresponding target-step power, the number of maps
