@@ -72,9 +72,11 @@ the target generator. The square acts on the four-point target as two
 transpositions. There are four equivariant maps: choose the image of one
 source point freely, and equivariance determines the other.
 
-The homomorphism sending the source generator to the identity also exists,
-but yields no equivariant maps from the regular two-point source action to
-the fixed-point-free regular C_4 action.
+The homomorphism sending the source generator to the identity also exists.
+It makes the source action invisible to the target action, so there are four
+equivariant maps, all constant. Both homomorphisms yield four maps here, but
+their structural behavior differs: the square-image homomorphism yields
+nonconstant maps as well, while the identity-image homomorphism does not.
 
 This example shows why exact group isomorphism is too restrictive as a search
 condition: a quotient-compatible or homomorphism-mediated action comparison
