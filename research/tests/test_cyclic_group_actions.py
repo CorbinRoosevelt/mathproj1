@@ -86,7 +86,7 @@ class CyclicGroupActionTests(unittest.TestCase):
 
         many_fixed = cyclic_action(1, 12, tuple(range(12)))
         ten_fixed = cyclic_action(1, 10, tuple(range(10)))
-        self.assertEqual(count_equivariant_maps(many_fixed, ten_fixed), 10**12)
+        self.assertEqual(count_equivariant_maps(many_fixed, ten_fixed, generator_image=0), 10**12)
 
 
 if __name__ == "__main__":
