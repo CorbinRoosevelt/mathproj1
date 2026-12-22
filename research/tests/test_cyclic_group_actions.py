@@ -32,8 +32,6 @@ class CyclicGroupActionTests(unittest.TestCase):
 
     def test_invalid_action_and_homomorphism_are_rejected(self):
         with self.assertRaises(ValueError):
-            cyclic_action(2, 2, (1, 0))  # valid action; control below is invalid
-        with self.assertRaises(ValueError):
             cyclic_action(3, 2, (1, 0))
         source = cyclic_action(2, 2, (1, 0))
         target = cyclic_action(4, 4, (1, 2, 3, 0))
