@@ -141,6 +141,37 @@ def enumerate_equivariant_maps(source: CyclicAction, target: CyclicAction,
         ))
     return tuple(found)
 
+def compose_equivariant_map_certificates(
+    first: EquivariantMapCertificate,
+    second: EquivariantMapCertificate,
+) -> EquivariantMapCertificate:
+    """Compose certified equivariant maps through a shared middle action.
+
+    If the first generator map is exponent h and the second is exponent k,
+    the composite group homomorphism sends the original generator to
+    exponent h*k modulo the final cyclic group order.
+    """
+    if first.target_order != second.source_order:
+        raise ValueError("certificates do not share a middle acting group")
+    first_map = dict(first.mapping)
+    second_map = dict(second.mapping)
+    if len(first_map) != len(first.mapping) or len(second_map) != len(second.mapping):
+        raise ValueError("certificate mappings must have unique source labels")
+    if any(value not in second_map for value in first_map.values()):
+        raise ValueError("first map image is not contained in second map domain")
+    composite = tuple(
+        (source, second_map[middle])
+        for source, middle in first.mapping
+    )
+    return EquivariantMapCertificate(
+        first.source_order,
+        second.target_order,
+        (first.generator_image * second.generator_image) % second.target_order,
+        composite,
+        len(composite),
+    )
+
+
 def count_equivariant_maps(source: CyclicAction, target: CyclicAction,
                            generator_image: int = 1) -> int:
     """Count equivariant maps without materializing them.
