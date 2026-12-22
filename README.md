@@ -15,6 +15,7 @@ The first research cycle produced worker-authored exact models and a restricted 
 - [Consolidated interpretation of learning: experience-conditioned retained dispositions and invariants](research/CONSOLIDATED_INTERPRETATION_OF_LEARNING.md)
 - [Learning beyond prediction: intellectual and practical capability, invention, explanation, and system understanding](research/LEARNING_BEYOND_PREDICTION_INTELLECTUAL_AND_PRACTICAL_CAPABILITY.md)
 - [Connection discovery and relevant information acquisition: relational structure, efficient candidate generation, validation, and directed search](research/CONNECTION_DISCOVERY_AND_RELEVANT_INFORMATION_ACQUISITION.md)
+- [Constructional homology and open-ended concept generation: substitution contexts, structural correspondence, interestingness, and novel formal objects](research/CONSTRUCTIONAL_HOMOLOGY_AND_OPEN_ENDED_CONCEPT_GENERATION.md)
 - [Typed relation index prototype](research/typed_relation_index.py) with [tests](research/tests/test_typed_relation_index.py) — sparse candidate generation, inverse-frequency ranking, and recall/cost trade-offs
 - [Indexed higher-order relation composition](research/higher_order_relation_join.py) with [tests](research/tests/test_higher_order_relation_join.py) — provenance-preserving joins and sparse-versus-hub cost behavior
 - [Higher-order relation join experiment report](research/HIGHER_ORDER_RELATION_JOIN_EXPERIMENT.md) — exact 1,000-fact sparse case and quadratic hub stress case
