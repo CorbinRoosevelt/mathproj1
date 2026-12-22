@@ -3,7 +3,9 @@
 - [Constructional homology and open-ended concept generation](CONSTRUCTIONAL_HOMOLOGY_AND_OPEN_ENDED_CONCEPT_GENERATION.md) — provisional synthesis of context substitution, structural-role correspondence, explanatory compression, and open-ended formal-object generation.
 - [Constructional correspondence benchmark](CONSTRUCTIONAL_CORRESPONDENCE_BENCHMARK.md) — adversarial benchmark design covering common-foundation vacuity, tailored contexts, structural preservation, transfer, and novelty generation. Design only; no empirical results yet.
 - [Constructional correspondence literature crosswalk](CONSTRUCTIONAL_CORRESPONDENCE_LITERATURE_CROSSWALK.md) — preliminary source-grounded comparison with analogy, anti-unification, category theory, parametricity, semantics, and MDL; no novelty claim.
-- [Constructional interestingness counterexamples](CONSTRUCTIONAL_INTERESTINGNESS_COUNTEREXAMPLES.md) — falsifies naive length, compression, and selectivity scores; proposes a certified construction package and conservative evaluation protocol.\n- [Finite constructional correspondence experiment](FINITE_CONSTRUCTIONAL_CORRESPONDENCE_EXPERIMENT.md) — executable finite-algebra seed: exhaustive homomorphism and term-context transfer checks, explicit counterexample witnesses, and small-instance enumeration.\n- [Finite constructional correspondence verifier](constructional_correspondence.py) with [tests](tests/test_constructional_correspondence.py) — dependency-free prototype over finite algebras; tests include the quotient map Z/4Z→Z/2Z and degenerate-map failure.
+- [Constructional interestingness counterexamples](CONSTRUCTIONAL_INTERESTINGNESS_COUNTEREXAMPLES.md) — falsifies naive length, compression, and selectivity scores; proposes a certified construction package and conservative evaluation protocol.
+- [Finite constructional correspondence experiment](FINITE_CONSTRUCTIONAL_CORRESPONDENCE_EXPERIMENT.md) — executable finite-algebra seed: exhaustive homomorphism and term-context transfer checks, explicit counterexample witnesses, and small-instance enumeration.
+- [Finite constructional correspondence verifier](constructional_correspondence.py) with [tests](tests/test_constructional_correspondence.py) — dependency-free prototype over finite algebras; tests include the quotient map Z/4Z→Z/2Z and degenerate-map failure.
 - [Cyclic correspondence generation and degeneracy audit](CYCLIC_CORRESPONDENCE_GENERATION_AND_DEGENERACY_AUDIT.md) — enumerates homomorphisms between small cyclic groups, checks the gcd count oracle, and labels constant/singleton-target degeneracies.
 - [Cyclic correspondence generator/auditor](constructional_correspondence_audit.py) with [tests](tests/test_constructional_correspondence_audit.py).
 
@@ -1073,7 +1075,9 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 - GLOBAL_E1_PRIME_ALLOCATION_CONSTRAINT_2026-12-10.md — M-106 global E1 prime allocation: common-content primes, signed q_A channel, and remaining residual-exponent obstruction.
 
-\n\n## Global six-leg product valuation constraint
+
+
+## Global six-leg product valuation constraint
 - [M-112 cubic divisibility theorem](../CUBIC_SIX_LEG_DIVISIBILITY_CONSTRAINT_2026-12-10.md) — proves \(N_1^3N_2^5\mid\mathcal P\), strengthening M-107's parity-only product condition.
 - [M-112 bounded audit](../cubic_six_leg_divisibility_audit.py) — checks all admissible local support valuation patterns through endpoint valuation 12; not a cuboid search.
 
@@ -1208,7 +1212,8 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 
 ## Dual 2-isogeny local Kummer analysis
-- [Odd-prime valuation criterion and dyadic parity split](../PESCHMANN_DUAL_ISOGENY_LOCAL_KUMMER_ANALYSIS_2026-12-12.md) — at \(p\mid a\), \(p\nmid b\), \(p\mid\delta\), local solubility is equivalent to \(V\) a unit and \(v_p(U)<2v_p(a)\); dyadic parity conditions distinguish even and odd \(\delta\). No global rank or Kummer-image conclusion.
+- [Odd-prime valuation criterion and dyadic parity split](../PESCHMANN_DUAL_ISOGENY_LOCAL_KUMMER_ANALYSIS_2026-12-12.md) — at \(p\mid a\), \(p
+mid b\), \(p\mid\delta\), local solubility is equivalent to \(V\) a unit and \(v_p(U)<2v_p(a)\); dyadic parity conditions distinguish even and odd \(\delta\). No global rank or Kummer-image conclusion.
 ## Fixed ratio 11/61 exceptional case
 - [Exact Diophantine reduction and local support condition](../FIXED_RATIO_11_61_EXCEPTIONAL_CASE.md) — reversible reduction to a primitive Pythagorean triple with two weighted square norms; proves \(399\mid ab\). The fixed-ratio nonexistence problem remains open after audit.
 
@@ -1273,7 +1278,8 @@ The consolidated canonical tree includes the former \`main\`, \`ccr\`, and \`res
 
 ## Fixed ratio 5/13 — explicit D0 rational point
 - [Explicit non-torsion point on the discriminant quartic](5_13_D0_EXPLICIT_NONTORSION_POINT.md) — constructs a rational point on (D_0) from the (d=97) dual-descent covering and certifies non-torsion using good reductions at 41, 43, 47.
-- [Exact verification script](scripts/5_13_D0_explicit_nontorsion_point.py) — checks the quartic substitution, dual-isogeny map, reductions, and ([8]P\ne O).
+- [Exact verification script](scripts/5_13_D0_explicit_nontorsion_point.py) — checks the quartic substitution, dual-isogeny map, reductions, and ([8]P
+e O).
 
 
 ## Fixed ratio 5/13 — full genus-nine cover in rho coordinates
