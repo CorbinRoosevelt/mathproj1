@@ -134,12 +134,27 @@ homology.
 
 ## Search cost and scope
 
-The map enumerator considers \(|Y|^{|X|}\) functions and checks at most
-\(|X|\) generator equations per function, so its straightforward running
-cost is \(O(|Y|^{|X|}|X|)\), with output storage proportional to the number
-of maps returned. This is an exhaustive small-instance oracle, not a scalable
-search strategy. The prototype also takes the generator permutations as input;
-it does not enumerate all possible actions or compute full automorphism groups.
-For larger carriers, orbit/stabilizer constraints and partial-map backtracking
-would be natural pruning mechanisms, but should be benchmarked against this
-simple exact baseline before being adopted.
+The first implementation enumerated all \(|Y|^{|X|}\) functions and checked
+at most \(|X|\) generator equations per function. The current implementation
+uses the source orbit decomposition instead. For a source orbit of length
+\(d\), an equivariant map is determined by the image \(y\) of one
+representative, and that image must satisfy
+\(\phi(g)^d\cdot y=y\). Each allowed representative image determines the
+map on the entire orbit. Choices on distinct source orbits are independent.
+
+If the source has orbit lengths \(d_1,\ldots,d_r\), and \(a_i\) target
+points are fixed by the corresponding target-step power, the number of maps
+is exactly \(K=\prod_i a_i\). The implementation's straightforward work is
+\(O(|X||Y|+K|X|)\): it finds source orbits and admissible representative
+images, then materializes each returned map. This is output-sensitive and
+can be dramatically smaller than brute-force function enumeration, but the
+output itself can still be exponential in the number of source orbits.
+
+The test suite cross-checks the orbit-based enumerator against an independent
+brute-force definition on several small actions and all homomorphisms between
+their acting cyclic groups. This is an exact finite regression check, not a
+scalability benchmark. The prototype takes generator permutations as input;
+it does not enumerate all possible actions or compute full automorphism
+groups. For larger carriers, partial-map backtracking and further orbit
+constraints may help, but should be benchmarked against this exact baseline
+before being adopted.
