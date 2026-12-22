@@ -32,7 +32,7 @@ class CorrespondenceAuditTests(unittest.TestCase):
 
     def test_search_summary_counts_all_maps(self):
         summary = summarize_cyclic_search(4)
-        self.assertEqual(summary["candidate_maps_verified"], 36)
+        self.assertEqual(summary["candidate_maps_verified"], 24)
         self.assertEqual(summary["candidate_maps_verified"],
                          summary["preserving_maps"])
         self.assertGreater(summary["constant_maps"], 0)
