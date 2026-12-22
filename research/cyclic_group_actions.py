@@ -27,7 +27,10 @@ class CyclicAction:
         n = len(self.carrier)
         if len(self.generator) != n or set(self.generator) != set(range(n)):
             raise ValueError("generator must be a permutation of carrier indices")
-        if self.apply_generator_power(self.group_order) != tuple(range(n)):
+        power = tuple(range(n))
+        for _ in range(self.group_order):
+            power = tuple(self.generator[power[i]] for i in range(n))
+        if power != tuple(range(n)):
             raise ValueError("generator permutation does not define a C_m action")
 
     def apply_generator_power(self, exponent: int) -> tuple[int, ...]:
