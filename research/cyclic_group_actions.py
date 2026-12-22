@@ -153,10 +153,17 @@ def compose_equivariant_map_certificates(
     """
     if first.target_order != second.source_order:
         raise ValueError("certificates do not share a middle acting group")
+    if (first.source_order * first.generator_image) % first.target_order:
+        raise ValueError("first certificate has an invalid group homomorphism")
+    if (second.source_order * second.generator_image) % second.target_order:
+        raise ValueError("second certificate has an invalid group homomorphism")
     first_map = dict(first.mapping)
     second_map = dict(second.mapping)
     if len(first_map) != len(first.mapping) or len(second_map) != len(second.mapping):
         raise ValueError("certificate mappings must have unique source labels")
+    if (len(first.mapping) != first.checked_points
+            or len(second.mapping) != second.checked_points):
+        raise ValueError("certificate point counts do not match their mappings")
     if any(value not in second_map for value in first_map.values()):
         raise ValueError("first map image is not contained in second map domain")
     composite = tuple(
