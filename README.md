@@ -18,7 +18,8 @@ The first research cycle produced worker-authored exact models and a restricted 
 - [Constructional homology and open-ended concept generation: substitution contexts, structural correspondence, interestingness, and novel formal objects](research/CONSTRUCTIONAL_HOMOLOGY_AND_OPEN_ENDED_CONCEPT_GENERATION.md)
 - [Constructional correspondence benchmark](research/CONSTRUCTIONAL_CORRESPONDENCE_BENCHMARK.md) — adversarial controls for vacuous contexts, proof/operation transfer, open-ended generation, and multidimensional interestingness metrics
 - [Constructional correspondence literature crosswalk](research/CONSTRUCTIONAL_CORRESPONDENCE_LITERATURE_CROSSWALK.md) — comparison with symbolic analogy, anti-unification, homomorphisms/functors, parametricity, contextual equivalence, and MDL
-- [Constructional interestingness counterexamples](research/CONSTRUCTIONAL_INTERESTINGNESS_COUNTEREXAMPLES.md) — audits foundational encoding, tailored predicates, universal contexts, syntactic false positives, and reference-class dependence\n- [Finite constructional correspondence experiment](research/FINITE_CONSTRUCTIONAL_CORRESPONDENCE_EXPERIMENT.md) with [verifier](research/constructional_correspondence.py) and [tests](research/tests/test_constructional_correspondence.py) — exhaustive finite-algebra preservation and context-transfer checks, including a non-bijective quotient map and explicit failure witnesses
+- [Constructional interestingness counterexamples](research/CONSTRUCTIONAL_INTERESTINGNESS_COUNTEREXAMPLES.md) — audits foundational encoding, tailored predicates, universal contexts, syntactic false positives, and reference-class dependence
+- [Finite constructional correspondence experiment](research/FINITE_CONSTRUCTIONAL_CORRESPONDENCE_EXPERIMENT.md) with [verifier](research/constructional_correspondence.py) and [tests](research/tests/test_constructional_correspondence.py) — exhaustive finite-algebra preservation and context-transfer checks, including a non-bijective quotient map and explicit failure witnesses
 - [Cyclic correspondence generation and degeneracy audit](research/CYCLIC_CORRESPONDENCE_GENERATION_AND_DEGENERACY_AUDIT.md) with [generator/auditor](research/constructional_correspondence_audit.py) and [tests](research/tests/test_constructional_correspondence_audit.py) — exhaustive homomorphism generation for small cyclic groups, gcd count oracle, and explicit warnings for constant/singleton-target maps
 - [Typed relation index prototype](research/typed_relation_index.py) with [tests](research/tests/test_typed_relation_index.py) — sparse candidate generation, inverse-frequency ranking, and recall/cost trade-offs
 - [Indexed higher-order relation composition](research/higher_order_relation_join.py) with [tests](research/tests/test_higher_order_relation_join.py) — provenance-preserving joins and sparse-versus-hub cost behavior
@@ -349,7 +350,8 @@ but is now superseded for the d=2 covering by the direct M-195 contradiction.
 ## M-194 — mod-17 ratio restriction from the coupled d=2 norm system
 
 The coupled equations (mk=\pm(5b^2-3a^2)) and (2k^2-m^2=\pm23ab)
-force (a\equiv\pm2b\pmod{17}) whenever (17\nmid ab). In projective
+force (a\equiv\pm2b\pmod{17}) whenever (17
+mid ab). In projective
 terms, only ([0:1],[1:0],[2:1],[-2:1]) survive. This is a necessary
 local restriction, not a contradiction.
 
@@ -362,7 +364,8 @@ local restriction, not a contradiction.
 
 The reduced d=2 quartic is proved insoluble by M-195. As a conditional
 local statement, any hypothetical positive odd coprime pair satisfying
-\(s^2=72a^4+289a^2b^2+200b^4\), with \(3\nmid ab\), would have to satisfy
+\(s^2=72a^4+289a^2b^2+200b^4\), with \(3
+mid ab\), would have to satisfy
 \(ab^{-1}\equiv4,13,14,23\pmod{27}\). This sharpens the mod-9 condition
 \(a^2\equiv7b^2\pmod9\). Higher-power necessary classes were also audited:
 modulo 81 they are 4,13,23,31,50,58,68,77; modulo 243 they are
