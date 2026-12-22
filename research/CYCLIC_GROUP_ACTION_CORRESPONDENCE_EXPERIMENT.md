@@ -89,6 +89,23 @@ This example shows why exact group isomorphism is too restrictive as a search
 condition: a quotient-compatible or homomorphism-mediated action comparison
 can still expose a structured map.
 
+## Composing connections through an intermediate action
+
+The prototype also composes two equivariant-map certificates when the first
+target carrier is the second source carrier and their middle acting-group
+orders agree. If the successive generator images are exponents \(h\) and
+\(k\), the composite sends the original generator to exponent \(hk\)
+modulo the final group order. A regression test constructs a C2-to-C4 map
+followed by a C4-to-C4 map, composes them, and checks the resulting
+homomorphism-mediated equivariance equation directly.
+
+This is a concrete small case of a broader search principle: a direct
+correspondence may be absent or hard to see, while a path through an
+intermediate abstraction can be valid. The composition routine verifies the
+finite action-level equations; it does not imply that arbitrary semantic
+properties or extra operations are preserved along the path. Those must be
+checked separately at the construction level.
+
 ## Reproduction
 
 Run from the repository root:
