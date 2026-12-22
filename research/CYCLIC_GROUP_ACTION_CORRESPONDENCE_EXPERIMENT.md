@@ -1,0 +1,124 @@
+# Finite cyclic actions: action-sensitive correspondence search
+
+**Status:** executable finite experiment and proposed search heuristic. The
+mathematics of cyclic actions and equivariant maps is standard. The experiment
+tests whether retaining the action, rather than only the abstract acting group,
+helps expose candidate correspondences. It does not establish a universal
+discovery algorithm.
+
+## Question
+
+When two finite objects carry actions of a common symmetry group, how much
+more can we discover by comparing the actions and their equivariant maps than
+by comparing the abstract group alone?
+
+The first tractable case is a cyclic group. An action of C_m on a finite set
+X is completely specified by the permutation induced by a generator, subject
+to the condition that its m-th power is the identity.
+
+## Executable model
+
+`research/cyclic_group_actions.py` represents a C_m-action by:
+- the order m of the acting cyclic group;
+- a finite carrier;
+- the permutation induced by the chosen generator.
+
+It computes orbit partitions and fixed-point counts, enumerates group
+homomorphisms C_m -> C_n by the possible image of a generator, and exhaustively
+enumerates maps satisfying
+
+[
+f(g\cdot x)=\phi(g)\cdot f(x).
+]
+
+For cyclic groups, if the source generator maps to the h-th power of the
+target generator, the homomorphism condition is (mh=0\pmod n). It is enough
+to check equivariance on the generator because every group element is one of
+its powers.
+
+The resulting certificates record the group orders, chosen generator image,
+map, and number of point equations checked. They establish equivariance for
+the supplied finite actions; they do not by themselves establish preservation
+of additional operations, relations, or useful mathematical constructions.
+
+## Hand-checkable examples
+
+### Same abstract group, different actions
+
+Let C_2 act on X={a,b} in two ways.
+
+1. Trivially: the generator fixes both points. There are two singleton orbits
+   and two fixed points for the nonidentity group element.
+2. Regularly: the generator swaps the two points. There is one orbit of size
+   two and no fixed points for the nonidentity element.
+
+Both examples have the same acting group C_2 and the same carrier size. Their
+action profiles differ.
+
+The equivariant-map counts are also directional:
+- trivial action -> regular action: 0 maps, because an image would have to be
+  fixed by the target generator, which has no fixed points;
+- regular action -> trivial action: 2 maps, the two constant maps.
+
+This is a compact demonstration that the group label alone misses
+correspondence-relevant information, and that existence/counts of maps can be
+asymmetric.
+
+### Homomorphism-mediated correspondence
+
+Let C_2 act regularly on a two-point set. Let C_4 act regularly on four points.
+Use the homomorphism C_2 -> C_4 sending the source generator to the square of
+the target generator. The square acts on the four-point target as two
+transpositions. There are four equivariant maps: choose the image of one
+source point freely, and equivariance determines the other.
+
+The homomorphism sending the source generator to the identity also exists,
+but yields no equivariant maps from the regular two-point source action to
+the fixed-point-free regular C_4 action.
+
+This example shows why exact group isomorphism is too restrictive as a search
+condition: a quotient-compatible or homomorphism-mediated action comparison
+can still expose a structured map.
+
+## Reproduction
+
+Run from the repository root:
+
+```sh
+python -m unittest research.tests.test_cyclic_group_actions -v
+```
+
+The tests check action validity, orbit and fixed-point profiles, directional
+equivariant-map counts, and homomorphism-mediated transfer. The expected
+counts above are derived directly from the definitions and are independently
+asserted by the tests. No execution or CI result is claimed by this note.
+
+## What this experiment supports—and what it does not
+
+It supports the modest methodological point that a symmetry-aware index
+should store the action, not merely the isomorphism type of the acting group.
+Orbit partitions, fixed-point counts, and equivariant maps are cheap
+descriptors/certificates in this finite setting.
+
+It does not show that:
+- action signatures are complete invariants;
+- more equivariant maps means a more meaningful connection;
+- every useful structural correspondence is symmetry-compatible;
+- a map preserves operations or terms not included in the action model;
+- the finite cyclic case generalizes automatically to arbitrary groups,
+  infinite structures, or higher symmetries.
+
+A next experiment should attach selected algebraic operations and relations
+to these finite G-sets, then compare equivariance with preservation of held-out
+terms/contexts. That would test whether symmetry data can accelerate the
+search for construction-preserving correspondences rather than merely
+classifying actions.
+
+## Current conclusion
+
+The smallest executable result is already useful: **the acting group and its
+action are distinct pieces of information**. Candidate discovery should
+compare structured actions and then verify what the resulting maps preserve
+in the constructions that matter. This remains a heuristic inside the wider
+goal of discovering homologous structures, not a definition of structural
+homology.
