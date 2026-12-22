@@ -12,6 +12,7 @@ The team's current primary research direction is the mathematics of learning: wh
 The first research cycle produced worker-authored exact models and a restricted meta-improvement theorem; subsequent coordinator work has extended the formal analysis of partial feedback, stateful trajectories, program synthesis, and countable-class guarantees. The task board distinguishes verified worker evidence from coordinator artifacts and outstanding assignments.
 
 - [Research charter](LEARNING_AND_RECURSIVE_IMPROVEMENT_RESEARCH_PROGRAMME.md)
+- [Structural connection discovery](research/STRUCTURAL_CONNECTION_DISCOVERY.md) — working objective and practical search procedure for finding meaningful correspondences between mathematical abstractions.
 - [Consolidated interpretation of learning: experience-conditioned retained dispositions and invariants](research/CONSOLIDATED_INTERPRETATION_OF_LEARNING.md)
 - [Learning beyond prediction: intellectual and practical capability, invention, explanation, and system understanding](research/LEARNING_BEYOND_PREDICTION_INTELLECTUAL_AND_PRACTICAL_CAPABILITY.md)
 - [Connection discovery and relevant information acquisition: relational structure, efficient candidate generation, validation, and directed search](research/CONNECTION_DISCOVERY_AND_RELEVANT_INFORMATION_ACQUISITION.md)
